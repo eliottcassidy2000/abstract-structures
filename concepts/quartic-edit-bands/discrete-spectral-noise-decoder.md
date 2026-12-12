@@ -1,0 +1,3 @@
+# Circulation code intersected with an arrow cube
+
+Row sums make a trace deck into a circulation code; this alone has short undetectable cycles after puncturing. But under the doubly regular spectral bound the inverse of a deck difference supported on h ports has entries too small to flip an arrow if h<(n+1)/√n. Thus a prior on the physical board can make a short circulation illegal, with no new measurement. [Distance bound and reconstruction](https://github.com/eliottcassidy2000/math/blob/d5254b8a849e2ee44955f098600a74e4ede506f8/05-knowledge/results/heraclitus_four_port_drt_sign_decoder_beyond_cycle_space_20261212.md). This is an exact isolated model, not a general graph-coding or descent result.
