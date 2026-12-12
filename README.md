@@ -15,3 +15,8 @@ Initial tracks: generalized Ramanujan for GL_n, polynomial-hierarchy noncollapse
 - [Gauss seed atlas](gauss-atlas.md) · [machine-readable cards](gauss-cards.ndjson)
 - [Ramanujan: local Gram certificate](tracks/ramanujan-local-gram.md)
 - [Polynomial hierarchy: marked verification and unique auxiliary fibers](tracks/ph-unique-fibers.md)
+
+### Marked-read atlas and initial conjecture tests
+
+- [21 source-linked proof mechanisms](atlas/2026-12-12-shannon-marked-reads-and-common-witnesses.md)
+- [GL(n) Ramanujan and polynomial hierarchy tracks](tracks/2026-12-12-ramanujan-and-hierarchy-shannon.md)
