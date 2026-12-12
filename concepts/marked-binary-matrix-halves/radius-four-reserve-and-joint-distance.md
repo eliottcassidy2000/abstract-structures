@@ -1,0 +1,5 @@
+# Protect a distance during a legal local repair
+
+The physical two-tap repair flips the same fingerprint coordinate at two sites, so their mutual distance stays fixed. For distance-four input labels, excluding the radius-four neighborhood of each already edited site keeps all labels at distance at least three afterward: distinct edits can only reduce a pair initially at distance at least five by two. Sparse repairs exhaust only a polylogarithmic multiple of the original forbidden reserve.
+
+In the cross-only orientation-bit bank this gives the exact first two asymptotic terms for five errors on all odd orders (and mixed budgets 9 through 11). For general fixed budgets, measure the necessary short-mask weight against the actual old support, not against the full allowed error budget. This allows one joint shortened outer code and reduces the requested minimum distance. [Proof on main](https://github.com/eliottcassidy2000/math/blob/fe36f8e3813d2a365ccfd4fcb1abb9f6b14f37bb/research/cyclic-fan-sharp-five-error-second-term-and-joint-bch.md). Mutual extra comparisons may erase the second-log obstruction; the two architectures are not interchangeable.
