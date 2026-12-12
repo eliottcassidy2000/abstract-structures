@@ -1,0 +1,7 @@
+# Cyclic return contraction and its semilinear correction
+
+**Carrier:** ordered tournament banks, off-diagonal binary charts, a marked permutation return, and a shared identification on each internal seam. In an orbit path each adjacent block sees relative coordinates modulo the neighboring gcd. Composition is the convolution after projecting to the total gcd, multiplied by the number of actual middle-address lifts.
+
+**Invariant:** each prime valuation of the lift multiplicity counts internal runs above that prime-depth level. This is lost by average rank. Independent cyclic rephasings generate the augmentation-zero ideal (t−1)(F₁,…,Fₛ), where F labels the path symbols with their integral weights. Equal phase on the two ends of one seam cancels; independently forgotten parallel phases do not.
+
+**Failure test:** a zero-diagonal six-by-six binary chart switches from three entries of weight two to six entries of weight one while neither factor changes as an independently unmarked bank-colored tiling. In a different carrier, genuinely semilinear coefficient transport replaces a cyclic multiplicity by a relative trace, which can remove all predicted divisibility. [Finite proof and source mapping](https://github.com/eliottcassidy2000/math/blob/f1e3cda22b86159bade1c9b33ec6469cfc26871a/05-knowledge/results/fermat_tournament_tensor_cyclic_seam_valuations_20261212.md). Euclidean price, integer lift content, and semilinear trace are three distinct measurements.
