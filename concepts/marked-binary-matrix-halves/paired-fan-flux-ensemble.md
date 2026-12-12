@@ -1,0 +1,9 @@
+# Paired fan flux: distinguish an ensemble from an optimizer
+
+**Carrier.** Pull a regular skew port matrix S through the oriented incidence columns of two disjoint matchings, giving H=W_i^t S W_j. Contract H with independently chosen signs. This is the skew counterpart of a two-boundary cut matrix. Gram spectra of the two fan counts do not encode the signed rectangle.
+
+**What the uniform read keeps.** For a doubly regular core the row-difference Gram law gives the exact mean squared rectangle 4n/(n−2). Bounded operator norm and independent signs give an n-scale joint Gaussian law, uniformly in the core. At fixed counts the rest of the full defect is deterministic; the sign-sensitive part is a linear combination of these fluxes. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/41074ebd0350c8baae1fc51d36439407474e6c8f/05-knowledge/results/ramanujan_doubly_regular_random_fan_flux_gaussian_20261212.md).
+
+**What optimizing changes.** Choosing the second sign vector after reading the first one's image is an adaptive comparison, not another draw from the fixed ensemble. The n^(3/2) gain is real but exponentially rare without selection. This is why an averaged geometric tensor statistic can be exact without furnishing an extremizing gluing.
+
+**Typed links.** [Tree-cut products](https://github.com/eliottcassidy2000/math/blob/6bc3ba2662f5ccbb54e297fbb7033de3210e2aa2/05-knowledge/results/ramanujan_tree_cut_tiling_product_fibers_median_20261212.md) also use actual incidence columns but classify erased coordinates, not random signs. [The four-port trace probe](https://github.com/eliottcassidy2000/abstract-structures/commit/8605869ba43f06bd3f8ba29dff86eeba0dbca012) reconstructs S by deterministic fan probes; the Gaussian law here says what that bilinear channel does under an independent sampling scheme. Neither identifies the limiting binary optimizer constant.
