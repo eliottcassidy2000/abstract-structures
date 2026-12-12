@@ -1,0 +1,5 @@
+# Six exponentials limits reciprocal-log synchronization
+
+Four distinct prime reciprocal logarithms span at least three rational dimensions. Otherwise one irrational ratio would multiply three independent prime logarithms back into the space of algebraic logarithms, contrary to six exponentials. This leaves at most one linear condition on any four marked heat clocks. It does not prove full independence. Once a triple has a relation, any fresh fourth clock is free at every choice of periods.
+
+A single relation gives an exact quotient on projected phase banks and an exact shortest relative log-time change to attain a prescribed tuple. For a pair, continued-fraction grids plus Matveev give an effective logarithmic-size waiting interval. These are properties of the marked synchronization model, not of absolute shtukas or prime distribution in general. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/a07fd59dceb5f5d1c57f327f4fc44c48651cc577/research/prime-heat-clock-four-prime-rank-and-time-skew.md).
