@@ -1,0 +1,3 @@
+# Support peeling with invertible transport blocks
+
+[Worked example and replay](https://github.com/eliottcassidy2000/math/blob/9db1b670a878637d192e9c5e5e18ac881ae27d95/05-knowledge/results/littlewood_erdos600_permutation_block_peeling_20261212.md). For a commuting matrix supported on candidate gaps, forget all field values and use the incidence pattern of candidate blocks in each off-diagonal equation. A singleton term vanishes as long as its transport block is invertible. This scalar-to-local-system transfer leaves the peel certificate unchanged. In the example, column and row totals also keep witnesses from collapsing to a single lifted vertex, even when the fibers have no transitive deck symmetry.
