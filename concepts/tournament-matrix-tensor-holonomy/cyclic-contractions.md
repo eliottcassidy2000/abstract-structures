@@ -1,0 +1,3 @@
+# Cyclic contractions with more factors
+
+The [sharp winding table](https://github.com/eliottcassidy2000/math/blob/9b8e91f1a18e62f31cd57a1f7d0d8bae79a1f843/research/iterated-loopless-tiling-tensor-winding-cutoff.md) assigns one role to each factor in a cyclic trace product of marked loopless tiling matrices. Four factors at four ports have no nontrivial flat holonomy, even without a diagonal. At three ports and four factors, one winding remains; five factors kill it. The three-port grid model tracks positive and negative moves separately and gives Frobenius fixed counts (q-1) or (q+1) according to the label permutation parity. The change of the number of factors creates a different support, not a way of discarding diagonal data in arbitrary products.
