@@ -1,5 +1,7 @@
 # The unmatched center: why the consecutive staircase works only in degrees one and two
 
+The touching-block obstruction is a prior result of [Felten and Müller-Stach](https://doi.org/10.4171/EM/284), as identified in the collaboration. The proof here records the marked-center formulation, uniform inequalities and the staircase comparison.
+
 Fix m≥1. Put the center x on the larger side and use m positions on each side. The signed measure is one atom at x plus the m differences of atoms at x−j and x+j. In degree k its imbalance is
 ```
 F_(k,m)(x) = x^k − 2 Σ_(odd r≤k) binom(k,r) x^(k−r) Σ_(j=1)^m j^r.
@@ -31,7 +33,7 @@ All seven bases on the quartic line are distinct and their gcd is one. An exhaus
 
 ## The staircase and its parity data
 
-In the square-grid picture, adjoining the next two legs adds one strip of length n and one of length n+1, so the new L has 2n+1 cells. Splitting along the diagonal assigns it to the two staircases; the main diagonal's new corner is counted once, not twice. On the triangular spine-chord board of an N-vertex tournament, reversal is an involution on the m=(N−1)(N−2)/2 free chords. Exactly floor((N−1)/2) chords are fixed. The orbit count is floor((N−1)²/4) by averaging identity and reversal, giving k(k−1) at N=2k and k² at N=2k+1. The one-step increments alternate: from 2k to 2k+1 they are k, and from 2k+1 to 2k+2 they are k. The subsequent pair is k+1,k+1. The fixed-chord count instead increments by 1,0 in this pair. Thus the bulk asymptotics agree, but the marked boundary distinguishes the parities. For paired and perpendicular overlap charts see [the two-seam dictionary](../tensor-gluing/perpendicular-seams-square-orbits.md).
+In the square-grid picture, adjoining the next two legs adds one strip of length n and one of length n+1, so the new L has 2n+1 cells. Splitting along the diagonal assigns it to the two staircases; the main diagonal's new corner is counted once, not twice. On the triangular spine-chord board of an N-vertex tournament, reversal is an involution on the m=(N−1)(N−2)/2 free chords. Exactly floor((N−1)/2) chords are fixed. The orbit count is floor((N−1)²/4) by averaging identity and reversal, giving k(k−1) at N=2k and k² at N=2k+1. The one-step increments come in equal pairs: from 2k to 2k+1 the increment is k, and from 2k+1 to 2k+2 it is again k. The subsequent pair is k+1,k+1. The fixed-chord count instead increments by 1,0 in this pair. Thus the bulk asymptotics agree, but the marked boundary distinguishes the parities. For paired and perpendicular overlap charts see [the two-seam dictionary](../tensor-gluing/perpendicular-seams-square-orbits.md).
 
 ## What actually transfers to planar questions
 
