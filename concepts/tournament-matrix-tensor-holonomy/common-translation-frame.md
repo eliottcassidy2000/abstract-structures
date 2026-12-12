@@ -1,0 +1,3 @@
+# Common-frame square classes
+
+[The translation test](https://github.com/eliottcassidy2000/math/blob/a40a8fa5dbb684b069cb655e64756ba75e8655ab/research/four-port-translation-frobenius-common-frame-squareclasses.md) lets simultaneous Frobenius labels act trivially on the individual winding lattice yet still prevent a common flat representative. The pure-permutation subgroup gives a covering of the four-port torus. Its integral pullback on cycles has one Smith factor 2 per independent translation, turning precisely those winding coordinates into squares. This is a local model with a common characteristic, not an obstruction to descent with transition gauges.
