@@ -31,3 +31,13 @@ For strict monotonicity put v+2=2cosh θ, θ>0. Then D_L=e^(Lθ)(1−e^(−Lθ))
 Use C₀=2,C₁=v+2,C_(j+1)=(v+2)C_j−C_(j−1), so D_j=C_j−2. Integer Bareiss cofactors independently verified the formula on all 191 admissible a≤12, a≤b≤15, 0<2k<a, gcd(k,g)=1. As a receipt, (a,b,k)=(6,9,1) gives 86,016 and (6,9,2) gives 82,944. The product formula supplies the all-order proof.
 
 **Retained data:** the Frobenius permutation character misses the integral pairing and the residue of the seam within a component. Here the extra quadratic read recovers the gcd type of the shift. This is a marked local comparison test, not descent from one field or one category to another.
+
+## The same gcd is detectable without the polarization
+
+[Kaczynski's mod-3 calculation for {6,9}](https://github.com/eliottcassidy2000/math/commit/a2c3c7c65edd5b9442956b8a4bd8aa9ae6dcc2d4) has a uniform version. For any prime p dividing v=b/g, the unpolarized lattice itself satisfies
+
+    dim_Fp (H₁(G_k,Z)⊗F_p)^(F^a) = a−g+gcd(a,k).
+
+Indeed F^a fixes every a-side vertex and every seam edge. On the b side it has g vertex orbits, and on the cross edges it has a orbits of size v, one for each a-side endpoint. An invariant cross-edge orbit sum has boundary +1 times its b-side orbit sum and −v times its a-side vertex. Modulo p the latter vanishes, and the cross-edge columns span all g b-side invariant vertex coordinates. The a invariant seam columns have boundary A_(i+k)−A_i and span rank a−gcd(a,k) on the disjoint a-side coordinates. Thus the kernel dimension is 2a−[g+a−gcd(a,k)]. Taking fixed chains is legitimate even if p divides the period: the fixed cycles are exactly the kernel of the boundary restricted to fixed chains, with no semisimplicity required. Reduction of the integral H₁ commutes with taking graph homology because H₀ is torsion free.
+
+If a,b are a divisibility antichain then v>1, so such a prime p exists. Distinct seam gcd types therefore give distinct unpolarized integral Frobenius modules as well as distinct discriminants. This does not assert isomorphism for all shifts having the same gcd.
