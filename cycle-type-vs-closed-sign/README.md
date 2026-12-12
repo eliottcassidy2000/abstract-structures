@@ -1,0 +1,12 @@
+# Cycle type versus a closed switching sign
+
+**Exact dictionary.** A permutation's ordinary cycle type and its full table of fixed cyclic-order counts determine each other. The inversion is triangular on divisibility: the new coefficient for length k is Euler's phi(k), after subtracting contributions from proper divisors.
+
+**What the quotient loses.** In an alternating group, a split conjugacy class is not recovered by ordinary cycle data. Splitting the cyclic-order probes themselves into alternating orbits helps only for a cycle of length k or type (k,1) with k an odd square. The hidden sign is the Jacobi symbol of the change of cyclic generator.
+
+**A geometric repair in a different carrier.** On the projective Paley switching frame, a product of four arrows along successive orbit positions cancels the choices of signs of the frame representatives. The sign is chi(1−tr(G)^2) for a determinant-one lift G. This separates the two order-five A5 classes on twelve vertices although no cyclic-order register on the five natural letters separates them. It does not in general recover the whole lift trace; it is a single quadratic-character test. The repair needs neither a fixed root nor an external orbital label.
+
+**Limits.** These are identities for a single finite marked action. Distinguishing classes does not itself control zero multiplicities or supply a common Frobenius frame across primes.
+
+- [Divisor inversion and the odd-square exception](https://github.com/eliottcassidy2000/math/blob/08f262ba7c92db082b8a5e3891918e96b19501f7/05-knowledge/results/cyclic-order-frobenius-register-square-class-split.md)
+- [Closed quadrilateral identity and minimal local sign read](https://github.com/eliottcassidy2000/math/blob/985eaf916b4773c49b7ab0394ba7e0b22b15fd46/05-knowledge/results/a5-switching-frame-quadrilateral-splits-order-five.md)
