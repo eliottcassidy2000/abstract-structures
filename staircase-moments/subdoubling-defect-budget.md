@@ -2,7 +2,7 @@
 
 The [minimum extension theorem](doubly-regular-minimal-growth.md) says a doubly regular n-board cannot sit in a larger doubly regular board below order 2n+1. Here is a quantitative obstruction even if the larger board is merely regular. Let N=n+t with both N and n odd, and let C be the old-to-new rectangular skew sign block. The old regularity equations require C1=0. Define the ambient pair defect E=Σ_(i<j)(d_ij−(N+1)/4)², with d_ij the ambient directed-triangle pair count.
 
-The ambient residual Q=S_ambient²+NI−J has zero diagonal and, off the diagonal, Q_ij=−4(d_ij−(N+1)/4). To verify this, for an arc i→j in a regular tournament the numbers of old third vertices for the four orientations relative to i,j are a,a,m−1−a,m−a, where m=(N−1)/2 and a is the common out-neighbor count. The common-in count is also a, and d_ij=m−a. It follows that ||Q||_F²=32E. In the core block, Q=tI−CCᵀ, since the old square is J−nI. Every row of C has norm √t and the Gram matrix has rank at most t−1. Consequently
+The ambient residual Q=S_ambient²+NI−J has zero diagonal and, off the diagonal, Q_ij=4(d_ij−(N+1)/4). To verify this, for an arc i→j in a regular tournament the numbers of old third vertices for the four orientations relative to i,j are a,a,m−1−a,m−a, where m=(N−1)/2 and a is the common out-neighbor count. The common-in count is also a, and d_ij=m−a. Thus (SSᵀ)_ij=4a−2m+1, and S²=−SSᵀ, giving the asserted sign. It follows that ||Q||_F²=32E. In the core block, Q=tI−CCᵀ, since the old square is J−nI. Every row of C has norm √t and the Gram matrix has rank at most t−1. Consequently
 ```
 32 E ≥ ||tI−CCᵀ||_F²
      ≥ n t²(n−t+1)/(t−1)      (2≤t≤n+1).
