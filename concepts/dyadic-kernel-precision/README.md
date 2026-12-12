@@ -11,3 +11,7 @@ Replacing one vertex by a regular block of size 2^R+1 keeps the unmarked limit a
 ## Inverting without a translated read
 
 For one visible mark, or one per pairwise coprime reduced conductor, the unshifted square heat curve's first nonconstant shell already determines the lcm projector and all reduced phases and weights. The shell amplitude is a product of positive real cyclotomic numbers. Its Galois stabilizer reads which prime-power signs are tied, then each factor's conjugates give its phase and exponent. Overlapping reduced conductors and noisy observations are not covered. [First-shell inverse](https://github.com/eliottcassidy2000/math/blob/40f8b6a5e5669f7e9b0675ae08a12b9844c0b21b/research/lagrange_unshifted_heat_inverse_coprime_conductors_20261212.md).
+
+## Zero idle weight
+
+At the boundary with no idle step, different reduced phase signatures can share the entire translated heat law. When the reduced conductors are powers of one odd prime, equality means exactly a redistribution of constant weights between whole signed doubling orbits at each level, with that level's mass unchanged. Successive diagonal indices p^v remove lower conductors and separate the character constraints. [Classification and exact rank checks](https://github.com/eliottcassidy2000/math/blob/8ecfb1bfd1d6cfed71e73096528c8fc3c939ee17/research/lagrange_zero_idle_heat_prime_power_alias_classification_20261212.md).
