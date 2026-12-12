@@ -13,3 +13,21 @@ This integer polynomial is divisible by x^t; by the binomial theorem 1−M_t(x) 
 For a fixed prime and exponentially many polynomially indexed seeds, the filter has polynomial degree when t is linear in the seed length. Uniform integer addition, multiplication and summation over all seeds can be handled in GapP when the original reads are GapP. What remains essential in Toda is the separate randomized parity simulation; the filter alone provides neither a simulation of a new class nor a PH lower bound.
 
 Minimal replay: for each p in {2,3,5}, t=1,…,7, and each integer v in [−20,20], evaluate the binomial polynomial exactly and check its residue against the indicator. The proof above covers all p,t and inputs.
+
+Successful replay below checks 2,870 exact input/residue cases.
+
+```js
+const mod=(x,m)=>(x%m+m)%m;
+function bin(n,j){let z=1n;for(let i=1;i<=j;i++)z=z*BigInt(n+1-i)/BigInt(i);return z;}
+let passes=0;
+for(const p of [2n,3n,5n])for(let t=1;t<=7;t++)for(let a=0n;a<p;a++){
+ const n=2*t-1,m=p**BigInt(t);
+ for(let v=-20n;v<=20n;v++){
+  const x=mod(1n-(v-a)**(p-1n),m);let c=0n;
+  for(let j=t;j<=n;j++)c+=bin(n,j)*x**BigInt(j)*(1n-x)**BigInt(n-j);
+  if(mod(c,m)!==BigInt(mod(v-a,p)===0n))throw Error("filter");
+  passes++;
+ }
+}
+if(passes!==2870)throw Error("count");
+```
