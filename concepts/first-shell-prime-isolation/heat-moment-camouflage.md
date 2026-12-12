@@ -1,0 +1,3 @@
+# Additive summaries after a common filter
+
+A common growing filter collapses block sizes into reduced conductor/phase classes. Within a class, equal total weight is one linear row; adding mass, count or higher moments adds other rows. Thus constructing distinct signatures that survive every requested summary is an explicit rational kernel test. Padding by repeated fixed blocks approximates the filter exponentially without making the signatures exactly equal. [Proof and exact thresholds](https://github.com/eliottcassidy2000/math/blob/b8c3cdbd73bb113556f34fe6cb66d55d4127aca1/05-knowledge/results/heraclitus_equal_moment_heat_camouflage_odd_padding_rank_20261212.md).
