@@ -1,0 +1,3 @@
+# Quotient route-pattern propagation
+
+[Worked affine-polar cover example](https://github.com/eliottcassidy2000/math/blob/cca39ca44397e36d925e8a977cedfc72ca4c32d1/05-knowledge/results/littlewood_erdos600_binary_translation_two_plane_escape_20261212.md). Odd-order averaging descends both the cochain and its gauge to a fixed quotient. A local constraint specified by a finite word list can be intersected with the exact affine image of the current global equations, then the remaining words substituted into those equations. This prunes incompatible branches without enumerating the original linear class space. The check is exact at terminal spaces, which must be examined for every nonzero point, not only their distinguished solution.
