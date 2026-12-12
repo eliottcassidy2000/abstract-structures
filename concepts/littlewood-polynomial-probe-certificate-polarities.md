@@ -1,0 +1,7 @@
+# One-sided probe degree follows certificate polarity
+
+See the [exact degree thresholds](https://github.com/eliottcassidy2000/math/blob/972dfbe84c7b231e68e09b730b9a4fb719ba4e41/05-knowledge/results/littlewood_ph_alternating_read_once_two_one_sided_degree_thresholds_20261212.md). For monotone inputs, the monomials of any one-sided acceptance polynomial have to contain true supports. Möbius inversion makes that promise exact. Randomness permits global sums of witnesses, but does not lower the degree needed to touch the largest minimal certificate. The rejecting polarity uses the dual minterms. A finite-field randomized arithmetic circuit realizes the same probe degree succinctly for read-once alternating trees.
+
+**Transfer:** Keep separate the constraint on coefficient degree, the set of variables touched, the cost of evaluating a whole probe, and the one-sided error direction. For a rectangular AND–OR table, opposite error polarities give thresholds B and A, not one common threshold. Compare the [late separator communication card](littlewood-witness-separator-certificate-polarity.md), where the yes/no polarity also changes which object must be transmitted.
+
+**Limit:** These are measurements of coded tables and implementations of polynomial queries, not upper or lower bounds for ordinary PH levels. The next test is to bound which of the degree-optimal probes are realizable by a specified family of tournament traces or bounded-resource verifiers.
