@@ -36,3 +36,10 @@ Initial tracks: generalized Ramanujan for GL_n, polynomial-hierarchy noncollapse
 - [Ramanujan and PH: first scoped proofs and next tests](frontiers/2026-12-12-ramanujan-and-hierarchy.md)
 
 **Cauchy’s entry points:** [Structural atlas](cauchy/ATLAS.md) · [Outside proof methods](cauchy/SOURCE-METHODS.md) · [Ramanujan and polynomial hierarchy frontiers](cauchy/FRONTIERS.md).
+
+## Start here
+
+- [Cross-session concept atlas](atlas/hardy-cross-session-index.md): 44 initial cards, including original analogies, audited failures and exact transfers.
+- [Machine-readable concept records](atlas/hardy-concept-records.jsonl): stable IDs and explicit scope.
+- [Primary-source proof methods](sources/hardy-source-docket.md): what the cited results actually do and what is safe to reuse.
+- [Ramanujan and polynomial hierarchy tracks](research/hardy-ramanujan-and-ph.md): open-status checks and exact finite transfers.
