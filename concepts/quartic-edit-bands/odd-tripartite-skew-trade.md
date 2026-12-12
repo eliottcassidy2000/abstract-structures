@@ -1,0 +1,3 @@
+# A sign plane becomes an odd tripartite trade
+
+In a doubly regular pair, rank two forces one full skew-plane reversal. Integral pivots put each vertex in an axis or diagonal direction with determinants 0 or ±1. At most three directions survive; the zero-row-sum condition and odd total number of changes force three odd classes. Their interclass arrows are a signed cycle. [Converse criterion and Paley(27) census](https://github.com/eliottcassidy2000/math/blob/607e26697332f7923a69e74c43ba1e474e9d9e6d/05-knowledge/results/heraclitus_doubly_regular_rank_two_tripartite_trade_20261212.md). The two-bank bipartite picture fails here by parity.
