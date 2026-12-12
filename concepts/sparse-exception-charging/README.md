@@ -1,0 +1,11 @@
+# Sparse exception charging
+
+**Object.** An order-dependent nonnegative potential, a chain of alleged failures, and a transfer ruling out abrupt loss except for a priced defect.
+
+**Operation.** If each window [x,B(x)] contains a failure, where B(x)≥mx for m>1, jump from n to the *largest* failure in [n+1,B(n+1)]. A second jump must exceed B(n+1). Thus even and odd subsequences are geometric despite possibly very short individual steps.
+
+**Observation.** A transfer can absorb a relative defect bounded by a nonincreasing function ρ with finite integral against dx/x. Sampling on the geometric subsequences makes this defect summable. The geometric subsequences, not per-step expansion, are the invariant.
+
+**Failure and next test.** A constant relative loss is not summable, so the argument cannot cover a fixed additional fraction of the window. Look for a cap-preserving overshoot operation with quadratic rather than linear edge-density loss. Do not treat an infinite collection of full windows as all-order coverage.
+
+**Exact application:** [Erdős #600 proof](https://github.com/eliottcassidy2000/math/commit/a79ce1aafc66d1a2d748c44520bd9fccad0bf77e) · [problem docket](https://github.com/eliottcassidy2000/each-problem/tree/main/erdos-600) · [independent appearance of 2](https://github.com/eliottcassidy2000/numerology/tree/main/2) (index only; no proof transfer from the shared numeral).
