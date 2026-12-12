@@ -8,7 +8,7 @@ If p=a²+b², its exact folded imbalance there is
 ```
 p^h · [p + |a²−b²| + 2ab]/2 .
 ```
-In particular at conductor 73 the first such moment is 1333, with imbalance 84·73^18, whereas the Gaussian-only value is 103·73^18 and the real-only value is 146·73^18.
+In particular at conductor 73 the first such moment is 1333, with imbalance 88·73^18, whereas the Gaussian-only value is 103·73^18 and the real-only value is 146·73^18.
 
 **Before the first ramified jump**, all jumps have size one and cycle in order 1,2,3. If all exponents equal c, write P=p^c. The generator is a real Gaussian unit times P, and the coupled rail can only tie the pure Gaussian price P. If the exponents are (c+1,c,c), the coupled rail costs at least half the Gaussian generator's L1 norm, hence at least p^c√p/2, greater than the real price 2p^c. Here p≥17 because p≡1 mod 8 and p=9 is not prime. If the exponents are (c+1,c+1,c), the Gaussian-only price is at most p^c√(2p)<P, while every coupled price is at least P. So strict coupling never wins in those three regimes.
 
