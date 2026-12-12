@@ -1,0 +1,5 @@
+# Split character Smith inverse
+
+The all-character read of a regular abelian p-group over one common splitting DVR has Newton Smith weights. In one prime-power cyclic factor the j-th weight is the sum of valuations of its first j root differences; consecutive intervals of j exponents cannot have fewer multiples of any p-power. Tensor products add weights over independent factors. Counts of hidden digits at successive precisions recover their distribution, and the weight enumerator can be defactored by its first positive exponent to recover all cyclic orders and multiplicities. [Proof](https://github.com/eliottcassidy2000/math/blob/778b06ffec3a67a37f19cd8e02a03b0bd5bbe966/05-knowledge/results/littlewood_split_character_smith_for_abelian_port_seams_20261212.md).
+
+**Transfer failure.** At precision (2) over Z₂[i], cyclic four-port hidden elements have a nonzero squared ideal, but it is strictly smaller than the second valuation-threshold lattice. Klein four has different counts over that same base. Do not transfer the Walsh power rule to higher cyclic orders or conflate the split character observer with rational cyclotomic component reads.
