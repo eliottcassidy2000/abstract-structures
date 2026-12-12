@@ -1,0 +1,5 @@
+# Cyclotomic fiber mass under power reads
+
+The zero-total primitives C_(p^e)−φ(p^e)C_1 diagonalize the kernels of power reads; positive levels at most v_p(d) vanish. An active prime set of any invisible tensor must hit the whole degree bank. Marginalizing to a smallest such set then grouping one chosen positive level versus all others forces a parity cube of signed masses. A chosen primitive orbit costs at least p−1, not one. This yields a weighted rather than merely cardinality-minimal hitting set.
+
+[Sharp threshold and geometric realization](https://github.com/eliottcassidy2000/math/blob/047da8f126588e248cf70064e770d4fb45456e60/05-knowledge/results/nemenyi_frobenius_rational_cyclotomic_weighted_hitting_rank_20261212.md). The carrier is a rational multiset of roots of unity (up to common rational scaling); the field condition matters.
