@@ -1,0 +1,3 @@
+# Local arc switches for Frobenius reads
+
+[Optimal Petersen dart realization](https://github.com/eliottcassidy2000/math/blob/e25f473dced6e638ffb1becce0863f4b3966c93b/research/littlewood_a5_petersen_dart_single_arc_tournament_compression_20261212.md). In a transitive order, reversing an arc of length d contributes d−1 cyclic triples. If bits correspond to distinct arcs of equal length, additivity through the all-on input forces the arcs to be a matching. The distance graph of the linear order gives exact vertex capacity. The local 30-vertex result for A5 is separate from nine-vertex class lookup and the 12-vertex switching frame.
