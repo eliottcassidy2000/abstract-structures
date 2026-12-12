@@ -35,3 +35,57 @@ The obstruction is sharp in the restricted coordinate-chart model: one must reta
 ## Small-order controls
 
 At m≤2 there is no pairwise-distinct support. At m=4, three charts cannot suffice: a hypothetical three-cover forces the three permutations on each of the three pair types to be pairwise pointwise disjoint, since a shared omitted pair can be completed to violate the third chart. Fix i and form the 3×3 array B_s(A_r(i)). Its diagonal entries B_r(A_r(i)) are distinct. An off-diagonal entry differs from its row and column diagonal entries by the disjointness, and must differ from the remaining diagonal entry to avoid a triple omission. But a row has two distinct off-diagonal entries and m=4 leaves only one other symbol. For m=5 an exact permutation scan also excludes three; four shifts a_c=b_c=c, c=0,1,2,3, work. At m=4 four charts work on the additive Klein group: let a_c=c, b_c=F c with F an order-three linear map, so each offset column including a+b is a permutation. At m=3 the support cover number is six by exact set-cover enumeration; these small cases are not needed for the same-order theorem above.
+
+## Exact replay
+
+```js
+const I=n=>Array.from({length:n},(_,i)=>i);
+const perms=n=>{
+  const out=[];
+  function go(p){if(p.length===n){out.push(p);return;}
+    for(const i of I(n))if(!p.includes(i))go([...p,i]);}
+  go([]); return out;
+};
+function covers(n,charts){
+  for(const i of I(n))for(const j of I(n))for(const k of I(n)){
+    if(!charts.some(([A,B])=>j!==A[i] && k!==B[j] && k!==B[A[i]]))return false;
+  } return true;
+}
+const shift=(n,k)=>I(n).map(i=>(i+k)%n);
+const U=[5,4,1,0,2,3],V=[1,3,0,4,5,2];
+if(!covers(6,[[I(6),I(6)],[U,V],[V,U]]))throw Error("size six");
+for(let n=7;n<=14;n++)if(!covers(n,[0,1,2].map(t=>[shift(n,t),shift(n,2*t)])))throw Error("cyclic");
+if(!covers(5,[0,1,2,3].map(t=>[shift(5,t),shift(5,t)])))throw Error("size five");
+const F=[0,2,3,1];
+if(!covers(4,I(4).map(t=>[I(4).map(i=>i^t),I(4).map(i=>i^F[t])])))throw Error("Klein");
+const dis=(p,q)=>p.every((v,i)=>v!==q[i]), comp=(p,q)=>q.map(x=>p[x]);
+const n=5,I5=I(n),D=perms(n).filter(p=>dis(p,I5));
+const charts=[];
+for(const A of D)for(const B of D){
+  const C=comp(B,A);if(dis(C,I5))charts.push([A,B,C]);
+}
+for(const [A,B,C] of charts)for(const [a,b,c] of charts){
+  if(!dis(A,a)||!dis(B,b)||!dis(C,c))continue;
+  if(dis(comp(b,A),I5)&&dis(comp(B,a),I5)&&dis(b,C)&&dis(a,C)&&dis(B,c)&&dis(A,c))throw Error("three charts at five");
+}
+// The first size-three chart may be taken to be [I,I] by independent bank relabelings.
+const J=I(3),p3=perms(3),choices=[];
+for(const A of p3)for(const B of p3){
+  let w=0;
+  for(const i of J)for(const j of J)for(const k of J)
+    if(j!==A[i]&&k!==B[j]&&k!==B[A[i]])w|=1<<(9*i+3*j+k);
+  choices.push(w);
+}
+const full=(1<<27)-1, M=new Map();
+function extend(uncovered,left){
+  if(!uncovered)return true;
+  if(!left||(M.get(uncovered)??0)>=left)return false;
+  let x=uncovered,count=0;while(x){x&=x-1;count++;}
+  if(count>6*left)return false;
+  M.set(uncovered,left);
+  const pick=uncovered&-uncovered;
+  return choices.some(c=>(c&pick)&&extend(uncovered&~c,left-1));
+}
+if(extend(full&~choices[0],4))throw Error("five charts at three");
+M.clear();if(!extend(full&~choices[0],5))throw Error("six charts at three");
+```
