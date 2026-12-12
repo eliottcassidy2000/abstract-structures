@@ -9,3 +9,5 @@
 **Next distinction.** Compare the residue of a normalized uniformizer power and the higher ramification filtration before treating two equal-discriminant extensions as interchangeable.
 
 [Proof and exact polygon replay](https://github.com/eliottcassidy2000/math/blob/f98bd171d62d971848fec2d66641def6eec7b8a6/research/fermat-line-exact-local-valuation-and-discriminant-layers.md).
+
+**Checked distinction.** At exponent 96 the top dyadic Fermat layer and its cyclotomic comparator have the same degree and discriminant but are not isomorphic over the base. The normalized polynomial reduces to an Artin–Schreier equation. Its roots lift only after a residue-field extension, producing a diagonal twist over the original base. [Proof and field identification](https://github.com/eliottcassidy2000/math/blob/e8ce70ef5dce61308796039a6e6982bef9759f43/research/fermat-line-cyclotomic-layers-and-first-unramified-twist.md).
