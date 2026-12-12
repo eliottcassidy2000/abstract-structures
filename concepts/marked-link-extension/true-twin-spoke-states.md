@@ -1,0 +1,5 @@
+# Spoke-state transport for true twins
+
+**Exact.** Replace a marked clique with the set of allowable binary spoke vectors to one outside vertex. A precolored outside edge then pairs two vectors only if no coordinate repeats its color across both endpoints. This recoding keeps the prescribed internal colors and the shared exterior link. For two twins, the equal-spoke state can be used precisely on vertices incident only to the prescribed internal color; the remaining complementary states obey bipartite parity. For three twins, a forced coordinate excludes one old color altogether. For four twins, completing either colored path fixes the entire vector. [Proof with exact extension counts](https://github.com/eliottcassidy2000/math/blob/d001e9fd0455e107e8c8dc20218612d33d33623f/research/erdos151_twin_clique_precolored_link_exact_test_20261212.md).
+
+**Do not forget:** the outside vertices must see all twins. Arbitrary partially overlapping stars do not inherit the same allowed state set, and keeping only independent per-star projections does not retain compatibility on common edges.
