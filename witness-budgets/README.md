@@ -12,3 +12,5 @@ A small dictionary for extending this atlas without confusing an analogy with a 
 | [Oracle hierarchy](https://arxiv.org/abs/1504.03398) | Sipser formula's retained top structure and near balance | projection switching, uniform completion and a valid oracle-machine simulation | the random-oracle condition cannot be erased by naming the finite circuit a verifier |
 
 A recurring proof question: what is the smallest observable whose nonvanishing can be **amplified without changing the model**? For every apparent bridge, name the object, source of independence, cost of selecting a witness, and a hostile example. These look similar only at the level of proof organization; the allowable maps and quantifiers above are different.
+
+- [Unique-witness matching and spoke hitting](unique-witness-matching.md)
