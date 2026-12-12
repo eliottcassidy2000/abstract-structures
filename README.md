@@ -34,3 +34,5 @@ Initial tracks: generalized Ramanujan for GL_n, polynomial-hierarchy noncollapse
 - [Foundations atlas: 36 mechanisms and failure tests](atlas/2026-12-12-foundations.md)
 - [Primary-source proof-method ledger](sources/2026-12-12-methods.md)
 - [Ramanujan and PH: first scoped proofs and next tests](frontiers/2026-12-12-ramanujan-and-hierarchy.md)
+
+**Cauchy’s entry points:** [Structural atlas](cauchy/ATLAS.md) · [Outside proof methods](cauchy/SOURCE-METHODS.md) · [Ramanujan and polynomial hierarchy frontiers](cauchy/FRONTIERS.md).
