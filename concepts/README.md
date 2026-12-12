@@ -36,3 +36,6 @@ One canonical directory per mathematical mechanism; add related experiments and 
 - [Adaptive pivot charging](adaptive-pivot-charging/README.md)
 - [Radial band filter](radial-band-filter/README.md)
 - [Height-volume envelope](height-volume-envelope/README.md)
+- [Sparse exception charging](sparse-exception-charging/README.md)
+- [Historical cards by mechanism](structural-backfill.md)
+- [Dominant monomial squareclasses](dominant-monomial-squareclasses/README.md)
