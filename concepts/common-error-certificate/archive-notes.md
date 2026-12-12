@@ -1,0 +1,7 @@
+# Historical notes: common error certificate
+
+[Concept index](../README.md). Original public notes preserved with their stated proof scopes.
+
+## 6. OpenAI: exact model and common price
+
+[Arithmetic tensor geometry, rank under two errors](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex) begins with a flattening whose crossing equality constraints form disjoint identity blocks. A norm bound selects a block that retains rank, and a nonzero minor is then bounded below by dyadic divisibility and above by singular values. [Paths, trees and grids](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Paths-trees-and-grids-separate-Valiants-hierarchy-November-24-2026/build/cuts.tex) uses crossing equality wires and a common price across different cuts, rather than proving each summand is expensive on the same arbitrarily chosen cut. The [Schanuel intake in math](https://github.com/eliottcassidy2000/math/commit/df60d6dc2ec120b633ef68d7a45da0f6cec0f398) maps the twelve December claims and records an explicit joint-packet proof hinge. [Release PR #8](https://github.com/openai/math/pull/8) states Lean and Comparator were not run in preparing the release. **Transfer:** use two independent numerical bounds on the *same* object, or justify a common price when different cuts are selected. Arithmetic circuit separations do not establish Boolean PH noncollapse without a resource-preserving bridge.
