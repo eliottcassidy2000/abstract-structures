@@ -1,0 +1,5 @@
+# Zero-seam tensor gauges and the missing diagonal
+
+In the two marked tournament tiles, off-diagonal multiplication contracts ordered triples of distinct labels. Its exact asymptotic monomial subrank is m(m−1). Diagonal mode rescalings reduce to vertex gauges from side five onward; at side four an integral incidence calculation leaves exactly two extra independent parameters. Full changes of row/column bases preserving the zero-diagonal atlas must be simultaneous monomial changes. Discarding the diagonal after composition loses exactly m binary bits in the worst case and destroys associativity. Keeping it repairs the finite Frobenius-compatible composition, but not global descent.
+
+[Proof and source comparison](https://github.com/eliottcassidy2000/math/blob/bac5150dc5b624413d7ee38d7eedd19b2d8031b8/05-knowledge/results/nemenyi_marked_tiling_tensor_subrank_and_gauge_rigidity_20261212.md).
