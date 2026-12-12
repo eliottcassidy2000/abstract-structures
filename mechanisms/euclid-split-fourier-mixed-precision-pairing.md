@@ -31,3 +31,17 @@ Now choose any Smith coordinates for L in M: at coordinate w, B_k has exponent m
 Inputs: [Gauss's split-character Newton Smith spectrum](https://github.com/eliottcassidy2000/math/blob/6b787a729ef7dded8e9a03f636600b3ef43c9a2c/05-knowledge/results/ramified_split_sheet_newton_smith_and_first_carry_20261212.md), [Littlewood's cyclic/Klein comparison](https://github.com/eliottcassidy2000/math/blob/778b06ffec3a67a37f19cd8e02a03b0bd5bbe966/05-knowledge/results/littlewood_split_character_smith_for_abelian_port_seams_20261212.md) and ordinary finite [Fourier inversion and orthogonality](https://math.stanford.edu/~conrad/210BPage/handouts/fourier.pdf).
 
 **Exact replay.** Over Gaussian integer coefficients, enumerate the products of the Newton generators multiplied by π^max(0,k−w), reduce in the finite group, and calculate the valuation of each coefficient a+bi as v₂(a²+b²), where π=i−1. Matched the formula in all 256 mixed-precision cases k,l=0,…,7 on C4, C2×C2, C4×C2, and C4×C4.
+
+## A partial split-character bank: exactly when can the kernel be square-zero?
+
+Fix a nontrivial abelian p-group in its minimal splitting ring. Read a subset S of individual split characters at π^k, with k≥1. Then the kernel modulo π^k is square-zero exactly in the following cases:
+
+- k<D: never, even with the entire bank.
+- k=D: at most one character may be omitted.
+- k>D: none may be omitted.
+
+For k<D the full-read result already rules it out. For k>D, omitting a character χ admits the integral vector π^D e_χ on that coordinate (in Fourier coordinates), while its square π^(2D)e_χ has a group-ring coefficient of valuation D<k by Fourier inversion.
+
+For k=D the full-read image of the hidden lattice is π^D M because π^D M⊂L. If a single χ is omitted, subtract the kept Fourier coordinates, which each have valuation at least D and separately belong to L. A vector lying in L and supported on a single χ must have valuation at least D, again by inversion. Thus omitting one character at the critical precision **does not even change the hidden ideal**.
+
+If at least two characters are omitted, let P=π^D O^S⊕O^(widehat G\S), so B=L∩P. The same pairing criterion tests B⊂π^(2D) B*. The target is π^D L plus π^D O^S⊕π^(2D) O^(widehat G\S). For an omitted χ, the vector π^D e_χ lies in B. If it lay in the target, then the restriction of some element of L to the omitted coordinates would be e_χ modulo π^D. But every character of a p-group reduces to 1 modulo π. Hence all coordinates of that restriction must agree modulo π, a contradiction using the second omitted character. This gives an exact product-safety counterpart to [the optimal information-loss banks for partial split characters](https://github.com/eliottcassidy2000/math/blob/88cf2866f89d4a8048d22c33499f03daf99e5e28/05-knowledge/results/littlewood_balanced_partial_character_seams_p_ordering_20261212.md). It has a different objective from minimizing the number of hidden digits.
