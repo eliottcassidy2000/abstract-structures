@@ -1,0 +1,7 @@
+# Fold a marked port seam without discarding its integral overlap
+
+[Reflection and overlapping tilings](https://github.com/eliottcassidy2000/math/blob/43719c09f8db5cec50e8af3850ec675f3122e1f6/05-knowledge/results/overlapping_tournament_tilings_perpendicular_seam_reflection_lattice_20261212.md) · [prime cyclic port covers](https://github.com/eliottcassidy2000/math/blob/2a78856b7bcf6b912074be9c3482d467306fe81f/05-knowledge/results/cyclic_seam_prime_sheet_gluing_and_hidden_ideal_20261212.md) · [common-group indexed erasure](https://github.com/eliottcassidy2000/math/blob/344baf55645704938182a6dec63ce74eb526a25f/05-knowledge/results/staircase_erasure_all_moduli_common_group_budget_20261212.md).
+
+Two closed upper-triangle chord charts on an (n+2)-spine agree on n skip-one chords and cover n² independent matrix positions. Removing the shared layer gives two (n+1)-spine strict charts. Reversing one bank routes through J rather than through the identity; compositions contract the shared port and closures read trace with or without J.
+
+On a cyclic p-sheet cover the invariant and cyclotomic transfers are constrained by their common ramified residue. Split reductions omit a square-zero ideal with one hidden base-p digit per ordered pair of free orbits plus one per free orbit to a fixed port. A concrete test for any proposed comparison is to transport these hidden digits through composition as well as compare its trace readings. The local finite model does not create an absolute arithmetic base.
