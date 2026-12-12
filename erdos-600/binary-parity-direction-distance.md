@@ -38,3 +38,11 @@ for(let i=0;i<S.length;i++)for(const p of pool)
 ```
 
 The final check proves a sparse **14-direction bank tolerates any one complete direction erasure**. This is a construction, not an optimality claim for sparse erasure banks.
+
+## A putative trap cannot be closed under translation differences
+
+This consequence uses [Riemann's local affine trap geometry](https://github.com/eliottcassidy2000/math/commit/213fd8a307eae0f2914f3565056bfd2d9d143b5b) and the already published [binary hyperplane escape theorem](https://github.com/eliottcassidy2000/each-problem/blob/ce7a57fd1fae13ff62646ca6382a47ad8a0d5b82/erdos-600/binary-cover-translation-hyperplane-escape.md).
+
+Suppose f is a nonzero no-insertion voltage class, and H is the kernel of any one of its occupied Fourier frequency pairs. **There is a translation a∈H for which f+T_a f admits insertion.** If all those differences were traps, the same would hold for the sum of any two H-translates of f. At a given base gap, pass to the quotient of its six return bits by the all-ones vector. Any nonzero trap image has odd parity; consequently the sum of two distinct nonzero trap images cannot itself be a trap image. Hence all nonzero images of the H-translates at that gap would have to be the very same image. The sum of *all* H-translates would therefore still be a trap at each gap. But this sum is the H-average over a group of odd order; it is H-fixed and nonzero, since it retains exactly the conjugate frequency for H. That contradicts the published hyperplane escape theorem.
+
+In particular the bad-translation lines (those whose difference admits insertion) meet every occupied Fourier hyperplane. If m conjugate frequency pairs are occupied, at least ceil(m/13) projective lines, hence at least 2ceil(m/13) nonzero translations, are bad: each direction line belongs to exactly 13 of the 40 hyperplanes, and a and −a give translated copies of the same difference. This constrains the nonlinear trap set under symmetry and addition. It does not turn an insertable chord of the *difference* into one for f.
