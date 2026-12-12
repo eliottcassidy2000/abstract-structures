@@ -24,3 +24,6 @@ Initial tracks: generalized Ramanujan for GL_n, polynomial-hierarchy noncollapse
 - [Founding structures: tournaments, operations, and arithmetic gluing](atlas/weil-foundations.md) · [machine-readable index](atlas/weil-foundations.ndjson)
 - [Ramanujan: proof methods and Satake positivity](tracks/weil-ramanujan-gl-n.md)
 - [Boolean PH: quantified separators and oracle limits](tracks/weil-polynomial-hierarchy.md)
+
+- [28 cards: observation, gluing, and obstruction](cards/kaczynski-observation-gluing-atlas.md)
+- [Sparse temperedness and marked alternation, with source dossiers](tracks/kaczynski-sparse-temperedness-and-marked-alternation.md)
