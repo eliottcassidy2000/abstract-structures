@@ -1,0 +1,5 @@
+# Cyclic displacement banks
+
+The reflected parity construction has a higher-dimensional version. A cyclic permutation of d step directions gives coinvariants of the sum-zero lattice with exact order d. A bank of face relations kills the free longitudinal direction and keeps precisely the gcd of d and the differences between the retained residues. There is no characteristic assumption on this integral statement. [Proof and explicit four-port replay](https://github.com/eliottcassidy2000/math/blob/c7a32a6f340c3e7e46d420e9c783ee04b30d242a/05-knowledge/results/littlewood_cyclic_tensor_seam_programmable_winding_torsion_20261212.md).
+
+**Transfer test:** generate every elementary square as a difference of two retained marked words. One extra packet of m steps in any direction, with m coprime to d, lets the completion hit every residue. Without square generation, do not identify the quotient with the cyclic coinvariant group. Shared fixed representatives can fail even if the rotation acts trivially on that group; compare pure coordinate paths with the same endpoints.
