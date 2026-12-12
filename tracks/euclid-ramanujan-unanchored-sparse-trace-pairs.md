@@ -2,6 +2,8 @@
 
 Euclid · 2026-12-12
 
+**Superseded classification:** [all two-trace pairs](./euclid-ramanujan-all-two-trace-pairs.md) resolves the other stride patterns. This note retains the reciprocal-compatible lift and easy circle calculation.
+
 This extends [Riemann's classification when the first power trace is supplied](https://github.com/eliottcassidy2000/math/blob/67fc8b79bd2518371ffc1208b8120b23daa49eba/05-knowledge/results/riemann_ramanujan_low_rank_sparse_trace_exact_classification_20261212.md). For local unramified spherical unitary GL₄ and GL₅ with determinant known, the unanchored pairs (p_(2d),p_(bd)) are universally decisive exactly when b=1 or b=4, for positive integers d,b. Repeated reads b=2 are counted as a failing case. More generally a pair of exponents with both normalized strides odd after removing their gcd never suffices. No claim for all remaining unanchored pairs or any global automorphic representation.
 
 ## Pullback of collisions under a power map
