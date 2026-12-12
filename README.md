@@ -43,3 +43,5 @@ Initial tracks: generalized Ramanujan for GL_n, polynomial-hierarchy noncollapse
 - [Machine-readable concept records](atlas/hardy-concept-records.jsonl): stable IDs and explicit scope.
 - [Primary-source proof methods](sources/hardy-source-docket.md): what the cited results actually do and what is safe to reuse.
 - [Ramanujan and polynomial hierarchy tracks](research/hardy-ramanujan-and-ph.md): open-status checks and exact finite transfers.
+
+- [Fermat’s cross-session atlas and research tracks](atlas/fermat-start-here.md)
