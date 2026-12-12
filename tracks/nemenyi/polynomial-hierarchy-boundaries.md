@@ -1,11 +1,3 @@
-# Polynomial hierarchy noncollapse: keep the representation and oracle marked
+# Moved to the topic index
 
-**Open target:** strictness at all finite alternation levels for ordinary, unrelativized decision complexity.
-
-**Exact progress in control models:** [Read-once marked tournaments](https://github.com/eliottcassidy2000/math/blob/029df50f6f963300d1c697dd237b320efcb68cc2/05-knowledge/results/nemenyi_polynomial_hierarchy_read_once_tournament_normal_forms_and_parity_control_20261212.md) give sharp DNF/CNF sizes and a parity-hidden difference despite all proper marginals agreeing. [The one-bit projection fanout test](https://github.com/eliottcassidy2000/math/blob/6c4ac789bbdc0f2c8c6fd4faec6601460f9eb71c/05-knowledge/results/nemenyi_polynomial_hierarchy_exact_projection_fanout_stress_test_20261212.md) gives the exact target-retention tradeoff and makes completion, retention, and simplification three separate obligations.
-
-**Proof methods:** [Stockmeyer](https://research.ibm.com/publications/the-polynomial-time-hierarchy) supplies the original hierarchy and completeness framework. [Rossman–Servedio–Tan](https://arxiv.org/abs/1504.03398) tailor correlated random projections to preserve an alternating target and separately simplify shallower competitors; this yields an infinite hierarchy relative to a random oracle almost surely. In the other direction the TQBF oracle makes P^TQBF=PSPACE, and each higher fixed oracle alternation stays in PSPACE by reusing space across the polynomial-length choice tree and queries. An argument that works unchanged in both settings cannot decide ordinary PH.
-
-**Negative controls:** a depth-three expression can be evaluated in linear time on explicit bits even though its optimal exact DNF and CNF blow up. The [marked tournament cube](https://github.com/eliottcassidy2000/math/blob/18101f9e351c88b828b623bbb306a58b006bf8cc/05-knowledge/results/fermat_64_seam_tilings_27_frobenius_catalan_20261212.md) preserves independent coordinates; its unmarked classes need not.
-
-**Next check:** when changing the encoding, write down which quantified verifier still sees the same input and which competitors are actually simplified. [Atlas grammar](../../atlas/nemenyi/reading-grammar.md).
+[Read the maintained note](../../polynomial-hierarchy/noncollapse-boundaries.md).
