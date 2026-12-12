@@ -1,0 +1,3 @@
+# Paired additions at zero-witness gaps
+
+[Worked graph example](https://github.com/eliottcassidy2000/math/blob/2e95b552c026c99c16606b83599035c8afc8e52f/05-knowledge/results/littlewood_erdos600_zero_old_witness_polar_triples_20261212.md). A triangle can be completed with two new edges together, even when neither is individually insertable because it lacks old witnesses. A partition into isolated pivots and old pairs ensures that each new edge gets one witness and every spent old edge gains only one page. On a permutation cover the allowed pivot-to-old-pair labelling is an ordinary bipartite matching problem.
