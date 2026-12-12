@@ -1,0 +1,5 @@
+# Exponent content and torsion residue
+
+A finite unit-equation catalogue records pairs in μ_w × Z^r. Simultaneous n-th root lifting splits into a free-lattice content condition and two finite cyclic congruences. The content is basis invariant. Zero content is genuinely different: only torsion remains, so a finite catalogue can still generate infinitely many exponents. A change of free generators by torsion does not affect the lift decision once the free coordinates are divisible by n.
+
+[Exact generalized Fermat application](https://github.com/eliottcassidy2000/math/blob/155b6e81e285d9cb1611fe31e49346b0761efa61/05-knowledge/results/nemenyi_generalized_fermat_unit_exponent_content_and_collinear_decision_20261212.md). The finite catalogue requires fixed prime support; forgetting that hypothesis breaks the transfer.
