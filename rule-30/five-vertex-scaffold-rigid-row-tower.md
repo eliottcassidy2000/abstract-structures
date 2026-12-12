@@ -68,3 +68,47 @@ if(String(counts)!=="19,40,129,56,11,1,0,0,0")throw Error(String(counts));
 for(let n=1;n<=8;n++)if(check(n,1,0,4,0))throw Error("false guard");
 console.log(counts);
 ```
+
+## The guard is necessary in this literal padding template
+
+If the guard is removed and the scaffold is only the four transitive ports, **none** of the 256 initial padding patterns guarantees intrinsic roles and rigidity for arbitrary later words. The first false decompositions occur at one, two and three rows for respectively 144, 109 and 3 patterns. Both orders in any found witness satisfy the same template: if the recovered words differ it is an unmarked ambiguity; if they coincide it is a nontrivial automorphism exchanging role vertices. This does not rule out a different four-vertex topology, nonlinear packing, or using only physically possible Rule 30 payloads.
+
+```js
+function check4(N,a,b,m,z){
+const n=N+4;const base=Array.from({length:n},()=>Int8Array.from({length:n},()=>-1));
+function put(i,j,v){base[i][j]=v;base[j][i]=1-v}
+for(let i=0;i<n;i++)for(let j=i+1;j<n;j++){
+if(j<4||i>=4)put(i,j,1);
+else if(j===4&&i!==a)put(j,i,m>>i&1);
+else if(j===5&&i===b)put(j,i,z);
+}
+const V=Array.from({length:n},(_,i)=>i);
+function top(S,required){
+const rest=S.slice();
+for(const x of required){if(!rest.includes(x)||rest.some(y=>base[y][x]===1))return false;rest.splice(rest.indexOf(x),1);}
+while(rest.length){const k=rest.findIndex(x=>!rest.some(y=>base[y][x]===1));if(k<0)return false;rest.splice(k,1)}
+return true;
+}
+{const O=[],U=V;function rec(pos,p){
+if(p.length<4){for(let k=pos;k<U.length;k++){const w=rec(k+1,p.concat(U[k]));if(w)return w;}return null;}
+if(p.every(i=>i<4))return null;
+const r=V.filter(i=>!p.includes(i));
+function ord(pref,rest){
+if(rest.length){for(const x of rest){if(rest.some(y=>base[y][x]===1))continue;const w=ord(pref.concat(x),rest.filter(y=>y!==x));if(w)return w;}return null;}
+for(const q0 of r){if(pref.some((x,i)=>i!==a&&base[q0][x]>=0&&base[q0][x]!==((m>>i)&1)))continue;
+const second=N===1?[null]:r.filter(x=>x!==q0&&(base[x][pref[b]]<0||base[x][pref[b]]===z));
+for(const q1 of second)if(top(r,q1===null?[q0]:[q0,q1]))return {p:pref,q0,q1,r};
+}return null;
+}
+return ord([],p);
+}
+const w=rec(0,O);if(w)return w;
+}return null;
+}
+const fail4=[0,0,0,0];
+for(let a=0;a<4;a++)for(let b=0;b<4;b++)for(let m=0;m<16;m++)if(!(m>>a&1))for(let z=0;z<2;z++){
+ let n=1;for(;n<=3;n++)if(check4(n,a,b,m,z))break;
+ if(n===4)throw Error("unresolved pattern");fail4[n]++;
+}
+if(String(fail4)!=="0,144,109,3")throw Error(String(fail4));
+```
