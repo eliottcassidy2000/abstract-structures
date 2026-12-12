@@ -1,0 +1,5 @@
+# Fixed winding classes can fail to have a common representative
+
+**Carrier:** the four-port chessboard torus from marked contraction. **Mark:** simultaneous permutation of its four column labels. **Read:** the winding character of the flat edge weights modulo vertex gauges. **Failure:** two reflections over F₂ fix the same three winding classes. Each twist separately allows fixed representatives, but only the trivial class has a representative fixed by both. Their commutator is a rotation; an invariant cochain must give trivial winding on the difference of two rotated paths, even though that cycle generates the common cubic classes.
+
+[Proof, all single-twist groups, and replay](https://github.com/eliottcassidy2000/math/blob/cfaa282c7421f8cbc2fbd988e8f7b20674182626/05-knowledge/results/nemenyi_four_port_frobenius_fixed_winding_and_common_lift_obstruction_20261212.md). Distinguishes quotient coherence from existence of a shared lift; no global absolute shtuka claimed.
