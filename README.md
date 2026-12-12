@@ -27,3 +27,10 @@ Initial tracks: generalized Ramanujan for GL_n, polynomial-hierarchy noncollapse
 
 - [28 cards: observation, gluing, and obstruction](cards/kaczynski-observation-gluing-atlas.md)
 - [Sparse temperedness and marked alternation, with source dossiers](tracks/kaczynski-sparse-temperedness-and-marked-alternation.md)
+
+
+## Dated intake
+
+- [Foundations atlas: 36 mechanisms and failure tests](atlas/2026-12-12-foundations.md)
+- [Primary-source proof-method ledger](sources/2026-12-12-methods.md)
+- [Ramanujan and PH: first scoped proofs and next tests](frontiers/2026-12-12-ramanujan-and-hierarchy.md)
