@@ -10,7 +10,7 @@ degree f≤R.
 ```
 This annihilates all desired original-size moments, since f(j)=(1+2dj)^k has degree ≤R for k≤R. The weighted signed heat profile, however, is a nonzero multiple of the difference of the outsider rotation and the identity-orbit rotation: the degree-one interpolation makes the sum of the scaled weights t_j λ_j exactly t_*. It is still an exact no-hold alias, since all the profiles remain constant within signed doubling orbits with total zero.
 
-**Integral cost.** Write x=A/B in lowest terms. For every prime q not dividing B the numerator product has q-valuation at least v_q(R!): in each block of q^a consecutive indices, the ratios x−i run through one zero residue, and the omission of index j can be handled by splitting the two runs of lengths j and R−j. This directly gives at least v_q(j!)+v_q((R−j)!), which is the needed denominator valuation. For q|B each factor contributes valuation −v_q(B). Thus the single integer
+**Integral cost.** Write x=A/B in lowest terms. For every prime q not dividing B the numerator product has q-valuation at least v_q(j!)+v_q((R−j)!): among q^a consecutive indices the ratios x−i run through one zero residue, and the two runs on either side of the omitted index have lengths j and R−j. This is the needed denominator valuation. For q|B each factor contributes valuation −v_q(B). Thus the single integer
 ```
 C=B^R ∏_(q|B) q^v_q(R!)
 ```
