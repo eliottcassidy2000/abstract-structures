@@ -1,0 +1,7 @@
+# Four record chains govern the random planar retention ceiling
+
+For two path shores with a uniformly random matching of n marked ports, the most rungs retainable after planar repair are (4+o(1))sqrt(n). The inherited square-permutation criterion converts planarity to every retained point having one empty outward quadrant. Four monotone chains in the fixed median quadrants attain the scale; every survivor is covered by four extremal record chains whose total horizontal and vertical spans are each bounded by two. Uniform rectangle LIS and Cauchy–Schwarz turn that common span budget into the matching upper bound.
+
+The same equality case forces all near-maximal survivors close to a rotated rectangular boundary with slopes ±1. No optimal location parameter is fixed by this result. A deletion-based variance bound Var(R_n)≤E R_n also gives almost-sure convergence in the natural coupling by an infinite iid sequence of continuous points: apply Chebyshev and Borel–Cantelli on the subsequence n=j³, then sandwich via monotonicity and n_(j+1)/n_j→1. The local five-port forbidden witness gives exact small-budget search and a factor-five approximation. This is ordinary graph planarity, not fixed geometric placement or unit distance.
+
+[Proof and geometric stability](https://github.com/eliottcassidy2000/math/blob/f8656d552c0e308ec05b0ec28ef9ca18db222b71/05-knowledge/results/random_two_path_registration_sharp_planar_retention.md).
