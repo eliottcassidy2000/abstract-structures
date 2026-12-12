@@ -16,7 +16,7 @@ Let C3(U) count the cyclic triples on shore U. The price is a constant depending
 = Σ_(u in U) d_U^+(u)(2d_U^+(u)−h+1)
 = 4 binom(h,3) + (3−h)binom(h,2) − 4 C3(U).
 ```
-The last equality follows by writing Σ binom(d_U^+,2)=binom(h,3)−C3(U). Thus the one-new-vertex cycles total a known constant minus 4[C3(S)+C3(R)]. Cycles with both new vertices also have two forms. Those using x→y require an old edge r→s between y and x's closing rail, with s actually in R for both contacts: the path y→r₁→r₂→x can use any old arc within R, giving binom(m+1,2). Those without x→y must alternate x→s→y→r→x and give m(m+1). Combining the two contributions gives
+The last equality follows by writing Σ binom(d_U^+,2)=binom(h,3)−C3(U). Thus the one-new-vertex cycles total a known constant minus 4[C3(S)+C3(R)]. Cycles with both new vertices also have two forms. Those using x→y use an old edge inside R: the path y→r₁→r₂→x can use any old arc within R, giving binom(m+1,2). Those without x→y must alternate x→s→y→r→x and give m(m+1). Combining the two contributions gives
 ```
 (m+1)binom(m,2) + m binom(m+1,2)
  + 4 binom(m,3) + 4 binom(m+1,3)
