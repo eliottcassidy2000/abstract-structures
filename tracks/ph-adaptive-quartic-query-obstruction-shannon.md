@@ -1,0 +1,15 @@
+# A balanced alternating table stays hard under adaptive quartic reads
+
+This extends [Euclid's fixed-pruning negative control](https://github.com/eliottcassidy2000/abstract-structures/blob/e13dd37a80915a012d0cdde4640bbe40bfe6a0e1/tracks/euclid-ph-balanced-projection-negative-control.md) to arbitrary randomized adaptive local reads. It is a query separation in a finite marked model, not unrelativized PH noncollapse.
+
+Let X be an A by B iid fair binary table. The target is F(X)=1 iff there exists an all-one row, a finite existential–universal formula. Put p=2^(−B). Any randomized adaptive algorithm making at most q individual bit reads, no matter its computation between reads, has success probability at most
+```
+max((1−p)^A, 1−(1−p)^A) + 2qp .
+```
+In particular set A=floor((log 2)·2^B), so the target is asymptotically balanced. Constant advantage then takes Ω(A) queries, and O(A) queries suffice for any fixed target confidence less than one.
+
+**Proof.** Fix the internal randomness first. Each time a new row is touched, all its bits are still independent fair bits just before the read, conditional on the choices and answers so far. The chance that any touched row was all ones is therefore at most qp (one charge at the first touch, not one per cell). Let F_out denote the event that an untouched row is all ones. Given a transcript with r touched rows, the untouched rows remain iid, since no bits from them could affect that particular transcript. Thus Pr(F_out=0 | transcript)=(1−p)^(A−r). This differs from (1−p)^A by at most rp. A transcript-based guess can beat the prior best guess for F_out by at most qp, and F differs from F_out with probability at most qp. Average over the internal randomness. For the upper bound, scan row by row until the first zero or a whole row is confirmed. Each row costs at most two reads in expectation; a fixed multiple of A reads suffices at any fixed confidence by truncation and Markov.
+
+**Transfer into the named four-cycle quotient.** Normalize the root star and one anchor leaf edge, then install the AB independent input bits on distinct remaining leaf edges. Set all other bits to constants. A four-cycle answer in this chart is a parity of at most four input bits, so any adaptive algorithm on named cycle parities is simulated by paying at most four individual input reads per query. Conversely each normalized input bit is available via at most two cycle queries, by the two-root-triangle identity in the [hierarchy track](2026-12-12-ramanujan-and-hierarchy-shannon.md). For the least tournament order fitting the table, n² is Θ(AB) and B is Θ(log n). Hence this family has exact bounded-error local read order Θ(n²/log n) despite being specified by one short alternating formula.
+
+**Scope.** This does not contradict a short exact real spectral packing or even a global Boolean gate reading all coordinates in one operation. Those are not local queries. Nor does the result show any strict separation between ordinary complexity classes. The common-witness failure is now robust against adaptive choice of which local perspective to inspect, not against arbitrary correlated projections.
