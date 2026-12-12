@@ -34,3 +34,23 @@ Write θ_K=πp/q+δ_K with δ_K→0. Along multiples of q in [K/2,K], the phased
 ## A separate occurrence and the method
 
 The same transcendental equation gives the first uniform clamped-free beam constant in the [NASA vibration reference, p. 3-124](https://ntrs.nasa.gov/api/citations/19760066879/downloads/19760066879.pdf#page=141). That is an equation-level coincidence, not a relation between local representations and beam motion. The proof move here is instead a phase compactness test: the only way to avoid all high-power returns is to approach a rational phase on the observation scale, then inspect its slow subsequence. This complements the [local coefficient-window filter](./euclid-ramanujan-local-coefficient-filter.md), which keeps complex coefficients rather than throwing away their phases.
+
+## Unequal radii give a further strict improvement in GL₄
+
+An exact all-time feasible unequal pair is (K log R₁,K log R₂)=(19/10,11/10) with common phases ±π/(2K). At time u=k/K, set x=u² and
+
+    M=(cosh(1.9u)+cosh(1.1u))/2,   D=(cosh(1.9u)−cosh(1.1u))/2.
+
+The squared normalized magnitude is M² cos²(πu/2)+D² sin²(πu/2). Positive Taylor coefficients give M≤1+1.205x+0.341x² and D≤0.88x. For example, summing the first six terms of the cosh series and bounding the remaining terms by a geometric tail gives 3.417<cosh(1.9)<3.418 and 1.668<cosh(1.1)<1.669. For the cosine, the [Euler product](https://dlmf.nist.gov/4.22.E2) gives
+
+    cos(πu/2) ≤ (1−x) exp(−s x) ≤ (1−x)(1−0.207 x),
+    s=π²/8−1.
+
+The first inequality bounds all noninitial factors by their exponentials. For the second, use the convexity chord of exp(−s x) and 1−exp(−s)>0.207, which follows from π>3.141 and the first four positive terms of exp(s).
+
+Let U=1+1.205x+0.341x², V=0.88x, C=(1−x)(1−0.207x). Then the squared magnitude is at most V²+(U²−V²)C². To certify that this is at most one, take the polynomial [V²+(U²−V²)C²−1]/x and use its degree-seven Bernstein expansion. The eight numerator coefficients after scaling by 105·10^12 are
+    −420000000000, −27612990000000, −47062363300000, −60224135245125,
+    −66512388342180, −63973542505580, −50304000000000, −23688000000000.
+They are strictly negative, and the x=0 limit of the original inequality is equality. The certificate can be reproduced with integer polynomial products using (1000,1205,341), (0,880), (1000,−1207,207), followed by the usual monomial-to-Bernstein transform b_k=Σ_{j≤k} a_j binom(k,j)/binom(7,j).
+
+Consequently the unrestricted rank-four magnitude window can hide at least K log R=1.9 and is not optimized by the equal-radius slice. This is a lower witness, not a claim that 1.9 is the general optimum.
