@@ -1,0 +1,11 @@
+# Boolean polynomial hierarchy: what quantifier order makes a separator remember
+
+**Question.** Does unrelativized Boolean PH fail to collapse at every finite level? No proof has been verified here. If two successive levels become equal the remaining hierarchy collapses, so proving noncollapse asks for genuinely unrelativized separations at all levels.
+
+- [Stockmeyer](https://doi.org/10.1016/0304-3975(76)90061-X) provides the characterizations and collapse framework.
+- [Håstad–Rossman–Servedio–Tan](https://arxiv.org/abs/1504.03398) prove infinitude **relative to a random oracle**. Their random projections retain an alternating Sipser AND/OR target while simplifying smaller-depth competitors; independent restrictions are not the whole argument. With a PSPACE-complete oracle every PH level instead lies in PSPACE, which P with that oracle already equals. These two examples bar an argument that works unchanged for arbitrary oracles.
+- [Arithmetic hierarchy scope](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/379.md) concerns VF, VBP, VP and VNP over fields, not Boolean PH. A transfer must explicitly preserve the resources being separated.
+
+**Exact separator obstruction.** With a shared s-bit separator U, for ∀x∀y∃z the minimal response-set antichain is the exact contextual summary: merge by intersection and minimize. It needs on the order of binom(2^s,2^(s−1)) bits in the arbitrary table model, even for bounded-error public-coin compression. Moving ∃z before the private inputs needs only a single mask of 2^s bits. Even and odd parity can agree on every proper coordinate projection and fail when glued. This is a finite information result, not a polynomial-circuit lower bound. Arbitrarily alternating affine leaves are a tractable control via Gaussian elimination. [Proof and replay](https://github.com/eliottcassidy2000/math/commit/dbd2a81cb2626e36bdcd040d2bad67ec55edf7b2).
+
+**Next tests.** Compare the exact antichain with [QBF treewidth results](https://arxiv.org/abs/1910.01047). Find a small nonlinear local predicate giving a hard summary in a genuinely succinct instance, or isolate the class in which the antichain compresses. Mark what remains if a proof move is relativized. [Founding atlas](../atlas/weil-foundations.md#shared-vocabulary-and-where-to-resume).
