@@ -1,5 +1,1 @@
-# Passing the small operations does not certify a global optimum
-
-**Source:** [Exact first failing cut](https://github.com/eliottcassidy2000/math/blob/7974d982e532ab25acc27b99a65061a6313e50ff/05-knowledge/results/littlewood_tournament_switching_local_test_exact_first_failing_cut_20261212.md). A two-level bipartite edit support passes every switch of size less than r and first fails at the r-hub cut, at raw budget floor(r(n−r)/2)+1. The bound is simply the capacity of the smallest untested cut, and the near-balanced hub degrees make that obstruction attain it. Reversal is handled as a complemented cut, not forgotten. Even-order pair switches are the parity exception.
-
-**Transfer:** This is a clean stress test for arguments that replace a space of compositions by singleton and small marked moves. Record which operation sizes were tested and whether the global operation is a product within the allowed budget. The obstruction hierarchy is combinatorial; it does not imply that alternating polynomial computation is hierarchically strict.
+This note moved to [switching-cut-legality/first-failing-cut.md](../switching-cut-legality/first-failing-cut.md).
