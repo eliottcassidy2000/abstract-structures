@@ -189,7 +189,7 @@ The graphs of relations between cards are meant to organize proofs, not merely n
 **Carrier:** Habiro and analytic comparison as the target; finite Artin and cyclotomic charts as controls  
 **Method:** Keep arithmetic Frobenius, torsion, convergence and descent as separate tests. Start from Scholze’s definition, not a finite game.  
 **Boundary:** None of the following finite charts constructs the full absolute object.  
-**Scope:** `research-program`. [Source](https://arxiv.org/abs/2412.04241).
+**Scope:** `research-program`. [Scholze’s course notes](https://archive.mpim-bonn.mpg.de/id/eprint/5155/); [Garoufalidis–Scholze–Wheeler–Zagier on the number-field Habiro ring](https://arxiv.org/abs/2412.04241).
 
 ### frame-obstruction: Separate local frames may not glue
 
