@@ -1,0 +1,5 @@
+# Root-free signed triangle banks with one noisy answer
+
+Signed triangle probes observe the complete-graph edge cochain modulo vertex potentials. Choose a bank whose normalized read matrix has full rank after deleting any two rows. A binary parity-check certificate with distinct nonzero columns is enough for the exact integer read; mod 2 is only a rank certificate, not the literal measured answer. Equal complete signed decks can differ only by reversing a complete cut, which preserves induced Hamiltonian path counts. [Explicit banks and proof](https://github.com/eliottcassidy2000/math/blob/96a8590b0ba1e4d26e87788c4e304e5a18931dba/05-knowledge/results/littlewood_optimal_seven_port_noisy_triangle_bank_20261212.md).
+
+A single arc flip forces every edge to appear in at least three probes. The bound is reached on odd orders 7–27. Even orders have an extra vertex-parity constraint: reach the improved lower bound at n=8 and 10. The observed finite optima say nothing by themselves about higher orders. A robust old bank extends by a 3-edge-connected link graph at a new vertex.
