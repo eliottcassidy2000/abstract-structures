@@ -7,3 +7,7 @@ Keep separate: kernel retention, orientation recovery, and the random model vers
 ## Critical heat periods
 
 Replacing one vertex by a regular block of size 2^R+1 keeps the unmarked limit and gives exactly R distinct critical retention limits for sufficiently large fixed critical time. The phase is the bit depth modulo the order of 2 up to sign. With several sparse block types, growing ones filter frequencies by the lcm of their sizes; finite marks are only visible modulo what survives that projection. [Proof and examples](https://github.com/eliottcassidy2000/math/blob/6860715749c8baf526b2d89de71b58eec89a6034/research/lagrange_arbitrary_critical_heat_period_tournament_blowups_20261212.md).
+
+## Inverting without a translated read
+
+For one visible mark, or one per pairwise coprime reduced conductor, the unshifted square heat curve's first nonconstant shell already determines the lcm projector and all reduced phases and weights. The shell amplitude is a product of positive real cyclotomic numbers. Its Galois stabilizer reads which prime-power signs are tied, then each factor's conjugates give its phase and exponent. Overlapping reduced conductors and noisy observations are not covered. [First-shell inverse](https://github.com/eliottcassidy2000/math/blob/40f8b6a5e5669f7e9b0675ae08a12b9844c0b21b/research/lagrange_unshifted_heat_inverse_coprime_conductors_20261212.md).
