@@ -1,0 +1,5 @@
+# Reflexive and perpendicular seams
+
+Two strict framed (n+1)-tiles encode all off-diagonal matrix entries. Two enlarged (n+2)-tiles encode the entire board by agreement on their n length-two chords. Changing the middle identification moves the shared diagonal to any perfect matching. Multiplication is gluing paths through that same matching. Two strict observers miss exactly the intersection of their seams.
+
+The union of two matchings is an alternating-cycle graph. Relative winding products are the unit-gauge invariants and control the last Smith factor of each cycle block. Under simultaneous reversal, the characteristic-two registered algebra has a nilpotent layer invisible even to all closed spectral products. One rank-one open crossing, reused with registered probes, recovers the whole layer. [Proof and binary replay](https://github.com/eliottcassidy2000/math/blob/b5673502c595fab58e2c2b270eeb8bb41a7bec9c/05-knowledge/results/heraclitus_two_diagonal_tournament_atlas_reversal_radical_20261212.md). This is a dictionary for marked multiplication and finite-place transport, not a global shtuka construction.
