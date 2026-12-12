@@ -1,0 +1,5 @@
+# When even matching loses a direction modulo three
+
+A Frobenius centralizer is a product of matching banks by cycle length. Even-length banks contribute shift parity; odd-length banks contribute permutation parity. Splitting off shift differences leaves a signed matching lattice. An embedded S3 affine relation has three even terms and three odd terms, so the compensating shift on a sole even cycle changes by 3 while the ordinary matching coordinates do not change. This produces Smith 3 already with three fixed ports and one two-cycle. A second even cycle supplies a compensating pair of shifts and eliminates that factor. In all-odd banks, coupling two active odd populations can also produce Smith 3; with three active populations the pair relations force any remaining torsion to be binary.
+
+[Classification, proof, and exact replay](https://github.com/eliottcassidy2000/math/blob/04883dc26983dfc67e4cf16395ee978ee14f1ecb/research/frobenius_registered_seam_mixed_parity_smith_20261212.md). Registration before multiplication, not a global comparison.
