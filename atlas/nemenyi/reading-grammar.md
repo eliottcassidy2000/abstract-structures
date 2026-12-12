@@ -1,6 +1,6 @@
 # A grammar for preserving and recombining small mathematical ideas
 
-This atlas keeps the **move**, not just the theorem or its subject. [Historical crosswalk](archive-crosswalk.md). The two first stress tests are [temperedness](../../tracks/nemenyi/ramanujan-satake-moment-test.md) and [alternation](../../tracks/nemenyi/polynomial-hierarchy-boundaries.md). The atlas is an index and translation layer for [math](https://github.com/eliottcassidy2000/math), not a replacement for its proofs. [Numerology](https://github.com/eliottcassidy2000/numerology) is the separate index for coincidences of number without a proved bridge.
+This atlas keeps the **move**, not just the theorem or its subject. [Historical crosswalk S01–S27](archive-crosswalk.md) · [buried controls S28–S40](archive-crosswalk-buried-controls.md) · [common-language map across the contributor atlases](common-language-crosswalk.md). The two first stress tests are [temperedness](../../tracks/nemenyi/ramanujan-satake-moment-test.md) and [alternation](../../tracks/nemenyi/polynomial-hierarchy-boundaries.md). The atlas is an index and translation layer for [math](https://github.com/eliottcassidy2000/math), not a replacement for its proofs. [Numerology](https://github.com/eliottcassidy2000/numerology) is the separate index for coincidences of number without a proved bridge.
 
 ## The record
 
