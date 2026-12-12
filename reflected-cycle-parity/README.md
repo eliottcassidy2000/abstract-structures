@@ -1,0 +1,7 @@
+# Reflected cycle parity
+
+In a grid quotient by a translation h and a glide reflection g, g h g⁻¹=h⁻¹. The abelianization has one free class and one order-two class. Attaching two banks of directed cycle relations can kill both classes; retaining only one bank can kill the free class but leave exact 2-torsion. The key test is that the retained cycle bank must already generate the elementary square boundaries. For a three-port reflected tensor, that completion problem reduces to covering a residue class modulo six, giving the exact threshold of seven factors. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/335232a2efa6cf6e9fb5b881cfb6a4e286507af9/05-knowledge/results/littlewood_loopless_tensor_reflected_seam_parity_torsion_20261212.md).
+
+**Common-frame test.** If an involution exchanges two paths with the same endpoints whose difference evaluates nontrivially in a fixed class, no pointwise invariant edge assignment can represent it. The finite-field proof separates this obstruction from the existence of a representative for each Frobenius twist individually.
+
+**Contrast.** The [page-defect boundary](../incidence-matching-parity/page-defect-boundary.md) uses parity as a boundary conservation law on the underlying graph; here parity filters relation faces and preserves homology torsion. It is also not the same object as a modular defect in a registered-seam matrix.
