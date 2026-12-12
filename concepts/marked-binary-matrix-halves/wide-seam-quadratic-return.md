@@ -1,0 +1,5 @@
+# Wide seams and quadratic returns
+
+**Carrier:** an odd skew tournament, an even invertible port block D, and marked sign rows U. **Operation:** eliminate ports, retaining the signed alternating contraction U D⁻¹ Uᵀ rather than just a Gram statistic. **Survives:** mod 4 reads common sign parity. Mod 8 reads a quadratic form on even port masks modulo global sign. Four balanced ports give a triangle or a single edge of interactions, according to the absolute Pfaffian. **Failure:** identical port data can pass mod 8 on two old boards and fail mod 16 on one. If the whole extension is regular the line survives exactly, so do not substitute the unrestricted probabilities for the legal-regular family. **Next:** separate the mod-16 lift of the port form from the second digit of the old normalized line.
+
+[Proof, exact probabilities, and replay](https://github.com/eliottcassidy2000/math/blob/e00e033c882b421429116afd07865325b603b325/05-knowledge/results/fermat_wide_tournament_seam_first_dyadic_loss_20261212.md). This is a finite decorated-seam model, not a construction of an analytic absolute shtuka.
