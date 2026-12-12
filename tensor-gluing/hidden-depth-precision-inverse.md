@@ -1,6 +1,6 @@
 # Precision and composition are interchangeable for this hidden-depth inverse
 
-The [marked top-row inverse](hidden-power-multiplicity-inverse.md) reconstructs a depth bank using successive ideal powers modulo p. Here is a complementary reconstruction which never multiplies two hidden maps. It uses only the volume of the first hidden ideal at different precisions, and in fact needs no mark on an individual deepest orbit.
+The [marked top-row inverse](hidden-power-multiplicity-inverse.md) reconstructs a depth bank using successive ideal powers modulo p. Here is a complementary reconstruction which never multiplies two hidden maps. It measures the maximum projected block-row volume of the first hidden ideal at different precisions, and needs no mark on an individual deepest orbit.
 
 Work in a tame sector, over its unramified ring with residue size q (the underlying orbit depths are still powers of p). Let m_d be the number of copies at p-depth d and b the maximum depth. Write M_h=Σ_{d≥h}m_d. At precision p^k let L_k be log_q of the cardinality of the **whole first hidden ideal**, put L_0=0, and call the exponent profile from [the clipped Smith formula](https://github.com/eliottcassidy2000/math/commit/88bf9cc9de6400a4ef86a4b2a0355b34cdf238b3) on each ordered block.
 
