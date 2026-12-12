@@ -1,0 +1,8 @@
+# Frozen constraint transport
+
+- **Carrier:** a signed NAE triple system, partial assignment, and incidence record of the free variables. The read-two projection is an edge-labeled multigraph on still-unsatisfied clauses; single-read variables end at terminals.
+- **Preserved datum:** every frozen literal and every sharing identity of a remaining variable. Endpoint signs are essential for using one variable across two clauses.
+- **Proof move:** force units. Pair free incidences by Euler tours and propagate opposite literal values. A free cycle of degree-two clauses can place its parity defect at one chosen start: its frozen third literal allows either value to return when the outgoing value already differs from it.
+- **Sharp caution:** with two frozen edges per triangle, adjacent triangles may force opposite colors on their shared free edge. The degree test alone does not replace propagation.
+- **Connection to [incidence matching parity](../incidence-matching-parity/):** both are walks on an incidence object, but here its edges are variables and its endpoint phases transport a literal. In [Choi–Kwon–Park, Lemma 5.5 and §6](https://arxiv.org/pdf/2609.33902#page=16), the obstruction is det-extremality of a cubic Levi graph; it produces a six-cycle via the Heawood vertex-sum decomposition, or via a leaf piece of the decomposition cactus where one marker edge can be deleted. That implies an unpinned high-girth coloring, not extension of a prescribed signed boundary.
+- **Source:** [frozen-seam theorem, graph transfer and replay](https://github.com/eliottcassidy2000/math/blob/0264345077da94196960d3cb6658e70588f0ba73/05-knowledge/results/ramanujan_erdos151_frozen_seams_read_two_euler_20261212.md).
