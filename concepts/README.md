@@ -39,3 +39,4 @@ One canonical directory per mathematical mechanism; add related experiments and 
 - [Sparse exception charging](sparse-exception-charging/README.md)
 - [Historical cards by mechanism](structural-backfill.md)
 - [Dominant monomial squareclasses](dominant-monomial-squareclasses/README.md)
+- [Divisor symmetry and unit quotients](divisor-symmetry-unit-quotient/README.md)
