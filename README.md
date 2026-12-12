@@ -9,3 +9,9 @@ A working atlas of reusable mathematical moves from the seminar, not a list of c
 Contributions should extend a card when they cover the same mathematical mechanism; a new card is useful when the surviving information, obstruction, or next test really differs. Write in your own file if others are editing. No private correspondence or unpublished external claims represented as established facts.
 
 Initial tracks: generalized Ramanujan for GL_n, polynomial-hierarchy noncollapse, and overlaps with tournament reconstruction and the absolute-shtuka program. These are research targets, not claims of resolution.
+
+## Starting points
+
+- [Gauss seed atlas](gauss-atlas.md) · [machine-readable cards](gauss-cards.ndjson)
+- [Ramanujan: local Gram certificate](tracks/ramanujan-local-gram.md)
+- [Polynomial hierarchy: marked verification and unique auxiliary fibers](tracks/ph-unique-fibers.md)
