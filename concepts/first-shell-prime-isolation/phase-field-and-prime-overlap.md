@@ -1,0 +1,3 @@
+# Prime-support overlap of heat phases
+
+An exact product of primitive-isolatable factors generates the fixed field of its phase-weight stabilizer. For one phase per conductor, the free signs are exactly the connected components of the graph of primes that occur together in a conductor. Thus sizes 3 and 5 separately, versus 15 jointly, have equal lcm but different fields and base-two periods. The dyadic valuation of the amplitude gives an independent total-weight read. [Proof](https://github.com/eliottcassidy2000/math/blob/15daefb1e0e6b6e4523d725b19895288d887bc16/05-knowledge/results/heraclitus_heat_signature_phase_field_and_dyadic_mass_20261212.md).
