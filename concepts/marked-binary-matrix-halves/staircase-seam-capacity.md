@@ -1,0 +1,5 @@
+# Recover a registered seam by mixed differences
+
+[Proof and exact replay](https://github.com/eliottcassidy2000/math/blob/3748db87458c6cae5128798247e4ad9e3b6e8b03/05-knowledge/results/strict_staircase_tiling_seam_factorial_catalan_20261212.md). Fix two strict staircase binary boards with zero diagonals and vary only the matching of their middle ports. The contraction table over the integers distinguishes all m! matchings, even after forgetting both outer endpoint orders: nested rows and columns allow canonical reordering, and mixed differences plus permutation margins recover each wire. One threshold t keeps only a monotone path, with exactly Catalan(m−t+1) distinct outputs. Output-loop erasure already creates a collision at width three.
+
+This is a reusable comparison of coordinate loss, value compression, and erasure. For arithmetic transport it separates reconstruction in marked residue charts from recovering their markings using integer order. Neither is a cross-prime height estimate or an absolute-shtuka construction.
