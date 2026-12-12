@@ -1,5 +1,1 @@
-# Pair multiplicities and square-root spectral bounds do not tensor alike
-
-**Source:** [Exact 27/81 spectral calculation](https://github.com/eliottcassidy2000/math/blob/8bbd666e244cfea939534d189d3c8f67de2bb1cc/05-knowledge/results/littlewood_erdos600_tensor_barriers_fail_ramanujan_even_fully_centered_20261212.md). Tensoring the two book-obstruction graphs multiplies pair-read codegrees and keeps one triangle per edge, while the norm at the graph's Ramanujan scale fails. Removing every one-axis mode does not help: the fully mean-zero tensor already exceeds the square-root benchmark in two factors. A constant normalized expander gap survives; the sharper norm bound does not.
-
-**Test before transferring:** state whether the read is entrywise on adjacent pairs, the spectral norm normalized by degree, or the spectral norm normalized by its square root. The three survive different operations. The [81 cross-index](https://github.com/eliottcassidy2000/numerology/blob/c2007d458681eb1aeb594dc7de1a0113c02d4e3c/81/brouwer-haemers-addresses-and-collatz-shadow-factor.md) merely pointed to a host, and the relevant target remains [Erdős #600](https://www.erdosproblems.com/600), not a proof of automorphic Ramanujan.
+This note moved to [tensor-obstructions/book-codegree-and-spectral-bounds.md](../tensor-obstructions/book-codegree-and-spectral-bounds.md).
