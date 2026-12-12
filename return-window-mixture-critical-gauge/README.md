@@ -1,0 +1,9 @@
+# Return-window mixtures and a critical Hausdorff gauge
+
+**Objects.** Uniform digit cylinders and a rare return event; the chance of hitting the length-N window [N,2N] is of order N^(-α). From an arbitrary partial prefix ending before N/2, the conditional hit probability still has the same uniform upper bound. The block starts far enough before its candidate windows that every allowed entering state has the matching lower bound.
+
+**Move.** Choose one among many geometrically spaced candidate windows, mix the laws conditioned on hitting each window, and only then sample a long block. A prefix that has not reached half of a component's target window pays bounded density in that component; a later prefix can pay N^α. With M equally weighted windows the total density at prefix depth L is at most C(1+L^α/M), since the expensive terms form a geometric sum. Choose M large enough to dilute the previous block's accumulated density.
+
+**Worked test.** For [transient equal-gap digit addresses](https://github.com/eliottcassidy2000/math/blob/b4998d6e5e5606fd7023806d93430ea99eba8eaf/05-knowledge/results/heat-infinite-equal-gap-logarithmic-hausdorff-gauge.md), visits of r≥4 equal bands give α=(r−3)/2. The event has zero uniform measure but infinite Hausdorff measure for the critical gauge t(log(1/t))^α. Assigning nonuniform weights to the window scales gives an exact summability test for slowly varying gauge refinements.
+
+**What fails.** Conditioning on an exact depth costs a full additional logarithmic power. Conditioning on just one window per stage need not pay for the density accumulated in previous stages. Transferring the construction elsewhere requires both a uniformly usable starting window and a conditional upper bound for early prefixes, not only an unconditional return asymptotic.
