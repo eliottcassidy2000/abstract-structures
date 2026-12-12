@@ -1,0 +1,3 @@
+# Moment jets versus cyclotomic ramification
+
+A signed integer measure on block sizes with vanishing powers through R has a weighted generating polynomial divisible by (X−1)^R. At a fixed prime conductor p this forces its nonzero even phase projection into a power of the unique ramified prime, producing an exponential lower bound on total visible mass. The distinction persists even if hidden filter cost is unrestricted. An exponentially sized integral kernel can be built with binomial differences on an odd grid after removing forbidden slots progression by progression. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/834f22d8c226676f4f3a8b2fb3c2a8cb97aae03c/05-knowledge/results/heraclitus_exact_heat_moment_camouflage_visible_mass_scale_20261212.md).
