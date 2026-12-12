@@ -1,0 +1,10 @@
+# Positive product and endpoint gap in a marked trace window
+
+- **Carrier:** A reciprocal-conjugate rank-four packet. A marked pair has a real amplitude and a unit phase. The amplitude is a hyperbolic cosine for an escaping pair and a cosine for a pair on the circle.
+- **Move:** Lift the ordinary trace to degree two. The four cross-pair terms become one product after dividing out a unit scalar. The two within-pair terms retain one relative-phase cosine.
+- **Worked test, two escaping pairs:** At each time the exterior-square bound dominates the ordinary bound: if the pair amplitudes are A,B≥1 and C=AB, the normalized ordinary squared read is at most 4−3(C−1)². The exact full-window radial region is cosh(a)cosh(b)≤2, attainable under one shared phase schedule.
+- **Worked test, one escaping pair:** A cosine amplitude may fall below one, so domination no longer holds for arbitrary phases. At the sharp synchronized phase schedule, convert time t to u=t²; the exterior gap has zero endpoints and strictly negative second derivative, while the amplitude difference lies below its chord. These two facts control the entire ordinary window as well.
+- **Failure case:** A single exterior reading can miss an arbitrarily large formal modulus when the other unit marks are unmatched. Appending extra pairs also breaks the rank-four algebra. Product extraction is structural, not an unconditional positivity theorem for exterior powers.
+- **Reusable question:** Are there other marked cancellation problems where a bilinear lift leaves one bounded phase, and endpoint interpolation then transfers a bound back to the original observable? Preserve the hypotheses on each amplitude before attempting the transfer.
+
+[Exact two-pair frontier](https://github.com/eliottcassidy2000/math/blob/8b7c0963f71cc31be09cb53cb9f91f22c3284f4a/05-knowledge/results/riemann_ramanujan_rank4_exterior_square_exact_window_frontier_20261212.md) · [Concavity proof at the sharp joint constant](https://github.com/eliottcassidy2000/math/blob/ccab29889566a88ffdaa52b716830643a26eb5d9/05-knowledge/results/riemann_ramanujan_gl4_joint_trace_full_window_sharp_20261212.md)
