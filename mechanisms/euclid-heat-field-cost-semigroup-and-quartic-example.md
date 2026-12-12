@@ -23,3 +23,5 @@ Let K be the cyclic quartic field fixed by {±1,±4} in Q(ζ_17). Its least visi
 - For k≥85 an odd multiple of 17, φ(k)≥64, and the elementary orbit lower bound is at least 680. All eligible cases are exhausted.
 
 The comparison with the sharp cubic conductor-13 price 130 is a comparison of exact physical minimal costs, not an asymptotic claim over all prime conductors or a claim about synchronizing log-time clocks.
+
+**Uniform search cap.** Euler's complementary-multiplier construction [at prime conductor](https://github.com/eliottcassidy2000/abstract-structures/commit/a59203a525fc7d4f385a97aa778f4a8ab53afd73) works unchanged for odd composite k. If t is any odd positive representative below k of a signed class, both t and 2k−t are odd units in that class, and sum to 2k. Thus the semigroup search for the common normalized weight always stops by 2k. This gives both a polynomial-size finite per-conductor membership table and a bound 2k²|H| on the visible fixed mass without bounding the separate filter's size.
