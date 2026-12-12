@@ -1,0 +1,3 @@
+# Direction measurement banks on translation covers
+
+[Worked binary affine-polar example](https://github.com/eliottcassidy2000/math/blob/cbb5be740a1aa7a81b14044d5c7277d7f4f5cccb/05-knowledge/results/littlewood_erdos600_binary_parity_ten_direction_bank_20261212.md). Translation-invariant linear observations reduce to one small row per direction in each character of the translation group. Flatness and gauge quotient decompose in the same chart. A complete bank is a shared spanning set for all character row spaces, not just a spanning set in the largest one. Here the largest space has dimension eight, but exact simultaneous optimization needs ten directions.
