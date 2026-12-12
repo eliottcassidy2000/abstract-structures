@@ -1,0 +1,5 @@
+# Fixed reflected pairs versus mutable pairing radii
+
+For a consecutive block with one extra term, the odd rooted cycle provides one unmatched center and reflected pairs. The real root bracket and the dyadic valuation gate leave only powers one and two. The square case is one literal Berggren ray. [Proof](https://github.com/eliottcassidy2000/math/blob/adc22b2287d037fc283e20f2da577f4289f74891/05-knowledge/results/heraclitus_staircase_border_cylinder_and_consecutive_power_cutoff_20261212.md).
+
+When consecutive spacing is dropped, changing the pairing radii at one center gives a primitive cubic family. A same-center quartic specialization would require a square-area Pythagorean triangle, so the known quartic curve uses a different construction. The all-distinct existence and exact minimum table now includes exponent eight. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/60eeef5820bee96cb1de40b8abce5ea51306b1e3/05-knowledge/results/heraclitus_nondilating_centered_cubes_and_distinct_octic_frontier_20261212.md). These are not a classification for arbitrary exponents.
