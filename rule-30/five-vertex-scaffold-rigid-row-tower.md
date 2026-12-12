@@ -112,3 +112,77 @@ for(let a=0;a<4;a++)for(let b=0;b<4;b++)for(let m=0;m<16;m++)if(!(m>>a&1))for(le
 }
 if(String(fail4)!=="0,144,109,3")throw Error(String(fail4));
 ```
+
+## Stronger four-port obstruction: any four-port topology, physical Rule 30 inputs
+
+The same impossibility already occurs at physical times 0, 1 or 2, without allowing synthetic payloads. Take each of the four possible port tournaments up to isomorphism, with canonical port labels. The data coordinates are assigned in port order to the available slots (this is literal padding, not a general nonlinear encoder). The four rows of the table give the numbers of padding patterns whose first false physical layout occurs at 1, 2 or 3 rows:
+
+| Port topology | 1 row | 2 rows | 3 rows |
+|---|---:|---:|---:|
+| Transitive | 144 | 109 | 3 |
+| Strong | 96 | 159 | 1 |
+| Directed triangle plus sink | 160 | 93 | 3 |
+| Directed triangle plus source | 160 | 96 | 0 |
+
+The full initial dependency interval through time t is [−2t,2t]. Enumerating all its bits gives 2, 16 and 160 distinct physical payload sequences at t=0,1,2. For each, test every ordered four-tuple realizing the same port tournament, verify the other vertices form a transitive chronological spine, and check the alternative payload against the same physical set. An alternative with the same payload is a nonidentity automorphism; one with a different payload confuses two physically valid histories. Because every possible scheme already fails at a finite stage, no compactness or extrapolation is needed for this lower bound. It does not address encoders that give early data different row-to-port coordinate permutations, allow nontransitive chronology, or store additional payload in the scaffold itself.
+
+```js
+const shapes=[[],[[0,3]],[[0,2]],[[1,3]]];
+function patterns(N){
+ const w=4*(N-1)+1, S=new Set();
+ for(let x=0;x<2**w;x++){
+ let b=Array.from({length:w},(_,i)=>x>>i&1),P=[];
+ for(let t=0;t<N;t++){
+ const c=2*(N-1),L=c-t,R=c+t;
+ P.push((t<2?b.slice(L,R+1):[b[L],b[L+1],b[R-1],b[R]]).reduce((s,y,i)=>s|(y<<i),0));
+ if(t+1<N)b=b.map((y,i)=>(b[i-1]??0)^(y|(b[i+1]??0)));
+ }
+ S.add(P.join(","));
+ }return S;
+}
+function options(n,T){
+ const V=Array.from({length:n},(_,i)=>i),options=[];
+ function go(P,R){if(P.length===4){if(!P.every((x,i)=>x===i))options.push({P,R});return;}for(const x of R)go(P.concat(x),R.filter(y=>y!==x));}
+ go([],V);return options;
+}
+function collision(N,T,opt,a,b,m,z,valid){
+ for(const key of valid){
+ const Q=key.split(",").map(Number),n=N+4;
+ const A=Array.from({length:n},()=>new Uint8Array(n));
+ for(let i=0;i<n;i++)for(let j=i+1;j<n;j++){
+  let v=j<4?T[i][j]:i>=4?1:0;
+  if(i<4&&j>=4){
+   let B=Q[j-4], k=i;
+   if(j===4){B=m|((B&1)<<a);}else if(j===5){B=(B&((1<<b)-1))|((B>>b)<<(b+1))|(z<<b);}
+   v=1-(B>>k&1);
+  }
+  A[i][j]=v;A[j][i]=1-v;
+ }
+ for(const {P,R} of opt){
+ let q=true;for(let i=0;i<4&&q;i++)for(let j=i+1;j<4;j++)if(A[P[i]][P[j]]!==T[i][j]){q=false;break;}
+ if(!q)continue;const r=R.slice().sort((x,y)=>A[x][y]?-1:1);
+ for(let i=0;i<r.length&&q;i++)for(let j=i+1;j<r.length;j++)if(!A[r[i]][r[j]]){q=false;break;}
+ if(!q)continue;
+ const raw=r.map(x=>P.reduce((s,y,i)=>s|(A[x][y]<<i),0));
+ if((raw[0]&~(1<<a))!==m||N>1&&(raw[1]>>b&1)!==z)continue;
+ raw[0]=raw[0]>>a&1;if(N>1)raw[1]=(raw[1]&((1<<b)-1))|((raw[1]>>(b+1))<<b);
+ if(valid.has(raw.join(",")))return true;
+ }
+ }return false;
+}
+const physical=[1,2,3].map(patterns);
+if(String(physical.map(x=>x.size))!=="2,16,160")throw Error("physical count");
+const replay=shapes.map(flips=>{
+ const T=Array.from({length:4},(_,i)=>Array.from({length:4},(_,j)=>+(i<j)));
+ for(const [i,j] of flips){T[i][j]=0;T[j][i]=1;}
+ const op=physical.map((_,i)=>options(i+5,T)), bad=[0,0,0];
+ for(let a=0;a<4;a++)for(let b=0;b<4;b++)for(let m=0;m<16;m++)if(!(m>>a&1))for(let z=0;z<2;z++){
+  let n=1;
+  for(;n<=3;n++)if(collision(n,T,op[n-1],a,b,m,z,physical[n-1]))break;
+  if(n===4)throw Error("unresolved physical pattern");bad[n-1]++;
+ }
+ return bad.join(",");
+});
+if(replay.join(";")!=="144,109,3;96,159,1;160,93,3;160,96,0")throw Error(String(replay));
+console.log(replay);
+```
