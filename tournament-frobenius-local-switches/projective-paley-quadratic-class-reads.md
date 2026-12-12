@@ -1,0 +1,3 @@
+# Signed tensor squares and full quadratic conjugacy reads
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/4b4c9f68339961a2014a34dd95ac030b55911f9e/research/littlewood_projective_paley_full_class_quadratic_register_20261212.md). In the projective Paley frame the square of the signed vertex action becomes the permutation action on ordered root pairs, using the frame signs off the diagonal. The split torus fixes vectors in every irreducible of PSL₂(q) for q≡3 mod 4. The squared fixed-root character consequently has invertible class convolution, giving any rational class function through one precomputed quadratic in the signed action.
