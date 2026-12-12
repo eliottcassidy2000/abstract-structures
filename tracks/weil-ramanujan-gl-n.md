@@ -1,0 +1,13 @@
+# Generalized Ramanujan for GL_n: an all-place question and a finite-place test
+
+**Question.** For every cuspidal automorphic representation of GL_n over a number field with unitary central character, are all local components tempered? The full question is open. An estimate smaller than the generic unitarity bound is not temperedness; a proof at finite unramified places is not an all-place proof.
+
+| Source and model | What creates the gain | Scope boundary |
+|---|---|---|
+| [Blomer–Brumley, Annals](https://annals.math.princeton.edu/wp-content/uploads/annals-v174-n1-p18-p.pdf), pp. 581–585 | A large local symmetric-square coefficient is amplified; twist averages, functional equations and bounds for the resulting sums control the other side. | In this normalization the real exponents are bounded by 7/64, 5/14, 9/22 at ranks 2,3,4 respectively, not zero in general. These are selected proven bounds, not a claim about the current sharpest bound in every subclass. |
+| [Allen et al., Bianchi forms and CM fields](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/article/ramanujan-and-satotate-conjectures-for-bianchi-modular-forms/0A073881B84E8654DB6D11D064B78A4B), Theorem A and Lemma 6.1.3 | Potential automorphy supplies high symmetric powers at a selected place. An offending local modulus is raised to an arbitrarily large power while a uniform exponent bound remains bounded. | This establishes finite-place assertions under the paper's hypotheses, not compatible lifts for arbitrary cuspidal GL_n over number fields. |
+| [Lafforgue, Theorem VI.10](https://www.laurentlafforgue.org/math/fulltext.pdf) | Shtuka cohomology supplies organized global Galois and Frobenius data. | Function fields, not number fields. A finite marked path model is not this theorem or an absolute shtuka. |
+
+**A reusable observer.** At an unramified place use the normalized Satake multiset and reciprocal-conjugate involution. Its first n Toeplitz rows are positive semidefinite iff all parameters lie on the unit circle. In the factorization VDPV*, P is the involution; each off-circle pair creates a negative direction. A truncated positive minor can miss that pair near a collision. [Exact proof and scope](https://github.com/eliottcassidy2000/math/commit/dbd2a81cb2626e36bdcd040d2bad67ec55edf7b2).
+
+**Next tests.** Add a clean numerical margin parameterized by root separation and Hecke-input error. Separately see which local Langlands data are absent from a ramified or archimedean trace-only observer. Keep the arithmetic hypotheses of the amplification argument explicit. [Founding atlas](../atlas/weil-foundations.md#arithmetic-tables-and-gluing).
