@@ -1,0 +1,3 @@
+# Affine gap constraint propagation
+
+In the ternary book-cap-two cover model, one gap is a five-trit linear projection with only 21 allowed words. Intersecting its affine image with this alphabet exposes new affine equations even though the global system starts with quadratic moments. Propagate those equations before branching; alternatively, multiplying moments by variables and reducing x³=x can force lower-degree linear cuts. The methods independently exclude all nontrivial single-translation stabilizers, not the unrestricted cover. [Proof and exact replays](https://github.com/eliottcassidy2000/math/blob/1987c4fd62caa1a3460d9c3003969b97a215bcea/research/erdos600_ternary_voltage_any_single_translation_escape_20261212.md).
