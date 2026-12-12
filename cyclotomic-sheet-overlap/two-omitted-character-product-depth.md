@@ -1,0 +1,5 @@
+# Two omitted characters: distance and hidden-product depth
+
+At precision k at least the valuation D of the group order, split off the retained coordinate contributions and consider the omitted pair. If their ratio has primitive difference valuation δ, the integral omitted plane has generators (π^D,0) and π^(D−δ)(1,−1). Taking powers there is componentwise. After Fourier inversion, at residue characteristic two the minimum coefficient valuation of the r-th hidden power is (r−1)(D−δ). At odd p it is the same for odd r and lower by δ for even r. [Proof and eight-port witness](https://github.com/eliottcassidy2000/math/blob/8a04277f130990eb3480a5b207569b33704225bd/05-knowledge/results/littlewood_two_missing_split_characters_exact_product_lifetime_20261212.md).
+
+**Transfer test.** This computes composition lifetime, not kernel volume. For the two omitted slots it depends on their actual p-adic distance; treating equally sized banks as equivalent erases that parameter. Hypothesis k≥D permits subtracting each retained coordinate integrally. Do not transfer the two-dimensional calculation unchanged below that threshold or to more omitted slots.
