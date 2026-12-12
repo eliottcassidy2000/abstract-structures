@@ -1,0 +1,5 @@
+# Forced split turns a two-copy extension into parity
+
+Carrier: two connected twins over a shared marked red/blue link. Fix the twin edge red; this forbids two red spokes at a link vertex. A blue edge needs one red spoke in each copy, so its two endpoints become a pair of forced opposite twin choices. On the induced graph of all forced vertices, red edges also demand opposite choices. Off this induced support, default to blue for both spokes.
+
+**Exact surviving datum:** bipartiteness of the supporting induced graph. Its odd cycle is a certificate of failure. The blue-edge-only graph misses red chords between forced choices, so deleting those chords before testing would be unsound. The all-color link classification and six-vertex hostile example are [proved here](https://github.com/eliottcassidy2000/math/blob/e2b3544cfc9073d04f8462f4d620ba31b5f01198/05-knowledge/results/erdos151_adjacent_twins_odd_cycle_support_20261212.md). The reduction requires exact twin neighborhoods and a fixed exterior coloring. It does not identify separate single-vertex feasibility with simultaneous feasibility.
