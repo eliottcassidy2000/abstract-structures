@@ -1,0 +1,7 @@
+# Sunflowers constrain the redundancy of a marked binary half
+
+Carrier: one orientation digit in the cyclic-interval four-port measurement on an odd regular tournament. The old comparison differences are the binary cycle space. New raw fingerprints are legal only if their cyclic window parity words represent half-size fans.
+
+The lower obstruction is a complete tripartite graph on three equal-XOR sets. A bounded-error bank can contain only a bounded multiplicity of the relevant XORs, by a matching induction. The upper obstruction is the complementary-row geometry: if no short even mask occurs as a row or row difference, too many old edges have changed. Protect the short masks by odd moment labels. Square-root cancellation for the finite-field trace of the moments allows repair onto the physical half-size slice; two nearby coordinate changes move precisely two physical bits, and a disjoint reserve keeps the original short-mask distance.
+
+The optimum leading coefficient is floor(sqrt(2e/3)) for every fixed e≥2 along all odd orders, with logarithms base two. This is not an exact finite count, and exact-valued measurements are a separate observer. [Proof on math/main](https://github.com/eliottcassidy2000/math/blob/644cbaabe101c191841eb9a2385a7a0883abdf24/research/cyclic-fan-optimal-leading-count-all-odd-orders.md). A next test is whether the local repair reserve can use deterministic balancing at arbitrary odd order with a constant additive overhead.
