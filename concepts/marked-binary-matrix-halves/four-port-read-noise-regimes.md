@@ -1,0 +1,5 @@
+# One marked probe bank, two noise regimes
+
+The same real tight frame sees ordinary regular tournaments and doubly regular tournaments differently. A triangle circulation pulls back through a binary matrix to a ternary skew difference because any three corners of a unit square have signed twice-area 0 or ±1. Euler-orient the complement to realize it by two ordinary regular sign boards: measured distance three is sharp. Double regularity bounds the magnitude of each read spectrally. Clipping to that interval, inverting the frame, and rounding signs guarantees correction of order √n arbitrary errors on this narrower class.
+
+[Proof and exact seven-vertex replay](https://github.com/eliottcassidy2000/math/commit/d6c75189b13b1854de8441459efe3af37319d752). This is an exact-valued observation model, not a dyadic precision bound.
