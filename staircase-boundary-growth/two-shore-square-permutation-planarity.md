@@ -1,0 +1,5 @@
+# Two path shores and square permutations
+
+A registration between two paths is planar exactly when its permutation plot has an empty quadrant at every point. Topologically, the two path neighborhoods are disks and the matching needs one compatible two-monotone cyclic order in the intervening annulus. Upper records in one direction and lower records in the other supply that order, while a non-record gives one witness in each quadrant. [Proof and linear-time certificate](https://github.com/eliottcassidy2000/math/blob/d1b59f644e07f1cc537ca87369f1467580eb6763/05-knowledge/results/littlewood_two_path_seam_planarity_square_permutations_20261212.md).
+
+The four witnesses plus their center give one of exactly sixteen five-port patterns; its two joined shores contain a subdivision of K3,3. This is not a K5 duality, and the enumeration and permuton limit transfer from prior work on square permutations. The theorem only concerns path shores with one perfect matching, not more general attachments or unit-distance realizations.
