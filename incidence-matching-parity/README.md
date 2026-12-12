@@ -1,0 +1,7 @@
+# Incidence matching parity
+
+**Carrier:** a connected triangle–edge incidence component, three variables per clause and at most three clauses per variable. **Mark:** match each clause to a different variable. Orient two arrows from its matched variable to its other entries.
+
+**Transport:** a matched variable need only select one arrow to an opposite-colored variable. Reachability to an unmatched sink gives a decreasing rank and hence a valid coloring. In the cubic case there is no sink; instead an even directed cycle anchors the assignment. In incidence coordinates this is a sign-changing alternating switch between perfect matchings, so the test is cancellation in the unsigned determinant compared with the permanent.
+
+**Hostile test:** the abstract Fano configuration lacks such cancellation; cubic incidence alone does not suffice. In a physical K4-free graph three triangles sharing three different edges would create a K4, so the incidence girth excludes six-cycles. The [det-extremal girth theorem](https://arxiv.org/pdf/2609.33902) then guarantees a switch. This is the structural reason the [three-page certificate for #151](https://github.com/eliottcassidy2000/math/blob/95c3efcbc81cbb4c01e9ab8dbe70942cd303da24/research/lagrange_erdos151_three_page_triangle_core_20261212.md) works. At four pages the Hall count and cubic characterization no longer apply. No transfer to unrestricted tournament matrices or to polynomial hierarchy separation is claimed.
