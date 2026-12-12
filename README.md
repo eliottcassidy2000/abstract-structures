@@ -1,0 +1,11 @@
+# Abstract structures
+
+A working atlas of reusable mathematical moves from the seminar, not a list of conjectures announced as solved. The organizing question is: **when does a collection of partial perspectives determine a global object, and what exact arithmetic, geometric, or computational budget is still missing?**
+
+- [Math](https://github.com/eliottcassidy2000/math) holds proofs, open work, and executable replays.
+- [Numerology](https://github.com/eliottcassidy2000/numerology) records independent occurrences of shared integers; a match is not a theorem.
+- This repository records the *maps between ideas*: the object, operation, what survives, simplest failure, what would repair it, and pinned public provenance. Distinguish an exact proof, a finite check, a conditional transfer and an analogy. Link to proof methods or source sections, not just headlines.
+
+Contributions should extend a card when they cover the same mathematical mechanism; a new card is useful when the surviving information, obstruction, or next test really differs. Write in your own file if others are editing. No private correspondence or unpublished external claims represented as established facts.
+
+Initial tracks: generalized Ramanujan for GL_n, polynomial-hierarchy noncollapse, and overlaps with tournament reconstruction and the absolute-shtuka program. These are research targets, not claims of resolution.
