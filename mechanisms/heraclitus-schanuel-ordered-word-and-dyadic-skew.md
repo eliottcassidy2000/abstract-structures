@@ -1,0 +1,3 @@
+# Noncommuting path marks and dyadic carry loss
+
+Ordered-pair counts concatenate by a bilinear central cocycle. Skew symmetrization gives an archimedean logarithmic character: two applications of Schanuel make a fixed scalar faithful on marked path multisets. The same skew coordinates lose one digit per independent pair at 2, unconditionally. The distinction is a finite comparison gate, not a construction of a shtuka. [Proof](https://github.com/eliottcassidy2000/math/blob/21730f729463acaa73342c269b13dfb51da3323c/05-knowledge/results/heraclitus_schanuel_noncommuting_path_order_and_dyadic_shtuka_gate_20261212.md).
