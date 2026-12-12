@@ -1,0 +1,3 @@
+# A nonlinear trap set as an edit-distance code
+
+[Worked example](https://github.com/eliottcassidy2000/math/blob/411336bd2f5e3cbccd4dd892794cbf577d142b28/05-knowledge/results/littlewood_erdos600_binary_trap_triangle_edit_distance_20261212.md). Two allowed values in the local route alphabet restrict their possible differences. This yields a forbidden-difference test for pairs of global trap signatures, even though the global solution set need not be linear. A certified lower bound on the weight of a difference gives sphere packing in the signature alphabet; it is a sparsity statement, not a proof of emptiness.
