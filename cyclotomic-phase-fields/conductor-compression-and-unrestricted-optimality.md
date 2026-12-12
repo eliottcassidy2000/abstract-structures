@@ -1,0 +1,7 @@
+# Conductor compression by selected orbit lifts
+
+A positive labelled finite phase measure need not retain its stabilizer if one blindly sums its quotient fibers. If its total stabilizer is the preimage of H on a true conductor D, then the action on old conductor k contains the entire reduction kernel down to gcd(k,D). Keep one occupied H-orbit and one equally weighted lift for each phase in its quotient. Keeping this chosen orbit (instead of summing unrelated charts) makes each new stabilizer exactly the projected H image. Intersecting these local conditions recovers H. In the heat fan model the physical size d=kg is replaced by gcd(k,D)·g, and the gcd relation is unchanged. This normal form gives an exact finite optimizer.
+
+A fixed-only sign-partition field cannot gain any visible-mass advantage from allowing a growing filter: split each compressed conductor along the final sign components and use each factor once. Product dominates sum and the subgroup condition survives. A single essential conductor instead has an exact two-generator integer optimization ⟨t,2D−t⟩ over signed cosets, with uniform search bound 2D.
+
+[Proof and physical realization](https://github.com/eliottcassidy2000/math/blob/a0b00b190f15220921ffc6854df608ae94b5ce58/05-knowledge/results/cyclotomic_heat_conductor_compression_exact_visible_cost.md). [Complementary odd block construction](prime-conductor-common-mass.md). The comparison is about visible mass; it does not optimize the replacement growth or assert a global descent theorem.
