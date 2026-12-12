@@ -1,0 +1,5 @@
+# Balanced partial character banks
+
+With a budget of individual marked characters on a cyclic prime-power register, evenly distributing selected exponent labels across every p-adic residue level minimizes all cumulative Smith exponents. Consecutive powers attain this balance at every prefix. Determinantal divisors are minimum Vandermonde costs, and the cost is a weighted sum of residue collisions. Bhargava's P-ordering gives exact Newton coordinates for a general bank. [Proof and examples](https://github.com/eliottcassidy2000/math/blob/88cf2866f89d4a8048d22c33499f03daf99e5e28/05-knowledge/results/littlewood_balanced_partial_character_seams_p_ordering_20261212.md).
+
+**Transfer limits.** This optimizes hidden volume, not powers of the hidden ideal. Adaptive selection cannot improve worst-case hidden volume because its all-zero transcript contains the kernel of one fixed bank. On a product, the same balanced choice is optimal among Cartesian banks of fixed per-factor sizes; unrestricted partial banks and whole rational Galois sheets are different choices.
