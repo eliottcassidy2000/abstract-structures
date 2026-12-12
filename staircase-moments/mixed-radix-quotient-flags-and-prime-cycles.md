@@ -1,0 +1,5 @@
+# Mixed-radix quotient flags and prime obstruction cycles
+
+The carrier is a marked map from independent progression digits to a cyclic shift. It composes by convolution. The pure prime-power reads recover disjoint level ownership, not the cross-prime compatibility. An edge i→j retains the fact that row i cannot reach some level owned by j. Exact mixing is equivalent to an acyclic graph; the shortest directed cycle has distinct prime colors and records the smallest prime support of a failing mode. Full-order character cancellation gives a subgroup row, so setting aside that row and reducing modulo the quotient is exact. Mixed triangle/tetrahedron radices need at most two primes in a test, whereas the mod-30 triangle passes all proper-order tests. This is a typed arithmetic read, not an isomorphism of unmarked tournament metagraphs.
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/c0e206ade3be7ff0ca0ae03a7542db2ae2531aad/05-knowledge/results/ramanujan_mixed_radix_staircase_quotient_cycles_20261212.md).
