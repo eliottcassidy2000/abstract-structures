@@ -1,0 +1,3 @@
+# Kill whole periods before resolving frequencies
+
+If an observed periodic sum carries a cost at least equal to each occupied period, a product of shift-minus-identity operators isolates a maximal period within the total cost window. This avoids waiting for the smallest rational frequency gap. In sparse tournament heat inversion the gain is a grid of order MB instead of MB^(5/2), with exponentially small precision in B. [Proof](https://github.com/eliottcassidy2000/math/blob/f9334b69f2e4e1e842ed915cf732f114734b1276/05-knowledge/results/heraclitus_translated_heat_linear_grid_cyclotomic_annihilator_20261212.md).
