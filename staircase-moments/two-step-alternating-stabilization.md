@@ -42,7 +42,7 @@ Now set k=m+1, as in the proposed growing exponent family. For every m≥2 the p
 ```
 m³+2m²+(m−2)/12 < a < m³+2m²+(m−1)/12.
 ```
-Neither endpoint can hide an integer in the interior; monicity of D_k excludes a rational crossing as well. Therefore no positive rational arithmetic progression in this order realizes the growing family from exponent three onward. This gives an independent coefficient certificate for the same diagonal obstruction proved in the [unmatched-slot approach](https://github.com/eliottcassidy2000/abstract-structures/blob/main/staircase-moments/degree-growing-consecutive-obstruction.md).
+Neither endpoint can hide an integer in the interior; monicity of D_k excludes a rational crossing as well. Therefore no positive rational arithmetic progression in this order realizes the growing family from exponent three onward. The all-width nonexistence theorem for every exponent above two was proved by [Felten–Müller-Stach, Theorem 1 (2015)](https://ems.press/content/serial-article-files/45539?nt=1): they center the two blocks, retain only odd moments and combine a root bracket with 2-adic restrictions. The two-case coefficient certificate below gives an independent adjacent-twelfths location in the growing diagonal case, also treated by [the unmatched-slot approach](https://github.com/eliottcassidy2000/abstract-structures/blob/main/staircase-moments/degree-growing-consecutive-obstruction.md); it is not a priority claim for nonexistence.
 
 **Certificate.** At a=A/12 let U(A)=1440 A⁵ times the truncation to j≤5 of Σ_j binom(m+1,j)S_j/a^j. The coefficients S'_j=12 S_j for j=0,…,5, in ascending powers of m, appear in the replay. All omitted terms are negative. For either endpoint a≥m²(m+1) the absolute omitted tail is at most
 ```
