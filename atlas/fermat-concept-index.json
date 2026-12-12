@@ -1,0 +1,448 @@
+{
+  "version": 1,
+  "groups": [
+    {
+      "label": "Tournament charts and recursive towers",
+      "cards": [
+        {
+          "id": "cross-cut",
+          "name": "Free square chart",
+          "carrier": "Two labeled shores with their matching arcs frozen",
+          "method": "An off-diagonal m×m binary matrix is an exact m(m−1)-cube of arc flips; the reverse block is J−Mᵗ.",
+          "boundary": "A single amalgamation over a shared core has one free seam, not an entire matrix.",
+          "source": "https://github.com/eliottcassidy2000/math/blob/0de1615015decdc5f46f7997b9b376a1173bc35e/05-knowledge/results/fermat_tournament_matrix_seam_frobenius_read_20261212.md",
+          "status": "proved-on-carrier"
+        },
+        {
+          "id": "seam-orbits",
+          "name": "Marked fillings versus quotient classes",
+          "carrier": "A common core and r named tips",
+          "method": "Orient tip edges independently; take orbits only after gluing and keep marked parent maps.",
+          "boundary": "Identical and opposite tip views give different unmarked fiber sizes over the same core.",
+          "source": "https://github.com/eliottcassidy2000/math/blob/0de1615015decdc5f46f7997b9b376a1173bc35e/05-knowledge/results/fermat_tournament_matrix_seam_frobenius_read_20261212.md",
+          "status": "proved-on-carrier"
+        },
+        {
+          "id": "path-product",
+          "name": "Ordered-bank matrix multiplication",
+          "carrier": "Disjoint row, intermediate and column banks",
+          "method": "Sum over the intermediate bank to count two-step paths; changing semiring changes existence versus multiplicity.",
+          "boundary": "Not a multiplication of unmarked tournaments.",
+          "source": "https://github.com/eliottcassidy2000/math/blob/0de1615015decdc5f46f7997b9b376a1173bc35e/05-knowledge/results/fermat_tournament_matrix_seam_frobenius_read_20261212.md",
+          "status": "proved-on-carrier"
+        },
+        {
+          "id": "colored-arcs",
+          "name": "Endpoint reversal and p-option arcs",
+          "carrier": "An arc palette with an involution",
+          "method": "Reverse the palette when interchanging endpoints; skew palettes include a possible fixed color.",
+          "boundary": "A reversal-fixed zero is not a directed arc of an ordinary tournament.",
+          "source": "https://github.com/eliottcassidy2000/math/blob/0de1615015decdc5f46f7997b9b376a1173bc35e/05-knowledge/results/fermat_tournament_matrix_seam_frobenius_read_20261212.md",
+          "status": "proved-on-carrier"
+        },
+        {
+          "id": "pfaffian-seam",
+          "name": "Tetrahedral seam detector",
+          "carrier": "Four-cards through a marked seam",
+          "method": "Pfaffian B_ij s−(u_i v_j−u_j v_i); supported reads form a cut code. A spanning tree is optimal without errors.",
+          "boundary": "Spectrum can miss a seam that some four-cards detect; edge connectivity, not mere count, buys error correction.",
+          "source": "https://github.com/eliottcassidy2000/math/blob/0de1615015decdc5f46f7997b9b376a1173bc35e/05-knowledge/results/fermat_tournament_matrix_seam_frobenius_read_20261212.md",
+          "status": "proved-on-carrier"
+        },
+        {
+          "id": "quartic",
+          "name": "Exact fourth trace with sign faults",
+          "carrier": "Prime-tagged skew adjacency, a marked subset of root edges",
+          "method": "XOR tags isolate selected four-cycles; their products form a comparison cut code of distance min(2k,n−3).",
+          "boundary": "Faults in extracted signs are not rounding errors on the scalar trace.",
+          "source": "https://github.com/eliottcassidy2000/math/commit/1b8e7b32c14685237d315696ae759b48b3ca78f6",
+          "status": "proved-on-carrier"
+        },
+        {
+          "id": "rule30",
+          "name": "Rule 30 as a growing cone",
+          "carrier": "A marked tournament tower carrying a binary row",
+          "method": "Keep old induced boards; use the two fresh wings to read the next row. Eight four-vertex Hamilton-anchored chord states encode the local gate.",
+          "boundary": "Fixed prefixes and moving center columns are different probes; triangle/square/hexagonal visual resemblance is not an equivalence.",
+          "source": "https://github.com/eliottcassidy2000/math/blob/0de1615015decdc5f46f7997b9b376a1173bc35e/05-knowledge/results/fermat_rule30_nested_odd_tournament_20261211.md",
+          "status": "proved-on-carrier"
+        },
+        {
+          "id": "tower-rigidity",
+          "name": "Forgetting the root versus forgetting all labels",
+          "carrier": "The infinite Rule 30 tournament",
+          "method": "Local degrees and windows recover a recognizable backbone for cofinite embeddings.",
+          "boundary": "Cofinite self-embedding rigidity does not settle embeddings with infinite complement.",
+          "source": "https://github.com/eliottcassidy2000/math/blob/0de1615015decdc5f46f7997b9b376a1173bc35e/05-knowledge/results/fermat_rule30_unpointed_tournament_rigidity_20261211.md",
+          "status": "proved-on-carrier"
+        },
+        {
+          "id": "dyadic-rim",
+          "name": "The two Rule 30 wings as an observer",
+          "carrier": "Two boundary rows at fixed depth",
+          "method": "Use spatial recursion to transfer eventual dyadic boundary clocks.",
+          "boundary": "Does not settle the center sequence or its statistical behavior.",
+          "source": "https://github.com/eliottcassidy2000/math/blob/0de1615015decdc5f46f7997b9b376a1173bc35e/05-knowledge/results/fermat_rule30_tournament_dyadic_extension_boundary_20261211.md",
+          "status": "proved-on-carrier"
+        },
+        {
+          "id": "number-perspectives",
+          "name": "Dimensions as a ledger of perspectives",
+          "carrier": "Marked roots, deletion cards, converse and merged metagraph",
+          "method": "Distinguish actual counts, pointed views, unmarked isoclasses, and orbit weights; test next-size adjacency using exact extension fibers.",
+          "boundary": "The observed order-three/four coincidences are prompts; no universal count-by-dimension law.",
+          "source": "https://github.com/eliottcassidy2000/math/blob/0de1615015decdc5f46f7997b9b376a1173bc35e/05-knowledge/results/bucket_tetrahedron_absorption_carry_20261208/README.md",
+          "status": "research-program"
+        }
+      ]
+    },
+    {
+      "label": "Operations, carries, odd cycles and numeral anchors",
+      "cards": [
+        {
+          "id": "absorb",
+          "name": "Absorption is not carrying",
+          "carrier": "Four marked metagraph buckets",
+          "method": "f=max realizes absorption; replacing it by lcm produces the exact coprimality-dependent failure factor AB/gcd(A,B)^2.",
+          "boundary": "A metric-nearly-balanced split can be the arithmetically most nonabsorbing.",
+          "source": "https://github.com/eliottcassidy2000/math/blob/0de1615015decdc5f46f7997b9b376a1173bc35e/05-knowledge/results/bucket_tetrahedron_absorption_carry_20261208/README.md",
+          "status": "proved-on-carrier"
+        },
+        {
+          "id": "g-lift",
+          "name": "Quotient–remainder completion",
+          "carrier": "A marked integer product",
+          "method": "Store x=r+Mk and y=s+Ml; four slots rs,rl,ks,kl pass through regrouping with their weights.",
+          "boundary": "A residue alone leaves unbounded lifts; the literal fixed-point equation collapses.",
+          "source": "https://github.com/eliottcassidy2000/math/blob/0de1615015decdc5f46f7997b9b376a1173bc35e/05-knowledge/results/fermat_recursive_operation_tetrahedron_precision_20261211.md",
+          "status": "proved-on-carrier"
+        },
+        {
+          "id": "right-triangle",
+          "name": "Operation triangle and hidden tetrahedron",
+          "carrier": "Gaussian products and outer-product slots",
+          "method": "AD=BC cancels cross terms; the legs are A−D and B+C and the norm multiplies. Repeated input gives an exponentiated norm.",
+          "boundary": "This realizes roles for +,* and exponentiation; it is not an identity between three arbitrary ordinary operations.",
+          "source": "https://github.com/eliottcassidy2000/math/blob/0de1615015decdc5f46f7997b9b376a1173bc35e/05-knowledge/results/fermat_recursive_operation_tetrahedron_precision_20261211.md",
+          "status": "proved-on-carrier"
+        },
+        {
+          "id": "precision-path",
+          "name": "Least-resistance path as an exact budget",
+          "carrier": "Rank-one product table with valuations marked",
+          "method": "Threshold connectivity computes max_paths min_edges precision; multiply a cut component by a unit for sharpness.",
+          "boundary": "Missing valuation marks or bounded digit alphabets can invalidate the lifting model.",
+          "source": "https://github.com/eliottcassidy2000/math/blob/0de1615015decdc5f46f7997b9b376a1173bc35e/05-knowledge/results/fermat_recursive_operation_tetrahedron_precision_20261211.md",
+          "status": "proved-on-carrier"
+        },
+        {
+          "id": "zeckendorf",
+          "name": "Zeckendorf–Ferrers carries",
+          "carrier": "Nonadjacent Fibonacci words and arrangement charts",
+          "method": "Retain signed local carries and whether the representation is a geometric Ferrers layer or a numeric word.",
+          "boundary": "Same integer does not identify placements or continuation under a new split.",
+          "source": "https://github.com/eliottcassidy2000/math/blob/0de1615015decdc5f46f7997b9b376a1173bc35e/05-knowledge/results/zeckendorf_ferrers_three_carries_and_golden_norm_fibers_20261208.md",
+          "status": "proved-on-carrier"
+        },
+        {
+          "id": "move-tetrahedron",
+          "name": "Parent plus three primitive children",
+          "carrier": "Berggren matrices on primitive right triangles",
+          "method": "Keep three branch matrices and the parent frame; compare their boundary data with a planar or tetrahedral scaffold.",
+          "boundary": "A ternary tree is not automatically a Moore graph; branching count alone supplies no simple-group action.",
+          "source": "https://github.com/eliottcassidy2000/math/blob/0de1615015decdc5f46f7997b9b376a1173bc35e/05-knowledge/results/ternary_anchor_bucket_tetrahedron_20261208/README.md",
+          "status": "proved-on-carrier"
+        },
+        {
+          "id": "moore",
+          "name": "Odd cycles versus cubic Moore geometry",
+          "carrier": "Marked degree-two and cubic comparison rails",
+          "method": "Test girth/diameter and transport of finite symmetry rather than using order as a proxy.",
+          "boundary": "Petersen is a scoped cubic case; the five known Fermat primes do not classify every nearby construction.",
+          "source": "https://github.com/eliottcassidy2000/math/blob/0de1615015decdc5f46f7997b9b376a1173bc35e/05-knowledge/results/fermat_orientation_cubic_moore_transition_20261209.md",
+          "status": "proved-on-carrier"
+        },
+        {
+          "id": "fermat-clock",
+          "name": "Fermat doubling and integral realization",
+          "carrier": "Nonzero residues modulo a Fermat number",
+          "method": "Compare the real character of the full doubling permutation with a Clifford spin lift, then test unit-residue dimensions.",
+          "boundary": "Full real clock survives compositeness; an integral signed-permutation realization is a separate test.",
+          "source": "https://github.com/eliottcassidy2000/math/blob/0de1615015decdc5f46f7997b9b376a1173bc35e/05-knowledge/results/fermat_bott_doubling_gaussian_petersen_spin_20261209.md",
+          "status": "proved-on-carrier"
+        },
+        {
+          "id": "golay-centroid",
+          "name": "Golay centroid as a marked fiber",
+          "carrier": "Perfect binary length-23 decoding and centroid",
+          "method": "Translation sends centroid to centroid and divides 2,047 nonzero leaders into 23 cells of 89. Inspect triples via affine orbits and Paley orientation.",
+          "boundary": "89=2047/23 is not evidence about 55|34; centroid is not a multiplicative field map.",
+          "source": "https://github.com/eliottcassidy2000/math/blob/0de1615015decdc5f46f7997b9b376a1173bc35e/05-knowledge/results/littlewood_golay_centroid_stabilizer_and_paley_tetrahedral_seams_20261212.md",
+          "status": "proved-on-carrier"
+        },
+        {
+          "id": "century-rail",
+          "name": "The prime quartet, 89, and century shifts",
+          "carrier": "Offsets around 105, directions on finite clocks",
+          "method": "Center 101,103,107,109 at 105, then compare signed offset pairs with doubling and reversal. Test one congruence at a time.",
+          "boundary": "89≡−11 mod 100 and inverse doubling mod 23 are different facts; rational synchronization is stronger than agreement in each modulus.",
+          "source": "https://github.com/eliottcassidy2000/math/blob/0de1615015decdc5f46f7997b9b376a1173bc35e/research/golay89-prime-rails-paley-pants-and-ordinal-switches.md",
+          "status": "scoped-comparison"
+        },
+        {
+          "id": "five-golay",
+          "name": "Ternary Golay and the number 11",
+          "carrier": "Radius-two ternary syndrome space",
+          "method": "1+2·11+4·binom(11,2)=3^5, hence 3^5−1=2·11². Keep Hamming weights and paths rather than saying a clock is a code.",
+          "boundary": "Collatz modular aliases or equal counts do not imply a coding-theoretic equivalence.",
+          "source": "https://github.com/eliottcassidy2000/math/blob/0de1615015decdc5f46f7997b9b376a1173bc35e/05-knowledge/results/littlewood_ternary_golay_centroid_rank_one_second_moment_20261212.md",
+          "status": "proved-on-carrier"
+        },
+        {
+          "id": "collatz-packets",
+          "name": "Affine return versus modular alias",
+          "carrier": "A marked parity word with rational affine map",
+          "method": "Compose slope and offset; keep both in the packet. Compare rational equality, fixed points and residue aliases separately.",
+          "boundary": "A finite return at 31 or equal slope is not rational synchronization, and no test here establishes descent for all integers.",
+          "source": "https://github.com/eliottcassidy2000/math/blob/0de1615015decdc5f46f7997b9b376a1173bc35e/05-knowledge/results/collatz_count_neutral_tournament_packets_20261209.md",
+          "status": "scoped-comparison"
+        },
+        {
+          "id": "numeral-hypotheses",
+          "name": "Preserving small coincidences without promotion",
+          "carrier": "64 two-level patterns, 27 and 4, 1024, 89, ±100, 23–25",
+          "method": "Record each occurrence with its units, normalization and construction. Demand an explicit map before promoting a coincidence.",
+          "boundary": "The cubic discriminant expression has a squared coefficient (4a³+27b² in the standard short Weierstrass chart); don't silently identify it with every appearance of 4 or 27.",
+          "source": "https://github.com/eliottcassidy2000/math/blob/0de1615015decdc5f46f7997b9b376a1173bc35e/05-knowledge/results/research_continuation_map_20261208.md",
+          "status": "analogy-queue"
+        }
+      ]
+    },
+    {
+      "label": "Arithmetic geometry and local-to-global tests",
+      "cards": [
+        {
+          "id": "shtuka-target",
+          "name": "Absolute shtuka and F₁",
+          "carrier": "Habiro and analytic comparison as the target; finite Artin and cyclotomic charts as controls",
+          "method": "Keep arithmetic Frobenius, torsion, convergence and descent as separate tests. Start from Scholze’s definition, not a finite game.",
+          "boundary": "None of the following finite charts constructs the full absolute object.",
+          "source": "https://archive.mpim-bonn.mpg.de/id/eprint/5155/",
+          "status": "research-program"
+        },
+        {
+          "id": "frame-obstruction",
+          "name": "Separate local frames may not glue",
+          "carrier": "Mod-3 Artin/Habiro comparison with marked returns",
+          "method": "Use a common refinement and inspect the intersection of compatible frame sets, not their cardinalities separately.",
+          "boundary": "Both single-return sets have 81 elements in the control, yet their intersection is empty.",
+          "source": "https://github.com/eliottcassidy2000/math/blob/0de1615015decdc5f46f7997b9b376a1173bc35e/05-knowledge/results/fermat_absolute_shtuka_habiro_split_chart_control_20261210.md",
+          "status": "proved-on-carrier"
+        },
+        {
+          "id": "kummer-tower",
+          "name": "Braided local returns and wild lifts",
+          "carrier": "Kummer blocks, marked primes and successive digits",
+          "method": "Separate commutation after reduction, actual lift commutation, and normalization; measure ramification as an obstruction.",
+          "boundary": "An invariant space of the right dimension can still fail to carry a compatible integral frame.",
+          "source": "https://github.com/eliottcassidy2000/math/blob/0de1615015decdc5f46f7997b9b376a1173bc35e/05-knowledge/results/fermat_habiro_free_class_two_pro_p_split_tower_20261211.md",
+          "status": "scoped-comparison"
+        },
+        {
+          "id": "newton-row",
+          "name": "Evaluation orbits lose digit precision",
+          "carrier": "Product of local unit sets and cosets",
+          "method": "Use Newton bases and primitive rows; factorial and congruence terms give exact Smith exponents on product blocks.",
+          "boundary": "Full rational span ≠ unit index; a correlated Galois orbit still needs a proof beyond the product block.",
+          "source": "https://github.com/eliottcassidy2000/math/commit/fca54a6d1ad3ea03dc0c43644703c95fe1cc6ad4",
+          "status": "proved-on-carrier"
+        },
+        {
+          "id": "pants",
+          "name": "Pair-of-pants seam for Roth",
+          "carrier": "Odd elliptic torsion subgroup and marked boundary holonomies",
+          "method": "Boundary sum x−2y+z=0; Fourier character orthogonality counts progressions. Roth's quantitative step is a density increment.",
+          "boundary": "Bare Lefschetz/fixed-point counts do not see the subset; this does not improve the classical Roth rate.",
+          "source": "https://github.com/eliottcassidy2000/math/blob/0de1615015decdc5f46f7997b9b376a1173bc35e/05-knowledge/results/fermat_pair_of_pants_elliptic_roth_five_fermat_20261211.md",
+          "status": "proved-on-carrier"
+        },
+        {
+          "id": "mixed-torsion",
+          "name": "Five Fermat CRT packets can conceal a mixed relation",
+          "carrier": "Finite products of odd torsion groups",
+          "method": "Use matching all proper coordinate projections and compare the full mixed Fourier sector in the pants count.",
+          "boundary": "Exact mixed obstruction is not a statement about all analytic Habiro sheaves or point counts of unrelated curves.",
+          "source": "https://github.com/eliottcassidy2000/math/blob/0de1615015decdc5f46f7997b9b376a1173bc35e/05-knowledge/results/fermat_dense_crt_pants_marginal_collision_20261211.md",
+          "status": "proved-on-carrier"
+        },
+        {
+          "id": "elliptic-models",
+          "name": "Finite elliptic companions versus actual uniform descent",
+          "carrier": "Marked Frobenius at good places, torsion-reduction model",
+          "method": "Keep the reduction place and the markings. Compare fixed sets, traces and kernels separately.",
+          "boundary": "Identical small torsion cycle type can coexist with different Frobenius traces; default to direct comparison.",
+          "source": "https://github.com/eliottcassidy2000/math/blob/0de1615015decdc5f46f7997b9b376a1173bc35e/05-knowledge/results/fermat_pair_of_pants_elliptic_roth_five_fermat_20261211.md",
+          "status": "scoped-comparison"
+        },
+        {
+          "id": "period-boundary",
+          "name": "Path-period discrepancy",
+          "carrier": "Complex exponential graph and marked Kummer paths",
+          "method": "The source uses dz−dy/y, an arithmetic orbit of an evaluation row, a mean-jet bound with common embeddings and then a divisor residue.",
+          "boundary": "The release claims full Schanuel and includes a matching Lean solution; release PR says Lean and Comparator were not run. No independent verification here.",
+          "source": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/history.md#december-12-2026",
+          "status": "source-claim"
+        },
+        {
+          "id": "smith-joint",
+          "name": "Joint Smith law from a common input",
+          "carrier": "Shifted matrices A+B_i over Z/p^h",
+          "method": "Kernel prescriptions descend iff ker Σ⊂ker ΣB_iᵗ; count extensions after diagonalizing the sum submodule, then invert containment.",
+          "boundary": "Pairwise laws can miss a triple event; independent samples lose the common-input correlation.",
+          "source": "https://github.com/ascendnoosphere/Stuff/blob/80eba2dbf934d773e6c0e06b559bfb1aab9b7b06/Dec10/JointSmithLaws.tex",
+          "status": "source-proof-read"
+        },
+        {
+          "id": "initial-loss",
+          "name": "Monomial degeneration can erase Frobenius rank",
+          "carrier": "Graded nilpotent algebras in characteristic p",
+          "method": "Use pure powers and choose the largest monomial of degree p. A basepoint-free relation has a leading pure power after every coordinate change.",
+          "boundary": "Equal dimension of original and initial quotient does not preserve Frobenius rank.",
+          "source": "https://github.com/ascendnoosphere/Stuff/blob/80eba2dbf934d773e6c0e06b559bfb1aab9b7b06/Dec10/FrobeniusRank.tex",
+          "status": "source-proof-read"
+        },
+        {
+          "id": "hecke-escape",
+          "name": "Escape to one Hecke source",
+          "carrier": "Good cyclic correspondences on non-CM X₁(N)",
+          "method": "An extremal target in a product of local lattice trees isolates one source; on its marked fiber diamond-character annihilators remain.",
+          "boundary": "Unique branch is a marked divisor argument, not temperedness of an arbitrary global representation.",
+          "source": "https://github.com/ascendnoosphere/Stuff/blob/80eba2dbf934d773e6c0e06b559bfb1aab9b7b06/Dec10/HeckeEscape.tex",
+          "status": "source-proof-read"
+        }
+      ]
+    },
+    {
+      "label": "Proof interfaces, open problems and finite certificates",
+      "cards": [
+        {
+          "id": "gilbreath",
+          "name": "Gilbreath parity versus nonlinear prime folds",
+          "carrier": "Consecutive-prime absolute-difference triangle, or an explicit surrogate board",
+          "method": "Parity evolves linearly, but actual size requires absolute values and consecutive-prime information. A four-hub code finds optimal winding reads.",
+          "boundary": "Surrogate agreement modulo a wheel is not prime realization, and parity does not force first entry 1.",
+          "source": "https://github.com/eliottcassidy2000/math/blob/0de1615015decdc5f46f7997b9b376a1173bc35e/05-knowledge/results/fermat_gilbreath_phase_sector_optimized_reads_20261212.md",
+          "status": "proved-on-carrier"
+        },
+        {
+          "id": "machine-recursion",
+          "name": "Literal automata versus scalar recurrence",
+          "carrier": "Tournament tape words, FRACTRAN, Rule 30 and finite interfaces",
+          "method": "Compile a specified state update and replay it; track whether endpoint registers, phase and edits survive.",
+          "boundary": "A fast arithmetic simulator proves neither Collatz termination nor occupancy of every odd count.",
+          "source": "https://github.com/eliottcassidy2000/math/blob/7578ae89ff46c92a082840e0880582b6930898e2/05-knowledge/results/session221_computation_to_construction_20261107/README.md",
+          "status": "proved-on-carrier"
+        },
+        {
+          "id": "jet-history",
+          "name": "Continuity can keep an entire binary past",
+          "carrier": "Perturbed squaring maps with a backward coupling",
+          "method": "Inverse-branch contraction constructs a bounded symbolic orbit; compare the first Taylor coefficient whose path reaches a changed sign.",
+          "boundary": "Two square-zero couplings can retain radically different histories; nilpotence alone is insufficient.",
+          "source": "https://github.com/ascendnoosphere/Stuff/blob/80eba2dbf934d773e6c0e06b559bfb1aab9b7b06/Dec10/HistoryJets.tex",
+          "status": "source-proof-read"
+        },
+        {
+          "id": "assoc-gate",
+          "name": "Local triple relations build a global associative locus",
+          "carrier": "Marked based multiplication with square-zero cross blocks",
+          "method": "Write uv=w as a single associator coefficient; any polynomial system compiles by adding product variables. Squaring chains give poor repair exponents.",
+          "boundary": "Exact testing and robust approximate repair are different; eigenvalues of left multiplication can miss the chart's equations.",
+          "source": "https://github.com/ascendnoosphere/Stuff/blob/80eba2dbf934d773e6c0e06b559bfb1aab9b7b06/Dec10/AssociatorError.tex",
+          "status": "source-proof-read"
+        },
+        {
+          "id": "word-charges",
+          "name": "Planar face charges and global word representation",
+          "carrier": "Plane graph with primal labels and dual cuts",
+          "method": "Translate cycle imbalance to face divergence. Match edge sides to prescribed counts, then use semi-transitive orientation to construct words.",
+          "boundary": "Primal clique status changes the cut bound. This is not a universal encoding of all graph constraints by a single total charge.",
+          "source": "https://github.com/ascendnoosphere/Stuff/blob/80eba2dbf934d773e6c0e06b559bfb1aab9b7b06/Dec12/FaceCharges.tex",
+          "status": "source-proof-read"
+        },
+        {
+          "id": "ordinal-592",
+          "name": "Isolated cone versus whole ordinal host",
+          "carrier": "Finite shift cones inside a countable partition-ordinal graph",
+          "method": "Thin to a spreadable row-tape model and optimize the oriented tag kernel; then test compatibility between overlapping cones.",
+          "boundary": "28/43 is for an isolated cone. Different edge roles in nested cones matter; no proof of #592 or prize claim.",
+          "source": "https://github.com/eliottcassidy2000/math/commit/f5d30ad23a717d2f717cb83438c0be4ae7f09612",
+          "status": "proved-on-carrier"
+        },
+        {
+          "id": "triangle-books",
+          "name": "One incidence identity at different density scales",
+          "carrier": "Triangle degree-sum #1033 and bounded-book #600",
+          "method": "Sum D(T)−n to obtain ∑b(e)^2 minus missing-neighbor and K₄ terms. Compare regular wings with the same degrees.",
+          "boundary": "A linear difference in maximum book can survive identical maximum triangle degree sums; neither asymptotic #600 limit follows.",
+          "source": "https://github.com/eliottcassidy2000/math/commit/98b982eda5bbced348ed55dc8c45b2d5d0f40928",
+          "status": "proved-on-carrier"
+        },
+        {
+          "id": "tensor-cap",
+          "name": "Clean-triangle prefix gates",
+          "carrier": "Categorical powers of a graph whose old edges have unique pages",
+          "method": "Gate a later insertion only on untouched old triangles earlier in the product. A clean contact cannot take a new page.",
+          "boundary": "Fixed masks, heterogeneous seeds and endpoint-dependent gates are different optimization classes.",
+          "source": "https://github.com/eliottcassidy2000/math/commit/0bda3da403cdf51f1e21fa6a6aceadfa1e0c7f31",
+          "status": "proved-on-carrier"
+        },
+        {
+          "id": "moment-cuts",
+          "name": "Prouhet–Tarry–Escott and hidden cuts",
+          "carrier": "Strict multipartite profiles",
+          "method": "Convert each pair perturbation to a signed tent; interval Vandermonde cofactors quantify local cut motion.",
+          "boundary": "All shapes exist locally over the real algebraic numbers; this does not give rational or integer witnesses.",
+          "source": "https://github.com/eliottcassidy2000/math/commit/b4fb7604de63d87da0921a36bf2b597e8984219b",
+          "status": "proved-on-carrier"
+        },
+        {
+          "id": "pollock-runs",
+          "name": "Polynomial and Pell tracks versus pointwise coverage",
+          "carrier": "Five tetrahedral indices with signed offsets",
+          "method": "Lock lower weighted moments across rows, then vary a cubic term. Compare disjointness, width, density and pointwise coverage separately.",
+          "boundary": "An all-parameter run along chosen slopes does not settle Pollock.",
+          "source": "https://github.com/eliottcassidy2000/math/commit/7c444ff5930e3c9bcd0b24305044dce03762efa7",
+          "status": "proved-on-carrier"
+        },
+        {
+          "id": "chan-pak",
+          "name": "Hamilton-path counts and missing values",
+          "carrier": "Strong tournaments with marked root ports",
+          "method": "Use path-cover operators and keep legal source attachments, then independently test scalar counts by endpoint recurrence.",
+          "boundary": "A congruence carrier or finite witnessed interval is not the all-odd spectrum theorem.",
+          "source": "https://github.com/eliottcassidy2000/math/blob/0de1615015decdc5f46f7997b9b376a1173bc35e/05-knowledge/results/chanpak_second_gap_latin_switch_and_parallel_tests_20261209.md",
+          "status": "scoped-comparison"
+        },
+        {
+          "id": "hall",
+          "name": "External proof intake as a reusable pattern",
+          "carrier": "Swarm preprints, hypercube embeddings and pair-report Hall",
+          "method": "Pin theorem and proof dependencies; isolate a Hall step, optimize it and retain its failing incomplete-coverage example.",
+          "boundary": "A sharper local lemma is not an independent verification of an entire external claim.",
+          "source": "https://github.com/eliottcassidy2000/math/commit/9b08004b45eaa6e54afb59297095f877279727f7",
+          "status": "proved-on-carrier"
+        },
+        {
+          "id": "lrc",
+          "name": "Lonely Runner as time windows and arithmetic cuts",
+          "carrier": "Distance on a circle, wheel and Ferrers charts",
+          "method": "Separate endpoint order, metric loneliness and simultaneous divisibility. Carry explicit phase and coverings rather than treating all as a binary tournament.",
+          "boundary": "Claimed reductions need completeness of guards; exact local covers do not settle the global conjecture.",
+          "source": "https://github.com/eliottcassidy2000/math/blob/0de1615015decdc5f46f7997b9b376a1173bc35e/05-knowledge/results/squaresum_prime_ports_ferrers_65_20261209.md",
+          "status": "research-program"
+        }
+      ]
+    }
+  ]
+}
