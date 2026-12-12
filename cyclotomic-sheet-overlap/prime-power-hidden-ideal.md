@@ -1,0 +1,5 @@
+# Prime-power hidden overlap
+
+All cyclotomic sheets of a regular p^a-cycle can be separated rationally, but their integral read has Smith form I⊕pT_(a−1), recursively. This is exact in marked coordinates: divide by the top cyclotomic polynomial, which reads as p at all lower sheets. The missing digit count is the geometric sum of p^(a−i) up to the chosen precision or the number of layers, whichever is smaller.
+
+**Composition test.** With equal-length orbits the hidden ideal squares to zero at every p-adic precision. For mixed lengths in the unscaled root read, a hidden transfer can climb from p^i to p^(i+1) and compose nontrivially. With all lengths up to p^a, the residue-level ideal has exact nilpotence index a+1: after any first step, only strict climbs can survive. Normalizing the upward map by dividing out p changes the observer. [Proof and scope](https://github.com/eliottcassidy2000/math/blob/80b89063de3cfcecedfa3ee6496d6c2596aedd0d/05-knowledge/results/littlewood_prime_power_cyclotomic_seam_hidden_digits_20261212.md).
