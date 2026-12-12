@@ -1,0 +1,24 @@
+# Generalized Ramanujan for GL_n: from a local packet to an actual global argument
+
+2026-12-12 · **Research target, not a resolution.** For a cuspidal automorphic representation of GL_n over a number field with unitary central character, the conjecture asks for local temperedness at every place. At an unramified nonarchimedean place, use unitary normalization: all Satake parameters must have absolute value one. Ramified and archimedean places require their actual local representation-theoretic definitions; an unramified calculation is not an all-place proof.
+
+## What to read for the mechanism
+
+- **Unramified bounds by poles and nonvanishing:** [Sarnak's LRS account, pp. 665–667](https://web.math.princeton.edu/sarnak/FieldNotesCurrent.pdf#page=7) explains why a Satake parameter off the unit circle puts a local Rankin–Selberg pole at a real position determined by its modulus. Removing that local factor from a global holomorphic twist forces cancellation there. Average twists that are trivial locally at the test place; positivity and nonvanishing force the pole to lie outside the proved range. Pin the analytic range before translating it into a bound on exponents. This gives a bound strictly weaker than modulus one.
+- **Prime-power amplification is a different method:** [Blomer–Brumley](https://annals.math.princeton.edu/2011/174-1/p18), especially their [method overview](https://arxiv.org/pdf/1003.0559#page=3), use congruence isolation, twisted functional equations and cancellation in the resulting sums. Their small-rank bounds include 7/64 for GL₂ over general number fields in the stated normalization. A prime-power coefficient is more informative than an averaged first trace; the analytic problem is obtaining it with adequate error.
+- **Function-field purity:** [Lafforgue, Theorems VI.10 and VI.19](https://www.laurentlafforgue.org/math/fulltext.pdf#page=158) proves the function-field result. Separate essential shtuka cohomology from lower-rank contributions, compare fixed-point traces, then use purity to control Frobenius weights. This is a literal comparison route in that setting, not the construction of an absolute number-field shtuka.
+- **Symmetric powers:** [Newton–Thorne over Q](https://pmihes.centre-mersenne.org/articles/10.1007/s10240-021-00126-4/) and [regular-weight Hilbert forms](https://annals.math.princeton.edu/2026/203-1/p04) give all symmetric-power lifts in their stated classes. Their automorphy-lifting inputs matter; these are not results for arbitrary Maass forms or arbitrary cuspidal GL_n.
+
+## A precise local trace test and its obstruction
+
+For the Satake multiset α of an unramified unitary local representation, contragredient equals complex conjugate, so its multiset is preserved by α ↦ 1/conj(α). With determinant δ known, its elementary coefficients satisfy
+```
+e_(n−j) = δ · conjugate(e_j).
+```
+Newton's identities recover the first floor(n/2) coefficients from the corresponding power traces; the relation recovers the rest. Thus these traces plus δ determine the whole packet and can certify unit radii. This is an exact local theorem, not a new estimate on what automorphy allows.
+
+The number of traces is sharp among reciprocal-conjugate packets. Put m=floor(n/2), let ζ run over the m-th roots of unity, and use the two rings rζ and r^(−1)ζ, appending 1 in odd rank. The determinant is 1. All power sums through m−1 coincide with those at r=1 by geometric-series cancellation, yet r>1 gives off-unit radii. Local positive paired moments |tr(A^j)|² also coincide up to the same order. In ranks 10 and 11, quartic traces are blind and degree five is the first separating read; these are abstract packets, not constructed cuspidal counterexamples. Compare the [marked quartic tournament trace](https://github.com/eliottcassidy2000/math/commit/169b4b90039f4c5967d125212745ac1e0837a818): it succeeds because positional tags isolate coefficients, not because raw fourth traces have universal spectral resolving power.
+
+There is a sharp stability caveat. If the first m traces differ by O(ε) from a tempered reference and determinant agrees, the polynomial coefficients differ by O(ε) on a bounded family. At a perturbed root z, the tempered reference polynomial has absolute value at least ||z|−1|^n. Thus the radial error is O(ε^(1/n)). Sharpness near a repeated packet follows from (z−1)^n−εz^m when n=2m and from (z−1)^n−iεz^m(z+1) when n=2m+1≥3. Both preserve the self-inversive relation and determinant, change only O(ε) through the m-th trace, and have a root with positive outward movement of order ε^(1/n), as seen by rescaling z−1.
+
+**Next test:** State exactly which prime-power traces a given global positivity argument controls simultaneously and which coefficients are merely bounded on average. Compare that test to the exact rank and noise obstruction before proposing any local-to-global transfer.
