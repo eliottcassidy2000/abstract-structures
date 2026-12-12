@@ -1,0 +1,5 @@
+# Gram data versus skew flux
+
+A marked tournament cut C has two contractions: CᵀC counts symmetric agreement, while CᵀSC transports the old alternating form S through the cut. With regular balanced fans the Gram is fixed when signs change. The second contraction still changes the full triangle-pair defect. At two new ports the centered carrier is a line, so every alternating contribution vanishes; at fixed even width at least four it need not.
+
+The independent balanced-sign model has exactly computable, pairwise-uncorrelated skew coordinates with standard deviation of order n. The optimized signs gain order n^(3/2) on a doubly regular core; random assignment reaches a fixed fraction of this scale only with exponentially small probability. Forgetting the choice of signs preserves the Gram, not the optimization value. [Covariance, concentration and proof references](https://github.com/eliottcassidy2000/math/blob/f305faeb84fca1e7a04980b3bb5f9e5202dd056b/research/lagrange_random_balanced_fan_exact_covariance_and_rare_optimum_20261212.md).
