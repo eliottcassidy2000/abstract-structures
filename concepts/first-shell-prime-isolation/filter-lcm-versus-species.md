@@ -1,0 +1,3 @@
+# Hidden lcm versus physical species
+
+At a saturated heat-field price, a short multiplier in every coset forces an entire range of small divisors into the hidden lcm. Realizing a fixed lcm physically requires only its prime powers, so lcm, largest growing species and the sum of one copy of each species are different objectives. At conductor 29 the smaller lcm needs a larger single species than the other phase choice. [Proof](https://github.com/eliottcassidy2000/math/blob/f6298f598cee033da278c77a1a07434ffc826dab/05-knowledge/results/heraclitus_heat_hidden_filter_burgess_and_physical_cost_20261212.md).
