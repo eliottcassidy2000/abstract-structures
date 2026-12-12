@@ -7,7 +7,7 @@ Let X_j denote the coset permutation character of index j used in the A5 subgrou
 W_t = (t,0,0,1) = X_12/2 + (t−6)R/60
     = (t−6)X_5/15 + (t−6)X_6/30 + (t+4)X_12/20 − 2(t−6)/15.
 ```
-The last expression uses three positive rational weights when t is rational, and a trivial-character offset. Taking t=7 gives small integer arrival weights; the centered baseline is (t+54)x/60. The supported fraction is 25/60=5/12 (24 order-five elements and the identity).
+The last expression uses three positive rational weights when t is rational, and a trivial-character offset. Taking t=7 gives small integer arrival weights; the centered baseline is (t+24)x/60. The supported fraction is 25/60=5/12 (24 order-five elements and the identity).
 
 **Analytic scope.** The middle expression is a positive real combination of logarithmic derivatives of the degree-12 field zeta and the closure zeta. After their pole main terms cancel, all real off-line zero residues have negative sign and no off-line zeros can cancel. The one-sided Landau argument therefore gives equivalence with RH for the closure, with no Artin holomorphy assumption. The at-knots interpolation uses the next positive knot and subtracts its one logarithmic jump, exactly as in the linked construction. Conversely closure RH gives the degree-12 RH by Aramata–Brauer. This proves an equivalence, not its bound. At t=6 the same argument loses the regular component entirely: it only tests the degree-12 field, whose permutation character lacks the degree-four constituent.
 
