@@ -1,0 +1,3 @@
+# Twin interface and forced spokes
+
+**Carrier:** a precolored link in a triangle constraint diagram. **Reading:** whether two adjacent copies of its new root can be inserted without changing the boundary coloring. A forcing triangle prescribes the same spoke color on both copies. Two incompatible forcing motifs then constrain the new root-edge in opposite directions. The [five-vertex exact test](https://github.com/eliottcassidy2000/math/commit/28a2266b19896b9404e2a358cd6e917981a88083) separates an extendible boundary pattern from a claim that one global exterior coloring will simultaneously extend at every seam.
