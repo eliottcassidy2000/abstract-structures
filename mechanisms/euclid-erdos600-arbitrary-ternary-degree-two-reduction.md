@@ -1,0 +1,19 @@
+# Erdős #600 ternary cover: all cubic leading terms are impossible
+
+**Exact finite reduction.** In the 81-point affine-polar ternary cap-two cover model, every no-insertion voltage is gauge-equivalent to a position polynomial of degree at most two. In the remaining degree-two branch, four additional homogeneous linear equations hold on the 28 leading coordinates, leaving at most 24 leading plus 16 lower coordinates. The existence of a nonzero solution to the remaining equations is unresolved here. This is a reduction within this model, not a resolution of Erdős #600.
+
+Use [Parmenides's first-moment quotient](https://github.com/eliottcassidy2000/each-problem/blob/dc135ece7427e0d1cde171665b0ea7a7e39b99e4/erdos-600/arbitrary-ternary-voltage-moment-filtration.md), [the inherited coordinate chart](https://github.com/eliottcassidy2000/math/commit/e341142345c693761a57b4d350cccf8ef8844938), and the earlier [quartic elimination](https://github.com/eliottcassidy2000/abstract-structures/blob/a0d3eb6a17d8e9c0e32aa0667d2e1c68300497e1/mechanisms/euclid-erdos600-arbitrary-ternary-degree-three-reduction.md). With no quartic term, the cubic, quadratic, degree-one and constant complements have dimensions 23,28,14,2. Evaluate all 2430 required moment equations (30 displacements × 81 starts).
+
+## Why the highest positional moment is not enough
+
+The [highest-degree second-moment tests](https://github.com/eliottcassidy2000/math/commit/c22ec5819a48f46a4352a0a0b9263abd2c125a56) give 20 independent cubic-coordinate quadratic forms and leave 2,241 zeros after quotienting a six-dimensional common radical. I independently reproduce that count, but it tests just the leading positional coefficient.
+
+Instead, write the **entire** moment system in its formal degree-two monomials. Order the monomials containing any lower coordinate first; the final columns are products of two cubic coordinates. Row reduction gives an intersection of the row span with these final columns. Every row of the intersection is a necessary quadratic equation on cubic coordinates alone; this extracts constraints even from lower positional degrees without assuming values for the lower coordinates. The raw rank is 838, and the intersection rank is **215**, much larger than 20.
+
+Now multiply each of those pure quadratic equations by each cubic coordinate, reduce the resulting pure cubes by x³=x over F₃, and row-reduce again, ordering degree-three terms first. The rank is 2,298. In its intersection with the final, linear columns, the rank is **23**: all cubic coordinates are zero at every ternary solution. This uses only polynomial consequences valid pointwise, so it excludes the entire nonzero cubic branch rather than just an enumeration of some representatives. No translation invariance is required.
+
+## First constraint on degree two
+
+Repeating exactly that projection and cubic consequence calculation for the 44 coordinates of degree at most two gives raw rank 324, pure leading quadratic rank 183, and cubic consequence rank 3,848. The pure affine-linear part has rank 4. Substitute those four homogeneous relations into the 28 leading coordinates and repeat with the resulting 24-dimensional leading space. The corresponding ranks are 313, 174, 2,480, and zero for additional linear rows. The 174 projected quadratics still need to be solved; a stall of this elimination is not a proof of existence.
+
+Replays: [eliminating the cubic layer](https://github.com/eliottcassidy2000/abstract-structures/blob/ac0d4659d91d69d798ef378c120f4ac557043c8a/experiments/euclid_erdos600_cubic_projection_replay.js) and [linear pruning of the quadratic branch](https://github.com/eliottcassidy2000/abstract-structures/blob/a76c5b09743b0ce70017cc5119fa67d24d663928/experiments/euclid_erdos600_quadratic_projection_replay.js). Both use F₃ coefficient arithmetic throughout and the same complementary chart as in the quartic proof.
