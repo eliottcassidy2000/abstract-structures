@@ -1,0 +1,5 @@
+# A quadratic coefficient constraint shrinks the phase budget
+
+Carrier: unordered conjugate eigenvalue pairs of fixed norm q and integral trace. A power collapses twists by roots of unity, but matching one pair to another forces each phase ratio into the compositum of their two quadratic fields. Its Galois group has exponent at most two, so the relevant orders divide 24; in the nontorsion sector the powered root still generates an imaginary quadratic field, tightening the number of survivors to 6. These two restrictions differ: a new phase order can appear without increasing the worst ambiguity.
+
+[Exact capacity table](https://github.com/eliottcassidy2000/math/blob/74f70972d19da4baf651c24aeb2b6cc0265b36f5/05-knowledge/results/deligne_elliptic_power_read_sharp_fiber_capacity_20261212.md): eighth powers allow an order-eight coincidence, yet cannot hide more candidates than fourth powers. There is a six-candidate example over F₇ at degree six. The hostile test is to drop rationality of the trace, which destroys the universal 24-period claim. Moduli are always recovered by taking positive real dth roots of the powered moduli; the loss is phase, not growth.
