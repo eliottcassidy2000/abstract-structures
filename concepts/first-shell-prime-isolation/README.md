@@ -1,0 +1,3 @@
+# First shell, primitive prime
+
+A heat return's first nonconstant term yields two pieces of data: the decay rate gives the active radius, and the amplitude may be a product rather than a sum of hidden marks. For the square-port mark, one Lehmer prime is supported on a specified maximal conductor and signed phase. Isolating that valuation instead of separating all radial Fourier modes yields an exact inverse. [Proof](https://github.com/eliottcassidy2000/math/blob/af68c2974d9d6d606d8bf6a2755f08382087ff98/05-knowledge/results/heraclitus_tournament_heat_first_shell_lehmer_inverse_20261212.md). Bounded algebraic height gives a weak separation bound; exact algebraic recovery is not a stable approximation claim.
