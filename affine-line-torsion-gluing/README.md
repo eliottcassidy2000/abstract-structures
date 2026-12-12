@@ -9,3 +9,8 @@ Indeed if a difference assignment is visible on any standalone line then it alre
 A deterministic robust realization uses D repeated copies of each edge of any spanning tree of the line-intersection graph. That graph is connected: intersecting lines are adjacent, and disjoint lines are joined by a line through any point on each. A cross-comparison can use any one leaf-edge along each line through their shared point. The added cost is D(B−1), less than twice the incidence lower bound. Each line can first be decoded locally modulo its constant; with q and the palette fixed this is a constant-size computation per line. Subtract the chosen representatives and recover every tree-side phase by voting among its D repeats. Twice the total corruptions plus known erasures below D suffices for both stages. The construction is linear-time in the total number of comparisons and does not claim that the lower bound is attainable using distinct probes only.
 
 **Transfer:** The ambient board can have correct data on every single line and still be wrong as a joint object. Here the missing datum is literally a graph of 2-torsion phase differences. Individual line decoding and inter-line synchronization are separately priced, unlike a scheme that commits to the first locally allowable phase.
+
+
+## Optimal distinct reads
+
+[A Hamiltonian intersection bank attains the exact lower bound](https://github.com/eliottcassidy2000/math/commit/8d0c48d3c0f8a0bad44f3101a2005dc265421d74). This is the active directory for the method.
