@@ -1,0 +1,5 @@
+# Common Fourier padding and a worst-frequency allocation
+
+A fixed residual difference is multiplied frequency by frequency by the common padding. In the square heat model, the absolute two-coordinate factor is bounded by the axis factor at either coordinate, so each nonzero axis residue supplies a linear negative-log constraint on the mass fractions. The worst constraint governs the hiding rate. A convex combination of just three active constraints certifies the optimum for the equal-mass five-3-block versus three-5-block swap with padding menu 3, 5, 15.
+
+The exponent is about 0.3603 per shared site instead of 0.0292 for all-15 padding. Pure-axis shells preserve the lower bound even for unshifted returns over a fixed time interval. The optimized *limiting* sample complexity has twice that exponent. Scope: fixed residual swap, no growing blocks, specified padding menu. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/f9bfb9fd597b7f369836483ebfad27ff6f89b845/research/optimal-3515-padding-heat-near-alias-exponent.md).
