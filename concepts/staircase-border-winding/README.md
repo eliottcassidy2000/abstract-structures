@@ -1,0 +1,5 @@
+# Staircase border winding
+
+Two successive Young-staircase layers have the same number of cells whether attached along the legs or along the hypotenuse. Restore the marked chord endpoints and these become different graphs. The legs touch two common endpoints and create triangles. The hypotenuse strips retain gaps 2 and 3, a square grid quotient by (3,−2); parity of a closed walk is winding parity, and shortest odd winding has length five. The strip admits an explicit infinite injective plane unit-distance realization. The leg graph fails the two-unit-circle-intersection test at n≥5.
+
+**Transfer rule.** Count is the lightest observer; retain boundary incidence or winding for odd-cycle, unit-distance, or multiplication questions. The Moore comparison is the rooted odd-cycle pairing, not an equivalence of graphs. [Proof](https://github.com/eliottcassidy2000/math/blob/adc22b2287d037fc283e20f2da577f4289f74891/05-knowledge/results/heraclitus_staircase_border_cylinder_and_consecutive_power_cutoff_20261212.md). Related: [marked binary halves](../marked-binary-matrix-halves/README.md) and [curvature and duality](../curvature-and-duality/README.md).
