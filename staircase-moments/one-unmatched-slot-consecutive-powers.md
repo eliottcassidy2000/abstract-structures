@@ -6,7 +6,7 @@ F_(k,m)(x) = x^k − 2 Σ_(odd r≤k) binom(k,r) x^(k−r) Σ_(j=1)^m j^r.
 ```
 This is a signed transport across a marked mirror, not a cancellation of equal-sized sides. The even moment terms cancel between reflected positions, while the central slot stays. A uniform step d>0 just multiplies the balance by d^k and replaces x by the pivot divided by d.
 
-Write A=m(m+1). The linear pivot is x=A, giving starts m². The quadratic pivot is x=2A, giving starts 2m²+m. These are exactly the two displayed staircases. There is an obstruction for every higher fixed degree: **for each k≥3 and all sufficiently large m, no consecutive positive integer blocks of this shape can balance.** Degree three never balances, even for small m.
+Write A=m(m+1). The linear pivot is x=A, giving starts m². The quadratic pivot is x=2A, giving starts 2m²+m. These are exactly the two displayed staircases. There is an obstruction for every higher fixed degree: **for each k≥3 and all sufficiently large m, no consecutive positive integer blocks of this shape can balance.** In degrees 3 through 14 the obstruction holds for every m, even on any rational arithmetic progression.
 
 Indeed divide the equation by x^(k−1) for x>0. The positive root is the unique solution of
 ```
@@ -17,7 +17,9 @@ The right side is nonincreasing and the left side strictly increases. For k≥3,
 ```
 x − kA = (k−1)(k−2)/(12k) + O_k(m^−2).
 ```
-It is not an integer for k≥3, since integrality would force k | (k−1)(k−2), hence k|2. The root consequently stays away from the integer lattice for all large m. For cubes, x²(x−3A)=A²/2 and 0<x−3A<1/18, so there is never an integer pivot. An integral step d may remove the limiting fractional obstruction only if d times that limiting offset is integral. Even then, the next term, not the leading moment, must be checked.
+It is not an integer for k≥3, since integrality would force k | (k−1)(k−2), hence k|2. The root consequently stays away from the integer lattice for all large m. For cubes, x²(x−3A)=A²/2 and 0<x−3A<1/18, so there is never an integer pivot. In fact changing to any rational step cannot repair a missing integer pivot: F_(k,m) is monic over Z, so every rational root in normalized coordinates is already integral.
+
+**Uniform exclusion through degree 14.** Put x_0=kA. In the bound for the correction obtained by evaluating at x_0, the r=3 term equals (k−1)(k−2)/(12k). For any consecutive odd r,r+2, use S_(r+2)≤m²S_r and the binomial coefficient ratio to bound the ratio of these correction terms by 1/[(m+1)²(r+1)(r+2)]≤1/80. The full correction is thus smaller than or equal to (80/79)(k−1)(k−2)/(12k), which is less than one at k=14 and hence for every 3≤k≤14. The root lies strictly between kA and kA+1, excluding all rational arithmetic progressions of this shape at those degrees.
 
 ## Different positions restore the balance
 
