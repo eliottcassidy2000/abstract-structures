@@ -1,0 +1,25 @@
+# Sharp hidden transfer depth for unequal cyclotomic port orbits
+
+## Observer and exact theorem at the first residue digit
+
+Let p be prime and let a cyclic port permutation have orbit lengths p^i, with arbitrary positive multiplicities for the occupied levels i in a nonempty set S. Use the unscaled cyclotomic-sheet observer on the commuting endomorphisms: evaluate the image of the source generator at each common root, keeping each sheet modulo the integer p (including all its ramified residue structure). Let K be its kernel in the endomorphism ring modulo p.
+
+**The longest nonzero product of hidden transfers has length |S|−1 if 0 belongs to S, and |S| otherwise.** This is independent of multiplicities and of the gaps in S. The nilpotence index is one larger, with convention K^1=0 when S={0}.
+
+This sharpens [Littlewood's mixed-length example and the equal-length square-zero theorem](https://github.com/eliottcassidy2000/math/blob/262056b5ced678ccc07267555b74cbb4fbbdb58c/05-knowledge/results/littlewood_prime_power_cyclotomic_seam_hidden_digits_20261212.md). For lengths 1,p,p², two hidden transfers can survive, but not three. For lengths p,p²,p³, three can survive: first spend one hidden endomorphism on the smallest nontrivial orbit, then climb twice.
+
+## Proof by the depth of the image
+
+Write t=x−1. The residue port ring at size n=p^i is F_p[t]/(t^n). The integral maps from size m to size n are parameterized by the image of 1: if n≤m it is arbitrary in the target; if n>m it must have the form (1+x^m+⋯+x^{n−m})f, with f parameterized modulo x^m−1. These forms follow from requiring the image to be killed by x^m−1. They reduce to all commuting modular maps of the corresponding sizes.
+
+An upward map (m<n) is automatically hidden: on all common sheets the norm prefactor is n/m, divisible by p. Mod p that prefactor is t^(n−m). On a horizontal or downward map the top shared sheet detects the residue polynomial modulo t^(n−n/p), since the top cyclotomic polynomial at size n>1 reduces to t^(n−n/p). The lower sheets give no additional restriction mod p: their powers of t are lower. At n=1, the horizontal or downward map must be zero to be hidden.
+
+Thus **every hidden factor arriving at a size n>1 has image in the top t-adic band t^(n−n/p)**. For upward factors this follows from m≤n/p. If another hidden factor stays at n, the two exponents sum to at least n, so the composite is zero. If it descends to any smaller size n'≤n/p, the first factor's image already vanishes under reduction to size n'. Consequently any surviving product can make a horizontal or downward step only at its very first move. Every subsequent factor must strictly increase orbit size.
+
+A nonzero path cannot enter level 0 by a hidden step from any level. If 0 is occupied, a path starting there has at most |S|−1 steps, and a path making a first non-up move must start its climb at level at least 1, also giving at most |S|−1 steps. When 0 is absent the same reasoning permits at most |S|. Expanding a matrix product into block paths yields the upper bounds for arbitrary multiplicity. For equality, a chain of norm maps through every occupied size telescopes, taking 1 to t^(n_max−n_min) at the largest size. If n_min>1, prepend multiplication by t^(n_min−n_min/p), leaving the nonzero monomial t^(n_max−n_min/p). The endomorphism can be lifted integrally using the top cyclotomic polynomial.
+
+## Higher precision bound, not an equality claim
+
+Write nu for the proven first-digit nilpotence index. If nu≥2, the corresponding kernel at integer precision p^k has nilpotence index at most k(nu−1)+1. In the integral endomorphism ring let I_k consist of maps whose sheet coordinates are divisible by p^k. The first-digit result gives I_k^nu contained in p times the endomorphism ring. Since each sheet entry of a product is divisible by p^(k nu), dividing that product by p still gives an element of I_k. Therefore I_k^nu is contained in p I_k, and iteration proves the bound. If S={0} the observer is faithful at every precision. Equal positive orbit lengths are known to stay square-zero at every precision, so the general higher-precision upper bound need not be sharp.
+
+**Finite replay.** For each p in {2,3,5,7} and each nonempty subset of levels 0,…,5 (252 cases), keep the smallest exponent reachable at each target after c hidden steps. For a move m→n add n−m if m<n and n−n/p otherwise (with infinity for non-up moves to n=1). Reject any arrival at exponent ≥n. All 252 largest nonzero lengths match the theorem. This is a local modular observation theorem, not a statement about actual global shtuka descent.
