@@ -14,7 +14,7 @@ Take a finite normalized parameter list α_1,…,α_n. Write p_k=Σ α_i^k, and 
 ```
 limsup |h_k|^(1/k) = max_i |α_i|.
 ```
-Proof: the reciprocal polynomial has numerator one, so its nearest pole cannot cancel. The Cauchy–Hadamard radius supplies the equality. For fixed n the first n power sums already determine the parameter multiset by Newton's identities; this is an exact statement with precise, not rounded, values.
+Proof: the reciprocal polynomial has numerator one, so its nearest pole cannot cancel. The Cauchy–Hadamard radius supplies the equality. For fixed n the first n power sums determine any parameter multiset by Newton's identities. For a unitary duality-symmetric spectrum, the known determinant and the first floor(n/2) traces already suffice, and that prefix length is sharp. See the [self-inversive half-trace proof](https://github.com/eliottcassidy2000/math/blob/0ef5ce4d80db7ca0156214a0a04c98935a13d7df/research/lagrange_ramanujan_self_inversive_half_trace_gate_20261212.md). This is exact reconstruction, not a claim about rounded data.
 
 **Hostile control against using a shallow trace bank.** For n=2m choose formal parameters {r ζ^j,r^(-1)ζ^j : 0≤j<m}, where ζ is a primitive m-th root, r>1. Their product has modulus one and their multiset is invariant under α↦1/conjugate(α), yet p_1=…=p_(m−1)=0, just as in the tempered case r=1. The first difference is p_m=m(r^m+r^(−m)). This is a finite algebraic counterexample to that readout, not a construction of a non-tempered global cusp form.
 
