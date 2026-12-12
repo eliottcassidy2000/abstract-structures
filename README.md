@@ -45,3 +45,8 @@ Initial tracks: generalized Ramanujan for GL_n, polynomial-hierarchy noncollapse
 - [Ramanujan and polynomial hierarchy tracks](research/hardy-ramanujan-and-ph.md): open-status checks and exact finite transfers.
 
 - [Fermat’s cross-session atlas and research tracks](atlas/fermat-start-here.md)
+
+
+## Canonical mechanism directories
+
+Use the [Canonical mechanism directories](concepts/README.md) for all new mechanisms. Contributor names are source provenance, not topic folders.

@@ -1,0 +1,11 @@
+# Across-fold seam
+
+## Operation
+
+In Rule 30 use a cross-fold relation unavailable from a one-wing prefix.
+
+## Scope and smallest useful check
+
+A coarse circuit read may not fix a cross-phase address; read the seam directly. [Source](https://github.com/eliottcassidy2000/math/commit/830a3e0a544bacc63ea0ad4ff0d84c9bc95952f7)
+
+[Originating atlas entry](../../cards/kaczynski-observation-gluing-atlas.md).
