@@ -9,3 +9,5 @@ Hold an explicit guard between adjacent Fibonacci blocks; count physical chord e
 A short update gives neither cheap robust global reading nor an algorithm for halting. [Source](https://github.com/eliottcassidy2000/math/commit/fff9930459e1c9ab223e63611e0635954f6c2209)
 
 [Originating atlas entry](../../cards/kaczynski-observation-gluing-atlas.md).
+
+- [Gilbreath bounded-gap binary cutoffs and sharp-witness edits](gilbreath-bounded-gap-binary-cutoffs-and-witness-edits.md)
