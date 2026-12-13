@@ -10,3 +10,5 @@
 ## Rational spatial peaks with irrational block phase
 
 [Mixed pair/triple bands](https://github.com/eliottcassidy2000/math/commit/949a773a429227601e513e83215ea065b8e82129) have exactly one positive rational resonant ratio: 63 pair tiles to 62 triple tiles. The two Fourier maxima then lie at ±π/3, but a prime above 31 separates the block phase from its conjugate, forcing irrational phase. Consequently the leading normalized rejection has a nonconstant interval of subsequential limits. For every other positive rational ratio the spatial angles are irrational and the leading prefactor averages to a constant. Keep the spatial residue and the block phase as distinct marks; rationality of one does not decide rationality of the other.
+
+[Exact detuning envelope](https://github.com/eliottcassidy2000/math/commit/804eae6ca1b85afcec93a08592d1d5dbfaf18de2) proves that the first surviving interference harmonic never vanishes at finite scaled offset. Integer square-root detunings sample the entire nonconstant profile; the profile width decays at a computed Gaussian rate.
