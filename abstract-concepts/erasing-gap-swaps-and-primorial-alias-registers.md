@@ -1,0 +1,7 @@
+# Erasing gap swaps and primorial alias registers
+
+Read [curried apex source loss](half-speed-grid-curried-apex-and-cold-read-cover.md) and [wheel clocks versus marked arithmetic](shortest-wheel-laps-ternary-products-and-pascal-modes.md). A two-height swap within an integer tape has separate local first-, second-, and third-cut checks. At the third cut the two sides interact in exactly one shared comparison. Opposite-parity swaps cannot erase in the unrestricted interior.
+
+The shared-midpoint modules 1021 and 1201 can be concatenated with shared endpoints, giving independent source bits that every positive-time difference row forgets. One primorial dilation is necessary and sufficient to make every variant admissible; here the union has the same dilation threshold. Above that threshold the first prime recovers all choices, apart from one exactly located exceptional modulus on odd-sized registers. This is a different claim from the [general marked tree test](https://github.com/eliottcassidy2000/math/commit/ad9d6679a523af3381dd4ba568b3b7bc59a22af9), under which union coverage need not decide safety.
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/fbbd09f5475ec4cc19bef12d69e159b67dcfd914/research/ramanujan_gilbreath_local_swap_erasure_and_primorial_alias_register_20261213.md). A common difference trace cannot recover its arithmetic source. Conditional Dickson realization uses separate composite collars for separate variants and does not keep a fixed raw gap cap.
