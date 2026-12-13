@@ -1,0 +1,5 @@
+# Shared Catalan widths: deleting charts spends signed mass
+
+After residue-flexible lifting, a retained chart requires opposite labels at its endpoints. Each bipartite component can carry a freely chosen residue times the difference of its shore sizes; a nonbipartite component carries only zero at an odd modulus. Therefore a retained graph can carry the required total exactly when the gcd of modulus and all signed shore imbalances divides the total. This is an exact loose-chart deletion rule, not a cost formula for the magnitude of the local defects.
+
+On a d-regular, d-edge-connected shore graph, the minimum for nonzero total residue is d if d is odd. For even d it can drop to d/2, attained by deleting a matching from a complete bipartite graph with shore sizes d,d+1 and adding a matching inside the larger shore. [Proof and flexibility premise](https://github.com/eliottcassidy2000/math/blob/fe0f26063491f6523f6920886f69af0a8eb72d2b/research/erdos600_flexible_loose_chart_deletion_and_parity_20261213.md).
