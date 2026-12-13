@@ -1,0 +1,5 @@
+# Unique dyadic prime representatives under a common start
+
+[Proof on math/main](https://github.com/eliottcassidy2000/math/commit/5d6207ef5508882ef0069d65ad228e816decbbb0). In (X,2X), every odd prime below 2X contributes a unique dyadic multiple. Removing small primes by their undilated labels both permits a common missed residue and leaves almost all representatives. Phase zero modulo 2^m is an adjacent union of the prime intervals with scale exponent at least m, so its boundary loss is an exact prime-count difference rather than a sieve estimate. Other phases are arithmetic progressions after division by their fixed dyadic factor.
+
+Compare [the original prime/twice-prime seed](https://github.com/eliottcassidy2000/math/commit/5cf04ce21fc5e76ba43184c16fae5e62151cd6f7) and [midpoint switch CRT hardness](../../abstract-concepts/gilbreath-one-cut-midpoint-erasure-cube.md). The construction shows which congruences are jointly compatible; it does not produce consecutive primes realizing a menu. The first phase imbalance occurs when the number of phases has order log X, not when the total menu loses its leading size.
