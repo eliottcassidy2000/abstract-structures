@@ -50,3 +50,9 @@ if(E8.length!==14||E11.length!==19)throw Error("budget");
 const hist=Array(8).fill(0);for(const x of color11)hist[x]++;
 if(String(hist)!=="2,2,2,1,1,1,1,1")throw Error("colors");
 ```
+
+## Adaptive recovery of one edit is exactly 3q/2 + 1
+
+The nonadaptive distinction matters. Query the three Cayley basis matchings first (3q/2 edges). A nonempty signature of size at least two identifies its center and then the three basis bits identify its covector. A singleton is one shared edge with two possible centers. The form at either possible center is already uniquely determined: it evaluates one on the shared basis direction and zero on the other two. Probe from one candidate center along a direction other than the shared direction but with the same nonzero value (add a different basis direction). This edge is not incident to the other candidate, and its answer distinguishes them. So at most one more probe is needed. A zero signature means unchanged.
+
+For the lower bound, any deterministic exact algorithm must use at least 3q/2 probes along the unchanged path: the queried directions must span the three-bit quotient at every vertex. If its entire worst-case budget were exactly 3q/2, the bank on that path would consist of degree-three basis stars. Let xy be its last query. There is a transverse edit at x whose unique changed probe in that bank is xy, and another at y with the same property. Both follow the unchanged history until the final probe and both change its answer. Nothing remains to distinguish them. Thus the exact adaptive worst-case recovery budget is **3q/2+1**. This does not contradict the larger adaptive detection budget for up to two edits: those two singleton explanations can cancel completely.
