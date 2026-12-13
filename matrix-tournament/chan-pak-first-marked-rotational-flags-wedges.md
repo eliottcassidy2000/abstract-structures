@@ -19,6 +19,18 @@ Here is why that proves the first-row wedges. For either simply connected comple
 
 This is intrinsic topology of the flags **and** of their marked orbit quotients. It does not construct a wild embedding in S³. Nor does it turn the fixed-vertex quotient into an ordinary seven-sheet cover. Compare the [free quotient of the bare cores](https://github.com/eliottcassidy2000/math/commit/9b5442a910a6845a85569ccfa3287456c120bdd0).
 
+## The quotient map at the 15-vertex core has a split cofiber
+
+The independent [integral quotient-map calculation](https://github.com/eliottcassidy2000/math/commit/39055909295b3196624e654a6716be52e6d6739d) gives H₃=Z⁶⊕Z/7 and H₄=Z/7 for the cofiber at p=9,777,541, and zero reduced homology elsewhere. In fact its **homotopy type** is
+```
+(∨₆ S³) ∨ M(Z/7,3) ∨ M(Z/7,4),
+```
+where M(Z/7,d) attaches a (d+1)-cell to Sᵈ by degree seven. The cofiber has no hidden attaching map between the two Moore layers.
+
+Here is the general splitting argument in these degrees. Let C be this cofiber; it is simply connected because both endpoint spaces are, and H₂=0 makes it 2-connected. Hurewicz identifies π₃(C) with H₃(C). Realize the free basis by spheres and the order-seven generator by a sphere that extends across its degree-seven cell. This gives B=(∨₆ S³)∨M(Z/7,3)→C inducing an isomorphism on H₃. Using its mapping cylinder, the pair (C,B) is 3-connected and relative Hurewicz identifies π₄(C,B) with H₄(C,B)=Z/7. Its generator lifts to some a∈π₄(C), since π₃(B)→π₃(C) is an isomorphism. The element b=7a is in the image of π₄(B).
+
+By Freudenthal, π₄(B) is in the stable range. Each S³ contributes Z/2 there, and M(Z/7,3) contributes zero: in the stable sequence, multiplication by seven is bijective on the first stable stem Z/2 and injective on the degree-zero stem Z. Thus b has order at most two. Replacing a by a−b preserves its degree-four Hurewicz class and kills seven times it, because 7b=b. The new element extends over M(Z/7,4). Adding that map gives a homology equivalence from the asserted wedge, which is a homotopy equivalence by Whitehead. This argument relies on the odd degree seven; a two-primary attachment would not be removed in the same way.
+
 ## Exact replay
 
 The two outgoing-mask rows below retain all 15 or 16 addresses including the fixed sites. Every face is ordered by vertex label for the chain computation. The nonidentity rotation fixes no face setwise unless it fixes it pointwise: an invariant simplex with moved vertices would contain an entire cyclic seven-orbit. The quotient can therefore use simplex-orbit cells with the oriented boundary signs below, without a free-action assumption.
