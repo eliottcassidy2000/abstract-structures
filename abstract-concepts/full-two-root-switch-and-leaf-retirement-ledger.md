@@ -1,0 +1,7 @@
+# A full two-root switch pays for retiring its own pages
+
+Start with the [insertion-only two-root rule](https://github.com/eliottcassidy2000/math/commit/75e70be60dc5a2b72671eab2b989d8fd9b36ed41) and [cleared common-witness panels](https://github.com/eliottcassidy2000/each-problem/commit/5de1c70eca4f86bb848b0793ec07c7e4f2a7e193). A pair of new opposite spokes covers the old edges orphaned by either original tip arm. This is a same-order page switch, not just an insertion test.
+
+In the full switch, fixed exterior extras are checked first. The only remaining choice is which old arms to keep. Degree-zero tips are free. Each eligible leaf can share no remaining candidate with another retained leaf. The conflict classes are exactly sets of leaves at a high-degree tip and isolated two-tip contact edges, so one eligible arm per nonempty class is optimal. The gain is the number of retained arms. A closed contact graph of minimum degree two is the useful negative control: every spoke can be installed, but the net gain is exactly zero.
+
+[Proof and 4,164-panel replay](https://github.com/eliottcassidy2000/math/blob/3aef12199dc4c0e9003dc0c285f0ee832a39e4b3/research/erdos600_full_two_root_page_switch_exact_retirement_20261213.md). This puts leaf and fixed-witness information, not just common-neighbor totals, on the input side of the repair test. Partial switches and repairs spending other exterior edges remain outside the result.
