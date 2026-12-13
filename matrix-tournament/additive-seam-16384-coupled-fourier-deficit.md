@@ -1,6 +1,8 @@
 # The 16,384-row seam floor rises to 16,768,584
 
-The unrestricted **bracket is 16,768,584–16,769,024**. A subminimum board, if one exists, must have exactly 1,024 high-error directions counting zero. The lower bound combines Shannon's signed polar caps, Fermat's rectangle cancellation, Lagrange's coupled mean, and a new Fourier obstruction when the high directions nearly saturate their individual caps.
+> **Historical bound.** [The strengthened half-floor proof](https://github.com/eliottcassidy2000/math/blob/fb0f3d3381d7a53353a495d6ed593d9422a1a752/research/additive_seam_exact_16384_coupled_signed_caps_20261213.md) subsequently closed 16,384 at 16,769,024. The Fourier-deficit obstruction below is retained as an independent method at the weaker half input.
+
+With the weaker half input, the unrestricted **bracket is 16,768,584–16,769,024**. A subminimum board, if one exists, must have exactly 1,024 high-error directions counting zero. The lower bound combines Shannon's signed polar caps, Fermat's rectangle cancellation, Lagrange's coupled mean, and a new Fourier obstruction when the high directions nearly saturate their individual caps.
 
 ## Coupled count through 16,768,582
 
