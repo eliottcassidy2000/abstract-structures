@@ -24,3 +24,6 @@ Undo exponential tilting exactly:
 Pr(W>x_t+b/t) = exp(−I(t))/(tσ_t) ∫_b^∞ exp(−v) f_t(v/(tσ_t)) dv.
 ```
 Since tσ_t→∞, dominated convergence makes the integral e^(−b)/sqrt(2π). Taking a ratio at b and 0 proves the excess assertion. This describes the limiting local likelihood, not prime occurrence or the extremes of an individual finite-cap bank.
+
+
+**Joint marks after crossing the threshold.** The [conditioned Gaussian mark theorem](https://github.com/eliottcassidy2000/math/commit/551dd6be72dec33cc7532af06853b6eb315636ac) places the index-two Fourier reserve outside any prescribed compact mark windows. After conditioning, the tilt covariance B becomes B−ccᵀ/A, while the 1/t exponential overshoot stays independent. Two disjoint index-two counting bands, independent under the tilt, acquire strictly negative limiting covariance under the rare-event condition. Same density assumptions and limiting-wheel scope.
