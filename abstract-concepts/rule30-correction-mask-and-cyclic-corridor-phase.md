@@ -1,0 +1,9 @@
+# Ordinary Rule 30 correction mask: a cyclic corridor phase
+
+Read with the [complement-reset Rule 120 card](curried-reversible-hole-clocks-and-fibonacci-short-cycles.md), the [marked seam register](marked-register-cross-topic-index.md) and [Cauchy's forward gap law](https://github.com/eliottcassidy2000/math/commit/a1d58f6566b84069c95fa0288d7c24bce6616fb3). Here there are exactly three **ordinary** Rule 30 ticks after putting isolated holes x in all ones. The first tick makes the background zero; the second row, up to shift, is s=(shift^{-1}+1+shift)x, and the first nonlinear error mask is e_i=s_i s_{i+1}. Repeated complement-reset dynamics is a different carrier.
+
+**Inverse.** Each run of ones in e prescribes the sum of its two adjacent corridor bits (its length modulo 3). A corridor bit 0 means a chain of distance-two holes, and requires an even zero-run; bit 1 means a single long gap. A marked exterior fixes the bit on a line, recovering any finite seed. On a ring a nonconstant mask has at most a single alternating bit of ambiguity. The two phases exist exactly when all one-runs are 1 mod 3, all zero-runs are even, and the number of runs is even.
+
+**Distinguish the losses.** At width 12 there are 45 nonconstant masks with two preimages. For 21 the linear s reads already coincide; for 24 the e read specifically erases isolated s sites. The first type is precisely when all zero-runs have length two. The second can erase the number of original holes. This is an exact instance of a row-wise local decoder losing a global mark when one glues the boundary; it does not transfer Rule 120 counts or establish any theorem for unmarked tournament towers.
+
+[Proof, exact counts, and controls](https://github.com/eliottcassidy2000/math/blob/2496eff4d6c60238c2fae84f152af0e9e685a783/research/fermat_rule30_third_tick_correction_inverse_20261213.md).
