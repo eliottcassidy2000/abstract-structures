@@ -1,0 +1,23 @@
+# A marked K4 XOR and the odd-reset first-contact theorem
+
+Read the [archived four-vertex Walsh square](https://github.com/eliottcassidy2000/math/blob/b1bcb365843af6d029680d287f1bc022c08ec09a/07-reflections/tetrahedral-k4-haar-xor-cycle-bridge-codex-20260816.md) and [four-vertex cut-bit repair](https://github.com/eliottcassidy2000/abstract-structures/blob/55f7cb2cbc9a1bad4800983cf2e02c3a583aedf4/abstract-concepts/farey-fano-batch-xor-and-marked-k4-cut-code.md) before combining XOR responses. Use the [exact cap-two first-hit expansion](https://github.com/eliottcassidy2000/math/blob/dd114d872054720e8ea2ad9d6444546ed0ee2c02/research/gilbreath-cap-two-first-hit-phase-transfer.md) for the actual Gilbreath dictionary.
+
+## Literal oriented four-vertex XOR chart
+
+Fix a reference transitive tournament on ordered labels O,L,R,A. Given two input bits x,y, reverse exactly the arcs of the cut of the vertex mark vector (0,x,y,0). Relative to the same reference, O–L and O–R read x and y; L–R reads x XOR y. Adding two marked charts means XORing the two reversal masks, equivalently adding their cut marks with the same anchor. The four encoded states can also be drawn as the four vertices of the archived Walsh square. Keep the chart roles: the states 01 and 11 are the same unrooted tournament (both have sorted scores 1,1,2,2, which uniquely characterize the strong order-four class), but their XOR outputs are opposite. Unrooted type cannot be the output of this encoding.
+
+In a strip whose heights are at most two, mark each parent by parity p and height-two bit z. If either p is one, the next height-two bit is zero: the activation gate is closed. If both are zero, the marked child is the L–R edge read in the cut encoding on the two input z bits. The 00 no-contact state and 11 cancelled-contact state both give zero, but have distinct input-edge marks. This is what the tournament adds to the wall ledger; the gate and the actual integer cap are not encoded by swapping arcs.
+
+## Reset makes the first failure exact, at every width
+
+Take the half-gap array, let X_i(t) be its heights, and fix r≥1. Assume columns 0,…,r stay capped at two from a row t0 onward. Suppose **X_0(t0)=1**. Call a boundary time s≥t0 dangerous if
+```
+X_r(s)=2 and X_0(s),…,X_(r−1)(s) are all even.
+```
+Then the first subsequent height-two at column zero is **exactly s+r for the earliest dangerous s**. If there are no such contacts it never occurs. Width r need not be dyadic.
+
+Proof: The initial-row term of the first-hit expansion vanishes because every apex interval in that row starts at column zero and sees its odd bit. A boundary contact at s contributes at age k≥r only if every parity in the length k+1 top interval is zero, so a contact that is not dangerous can never contribute. A dangerous contact at its *first possible* age r has an all-even top interval, and exactly one first-hit path of length r, since every backward step must go right. Its coefficient is one. No strictly later contact has reached the left yet, and earlier nondangerous contacts contribute nothing. Hence the first dangerous arrival cannot be canceled. The proof is also valid for an externally supplied cap-two boundary trace: extend its parity to a full linear Pascal array by choosing the exterior initial digits successively (at each new boundary time the newest digit has coefficient one). The replay sampled 12,000 prescribed boundary strips, including 2,857 with a first hit.
+
+For actual primes, [the protected fixed-column parity theorem](https://github.com/eliottcassidy2000/math/commit/4405e388f228938b04bca7a6baa590ab06d9fe9b) gives infinitely many odd ticks in every fixed column. If one fixed column r eventually stays at height at most two, the archived cooling argument propagates that cap left. So **conditional on this single eventual cap, eventual Gilbreath is equivalent to having only finitely many dangerous boundary contacts in column r**: choose an odd reset arbitrarily late, and apply the first-hit statement. Infinitely many contacts cannot be rescued by cancellations; later cancellation inside one episode is compatible with having already failed. To prove the full conjecture, an earlier finite prefix still needs checking. Neither the eventual cap nor finiteness of dangerous contacts has been proved for the actual primes.
+
+This is strictly less geometry to certify than the whole orange-free wedge or disjoint full triangles. The same marked four-vertex XOR template applies wherever two aligned binary contributions meet: retain both inputs, a named origin, and the comparison gate if the integer update has one. Never treat a zero output or an unmarked isomorphism class as evidence that there were no incoming contributions.
