@@ -1,0 +1,5 @@
+# A dyadic primorial governs the top-cap tail
+
+[Exact survival product and asymptotic](https://github.com/eliottcassidy2000/math/commit/c687a71ed00be06679b464983d030d63c35708c7), following the [one-low-mark rectangle](gilbreath-top-cap-one-low-mark-rectangle.md). At sought depth t let B be its leading power of two. All odd primes through B+1 must divide M+1, because a prime omitted below that cutoff forbids the leading bit in both sides. Then one common split (B,t−B) handles the later vacancy factors. The cap-value density S(t) is a single CRT product, not a mixture over omitted primes.
+
+At t=B the product is exactly the reciprocal odd primorial through B+1. Across a shell log S(t)=−B+o(B), while the next-order normalized logarithmic correction at t/B→λ is −[λ log λ+(2−λ) log(2−λ)]/2. This produces a genuine dyadic tail split for uniformly sampled cap values; it is not a frequency law for actual consecutive prime cones.
