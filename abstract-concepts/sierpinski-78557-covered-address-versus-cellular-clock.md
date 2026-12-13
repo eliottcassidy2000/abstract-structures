@@ -1,0 +1,9 @@
+# Covered address versus cellular clock: 78,557
+
+Read [Fermat/Bott](../concepts/fermat-bott-clock/README.md), [the five-site Rule 90 / Petersen bridge](shifted-rule90-fermat-petersen-three-five-clock.md), [the earlier duality card](../concepts/curvature-and-duality/README.md), and [the simplex rank/36-cell forest archive](https://github.com/eliottcassidy2000/math/blob/main/05-knowledge/results/simplex_tournament_mod18_20261205/STAIRCASE-FOREST-FIVE-RANKS.md) together. These registers can use the same sizes without agreeing on operations.
+
+**Arithmetic.** At n = −9 the cover must use 37 (order 36) or 2137 (order 1068). Thus period 36 is least for the known multiplier; this does not classify smaller multipliers. In the 4 × 9 register, the final branch at 3,15,27 needs the marks 73,19,37, separately. These are the three children that the centered 3-adic odd Collatz step merges modulo 9. The sizes 2,3,6,18,36 encode either subgroup order or full group size in the cover, not simplex ranks.
+
+**Cellular loss.** On the full 36 sites, binary Rule 90 loses exactly the four rail bits by round two, while a unique missing address remains distinguishable. Ternary differencing instead makes a single hole uniform on its rail at round eight and erases it in round nine. These are linear tests of retained marks, not alternatives to the OR that certifies the prime cover.
+
+**Transfer tests.** The Schläfli assignment preserves duality, not planar incidences. A rooted tetrahedral index lets Pollock workers program residues; the global positive integral lift remains a separate requirement at the target summand budget. Binary coarse-graining identities persist at composite Fermat rungs and cannot by themselves decide Fermat primality. [Exact arithmetic and automaton replay](https://github.com/eliottcassidy2000/math/blob/8ff508290892345905ffeb05cd445071994541ee/research/ramanujan_sierpinski_78557_signed_gate_rule90_ternary_register_20261213.md).
