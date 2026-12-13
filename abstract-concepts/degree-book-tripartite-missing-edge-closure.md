@@ -1,0 +1,5 @@
+# Missing cross edges reveal the degree–book equality graphs
+
+Use [the exact ledger](degree-book-linear-ledger-and-three-slacks.md) first. In a tripartite equality graph, the graph of missing cross-color edges closes a two-step whenever its endpoints have different colors: otherwise those endpoints lie on a triangle missed by the middle vertex. Hence each missing-edge component using all three colors is complete tripartite. Regularity fixes its cell sizes; the common book cap forces equal cells and absorbs the remaining vertices. Without any three-color component, the same equations force no missing cross edges.
+
+[Proof and finite replay](https://github.com/eliottcassidy2000/math/blob/3cd3df9e78a087cfd837b19d8f48be8f7fe5e135/research/hardy-tripartite-equality-degree-book-rook-classification-20261213.md). Above Mantel the equality families within the tripartite lane are balanced complete tripartite graphs and equal-cell 3×t rook complements, t≥5. This does not force an arbitrary equality graph to be tripartite, yield a stability bound, or settle fixed-cap #600.
