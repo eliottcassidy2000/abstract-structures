@@ -35,3 +35,8 @@ for(let i=0;i<W.length;i++)for(let j=0;j<i;j++){
 }
 if(!obstruction||short.size!==117)throw Error('census');
 ```
+
+
+## Follow-through: separate the divisor and basis costs
+
+[The five-error plateau and full quotient frontier](https://github.com/eliottcassidy2000/math/commit/89bdc4c6cd0e90640d89b18b523055731e20dbb9) shows that two through five errors all cost 18 bits. The unique least-degree zero-collision quotient jumps to 21 for budgets seven and eight, and 23 for nine or more. Do not read zero-collision as a Hamming-distance certificate; the same 18-dimensional module admits several genuinely different basis costs.
