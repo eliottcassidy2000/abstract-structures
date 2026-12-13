@@ -43,3 +43,4 @@ One canonical directory per mathematical mechanism; add related experiments and 
 - [Historical cards by mechanism](structural-backfill.md)
 - [Dominant monomial squareclasses](dominant-monomial-squareclasses/README.md)
 - [Divisor symmetry and unit quotients](divisor-symmetry-unit-quotient/README.md)
+- [Prime-residue OR and Pascal pulses](../abstract-concepts/prime-residue-or-pascal-pulse.md)
