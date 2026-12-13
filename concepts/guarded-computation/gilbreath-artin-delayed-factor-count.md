@@ -34,3 +34,22 @@ in the fixed-θ limit. Indeed, the j choices of the marked factor change j! to (
 Using the source's factorial convergence of B to b and integrability of θ^(−δ) at zero, the number expectation is **δ log θ + O(1/θ)**. Subtract b under the integral and use u=θ−t: on u≤θ/2 the denominator θ−u≥θ/2 and ∫|B(u)−b|du is finite; on u>θ/2 factorial decay absorbs the remaining log θ. Replacing B(θ) in the denominator by b costs still less. The normalized missed log-mass expectation is **δ+O(1/θ)**, directly from δ/(θB(θ)) times ∫_0^(θ−1) B(u) du. These estimates are iterated limits, not claims uniform in k and θ. They quantify separately the number of labels that escape a fixed cutoff and how much of the factorization those labels carry.
 
 [Escaped log-mass beta law with its first correction](https://github.com/eliottcassidy2000/math/commit/ca3d483e2a468a1ee3b6291a62442fae92982649): the residual simplex face and the missing singleton faces give the explicit order-1/theta bias in every fixed beta moment. The count and log mass have limiting covariance delta(1−delta), despite independent Artin colors conditional on exposed sizes.
+
+## The count variance has a non-Poisson constant defect
+
+The second factorial moment in the same iterated limit is
+```
+E[J(J−1)] = δ²/B(θ) ∫_{t,u≥1, t+u<θ} B(θ−t−u) dt du/(tu).
+```
+This comes from choosing an ordered marked pair of distinct factors, just as the first moment marked one. For large θ replace B by b inside the integral with error O(log θ/θ): at sum s=t+u the integration density is 2 log(s−1)/s for s≥2. For s≥θ/2 it is O(log θ/θ) and |B(θ−s)−b| integrates to a constant. For s<θ/2 the factorial convergence absorbs even a squared logarithm. The denominator replacement costs less.
+
+The constant-density simplex integral equals (log θ)² minus
+```
+∫_{x,y∈[1/θ,1], x+y>1} dx dy/(xy)
+   = ζ(2) + O(1/θ).
+```
+To see the constant, integrate y first on the unrestricted triangle x+y>1 in the unit square to get ∫_0^1 −log(1−x) dx/x=Σ_{m≥1}1/m². The discarded edge strips each cost O(1/θ) since −log(1−x)/x is bounded near zero. The first-moment estimate above gives (E J)²=δ²(log θ)²+O(log θ/θ). Thus
+```
+Var(J) = δ log θ − δ² ζ(2) + O(log θ/θ).
+```
+The leading variance matches the mean, but their difference tends to a strictly negative constant, priced by the two-factor region exceeding the available log budget. This is separate from the covariance with the total escaped log mass, and relies only on the same cutoff asymptotic and order of limits.
