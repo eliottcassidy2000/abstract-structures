@@ -19,3 +19,11 @@ Every nonzero alternating form in dimension three has rank two. For each of the 
 Moreover all 64 lifts form one translation orbit of the dual affine flat arrangement. An ambient functional is specified by its two linear coordinates, and the map restricting it to every graph is injective in this family. Indeed, it must vanish on all (x,0) by taking a=0. For each nonzero x the possible second coordinates a x²+a²x sweep x³ times the trace-zero plane. Cubing permutes F₈^×, so those planes contain every nonzero second coordinate as x varies; the second functional must vanish too. There are 64 ambient choices, all producing legal translations, which exhaust the local torsor. This is a result about the local lift equations only, in a family independently ruled out for full covers.
 
 For any e, the same homogeneous alternating chart has row-weight formula 2^e−2^(e−r) if ell lies in the image of the rank-r alternating form, and 2^e otherwise. It is valid as a difference code even when the inhomogeneous legal-lift fiber is empty (as for e>=4 in this family).
+
+## Reciprocal addresses give a distance-q−1 affine evaluation code
+
+The [reciprocal-address chart](https://github.com/eliottcassidy2000/math/commit/4a5f1658a6c7b1116f6a6332232091818e94a5c1) represents the row functionals by field coefficients d+bi with Tr(bc)=1. Differences have trace-zero slope. If b is nonzero, exactly one row vanishes; for a nonzero constant difference, no row vanishes. Thus the exact row-weight enumerator is
+```
+1 + q(q/2−1) z^(q−1) + (q−1) z^q,
+``
+and the minimum distance is **q−1**, for q>=4. Any two unerased rows determine the candidate line; hence up to q−2 erasures are correctable. Up to q/2−1 adversarial row errors are uniquely correctable, sharply: enumerate lines determined by pairs of received rows with the required slope trace and choose the unique line with greatest agreement within that error budget. At q/2 changed rows there is already a received word compatible with two distinct valid lines (take a halfway split on the q−1 differing coordinates). This is a polynomial local-code decoder in the number of rows, again not a mixed-cover construction. In q=8 its distance seven is one better than the alternating chart's six, although neither chart finishes a full cover.
