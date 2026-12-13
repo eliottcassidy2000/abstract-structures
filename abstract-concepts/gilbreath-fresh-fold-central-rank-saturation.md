@@ -1,0 +1,3 @@
+# Central-rank separation controls saturation of a fresh fold charge
+
+For shortest step a and each central rank r of the other steps, compare the sum A_r of the r smallest with the sum B_r of the r−1 largest. Euler's universal charge can be attained only if A_r−B_r≥a. For a specific base z it is attained exactly when [z,z+a] lies inside [−A_r,−B_r] for some central r. This is a threshold-separation test on the marked Boolean cube, not a count of independent edits. The width of intersection gives a quantitative loss from equality. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/f336000a28ffd3bc7c3e997d5c8eedc1fff6206f/research/hardy_gilbreath_fresh_fold_charge_saturation_20261213.md). Inherited mixed terms and their prime-side propagation are separate.
