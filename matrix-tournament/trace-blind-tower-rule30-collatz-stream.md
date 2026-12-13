@@ -10,7 +10,7 @@ Use transitive T_5 as OFF. For ON, take the five-vertex tournament with increasi
 ```
 D(z)=1−4z³−3z⁴−2z⁵.
 ```
-All its traces are even by the logarithmic derivative, its fifth trace is 10, and its determinant mod two is 1+z⁴. The ON seed has two walks in the exceptional Hamilton excursion statistic, so its Hamilton lift by transitive blocks of size 2^a satisfies
+All its traces are even by the logarithmic derivative, its fifth trace is 10, and its determinant mod two is 1+z⁴. The ON seed has six walks in the exceptional Hamilton excursion statistic, or three after swapping the excursions, so its Hamilton lift by transitive blocks of size 2^a satisfies
 ```
 H_ON ≡ 1+2^(a+3) mod 2^(a+4),      H_OFF = 1,
 ```
@@ -37,7 +37,7 @@ function walk(W){
  for(const j of A[W.at(-1)])walk([...W,j]);
 }
 for(let v=0;v<n;v++)walk([v]);
-if(got.length!==2)throw Error("excursion parity");
+if(got.sort().join()!=="1241531,1531241,3153243,3243153,4154324,4324154")throw Error("excursion parity");
 let P=Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>+(i===j))),F=[0];
 for(let t=1;t<=n;t++){
  const Q=P.map(()=>Array(n).fill(0));
