@@ -80,3 +80,17 @@ Now restore the full numeric caps and keep site 9 at literal 1, as in the [weigh
 All other sites leave the cost at eight. In particular **any one of sites 32,39,40,41 is a permanent blocker in this model**: unlike the extra site 9 magnitude pin, this second pin is only on parity. The sites with any effect are necessarily in the intersection of the four published minimum supports, so only seven scans are needed when those supports are known. For site 43 the unique length-25, start-16 optimum gives cost ten. With both 43 and 1 protected it rises to 15; with 43 and 3 protected there is no escape. Both statements follow from the same fold with the relevant coordinate costs set to infinity.
 
 Replay: append `for(let i=0;i<n;i++){const f=[9,i],d=Math.min(small(f).best,large(f).best);if(d>8)console.log(i,d);}` to the linked source's verified code. This is another finite cap-box claim, not information about prime parity variations outside the guard.
+
+## Height promotions change which parity guards work together
+
+Use the [parity-and-promotion fold](https://github.com/eliottcassidy2000/math/commit/86d055481ea75f2f57632c90a74a5184d77344af), keeping literal 1 at site 9. The 16 subsets S of {32,39,40,41} give the following complete finite frontier. In each nonempty row the pair (height promotions, parity changes) is the componentwise minimum, and enlarging the promotion budget does not improve the parity distance:
+
+- If S is a nonempty subset of {39,41}: (1,3).
+- If S meets {32,40} but omits 41: (2,4).
+- If S meets {32,40}, contains 41, and omits 39: (2,6).
+- If S meets {32,40} and contains both 39 and 41: (4,6).
+- With no additional guards there are two nondominated pairs, (0,8) and (1,3).
+
+In particular one soft guard (41) increases the parity price of a hard guard from four to six without changing the promotion threshold. The other soft guard (39) can then increase the height price from two to four without changing the parity minimum. The two triples {32,39,41} and {39,40,41} thus give the entire four-guard protection. No two guards do. At the intermediate (2,6) threshold the fold selects only the length-35 interval starting at 10. At the (4,6) threshold it selects only the length-33 interval starting at 12. Thus guards can change which geometric window provides the escape, not just its cost.
+
+Replay using the linked code: replace its final loop with a scan of subsets of [32,39,40,41], calling frontier([9,...S],21). There are 21 cap-two sites, so that loop covers the entire feasible promotion range. This is a boxed integer-cone experiment only.
