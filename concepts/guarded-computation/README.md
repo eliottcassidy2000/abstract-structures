@@ -17,3 +17,6 @@ A short update gives neither cheap robust global reading nor an algorithm for ha
 - [Wall pulses and perpendicular staircase drops](gilbreath-moving-wall-pulse-staircase.md): a separated 1 on a certified binary wall pays one entire height tier.
 - [Sharp cooling rate for periodic walls](gilbreath-periodic-wall-sharp-cooling-rate.md): driver density prices a marked corridor, separately from its eventual clock.
 - [Joint prime-color filters](gilbreath-prime-color-filter-bank-saturation.md): row cancellation detects nonperiodicity even when each read separately can vanish.
+
+- [Marked parity toll as signed Young area](gilbreath-marked-toll-young-cut.md): local diamond exchanges fill a step-two interval for each fixed source.
+- [No-carry response spectra](gilbreath-no-carry-response-spectra.md): sharp parity erasure thresholds, reached by local triangles even between dyadic cuts.
