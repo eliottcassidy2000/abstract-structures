@@ -7,3 +7,6 @@
 - **Next cut:** height 2 remains. The new cap at cut 31 now licenses an extremal guard there, but the {0,2} graph starting at cut 2 does not see later height-3 ancestors.
 
 [Full proof, witness and independent replay](https://github.com/eliottcassidy2000/math/blob/b1cdd6349d5652e744ac8e516c69a69fcd090896/research/gilbreath_gap_ten_exact_height_three_wheel_cutoff_20261213.md).
+
+
+**The next cap has a different clock.** [Exact phase-graph pass](https://github.com/eliottcassidy2000/math/commit/b9575a05c3779302f23eb7582bcc0d4e2d92bc17): after cap two is reached at cut 31, a later height-two apex forces top normalized parity to be 32-periodic. Every 16-bit necklace on the 11-wheel has an acyclic phase graph; the longest viable walk is 35 gaps. Thus on 36 gaps or more the remaining address cannot have a shorter dyadic period. This uses the extremal lift plus the actual unit transition at each phase; it does not rule out the full 32-phase patterns.
