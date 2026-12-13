@@ -27,3 +27,51 @@ On the single seven-point action, even the restriction to the vector axis cannot
 **Exact replay.** Enumerating the 64 addresses gives 1,7,21,35 distinct subsets of weights 0,1,2,3. For each of the 168 invertible binary matrices g, apply g to the point positions, and replace (u,φ) by (gu,φ∘g⁻¹). Direct comparison succeeds on all 10,752 address/action pairs. The proof above gives the lower bounds without a census.
 
 **Transfer limit.** A six-bit coincidence does not identify the dynamics of flips. Nor does an equivariant address bijection between a split module and a nonsplit one preserve linear seams, sums, or Frobenius comparison. Use seven positions for the symmetric **set**, fourteen when transporting **addition** as well. This statement compares fixed finite carriers; it does not assert anything about the density of Farey matching obstructions or construct an absolute shtuka.
+
+## The sharp seven-position tradeoff: physical flips versus XOR
+
+The one-plane classification also makes the lost addition measurable. Normalize E(0)=∅ by complementing every output if needed. With the named point action, there are exactly 16 equivariant injections of the register into the seven-position cube. Each is the table above with an independent complement decision on its four nonzero orbit types.
+
+To see exhaustivity, a point stabilizer has point orbits of sizes 1,6 and a line stabilizer sizes 3,4. The orthogonal flag stabilizer has sizes 1,2,4 (choose x=e₁, φ=e₃*, and triangular matrices fixing the flag); to give an orbit of size 21 its subset must be the pair or its complement, since the other unions of these three point-orbits have larger stabilizer. For a nonorthogonal pair the stabilizer is GL(ker φ) with orbits 1,3,3: of the two triples, one is a line, with orbit seven, and the other is noncollinear, with orbit 28. Again only the specified triple or its complement fits. This also applies dually to the named line action, exchanging the two input registers.
+
+For each of the sixteen choices count the ordered pairs (x,y) for which E(x+y)=E(x)⊕E(y) and the edges in the single-bit flip graph induced by its image. The two criteria conflict:
+
+- Maximum XOR agreement is **1408/4096 = 11/32**. Both maximizing charts disconnect: the even-set chart has no single flips; the other chart has 56 flips in eight disjoint eight-vertex components.
+- Among connected charts, maximum XOR agreement is **820/4096**, attained by the radius-three ball (154 flips).
+- Maximum possible flips is **161**, attained by complementing just the pure-covector row from the table. It stays connected and has 778/4096 XOR agreement. Thus the radius-three chart is not optimal for number of flips, even though it is best for XOR among connected charts.
+
+Bit-order in the following replay is vector, covector, orthogonal mixed, nonorthogonal mixed. It depends only on the elementary encoding above.
+     
+```js
+const A=Array.from({length:64},(_,i)=>i),P=[1,2,3,4,5,6,7];
+const par=x=>(0x6996>>x)&1;
+const word=S=>S.reduce((a,x)=>a|1<<(x-1),0);
+function rec(i) {
+ const u=i&7,f=i>>3;
+ if(i===0)return [0,0];
+ if(!f)return [1,word([u])];
+ if(!u)return [2,word(P.filter(x=>!par(f&x)))];
+ if(!par(u&f))return [3,word(P.filter(x=>!par(f&x)&&x!==u))];
+ return [4,word(P.filter(x=>par(f&x)&&x!==u))];
+}
+const rows=[];
+for(let c=0;c<16;c++){
+ const E=A.map(i=>{const [k,w]=rec(i);return w^((k>0&&(c>>(k-1)&1))?127:0)});
+ let agree=0,flips=0;
+ for(const x of A)for(const y of A)agree+=+(E[x^y]===(E[x]^E[y]));
+ const seen=new Set(E),sizes=[];
+ for(const x of E){
+   for(let b=0;b<7;b++)if(E.includes(x^(1<<b)))flips++;
+   if(!seen.delete(x))continue;
+   const C=[x];for(let j=0;j<C.length;j++)for(let b=0;b<7;b++){
+     const y=C[j]^(1<<b);if(seen.delete(y))C.push(y);
+   }sizes.push(C.length);
+ }
+ rows.push([c,agree,flips/2,sizes]);
+}
+if(Math.max(...rows.map(x=>x[1]))!==1408||
+   Math.max(...rows.filter(x=>x[3].length===1).map(x=>x[1]))!==820||
+   Math.max(...rows.map(x=>x[2]))!==161)throw Error("not the sharp census");
+```
+
+The independent [Euclid radius-three construction and even chart](https://github.com/eliottcassidy2000/abstract-structures/blob/ed37027801316346da488f520bae97d06397de40/abstract-concepts/farey-fano-registers-tiling-cube-equivariance-gap.md#a-connected-optimal-width-chart-the-radius-three-ball) and [Lagrange sharp-width analysis](https://github.com/eliottcassidy2000/abstract-structures/blob/856e4aaa82b28727f8e26cbc73e7895b8f97a106/abstract-concepts/farey-fano-seven-addresses-fourteen-linear-coordinates.md) were reported concurrently. This calculation specifies the next tradeoff within seven point coordinates rather than duplicating their width result.
