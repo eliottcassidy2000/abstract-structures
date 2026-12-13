@@ -1,0 +1,7 @@
+# Compatible gcd owners: decision complexity versus density
+
+**Carrier.** One delayed residue rule per distinct modulus. Two compatible cylinders meet on a gcd face; charge that gcd once at one owner for each pair. This yields [a sufficient log-density criterion](https://github.com/eliottcassidy2000/math/commit/d543a740d6ebda8dda860c3f10898354cb7fdfb8), not the unrestricted Erdős #25 conclusion.
+
+**Move and mark.** Color an edge by its gcd; repeated occurrences of the same color cost one slot at their owner. A saturation block forces the remaining owner slots at selected rows. CRT uses actual color primes on edges and separate blocker primes to make every nonedge incompatible. This preserves prime compatible gcds even though moduli are squarefree products.
+
+**Exact boundary.** [One owner label is a 2-SAT condition](https://github.com/eliottcassidy2000/math/commit/8831b1a40bea324b69888af4d3b53fa91e48670c). [For every fixed budget at least two, the exact finite decision is NP-complete](https://github.com/eliottcassidy2000/math/blob/4fc11af4e66f01d4fc0d8792476aa52043fd8b12/research/erdos25_owner_budget_two_np_complete_squarefree_crt_20261213.md) even for bipartite compatible graphs. The hard boards remain feasible fractionally at the same budget; the integral search loses that information. Keep the fractional LP or a special orientation when sufficient. Neither hardness nor the fractional gap is a hardness result for the density itself.
