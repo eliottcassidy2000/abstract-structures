@@ -1,0 +1,31 @@
+# Gaussian fluctuations for random tournament balancing distances
+
+The [random equality theorem](https://github.com/eliottcassidy2000/math/blob/18f1c84aacea64474b4e744f810dba785e547388/research/random_tournament_gap_vanishes_at_balanced_layer_20261213.md) gives the common leading scale of the physical blue/black and single-arc distances to balanced scores. There is also an exact next-scale statement.
+
+**Theorem.** For a uniformly random **labeled** tournament, let L_n,D_n be the two distances to maximum cyclic triangles. Put
+```
+m_n = n^(3/2)/(2 sqrt(2π)) − 1_(n even) n/4 .
+```
+Both (L_n−m_n)/n and (D_n−m_n)/n converge in law to a centered normal with variance **(1−2/π)/16**. The even-order correction really is order n, the same scale as the fluctuations. This is about random labeled tournaments, not a law for uniform unlabeled classes or for the actual walk trajectory.
+
+## A method-of-moments Gaussian limit despite common edges
+
+Write S_i=sum_(j≠i) epsilon_ij, with antisymmetric signs epsilon_ij independent over unordered pairs, and put X_i=|S_i|. Then
+```
+n^(−1) sum_i (X_i−E X_i)  ⇒  N(0,1−2/π).
+```
+For a fixed moment of order k, group a tuple of indices by its distinct vertices, and condition on the tournament induced by those vertices. The remaining partial score sums at the chosen vertices now use disjoint independent edge sets. Every internal score shift is bounded by k.
+
+If a vertex occurs once in the product, its conditional centered expectation is O_k(n^(−1/2)). Indeed for symmetric external sum S and bounded shift u,
+```
+E|S+u|−E|S| = E[(|u|−|S|)_+] = O_k(n^(−1/2)),
+```
+by the central binomial point bound, and the unconditional mean averages the same shifts. A vertex of multiplicity j>=2 has conditional centered absolute moment O_k(n^(j/2)) by the usual bounded-sign moment estimate. For s singleton groups and b repeated groups, the normalized contribution from all tuples of that type is therefore O_k(n^(b−k/2)). It vanishes except when every group has multiplicity two. On those pairings the conditional centered second moment, divided by n, converges uniformly over the finitely many shifts to 1−2/π (the absolute standard normal variance). The pairing count gives exactly the Gaussian moments. As an additional finite check on the scale, two distinct absolute scores are independent: conditioning on their shared edge leaves independent external sums, and flipping the shared sign does not change either absolute law.
+
+## Translate the score fluctuations to both walk metrics
+
+At odd order the score-transfer formula gives L_n=(1/4) sum X_i. At even order there are n/2 high and n/2 low target scores, one half-unit above or below the mean score. Let P be the number of originally above-mean vertices. Assign target signs agreeing with original deviations wherever possible. Exactly |P−n/2| target signs must disagree, and each disagreement costs one additional unit of absolute score deviation. Hence
+```
+L_n = (1/4) sum X_i − n/4 + (1/2)|P−n/2|.
+```
+The indicators defining P have nonpositive pair covariances: conditional on their shared edge the two external sums are independent, and the two conditional success probabilities move in opposite directions. Thus Var(P)<=n/4 and the last term is O_P(sqrt(n)). Finally the elementary central-binomial expression for E|S_i| and Stirling give n E|S_i|/4 = n^(3/2)/(2 sqrt(2π)) + O(sqrt(n)). This yields the claimed centering and variance. By the linked equality theorem, D_n=L_n with probability tending to one, so the same limit applies to D_n.
