@@ -8,3 +8,6 @@
 - **Boundary:** the Cramér result implies eventual confinement against every positive linear slope in that model. It does not prove the stronger prime assertion, nor does a random exception imply a counterexample for primes.
 
 [Proof and exact parity replay](https://github.com/eliottcassidy2000/math/blob/49178e3e0d8139937243e5712d06fa1e4a890d6c/research/gilbreath_perpendicular_random_staircase_and_parity_ghosts_20261213.md) · [Owner staircase sketch](https://app.slack.com/archives/C0CR5PHT4LR/p1797196945104729).
+
+
+**Separate a genuine arithmetic schedule from a random lower roof.** [Aligned prime-wall ticks](https://github.com/eliottcassidy2000/math/commit/undefined) use the last phase in each dyadic block; Shiu supplies infinitely many of these odd ticks on each fixed wall. The block XOR has a stricter adjacent transition-phase condition and should not be substituted for the final tick. [Three-cut spectral corridor](https://github.com/eliottcassidy2000/math/commit/21d8607fdf77aef121aa809f84d41d2bf7690ad2) proves a random-model orange cell at any depth below 1.0335 log i in every eventually large dyadic annulus: pay a constant startup fee and constrain cut three, not cut one. The first result still needs a literal binary wall for the prime application, and the second is a random lower roof only.
