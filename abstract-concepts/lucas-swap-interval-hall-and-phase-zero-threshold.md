@@ -1,0 +1,7 @@
+# Lucas rejection: interval Hall and the Fourier phase threshold
+
+[Full radius proof](https://github.com/eliottcassidy2000/math/commit/3153d406be75d6f72b1f91aa1b299b57db8055e3). For two separated length-a end blocks and near-balanced weight, quotient swaps by occupancies. The orbit-to-orbit graph is empty or biregular, so exact flow lifts by matching integrality. Feasible destinations for a cold class form an interval in the hot incomplete-end occupancy. This reduces Hall to contiguous sets. All nonisolated cold words are matched for each fixed subcritical radius r, and precisely the end occupancies both below a−r are lost.
+
+[Phase-zero proof](https://github.com/eliottcassidy2000/math/commit/f4428295308c49e1c6c3f9f88dde8f9b4c0178b8). A different model, full tiling, has a signed one-tile polynomial with one negative top coefficient. Adjacent positive coefficients control phase dispersion. At fair bias the unit-circle maximum is off axis for pairs but locks to phase zero for every length at least three, with exact rejection base 1−2^(1−a). For arbitrary fixed interior bias the same comparison gives phase-zero locking for sufficiently large a. This rates unrestricted fair rejection, not finite swap cost.
+
+**Reuse:** topology of allowed neighbors helps to prove finite matching, while the signed polynomial determines the unrestricted rate. Do not infer locality from a spectral rejection bound, or infer prime behavior from exchangeability.
