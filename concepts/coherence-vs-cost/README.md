@@ -19,3 +19,5 @@ Coherence does not make independently cheapest cuts compatible. Retain excess id
 
 - [Delayed congruence envelope collapse](delayed-congruence-envelope-collapse.md): replace redundant replicas before solving conditional ownership on the surviving classes.
 - [Many-target stopping on a matching](noisy-prime-parity-planar-many-targets.md): the required parity gluing can carry MaxCut even without physical signed cycles.
+
+- [Noisy parity column defect syndrome](noisy-parity-column-defect-syndrome.md): retain a small joint syndrome for arbitrarily many high-incidence pairs, then solve the residual T-join.
