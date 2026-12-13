@@ -1,0 +1,5 @@
+# Bounded local second moments can replace a zero-one law
+
+First retain the phase: reduce each compatible modulus q on a fixed residue cylinder mod Q to q/gcd(q,Q), then count in that conditional law. A divergent subfamily with bounded relative second moment gives a positive limsup chance in that cylinder. If a point keeps seeing such certificates at arbitrarily fine scales, with some positive lower chance along those scales, martingale density makes the global limsup value one there. The bound, scales and witness subfamilies can vary by point. Do not infer a global zero-one law from positive measure in one cylinder.
+
+[Proof and separation example](https://github.com/eliottcassidy2000/math/blob/d33835aa1a2cd18b0f9b4238d885f92467099343/05-knowledge/results/erdos25_conditional_cylinder_second_moment_erdos_20261213.md). Different dyadic fibers use different recurring hub primes, with leaves drawn from the same set of primes used as hubs. Trying to remove all hubs globally by reallocation leaves only nonsummable unit-private rows. This is an alternative coverage input for a restricted activated-density theorem, not a solution without endpoint control.
