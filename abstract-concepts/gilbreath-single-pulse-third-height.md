@@ -1,0 +1,3 @@
+# A single-pulse reverse wall has a forbidden band
+
+Combine the [Hadamard single-pulse model](https://github.com/eliottcassidy2000/math/commit/a92b248f9edaa1722eee7bf09f16c6781f99bc04) and [the integer K4 toll](gilbreath-reverse-first-integer-toll.md). At width n, a wall word with its only 1 at k, with m=min(k,n-k)>=3, has three greatest compatible endpoints C(n,k), C(n,k)-2, C(n,k)-2m. The first cheap action is on the right rim. The next can either start from the untouched cone or follow that one cut; their exact combined prices are governed by the two distances from the pulse to the ends. [Proof on main](https://github.com/eliottcassidy2000/math/commit/41bf2ea05aa902b679d57fcef6e3065298c19cd2). No prime input or cap is assumed.
