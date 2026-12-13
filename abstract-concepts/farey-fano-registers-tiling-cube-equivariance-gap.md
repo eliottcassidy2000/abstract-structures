@@ -8,4 +8,21 @@
 
 There is a useful limit to that failure. Restrict to a seven-cycle g. In a labeling by consecutive powers of g, the binary cyclic code of even words does split: t⁷−1 factors as (t−1)(t³+t+1)(t³+t²+1) over F₂, so the two degree-three registers are recovered by the Chinese remainder map. That models the single rotation, not all projective relabelings.
 
-**Full symmetry with two Fano boards.** Evaluate the U* coordinate on all seven nonzero vectors of U and the U coordinate on all seven nonzero covectors. The resulting length-14 binary code is equivariant for the coordinate permutations and records each register separately. The weight of a nonzero pure word is 4, and of a mixed word is 8. This is an explicit encoding, not a claim of optimal 14-coordinate size, not a map of Farey matching graphs to tournament flip graphs, and not an extension of the fixed-host Erdős result.
+**Full symmetry with two Fano boards.** Evaluate the U* coordinate on all seven nonzero vectors of U and the U coordinate on all seven nonzero covectors. The resulting length-14 binary code is equivariant for the coordinate permutations and records each register separately. The weight of a nonzero pure word is 4, and of a mixed word is 8. This is an explicit encoding, not a map of Farey matching graphs to tournament flip graphs or an extension of the fixed-host Erdős result. Its sharpness under linear permutation reads is proved below.
+
+
+## Sharp coordinate budgets: seven for addresses, fourteen for linear reads
+
+In fact **seven** is enough to keep all projective symmetry if addition need not be kept. Let P be the seven nonzero vectors of U, and for λ≠0 let A be the four points with λ=1, B the three nonzero points with λ=0. Send the pair (x,λ) to the even subset in this table:
+
+| Condition | Even subset of P |
+|---|---|
+| x=0, λ=0 | empty |
+| x≠0, λ=0 | P minus {x} |
+| x=0, λ≠0 | A |
+| x≠0, λ≠0, λ(x)=0 | B minus {x} |
+| x≠0, λ≠0, λ(x)=1 | B union {x} |
+
+The map is visibly equivariant. The two-point output recovers x as the sum and B as the third point on the line; the four-point outputs from x=0 sum to zero and those from λ(x)=1 sum to x, so that case also recovers B and λ. The six-point cases recover the omitted point. Thus this is an equivariant bijection onto the 64 even subsets (checked independently on all 168 group elements and 64 inputs). The cube obstruction above proves optimality at seven for equivariant address encodings. It does not preserve addition: even for two pure vector words, the symmetric difference of their six-point outputs is a two-point word rather than a six-point word. Nor does it preserve single flips: the even half has no single-bit edges.
+
+By contrast **fourteen is necessary** for a linear injective read with symmetry acting by coordinate permutations. For such a map, a coordinate in an orbit with stabilizer H is an H-invariant linear functional on U ⊕ U*. If the orbit size is not divisible by seven, then (because |G|=168) H contains an element of order seven. That element has no nonzero fixed vector or covector: for example its minimal polynomial on U is one of the irreducible cubics above. Thus those coordinates give zero. Below 14 positions there can be at most one useful orbit, of length seven, and its stabilizer has order 24. It cannot fix both a nonzero vector and a nonzero covector. Indeed each separate stabilizer has order 24, and the point stabilizer permutes the nonzero covectors in orbits of sizes three and four, according to their value at that point. So the coordinate vanishes on at least one entire summand, and every translate does too. Two seven-coordinate blocks as above attain the bound. This proves optimality for linear reads with positions permuted by the group, not for other kinds of action on coordinates.
