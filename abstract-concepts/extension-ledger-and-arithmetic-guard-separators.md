@@ -13,7 +13,7 @@ On the board with only chord 14 backward, paths 1234, 2341, 2413, 3412, 4123 hav
 5 9 11 11 13 13 15 15
 5 9 11 11 11 13 13 15
 ```
-Replay: for each x force x→5, enumerate the other three contacts, and count paths by (D(S,v)=\sum_{u\in S\setminus\{v\}:u\to v}D(S\setminus\{v\},u)), with singleton value 1. See the [independent replay](https://github.com/eliottcassidy2000/math/blob/e116f3764b5e7610518b57579f61f6a5df22e1ba/research/metagraph_four_fibers_endpoint_growth_square_graceful_20261213.md).
+Replay: for each x force x→5, enumerate the other three contacts, and count paths by the subset recurrence `D(S,v) = sum of D(S − {v},u) over u in S − {v} with u → v`, with singleton value 1. See the [independent replay](https://github.com/eliottcassidy2000/math/blob/e116f3764b5e7610518b57579f61f6a5df22e1ba/research/metagraph_four_fibers_endpoint_growth_square_graceful_20261213.md).
 
 ## Forward and reverse
 
