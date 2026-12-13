@@ -1,0 +1,11 @@
+# Disjoint interval hulls and odd-product bridge colors
+
+**Geometry.** A full-input tile is an interval together with all its subintervals. In a disjoint layer, any connected overlap component of required intervals forces one tile equal to its hull (or a larger one). For a positive slope the hull's apex is the only outer-boundary test. The actual prime array fails even the weak unit-slope one-layer format by prime 1033. A bounded multilayer assignment has an infinite extension exactly when every finite prefix does, by finite branching, but a mere pointwise slope bound cannot supply a layer budget.
+
+**Arithmetic.** In one odd-prime multiplication table, keep vertex squares and product bits across consecutive nonzero residues, including jumps over zeros. On a fixed comparison tape, precisely the bridges of length at most D are necessary and sufficient for squares through depth D. The cone spanning a single bridge is its first possible witness. Compare the signed one-eighth multiplication wedge and the knight tour: a missing bond allows independent sign flips of its two components. Square-sum splicing has a separate degree-two port constraint, not an inferred numerical identity.
+
+**A literal orange subdivision at bounded height.** The existing Pascal parity and the new square color together determine the exact height on 0≤h≤p: distinct nonzero square roots in this interval sum to p and hence have opposite parity, while 0 and p also have opposite parity. The first cap where this fails is p+1; p−1 and p+1 give the same pair. For example mod 5 at cap 5, the orange heights 2,3,4,5 have respectively (parity,square)=(0,4),(1,4),(0,1),(1,0). With no cap, or after independently forgetting signs at several odd factors, the same claim fails.
+
+**Failure check.** Two actual consecutive-prime blocks have equal top squares, nearest products and first comparison signs mod 5, but second apices 0 and 3. Thus immediate-neighbor colors do not close the integer recurrence. Keep arithmetic bridge marks separate from geometric layer colors.
+
+[Proof, actual-prime obstruction, and finite square-sum replay](https://github.com/eliottcassidy2000/math/blob/32066fa9950e5a15bcc69a9ef3ec3dc3e448f723/research/fermat_gilbreath_disjoint_staircase_and_odd_product_bridges_20261213.md).
