@@ -1,0 +1,8 @@
+# Balanced thick fibres use one marked center per contact
+
+- **Carrier:** a tripartite triangle chart with a≥3 centers, and two large shores. Every physical edge accepts from 1 to K pages, K≥2.
+- **Charge:** for a vertex carrying s center marks, each cross edge with intersection x receives endpoint charge x(γ−s)/(Ks). The symmetric price is γ=(K+2)⌊(a+1)²/4⌋/(a+1), with unique tight type sizes floor/ceiling of (a+1)/2 and overlap exactly one.
+- **Rigidity:** for a declared mark i in type S, the opposite type is the complement of S with i put back. Exchanges of one center connect the type graph. Equality therefore forces identical multiplicities throughout a size orientation and K-regular simple contacts at every type pair. Mirroring mixes the two size orientations and fills the central aspect ratio interval. Even-center balanced charts have a strict divisibility requirement, for example multiples of ten starting at twenty for four centers and cap two.
+- **Marked deficit:** empty types, unused page slots and non-tight cross edges pay separate costs, giving stable type counts at bounded deficit. This is a local result complementing [asymmetric three-center charges](reciprocal-type-charges-for-triangle-fibres.md), [fibre independence at fixed mass](unique-page-fibre-factorization-and-thin-capacity.md), and [physical support accounting](grid-shield-addresses-and-hidden-page-helpers.md). It does not fix the fibre weights across a dense host.
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/12f5eabf5a59ff111c78f79d17d5e79169c74004/research/erdos600-balanced-thick-fibre-capacity-all-centers.md).
