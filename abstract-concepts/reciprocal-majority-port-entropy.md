@@ -1,0 +1,5 @@
+# Count the mutual permissions, not the individual port labels
+
+Start from the [one-port equality card](farey-odd-link-blowup-one-port-entropy.md) and compare [template repair](odd-link-blowup-edit-stability-from-port-types.md). When a bit may vary only with permission from both endpoints, the exact free budget is the sum of products of the opposing port populations. A budget close to maximum forces reciprocal-majority partners. On odd-link blowups these partners form a perfect matching, and the majority classes have fixed, uniform backgrounds. One exceptional clone cannot change a nonmatching block alone; two exceptions incur almost two full rows of entropy loss. This gives an exact chart prefactor with an exponentially small relative remainder, not just the quadratic rate. The tetrahedron at two clones supplies a counterexample to an exact all-chart classification.
+
+[Proof and finite control](https://github.com/eliottcassidy2000/math/blob/2c0bbb4c76d5d69407dbc05da8052631dbbe0ed3/research/odd_link_blowup_exact_entropy_prefactor_20261213.md). Do not apply this transfer to undirected book repair without proving the endpoint-permission hypothesis.
