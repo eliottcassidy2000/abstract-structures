@@ -11,3 +11,6 @@ Coherence does not make independently cheapest cuts compatible. Retain excess id
 [Originating atlas entry](../../cards/kaczynski-observation-gluing-atlas.md).
 
 - [Central loss wall strata](central-loss-wall-strata.md): freeze the short chamber coordinate before stabilizing along the long one; affine quotas become finite congruence tests.
+
+- [Bridge set cover by single-charge compression](bridge-set-cover-single-charge-compression.md): pay one cut, and factor its bounded charge rather than the enormous common modulus.
+- [Dyadic slack path packing](dyadic-slack-path-packing.md): disjoint binary slots decide exact saturation, and the slack register records where an early shortfall propagates.
