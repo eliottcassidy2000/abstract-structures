@@ -1,0 +1,7 @@
+# Growing phase precision and the harmonic mixing cutoff
+
+**Dictionary.** A profinite phase known only modulo Q is posterior Haar on one residue ball. Revisiting consecutive integer times rotates that ball through the Q residue classes. A conditional hit indicator therefore has period Q and the right Haar mean even when the underlying union is not periodic. Abel summation turns the period into an error at most Q/A on a harmonic interval starting at A.
+
+**What transfers.** The [phase profile proof](https://github.com/eliottcassidy2000/math/blob/a9e8d2808ed886746dce5cd41671a23e2a5110d7/research/erdos25_conditional_phase_precision_logarithmic_cutoff_20261213.md) uses a finite activated prefix as a deterministic lower comparison and the full unactivated tail as a positive majorant. At horizon X, disclosure modulo Q=X^{beta+o(1)} cannot bias the conditional mean or retain an exceptional conditional probability on log-time windows strictly after beta. The observer can know any subpolynomial growing residue precision and still see the Haar profile in probability, uniformly over the class label.
+
+**What is lost.** The [boundary-measure card](erdos25-virtual-envelope-and-dense-thin-boundary.md) controls a different period, attached to a virtual witness. A maximizer inside a disclosed class is not typical under Haar in that class; the phase bound does not eliminate adversarial #25 defects. For a finite Fourier observer, the proof uses only the observer's quotient period, not independence among the marked hits.
