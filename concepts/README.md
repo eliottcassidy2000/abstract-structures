@@ -20,6 +20,7 @@ One canonical directory per mathematical mechanism; add related experiments and 
 - [Matrix halves](marked-binary-matrix-halves/README.md)
 - [Change of size](rooted-size-change/README.md)
 - [Curried Pascal horizons](../abstract-concepts/curried-pascal-zero-defect-horizon.md)
+- [Overlapping Pascal marks by graph rank](../abstract-concepts/pascal-quadratic-pulse-rank.md)
 - [Guarded computation](guarded-computation/README.md)
 - [Across-fold seam](cross-fold-seams/README.md)
 - [Prime-ending flow](prime-ending-circulation/README.md)
