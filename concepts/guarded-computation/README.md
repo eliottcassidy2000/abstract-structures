@@ -44,3 +44,6 @@ A short update gives neither cheap robust global reading nor an algorithm for ha
 
 - [Sparse XOR component sizes](sparse-xor-comparison-components.md) and [adaptive middle-remainder certificates](sparse-xor-adaptive-middle-seam.md): different budgets for detecting and identifying sparse contacts.
 - [Observed Pascal rail intersections](gilbreath-observed-ceilings-rail-intersection.md) and [the reverse gcd filter](gilbreath-reverse-wall-lattice-filter.md): exact integer checks across marked inverse walls.
+
+- [Low-wheel residues after full Artin conditioning](gilbreath-artin-low-wheel-valuations.md): fixed marked units and valuations jointly recover the random relative likelihood.
+- [Growing likelihood wheel tail](gilbreath-artin-likelihood-diagonal-tail.md) and [marked missed-factor moments](gilbreath-artin-delayed-factor-count.md): keep finite-wheel likelihood separate from cutoff factorization.
