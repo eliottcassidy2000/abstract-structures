@@ -14,6 +14,8 @@ Write the centers as p+210k for k in A, and take the base progression to have p 
 | 0, 31, 44, 50, 83 | 155,033,568,690 | 11:3, 13:12, 19:15, 43:19, 71:44, 89:50 |
 | 0, 715, 1430, 2145 | 30,030 | 11:3, 13:8 |
 
+In the convention of [Fermat's free-progression note](https://github.com/eliottcassidy2000/math/commit/496fd00e530d28b5efd35420d842b28ab5d44e4f), **divide every modulus in the table by 210**. In that convention the wheel restriction is left to the prime core rather than built into the progression. Removing 2,3,5,7 from the modulus cannot affect collar compositeness: at any residue compatible with the core, none hits a collar. Local admissibility still holds because A is a multiple-of-210 center-offset pattern, with an allowed residue 47 at those four primes. Conversely attaching the wheel by CRT costs exactly 210. The cheapest dilated modulus is thus 143 in the free convention.
+
 The second triple shape has the same diameter as the first and costs almost three times the modulus. The last row is a much looser AP, but its centers agree mod 30,030 and share the entire certificate. For the tight two-center cluster the winning prime 211 really does double duty: the collar offsets −36 and 386 differ by 422. The other two collar offsets differ by 418 and can share 11.
 
 ## Proof
