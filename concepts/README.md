@@ -47,3 +47,4 @@ One canonical directory per mathematical mechanism; add related experiments and 
 - [Prime-residue OR and Pascal pulses](../abstract-concepts/prime-residue-or-pascal-pulse.md)
 - [Gilbreath staircase address versus survival](../abstract-concepts/gilbreath-staircase-address-survival.md)
 - [Disjoint Gilbreath triangles and marked odd colors](../abstract-concepts/gilbreath-disjoint-triangles-odd-phase-colors.md)
+- [Cap-three Gilbreath pulse and dyadic delay](../abstract-concepts/gilbreath-cap-three-single-contact-dyadic-delay.md)
