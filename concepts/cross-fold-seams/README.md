@@ -21,3 +21,5 @@ A coarse circuit read may not fix a cross-phase address; read the seam directly.
 - [Mixed-wheel circular window decoding](mixed-wheel-circular-window-decoding.md): separate wheels may miss different route coordinates; one parity window repairs the surviving modulo-3 ambiguity.
 
 - [Projective parity repair budget](projective-parity-seam-budget.md): one parity read forces the full projective bank; extra reads sharply lower the physical footprint.
+
+- [Near-full parity chain criterion](near-full-parity-chain-criterion.md): zero-lap rank, nonzero-lap finite-state test, and six-block padding.
