@@ -1,0 +1,5 @@
+# Mixed label and gap reads form a parity join
+
+The [adaptive corner star](gilbreath-cap12-adaptive-sensitive-star.md) prices each read type separately. After a certified binary cut, gap parity is an edge of the path of prime mod-4 colors, while a label read connects its vertex to ground. The target is the parity boundary of the Lucas runs. Thus the weighted linear problem is a parity join; along any exact adaptive transcript the same span condition holds. Uniform prices let each run buy all its edges or two endpoint labels, and terminal spacing proves this optimal.
+
+The cap-twelve star gives the same mixed optimum even in the congruence model: at cut 68, each of four terminal pairs costs the cheaper of one gap and two labels. Its endpoint pair also shows why unique-site reads cannot tolerate one adversarial error even when both types are fully exposed. [Proof, Pareto curve, and replay](https://github.com/eliottcassidy2000/math/blob/e05a8b12ea93c000cbfa0c3f37c9e351204d40fd/research/gilbreath_mixed_prime_colour_gap_read_pareto_20261213.md). This does not prove an arithmetic read lower bound at every other depth.
