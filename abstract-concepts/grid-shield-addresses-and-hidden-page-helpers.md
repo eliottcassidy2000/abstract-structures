@@ -1,0 +1,9 @@
+# Grid addresses do not count their page helpers
+
+Start with the [active witness addresses](https://github.com/eliottcassidy2000/math/commit/29c913598c062f67fca9380acd08d29c03397964), [entropy incidence bound](https://github.com/eliottcassidy2000/math/commit/65f091afca939c195bbe8cdf5df2ba709912d474), and [induced-matching page supports](private-tip-spoke-capacity-list-strong-edge-coloring.md).
+
+Names and physical vertices are separate registers. A page on a marked incidence has an exterior edge joining its address vertex to the supporting vertex. The unique-page condition lets an edge between two address vertices pay twice, and an edge from an address to a different active vertex pay once. A supporting vertex that sees only one marked site can be used only once. Moreover if a helper sees a tip with w actual addresses out of N, it can be adjacent to at most N−w+1 addresses: their intersection would otherwise put two pages on the helper–tip edge.
+
+Thus when both address pools are nearly minimum, a shield with only linearly many exterior vertices still needs (1−o(1)) times the number of tips in **active helpers outside the two address pools**. If it has o(number of tips) active vertices in total, the alternative is a distinct singly adjacent helper for nearly every necessary incidence. Shared-helper constructions use that first budget; a skinny grid, sparse exterior adjacency, or a single private-to-grid neighbor does not by itself justify a legal repair.
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/0afa2ca9c0778b7e7924f3f12d7e861f24d4b400/research/erdos600_small_address_grid_shield_support_vertex_tradeoff_20261213.md); compare [linear support via deletion shadows](https://github.com/eliottcassidy2000/math/commit/d7a69230b6e56fe51c4d7666292a1911c47e02b9). This is a resource lower bound, not a conclusion about arbitrary extremizers.
