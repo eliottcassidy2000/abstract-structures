@@ -13,3 +13,6 @@
 
 
 **Binary entry closes at cut 46.** [Two-frontier hot-word enumeration](https://github.com/eliottcassidy2000/math/commit/1522bd5151b2503e673068ded889bb233db75014) grows a hot word from either hot parent without separating their residue histories. At width 47 only 16 marked states survive through prime 17, and every one covers mod 19. This independently confirms [Hadamard's paired-phase certificate](https://github.com/eliottcassidy2000/math/commit/e0040eb529a85e426af519ca8388a5c07355db0b). Four normalized width-46 words pass every prime congruence; span 292 is attained, with height 2 at cut 45. Realization as consecutive primes is conditional via Dickson and CRT; the local upper bound on actual cap-ten blocks above 19 is unconditional.
+
+
+**One switch erased dynamically, retained arithmetically.** The [exact singular-series comparison](https://github.com/eliottcassidy2000/math/commit/a4da26e47e4e3a635fdc72d1e897db3a80d0a468) turns the sharp cap-ten switch into a six-cell rule: a symmetric adjacent swap at a marked midpoint creates one discrepancy, then a pair swap, then equality. The offset moves from 210 to 214 and the exact prime-tuple singular-series ratio is 11420864/10614483. Conditional on Hardy–Littlewood it is also the consecutive-pattern occurrence ratio. Equality of every later difference row does not preserve that arithmetic weight.
