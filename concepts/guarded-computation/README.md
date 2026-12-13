@@ -34,3 +34,5 @@ A short update gives neither cheap robust global reading nor an algorithm for ha
 
 - [First-wall-failure hinge](gilbreath-wall-first-failure-hinge.md): the next column may carry height two only on the marked safe parity phase.
 - [Divisor tier budget](gilbreath-divisor-tier-budget.md): positive tolls are multiples of the current divisor until a strict drop.
+
+- [Four-vertex tournament XOR contact](gilbreath-four-tournament-xor-contact.md): two disjoint arc bits encode both types of parity cancellation and expose the single forbidden wall state.
