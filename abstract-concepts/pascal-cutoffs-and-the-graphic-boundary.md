@@ -1,0 +1,5 @@
+# Which Pascal cutoff is a graph?
+
+The [binary graph/fold](https://github.com/eliottcassidy2000/math/commit/bc982583094ec57928c6a7fb33432d299bcf82a7) and the [prime-field guard](fault-tolerant-prime-pascal-guards-two-quotas.md) do not have the same scope. Scan the base-p digits of H−1. Digits 0 and p−1 act by parallel copies and subdivision. The only other allowed digit is p−2 followed by all p−1, which terminates at independent p-cycles. Any other pattern admits a rank-two four-direction minor, so not even a binary matroid can represent its dependencies.
+
+At period 9, H=4 and H=5 fail, while H=6 recovers three directed triangles. This is nonmonotone. The prime-field guard still works across the missing graphic cases; transferring edge-disjoint path certificates there would discard genuine dependencies. [Classification and explicit minors](https://github.com/eliottcassidy2000/math/blob/c883e63832aea79326ca00ac73e06f7c7d25ad58/research/pascal_guard_graphic_cutoff_classification_20261213.md).
