@@ -1,5 +1,7 @@
 # Turning a hard triangle separator into a soft cover
 
+**Use the [linear degree/book ledger](degree-book-linear-ledger-and-three-slacks.md) for the near-endpoint bound.** It rules out quadratic sharpness without a soft-cover argument. The convex method below remains a reusable technique, not the best bound in this chart.
+
 **Input cards.** The [Farey link-charge card](farey-odd-link-parity-two-fano-registers.md) distinguishes local incidence budgets from the global constraint they certify. The same separation helps the [near-Mantel degree/book tradeoff](https://github.com/eliottcassidy2000/math/blob/039270aca5921c2831aa3f9d7618b115bfb4ce38/research/erdos-1033-600-quadratic-book-degree-tradeoff.md).
 
 **Carrier.** A graph above Mantel, with degree deficit a(v)=1/2−d(v)/n. If every triangle has degree sum at most (3/2−3x)n then the mean deficit on its vertices is at least x. The local budget is t(v)≤b d(v)/2, where b is the largest book.
