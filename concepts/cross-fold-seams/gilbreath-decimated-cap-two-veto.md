@@ -56,3 +56,6 @@ Archive lenses: [divisor shelves for flat-Hodge slopes](https://github.com/eliot
 **Exact transport beyond a one-way read.** [Three-bit middle-out seam](https://github.com/eliottcassidy2000/math/commit/4bdb72ed2ed88f217ce12fd00cf10bc589bf680e): a tall band has a two-bit forward state but a reusable middle block needs three bits. Its seven distinguishable fixed-length transfer maps are the singular upper-triangular matrices plus a single invertible shear. Reading from opposite ends multiplies on opposite sides.
 
 [Finite interval Hall](https://github.com/eliottcassidy2000/math/commit/8f53e96edf105c4924eb6c07394d76e248a89d27): the entire two-end swap tradeoff at every finite radius, bias layer and end width is obtained by maximizing a sum over separated hot-bank intervals. This complements the near-balanced asymptotic capacity law.
+
+
+**Exact prime-3 staircase scale reduction.** The [four-zero tile and rail chart](https://github.com/eliottcassidy2000/math/commit/52c542c4cd81992d99bd1b76779f1916957cde93) gives a triangular-potential difference and an exact two-step chart once the even-index rail is 1,2,2,… and the odd rail is positive even. Even-time left entries stay 1; the odd-time entries are a read of ordinary differences on the halved other rail. Rule 30 on the complemented background has exactly the adjacent-hole correction to a shifted point seed.
