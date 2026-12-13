@@ -32,3 +32,7 @@ for(let a=1;a<=22;a++)for(let b=1;b<=22;b++)for(let c=1;c<=22;c++)for(let d=1;d<
 }
 if(hits.join(';')!=='12,13,3,22')throw Error(hits);
 ```
+
+## Full-fiber height and recursive prefix counts
+
+The all-five signature has sharp height **3362**: the four labels (2,359,482,3362) form a square-sum K4. The six sums are 19², 22², 58², 29², 61², 62². A bounded common-neighbor sweep excludes all smaller heights. This is a different threshold from 22 for one jointly selected path. Marked prefix deletion also splits the strong fiber **2 transitive : 3 cyclic**, although its ordinary deletion deck is 2:2. See the [proof and replay](../../abstract-concepts/tournament-four-tiling-fibers-square-sum-graceful.md).
