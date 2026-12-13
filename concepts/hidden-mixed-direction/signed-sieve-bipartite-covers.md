@@ -1,0 +1,10 @@
+# A hidden sieve interaction is an independent vertex cover
+
+- **Carrier:** labelled binary residue switches whose integer difference row can be identical at every setting.
+- **Mark:** preserve fixed-hit residues, the 0/1 order on every switch, and the parity sign of a cube corner. For a proper face, add the other selected endpoints to the fixed marks.
+- **Move:** expand the signed vacancy polynomial by which residues remain vacant. An edge not touching the chosen residues leaves a free sign and cancels; touching both is impossible. Hence only independent vertex covers contribute, exactly the unmarked color classes per connected bipartite component.
+- **Read:** the first surviving exponent at each component determines whether its mixed log factor is zero, its sign, and its leading inverse-baseline power. An unmarked star can give exponent 1 at arbitrarily high interaction order; a separated active matching gives one power per switch.
+- **Example:** the [226-span cube](https://github.com/eliottcassidy2000/math/commit/3c891055db34e56408779bee2dde135a13ee34e7) has live top factors only at 37, 59, 61. The latter pair has the same minimum 27 vacancies and opposite orientations, producing exact reciprocals. Local nonvanishing is not global nonvanishing.
+- **Boundary:** this is not the tree criterion for whether an admissible setting exists, or the endpoint criterion for whether a switch is readable. Compare also [the programmed single-pattern bonus](https://github.com/eliottcassidy2000/math/commit/78cb18e433224be102f71174b466f75b79b1eee0), a constructive witness rather than a sign classification.
+
+[Proof and integer replay](https://github.com/eliottcassidy2000/math/blob/295badfa7d0a3553a3a9e7bf864c3f6871e16f54/research/gilbreath_switch_bipartite_signed_sieve_interactions_20261213.md). The factorization also gives the magnitude: if c_j is the coefficient of z^j in the signed vacancy polynomial, the local interaction ratio is the product of (h+j) raised to c_j, with any zero exponents omitted.
