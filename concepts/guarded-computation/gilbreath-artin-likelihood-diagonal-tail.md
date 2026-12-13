@@ -22,3 +22,23 @@ Since log|P|=O(k²), the number of its prime factors above T is O(k²/log T). Th
 uniformly over *every* two-tail shape. At T=k² this is O(1/log k). This controls the high end even after arbitrarily adversarial conditioning on the admissible bank. The remaining problem is the middle band from a fixed wheel cutoff to k²; the coarse 1/p bound there cannot be summed to o(1) without using signs or shape averages. No diagonal limit for the entire product is asserted.
 
 This distinguishes actual coincidence primes (controlled by the height of a product of named differences) from generic primes, whose first-order geometric cost is automatically canceled by the two added labels.
+
+## Close the full terminal fluctuation, without assuming conditional independence
+
+Use the [centered terminal estimate](https://github.com/eliottcassidy2000/math/commit/2d78024aba4c94b08f505350407ba9791acee98e) and its unconditional lower bound ≫1/(log k)^2 for the admissible fraction of the geometric bank. Keep U fixed. After inserting U, put m'=p−ν_p(H∪{U}) and J=1 if V lies in a still-unused residue. The terminal relative factor is (1−J/m')/(1−1/p). At non-Artin p≥5 its log centered over uniform V modulo p is exactly
+```
+F_p(U,V) = log(1−1/m') [J−m'/p].
+```
+This remains true when the prefix orbit is incomplete. The coefficient is O(1/p) since at most one class was lost from an at-least-half vacant non-Artin orbit.
+
+For p≥k(log k)^4, write J=1−I with I the event V collides with H or U, and n'=ν_p(H∪{U})≤k. Then
+```
+|F_p(U,V)| ≪ k/p² + I/p.
+```
+On every unconditioned u-slice of length L, an invertible odd-modulus progression gives E[I]≤k/p+k/L. First keep u≥k/(log k)^2 so L≫k²/(log k)^4. Sum up to k², average, and divide by the unconditional admissible fraction: the resulting bound is
+```
+O((log k)^2 [k/(k(log k)^4) + (log k)^4 loglog k/k]) = o(1).
+```
+No use is made of the conditional distribution of V. On the discarded u-slices, the unconditioned geometric mass is O((log k)^−6), and the deterministic |F_p|≪1/p bound makes their conditional contribution o(1) too. For p>k², use the high-prime product bound above with I alone, and add Σ_{p>k²}k/p². It follows that the whole band p≥k(log k)^4 has vanishing centered terminal L¹ norm on admissible shapes.
+
+The short missing bridge k^(1−ε)<p<k(log k)^4 costs O(−log(1−ε))+o(1) deterministically by the prime reciprocal sum and |F_p|≪1/p. Below k^(1−ε), the cited centered terminal theorem covers the range (log k)^4<p by L². Send k→∞ first, then ε→0. **The entire sum of centered terminal log fluctuations for non-Artin p>(log k)^4 tends to zero in L¹ on admissible two-tail shapes.** This completes the growing high-prime terminal channel under the cited unconditional shape estimate. It still does not control the shared penultimate channel, the low cut through (log k)^4 under full conditioning, or actual prime occurrence.
