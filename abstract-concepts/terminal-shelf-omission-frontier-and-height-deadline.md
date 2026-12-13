@@ -1,0 +1,9 @@
+# A genuine section merge and its height deadline require separate marks
+
+**Carrier.** Prime-3-anchored lists with omitted prime labels, and the whole parity-to-height shelf for each terminal half-gap. The monotone property is equality under a common *unchanged* driver, not equality after inserting a new prime.
+
+**Worked obstruction.** Deleting 19, 47, 53 and 71 from the primes through 79 gives a valid merged shelf at every prefix. Every proper apex is binary. The final {1,3} shelf merges to 1 at tick five, but the common trajectory jumps to 4 at tick eight and ends at 2. The finite search rules out a first proper-merge failure with at most three deletions through prime 251.
+
+**What fails under reinsertion.** Restoring 19 keeps the final height 2 while introducing an earlier bad apex and an unresolved shelf. Other single restorations repair this example. Compare [the five-omission instant merge](gilbreath-prime-subsequence-merge-without-binary-apex.md), [the arithmetic cooling deadline](https://github.com/eliottcassidy2000/math/commit/9455c4b1dd5cf3088827af9ae12b6cfc5c8f59fc), and [same-parity reinsertion increasing a terminal apex](https://github.com/eliottcassidy2000/math/commit/adbed4fba5a3cff894be73b42ed923cfb30e806b). They distinguish genuine compatibility, common-section boundedness, and how a new driver changes both.
+
+**Scope and next test.** This is a finite omitted-prime frontier, not a consecutive-prime counterexample or a construction of absolute shtukas. For an arithmetic route, try pricing entries into the successful backward intervals with the actual consecutive gap sequence. [Proof and exact search](https://github.com/eliottcassidy2000/math/blob/e200ff1bc1571dc48f6d3cdd71312334ca671792/research/gilbreath-prime-omission-frontier-for-terminal-shelf-merging.md).
