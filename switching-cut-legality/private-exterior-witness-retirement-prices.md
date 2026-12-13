@@ -1,0 +1,5 @@
+# Exterior common-neighbor marks can price any internal edge
+
+A private exterior witness on a marked nonedge xy gives an exact local price: internally adding xy without spending that witness at the cap requires retiring an exterior arm, and its private tip then forces deleting the whole three-edge supporting triangle. Disjoint gadgets therefore charge three deletions per retired witness, additive across every target edge, while leaving the original marked patch unchanged. This is distinct from [forced private-tip grids](high-codegree-private-tip-grids.md), whose exterior marks are not controlled, and from [Littlewood's compressed grid shield](https://github.com/eliottcassidy2000/math/commit/a951b38c9f80fa03567cbebf0c78e5274efdde32), which uses fewer vertices than independent gadgets.
+
+[Proof, matching sharpness and exhaustive two-end replay](https://github.com/eliottcassidy2000/math/commit/ec0696d5ec5b65ee51b8b6bea3f4b2d43c8d70b9). Exterior additions, shared retirement resources, and bounded-gap extremizers are outside this obstruction.
