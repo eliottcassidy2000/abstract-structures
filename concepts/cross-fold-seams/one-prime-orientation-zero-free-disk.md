@@ -1,0 +1,5 @@
+# Marked orientations and a zero-free vacancy disk
+
+Averaging independent switches at one prime gives a hard-core partition polynomial on unmarked residues, with weight −z·2^(-d(v)). The degree includes edges to marked vertices and repeated switch endpoints; removing these marks from the dependency graph must not remove them from the weight. Elimination loses one incident switch along each child message, yielding the sharp disk 2^D(D−1)^(D−1)/D^D at minimum unmarked degree D≥3. Trees with marked boundary leaves approach the radius, including 32/27 at degree three.
+
+[Proof and logarithmic error bound](https://github.com/eliottcassidy2000/math/blob/8e7b2a37eecb977cdadf64988f282c1d9571ff43/research/gilbreath_one_prime_switch_sharp_shearer_disk_20261213.md). This uses the same marked graph as the [signed bipartite cover](../hidden-mixed-direction/signed-sieve-bipartite-covers.md), but averaging keeps all independent sets, whereas alternation selects independent vertex covers. Neither result transfers to real prime frequencies.
