@@ -38,3 +38,6 @@ A short update gives neither cheap robust global reading nor an algorithm for ha
 - [Four-vertex tournament XOR contact](gilbreath-four-tournament-xor-contact.md): two disjoint arc bits encode both types of parity cancellation and expose the single forbidden wall state.
 
 - [No hidden wall cancellation](gilbreath-cap-two-no-hidden-cancellation.md): one common block horizon and a triangular XOR inverse eliminate global contact cancellation.
+
+- [Exact integer toll curl](gilbreath-integer-toll-curl.md): the doubled wrong-port deficit lifts the marked XOR diagram to actual height.
+- [Last odd strand](gilbreath-cap-three-last-odd-strand.md): in a cap-three strip, test height three only at odd-block entry.
