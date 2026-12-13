@@ -2,6 +2,8 @@
 
 One canonical directory per mathematical mechanism; add related experiments and proof sources within it. Older multi-idea atlases are discovery indexes, not additional topic homes.
 
+**Start here by the move, not the subject name.** Use the [cross-topic register](../abstract-concepts/marked-register-cross-topic-index.md) to find the same operation and the mark it needs in other subjects. For example, if a Hamilton path has to grow or slide, start with [change of size](rooted-size-change/README.md), [square-sum endpoints](square-sum-endpoints/README.md), and the [slide / graceful registers](../abstract-concepts/tiling-slides-golden-memory-square-sum-graceful-registers.md) together.
+
 - [Marked lattice](marked-integral-lattice/README.md)
 - [One height](shared-height/README.md)
 - [Residue-tree precision](residue-tree-precision/README.md)
