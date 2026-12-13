@@ -16,3 +16,4 @@ A coarse circuit read may not fix a cross-phase address; read the seam directly.
 - [Decimated cap-two veto](gilbreath-decimated-cap-two-veto.md): on an arbitrary middle rail, record the midpoint exception instead of assuming inserted zeros.
 
 - [Ordinary Rule 30: shared time origin and first collision](ordinary-rule30-common-time-origin.md): exact moving-front criterion and period-128 census.
+- [Quadratic common-direction quotient](quadratic-common-direction-syndrome.md): common symplectic factor and radical syndrome before signed-prefix optimization.
