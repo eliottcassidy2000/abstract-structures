@@ -1,0 +1,3 @@
+# Escaped Artin counts and colored permutation cycles
+
+The marked delay equation gives the exact fixed-real-s leading PGF coefficient exp(−γδ(s−1))/Γ(1+δ(s−1)) after peeling away θ^[δ(s−1)]. A uniform permutation whose cycles are independently colored at probability δ gives the same leading coefficient after shifting the size clock to n≈exp(−γ)θ. This is a distributional dictionary in a prescribed order of limits, not a bijection, uniform complex estimate, or prime occurrence result. [Proof](https://github.com/eliottcassidy2000/math/blob/8941301c5ac15236b1d387d23cf8e6c083e77b33/research/hardy_gilbreath_artin_count_gamma_profile_20261213.md).
