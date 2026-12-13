@@ -1,0 +1,5 @@
+# Uncapped integer debt behind marked XOR
+
+The marked four-vertex gate retains parity. Recovering an integer difference triangle from its wall additionally chooses sum or legal subtraction. The all-sum branch is the Pascal maximum; each strict subtraction creates a debt of twice the numerical child height, propagated with nonnegative Pascal weights. The first descended column gives an exact second-best gap. When some cells hit their maxima, every debt edge in the union of their inverse cones is forbidden. Reweighting the other inverse cones gives the exact conditional second-best gap for any positive weighted objective.
+
+This catches the failure of independent projections: with target wall (1,1,0) the terminal top value 3 is compatible only with middle value 2, not with 0. The latter tape has the same full parity wall but fails numerically. The comparison mark cannot be reconstructed by the cut switch. [Proof and checks](https://github.com/eliottcassidy2000/math/blob/b205214757ae23175aa2a60720086e5758fd86cc/research/gilbreath_uncapped_wall_blocks_pascal_debt_erdos_20261213.md).
