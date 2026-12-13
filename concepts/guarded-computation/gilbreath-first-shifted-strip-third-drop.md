@@ -7,3 +7,5 @@
 - **Boundary:** the cap-12 height-two drop is not proved here. Removing a second level allows other predecessor residue fibres; do not recycle {1,H} when asking for H−2.
 
 [Proof, two-sided scan, and witness](https://github.com/eliottcassidy2000/math/blob/1ce208baf549cc5cd2fd2c3bd235794d5870cdc0/research/gilbreath_gap_twelve_height_three_sharp_third_drop_20261213.md) · [Gap-10 wheel benchmark](gilbreath-cap-ten-all-wheel-sharpness.md).
+
+**Follow-up:** [Waller’s cut-68 certificate](https://github.com/eliottcassidy2000/math/commit/4b450d756d04e157ccdd85cde98afd227f72b594) later proves the binary cutoff at cap 12 for prime blocks above 23, with a cut-67 all-wheel witness and conditional Dickson sharpness. The height-3 cutoff here remains exact.
