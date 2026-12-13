@@ -1,0 +1,15 @@
+# One swap below the two-end Lucas threshold: exactly one isolated class
+
+Use the [ordered cuts and shell ledger](interval-polynomial-cut-tomography.md) and the [two-end radius-a theorem](https://github.com/eliottcassidy2000/math/commit/8f1fd877f51f6b8030ceaff645889413f23566b9). Fix a>=2 and n=a+2^k sufficiently large. The output is XOR of the ANDs of the two disjoint length-a ends. Use the weight w nearest rho*n for rho=2^(-1/a). The cold side is smaller for large k, as in the radius-a result.
+
+**Proved.** At swap radius a-1, every cold word can be matched to a hot word except those with *both* ends empty. Thus the loss from full optimal rejection is exactly 2*binom(n-2a,w) words, not just at least this many.
+
+A cold class with ends partial and total occupation s>=1 reaches a hot class with t ones in its incomplete end, in either orientation if both ends are nonempty, or by filling the nonempty end if one is empty, precisely when t<=s-1 (for at least one orientation). In fact if the filled end originally has i and the other j, the distance is max(a-i,j-t) when t<j, and a+t-s otherwise. To make both orientations available in a transport plan, first combine the two hot orientations at each t and keep the cold unordered occupancy pair; reflection distributes flow equally back across the two hot orientations. Cold with both ends full reaches exactly hot t>=1. Cold with both ends empty is isolated. All occupancy lifts follow the biregular orbit argument in the linked radius-a theorem.
+
+Hence Hall reduces to the total, the both-full class alone, and partial prefixes s<=u+1 for 0<=u<=a-2 (or the full hot neighborhood). Inclusion of a nonisolated partial class and the both-full class gives all hot neighbors. The proper partial tests in the limit are
+`Pr(1<=X+Y<=u+1) < Pr(X<=u)`,
+where X,Y are independent Bin(a,rho); the hot mass at a given t is Pr(X=t) because 2*rho^a=1. Both-full has mass 1/4 and available hot mass 1/2-(1-rho)^a>1/4.
+
+For clarity, here is a strict proof of all partial inequalities. Put q=1-rho and R_j=Pr(X+Y=j)/Pr(X=j-1) for 1<=j<=a. Then R_1=2a*rho*q^(a-1)<1: for a=2 it is 2sqrt(2)-2<1; for a>=3 use q<1/a and 2*a^(2-a)<=2/3. The ratio R_(j+1)/R_j is j(2a-j)/[(j+1)(a-j+1)], greater than one for j>=2. Also the ratio at j=1 is below one. The increments of the prefix difference therefore start positive and can change sign only once, to negative. It suffices to check the last prefix including j=a. There Pr(X<=a-1)=1/2, while Pr(1<=X+Y<=a)<1/2: Markov on the number of failures bounds Pr(X+Y<=a) by 2q<1/2 for a>=3; for a=2 direct substitution gives 4*rho*q^3+6*rho^2*q^2<1/2. Thus all proper finite-shell inequalities hold for sufficiently large k by strict limiting slack. The total holds because cold was already the smaller side. This finishes the matching after deletion of exactly the isolated class.
+
+This is an offline exchangeable-shell result only. It specifically describes what the last extra swap buys; it is not a proof about prime-derived words or an online AMM deadline.
