@@ -1,0 +1,3 @@
+# Mixed seams and doubly dual hyperovals
+
+[Reduction and binary rank-nine exclusion](https://github.com/eliottcassidy2000/math/blob/85c49da6043d16e33688d5983bf0ac1a6494879b/research/littlewood_binary_mixed_seam_doubly_dual_hyperoval_rank_nine_20261213.md). Quotienting an optimal mixed elementary-abelian register by its overlap line gives a doubly covered hole beside a partial spread. Counting in every hyperplane makes the small spaces a dual hyperoval in both the primal and dual spaces. The existing rank-four binary census then excludes a mixed register in rank nine. This is a proof-register classification, not prime cancellation.
