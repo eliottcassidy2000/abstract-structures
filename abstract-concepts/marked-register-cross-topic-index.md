@@ -13,3 +13,11 @@ These are distinct structural comparisons, not interchangeable occurrences of 5,
 | Scores → rotating mixed seams | [Balanced puncture reads recover all mixed kernels](https://github.com/eliottcassidy2000/math/blob/f8b55aac5d490c5c878268c61f8a87da3e34a5f3/research/rotating-tournament-pooled-puncture-blindspot-and-repair.md). | Uniform-seam cycles survive every balanced read; fixed weighted repair has a separate six-bank threshold. |
 
 The [square-sum and graceful difference-use card](square-sum-availability-graceful-use-tiling-fibers.md) applies the same distinction to path continuation: the ambient set of allowed differences is not the set already consumed by a witness.
+
+## Start here when a path must continue
+
+Open [rooted size change](../concepts/rooted-size-change/README.md) and [square-sum endpoints](../concepts/square-sum-endpoints/README.md) together. These are two uses of the same question: **what does forgetting the current witness erase that the next move needs?**
+
+- **Append to a tournament spine.** Keep the terminal vertex up to automorphism; the unrooted board and the fiber size do not determine the extension counts. [Order-four fibers and recursive state](hamilton-spine-tiling-fibers-and-recursive-state.md).
+- **Slide a tournament window.** Keep the overlap, not just the old endpoint. [The golden transfer card](tiling-slides-golden-memory-square-sum-graceful-registers.md) gives both the exact overlap matrix and a literal square-sum realization of one step.
+- **Continue a square-sum path or a graceful labeling.** Keep the actual endpoint and used labels for simple paths; graceful extension additionally keeps the used edge differences. Local square-sum transfers alone do not guarantee globally distinct labels. [Available vs. used differences](square-sum-availability-graceful-use-tiling-fibers.md).
