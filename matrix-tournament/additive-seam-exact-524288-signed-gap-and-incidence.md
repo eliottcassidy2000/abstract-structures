@@ -1,5 +1,7 @@
 # The additive seam at 524,288 rows is exact
 
+> **Finite diagnostic.** The [all-ranks induction](https://github.com/eliottcassidy2000/math/blob/6966bb0372208cef3291c9da204542fc7a703689/research/hardy_additive_seam_all_ranks_after_gap_seed_20261213.md) now settles every rank, with the exact second cost from 32,768. This independent 131,072 replay is retained as a finite cross-check, not a current large-rank bracket.
+
 Write q=2^r and M₀(q)=q(q/8−1)/2. The unrestricted additive seam has exact minimum **17,179,607,040 at 524,288 rows**. Every optimal mask consists of eight parallel affine sixteen-flats, with bad edges precisely inside each flat. The first nonminimum is at least **17,179,705,344**, not claimed attained. The advance comes from determining the *exact second cost* two ranks earlier.
 
 ## 131,072 rows: exact second cost
