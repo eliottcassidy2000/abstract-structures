@@ -63,3 +63,5 @@ The same proof gives true translated prime blocks where replacing the last half-
 
 
 [Full-wheel cutoff for the shallow cap-ten strip](https://github.com/eliottcassidy2000/math/commit/11d5159ced7dee5f38697cc8d9c8884b6b395fd1): the old 41-gap maximum through prime 11 drops to 35, 32, and 31 upon imposing 13, 17, and 19. The upper 31 is attained by an all-prime-admissible word, with four oriented extremizers in two reversal classes and one class retaining apex 3. This restricts strips already wholly {0,3} at depth two and does not exclude later-forming traps.
+
+[Four-vertex XOR and the integral carry spectrum](https://github.com/eliottcassidy2000/math/commit/327440d46f1b54b9ae7fbb3d8b8441afeeb2557a): the four face parities form the cut-switching invariant of a marked K4. For a dyadic depth 2^m, the integer comparison corrections entering the apex modulo 2^b are exactly the Pascal coefficients of valuation <b−1. Their all-precision census is the (0,0) entry of [[3,z],[1,3z]]^m, with z tracking carries. This upgrades the carry-free geometric ledger without conflating a residue with a height bound.
