@@ -1,0 +1,7 @@
+# Carry a finite residue automaton and a Lucas phase together
+
+Read the [absorbing maximum](gilbreath-absorbing-pascal-cap-and-two-gap-wheel.md) and [cold-certificate seam](gilbreath-lucas-middle-seam-threshold-rank.md). The finite state is the last two raw gap labels and the ending residue. An edge directly exposes one absolute second difference. After the first cap drop, discard edges that cannot be ancestors of the second maximum. Keep the set of residues for each of the two possible Lucas phases separately, so alternatives are combined by union rather than cancellation.
+
+At raw gap cap 10 the 210 wheel has a verified height-3 cycle. The 2310 wheel is acyclic in the {0,3} ancestor graph, and the 17 wheel first cuts the maximum even below its longest strip. This separates surviving arithmetic words from surviving apex witnesses. It is not a general prime-gap cap or a binary collapse.
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/88af63f82aac375fdd4a22432fac36a68c92f2b8/research/gauss_gilbreath_cap10_second_drop_primorial_wheels_20261213.md) · [First-cap exact Lucas depth](https://github.com/eliottcassidy2000/math/blob/7a1b1d549eedf19e6f2a397224b7288c2538c31a/research/gauss_gilbreath_sharp_lucas_prime_wheel_depth_20261213.md) · [Periodic and shallow zero-strip comparison](https://github.com/eliottcassidy2000/math/blob/8cc0640c7dcdc19bfbb97b7f9f18e69df2fab139/research/gauss_gilbreath_depth_two_zero_periodic_rail_transfer_20261213.md).
