@@ -7,3 +7,5 @@
 **Exact finite result:** deleting at most two edges never permits a gain, even with unrestricted insertions. A triangle deletion and four insertions give 46 edges, with page histogram (26,20). This separates inclusion saturation from the true repair radius. It says nothing by itself about whether general cap-one extremizers have bounded repair radii or whether the unrestricted Erdős #600 gap diverges.
 
 [Proof, witness, orbit census and exact replay](https://github.com/eliottcassidy2000/math/blob/3e8398e959a99dc6e62e70016946f86fc4333178/research/fermat_erdos600_petersen_exact_trade_distance_20261213.md).
+
+**Full marked symmetry profile:** a triangle is the only improving three-deletion shape. A fixed deleted triangle allows 324, 96, 16 choices with four, five, six insertions, falling into eight, two, one classes under its setwise stabilizer. The maximum at this deletion budget is 48 edges. [Profile and replay](https://github.com/eliottcassidy2000/math/blob/767ca811a96539b12167802049cc26ac800eb7dd/research/fermat_erdos600_petersen_exact_trade_distance_20261213.md).
