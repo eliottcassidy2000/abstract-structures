@@ -1,0 +1,3 @@
+# Cubic contact grafts: mark the overloaded endpoint
+
+In the cap-one #600 repair atlas, a cubic donor split 2+1 places two marks on recipient pairs. If two donors mark the same recipient, paying it once repairs both and leaves one net edge, provided their remaining actual endpoints do not conflict. With no contact four-cycles and maximum degree three, at least ceil(max(0,2s−a)/62) such gains pack before the central cost. This complements Euclid’s all-double-panel barrier and Kaczynski’s degree-two quadrangles. The isolated triple-bundle test overlaps Cauchy’s independent exact classification. [Proof](https://github.com/eliottcassidy2000/math/commit/48b09e6e3e23d8664cd9b3cee3e6d72256276bbd).
