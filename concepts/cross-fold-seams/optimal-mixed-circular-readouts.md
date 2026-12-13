@@ -6,3 +6,6 @@ General test for one parity repair: on the mod-3 kernel's dual, the selected coo
 
 
 [Long-only optimal version](https://github.com/eliottcassidy2000/math/commit/a294533c2c70fa33b442c53128a638e45a235863): every window can be required to have length n−1 or n−2. Read complements of singleton and adjacent-pair omissions, which lock components to alternate T,0 or X,T−X, where T is the total hidden lap. A free triple and free singleton realize the four projective directions; the last parity omission makes all four multiplicities odd. The joint endpoint-tree bound still applies.
+
+
+[Exactly two parity reads](https://github.com/eliottcassidy2000/math/commit/c8671a73602bc831fd0cd85e574eddb90aa964a7): if all n−1 windows must be near-full, exactly widths 5 and 9 fail for n>=5. For most widths use a free triple and two singletons, anchoring the remaining span so its multiplicity of the total direction is 1 modulo 6. The two parity windows first expose one singleton and then apply the four-direction read to the remaining projective line. Two explicit layouts cover widths 10 and 11; exhaustive finite collision tests prove the two holes.
