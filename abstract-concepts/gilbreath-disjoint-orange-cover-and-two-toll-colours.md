@@ -8,7 +8,7 @@ A complete top-anchored triangle of base [a,b] contains all cells whose source i
 
 At the two *actual* equality cells (21,7) and (24,8), the intervals [21,28] and [24,32] overlap. Their common tile must contain an apex at (21,11), beyond even the weak i≥3t bound. The actual orange cell (30,5), height 2, adds [30,35] to that chain. The forced apex is then at least as far out as (21,14); these three cells alone force c≤21/14=3/2 (strict inequality for no contact). A direct prime sieve below two million gives [21,35] as the entire component in that finite prefix. This exact obstruction survives moving the boundary just enough to include the two equality cells.
 
-The entire 505-orange crop (i=0,…,158; sieve below 2,500 through depth 49) has 19 overlap components and a minimum disjoint full-triangle area of 4,174 cells. The offending bases are [21,35], [37,72], and [85,165]. The most restrictive one is [37,72], so the exact maximum slope with contact allowed is 37/35, and strict nonintersection requires c<37/35. The strict unit wedge is feasible for this crop; the slope-three wedge is not. Adding cells can only worsen this test.
+The entire 505-orange crop (i=0,…,158; sieve below 2,500 through depth 49) has 19 overlap components and a minimum disjoint full-triangle area of 4,174 cells. The offending bases are [21,35], [37,72], and [85,165]. The most restrictive one is [37,72], so the exact maximum slope with contact allowed is 37/35, and strict nonintersection requires c<37/35. The strict unit wedge is feasible for this crop; the slope-three wedge is not. Widening the view makes even the unit wedge impossible for disjoint *full* triangles. The replay below gives a 14-interval chain from [85,89] to [168,178], forcing the apex (85,93), which violates i>t. Adding cells can only worsen this test.
 
 It is not a finite-edge artefact. In a synthetic infinite half-gap tape pick even k≥4 and alternate 1,2 up through a_k=1, then alternate 1,3 forever starting at that 1. The first difference is 1 at i<k and 2 at i≥k. The second difference is binary forever, and all orange cells satisfy i>3t. Yet the orange depth-one intervals [i,i+1], i≥k, form one infinite overlap component. Thus even a genuinely safe infinite wedge need not admit disjoint complete triangles. A cut between k,k+1 is an overlap separator iff the two crossing-interval flanks (all [k,j] and all [i,k+1], for j≥k+1 and i≤k) are already binary: the interior of that interval quadrant is then binary by induction.
 
@@ -36,6 +36,8 @@ The [Collatz eighth-wedge register](https://github.com/eliottcassidy2000/math/bl
 
 A literal common affine clock is available: at forward depth r on the ancestral strand set u_r=2^(−r)H_r and v_r=2^(−r)Q_r modulo odd q, where H_r is the actual height and Q_r the next sibling payment. Then u_(r+1)=(u_r−v_r)/2. It uses the same affine-table multiplication as shortcut Collatz. The even branch agrees in this residue ring iff v_r=0, and the odd branch (3u_r+1)/2 agrees iff v_r=−2u_r−1. These are congruences, not claims about integer branches. The two named rails (x,3x) do give a literal shortcut-Collatz check: T(3x)=3T(x) for even x, and 3T(x)−1 for odd x. Thus (8,24) preserves the 3:1 ratio on its first tick, whereas (7,21) pays exactly one; both rails supply examples in which the branch mark is essential. In particular retain Q_r=0 versus Q_r>0 before reducing it: a nonzero multiple of q is not a free move.
 
+**Necessary zero-payment stretch for a late prime violation.** A strand rooted at index j has i=j−L and t=L+R, with L the forward left shifts. Thus i−3t=j−4L−3R. A violation forces t>j/4. The actual sibling payments sum to at most H−2 if the source height is H, so at most H−2 steps can be positive, and one consecutive zero-payment segment has length at least (t−H+2)/(H−1). The [Baker–Harman–Pintz prime-gap bound](https://doi.org/10.1112/plms/83.3.532) and p_n=O(n log n) give H=O((j log j)^0.525). Therefore arbitrarily late violations would require an actual constant-height orange strand with order j^0.475/(log j)^0.525 consecutive zero siblings. This identifies a sufficient exclusion target after a finite check; the exclusion itself is open.
+
 ## 4. Square-sum and knight ports are constraints, not numerical matches
 
 The [forced square-sum spine and order-23 theta](https://github.com/eliottcassidy2000/math/blob/b48e206685681520793d4981b81e33ef6c83332d/05-knowledge/results/square_sum_23_theta_nested_f1_projective_gate_20261208.md) gives endpoint pairs (8,9)→(8,16)→(17,16) at orders 15,16,17. At 23 the vertex 7 is a junction, the common chain passes through 4–21–15, and a seemingly possible fourth splice would spend port 2 twice. [Order 24 has no Hamilton path; order 25 forces 11–25–24](https://github.com/eliottcassidy2000/math/blob/873aec966c4ee8d67409d70ea9a58f826e340f05/05-knowledge/results/square_sum25_chanpak23_renewal_20261202/README.md). Neither (21,7) nor (24,8) is a direct square-sum pair: the sums are 28 and 32. The second does admit a two-link transfer 8→1→24 (sums 9 and 25), illustrating why a legal transfer is weaker than a global splice.
@@ -47,23 +49,33 @@ The two orange endpoints differ by (3,1); the integer shear (u,v)=(i−t,t) turn
 
 ```js
 const p=[];
-for(let x=3;x<1000;x+=2){
+for(let x=3;x<2500;x+=2){
   let good=true;for(let d=3;d*d<=x;d+=2)if(x%d===0){good=false;break;}
   if(good)p.push(x);
 }
 const rows=[p.slice(1).map((x,i)=>(x-p[i])/2)];
 const roots=[rows[0].map((_,i)=>i)];
-for(let t=1;t<=9;t++){
+for(let t=1;t<=49;t++){
   const a=rows.at(-1), b=roots.at(-1);
   rows.push(a.slice(1).map((x,i)=>Math.abs(x-a[i])));
   roots.push(a.slice(1).map((x,i)=>x>a[i]?b[i+1]:b[i]));
 }
 for(const [i,t] of [[21,7],[24,8],[30,5]])if(rows[t][i]!==2)throw Error(i);
 for(const [i,t] of [[21,7],[24,8]])if(roots[t][i]!==28)throw Error(i);
-const hull=rows.map((a,t)=>{
+const hull=rows.slice(0,10).map((a,t)=>{
   let S=a.flatMap((x,i)=>x>=2&&roots[t][i]===28?[i]:[]);
   return S.length?[S[0],S.at(-1)]:[];
 });
 if(JSON.stringify(hull)!=="[[28,28],[27,28],[26,28],[25,28],[24,28],[23,24],[22,24],[21,24],[24,24],[]]")
   throw Error("root hull");
+const chain=[[85,89],[88,93],[93,95],[95,97],[96,109],[109,115],[113,119],
+ [118,129],[129,135],[135,146],[144,154],[154,161],[160,168],[168,178]];
+for(let k=0;k<chain.length;k++){const [i,j]=chain[k];
+ if(rows[j-i][i]<2||k&&i>chain[k-1][1])throw Error("chain");}
+const I=[];for(let t=0;t<50;t++)for(let i=0;i<=158;i++)if(rows[t][i]>=2)I.push([i,i+t]);
+I.sort((a,b)=>a[0]-b[0]||a[1]-b[1]);const comps=[];
+for(const [l,r] of I){const cur=comps.at(-1);if(cur&&l<=cur[1])cur[1]=Math.max(cur[1],r);else comps.push([l,r]);}
+const area=comps.reduce((s,[l,r])=>s+(r-l+1)*(r-l+2)/2,0);
+const slope=Math.min(...comps.filter(([l,r])=>l<r).map(([l,r])=>l/(r-l)));
+if(I.length!==505||comps.length!==19||area!==4174||slope!==37/35)throw Error("crop");
 ```
