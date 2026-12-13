@@ -1,0 +1,5 @@
+# Infinite marked prices give the exact limiting surcharge
+
+[Variational theorem](https://github.com/eliottcassidy2000/math/commit/c3c6505a5cf6ff55fd70e170a48f1f358295bcec): normalize total path price to one, and let D_n be the optimal surcharge per lie with at most n pieces. One extra mark can halve D_n by splitting the largest piece and using half the old surcharge as a new initial price. Thus 2^n D_n decreases to a limit.
+
+The limit equals the attained minimum of sup_j 2^j T_j over descending infinite price lists whose marked path totals are prescribed and whose pieces never exceed the later tail T_j. Compactness recovers the marked infinite list; the reverse approximation fills the missing mass on each path using only its existing marks. The limit is one precisely for the compatible binary atom allocations (the Sierpiński locus for three paths). Compatible rational prices approach the bound geometrically in the number of marks; incompatible prices can still be evaluated by the variational formula. This concerns the independent priced-read model.
