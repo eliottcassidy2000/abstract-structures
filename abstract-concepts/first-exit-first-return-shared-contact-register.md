@@ -1,0 +1,11 @@
+# First exit, first return, and shared-contact registers
+
+**Use at intake.** When growing a graph over a frozen label set, ask whether the proof needs (i) an edge out of a marked component, (ii) a path back to a different marked component, (iii) a single new vertex touching both, or (iv) a path entirely outside the rest of the bank. These are distinct queries. Keep the component partition of marked endpoints when testing a return; retain named endpoint incidences when testing shared attachment.
+
+**Exact hostile control.** In the first-25-prime square-sum graph, 43 first exits at prime 101, but the component is still just {43,101} until 223. The route back is 43–101–223–2. Without the rest of the bank, 43 cannot reach isolate 37 until 383, or isolate 67 until 419. None of the three isolate pairs can share a single direct relay, no matter how large.
+
+**Arithmetic certificate.** Two marked labels p<r can share q only if r−p=(t−s)(t+s), with q=s²−p. This gives a complete divisor census for one-vertex relays but does not bound longer relays. The bank has fifteen multiple contacts globally; only 167 meets three labels, and only {2,89} has two different common outside contacts.
+
+**Reuse across topics.** The [three-square graceful completion](https://github.com/eliottcassidy2000/math/blob/66780def4582dfc52720696f87bf0e7814668778/research/hardy_graceful_three_square_palette_20261213.md) tests whether a forced edge joins *distinct* existing forest components. [Paid book-cap repair](https://github.com/eliottcassidy2000/math/blob/4bc940cf989e677dad6a0f71942af9b70dc98052/research/erdos600_degree_two_pair_contacts_except_sealed_quadrangles_20261213.md) keeps the identity of a shared middle contact when paying once saves two moves. In [terminal-root metagraph growth](https://github.com/eliottcassidy2000/abstract-structures/blob/fbd200ba03d44e7c915f1fbf7edcdae66cfad958/abstract-concepts/terminal-mark-metagraph-growth-and-arithmetic-guards.md), a forgetful map loses the rooted information controlling the next move. These are tests of which data survives forgetting, not identical graph constructions.
+
+[Proof and exact replay](https://github.com/eliottcassidy2000/math/blob/aa308fafb05d1cbfef85f61948ed1a4f72a79a38/research/frozen-prime-square-sum-bank-exits-and-relays.md).
