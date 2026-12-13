@@ -1,0 +1,7 @@
+# Fiber circuits, parity transport, and ternary simplex lifts
+
+[Proof on main](https://github.com/eliottcassidy2000/math/commit/c0cd9ade6b5c4e9394c11f23434ecfc3957f7716). Start from the scalar triality and torsion/Ogg cards. Ask whether the object is a fiber rotation, a global cyclic permutation of marks, a physical edge map, or a path using both edge kinds. They can act on the same fifteen labels without agreeing.
+
+On a fixed pentagon of Petersen fibers the determinant-one matching product has cycle type 1+2 in the three-point fiber, so the physical lift is C5+C10. Exactly ten Hamilton stitches use the minimum two scalar edges. For the different prescription requiring every fiber visited contiguously, the tested transport is the complement J-P of its forbidden local matching. It gives 32 circuits per pentagon and 384 total. Do not apply a product of point permutations to a sum over allowed exits.
+
+The same writeup gives an exact duality-compatible Schläfli assignment from 3 Euclidean to 5 spherical types, and a prefix-wise 3-adic isometry for tetrahedral numbers. The norm-one projective Fermat clock survives composite Fermat cardinalities. None of these establishes a global Pollock sum, a Collatz stopping law, or a sixth-Fermat-prime obstruction.
