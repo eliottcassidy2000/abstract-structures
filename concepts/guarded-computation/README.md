@@ -24,3 +24,7 @@ A short update gives neither cheap robust global reading nor an algorithm for ha
 - [Cap-three cyclic single-scale retirement](cap-three-cyclic-single-scale-retirement.md): the marked missing ancestor and exact deadline count on every nondyadic ring.
 
 - [Disjoint dependency cones and marked seam colors](gilbreath-disjoint-cones-forced-merger.md): the fixed-prime merger obstructs full cones; four exterior colors and one crossing bit recognize a seam.
+
+- [Ordered debt colors](gilbreath-owner-debt-coupled-colors.md): equal-owner near-equal debts produce cold triangles.
+- [Two-contrast CRT height](gilbreath-wedge-split-crt-height.md): split prime witnesses across contrasts before applying the same-parity geometric cap.
+- [Private-pin cap cliff](gilbreath-private-pin-cap-cliff.md): a local height cap changes whether disjoint exact certificates exist.
