@@ -1,0 +1,9 @@
+# Four-zero grid, curvature legs, and the one-zero wheel
+
+**Intake.** The grid is T_(i−1)−T_(j−1), not a nonlinear difference apex. In the null coordinates of [Chase–Hunter–Tao](https://arxiv.org/html/2607.08712v1#S3.SS1), this is exactly the linear-ramp sum along the base interval. Preserve the two endpoints under currying. A polygon side adds a triangular wedge; a simplex rank takes a new prefix sum.
+
+**Exact half-step.** On a line of velocity (u,v), the signed second differences of the triangular-potential difference, the mixed term ij, and the potential sum give the Pythagorean triple (u²−v²,2uv,u²+v²). The velocity (3/2,1/2) produces (4,3,5) after doubling. On the line through (0,−1), the grid reads t²−1; two absolute differences give an otherwise constant 2 row with one zero. The following rows are scaled Pascal modulo two. An integral velocity cannot produce curvature 2.
+
+**Arithmetic guard.** For a depth-zero normalized prime-gap tape (d,…,d,0,d,…,d) with d≡2 mod 3, the prime-3 wheel forces at most one zero. At another odd prime ℓ not dividing d+1, the rescaled motion is +1, then one jump c=(d+1)⁻¹ mod ℓ, then +1 again. Combine the exact feasible left/right lengths with the Lucas condition that their bit supports be disjoint. For d=2 this forbids a nonzero apex beyond depth three, sharply: 47,53,59,61,67 supply a depth-three interior witness. It does not rule out the same binary tape *arising at positive depth*.
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/eb23fccade19d3cb4023088c15c03019c07ab2fc/research/four-zero-figurate-grid-pythagorean-curvature-and-gilbreath-lucas-cutoff.md). Compare [prime-residue OR versus Pascal pulse](prime-residue-or-pascal-pulse.md) and [the half-speed grid and figurate defects](half-speed-diagonal-grids-figurate-defects-and-gilbreath.md).
