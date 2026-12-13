@@ -45,3 +45,18 @@ if(JSON.stringify(best)!==JSON.stringify({6:1,7:2,8:2,9:3,10:6}))throw Error(JSO
 ```
 
 The proof applies to two cuts at any fixed separation k with bounded alphabet: retain the last k symbols and emit the exact local difference. It is not a uniform small-state claim when the separation itself grows.
+
+## Counting at the same seam identifies the indispensable early edit
+
+Keep the early cost as a state instead of minimizing it; propagate counts by addition and the union/intersection of the frozen-violation supports by bitwise OR/AND when paths merge. The resulting low-cost slice is:
+
+| Early cost | Late cost | Number of full top words | Forced early violations | Possible early violations |
+|---:|---:|---:|---|---|
+| 1 | 6 | 1 | 9 | 9 |
+| 2 | 6 | 2 | 9 | 0,2,9 |
+| 2 | 7 | 3 | 9 | 1,3,5,9 |
+| 2 | 8 | 3 | 4,9 | 4,9 |
+
+There are no other hot words of early cost at most two. This proves uniqueness of the 1-to-6 comparison word within these two box specifications. More strongly, merely pinning site 9 back to its certified value rules out every hot trajectory in the low-cost slice, even though it does not pin the other free magnitudes or any entire later cut.
+
+The update is exact because all histories that share the state admit the same next choices. For a transition with violation singleton mask m, take (new count, old union OR m, old intersection OR m); for coincident states add counts, OR unions, and AND intersections. At the end group the accepting states by the two costs with the same merge. Only the integer trajectory in the fixed cap-three model is being counted; no assertion about allowable prime perturbations follows.
