@@ -1,0 +1,3 @@
+# Preserve residue phase when summing absolute local-limit profiles
+
+When a centered weight polynomial peaks at two conjugate roots of unity, the real coefficient is a sum of two Gaussian terms. On fixed residue classes the relative phase can stay constant at leading order. Sum absolute values on those classes separately, rather than using the continuous absolute-cosine average for the quartic-modulus critical regime. Fair pair tiles have distinct even and odd prefactors; literal full-pair Lucas tilings use the even subsequence. [Proof and replay](https://github.com/eliottcassidy2000/math/commit/9f9a12fc679c6147fe21b7967b87f42579ad2920); [full-pair Hall atlas](https://github.com/eliottcassidy2000/abstract-structures/commit/6f4b4fbc4679b04ef4c55d4e5e9ca829f7916cfc).
