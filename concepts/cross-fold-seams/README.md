@@ -17,3 +17,5 @@ A coarse circuit read may not fix a cross-phase address; read the seam directly.
 
 - [Ordinary Rule 30: shared time origin and first collision](ordinary-rule30-common-time-origin.md): exact moving-front criterion and period-128 census.
 - [Quadratic common-direction quotient](quadratic-common-direction-syndrome.md): common symplectic factor and radical syndrome before signed-prefix optimization.
+
+- [Mixed-wheel circular window decoding](mixed-wheel-circular-window-decoding.md): separate wheels may miss different route coordinates; one parity window repairs the surviving modulo-3 ambiguity.
