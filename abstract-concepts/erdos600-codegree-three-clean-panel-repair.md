@@ -25,3 +25,6 @@ The actual endpoint-cover reduction gives 0 or ≥3 common neighbors, not 0 or e
 ## One-sided clearance and independent replay
 
 [Hardy's independent proof](https://github.com/eliottcassidy2000/math/commit/0704eaea09a08fb2eb77f66d7015bea72407439f) needs only x and its neighborhood to avoid the exceptional endpoint set X. The donor neighborhood can meet X: drop those candidate endpoints at a cost of at most |X|. Since the witnesses themselves are outside X, all pairwise witness caps remain valid. Hence d(b)≤4g+|X|+14, and the actual one-page-to-two-page edit has been independently replayed on 54,360 marked cases. Both analyses leave the larger-codegree remainder open.
+
+
+**Stacking three panels.** Route x₀→A₁, x₁→A₂, x₂→A₀. Each panel then charges a different center-star and a different unordered outer-panel pair, and different panels' new edges have no common endpoint. Thus all three independent sets add their gains while paying for the central triangle just once. In the clean regular degree-18 benchmark the net guarantee rises from two to nine; in the fifteen-site Kneser host each conflict graph is C₄ and the same move gains three. [Proof and clearance criterion](https://github.com/eliottcassidy2000/math/blob/d0b684c4a70ee81e446fd320dfb288bec6b4a924/research/erdos600-cyclic-three-panel-clean-repair.md).
