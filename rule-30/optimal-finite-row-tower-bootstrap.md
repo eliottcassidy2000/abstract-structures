@@ -73,3 +73,13 @@ for(let t=0;t<stages.length;t++){
 }
 console.log(info);
 ```
+
+## Uniform continuation after order 24
+
+The remaining all-order problem can be reduced to a **finite** bootstrap: if a rigid nested codec of order t+5 reaches time 19 (order 24), then such a codec exists for all later times. This does not certify the missing finite stages.
+
+For any rigid parent tournament on n>=24 vertices, let N_j be the count of vertices of outdegree j. Among the nine integer scores k in [floor(n/2)-4,floor(n/2)+4], some k has m=N_(k−1)+N_k <= s=floor(2n/9), since the sum of those nine pairs is at most 2n. Attach the new vertex so that it beats all old degree-(k−1) vertices and loses to all old degree-k vertices. Choose the other arcs to give the new vertex score k. It is then the **unique** vertex of degree k in the child. Every such child is rigid because any automorphism must fix the new vertex and hence restrict to the identity on the old rigid parent. Two choices with this same k cannot be isomorphic: the isomorphism would again fix the newly marked vertex and induce a parent automorphism.
+
+There are binom(n−m,k−N_(k−1)) such choices. Both the lower argument and its complement are at least floor(n/2)−4−floor(2n/9), which is at least 3 for n=24,25 by inspection and for n>=26 because it is at least floor(5n/18)−4. Also n−m>=7n/9. Hence this parent has at least binom(n−m,3) >= 4n³/81 > 16(n+1) different rigid children (the coarse cubic bound uses n−m−2>=2n/3).
+
+In the bipartite graph of rigid parent classes versus admissible rigid child classes, any child has at most n+1 distinct parents, one per deletion. Thus every collection of parents has at least 16 times as many child classes as parents. A collection of histories to encode next contains at most 16 extensions per parent, because only four new crop bits are needed. The neighbor count verifies Hall's condition even for arbitrary subsets of those histories. Match and repeat, keeping one representative extending the parent literally. This is an all-orders continuation lemma for arbitrary branching at most sixteen; it does not require a special Rule 30 distribution or any fixed scaffold after the bootstrap.
