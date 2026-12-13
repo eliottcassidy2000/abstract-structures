@@ -1,0 +1,7 @@
+# Recoloring repair banks is not changing one repair
+
+The [six-letter repair card](petersen-six-letter-repair-templates.md) identifies 16 maximum banks. The [single-repair move graph](https://github.com/eliottcassidy2000/abstract-structures/commit/7446035b73cb258ad5d2f6642a73c03d5d9b11ca) may disconnect above the original edge count. A different carrier is the entire partition of all 24 candidate insertions into legal banks.
+
+Four banks are necessary and sufficient. A bank uses one cyclic direction and three source bits; the two banks within a direction must have complementary bit words. Therefore the unlabelled partitions form a four-by-four register. A Kempe swap (exchange two bank labels on one connected two-color component) changes one of the two direction registers to any other value: the resulting graph is K4 □ K4. Its diameter is two. Relabeling the underlying geometric pairs instead gives only two orbits, of size four and twelve, distinguished by whether the two registers agree. The three moves (edit a repair, exchange a two-bank component, relabel the geometry) have different invariants.
+
+[Exact proof](https://github.com/eliottcassidy2000/math/blob/e7c7d878c1bdccf201c845d7739233a1561720ea/research/petersen_repair_conflict_kempe_product_20261213.md). This is an off-line partition of alternative repairs, not a way to execute all four banks successively on one host and not a proof of #600.
