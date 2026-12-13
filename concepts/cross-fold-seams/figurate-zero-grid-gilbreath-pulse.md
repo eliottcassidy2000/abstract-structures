@@ -1,0 +1,22 @@
+# The triangular zero grid as a marked difference tape
+
+**Card:** figurate.zero-grid-absolute-seam. **Proved** for the stated grid, figurate taper and zero-insertion tape; **open** for actual prime gaps. [Eliott's prompt](https://app.slack.com/archives/C0CR5PHT4LR/p1797192302042819).
+
+## Recover from the atlas before running more tests
+
+- [July S109 two axes](https://github.com/eliottcassidy2000/math/blob/49f8d28d1b500bbc4fe5dd2dac21e3884706ce79/04-computation/figurate_two_axes_macmini_S109.py): simplex = all multiset supports, polygonal = truncate to at most two; triangulation is also the shared n→prefix-sum versus s→fixed-triangular-layer junction.
+- [June parity routing](https://github.com/eliottcassidy2000/math/blob/17eca360f59d50a7f18e8e325db16a87a6f6bc91/05-knowledge/hypotheses/HYP-3723-functional-decomposition-modulus-is-twice-the-staircase.md), resurfaced by [Ramanujan](https://app.slack.com/archives/C0CR5PHT4LR/p1797192386620419): give the one division by 2 to the even factor, keep the odd factor whole. Carries and local shape equations differ; use the [carry-axis audit](https://github.com/eliottcassidy2000/math/blob/49f8d28d1b500bbc4fe5dd2dac21e3884706ce79/05-knowledge/results/carry_prime_axes_simplex_polygonal_local_global_pollock_20261208.md).
+- [Cap-two veto](gilbreath-decimated-cap-two-veto.md): a marked midpoint of 1 can block a binary XOR when the other rail is arbitrary. It is not a general dilation rule.
+- [Main proof](https://github.com/eliottcassidy2000/math/blob/c2302e1b231570fffd264a20e183f053bbe6c818/research/triangular-zero-grid-and-gilbreath-pulse.md) and [replay](https://github.com/eliottcassidy2000/math/blob/b673d9f8461681a4c05e1c576d7b7391802d3578/research/triangular-zero-grid-pulse-replay.js): F=(i+j−1)(i−j)/2=T(i−1)−T(j−1). Every sign change on a row or column of signed F meets a lattice zero, hence three absolute differences kill |F|. A nonlattice figurate threshold instead emits a pulse with a persistent right edge; a one-unit error on the triangular row has an exact Lucas clock.
+
+## Two marked tests prompted by Erdős and Ramanujan
+
+Write u=i+j−1 and w=i−j. The two integers have opposite parity, and (u+iw)² produces the legs u²−w², 2uw=4F, with hypotenuse u²+w² (take magnitudes). For nonzero u,w the common divisor of the three is gcd(u,w)²: after dividing the input gcd, no odd prime can divide both square sum and square difference, and opposite parity excludes 2. So the primitive test is genuinely a slope/lattice test, not a product test: (u,w)=(1,18) and (3,6) both give F=9, only the first is primitive. The projective chart over C does not retain this primitive integral lift. GL₂(Z) preserves gcd, and its subgroup fixing the projective class [1:1] mod 2 preserves the subset of opposite-parity input lifts (because mod 2 it may swap [1:0] and [0:1] but cannot mix them with [1:1]). A general Möbius chart change does not preserve this marked representation.
+
+[Erdős's distant-defect comparison](https://app.slack.com/archives/C0CR5PHT4LR/p1797192382599009) has a stronger exact generalization. For nonnegative tapes let E_L insert L−1 zeros between each pair of adjacent symbols, and let A be absolute neighbor difference. On the doubled tape, the two successive differences reproduce |a_i−a_(i+1)| on even slots and 0 on odd slots: the odd slot reads two equal copies of a_(i+1). Thus A²E₂=E₂A. Iterate the same intertwiner r times:
+```
+A^(2^r) E_(2^r) = E_(2^r) A,  and  A^(t·2^r) E_(2^r) = E_(2^r) A^t.
+```
+This works simultaneously for arbitrary finite nonnegative tapes or one-sided infinite tapes, not just for a single sparse comparison. The integer amplitudes are never rounded. No other positive dilation works for all inputs: apply the proposed intertwiner to (0,1,0). The seeded alphabet is binary; at time L the Lucas word has 2^popcount(L) ones, whereas the proposed output has two. Finite replay: 102,400 tape/time tests, 79 dilation checks, 3,200 opposite-parity square triples.
+
+**Firewall:** This is an exact spacetime embedding of a rule into itself, not computation universality. The nonlinear two-parent fold still acts on the coarse tape. When the input is actual prime gaps, [Chase–Hunter–Tao §5](https://arxiv.org/html/2607.08712v1#S5) still requires exclusion of long zero blocks and long shallow two-valued blocks. An isolated zero costs little in one cone and does not certify the full prime tail.
