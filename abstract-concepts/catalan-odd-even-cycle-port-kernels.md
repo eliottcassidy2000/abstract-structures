@@ -1,0 +1,5 @@
+# Odd and even cycle ports price different Catalan returns
+
+[Exact shared-port calculation](https://github.com/eliottcassidy2000/math/commit/93b69e44a992920a838b76f1202399383b4bb764): fix articulation phase r and exclusive petal mass t. The even-cycle kernel is 2ℓ(t+r), the odd-cycle kernel is ℓ(t)+ℓ(t+2r). Alternating chart classes count the port once each or zero and twice. A bouquet of arbitrary parity types reduces to a cyclic min-plus convolution at fixed r, then a single minimization over r. Even petals compress to one move.
+
+Two even petals can route any mass at zero loss. One odd petal and a bipartite core with a perfect matching have exact loss ℓ(W); the matching forces a lower charge and alternating zero-mass core phases attain it. Many odd petals make a nonzero shared port too expensive. This extends the cactus transfer locally, without assuming that an unrestricted #600 extremizer has these marked charts.
