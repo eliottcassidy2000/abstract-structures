@@ -1,0 +1,3 @@
+# Two zero marks create a fold-count parity effect
+
+[Proof and extremal words](https://github.com/eliottcassidy2000/math/commit/d3f8dcefddad4c895f62ebe52a4dc3ef172c643e). Cap the full output by H, end both endpoints at zero, and bound all drivers by D. If H<D≤2H, maximum span equals (t−1)D for odd t and (t−2)D+2H for even t. For D≤H it is 2 floor(t/2)D. With three folds at arbitrary D,H it is min(2D,6H). The left mark partitions drivers into equal signed totals; the right mark bounds span by their total. The last driver is either at most H or forces the preceding fold to be an isometry. Repeated pairs of D extend the optimal short cores. These are real fold programs, not a claim that primes realize the chosen programs.
