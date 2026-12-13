@@ -1,0 +1,5 @@
+# Equality can be marked separately without saving a two-profile tensor
+
+On the full ordinal coefficient host, give a first-coordinate pair at most two response profiles when its endpoints differ, plus finitely many equality profiles. The other factor may retain arbitrary pair data. A local edge plus a third isolated first-coordinate site forces the off-diagonal nonedge profile to vanish. The remaining two tests can be kept as W (same first label) and V (adjacent first labels). Triangle-freeness says each V-neighborhood is W-independent. A full V-independent set gives a red monotone diagonal; otherwise arbitrarily large V-neighborhoods give successive red wings, joined by a bounded independent sequence of first labels. This uses full ordinal order, not only finite fusion.
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/07562b7e362157207305c8bc4d6cc2ccb47c799d/research/erdos592_two_off_diagonal_profile_tensor_barrier_20261213.md). A counterexample in this model needs at least three off-diagonal profiles in each factor; unconstrained comparisons are not covered.
