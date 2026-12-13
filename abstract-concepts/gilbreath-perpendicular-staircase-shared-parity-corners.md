@@ -1,0 +1,5 @@
+# Shared parity at the corners of perpendicular staircases
+
+Read [parity-toll travel](https://github.com/eliottcassidy2000/math/commit/8dd8593a7355d954590f5319f6eb00bdfdf19125) alongside [maximum-cap propagation](gilbreath-continued-wheel-residue-and-lucas-register.md). A slowest defect must attain the maximum at each successive corner of the staircase. At each even-height corner, its entire strip parity is the unit wall impulse. Two such corners can share a physical tape only if the intervening Pascal power fixes that impulse. The first surviving coefficient is at the lowest set bit of the elapsed time; at cap >=4 this makes the width exactly dyadic. Cap 3 has only one even corner and establishes an inverse address instead. This is a reusable gluing test: impose the overlap on the **same** register, not independently on local charts.
+
+[Proof, modulo-3 first cut, and replay](https://github.com/eliottcassidy2000/math/blob/5b170ee0cf7863d5eb301cf04ea44e3dbb92b305/research/gauss_gilbreath_perpendicular_staircase_dyadic_rigidity_20261213.md). The true prime strip still needs a certified wall.
