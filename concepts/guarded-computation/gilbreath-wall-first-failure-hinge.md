@@ -6,7 +6,7 @@ Use [four-color seams](gilbreath-disjoint-cones-forced-merger.md), [ordered debt
 ```
 X_1(t) ≤ 1+b_0(t).
 ```
-Thus Gilbreath is equivalent to the conjunction of this one-column inequality for every t≥0. The top left half-gap at t=0 is 1. At an earliest failure, the contact on column 1 is at least 2, with height exactly 2 allowed through only when b_0(t)=0. No control of any other column is necessary. More explicitly, using b_0(t+1)=b_0(t) xor b_1(t), the condition says:
+Thus Gilbreath is equivalent to the conjunction of this one-column inequality for every t≥0. The top left half-gap at t=0 is 1. At an earliest failure, the contact on column 1 is at least 2, and a height-two contact breaks the wall only when b_0(t)=0. No control of any other column is necessary. More explicitly, using b_0(t+1)=b_0(t) xor b_1(t), the condition says:
 * if the next wall parity is zero then X_1(t) must equal b_0(t);
 * if the next wall parity is one then X_1(t) must equal 1−b_0(t) or 1+b_0(t).
 This is a stronger constraint than matching the wall parity, but strictly weaker than a binary second column.
