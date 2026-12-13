@@ -1,0 +1,19 @@
+# Triangular seed, curried fold, and a marked unit wall
+
+**Start here when reading a new figurate/Gilbreath session.** Three objects look like triangles, but the mark that survives changes from one to the next.
+
+| Carrier | Marks and local move | Readout and what fails |
+|---|---|---|
+| Four-zero square grid | u=i+j−1, v=(i−j)/2 with opposite parity of u and 2v | uv=T(i−1)−T(j−1). The zero mixed difference is rectangular additivity. The product forgets its diagonal factors. |
+| Stacked simplex chambers | A rank and a marked facet; sum along one axis or add one shifted chamber on the other | A common triangular slice, not an interchange of positive-sum budgets. |
+| Absolute-difference strip | Nonnegative heights, right boundary trace, and signs of the two affine branches | Curried folds compose. A certified unit wall forces a Pascal time tape; parity does not certify the wall. |
+
+## Transport with the marks intact
+
+- The four central cells have factors (-1,0),(0,1/2),(0,-1/2),(1,0). The two near-center rows have identical positive triangular values; the two near-center columns have their negatives. Over the integer grid, the opposite parity is the exact constraint on the diagonal addresses. On restricted positive cells with coprime u>2v>0, the coordinates are the Euclidean parameters of a primitive Pythagorean triple with even leg 4uv. For a given tile N>0 there are exactly 2^(omega(2N)−1) such marked cells: split the full prime-power blocks of 2N between u and 2v, then sort the two factors. This explains exactly what knowing N does not reveal. The mean/half-difference transform of the even and odd tapes gives a separate orthogonal norm identity, not a third parity class.
+- The [figurate chamber count](https://github.com/eliottcassidy2000/math/blob/f2646e7db783955d296fa8db68897b85b2241302/05-knowledge/results/figurate_axes_stacked_ball_graph_budget_20261204/README.md) provides the chamber marks. Prefix summation raises rank, adding a shifted chamber extends polygonal shape. Deleting the initial one from the step seed shifts the binomial ladder; the difference left by the deletion is one lower binomial rank.
+- The [unit-wall proof and replay](https://github.com/eliottcassidy2000/math/blob/ad81ccdbc18760b2457c62b94c79399d94325ac2/research/gilbreath_zero_seed_triangular_grid_sharp_unit_wall_20261213.md): at most d(M−1) steps into a binary tape at distance d from a wall of 1 under cap M. At most (d+L−1)(M−1) if the wall is binary with a unit read in every L consecutive steps. Trace a high cell backward: under its own cap its parent remains on the extreme alphabet, and the wall prevents that alphabet from crossing. The powers-of-two equality cases are timed exactly by the lower-rank binomial.
+- The [named parity frontier](https://github.com/eliottcassidy2000/abstract-structures/blob/a072b3721a757159f11ec2ba50c45a01fafa5e41/concepts/guarded-computation/gilbreath-middle-out-periodic-zero-frontier.md) gives periodicity only under a parity condition; here it becomes literal after entry. Read the [named middle-height veto](https://github.com/eliottcassidy2000/abstract-structures/blob/a47d0eea20ba2c6e700fb70428e57f543d62fb37/concepts/cross-fold-seams/gilbreath-decimated-cap-two-veto.md) before lifting parity to heights.
+- In the [attached paper](https://arxiv.org/html/2607.08712v1#S1.SS4) strict height increases are paid for by bounded height, without assuming a wall. Its remaining number-theoretic obstruction is not removed here. The fake tape 0,1,…,1,4 attains apex 2 at any length at least three. A finite observed seed plateau is not an all-prime argument.
+
+**Machine dictionary.** Each branch of a curried absolute-difference step is an affine map of the Riemann sphere, but the fold across both branches is not a single meromorphic map. Currying Rule 30 with the two right-hand inputs fixed instead produces a permutation of the left bit. Reuse the composition framework, not the loss of information.
