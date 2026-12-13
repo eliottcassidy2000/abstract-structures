@@ -1,0 +1,7 @@
+# Carry density through a fractional schedule
+
+**Mark:** one actual late witness beyond a fixed finite periodic prefix. **Operation:** randomly keep an admissible subfamily, with every marked witness covered with probability at least δ. Transfer its density with the periodic prefix still excluded. Correct periodic-test density follows from finite-width exhaustion plus equality of the selected union's density with Haar; it is not automatic for arbitrary intersections.
+
+**Private-tag specialization:** only each *selected* body's prime supports must be pairwise disjoint. The full graph of shared supports can have unbounded chromatic number. Shift-graph bodies admit a sharp uniform 1/4 retention by random 0→1 cuts. Explicit prime supports give positive survivor density despite divergent reciprocal moduli, with no finite disjoint-color or mass-priced laminar decomposition.
+
+**Scope:** the [proof and exact schedule replay](https://github.com/eliottcassidy2000/math/blob/cbcd1ca07680edf99276519385ad7b735904a98b/research/erdos25_fractional_disjoint_body_schedules_and_shift_graphs.md) apply under the inherited private-tag and size/delay conditions. This is a different base class from [laminar screens](https://github.com/eliottcassidy2000/abstract-structures/commit/bd5d2421b52897801d2f6fff4a5830dca497b81c/abstract-concepts/erdos25-laminar-screens-without-body-or-sparse-moduli.md), sharing the first-witness transfer lemma. [Erdős #25](https://www.erdosproblems.com/25) remains open.
