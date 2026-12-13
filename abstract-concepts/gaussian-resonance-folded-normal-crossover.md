@@ -1,0 +1,5 @@
+# A signed parity channel near resonance has folded-normal smoothing
+
+The [guarded XOR resonance card](gaussian-angle-resonance-in-guarded-xor.md) separates nonzero and vanishing Gaussian coordinates. The [crossover proof](https://github.com/eliottcassidy2000/math/commit/ab8d81cffa6e92c921fce03fb84dc7200d4b96ab) resolves the intervening 1/√m bias window. Decompose a finite signed window into its mass, first difference, and second-order remainder. The mass is tuned through zero on the same scale as the first difference, so the leading correction is a mean absolute *shifted* Gaussian, not a sum of the two absolute contributions. A convolution split bounds the second differences and makes the expansion uniform. Away from resonance the absolute value becomes linear on almost all mass; this is where the order-1/√m term disappears.
+
+At rational interior bias the only possible resonance is the fair bias, for even positive bank imbalance. The 3–4–5 direction illustrates a nonresonant Gaussian norm, not a primality or AMM deadline certificate.
