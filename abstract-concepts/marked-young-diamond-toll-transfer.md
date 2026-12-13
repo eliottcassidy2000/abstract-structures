@@ -1,0 +1,7 @@
+# A strip of Young diamonds keeps the source mark
+
+**Carrier and move.** At each pair of endpoint removals choose LR or RL. These swaps keep the same labelled source at the middle of the cone. The intervening diamonds share their endpoints, so their minima can be added but their random costs are not independent.
+
+**Exact worked model.** Under fair independent top parities, write a,b,c along the fixed reference diamond; the alternate middle is b XOR c. The minimal local toll is 1 if a and c disagree, 0 if both are odd, and 2b if both are even. The [two-state transfer and moments](https://github.com/eliottcassidy2000/math/blob/34634105ec83cbe9c3d522848f85e42491a94a97/research/gilbreath-marked-parity-toll-diamond-strip-exact-law.md) give mean 3/8 per step for this swap cube, compared with 1/2 before optimizing. Neighboring diamonds have covariance 1/16.
+
+**Structural bridge.** The [marked-source area identity](https://github.com/eliottcassidy2000/abstract-structures/commit/ec6e21118036e0b2221d97193ab8b82c11667f8c) classifies possible tolls without probabilities. The [perpendicular integer sidecar](perpendicular-staircase-no-carry-sign-sidecar.md) explains why this random parity score is not an actual cooling price. The [diamond-ring windows](window-boundary-graphs-mixed-moduli-periods.md) use a similar local branch choice but a different observation, physical displacement rather than sibling parity. The cube is a subset of routes to one source, not a characterization of the global optimum.
