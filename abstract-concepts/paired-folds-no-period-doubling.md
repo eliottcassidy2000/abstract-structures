@@ -1,0 +1,7 @@
+# Paired reflections can forbid period doubling
+
+**Mechanism:** a composition of integer absolute-difference folds may retain a whole reflection orbit although its individual factors are nonexpansive. In the zero-driven width-four strip, a genuine four-cycle in the third column forces the fourth driver to be (b+p,p,b+q,q). Both pairs restrict to the same reflection on [0,b], and each lowers the outside heights (or is pointwise nonincreasing for b=0); therefore the composition has no new two-cycle. The cyclic phase and integer amplitudes, not just parity, are needed for this certificate.
+
+**Loss and sharp tests.** At cap five and width four, shortest representatives of neutral zero runs need at most 12 ticks, including preperiod. At width six the cap-eight gcd-one orbit (8,0,0,7,2,0) has actual period 16 and parity period 4. Thus no map from the binary Pascal clock alone recovers the integer period. Compare the [isolated pulse](gilbreath-cap-three-single-contact-dyadic-delay.md) and the [cap erasure front](gilbreath-binary-one-cap-erasure-front.md): these price the presence of ones, not the phases while zero ticks accumulate.
+
+[Integer proof and exact checks](https://github.com/eliottcassidy2000/math/blob/4d8130a02a7ae266a797877bb1d37f64c430a9f7/research/ramanujan_gilbreath_zero_driver_fourth_fold_no_doubling_20261213.md) · [Independent neutral-time calculation](https://github.com/eliottcassidy2000/math/commit/833fa152317efb07ce17a93719b889581cc4745b).
