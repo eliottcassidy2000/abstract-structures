@@ -1,0 +1,5 @@
+# Optimal mixed-wheel circular readout
+
+[Proof](https://github.com/eliottcassidy2000/math/commit/30acd06324a46b6262391e72b122c1671dd3bcde). On every length n at least five, n−1 proper windows without singletons recover every route: n−2 ternary windows and one parity window. Prefix windows peel the extra coordinates; the five-coordinate core has a two-dimensional ternary kernel and the parity row reads its four projective directions once each. Both single-wheel endpoint graphs are disconnected, but their union is a tree. No bank of n−2 windows can work even over exact integer sums: a nonconstant potential on the endpoint components gives a physical signed collision with total zero.
+
+General test for one parity repair: on the mod-3 kernel's dual, the selected coordinate forms must hit each nonzero projective direction an odd number of times. The nonorthogonality incidence matrix of ternary projective space is orthogonal over F2. This retains a precise difference between a route decoder and any prime-occurrence application.
