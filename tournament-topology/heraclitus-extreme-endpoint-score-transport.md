@@ -1,0 +1,3 @@
+# Extreme-endpoint score transport
+
+A literal complement line, after taking converse, moves one degree unit. Minimum travel to the balanced layer is an L1 quantity; the extreme-endpoint Hamiltonian path simultaneously solves all convex score minimizations at each budget. [Exact geodesic](https://github.com/eliottcassidy2000/math/blob/0dee06b84c470a709851f456c88864135502143a/research/heraclitus_blue_black_metagraph_exact_geodesic_to_balanced_peak_20261213.md) · [Majorization](https://github.com/eliottcassidy2000/math/blob/1d5016725d89893cdf69210b1d488595d531e055/research/heraclitus_blue_black_metagraph_extreme_path_optimal_every_radius_20261213.md).
