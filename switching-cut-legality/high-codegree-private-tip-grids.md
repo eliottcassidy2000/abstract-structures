@@ -1,0 +1,5 @@
+# Dense witness banks provide private-tip grids
+
+The [codegree-three repair](../abstract-concepts/erdos600-codegree-three-clean-panel-repair.md) spends two marked witnesses per spoke and controls congestion. This is a different direction: bounded variable codegree outside an exception forces O(n^(3/2)) edges by wedge incidence, so it cannot describe a bounded-gap one-page extremizer. Averaging common neighborhoods gives a large biclique in the high-codegree remainder. Its two shores are independent, every crossing edge has a distinct old triangle tip, and each tip meets exactly one vertex on each shore. Keeping the tips exposes what is and is not supplied by the bare grid: no condition on edges between different tip rows and columns, or on exterior codegrees.
+
+[Proof, quantitative sizes and replay](https://github.com/eliottcassidy2000/math/blob/02b798f7bd98e3e899fe14b03af746c4daffa009/research/hardy-erdos600-high-codegree-private-tip-grids-20261213.md). This provides the marked carrier for testing a repair, not the missing exterior guard or an Erdős solution.
