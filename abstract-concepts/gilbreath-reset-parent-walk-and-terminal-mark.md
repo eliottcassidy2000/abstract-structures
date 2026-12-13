@@ -1,0 +1,7 @@
+# Restart episode as a unit walk with a terminal mark
+
+**ID:** gilbreath.reset-parent-walk. **Exact:** no integer cap for equivalence; independent finite-cap sampling only for the spectral formula.
+
+- **Map:** move one row above an odd reset. Its block of m leading odd cells is an alternating-parity run of parent jumps. The left wall is binary through the next odd reset iff the first m jumps are unit and the final same-parity jump is 0 or 2. The earliest nonunit jump gives the wall failure at its identical index. The cap-free terminal mark at jump q is |q−1|, invisible to parity.
+- **Failure case:** parent stretches (0,1,0,0) and (0,1,0,4) agree on parity and unit jumps; only the second fails at the next reset. Compare the [older marked XOR contact](gilbreath-marked-k4-contact-reset.md) and [disjoint cut flanks](disjoint-causal-hulls-and-signed-precision.md). These are different seam observations.
+- **Model:** at independent uniform cap B, counted successes are path-graph walks with a closing distance-0-or-2 check. Worst exponential rate over B≥3 is exactly φ/2. At cap three, encode an extreme height by 1, so prescribed parity reduces legal words to Fibonacci words with no adjacent 1s. Dependence of actual evolved rows is not covered. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/9ae48f9783a8a5764b04c63dc10e29fd4281f988/research/ramanujan_gilbreath_cap_free_reset_unit_walk_spectral_toll_20261213.md).
