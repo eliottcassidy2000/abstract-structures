@@ -1,0 +1,5 @@
+# Witness palette, tip load, and matching conflicts
+
+Start with [the distinct-witness kernel](../abstract-concepts/erdos600-three-page-sunflower-witness-kernel.md). Fix one root and retain all nonneighbors whose entire witness sets fit a marked palette. Clearing that palette lets a rooted switch add spokes to any induced union of paths/cycles with no isolated vertices and maximum degree two. In particular every tip's old link matching has at most s edges, with 2s at most the gap plus the deletion bill. This caps total edges by ns. On an arbitrary matching, the pair-conflict graph has independence at most s, so its Turán lower bound forces O(s√n) matching edges. This bounds a vertex cover independently of witness-set multiplicities.
+
+[Exact inequality, triangle-free improvement and replay](https://github.com/eliottcassidy2000/math/blob/ea9e9f51bf4923e11bc5c1333cb4c93921fd23c0/research/hardy-erdos600-witness-palette-matching-bound-20261213.md). The surviving obstruction is a large independent class with high-codegree partners outside the palette; the Erdős limit remains open in this work.
