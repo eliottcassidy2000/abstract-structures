@@ -1,0 +1,3 @@
+# Budgeted Pascal rails
+
+The [cap-free integer toll](gilbreath-reverse-first-integer-toll.md) gives exact compression when an endpoint is within 2D of its pure addition ceiling. Name only the subtractions with Pascal multiplicity at most D; at most D sites can carry positive toll. The eligible region consists of two full boundary rails, a first interior pair of length about D each, a second of length about sqrt(2D) each, and successively shorter rails. Every listed site is needed for uniform compatibility across binary wall words. The marks reconstruct any intermediate integer observation via their exact binomial effects. [Proof and replay](https://github.com/eliottcassidy2000/math/commit/30fc8717a9714287c0bf1762534b2e91ebf9982f).
