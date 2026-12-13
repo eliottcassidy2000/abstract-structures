@@ -1,0 +1,9 @@
+# Causal sparse observation: price the inverse of the omitted pivot
+
+**Object.** Finite framed causal observation (Y=T X), with (T) an invertible triangular map over F2, and a Hamming bound on the unknown X. A raw read returns one coordinate of Y. A pair read is a different observation, not two raw reads.
+
+**Move and exact invariant.** The cost of making only position i invisible is the Hamming weight of (T^{-1}e_i). If it fits the input budget, i is compulsory even on the all-zero branch of an adaptive detector. If it does not, reading all other coordinates suffices. For fixed localization use twice the detection budget. This characterizes individual necessities and the full-read threshold, not arbitrary multi-omission patterns.
+
+**Marked tournament implementation.** For aligned cap-two wall contacts (T^{-1}=(1+z)^r), use one marked K4 XOR shift at each set bit of r. The physical marks distinguish factor shifts and horizon. At width nine the four offsets are 0, 1, 8, 9; the last sites lose taps at the finite boundary. An unmarked class or an unordered total does not identify the hidden pivot. At the full-read threshold and e false answers, fixed reads cost n(2e+1), adaptive reads n(e+1)+e.
+
+**Read alongside.** [All-width marked inverse](gilbreath-four-vertex-all-width-contact-inverse.md), [two-parity restart](gilbreath-cap-free-two-parity-run-inverse.md), and [the sharp sparse contact theorem](https://github.com/eliottcassidy2000/math/blob/1b6a5f1b7d6ab5b6073a0c0444e1cdb3987c3293/research/gilbreath_sparse_contact_full_raw_read_threshold_20261213.md). Pair-XOR comparisons can flip entire components and have their own [bank proof](https://github.com/eliottcassidy2000/abstract-structures/commit/7da7f35b8d195742323272c86d77a67745dbe7a4). Closed only for the specified observation model. The actual prime contact support, integer comparison marks and carry are not consequences.
