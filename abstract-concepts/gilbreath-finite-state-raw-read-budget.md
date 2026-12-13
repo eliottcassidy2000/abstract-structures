@@ -1,0 +1,3 @@
+# Finite-state raw read budgets for marked walls
+
+Fix the width and contact budget. In the [marked inverse](gilbreath-four-vertex-all-width-contact-inverse.md), retain the cheapest hidden nonzero input for every register of recent wall bits, plus a dormant zero prefix. A schedule succeeds when no budget-valid state remains at the actual terminal boundary. Minimal reads are distances of fixed length in a weighted finite graph: rational slope and exact eventual additive periodicity. Fixed recovery doubles the discrepancy budget. [Proof and exact terminal tables](https://github.com/eliottcassidy2000/math/commit/86a9f217813bf5a6c3aa64b16887a9c3f9e4ed84). This is a cap-two contact model, not prime-side sparsity.
