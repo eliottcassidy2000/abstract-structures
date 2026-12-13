@@ -1,0 +1,5 @@
+# A crossing report is not the whole streaming state
+
+The [middle-seam read](https://github.com/eliottcassidy2000/math/commit/2fadb155210ea19b95a322798dd16a367da429b2) gives an interval-threshold count on each side. For ordered streaming, the [exact residual-state proof](https://github.com/eliottcassidy2000/math/commit/d5f445e6d78feb48b1b582e99f19328e3b9ca39d) keeps the left crossing count **and** the parity of finished left windows. Exactly the reachable pairs are needed; each pair has a different continuation function. Reachability follows from trailing-run bins and completed-window breakpoints, without enumerating prefixes.
+
+The named 42-mark Gilbreath cone needs five states at the middle cut but six at cut 37, even though fewer intervals cross there. This separates overlap width from the memory of what has already happened. Compare the [tournament slide / graceful register](tiling-slides-golden-memory-square-sum-graceful-registers.md): a small boundary summary is sufficient only after testing the continuation it induces. This card supplies the exact test for marked Lucas bands, not an all-depth prime certificate.
