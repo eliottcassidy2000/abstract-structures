@@ -1,0 +1,5 @@
+# A marked inverse can price persistence, not just detection
+
+Use this when a nonlinear system becomes additive below a cap and you need to extend the stabilized region. In a binary difference strip, the registered K4 submask inverse associates every boundary one to a downstream one, with congestion exactly at most 2^popcount(distance). The ratio is sharp for periodically spaced impulse responses. A hot neighboring integer column loses one unit per binary-one tick and cannot leave the binary state after entering it. Combining these two facts gives a finite boundary-activity budget for transporting the reset. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/e5e732db07d57a93bf7cbc533ef6d8a76995f12a/research/hardy_gilbreath_binary_driver_cooling_submask_transport_20261213.md).
+
+This converts a *sustained* binary boundary and an upstream height cap into a cooling guarantee; it does not convert a one-time prime reset into a sustained binary boundary. On widths 2^m the sum of submask congestion factors is 3^m, rather than the exponential loss from repeatedly keeping only the worst factor two.
