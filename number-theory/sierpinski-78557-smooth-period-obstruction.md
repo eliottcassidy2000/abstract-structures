@@ -16,6 +16,10 @@
 
 For the verification take L to be the product, over all primes l≤11,328, of the largest power of l strictly less than N. If p|N has smooth order, that order is less than N and divides L; consequently p divides 2^L−1. Thus gcd(N,2^L−1)=1 excludes all such p in one test. There is no need to factor N or to choose a cutoff on p itself. Each of the five displayed N is **composite** independently: it fails Fermat's base-two test. This is a covering restriction, not a prime witness. For four rows (all but 24,737), the same n even works with cutoff 100,000, an optional benchmark.
 
+## Sharper common cutoff: one million
+
+Starting from the [100,000-smooth benchmark](https://github.com/eliottcassidy2000/math/commit/9ee7f6f01579366e97c105a620352a76e6e7763e), the same exact test passes at **B=1,000,000 for every candidate**, using the respective exponents 620, 190, 991, 130, 531 in table order. Again all five terms fail the base-two Fermat test and are known composite. In particular any cover for each smaller candidate needs an order with a *prime factor* above one million, not merely an order above one million. The improvement uses different witnesses for 21,181 and 24,737. For example the old witness exponent 607 for 24,737 fails at this cutoff: the modular gcd is 1,310,116,867,831. No minimality conclusion follows.
+
 ## Known cover at 78,557, and a failed claimed cover at 22,699
 
 For 78,557 the table (prime, period, exponent residue) is
@@ -33,8 +37,12 @@ Section 4 of [Deloin’s paper](https://www.scienpress.com/uploadfiles/RS_number
 from math import gcd, isqrt
 
 def primes(B):
-    return (p for p in range(2, B+1)
-            if all(p%d for d in range(2, isqrt(p)+1)))
+    a = bytearray(b'\x01') * (B+1)
+    a[:2] = b'\x00\x00'
+    for p in range(2, isqrt(B)+1):
+        if a[p]:
+            a[p*p:B+1:p] = b'\x00' * ((B-p*p)//p+1)
+    return (p for p in range(2, B+1) if a[p])
 
 def smooth_gcd(k, n, B):
     N = (k << n) + 1
@@ -50,6 +58,10 @@ W = [(21181,68),(22699,190),(24737,487),(55459,130),(67607,531)]
 for k,n in W:
     N = (k << n) + 1
     assert smooth_gcd(k, n, 11328) == 1
+    assert pow(2, N-1, N) != 1
+for (k,_),n in zip(W,[620,190,991,130,531]):
+    N = (k << n) + 1
+    assert smooth_gcd(k, n, 1_000_000) == 1
     assert pow(2, N-1, N) != 1
 C = [(3,2,0),(5,4,1),(7,3,1),(13,12,11),(19,18,15),(37,36,27),(73,9,3)]
 assert all(pow(2,m,p)==1 and (78557*pow(2,r,p)+1)%p==0 for p,m,r in C)
