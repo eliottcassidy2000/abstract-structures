@@ -1,0 +1,47 @@
+# Gilbreath: joint cut edits, not a product of marginal boxes
+
+The [middle-out release](lucas-band-sparse-defect-sweep.md) and the [one-to-six comparison word](https://github.com/eliottcassidy2000/math/commit/9cdd5d7d08b34409ee3e3da7771651929f5a5b57) refer to the same apex at prime depth 63,645 but different cut boxes. The following keeps both caps on **one** integer trajectory.
+
+**Finite exact result.** In the cap-three, fixed-parity box at cut 44, let E be the number of frozen cap violations there and L the number of violations three difference rounds later at cut 41. Among trajectories with apex 2, the possible late counts and their minimum early costs are
+
+    L                 6  7  8  9  10
+    minimum E         1  2  2  3   6
+
+Thus the cited one-to-six witness is jointly Pareto optimal; every hot trajectory with one early violation must have **exactly** six late violations. This is not a causal Hamming amplification from a known prime word. Neither the earlier nor the later boxed edit space consists of actual prime perturbations.
+
+## Exact transfer and replay
+
+Read the early row left to right, retaining its last three symbols. Each new symbol emits one late symbol by three rounds of absolute differences on the four-site window. Charge both corresponding cap violations when their marks are emitted. Keep the current suffix length of extreme late symbols (0 or 3), clipped at 36, and toggle the apex bit when a length-36 suffix closes one of the four named starts. Keep the minimum early cost at each state (memory, late cost, capped suffix length, apex bit). Every word appears, and two histories with the same state have the same set of future transitions and costs. This gives a minimum with a single consistent trajectory; keeping extra cut ledgers just adds counters and local outputs.
+
+```js
+const top = [..."010110000122232223222322332233333222322332232"].map(Number);
+const low = [..."010010111111333333333222222322323333222223"].map(Number);
+if(top.length!==45||low.length!==42)throw Error("width");
+function apex(a){while(a.length>1)a=a.slice(1).map((v,i)=>Math.abs(v-a[i]));return a[0]}
+let M=new Map([[ "0,0,0,0",0 ]]);
+for(let i=0;i<top.length;i++){
+  const next=new Map();
+  for(const [key,E] of M){
+    const [mem,L,len,bit]=key.split(",").map(Number);
+    for(let b=0;b<2;b++){
+      const x=(top[i]&1)+2*b, v=(mem<<2)|x;
+      let l=L,s=len,h=bit;
+      if(i>=3){
+        const d=apex([v>>6&3,v>>4&3,v>>2&3,v&3]);
+        if((d&1)!==(low[i-3]&1))throw Error("parity");
+        l+=+(d>low[i-3]);
+        s=(d===0||d===3)?Math.min(36,s+1):0;
+        if(s===36&&[0,2,4,6].includes(i-38))h^=1;
+      }
+      const k=[v&63,l,s,h].join(","),e=E+(x>top[i]);
+      next.set(k,Math.min(next.get(k)??Infinity,e));
+    }
+  }
+  M=next;
+}
+const best={};
+for(const [k,e] of M){const [,l,,h]=k.split(",").map(Number);if(h)best[l]=Math.min(best[l]??Infinity,e)}
+if(JSON.stringify(best)!==JSON.stringify({6:1,7:2,8:2,9:3,10:6}))throw Error(JSON.stringify(best));
+```
+
+The proof applies to two cuts at any fixed separation k with bounded alphabet: retain the last k symbols and emit the exact local difference. It is not a uniform small-state claim when the separation itself grows.
