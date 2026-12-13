@@ -41,3 +41,6 @@ A short update gives neither cheap robust global reading nor an algorithm for ha
 
 - [Exact integer toll curl](gilbreath-integer-toll-curl.md): the doubled wrong-port deficit lifts the marked XOR diagram to actual height.
 - [Last odd strand](gilbreath-cap-three-last-odd-strand.md): in a cap-three strip, test height three only at odd-block entry.
+
+- [Sparse XOR component sizes](sparse-xor-comparison-components.md) and [adaptive middle-remainder certificates](sparse-xor-adaptive-middle-seam.md): different budgets for detecting and identifying sparse contacts.
+- [Observed Pascal rail intersections](gilbreath-observed-ceilings-rail-intersection.md) and [the reverse gcd filter](gilbreath-reverse-wall-lattice-filter.md): exact integer checks across marked inverse walls.
