@@ -28,6 +28,29 @@ F(a,b,c) = (a+b+c+bc, b+c+ac, c+ab).
 ```
 In least-significant-bit order its images are 0,1,3,6,7,4,5,2. Its polar forms span all three pair-products, so no split into two affine halves is possible. Append identity coordinates in all larger dimensions. In dimension three every permutation has at most one-bit loss: nontrivial characters are balanced, and the correlation of two balanced eight-entry signs is a multiple of four before normalization. A census is included to check both families; among the 40,320 permutations, the polar-space dimension distribution for dimensions 0,1,2,3 is 1,344 / 9,408 / 18,816 / 10,752.
 
+## The old 64-row A203069 chart has maximal loss
+
+For every permutation of 2^n addresses, n≥2, the unnormalized correlations between nontrivial characters are divisible by four. The two sign vectors each have half plus signs; their Hamming distance is therefore even, and the correlation is 2^n minus twice this distance. Hence the universal worst precision loss is at most n−2.
+
+The [64-row greedy prime chart](https://github.com/eliottcassidy2000/translations/blob/16937f10/additive-seam/a203069-bandwidth-barrier.md) actually attains it. Relabel 0,…,63 in clipped A203069 order. Reading the second least significant bit on each side gives signed correlation 20 before normalization, i.e. 5/16, so the exact loss is **four bits**. Small displacement controls locality of addresses, not the precision of normalized registered contraction. This is independent of the already-settled 224 bad comparisons.
+
+```js
+function composite(s){
+  if(s<9||!(s&1))return false;
+  for(let p=3;p*p<=s;p+=2)if(s%p===0)return true;
+  return false;
+}
+const used=new Set([1]), P=[0];let previous=1;
+while(P.length<64){
+  let x=1;
+  while(used.has(x)||!composite(x+previous))x++;
+  used.add(x); previous=x;
+  if(x<=64)P.push(x-1);
+}
+const read=P.reduce((s,x,i)=>s+((x^i)&2?-1:1),0);
+if(read!==20)throw Error("A203069 witness");
+```
+
 ## Census replay (Node.js)
 
 ```js
