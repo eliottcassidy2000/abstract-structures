@@ -1,0 +1,7 @@
+# Fault tolerance for a Pascal clock is a frustration index
+
+Read [the no-fault four-read clock test](pascal-clock-four-read-cycle-certificate.md) first. On its CRT grid, the competing low-period tapes have labels A(row)+B(column). With missing cells and up to e wrong reads, a known bank certifies a higher dyadic factor exactly if its signed frustration index exceeds e. Circuit packing is sufficient, not generally necessary: an eight-cell subboard of a 4×3 grid resists one wrong read with no pair of edge-disjoint odd-label cycles. At two rows per grid, however, the exact weighted budget really is paired columns of opposite XOR sign, with increasing marginal costs. More rows admit exact fixed-height decoding and guard selection by a row-potential discrepancy vector, also over odd alphabets.
+
+The dense Walsh matrix with 16 rows and 16 observed columns in a 16×17 CRT grid needs 96 flips to become additive and can withstand 95 wrong labels. This is a matrix example, not evidence of a prime-generated tape. Unlike the [series–parallel Newton-band fold](https://github.com/eliottcassidy2000/math/commit/bc982583094ec57928c6a7fb33432d299bcf82a7), the CRT cell graph can contain a K4 minor and the raw signed-cycle packing can be smaller than the number of necessary repairs.
+
+[Proof and independent replay](https://github.com/eliottcassidy2000/math/blob/ba52ee034ce2f7a61c34f72c19db29ad010d0afd/research/gilbreath-robust-pascal-clock-frustration-and-walsh.md).
