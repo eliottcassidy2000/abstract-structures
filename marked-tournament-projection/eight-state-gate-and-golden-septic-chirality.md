@@ -20,6 +20,19 @@ For a rigid board the smallest nontrivial perfect relabeling orbit has exactly 6
 
 This does not furnish a p-board from a 7p-board. It does sharpen the distinction: partition H=7p paths by the **first visited vertex in one named moving orbit**, not necessarily the global first vertex of the path. Translations give seven equal p-fibers. Marking that chosen vertex kills the C₇ stabilizer: the very same GL action now sees 168 marked states, not 24; optimizing the perfect action again gives 60. A p-element fiber of paths is still not a tournament with H=p. The eight-state optimum cannot occur on either allowed rail, and H=21 is excluded rather than a loophole.
 
+## Exact lower envelope across the spectrum
+
+Allow neutral singleton padding and minimize the number of states over boards with Hamilton height **at most** B. The decreasing records are exactly:
+
+| Height budget B | Minimum states | First board |
+|---|---:|---|
+| 1–2 | 60 | Transitive |
+| 3–14 | 20 | A directed triangle with singleton padding |
+| 15–188 | 12 | A regular five-vertex clock |
+| 189 or more | 8 | Paley on seven vertices |
+
+All nontrivial orbit sizes are multiples of four, and none is below eight. Until height 15, a nonrigid board can only have height 3 or 9 by oddness and prime rigidity. In both cases its effective state stabilizer has a power-of-three order, so an orbit of size 8, 12, or 16 would make the effective group solvable by the two-prime theorem. A padded directed triangle instead has an A₅ action with C₃ stabilizer, giving 20. A regular five-clock has 15 paths and A₅ stabilizer C₅, giving 12 until the eight-state height gate opens. This is a height-budget envelope; it does not say that each intervening height is realized or that every board at a given height has the same orbit cost.
+
 ## 3. The golden and septic measurements keep the orientation that the counts miss
 
 The [solvable golden trace quintic](https://github.com/eliottcassidy2000/math/blob/d3029a28b767d0f0f60575e1d0b1597966b8e977/05-knowledge/results/golden_quintic_recursive_colors_20261203/QUINTIC.md) f=D₅−3 has Galois group AGL₁(5), not A₅ or S₅. It is soluble by radicals. Its even subgroup is C₅⋊C₂, fixing Q(√5), and distinguishes the two classes of nonzero translations b∈{±1} and b∈{±2}; the full affine group interchanges them. A generic quintic instead has group S₅ with its nonsolvable A₅ layer. This is the same four-to-five *permutation-degree* threshold as the first perfect quotient in the horned-sphere comparison, not a threshold for the embedding dimension.
