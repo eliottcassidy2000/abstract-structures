@@ -1,0 +1,5 @@
+# A staircase can run on a binary signal, not only ones
+
+[A fixed-width strip with a prescribed binary right edge](https://github.com/eliottcassidy2000/math/commit/620d652bf702ac59e93de2bbac27621f61587e37) retires to binary if the wall gives infinitely many ones. The time difference of each retired column is its right neighbor in characteristic two. An interval of L zeros at distance j from the wall would therefore force L−j wall zeros. If wall zero runs have length at most R, sequential retirement costs at most (M−1)[d(R+1)+d(d−1)/2] for maximum starting height M and width d.
+
+After retirement, the complete surviving information is the single parity at each site, together with the common wall. Invertibility of I+S excludes any further collapse of names. This complements the [backward append bands](gilbreath-curried-append-bands.md): those retain an exact interval carrier when the next height is unfilled, whereas the retired strip has a literal Boolean carrier. A bounded zero-run certificate for actual prime data is still needed.
