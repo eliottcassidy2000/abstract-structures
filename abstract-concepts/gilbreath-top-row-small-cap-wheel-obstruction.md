@@ -1,0 +1,7 @@
+# A prime wheel limits constant binary cooling at the top
+
+**Carrier:** a finite starting block of genuine consecutive prime half-gaps, under a cap on all top entries. **Required mark:** constant binary 1 from the top, not an arbitrary mixed binary window later in the triangle.
+
+An all-one wall forces the top half-gaps to start at 1 and to be even thereafter. Divide the suffix by 2; its left wall must be binary. In an odd wheel the normalized residue path advances by these halved suffix values. CRT gives a blocking stretch of consecutive nonunits once the wheel uses at least as many distinct primes as the largest allowed normalized step. [Proof and exact certificates](https://github.com/eliottcassidy2000/math/blob/1d2e21fae53d1bce14ee3f5da986f5cbd7c2dad9/research/fermat_gilbreath_small_cap_prime_one_wall_wheel_20261213.md).
+
+At caps 4 and 5 the mod-15 test allows only three wall entries from any prime above 5; the consecutive primes 1997,1999,2003,2011 attain it. At caps 6 and 7 the exact wheel ceiling is 18 above 7, with one globally admissible maximizing shape. Recurrence of that shape on actual primes is conditional. The found prefix witness has seven entries. This obstructs one proposed input format for [binary cooling transport](https://github.com/eliottcassidy2000/abstract-structures/blob/b7c12b0c421f879221a67088377f017bad8fbbe3/abstract-concepts/gilbreath-marked-submask-cooling-transport.md), not the observed, mixed prime-side drivers at greater depth.
