@@ -1,0 +1,7 @@
+# Zero-driver compression: sharp cap-two clock and hidden period 16
+
+In the [neutral-run problem](https://github.com/eliottcassidy2000/math/commit/8ec39b25c9d509793866bd520330cb27512ea6a0), cap two admits a sharp uniform representative: at width r use at most r−1+P−1 ticks where P is the least dyadic power ≥r. The rightmost 1 guards everything to its left; everything to its right is a twice-binary Pascal strip. The top row (2,0,…,0,1) attains maximal transient and period together. The cap-five width-four finite result agrees with the [independent exact clock](https://github.com/eliottcassidy2000/math/commit/833fa152317efb07ce17a93719b889581cc4745b).
+
+At all caps, width four cannot double a four-cycle: each signed itinerary for a reflecting return map forces a nonpositive midpoint. Thus widths up to five retain the binary upper bound on the integer period, although the parity may be smaller. Width six at cap eight has a unique 16-cycle up to phase, starting at (0,2,7,0,0,8). Its marked right suffix repeats after eight ticks and parity after four, whereas the full integer strip needs sixteen. This is a synthetic zero-driven strip, not a claim of such a clock on the prime row.
+
+[Proof, local sign table, and cycle counts](https://github.com/eliottcassidy2000/math/blob/7acd023d7aa9db25566f7bb66eb25ff47cf09c37/research/gilbreath_zero_driver_integer_period_and_sharp_compression_20261213.md).
