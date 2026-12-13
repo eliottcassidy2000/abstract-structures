@@ -1,0 +1,7 @@
+# Eighth-wedge colors and the strict boundary of disjoint Gilbreath tiles
+
+[The two-step color and infinite profile](https://github.com/eliottcassidy2000/math/commit/89d11ea3adf2f590a4b242b8934a68ac0c0694eb) keep the two contrasts U=a−c and V=a+c−2b. The next apex after two cuts is min(|U|,|V|), and their product is a difference of squares. Their sign and swap action gives an eighth wedge; the marked peaks (21,7) and (24,8) have the same centered limiting contrast and opposite outer signs. A single multiplicative residue test F(U)F(V), F(z)=z(z−1)(z+1), is exact for bounded strips at prime q iff q≥2H+1. Multiple smaller prime reads can be fused under a sharp absolute product ceiling.
+
+For literal disjoint full triangles, merge overlapping orange intervals into their mandatory hulls [L,R]. The strongest nondecreasing strict boundary i>F(t) has F(t)=inf(L−1 over hulls of width at least t). A finite actual-prime overlap chain already defeats the unit slope, so a useful disjoint variant must partition proof supports or keep explicit seam registers rather than just recolor full cones.
+
+The doubled diagonal change sends a knight (2,1) to (3,1), placing both marked cells on the same lattice direction; square-sum paths provide the separate lesson that a marked join does not certify a global path. None of these identities proves the infinite orange-free wedge.
