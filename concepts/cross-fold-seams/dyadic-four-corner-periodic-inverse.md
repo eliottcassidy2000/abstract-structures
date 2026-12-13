@@ -1,0 +1,14 @@
+# Invert a cyclic dyadic four-corner fold by marking its seams
+
+The [cap-12 Gilbreath cutoff](https://github.com/eliottcassidy2000/math/commit/4b450d756d04e157ccdd85cde98afd227f72b594) gives an actual binary row at cut 68, with four input offsets 0,4,64,68. The [curried Pascal boundary](../../abstract-concepts/curried-pascal-zero-defect-horizon.md) suggests a different test: if the four-corner outputs on a circular tape are known, which extra bits reconstruct the input?
+
+Let S denote a cyclic shift on a binary tape of period m. Fix powers of two B>A≥1, and consider F=(I+S^A)(I+S^B). Write e as the largest power of 2 dividing m. The following are exact for whole cyclic output rows plus fixed coordinate probes.
+
+* If e≤B: the kernel is the e-periodic tapes. The minimum number of probes is e, and their positions must cover every residue mod e.
+* If e≥2B: the kernel is the 2B-periodic tapes with x_(i+B)+x_i equal to an A-periodic function of i. The minimum number of probes is B+A. A set of probes suffices iff it meets every residue mod B and, for each residue mod A, some residue mod B lying over it is probed in **both** sheets mod 2B.
+
+Proof: if F(x)=0, g_i=x_(i+B)+x_i is invariant under S^A. Along any S^B orbit g is constant because A divides B. Orbit length m/gcd(B,m) is odd in the first case; summing the B-step increments forces g=0 there. Then the tape is invariant under S^B, so e-periodic. In the other case the orbit length is even, and two B-steps always cancel. The kernel is exactly parametrized by B arbitrary sheet-zero bits and A independent increments. A missing residue mod B allows flipping both copies of its base bit. If all B residues are marked but none of those over a fixed mod-A residue is marked in both sheets, its increment can change and its base bits can be changed to compensate on the singly probed sheet. Conversely two-sheet marks resolve each increment; a mark at each residue then resolves the corresponding base bit. This proves the criterion and optimality.
+
+For cut 68, B=64 and A=4. A clock with period divisible by 128 needs 64 representatives and four matched opposite-sheet probes, one in each phase mod 4. For a minimum bank, taking the 64 representatives all in the same sheet works: then the opposite-sheet probes can occur at any of the 16 eligible residues within each phase. There are 16^4 such probe sets for that fixed first sheet. If the period has two-adic part at most 64, there is no second sheet to pay for. Thus the same four-corner rule has two genuinely different inverse budgets.
+
+This is the exact inverse of the binary circular fold. It does not infer that actual primes are periodic or extend the ordinary Gilbreath gap cap. The transferable operation is to decode one sheet first, then read only the relative phase the first sheet misses.
