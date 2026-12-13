@@ -1,0 +1,5 @@
+# Odd crown lift, rainbow deletions, and the unit pairing test
+
+[Proof and exact census](https://github.com/eliottcassidy2000/math/blob/7c4eb8bea7da84e0e77fa4a4bacb9b0d11913948/research/gauss_odd_registered_seams_rainbow_crown_and_unit_pairing_20261213.md). The identity-deleted square is the bipartite double of a complete graph. An odd Hamilton cycle stays connected under that double. Thus a rainbow family of one deleted comparison per cycle downstairs cuts the requisite named path layers upstairs. This transfers the Liu–Chen rainbow theorem to all registrations without transpositions. It is not a readout bound for the unmarked Hamilton statistic.
+
+For a fixed cyclic address labeling, pair difference colors whose separation is a unit and require each pair to contain a deleted cell. The fixed consecutive pairing can fail for parity reasons even at the right number of holes. Adaptive pairing is a Hall problem. It handles every set of (n−1)/2 hit labels precisely when φ(n)−1≥(n−1)/2, by the connectivity of the unitary Cayley graph with the origin deleted. The first width 105 trap belongs to the cyclic address choice, not the named layer optimum.
