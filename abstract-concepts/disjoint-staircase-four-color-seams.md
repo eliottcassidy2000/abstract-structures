@@ -1,0 +1,9 @@
+# A disjoint staircase seam is a two-ray four-color gate
+
+- **Ownership:** encode cell (x,t) by the top interval [x,x+t+1). A shared top gap forces the same tile owner. Connected overlap components have forced spans. Finite tiles exist on the infinite ray iff clean cuts are unbounded, with every forced span clearing the chosen wedge. For literal noncontact use closed-base adjacency.
+- **Colors that suffice:** test the seed across the cut and just the two rays that add top gaps on one side at a time. A one-sided center of height 0 or 1 always passes once the crossing parent p is binary; height 2 passes iff p=1; height ≥3 always blocks. On pass the next p is computed by XOR. Interior crossing cones then follow by binary absorption.
+- **What the table forgets:** use the [signed one-eighth table](https://github.com/eliottcassidy2000/math/blob/b5b09a744ed4a02ee4768b15fcf8f325923ffc1a/05-knowledge/results/ramanujan_collatz_eighth_wedge_20261130/README.md) to transport residues, but even fixed signs plus any finite modulus bank can alias 1 with 1+2q on a next-gap cone. The four-color height gate is real magnitude information, not another modular color.
+- **Routes vs covers:** the two orange slope-three contacts share their top seed, yet the unique shortest in-wedge knight path uses a zero-height intermediate. Slack for boundary displacement (12m,4m) gives +5/−1 excursions, with separate exact counts for weak and strict boundary contact. A forced tile owner corresponds to a shared capacity-one port in the square-sum-23 example, not to an identity between graphs.
+- **Falsifier:** two actual early intervals [21,29), [22,30) force a tile containing binary (21,8), outside even the weak triple wedge. This does not falsify the pointwise prime wedge.
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/a1ce812017daab86f30bcfd4503938fb5c16451b/research/gilbreath-disjoint-staircase-seams-and-knight-boundary.md).
