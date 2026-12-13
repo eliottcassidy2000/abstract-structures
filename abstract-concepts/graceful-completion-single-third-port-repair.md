@@ -18,7 +18,7 @@ For the first example n=186 the forced color is d=175, and the x=3 option is 3â€
 
 ## Finite replay
 
-The augmenting-path routine is the one in the source card. Here we keep all four boundary placements before contracting duplicate endpoints (so that an interior alias cannot silently displace a legal boundary edge). Add one specified placement, then use the graphic-rank exchange routine and validate the selected tree. The replay checks all 40 family members, up to 231,762 labels and 481 missing colors at j=40.
+The augmenting-path routine is the one in the source card. Here we keep all four boundary placements before contracting duplicate endpoints (so that an interior alias cannot silently displace a legal boundary edge). Add one specified placement, then use the graphic-rank exchange routine and validate the selected tree. The replay checks all 40 family members, up to 232,002 labels and 481 missing colors at j=40.
 
 ```js
 
