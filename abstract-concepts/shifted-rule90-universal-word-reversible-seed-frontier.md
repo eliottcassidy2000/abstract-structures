@@ -1,0 +1,7 @@
+# Universal time words versus reversible seed recovery
+
+Start from [one-cell word realization](one-cell-circulant-recurrence-and-rule90-readout.md), [the spatial-tap staircase](rule90-two-cell-inverse-and-decimation-staircase.md), and [the CRT arithmetic shadow](sierpinski-78557-covered-address-versus-cellular-clock.md). An autonomous clock, a displayed word, and a recovered complete state are different targets.
+
+**Transfer.** One-cell word realization tests whether each required temporal mode has at least one spatial root. Recovery tests the maximum number of spatial roots per mode (and their Jordan generators after a shift or decimation). At time-period 36, shift optimization gives 252 sites if six taps are allowed, and 420 if only two through five taps are allowed. The minimal two-tap schedule has heights 36 and 12. The former 252-space instead has 56 bits despite the smaller ring. One tap is impossible for universal-word plus complete-state recovery since the constant temporal mode must come from a nontrivial spatial Frobenius orbit. A specified family of chosen seeds is a different promise.
+
+**Generalization.** At period 9·2^s the two physical sizes are 63·2^s and 105·2^s. Changing the dyadic thickness does not alter the mode-count tradeoff. There is no implication for prime covering minimality. [Proof, exact gcd census, spacing and direct rank checks](https://github.com/eliottcassidy2000/math/blob/4c2411ebff2bacfbd1f393290e832f7be6de97d0/research/ramanujan_shifted_rule90_universal_word_seed_recovery_frontier_20261213.md).
