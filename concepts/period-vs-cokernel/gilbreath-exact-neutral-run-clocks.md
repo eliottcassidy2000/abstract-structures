@@ -1,0 +1,3 @@
+# Neutral-run clocks: state-specific versus uniform
+
+For a capped marked difference strip with zero boundary, an orbit with transient μ and period p needs representatives only through μ+p−1. Equality of powers as maps, before knowing the state, instead uses max transient plus lcm of periods minus one. At cap 5, width 4, 12 is sharp for both; the state (5,4,5,0) reaches a four-cycle after nine ticks. At widths 2 and 3 the exact bounds are H and 2H+1. [Proof and exact replay](https://github.com/eliottcassidy2000/math/blob/833fa152317efb07ce17a93719b889581cc4745b/research/gilbreath_exact_neutral_clock_erdos_20261213.md). No prime zero run is asserted.
