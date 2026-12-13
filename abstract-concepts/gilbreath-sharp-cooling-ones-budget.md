@@ -1,0 +1,3 @@
+# Sharp boundary-one costs
+
+The [submask cooling budget](gilbreath-marked-submask-cooling-transport.md) is sufficient. The exact problem is a weighted state walk on nonbinary strips: edges have weights 0 and 1 according to the driver bit, and positive-weight cycles cannot survive. At two columns and cap H the answer is 2(H−1), proved by separating the reflected and nonreflected warmup folds. At four columns and cap five the exact answer is 16, against the earlier upper bound 37. [Proof, replay, and table](https://github.com/eliottcassidy2000/math/commit/48e7ab57c2d4e3fdaa0a418400bc4c0e658b0ca4).
