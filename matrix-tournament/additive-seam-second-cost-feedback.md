@@ -1,0 +1,3 @@
+# Bootstrapping a finite extremal theorem through its second cost
+
+[Exact rank-fourteen seam proof](https://github.com/eliottcassidy2000/math/blob/9bdfc664490fdf581300e173afcb516736c407fb/research/heraclitus_additive_seam_exact_16384_signed_rectangle_feedback_20261213.md). A minimum alone supplies only a weak half budget. When exact signed clique caps and a coupled transverse degree moment improve the first *nonminimum* one rank down, every hypothetical better board must cross a stricter affine-half threshold. At 8,192 rows the next floor rises to 4,190,938, forcing an optimal half at 16,384 rows and hence exact minimum 16,769,024. Every optimal mask is eight parallel eleven-flats. The one-rank-up nonminimum floor is 16,770,508.
