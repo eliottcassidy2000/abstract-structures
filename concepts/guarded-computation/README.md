@@ -20,3 +20,5 @@ A short update gives neither cheap robust global reading nor an algorithm for ha
 
 - [Marked parity toll as signed Young area](gilbreath-marked-toll-young-cut.md): local diamond exchanges fill a step-two interval for each fixed source.
 - [No-carry response spectra](gilbreath-no-carry-response-spectra.md): sharp parity erasure thresholds, reached by local triangles even between dyadic cuts.
+
+- [Cap-three cyclic single-scale retirement](cap-three-cyclic-single-scale-retirement.md): the marked missing ancestor and exact deadline count on every nondyadic ring.
