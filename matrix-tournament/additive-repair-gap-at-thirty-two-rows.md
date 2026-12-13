@@ -1,6 +1,6 @@
-# A two-error gap above the 32-row additive optimum
+# A gap above the 32-row additive optimum
 
-**Proved.** At 32 rows the additive seam error count cannot be 49 or 50: it is 48 or at least 51. Combined with the [rigid optimal hyperplane cross-cost](https://github.com/eliottcassidy2000/math/blob/94ea61d69056a21195ae0c7bdd45b4941b417a42/research/additive_seam_rigid_hyperplane_cross_cost.md), this gives **at least 208 errors at 64 rows**, versus the 224 pullback upper bound. No Boolean-degree hypothesis is imposed.
+**Proved.** At 32 rows the additive seam error count cannot be 49, 50 or 51: it is 48 or at least 52. Combined with the [rigid optimal hyperplane cross-cost](https://github.com/eliottcassidy2000/math/blob/94ea61d69056a21195ae0c7bdd45b4941b417a42/research/additive_seam_rigid_hyperplane_cross_cost.md), this gives **at least 212 errors at 64 rows**, versus the 224 pullback upper bound. No Boolean-degree hypothesis is imposed.
 
 ## Near-extremal good graphs must be multipartite
 
@@ -18,4 +18,4 @@ For two parts, a bad cross-pair between their elements occurs exactly when the p
 
 ## Consequence at 64 rows
 
-If any 32-row affine hyperplane is optimal, the linked cross-cost proof gives B>=224. Otherwise each of the 126 affine hyperplanes has at least 51 errors. Each error is counted in 31 such hyperplanes, so B>=ceil(126·51/31)=208. Double-counting affine six-flats extends a density lower bound of 208/2016 to all higher binary dimensions. Neither this argument nor the two-edge gap proves the 224 optimum for unrestricted 64-row maps.
+If any 32-row affine hyperplane is optimal, the linked cross-cost proof gives B>=224. Otherwise each of the 126 affine hyperplanes has at least 52 errors, since the [additive parity law](https://github.com/eliottcassidy2000/translations/commit/bec9c30daeeaa6db05d13fb43d1ff96e906cf818) makes every hyperplane's error count even. Each error is counted in 31 such hyperplanes, so B>=ceil(126·52/31)=212. Double-counting affine six-flats extends a density lower bound of 212/2016 to all higher binary dimensions. Neither this argument nor the two-edge gap proves the 224 optimum for unrestricted 64-row maps.
