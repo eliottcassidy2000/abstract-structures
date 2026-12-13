@@ -61,6 +61,6 @@ where (X,Z) is the Gaussian pair in the preceding section. Indeed sqrt(n)Q=−8[
 
 In particular the first two limits have correlation −1/sqrt(π−2). Among two independently sampled labeled boards, the one closer to balance has the higher Hamilton-path count with limiting probability
 ```
-1/2 + arcsin(1/sqrt(π−2))/π ≈ 0.886 .
+1/2 + arcsin(1/sqrt(π−2))/π ≈ 0.88544 .
 ```
 The formula follows by taking their difference and measuring the two opposite-sign sectors of a rotationally invariant bivariate normal after the linear change producing the given correlation. Ties are negligible by the continuous joint limit. Both tournaments are themselves strongly connected with probability tending to one: a nonstrong board has some entire directed cut, and a union bound over subset sizes gives sum C(n,k)·2^(−k(n−k))→0. Thus the comparison persists even conditional on seeing the same indiscrete ordinary reachability topology on both boards. This is a population-level predictor, not an ordering law for every tournament or for extrema.
