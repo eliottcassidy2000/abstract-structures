@@ -1,0 +1,11 @@
+# Extremal lifetime versus ancestry
+
+**Carrier.** A finite integer word with absolute-difference evolution and a hereditary admission rule. Here the word records normalized gaps (raw gap at most ten); every prime sees an omitted offset class. The move is adjoining one entry at either end. It is not the move of one difference cut. Reverse the word to pass to unoriented classes.
+
+**Two invariants.** Track the lifetime of height H and the maximum remaining lifetime of H−1 *over extensions of a specified H witness*. Maximizing them separately may select genuinely different components of the extension search. Working on projected difference rows alone can merge states with different completion budgets.
+
+**Worked test.** [At cap ten](https://github.com/eliottcassidy2000/math/blob/c3282f45572f80b8c47811fe05de192f37b9ab81/research/gilbreath-gap-ten-binary-bracket-lag32.md), the two last height-three words (cut 30) extend to exactly two height-two witnesses at cut 39 and none later. Conversely all four sharp cut-45 height-two witnesses enter the cap-two regime at cut one. Both routes can show the same terminal pulse after a projection. This is proved in the all-prime residue model; consecutive-prime realization of the lower witnesses is conditional, while the finite cap-ten cutoff is unconditional for actual primes in its stated range.
+
+**Structural neighbors.** [Rule 30 finite fronts](https://github.com/eliottcassidy2000/math/commit/34eeb66549cfdb8d5f9c30a7d55d0138f66bd7c1) separate finite cycles from liftability. [Pascal cut spaces](https://github.com/eliottcassidy2000/math/commit/bc982583094ec57928c6a7fb33492d299bcf82a7) separate linear feasibility from integer realization: at cut 2^k−1, the parity constraints here are edges joining prime sites 2^k apart, and can be propagated exactly as two-colour differences. The arithmetic lift is a separate residue-compatibility problem. [The four-zero carrier](four-zero-grid-pythagorean-curvature-and-prime-wheel.md) warns that endpoint equality or a linear ramp integral is not the nonlinear apex.
+
+**Next test.** Under raw gap cap twelve, start with the latest legal height-three cone and measure the lifetime of its cap-two extensions. Does the global longest 2-witness again enter cap two before the longest 3-witness can? A common projected pulse is not evidence either way.
