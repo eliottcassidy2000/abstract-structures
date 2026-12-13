@@ -45,3 +45,4 @@ One canonical directory per mathematical mechanism; add related experiments and 
 - [Dominant monomial squareclasses](dominant-monomial-squareclasses/README.md)
 - [Divisor symmetry and unit quotients](divisor-symmetry-unit-quotient/README.md)
 - [Prime-residue OR and Pascal pulses](../abstract-concepts/prime-residue-or-pascal-pulse.md)
+- [Gilbreath staircase address versus survival](../abstract-concepts/gilbreath-staircase-address-survival.md)
