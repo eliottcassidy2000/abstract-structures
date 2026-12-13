@@ -1,0 +1,7 @@
+# Disjoint stairs, clean cuts, and comparison colors
+
+A full ancestor triangle is named by its half-open top interval. Disjointness forces all connected interval-overlap components of the orange cells to merge into one hull each. A cut separates components precisely when both crossing boundary rails are binary. On actual primes the two marked contacts cannot remain in disjoint full pieces inside the triple-slope wedge, and a longer finite chain rules out even the unit slope. In a prime band the two rails force superpolynomial-in-log scarcity of clean cuts, and disjoint area grows accordingly.
+
+The odd-table wedge transfers exactly as modular height plus residue orientation and a numerical comparison. Any fixed palette and the comparison still fail to decide exact survival on an unbounded alphabet. Clipped strips with a marked boundary trace are the exact nonoverlap alternative; a binary trace costs one bit per tick for universal reconstruction.
+
+[Proof, prime replay, and square-sum/knight port checks](https://github.com/eliottcassidy2000/math/blob/cc3be341589ae542b01cf0932b893447f0ffbbcd/research/gilbreath_disjoint_staircase_seams_odd_colors_20261213.md). No proof of orange confinement is asserted.
