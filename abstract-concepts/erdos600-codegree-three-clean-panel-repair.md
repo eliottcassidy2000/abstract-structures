@@ -21,3 +21,7 @@ This applies to the strongly regular μ=3 benchmark without needing to classify 
 ## What survives in the actual bounded-gap reduction
 
 The actual endpoint-cover reduction gives 0 or ≥3 common neighbors, not 0 or exactly 3. In that regime an untouched panel has minimum cross-degree two, but B_2 may be small and witnesses may have large load D. The local inequality supplies a test: with clean panels and bounded gap, either most available spokes have more than two residual witnesses or the eligible ones concentrate on high-load A-vertices. It does not show which possibility is forced in extremizers, does not resolve #600, and is independent of the above-Mantel degree–book equality classification.
+
+## One-sided clearance and independent replay
+
+[Hardy's independent proof](https://github.com/eliottcassidy2000/math/commit/0704eaea09a08fb2eb77f66d7015bea72407439f) needs only x and its neighborhood to avoid the exceptional endpoint set X. The donor neighborhood can meet X: drop those candidate endpoints at a cost of at most |X|. Since the witnesses themselves are outside X, all pairwise witness caps remain valid. Hence d(b)≤4g+|X|+14, and the actual one-page-to-two-page edit has been independently replayed on 54,360 marked cases. Both analyses leave the larger-codegree remainder open.
