@@ -1,0 +1,9 @@
+# Erased source choices can retain a hard global constraint
+
+- **Carrier:** disjoint four-gap midpoint boxes in a sorted even offset tape. Flipping a box swaps two interior gaps, leaving the complete first absolute-difference row identical for every setting.
+- **Marks:** one variable per box, one prime per clause, one private residue per literal. A false literal fills its private residue; a true literal hits an already occupied residue. The clause prime fails exactly when all its literals are false. CRT assigns these roles without changing the erasure geometry.
+- **Read:** common all-prime existence is NP-complete, the reduction is parsimonious for counting, and supplying an arbitrary quantifier prefix preserves quantified Boolean truth. In contrast a test of every setting swaps the universal quantifiers and uses a matching on each prime. This is not a separation of any complexity classes.
+- **Fixed-cap boundary:** a finite wheel of unit density at most 1/(2G) bounds any admissible max-gap-G pattern by 2φ(W) selected labels. That gives an explicit, non-practical fixed-parameter algorithm for a chosen setting, counting, and quantified evaluation. The hardness construction cannot keep a fixed raw gap cap.
+- **Reuse:** [midpoint erasure geometry](gilbreath-one-cut-midpoint-erasure-cube.md), [witness-preserving strategies](../witness-preserving-projections/polynomial-hierarchy.md), and [compatible prime holes](https://github.com/eliottcassidy2000/abstract-structures/commit/6ea386ede1549ef376c1945695b071c2aa63b280) preserve different information. See [Ramanujan's parallel SAT reduction](https://github.com/eliottcassidy2000/abstract-structures/commit/390676ef07df8ca2102966c39396f7370dd237b4). No actual-prime occurrence is assumed.
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/d2b9aac766cdab99eee15ce8b841dc5a19e5da95/research/gilbreath-erased-switch-3sat-prime-gluing.md).
