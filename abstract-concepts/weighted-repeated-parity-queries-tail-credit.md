@@ -1,0 +1,9 @@
+# Buy expensive parity reads before cheaper ones
+
+**Carrier.** A parity of m coordinates, with per-coordinate price w_i, repeated queries and a shared lie budget e. One confirmed bit charges the exact lies spent at that coordinate and reduces the remaining lie budget for all later coordinates. This is not the same model as paying a different price for a gap parity or one of its two endpoint colours.
+
+**Invariant.** In descending price order the extra cost of a lie on coordinate i, after charging baseline (e+1) times all prices, is its price minus the sum of all prices later in the order. The [sharp fixed and adaptive budgets](https://github.com/eliottcassidy2000/math/blob/cf4e0ee172822c66df1375e61a7ba85a28f062d9/research/gilbreath-weighted-adaptive-parity-repeated-reads.md) are (2e+1) times the total and (e+1) times the total plus e times the largest tail-adjusted price. An indistinguishable base/one-coordinate alternative forces this even if the algorithm interleaves queries.
+
+**Worked contrast.** Prices 8,4,2,1 and one lie give 31 versus 45. Each cost exceeds the price of its whole tail by just 1. This is a sharp numerical gate in the readout, not a distribution assumption. The [cut-68 sensitive star](gilbreath-cap12-adaptive-sensitive-star.md) supplies exactly the one-alternative geometry for arbitrarily priced prime-colour reads; one need not construct all decision-tree combinations as arithmetic tapes.
+
+**Boundary.** The [equal-price noisy guard](https://github.com/eliottcassidy2000/abstract-structures/commit/39822bde39e49fce0d25d4986253c582f9b0cee1) is the uniform special case (see the linked original result in the proof). The [two-axis corner dictionary](pascal-address-derivative-and-sharp-corner-reads.md) makes clear why splitting an available query into two differently priced primitives changes the model. A next test is the weighted mixed-query case; its optimum does not follow from the independent tail formula.
