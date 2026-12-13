@@ -1,0 +1,3 @@
+# Growing off-center fold clocks have a discrete displacement limit
+
+[Proof and uniform partition estimate](https://github.com/eliottcassidy2000/math/commit/f1e195458607eeaf7acf8f3d665774f6e458c511). In the off-center partition census, let k=t−2 grow and m=2^k−1. If the extra half-deficit s is asymptotic to βkm, the inward crease displacement converges to a geometric variable with successive mass ratio exp(−1/β). If s/m→λ>1 instead, the probability of any inward movement has k-th root 1−1/λ. This is not Hardy's fixed-k beta limit: the two scales need different observables. The proof isolates the logarithmically many large denominations, uses a simplex count on all the small ones, and bounds the large-part tail by exponential tilting. This counts abstract words only.
