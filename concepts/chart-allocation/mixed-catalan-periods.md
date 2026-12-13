@@ -1,0 +1,5 @@
+# Mixed-center Catalan chart compatibility
+
+The [exact prime-layer calculation](https://github.com/eliottcassidy2000/math/commit/40672ed7280a589b3a84ebbff5f758177c7e9bcb) handles distinct center widths on different old triangles. At every prime-power digit retain the edges that still constrain opposite residues, and mark vertices whose local divisor forces zero. Each unmarked bipartite component gives one independent digit. The component-side imbalance gives its contribution to the total mass image. This produces all primary invariant factors and the exact eventual mass divisibility, not just a necessary local denominator.
+
+Test: replace one four-center chart of a five-cycle by an eight-center chart. The 5-layer stops being an odd cycle and becomes an imbalanced path; feasible large shore masses change from multiples of 10 to all even totals. This extends the [fixed-center bisection model](https://github.com/eliottcassidy2000/math/commit/c35c3442513f629b848578fd4dc0747d0bc742e5) but does not show that an unrestricted #600 host supplies the charts.
