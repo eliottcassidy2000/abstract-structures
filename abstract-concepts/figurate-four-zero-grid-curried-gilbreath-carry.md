@@ -48,3 +48,31 @@ Chase–Hunter–Tao's [Theorem 1.6 and deterministic proof](https://arxiv.org/h
 **Why the finite wheel alone cannot finish.** Fix any finite wheel with even product W, take integers starting at a positive address coprime to W, and use consecutive steps 2W except for a single 4W step at position j. All the positions are coprime to W and the gaps are bounded independently of j. Normalized gaps are W−1 with one defect of size W. Their absolute differences yield W times the Boolean Pascal defect cone, so the first positive-depth bad left-edge value occurs at depth j if j≥1. These are wheel-admissible integer tapes, not primes, and they need not list consecutive wheel survivors. A proof must use information beyond those fixed residue vetoes and a gap bound.
 
 An optional continuous analogy is exact but not arithmetic: for iid exponential inputs of length n=t+1, t≥1, subtract the minimum without changing the apex. The minimizing slot is uniform, and the remaining residuals are independent exponentials by memorylessness. Dividing by their sum gives a uniform point on the corresponding simplex facet, independently of the Gamma(n−1,1) scale. Thus the paper’s mean apex is (n−1) times the average of the facet means. A single zero is a natural normalization of the continuous model, not a replacement for prime correlations.
+
+## 5. What the finite wheel can certify
+
+For a depth-one {0,d} block attaining d with top cap M<2d, the exceptional branch has normalized parent alphabet {a,a+d} with a≡2 and d≡0 mod 3. Both prime steps are multiples of 6. Divide positions by 6 in an odd wheel omitting 3 and take the directed graph of allowable residues with steps (a+1)/3 and (a+d+1)/3. Acyclicity bounds the longest path. The number of edges of that path bounds the number of parent gaps, so subtract one for the child width. Exact checks for M=8,16,32,64,128 give maximum child widths **25,48,48,272,551** over respectively **1,3,15,55,231** exceptional types. The wheel uses 5,7,11 up to cap 32, adds 13 for cap 64, and adds 17 for cap 128. These are wheel upper bounds above the largest wheel prime, not claimed prime occurrences.
+
+```js
+function audit(M,primes){
+const W=primes.reduce((x,y)=>x*y,1), good=new Uint8Array(W), U=[];
+for(let r=0;r<W;r++)if(primes.every(p=>r%p)){good[r]=1;U.push(r);}
+let cnt=0,best=0,where=[];
+for(let d=(M>>1)+1;d<=M;d++)if(d%3===0)for(let a=2;a<d&&a+d<=M;a+=3){
+ ++cnt;const steps=[(a+1)/3,(a+d+1)/3],deg=new Uint8Array(W),len=new Uint16Array(W),q=new Int32Array(U.length);
+ let tail=0,head=0,local=0;
+ for(const r of U){for(const s of steps)deg[r]+=good[(r+W-s)%W];if(!deg[r])q[tail++]=r;}
+ while(head<tail){const r=q[head++];local=Math.max(local,len[r]);for(const s of steps){const v=(r+s)%W;if(!good[v])continue;len[v]=Math.max(len[v],len[r]+1);if(!--deg[v])q[tail++]=v;}}
+ if(tail!==U.length)throw Error([M,a,d,"cycle"]);
+ if(local>best){best=local;where=[a,d];}
+}
+return [cnt,best,best-1,where];
+}
+for(const [m,p,n,b] of [[8,[5,7,11],1,25],[16,[5,7,11],3,48],[32,[5,7,11],15,48],[64,[5,7,11,13],55,272],[128,[5,7,11,13,17],231,551]]) {
+ const q=audit(m,p); if(q[0]!==n||q[2]!==b) throw Error("wheel audit");
+}
+```
+
+**The converse limits.** In the artificial fixed-wheel example, let each actual jump be either 2W or 4W, freely. The normalized tape is W−1+W e_j with e_j binary. At positive depth t, its left-edge value is W times the parity of Σ_{j≤t} binom(t,j)e_j. The coefficient of e_t is one, so *any* binary schedule of zeros and W is realized recursively at bounded gap size. These are not consecutive primes or necessarily consecutive wheel survivors. In the other direction, [Shiu's theorem](https://doi.org/10.1112/S0024610799007863) proves arbitrarily long strings of actual consecutive primes in any reduced class modulo 2d. Their normalized gaps are all −1 mod d, so every positive-depth descendant inside such a string is divisible by d. Arbitrarily long modular-zero strips really occur; Shiu does not control the exact heights, depth range or location relative to a prime apex.
+
+**Exact real currying:** append a variable x to a fixed prefix. Its apex response is the ordered fold T_{b_last}∘…∘T_{b_0}(x), with T_b(x)=|x−b|, where b_j is the old rightmost entry at depth j. Each marked branch is affine of slope ±1 and extends to a Möbius map on the Riemann sphere; branch selection uses the real order, and the whole fold is not holomorphic. Related concurrent results: [four-cell scan commutator](https://github.com/eliottcassidy2000/abstract-structures/commit/d8c290f98c47bffd84e06b1daae6dbb08d4ec628), [shared signs across odd clocks](https://github.com/eliottcassidy2000/math/commit/1607276d7bd3d5a938d8f38fa3252a8bee9c06e5), [binary memory](https://github.com/eliottcassidy2000/math/commit/fc9d398fc3355d1f7844c5ad36219fa55f32d602), and [gap≤8 exact four-cut entrance](https://github.com/eliottcassidy2000/math/commit/0e1f0539b07acc552c0b5707ba146a677ccb0ee5).
