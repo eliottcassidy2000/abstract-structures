@@ -1,0 +1,7 @@
+# Carry residue marks through a square-sum forest realization
+
+**Start here:** [square-sum endpoints](../concepts/square-sum-endpoints/README.md), [the prescribed-rank forest compiler](../concepts/square-sum-endpoints/induced-square-forest-with-prescribed-ranks.md), and [the multi-clock mark test](../matrix-tournament/multiple-frobenius-clock-compatibility.md). The compiler is an existing tool, not a new assertion that haphazard local square contacts glue.
+
+**New connection.** Prescribe the rank of each forest vertex, its residue modulo m, and the desired residue of the positive square root at each edge. The evident edge congruence is sufficient: relabel the whole forest by distinct positive integers in the prescribed ranks, achieving exactly the forest as the induced square-sum graph. The largest label is O_ε((n²m)^(2+ε)); without residue marks this lowers the n⁸ cap to n^(4+o(1)). See [proof](https://github.com/eliottcassidy2000/math/commit/6175348b5c9670890f29db3964bba1b35c387c45).
+
+**What to keep.** Named endpoints, rank order and actual residue marks survive. Unused integers between chosen labels remain unused; all neighbors outside the chosen label set are irrelevant. A matching with consecutive edge pairs in its specified rank order already needs labels of quadratic size. The proof does not handle arbitrary cyclic graphs, consecutive square-sum Hamiltonicity, or existence of a graceful rank assignment.
