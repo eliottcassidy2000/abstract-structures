@@ -8,11 +8,11 @@ Two marks in the same fiber have no common neighbor: their determinants with any
 
 Let d_i be the number of selected neighbors at the selected mark of fiber i. Across all marks, the sum of squares of these neighbor counts is exactly 3q(q+1), since the selected marks are pairwise in distinct fibers. Within any one fiber its k counts sum to q: each other selected mark has exactly one neighbor there. Hence, for q≥5, if q−d=(k−1)a+r with 0≤r<k−1, set
 
- Phi_q(d)=d^2+(k-1)a^2+r(2a+1).
+    Φ_q(d)=d²+(k−1)a²+r(2a+1).
 
 The sum of the other k−1 squares is minimized by the most equal integer allocation, so
 
- sum_iPhi_q(d_i)le 3q(q+1),qquad sum_i d_i=2|E(S)|.
+    ∑ᵢ Φ_q(dᵢ) ≤ 3q(q+1), and ∑ᵢ dᵢ = 2|E(S)|.
 
 The discrete slopes of Phi are increasing. At q=5 the affine lower support is 4d+1 (equal at d=3 and 4); at q=7 it is 5d+1 (equal only at d=4); at q=9 it is 6d+1 (equal at d=4 and 5). These give the integer upper bounds 10,16,21, respectively. At q=7 an optimum makes the inequality an equality, proving the full (4;1,2) neighbor signature, not just 4-regularity.
 
@@ -20,6 +20,6 @@ Take anchors (x,1) followed by (1,0). At q=5 choose multiplier 1 throughout: the
 
 For an all-field asymptotic bound write x=1_S=k⁻¹1+w. The vector w sums to zero in every fiber, so A²w=qw. Cauchy–Schwarz gives
 
- |E(S)|le rac{q+1}{2}left(rac{q}{k}+sqrt q(1-1/k)ight)=O(q^{3/2}).
+    |E(S)| ≤ (q+1)/2 · [q/k + √q(1−1/k)] = O(q^(3/2)).
 
 Thus only O(q⁻¹ᐟ²) of the inter-anchor comparisons can survive in one large section even though small faces may lift individually. This is a determinant-compatibility bound, not an asymptotic Erdős #600 or Chan–Pak theorem.
