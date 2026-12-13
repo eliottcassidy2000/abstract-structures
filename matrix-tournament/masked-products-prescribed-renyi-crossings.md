@@ -53,3 +53,15 @@ for(const e of [0n,1n,2n]){
  console.log(a.toString());
 }
 ```
+
+## Equal-cut two-error reliability curves can cross exactly once
+
+This contrasts with the [no-crossing theorem for three symmetric blocks](https://github.com/eliottcassidy2000/math/commit/48f40c4117ce82fcc3dc4c5be3d77b7944861232). Use width base 4 and T={0,1,3/2,2}, so the power-sum polynomial is (z−1)(z−4)(z−8)(z−16). At widths 1, 4, 16, 64, 256 the signed multiplicities are +512, −736, +252, −29, +1. The two marked masks have 765 blocks apiece, matrix width 4,800, and 130,560 retained cells. In particular their three cut ranks agree.
+
+In the unit equilateral model, put Δ=3/2 and use the cited reliability dual. After subtracting the shared log mass, the objective for each mask at multiplier λ≥0 is
+```
+F(λ)+2λη,     F(λ) = (Δ+λ) log₂ sum_i p_i^((1+λ)/(Δ+λ)).
+```
+The difference F_A−F_B has the sign of D(s) for s=2(1+λ)/(Δ+λ). At λ=0, s=4/3 and D(s)>0. It changes sign once, at λ=1/2 where s=3/2, and is negative above that. The zero of F_A−F_B is simple. At η=0 the rate is proportional to Shannon entropy after the shared log mass, and A is strictly lower because D′(2)>0. At large η both rates saturate and A is strictly larger, from the sign at λ=0.
+
+At any equality with η>0, let λ_A and λ_B minimize the respective duals. Evaluating B at λ_A gives F_A−F_B≤0 there; evaluating A at λ_B gives F_A−F_B≥0 there. Therefore λ_A≥1/2≥λ_B. They cannot both equal 1/2: that is an interior multiplier, so their first-order conditions would force the derivative of F_A−F_B to vanish there. The optimizing multiplier is unique for these nonuniform positive block laws (equivalently, the KL divergence in the tilt is strictly increasing up to saturation). The derivative of the optimized value with respect to η is 2λ, including derivative 0 at saturation. Hence at every equality the difference has strictly positive derivative. Combined with the opposite endpoint signs, this proves **exactly one crossing** of the actual reliability curves, not merely of their dual objectives. Numerically its exponent is about 0.13396; the proof does not use this evaluation.
