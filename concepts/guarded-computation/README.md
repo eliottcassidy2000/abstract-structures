@@ -28,3 +28,6 @@ A short update gives neither cheap robust global reading nor an algorithm for ha
 - [Ordered debt colors](gilbreath-owner-debt-coupled-colors.md): equal-owner near-equal debts produce cold triangles.
 - [Two-contrast CRT height](gilbreath-wedge-split-crt-height.md): split prime witnesses across contrasts before applying the same-parity geometric cap.
 - [Private-pin cap cliff](gilbreath-private-pin-cap-cliff.md): a local height cap changes whether disjoint exact certificates exist.
+
+- [Shared-pin sieve sparsity](gilbreath-shared-pin-sieve-sparsity.md): remaining depth-two sharing forces a bounded six-prime window.
+- [Tree-menu packing dual](gilbreath-single-pin-tree-antichain.md): at unit prices deepest-top Hall repair is certified by disjoint overloaded subtrees.
