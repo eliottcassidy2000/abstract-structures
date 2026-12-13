@@ -1,0 +1,5 @@
+# Top-cap survival is a one-mark arithmetic rectangle
+
+[Exact wheel deadline](https://github.com/eliottcassidy2000/math/commit/08272366d130c055eab1612eca80fbf4521bbf2e): to attain the top input height M in a difference cone, every leaf must be 0 or M. Mod 3 either kills the top in one or two cuts, or forces a deep surviving tape to have exactly one zero. The two staircase coordinates become the lengths k and l beside that zero. Lucas imposes disjoint binary supports, while each prime demands a vacancy in two translated residue intervals and gives a downward-closed rectangle union in (k,l).
+
+The least odd prime not dividing M+1 bounds the last top-height cut by 2p−4 in the one-mark case, yielding logarithmic loss of the original cap without a wall. Taking all relevant congruences gives the exact finite admissible deadline. It does not iterate once the top row has ceased to consist of prime gaps, and does not establish binary retirement.
