@@ -31,3 +31,6 @@ A short update gives neither cheap robust global reading nor an algorithm for ha
 
 - [Shared-pin sieve sparsity](gilbreath-shared-pin-sieve-sparsity.md): remaining depth-two sharing forces a bounded six-prime window.
 - [Tree-menu packing dual](gilbreath-single-pin-tree-antichain.md): at unit prices deepest-top Hall repair is certified by disjoint overloaded subtrees.
+
+- [First-wall-failure hinge](gilbreath-wall-first-failure-hinge.md): the next column may carry height two only on the marked safe parity phase.
+- [Divisor tier budget](gilbreath-divisor-tier-budget.md): positive tolls are multiples of the current divisor until a strict drop.
