@@ -1,0 +1,5 @@
+# Private-tip grids: shape versus the exterior page ledger
+
+Start from [private-tip grid extraction](https://github.com/eliottcassidy2000/math/commit/7d5ea6c1ff87923e3b5db4646de1e3ec9fb6dc7d) and [duplicate rail budgets](https://github.com/eliottcassidy2000/abstract-structures/commit/2b7d7977a5e3c9cc453eeae8e4b0ce522bd1cffa). On four independent tips in a 2×2 rectangle, the bare repair is perimeter plus a diagonal (five edges). The four-edge perimeter tolerates one exterior common neighbor on each edge provided two incident spokes do not reuse that witness. Other tips outside the cell count as exterior.
+
+Conversely use the bits of row and column names to cover the marked nonedges by independent sets at logarithmic membership cost. Give each set k+2 fresh star centers with private triangles on their arms. The original induced grid is unchanged, but every internal insertion now requires at least k deletions. This is a limit on using the induced shape alone, not a claim that extremizers contain the shield. [Proof](https://github.com/eliottcassidy2000/math/commit/a951b38c9f80fa03567cbebf0c78e5274efdde32).
