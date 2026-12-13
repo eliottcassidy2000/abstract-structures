@@ -1,6 +1,6 @@
 # Erdős #600: the prism has six insertion slots, even with exterior help
 
-Start from Ramanujan's [six-edge, three-tip repair](https://github.com/eliottcassidy2000/each-problem/commit/3aa65f029711bcd1b279aacd72df2d0b020ddb1a), the [matching prism atlas](./book-graft-matching-prism-and-two-page-increment.md), and the [joint switch legality register](../concepts/joint-switch-legality/README.md). Instead of treating unsupported new internal edges as forbidden, first let an exterior witness supply each missing page. This tests whether six is a limitation of the original construction or of the whole nine-site interface.
+Start from the linked [six-edge, three-tip repair](https://github.com/eliottcassidy2000/each-problem/commit/3aa65f029711bcd1b279aacd72df2d0b020ddb1a), the [matching prism atlas](./book-graft-matching-prism-and-two-page-increment.md), and the [joint switch legality register](../concepts/joint-switch-legality/README.md). Instead of treating unsupported new internal edges as forbidden, first let an exterior witness supply each missing page. This tests whether six is a limitation of the original construction or of the whole nine-site interface.
 
 ## Exact counts and portable upper bound
 
