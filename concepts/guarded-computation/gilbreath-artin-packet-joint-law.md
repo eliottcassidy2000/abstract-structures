@@ -43,3 +43,5 @@ const results=[256,512].map(exact);
 if(JSON.stringify(results.map(x=>x.slice(0,2)))!=="[[5527294,686975],[44477950,5013829]]") throw Error(JSON.stringify(results));
 console.log(results);
 ```
+
+[Factor partitions inside the admissible shapes](https://github.com/eliottcassidy2000/math/commit/6defae64f87b76f926976fe592b8042260285575): under the same GRH, the unrestricted good cofactor has PD(1−A) normalized log factors. A missed Artin factor is an explicit largest atom in the quadratic case; conditional on the sizes of all above-wheel factors at any fixed polynomial scale, their Artin marks are independent of the sizes and Bernoulli(A). When first taking the cap limit and then increasing the polynomial exponent, the full uncolored partition returns to PD(1). No prime-tuple occurrence claim.
