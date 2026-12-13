@@ -1,0 +1,3 @@
+# Editable unseen coordinates after sieving
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/6996593f52bba44e9ef6a40e28b5f4a176a84d98/research/heraclitus_a203069_blind_bits_under_growing_sieve_20261213.md). A deterministic greedy transcript fixes exactly the bits it queries; on unseen coordinates it has a full Boolean cube. A203069's missing sums differ from shifted primes p+6 by an upper-bound-sieve error, so a small-prime wheel multiplies the leading density by the fraction of reduced residue classes that also admit p+6. With the divisor cutoff growing as log log s, the number of editable bits is asymptotic to 4e^(−γ)C₂ Y/(log Y log log log Y). This counts abstract completions, not competing prime sets.
