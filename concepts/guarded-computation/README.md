@@ -13,3 +13,5 @@ A short update gives neither cheap robust global reading nor an algorithm for ha
 - [Gilbreath bounded-gap binary cutoffs and sharp-witness edits](gilbreath-bounded-gap-binary-cutoffs-and-witness-edits.md)
 
 - [Causal source cones versus the opposite diagonal](gilbreath-causal-source-cones-and-opposite-staircase.md): exact parent marks, retirement, and the one finite turn where the full cone overcovers.
+
+- [Wall pulses and perpendicular staircase drops](gilbreath-moving-wall-pulse-staircase.md): a separated 1 on a certified binary wall pays one entire height tier.
