@@ -46,3 +46,4 @@ One canonical directory per mathematical mechanism; add related experiments and 
 - [Divisor symmetry and unit quotients](divisor-symmetry-unit-quotient/README.md)
 - [Prime-residue OR and Pascal pulses](../abstract-concepts/prime-residue-or-pascal-pulse.md)
 - [Gilbreath staircase address versus survival](../abstract-concepts/gilbreath-staircase-address-survival.md)
+- [Disjoint Gilbreath triangles and marked odd colors](../abstract-concepts/gilbreath-disjoint-triangles-odd-phase-colors.md)
