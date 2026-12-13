@@ -22,3 +22,5 @@ A short update gives neither cheap robust global reading nor an algorithm for ha
 - [No-carry response spectra](gilbreath-no-carry-response-spectra.md): sharp parity erasure thresholds, reached by local triangles even between dyadic cuts.
 
 - [Cap-three cyclic single-scale retirement](cap-three-cyclic-single-scale-retirement.md): the marked missing ancestor and exact deadline count on every nondyadic ring.
+
+- [Disjoint dependency cones and marked seam colors](gilbreath-disjoint-cones-forced-merger.md): the fixed-prime merger obstructs full cones; four exterior colors and one crossing bit recognize a seam.
