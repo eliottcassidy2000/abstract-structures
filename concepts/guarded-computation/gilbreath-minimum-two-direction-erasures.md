@@ -1,0 +1,11 @@
+# All minimal two-direction erasures at B and B+1
+
+Input: the [Boolean footprint theorem](https://github.com/eliottcassidy2000/math/commit/78521b1d17953a49f9f570ef1e5dd1ed21b35f38) gives the optimum support size at every rank. The [dyadic response spectrum](gilbreath-no-carry-response-spectra.md) lets us also enumerate the shapes at rank two, including erasures not given by whole activity classes.
+
+At dyadic width B=2^n≥2, a two-dimensional lost subspace has three nonzero words. At any coordinate of its union of supports, exactly two of the words are nonzero. Achieving support 3B/2 is therefore equivalent to all three words having weight B. Two distinct nonzero pure tensors have a pure sum exactly when they differ on only one axis: flatten at any differing factor and the sum has rank 2 if the complementary pure factors also differ. Thus the subspace is full on one axis and pure on the others. The erasure set uses all three sites on that axis and two sites on every other axis. There are exactly n·3^(n−1) such sets. None can hide more than two directions (the dyadic rank-three threshold is 2B when B≥4).
+
+At B+1 with B≥8 the optimum is B+2. By the [projection-and-kernel formula](https://github.com/eliottcassidy2000/math/commit/73fbe463a0a6f66120c99b6baee17f0540b6aa67) all minimizing erasures must use one direction in each part: projection dimension two would cost at least 3B/2>B+2, and a two-dimensional short kernel is impossible. Thus both new singleton cells must be erased, along with the support of one pure word on the full branch. All 3^n such choices work. There is no requirement that the pure word vanish at the shared coordinate, because both short cells already lie in the erased kernel.
+
+For B=4 the bound is tied. The projection/kernel mechanism gives nine sets as above. The projection-only mechanism erases a minimum two-direction set wholly in the full branch; such a set must avoid the shared coordinate. Choose the full axis in two ways and omit the shared coordinate on the other axis, giving two more sets. These exhaust the shapes at B+1=5.
+
+Consecutive depths acquire different optimal mechanisms: at B, the erased product needs a complete ternary axis; at B+1 it is cheaper (strictly for B≥8) to hide a new direction outside the full tensor. This is parity only, not an inference about orange heights.
