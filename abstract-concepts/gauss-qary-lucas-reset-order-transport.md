@@ -1,0 +1,3 @@
+# Ordered resets make a small exact modular transport
+
+In a middle-out tall interval chart, Boolean masks produce the letters 0, E, F and J even if the output keeps the full count modulo q. Opposite reset orders distinguish annihilation from a live mixed term. The only nonzero singular types retain an initial J run, a final J run, or the between-reset J run. For k complete gaps, the continuation-state count is 2+2 min(k,q)+min(k-1,q-1), stabilizing at 3q+1. The integer version has 3k+1 states. Three actual prefix/suffix coordinate tests witness sharpness. [Proof and replay](https://github.com/eliottcassidy2000/math/commit/f9eba240298a261ad0173f21b7590732b488dae2); [binary source](https://github.com/eliottcassidy2000/math/commit/4bdb72ed2ed88f217ce12fd00cf10bc589bf680e).
