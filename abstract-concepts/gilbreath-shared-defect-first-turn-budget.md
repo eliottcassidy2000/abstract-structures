@@ -1,0 +1,7 @@
+# First-turn budget for the total Gilbreath defect
+
+The [individual-leaf stability theorem](gilbreath-near-ceiling-sharp-binomial-stability.md) uses a traced high parent to avoid paying for the same deficit twice. [Erdős's total recurrence](https://github.com/eliottcassidy2000/math/commit/f02945861a5cc0a314835ec8871427d9ead06f84) preserves independent left and right charges and found the exact coefficient through depth 128. The [all-depth proof](https://github.com/eliottcassidy2000/math/blob/9c0d911bcb0c2e16bf9a9028623a0f00957c8aec/research/fermat_gilbreath_shared_defect_budget_all_depths_20261213.md) evaluates it without extrapolating that replay.
+
+**Carrier and missing mark.** Track how many left and right steps the high parent has made, and treat one unit of apex loss as retained or dropped once. Two directional binomial potentials pay early or intermediate turns. A late first turn leaves a single potential on one side: a ballot path whose first r steps are up already supplies the other side's full required budget. The first-turn index determines which accounting is valid.
+
+**Sharp witness.** The total distances of all leaves to 0 or H are at most binom(d, floor(d/2)) times apex loss, and a shifted Pascal column attains the bound for a suitable cap at each d. This is the sum, not the largest individual distance and not the number of marked leaves. Folding to binary before measuring loses the quantitative defect. The result does not force intermediate heights on consecutive primes.
