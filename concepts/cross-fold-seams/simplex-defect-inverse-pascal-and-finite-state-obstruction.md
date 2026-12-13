@@ -1,0 +1,7 @@
+# A marked simplex deficit unrolls, then becomes a binary cone
+
+The [physical grid and medial calculation](figurate-product-and-gilbreath-medial-defect.md) describes the two crossed axes. Keep both diagonal coordinates: Gaussian squaring sends the tile to one quarter of a signed even Pythagorean leg, and the duplicate triangular rows are exactly the gap-one rows. The projective slope forgets radius and does not carry lattice translation.
+
+On the literal tape, the deficit of one removed unit has repeated prefix sums equal to successive simplex ranks. Absolute differencing reverses those sums while the rows are nondecreasing, then continues as binary Pascal from the recovered impulse. The phase-only map does not extend to arbitrary amplitudes: two separated impulses with the same encoded signature can meet, one producing zero and another a nonzero difference. A fixed finite-radius reader cannot distinguish every amplitude pair. This is separate from comparing row and column scan order or bounded-cap memory.
+
+[Proof, archived sources, and prime-entry control](https://github.com/eliottcassidy2000/math/blob/5103e1fc06aa62970ee77da84ac301c8481278be/research/gilbreath_four_zero_grid_simplex_defect_and_finite_state_obstruction_20261213.md). In the normalized prime input, a 0/2 block beginning above 5 has sharp length seven; the precise unresolved part is the life and location of deeper blocks.
