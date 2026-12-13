@@ -48,3 +48,4 @@ One canonical directory per mathematical mechanism; add related experiments and 
 - [Gilbreath staircase address versus survival](../abstract-concepts/gilbreath-staircase-address-survival.md)
 - [Disjoint Gilbreath triangles and marked odd colors](../abstract-concepts/gilbreath-disjoint-triangles-odd-phase-colors.md)
 - [Cap-three Gilbreath pulse and dyadic delay](../abstract-concepts/gilbreath-cap-three-single-contact-dyadic-delay.md)
+- [Divisor-period banks across shared prime cores](../abstract-concepts/divisor-bank-null-address-core.md)
