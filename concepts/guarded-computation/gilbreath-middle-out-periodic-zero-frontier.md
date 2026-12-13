@@ -49,3 +49,6 @@ On the 45-site box, the [three-pair syndrome cube](https://app.slack.com/archive
 
 
 **Whole-polynomial cancellation is a matching.** [Centered interval moments](https://github.com/eliottcassidy2000/math/commit/a47240220f45b355d9306af7c7f0f2127a7c618c) recover every projected product from the constant, first, and second reads. Odd single coverage forces literal-zero projection; the remaining odd joint coverages are edges of a bipartite graph of start-index intervals, whose minimum cover is found via an ordered greedy matching in linear time. This measures the cost to kill the entire polynomial, not just to collide one window pair. It does not assume the selected zeros are attainable under separate shared integer cuts.
+
+
+**Literal zero is not just a projection.** [Rank-aware guards](https://github.com/eliottcassidy2000/math/commit/427d7274767289bacd745324c9956fb39f01bc56) exploit the parity-zero constraint alongside the extreme mark: the 17-site bands 1,2,4 require nine common polynomial projections, but a single literal zero at 5,9,or 13 rules out their parity class. If all bands are allowed on the dyadic width Q+1, with site 1 a literal 1, the unique minimum literal zeros are 2,4,…,Q. Adjacent-cut lifting and true prime occurrence remain separate.
