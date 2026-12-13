@@ -1,0 +1,7 @@
+# The first returning orange ray
+
+Combine the [marked winner path](https://github.com/eliottcassidy2000/abstract-structures/commit/6f4d62409ac74b3f6a2778f9377e4dc9abf06a20) and the [sustained prime driver](https://github.com/eliottcassidy2000/math/commit/666e1efd39f96e2cd902861a7c6817f435af6bd2). At the moment an orange height H appears directly to the right of a binary strip, its fastest left-moving ray loses one marked Pascal bit per step: the d-th loss is the XOR apex of the first d binary cells immediately to the left, on the original input row. Later right-boundary values cannot overtake the ray. A pulse of H≥r+2 therefore makes r successive columns orange at first arrival if all r were binary at the launch row.
+
+**Prime replay.** The span-86 local reset has twelve binary cells to the left when its packet-start column returns to height 14 at row 14. At first arrivals those cells become orange, down to height 8 twelve rows later. Among 22 checked resets the starting-gap trace and the preceding (reset-output) trace often broke one row apart, but not always. In particular matching the packet and its preceding gap does not determine how long the binary wall lasts. This is finite prime data and a deterministic ray test, not an infinite transport claim.
+
+[Proof, traces, and 30-million sieve census](https://github.com/eliottcassidy2000/math/blob/340c604ee36081c6dec7f735fb4dc86c9f1263bf/research/gilbreath_prime_reset_packet_first_failure_rays_20261213.md).
