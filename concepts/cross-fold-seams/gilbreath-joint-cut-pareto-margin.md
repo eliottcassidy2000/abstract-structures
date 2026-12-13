@@ -69,3 +69,14 @@ Switch models: follow the [pinned-site parity syndrome](https://github.com/eliot
 Indeed in the reported 45-column syndrome the only unordered triple of distinct nonzero column values XORing to 477 is {1,60,480}; each value occurs twice at the listed offsets. Repetition or zero would reduce the representation to at most two columns, which is excluded by the original syndrome test. The 32-offset is a genuine repeated column, not a choice about the magnitudes.
 
 Consequently no single additional protected parity can raise the escape distance. The **only** two-element additional protection sets that do raise it are the full duads. Protecting any one full duad raises the minimum to exactly four, with eight minimal escape supports. Even protecting all six sites at once leaves the same four-change distance and eight minimal supports: the surviving value pattern is {3,30,512,960}, whose available positions are {1,33}, {4,36}, {12,44}, and {41} (site 9 is already fixed). A representative is {1,4,12,41}. The counts can be verified by scanning the original 45 columns, skipping protected sites; for each accumulated XOR keep the minimum cardinality and add counts when minima tie. This is a parity-channel statement with one literal-height pin, not the all-numeric-cap three-pin certificate in the linked note.
+
+## Numeric caps select four single parity pins that block every escape
+
+Now restore the full numeric caps and keep site 9 at literal 1, as in the [weighted Pascal fold](https://github.com/eliottcassidy2000/math/commit/b9605fe81efed0dd91fd434e9a61fa6a5d9a6195). Independently replay its exact finite algorithm with each of the 45 sites additionally protected at its observed parity. The complete set of sites changing the eight-change optimum is
+
+    extra parity site   1   3    32   39   40   41   43
+    new escape cost    14  15    ∞    ∞    ∞    ∞   10
+
+All other sites leave the cost at eight. In particular **any one of sites 32,39,40,41 is a permanent blocker in this model**: unlike the extra site 9 magnitude pin, this second pin is only on parity. The sites with any effect are necessarily in the intersection of the four published minimum supports, so only seven scans are needed when those supports are known. For site 43 the unique length-25, start-16 optimum gives cost ten. With both 43 and 1 protected it rises to 15; with 43 and 3 protected there is no escape. Both statements follow from the same fold with the relevant coordinate costs set to infinity.
+
+Replay: append `for(let i=0;i<n;i++){const f=[9,i],d=Math.min(small(f).best,large(f).best);if(d>8)console.log(i,d);}` to the linked source's verified code. This is another finite cap-box claim, not information about prime parity variations outside the guard.
