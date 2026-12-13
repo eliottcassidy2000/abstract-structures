@@ -1,0 +1,9 @@
+# Optimal cooling certificates: disjoint blocks forced, noise priced by codes
+
+**Carrier.** On a marked binary driver window, a transcript of linear reads certifies an integer number of actual hits. The invertible Pascal transform moves probes to and from the entrance row. An XOR chart retains the two named diagonal ports; do not replace it by an unrooted tournament invariant.
+
+**Noiseless equality.** Any rank-q transcript forcing q hits, after row operations, is q disjoint nonempty groups with an odd report each. Otherwise either the syndrome misses one basis vector, or a column replaces two or more marked groups at once; both allow a word with fewer hits. Disjoint marked subcubes are therefore an instance of the only possible structural mechanism at equality.
+
+**Noisy equality.** At an actual q-hit deadline, the q true units generate a linear code under fixed reads: turning off any nonempty subset must produce a distinguishable transcript. With e bad replies and s erasures the exact minimal length is that of a binary linear [m,q,d≥2e+s+1] code; encode q disjoint odd-group checks to attain it. In the late prime-prefix certificate with q=83 this means 83 clean reads, 84 with one erasure, or 90 with one bad reply. These bounds concern arbitrary binary windows and independently made linear probes, not prime-aware compression, adaptive or nonlinear noisy reads, or a proof that the prime array reaches a binary row.
+
+[Proof and explicit 90-coordinate check bank](https://github.com/eliottcassidy2000/math/blob/10873352d41438a11b34502e6364f4be20baa1ed/research/fermat_gilbreath_noisy_cooling_certificates_and_block_rigidity_20261213.md) · [Lagrange's source certificate](https://github.com/eliottcassidy2000/math/blob/5e5e977409760201dcb292acbf082f86a932d860/research/gilbreath_dyadic_subcube_cooling_deadline_20261213.md).
