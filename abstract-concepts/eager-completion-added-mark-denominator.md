@@ -7,3 +7,5 @@
 - **Scope:** this extends the [old-mark geometry](noisy-lucas-runs-shared-subdivision-budget.md) and [unequal two-path diagram](lucas-two-unequal-paths-one-mark-price-diagram.md), not a claim about achievable observation prices on actual prime data.
 
 [Proof and exact replay](https://github.com/eliottcassidy2000/math/blob/ee780c935ec563096d93876a9121ffada1ee6a29/research/weighted-parity-eager-fill-and-mark-denominator.md).
+
+**One-mark scan.** [Ordered deficit test](https://github.com/eliottcassidy2000/math/blob/924b030f6615ae74f867b2989422a1b7312c2ae8/research/hardy_weighted_noisy_parity_one_mark_linear_scan_20261213.md) uses prefix, moving middle, and suffix maxima to reuse the same completion checks across all candidate split paths. The credit past the removed old path drops back to its original value, so preserving the source index is necessary. Linear threshold testing after sorting, then three rational grids for integer old prices.
