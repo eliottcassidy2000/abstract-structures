@@ -45,3 +45,22 @@ The two-variable limit of (L_n−m_n)/n and (G_n−E G_n)/n^(3/2) is centered Ga
 The same holds with D_n in place of L_n. Its correlation is **1/sqrt(π−2)**, close to one without being one.
 
 For any fixed linear combination, apply the same tuple calculation to the normalized summands alpha·(|S_i|−E|S_i|)/sqrt(n) + beta·(S_i²−(n−1))/n. After conditioning on finitely many internal edges, the singleton conditional bias is O(1/n) for both terms: use the absolute-value bound above and, for the square, E(S+u)²=E S²+u². Higher absolute moments stay bounded. After the additional outer normalization 1/sqrt(n), every pattern except pairs again vanishes. Conditional paired covariance tends to that of (|Z|,Z²) for standard normal Z, which is sqrt(2/π) because E|Z|³=2E|Z|. The marginal variances are 1−2/π and 2. Apply the factors 1/4 and 1/8 from the two score formulas. The even-order count P affects only a lower-order term in the first coordinate.
+
+## Jointly with Hamilton paths: a rank statistic inside the indiscrete layer
+
+Let H count directed Hamilton paths, mu=n!/2^(n−1), and
+```
+Q = −[sum_i S_i² − n(n−1)]/[n(n−1)].
+```
+The [even-path Walsh expansion](https://github.com/eliottcassidy2000/math/commit/303f028595ff2aa44b4f64b585e5b8e8acab59e6) and its [second-order score expansion](https://github.com/eliottcassidy2000/math/commit/d5dbf05fd2d3d6592c09d3072971293c743aea09) give H/mu = 1+Q+(Q²−E Q²)/2+O_(L²)(n^(−3/2)). Combining these with the joint theorem gives, in order, balancing distance, Hamilton fluctuation, and residual after subtracting the linear score term:
+``
+((L_n−m_n)/n, sqrt(n)(H/mu−1), n(H/mu−1−Q))
+  ⇒ (X, −8Z, 32Z²−1),
+```
+where (X,Z) is the Gaussian pair in the preceding section. Indeed sqrt(n)Q=−8[n/(n−1)] times the normalized triangle deficit, and n E Q²→2. The same statement holds for the single-arc distance.
+
+In particular the first two limits have correlation −1/sqrt(π−2). Among two independently sampled labeled boards, the one closer to balance has the higher Hamilton-path count with limiting probability
+```
+1/2 + arcsin(1/sqrt(π−2))/π ≈ 0.886 .
+```
+The formula follows by taking their difference and measuring the two opposite-sign sectors of a rotationally invariant bivariate normal after the linear change producing the given correlation. Ties are negligible by the continuous joint limit. Both tournaments are themselves strongly connected with probability tending to one: a nonstrong board has some entire directed cut, and a union bound over subset sizes gives sum C(n,k)·2^(−k(n−k))→0. Thus the comparison persists even conditional on seeing the same indiscrete ordinary reachability topology on both boards. This is a population-level predictor, not an ordering law for every tournament or for extrema.
