@@ -27,9 +27,9 @@ The map is visibly equivariant. The two-point output recovers x as the sum and B
 
 By contrast **fourteen is necessary** for a linear injective read with symmetry acting by coordinate permutations. For such a map, a coordinate in an orbit with stabilizer H is an H-invariant linear functional on U ⊕ U*. If the orbit size is not divisible by seven, then (because |G|=168) H contains an element of order seven. That element has no nonzero fixed vector or covector: for example its minimal polynomial on U is one of the irreducible cubics above. Thus those coordinates give zero. Below 14 positions there can be at most one useful orbit, of length seven, and its stabilizer has order 24. It cannot fix both a nonzero vector and a nonzero covector. Indeed each separate stabilizer has order 24, and the point stabilizer permutes the nonzero covectors in orbits of sizes three and four, according to their value at that point. So the coordinate vanishes on at least one entire summand, and every translate does too. Two seven-coordinate blocks as above attain the bound. This proves optimality for linear reads with positions permuted by the group, not for other kinds of action on coordinates.
 
-## Sharp widths: seven for addresses, fourteen for linear coordinates
+## A connected optimal-width chart: the radius-three ball
 
-A single Fano board **does** realize the whole projective action if the encoding need not be linear. Take all subsets of size at most three of the seven nonzero vectors of U. For an address (v,f) in U × U*, use:
+There is also a nonlinear encoding with connected single-flip geometry. Take all subsets of size at most three of the seven nonzero vectors of U. For an address (v,f) in U × U*, use:
 
 - (0,0): the empty set;
 - (v,0), v ≠ 0: the singleton {v};
@@ -39,6 +39,6 @@ A single Fano board **does** realize the whole projective action if the encoding
 
 All rules are equivariant. A two-set uniquely recovers its line and the missing point. A noncollinear triple is a basis, so determines the unique f taking value one on it, and its sum is the missing fourth point. This distinguishes it from the collinear triples used for the pure covectors. The resulting 64 addresses occupy exactly the radius-three Hamming ball in Q₇. Exhaustive replay checked all 64 inputs against all 168 invertible linear maps of U (10,752 action tests). The no-sevenfold-symmetry argument above proves width seven is minimal even allowing arbitrary cube automorphisms.
 
-For an equivariant **linear** injection into a binary coordinate-permutation representation, each nonzero coordinate is a covector on U ⊕ U*, and the multiset of coordinates must be a union of complete GL(U)-orbits. The nonzero orbits have sizes 7 and 7 for the two pure types, and 21 and 28 for the mixed types (distinguished by evaluation zero or one). Below length 14 one can only use a single pure orbit and zero coordinates, so cannot separate both registers. Thus the two-board linear construction above is optimal in that class. The same lower bound applies to affine encodings to cube automorphisms: translate the fixed image of zero to the origin. The seven-bit encoder does not preserve addition or turn Farey matching moves into tournament flips.
+The even-set encoder above has no single-flip edges. The radius-three chart instead inherits a connected single-flip graph with 154 edges: every nonempty subset connects to each of its one-element deletions. This supplies a projectively equivariant flip graph on addresses, not a claim that the edges lift to Farey matching moves.
 
 Atlas inputs: the [two Farey registers](farey-odd-link-parity-two-fano-registers.md) give the five group orbits; [matrix halves](../concepts/marked-binary-matrix-halves/README.md) separates coordinates from preserved operations; [Golay centroids](../concepts/golay-affine-centroids/README.md) motivates keeping the full support orbit, not just its cardinality.
