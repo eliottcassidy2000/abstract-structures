@@ -1,0 +1,3 @@
+# Exact ranked biclique frontiers from finite gap windows
+
+Starting from [the three factor windows](../../abstract-concepts/gauss-three-factor-windows-ordered-square-bicliques.md), fix the hub difference and index the first positive common neighbor. This bounds the entire permissible translation before searching leaf assignments. The hardest rank has all leaves below the hubs for four and five leaves, at caps 26,101 and 72,325. Ordinary caps extend through 31, with nested minimizers at 28–31. [Exact scope, witnesses, and replay](https://github.com/eliottcassidy2000/math/blob/78fc80c7c6aad80326d840a007493493b792bbf6/research/square_sum_biclique_rank_costs_and_caps_21_31_20261213.md).
