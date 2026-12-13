@@ -1,0 +1,3 @@
+# The non-Artin likelihood has a tight fixed cutoff
+
+The [previous log-tail split](gilbreath-terminal-likelihood-polylog-cutoff.md) separates the short and terminal marks. Complete the short power-of-two prefix by multiplicative characters to control coincidences from k to k². This closes the growing tail. A product of two Selberg upper weights then dominates the conditional near-small-wheel second moment, so beyond a fixed cutoff W the conditional mean absolute log error has limsup O(W^-1/2) under Hooley's shape hypothesis. Identification of the law of the remaining fixed residues is separate. [Proof](https://github.com/eliottcassidy2000/math/commit/1c80f0670125a98325eb43f384e8ce05723dcc6a).
