@@ -10,3 +10,5 @@
 
 - [Divisor inversion and the odd-square exception](https://github.com/eliottcassidy2000/math/blob/08f262ba7c92db082b8a5e3891918e96b19501f7/05-knowledge/results/cyclic-order-frobenius-register-square-class-split.md)
 - [Closed quadrilateral identity and minimal local sign read](https://github.com/eliottcassidy2000/math/blob/985eaf916b4773c49b7ab0394ba7e0b22b15fd46/05-knowledge/results/a5-switching-frame-quadrilateral-splits-order-five.md)
+
+**New exact stress test at 27.** A coefficient-field automorphism preserves the whole switching frame but can move the acting conjugacy class. The six order-13 classes form two intrinsic packets, each containing three classes. In characteristic three the first four consecutive moving positions have identical possible marked switching boards in both packets. The quadrilateral on positions (0,1,2,4) distinguishes the packets, reaching the intrinsic ceiling with a sharp fifth time slot. [Proof and norm calculation](https://github.com/eliottcassidy2000/math/commit/a8632347b9e6dbfc732c3745f6f2e95b459b5bcb).
