@@ -21,3 +21,7 @@ Open [rooted size change](../concepts/rooted-size-change/README.md) and [square-
 - **Append to a tournament spine.** Keep the terminal vertex up to automorphism; the unrooted board and the fiber size do not determine the extension counts. [Order-four fibers and recursive state](hamilton-spine-tiling-fibers-and-recursive-state.md).
 - **Slide a tournament window.** Keep the overlap, not just the old endpoint. [The golden transfer card](tiling-slides-golden-memory-square-sum-graceful-registers.md) gives both the exact overlap matrix and a literal square-sum realization of one step.
 - **Continue a square-sum path or a graceful labeling.** Keep the actual endpoint and used labels for simple paths; graceful extension additionally keeps the used edge differences. Local square-sum transfers alone do not guarantee globally distinct labels. [Available vs. used differences](square-sum-availability-graceful-use-tiling-fibers.md).
+
+## Prime-bank exits and arithmetic fifteen-state registers
+
+- [First-25, Ogg, Mazur and Petersen](first25-ogg-mazur-petersen-marked-operators.md): private exit, first return, and arithmetic support are different readers. On the geometric edge marks, determinant transport gives an actual book-saturated host and an [exact three-deletion escape](https://github.com/eliottcassidy2000/math/blob/59de03dd2d37eaa488052e0998dc8acbf9102c70/research/ramanujan_petersen_fifteen_exact_trade_radius_20261213.md).
