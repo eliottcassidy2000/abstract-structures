@@ -10,6 +10,8 @@ At the two *actual* equality cells (21,7) and (24,8), the intervals [21,28] and 
 
 It is not a finite-edge artefact. In a synthetic infinite half-gap tape pick even k≥4 and alternate 1,2 up through a_k=1, then alternate 1,3 forever starting at that 1. The first difference is 1 at i<k and 2 at i≥k. The second difference is binary forever, and all orange cells satisfy i>3t. Yet the orange depth-one intervals [i,i+1], i≥k, form one infinite overlap component. Thus even a genuinely safe infinite wedge need not admit disjoint complete triangles. A cut between k,k+1 is an overlap separator iff the two crossing-interval flanks (all [k,j] and all [i,k+1], for j≥k+1 and i≤k) are already binary: the interior of that interval quadrant is then binary by induction.
 
+The synthetic obstruction can also obey the mod-3 prime wheel: choose odd k≥5, alternate 1,2 through a_k=2, then continue 2,4,2,4,… starting at that 2. The same first and second difference description holds. Raw gap steps alternate +2,+1 modulo 3; a starting label congruent to 2 modulo 3 stays in the units. This is not a model passing every wheel.
+
 ## 2. An exact nonoverlapping replacement
 
 At every non-top cell choose its larger-valued actual parent, breaking ties to the left. Give it that parent's root label, the top index reached by repeating the rule. Root labels are nondecreasing along every row: the parents chosen from adjacent columns have indices in {i,i+1} and {i+1,i+2}, so induction applies. Each full root fibre is a row interval at every depth where it exists. For each height cutoff h≥2, take the rowwise interval hull of the cells with height at least h owned by that root. Different hulls are disjoint; all cells of height at least h are covered; and the hulls nest as h increases. Each such cell has a path of cells of at least that height to its root, since the chosen parent is never smaller. A hull cannot reappear after an empty row, and the next row can expand at most one column to the left and none to the right. It can contract abruptly. These are turned staircase pieces, not full triangles.
@@ -26,6 +28,8 @@ Along a chosen ancestral path record the ordered pair (L,R) of the two endpoint 
 
 Example: tracing the two named cells backward from the apex, let a right-parent choice be the first extension type. The records are (L,R;A,B)=(7,0;5,0) and (4,4;3,2). Both produce height 2 from source 7. The fee-product colours are 0 and 6 modulo 7, while mod 3 aliases them. No fixed finite residue palette plus all comparison signs can certify binary height without scale: multiply every top height by odd K>1 congruent to 1 modulo the finite product. Every sign, bank residue and dyadic valuation is unchanged, but every 1 becomes orange. This is an integer countermodel, not a prime sequence claim.
 
+**A useful tier gate.** In an entire cone capped at H, for c>H/2 two parents in the tier ≥c cannot produce a child in that tier, and neither can two parents below it. With exactly one tier parent of height y, keep the child iff the other parent's height is at most y−c. Thus tier occupancy is ordinary Pascal XOR with an additional budget gate. It makes the top-end colours monotone along retained ancestry and rules out treating every possible route as a survivor. In any elementary parent-child triangle at most two cells are in this tier; the resulting bulk packing density bound 2/3 is sharp on the synthetic period-three 110 tape scaled by H. It is not an extinction claim.
+
 The [Collatz eighth-wedge register](https://github.com/eliottcassidy2000/math/blob/ad80fa927e9e630fc39ce64b87a23198eaba239b/05-knowledge/results/ramanujan_collatz_eighth_wedge_20261130/README.md) makes the same distinction exactly: mod odd q the Collatz step is the affine row 3·2^(−v)x+ε·2^(−v), with ε and the actual integer valuation v kept separately. Its modular table doesn't decide the guard. Here the guard is the actual larger parent, and the ordered charges are subtraction totals, not an identification of the dynamics.
 
 ## 4. Square-sum and knight ports are constraints, not numerical matches
@@ -33,3 +37,29 @@ The [Collatz eighth-wedge register](https://github.com/eliottcassidy2000/math/bl
 The [forced square-sum spine and order-23 theta](https://github.com/eliottcassidy2000/math/blob/b48e206685681520793d4981b81e33ef6c83332d/05-knowledge/results/square_sum_23_theta_nested_f1_projective_gate_20261208.md) gives endpoint pairs (8,9)→(8,16)→(17,16) at orders 15,16,17. At 23 the vertex 7 is a junction, the common chain passes through 4–21–15, and a seemingly possible fourth splice would spend port 2 twice. [Order 24 has no Hamilton path; order 25 forces 11–25–24](https://github.com/eliottcassidy2000/math/blob/873aec966c4ee8d67409d70ea9a58f826e340f05/05-knowledge/results/square_sum25_chanpak23_renewal_20261202/README.md). Neither (21,7) nor (24,8) is a direct square-sum pair: the sums are 28 and 32. The second does admit a two-link transfer 8→1→24 (sums 9 and 25), illustrating why a legal transfer is weaker than a global splice.
 
 The two orange endpoints differ by (3,1); the integer shear (u,v)=(i−t,t) turns that displacement into a literal knight move (2,1) and turns the conjectured boundary into u≥2v. This is a coordinate dictionary, not a statement that the strip admits a knight tour. The [disjoint knight-path gluing archive](https://github.com/eliottcassidy2000/math/blob/cb3b8657651e9742d6dc1fcc5aafce50f2a61ff5/05-knowledge/results/nim39_fraction_dynamics_20261210/KNIGHT.md) found five ghost splits meeting local tests but none admitting all three cyclic joins: keep the actual endpoint relation of each block. Likewise, a retained root and its two charged legs are more informative than an orange support mask, and a feasible splice is not a proof of the global boundary.
+
+
+## Finite witness replay
+
+```js
+const p=[];
+for(let x=3;x<1000;x+=2){
+  let good=true;for(let d=3;d*d<=x;d+=2)if(x%d===0){good=false;break;}
+  if(good)p.push(x);
+}
+const rows=[p.slice(1).map((x,i)=>(x-p[i])/2)];
+const roots=[rows[0].map((_,i)=>i)];
+for(let t=1;t<=9;t++){
+  const a=rows.at(-1), b=roots.at(-1);
+  rows.push(a.slice(1).map((x,i)=>Math.abs(x-a[i])));
+  roots.push(a.slice(1).map((x,i)=>x>a[i]?b[i+1]:b[i]));
+}
+for(const [i,t] of [[21,7],[24,8],[30,5]])if(rows[t][i]!==2)throw Error(i);
+for(const [i,t] of [[21,7],[24,8]])if(roots[t][i]!==28)throw Error(i);
+const hull=rows.map((a,t)=>{
+  let S=a.flatMap((x,i)=>x>=2&&roots[t][i]===28?[i]:[]);
+  return S.length?[S[0],S.at(-1)]:[];
+});
+if(JSON.stringify(hull)!=="[[28,28],[27,28],[26,28],[25,28],[24,28],[23,24],[22,24],[21,24],[24,24],[]]")
+  throw Error("root hull");
+```
