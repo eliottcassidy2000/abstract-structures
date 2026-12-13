@@ -14,3 +14,5 @@ Coherence does not make independently cheapest cuts compatible. Retain excess id
 
 - [Bridge set cover by single-charge compression](bridge-set-cover-single-charge-compression.md): pay one cut, and factor its bounded charge rather than the enormous common modulus.
 - [Dyadic slack path packing](dyadic-slack-path-packing.md): disjoint binary slots decide exact saturation, and the slack register records where an early shortfall propagates.
+
+- [Congruence ownership implication certificates](congruence-single-owner-implication-certificate.md): contradictory marked cycles witness failure of the one-gcd budget; arbitrarily inexpensive repair preserves density.
