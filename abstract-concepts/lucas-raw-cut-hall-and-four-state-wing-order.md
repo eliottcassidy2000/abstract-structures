@@ -1,0 +1,9 @@
+# Moving the read cut without changing the window carrier
+
+Read [the exact middle seam](https://github.com/eliottcassidy2000/math/commit/2fadb155210ea19b95a322798dd16a367da429b2) beside [the completed-parity continuation card](https://github.com/eliottcassidy2000/abstract-structures/commit/c37f6e37ca1eb4d649fb32a817660cb3f5587690). These price two different objects.
+
+**Raw scope.** For any read order, assign each physical path edge to a distinct time cut separating its endpoints. The time cuts for each edge form an interval; Hall follows because a run of r such cuts contains at most r edges of the forest. Every original interval spanning the assigned edge is still live at that time. Straight spatial scans therefore minimize the entire sorted raw profile, not only its peak.
+
+**Compressed continuation.** In the 42-site four-start cone, factor out the common core; the wing polynomial is ABC⊕BCD⊕CDE⊕DEF on six independently marked block ANDs. Use F,C,E,B,D,A then the core. Four distinct states are both sufficient and necessary in any fixed raw read order, even though the straight scan briefly needs six. The proof persists for four equally spaced starts and arbitrary wing-block sizes once the windows share the stated central factor. The actual prime-derived cold mark remains a separate certificate.
+
+**Dictionary.** A number of live incidences is not a lower bound on distinct continuation states. This is the same distinction as [temporal word versus full spatial state](shifted-rule90-universal-word-reversible-seed-frontier.md) and the marked tournament overlap: distinguish the state set, the decoder's continuation classes, and the boundary condition actually retained. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/62bfb263c76a373086b1fa0ecbbd2dc786649712/research/ramanujan_lucas_seam_hall_domination_and_four_state_read_order_20261213.md).
