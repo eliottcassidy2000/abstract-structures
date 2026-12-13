@@ -1,0 +1,7 @@
+# Simplex sums: split prime vs harmonic digit
+
+[Proof on main](https://github.com/eliottcassidy2000/math/commit/df3c8a855267b528ae309fb5a3d52e5d027c84b6) and [ternary precursor](https://github.com/eliottcassidy2000/math/commit/08c95688e4aea9084fce3863bb7270fc9286bf63).
+
+For dimension 2p^j the leading chart looks like a triangular number modulo p. Completing the square makes two terms test a two-dimensional quadratic form. At split primes p=1 mod 4 every target has a nonsingular solution, so two terms are always optimal across all p-adic precision. At nonsplit primes there is one singular output class. Its next digit is controlled exactly by pair sums of partial harmonic residues H_a=sum_{i≤a}1/i mod p, read from the highest lower index digit. For 11 this pair sum omits 5 and 9, so the residues 96 and 107 mod 121 are unattainable with two terms in every dimension 2·11^j, j≥1; three always suffice.
+
+**Reuse.** Before transporting an all-scale local result between primes, check whether the pivot fails on a singular norm fiber. Keep the next input digit as a harmonic sidecar rather than extrapolating the count of first-digit values. A full next-digit sumset is necessary but not sufficient evidence of all-scale coverage. None of these congruence constructions bounds the positive indices required by global Pollock.
