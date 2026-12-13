@@ -9,3 +9,6 @@ Use the source's length-n_2(q,5) first phase, choose the target codeword as zero
 * j=4: reread all four coordinates. The target cannot lie further. The competitor may hide at most 2I−5≤I−1 ones, so must report at least one.
 
 This attains the source's general prefix lower bound. The triple's XOR query is needed for this audit to separate the two cases with the same four-read budget; just reading its three coordinates once can give one apparent one on either side. This is a certificate **conditional on the binary input and the disjoint odd-group hypothesis**, not a proof that a prime row has become binary.
+
+
+[Gold quotient obstruction and six-lie refinement](https://github.com/eliottcassidy2000/math/commit/bc8b04a95fa441c80195950411fe2d9072f90fc3): a single binary quotient of the GF(128) Gold graph cannot furnish the 97-point Sidon set for [96,83,5]. Vertical and trace-zero horizontal directions allow at most 96, and trace-one directions at most 95 by an isolated colliding pair in addition to the forbidden-quadruple incidence bound. This does not decide general existence. For six lies, the radius-three sphere bound rules out length 100 (166751>131072); explicit columns (a,a³,a⁵) give length 104. Thus the adaptive model's six-lie bracket is 107–110 reads.
