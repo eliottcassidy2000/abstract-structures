@@ -1,0 +1,21 @@
+# Erdős #600: two new spokes repair a zero-codegree wedge
+
+The [low-codegree endpoint-cover argument](https://github.com/eliottcassidy2000/math/commit/d0e43de4620c889ce7f917c2479e98a921848d73) inserts a single missing edge only when it already has an old witness. [Hardy's high-codegree grids](https://github.com/eliottcassidy2000/math/blob/7d5ea6c1ff87923e3b5db4646de1e3ec9fb6dc7d/research/hardy-erdos600-high-codegree-private-tip-grids-20261213.md) address the other extreme. Zero codegree is a third case: paired insertion can create the first page for **both** new edges. This is the [joint switch legality](../concepts/joint-switch-legality/README.md) move, here with neither individual insertion legal.
+
+## A bounded global cover of zero-wedges
+
+For a graph G with at least one and at most r pages per edge, write g=F^{cap}_{r+1}(n)−e(G). A zero-wedge is a triple (x;u,v) for which uv is old and u,v are both at distance at least three from x, including infinite distance. Insert xu and xv together. Their only new triangle is xuv: neither new edge can make a triangle with two old edges, and the two new edges share x. The old edge uv gains one page, and each new edge gets its first page.
+
+A family of vertex-disjoint zero-wedges can be performed simultaneously. Any triangle with two new edges must use spokes sharing a vertex, hence it belongs to one of the chosen triples; a triangle of three new edges is impossible. Each wedge gains two edges. Take a maximum disjoint family; its vertices form a set S_0 of size at most 3 floor(g/2) meeting **every** zero-wedge in the original graph.
+
+Thus for every root x outside S_0, the set Z_x of vertices outside S_0 at original distance at least three from x induces an independent graph. Equivalently, for each old edge uv off S_0, the two original closed radius-two balls at u and v cover V−S_0. The statement is uniform over roots, and does not recompute codegrees after deletion.
+
+## What it forces in a bounded-gap one-page sequence
+
+Combine S_0 with the known endpoint cover S_+ for missing pairs with one or two old witnesses, and put S=S_0∪S_+. Then |S|≤3 floor(g/2)+6g.
+
+1. **Distance at most three.** If x,y are outside S, d(y)>|S|, and their original distance is at least four, select an old neighbor v of y outside S. Both y and v would lie in Z_x, a contradiction. If x,y also have no neighbors in S, a path of length at most three between them avoids S automatically, as each internal vertex is adjacent to one of the endpoints. In a bounded-gap cap-one extremizer sequence, the [clone degree budget](https://github.com/eliottcassidy2000/math/commit/279000a03b4935c1a51ea08bf3cfe0a8bbb28604) gives δ≥(2/3)(Δ−g−2). The one-page extremal density is superlinear but o(n²) by the [Ruzsa–Szemerédi theorem and lower construction](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Combinatorics/Extremal/RuzsaSzemeredi.html). Hence δ→∞ and Δ=o(n), and all but o(n) vertices have pairwise distance at most three in G−S (a path may still pass through vertices adjacent to S).
+2. **Distance-three panels.** If x,y have distance three and both closed neighborhoods avoid S, then the bipartite graph between N(x) and N(y) has minimum degree at least three. For v∈N(y), a zero codegree with x would make (x;y,v) a zero-wedge outside S_0. Since xv is a nonedge and both endpoints avoid S_+, its codegree with x is at least three. The same holds for the other shore. This retains actual common-neighbor identities and does not demand a constant codegree.
+3. **A weighted two-thirds ball.** In the one-page case old edges partition into m/3 triangles. An independent Z_x meets each triangle in at most one vertex, and each z lies in exactly d(z)/2 triangles. Therefore Σ_(z∈Z_x)d(z)≤2m/3. For every x∉S, its closed original radius-two ball contains at least 2/3 of the total degree mass apart from the mass of S. For bounded g the removed mass is O(gΔ)=o(m). The use of degree mass is essential: no near-regularity was assumed.
+
+These statements do not force distance two or bound larger codegrees in the distance-three panels. The input needed for a full #600 proof remains stronger than a bound on the number of zero- or small-codegree repairs.
