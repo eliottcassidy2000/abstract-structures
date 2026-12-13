@@ -13,3 +13,10 @@ For small e-spaces, the projected contact graph is regular of degree p^e−1 and
 **Passing from a rigid scale to the next one.** At 32 addresses neither 50 nor an odd number just above the optimum can occur, so any nonoptimal half of a prospective 64-address improvement costs at least 52. Exact near-Turán structure proves that gap. Directional Walsh inversion then turns the remaining 64-address parity question into a short divisible-code obstruction. The resulting interval is 216–224, with a dimension-free density floor of 3/28. [Proof and residual calculation](https://github.com/eliottcassidy2000/math/commit/db68f9db4557750342b04680228fc9b781c9a524).
 
 **Current endpoint.** The subsequent gap excluding 52 and 54 at 32 rows closes 64 at 224. Every minimizer is a three-bit pullback; equality across the two halves permits only a common translation of the eight fiber names. The next allowed count is at least 232, yielding 944–960 at 128 rows. [Equality and next-scale gap](https://github.com/eliottcassidy2000/math/commit/be9986b2becbde3f51dee9f00f707e3866c4ae27).
+
+
+## Frontier update, 13 December 2026
+
+Historical bounds below 128 rows in this card are superseded by the exact finite results. The current exact chain is 224, 960, 3,968, 16,128, 65,024, 261,120, and 1,046,528 at powers of two from 64 to 4,096 rows. The 4,096 minimizers are eight parallel affine nine-flats. [4,096 proof and earlier inputs](https://github.com/eliottcassidy2000/math/blob/27daec1316535c8882ed88331f9bede94e029e80/research/fermat_additive_seam_exact_4096_rectangle_cancellation_20261213.md).
+
+At 8,192 the live unrestricted interval is **4,189,594–4,190,208**. A strict improvement on the upper endpoint must have a high-direction subspace with 512 elements including zero. [Coupled lower bound](https://github.com/eliottcassidy2000/math/blob/678bdc0a91904353a713e77ba0b452b87edd8f41/research/additive_seam_8192_coupled_transverse_degree_floor_20261213.md) · [Surviving subspace condition](https://github.com/eliottcassidy2000/math/blob/a7230d1c0dfd32b5fd89e3b1b33d7d1d3daaab65/research/additive_seam_8192_replay_high_direction_subspace.md).
