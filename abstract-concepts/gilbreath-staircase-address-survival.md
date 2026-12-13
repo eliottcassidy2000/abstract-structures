@@ -17,3 +17,7 @@
 ## Driven corridors: retirement versus the exact clock
 
 [Shannon's sporadic binary wall](https://github.com/eliottcassidy2000/math/commit/620d652bf702ac59e93de2bbac27621f61587e37) identifies the retained initial parity vector, and [Cauchy's pulse-front bound](https://github.com/eliottcassidy2000/math/commit/dc108d5c07f4cda1da75f1ebd7d1ee13e357fb7b) replaces sequential cooling by a single wave per integer cap level. [Exact wall clocks](https://github.com/eliottcassidy2000/math/blob/e114ab28ec5c4c70dddf5e03541a84cd2d6c84f3/research/hardy_gilbreath_periodic_wall_exact_clock_histogram_20261213.md) use the marked cyclic Pascal phase projection to read the multiplicity of the 1-root, then add the width to that multiplicity or count homogeneous branches if it is absent. Equal forcing periods need not give the same eventual clock. The forcing period and sharp transient bound are distinct; neither certifies such a wall in the prime array.
+
+## Disjoint pieces and the remaining infinite test
+
+[Disjoint full triangles versus charged root staircases](gilbreath-disjoint-orange-cover-and-two-toll-colours.md) proves the complete-triangle obstruction even for the unit slope, keeps the two odd-modular charged legs, and reduces any late violation of the slope-three wedge to a polynomial-length stretch of actual zero siblings. The witnessed local splices in the square-sum and knight-tour archives do not imply a global join.
