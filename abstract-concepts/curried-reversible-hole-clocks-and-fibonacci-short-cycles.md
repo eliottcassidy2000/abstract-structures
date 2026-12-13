@@ -1,0 +1,9 @@
+# Curried reversible hole clocks and Fibonacci short cycles
+
+Read with the [unit-wall dictionary](https://github.com/eliottcassidy2000/abstract-structures/blob/994138a57d1f9b9c778438110466c85a7da3b123/abstract-concepts/triangular-seed-curried-fold-and-gilbreath-unit-wall.md). A unit wall is a marked boundary for a dissipative integer fold; the corresponding Rule 30 system on holes, in a frame moving right with the leading hole, is instead a reversible triangular permutation on a right-anchored strip.
+
+**Carrier and move.** For the hole word, update bit i by XOR with the product of bits i+1 and i+2. The two cells outside the right end are zero. Passing one cell left through an orbit composes conditional flips; a return toggles the new bit exactly when the two driver bits meet at 11 an odd number of times.
+
+**Invariant and failure test.** The rightmost pair 11 is permanent and the tail to its right cannot interact. One, two, and three available cells on its left yield periods 2, 4 and at least 8. Once the incoming period is even, three consecutive cells cannot all double it: two successful doublings make the next overlap even. The exact low-order inventory is 2F_(n+1) fixed points, F_(n−2) two-cycles, F_(n−3) four-cycles for n≥4. At width 12 this recovers genuine adjacent Fibonacci classes of 55 and 34, hence 89. The 89 Golay syndromes per centroid cell are a separate numerical echo.
+
+**Translation.** Currying preserves the controlled map and its compositions, not the fold's loss of information. Compared with the [zero-seed rail](https://github.com/eliottcassidy2000/math/commit/52c542c4cd81992d99bd1b76779f1916957cde93), one hole is a translated fixed state, not a Pascal cone. Adjacency is the condition that switches on nonlinear dynamics. See [proof and complete short-cycle replay](https://github.com/eliottcassidy2000/math/blob/7e0252ba7efdd7263e90c3bf35632d40e1448e4a/research/rule30_comoving_hole_clocks_fibonacci_55_34_20261213.md).
