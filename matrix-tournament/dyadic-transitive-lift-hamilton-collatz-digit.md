@@ -59,3 +59,23 @@ for(let v=0;v<5;v++)walk([v]);
 if(got.sort().join()!=="1321541,1541321")throw Error("missing excursion witness");
 console.log(got);
 ```
+
+An independent weighted-walk replay constructs Stirling numbers by recurrence, then counts every skeleton with nonzero weight at the requested modulus. It does not use the excursion congruence.
+
+```js
+function Hmod(A,s,r){const n=A.length,m=2**r; let U=Array(s+1).fill(0);U[0]=1;for(let h=1;h<=s;h++){let V=Array(s+1).fill(0);for(let k=1;k<=h;k++)V[k]=k*(U[k]+U[k-1])%m;U=V;}
+let K=s,v=0;for(let k=1;k<=s;k++){let x=k;while(x%2===0){x/=2;v++;}if(v>=r){K=k-1;break;}}
+const B=K+1,p=Array.from({length:n},(_,i)=>B**i),init=new Map(),cap=n*K;
+for(let j=0;j<n;j++)init.set(p[j]*n+j,1);
+let F=init,H=0;
+for(let t=1;t<=cap;t++){const N=new Map();for(const [key,c]of F){if(!c)continue;let b=Math.floor(key/n),v=key%n,W=1;const h=p.map(k=>Math.floor(b/k)%B);
+for(const x of h)W=W*U[x]%m;H=(H+c*W)%m;
+for(const j of A[v])if(h[j]<K){let z=(b+p[j])*n+j;N.set(z,((N.get(z)||0)+c)%m);}}
+F=N;}return H;}
+const witness=[[2,4],[0],[1],[0,1,2],[1,2,3]], triangle=[[1],[2],[0]];
+for(const [s,r] of [[8,7],[16,8],[24,7]]){
+ const got=Hmod(witness,s,r), clean=Hmod(triangle,s,r);
+ if(got!==1+2**(r-1)||clean!==1)throw Error("weighted run replay");
+ console.log({s,got,clean});
+}
+```
