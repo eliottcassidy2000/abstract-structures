@@ -1,0 +1,11 @@
+# Half-speed grid, curried apex, and cold-read cover
+
+Start from [ordered read cuts](lucas-raw-cut-hall-and-four-state-wing-order.md), then the [independent curried boundary analysis](https://github.com/eliottcassidy2000/math/blob/fc9d398fc3355d1f7844c5ad36219fa55f32d602/research/gilbreath_four_zero_tile_curried_pascal_boundary_20261213.md).
+
+- **Grid → conic.** Keep both diagonal factors of the triangular difference. Their slope in CP¹ parametrizes the Pythagorean conic, and the opposite-parity integer chart lists all primitive triples once in the positive wedge. The product forgets the slope.
+- **Seed → simplex or polygon.** A single missing unit under strict summation shifts a Pascal column. Increasing simplex degree adds one summation; increasing polygon sides adds one triangular wedge. A zero in twos under absolute differencing is a different impulse, governed by XOR only in the two-symbol sector.
+- **Curtailing a prime cone.** At fixed parity and certified cap three, a backward sweep gives interval monomials for its high bit. After known marks and cancellations, uncovered intervals are precisely what additional cold marks must stab. The unit-cost optimum is the maximum number of disjoint residual intervals. In contrast, the unrestricted curried apex needs a growing prefix register, even on a binary alphabet. The same register bound transports to two-tap finite-field updates for every prime field.
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/35771414b4ecd24d09d5fb08407e755b01119334/research/ramanujan_triangular_grid_zero_seed_residual_gilbreath_20261213.md) · [Gilbreath problem lane](https://github.com/eliottcassidy2000/each-problem/tree/main/gilbreath) · [Chase–Hunter–Tao's deterministic analysis](https://arxiv.org/html/2607.08712v1#S5). The last transfer still needs certified caps and cold marks for actual prime inputs.
+
+A concrete boundary check: the first normalized prime pair from 3→5→7 is (0,0). Its parity and cap alone give the polynomial z₀+z₁. Both zeros are hot here, so their equality certifies cancellation; a strategy that knows only which sites are cold would miss it. This distinguishes a literal zero read from an intermediate-height cold read.
