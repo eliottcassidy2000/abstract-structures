@@ -1,0 +1,9 @@
+# One prime, opposite requests, and the smallest parity modulus
+
+**Read first:** [the erased-switch gluing and fixed-gap boundary](erased-switch-prime-gluing-and-fixed-gap-tractability.md) and the independent [copy-budget calculation](https://github.com/eliottcassidy2000/math/commit/476f85388e36f2611471a8fb0e8cb863f2846dcb).
+
+**Carrier and operation.** Each residue's vacancy is a conjunction of the switch settings orienting its incident choices away. One physical box can serve at most one request of each sign for the same logical bit. By pairing the opposite signs, the exact cost of a chosen expression is the sum over bits of the larger of their two occurrence counts. The intersection of all allowed settings still leaves at least one permanent vacancy under common-union admissibility.
+
+**Parity obstruction.** For twice the weight at even assignments, the full alternating sum forces r=2^(m−1) distinct bonus residues. Optimal physical cost is mr/2. At that cost the smallest active prime is the first prime at least r+3 for even m, and at least r+5 for odd m. With only two possible fixed centers, reflection edges form a forest and its unique matching cannot flip every bit on an odd-dimensional even cube. Three centers support paired four-cycles, which solve the odd case. Keeping the actual fixed centers matters, not just the vacancy count.
+
+[Exact modulus theorem](https://github.com/eliottcassidy2000/math/blob/4145fb7c3f666e09e88db100d8f2805cef89ba11/research/fermat_gilbreath_parity_minimum_active_prime_20261213.md) · [General resource formula](https://github.com/eliottcassidy2000/math/blob/1f40efcea87266416ecf10d7da396efcb77cb2c0/research/fermat_gilbreath_one_wheel_switch_copy_complexity_20261213.md). Scope: one active wheel, union admissible, optimal physical copy count, no fixed gap cap and no claim about actual prime occurrence.
