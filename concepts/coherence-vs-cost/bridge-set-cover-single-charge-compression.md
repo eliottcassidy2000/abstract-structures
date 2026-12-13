@@ -1,0 +1,13 @@
+# Bridge prime-mask cover is polynomial on explicit shores
+
+Start with [coherence versus cost](README.md) and the [exact prime-mask reduction for bridge failures](https://github.com/eliottcassidy2000/math/commit/544bdd93bff98f632581f6bc055c76470a396e09). The unrestricted freely labelled charge model can represent weighted Set Cover. But explicit shores with charges ±1 have a much smaller search.
+
+Discard thresholds already met on an original component. Each bridge e covers precisely those active prime-power thresholds Q that do not divide its integer child-subtree charge χ_e. All zero-charge bridges have empty masks and can be dropped for nonnegative costs. If no active threshold remains, take the empty set. Otherwise an optimum must use at least one nonzero-charge bridge. Try each such bridge as an anchor, paying its true weight.
+
+**Once the anchor is paid, the remaining thresholds are exactly the active prime powers dividing its charge.** There is at most one active threshold per prime, so their number is at most ω(|χ_e|). On an explicit shore with n vertices, 1≤|χ_e|≤n, and in particular 2^ω(|χ_e|)≤|χ_e|≤n. The exact subset DP of the original bridge theorem now takes only O(m·2^ω(|χ_e|)) arithmetic operations after filtering, where m is the number of bridges. Minimize across anchors. Every candidate is a legitimate cut and some anchor belongs to an optimum; this proves exactness for all nonnegative rational edge prices. An anchor of unit charge already covers every remaining threshold.
+
+Thus, given the active threshold list, the problem has an O(m² n + m s) arithmetic bound for s thresholds, and the DP contribution is even m² n^o(1): a charge with k distinct prime divisors has magnitude at least (k+1)!, so k=O(log n/log log n).
+
+**Even a huge center modulus needs no factoring for this step.** If the common center constraint modulus is p and the shore residue is W, an active threshold is Q=ℓ^(v_ℓ(W)+1) with v_ℓ(p)>v_ℓ(W). For a candidate anchor, every remaining Q divides its nonzero charge. Factor just that charge by trial division up to √n. For each of its prime factors compute the two valuations by exact division; retain Q only when it also divides every original component charge, and divides the anchor charge. Feasibility of the empty solution can be checked first: it is equivalent to gcd(p,c_1,...,c_r) dividing W, where c_i are the original component charges. The sizes of p and W enter through ordinary arithmetic on their provided binary representations. This separates a compact CRT hardness construction from the physical ±1 shore model.
+
+Scope: only permitted bridge failures within the shared-width bipartite chart model. This does not solve cyclic nonbridge cuts, weighted physical edge deficits, or Erdős #600.
