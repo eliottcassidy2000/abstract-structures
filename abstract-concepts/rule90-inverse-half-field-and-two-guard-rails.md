@@ -1,0 +1,5 @@
+# The inverse shifted clock uses a half-field
+
+Read the [circulant recurrence](one-cell-circulant-recurrence-and-rule90-readout.md) and [cone cell-weight readout](petersen-singer-overlap-and-rule90-selfridge-cell-weights.md). A primitive target of order 3^k has Frobenius degree 2e with e=3^(k−1). The half-field involution sends λ to its inverse. It makes (1+λ)^(2^e−1)=λ^(-1), so the spatial shifted order has exact 3-part 3^k and its remaining part lies in the half-field. A four-monomial relation cannot vanish there at the preceding scale: nonzero multiples of the ternary cyclotomic polynomial in the period window have word weight divisible by three. Thus a fresh prime of doubling order e must enter (k≥2). The even rail of doubling order 2e from cone weights is excluded from that remaining part. The computations through 243 saturate the half-field bound; the proof does not assume saturation later.
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/b2c0538c4a9d0891d9323e3e8c5c1894ff7a40a9/research/shifted_rule90_inverse_clock_odd_rail_forced_20261213.md). Neither the inverse ring nor the cone weights determine the least positive Sierpiński coefficient.
