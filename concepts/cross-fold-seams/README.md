@@ -14,3 +14,5 @@ A coarse circuit read may not fix a cross-phase address; read the seam directly.
 
 - [Four-zero figurate grid and Gilbreath pulse](figurate-zero-grid-gilbreath-pulse.md): archived simplex/shape axes, marked lattice zeros, an exact off-lattice pulse, and dyadic spacetime dilation.
 - [Decimated cap-two veto](gilbreath-decimated-cap-two-veto.md): on an arbitrary middle rail, record the midpoint exception instead of assuming inserted zeros.
+
+- [Ordinary Rule 30: shared time origin and first collision](ordinary-rule30-common-time-origin.md): exact moving-front criterion and period-128 census.
