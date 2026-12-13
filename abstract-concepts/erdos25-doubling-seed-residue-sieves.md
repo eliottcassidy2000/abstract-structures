@@ -1,0 +1,7 @@
+# Doubling-generated residues and finite-prefix Haar coverage
+
+For a fixed increasing modulus list m_i, take a_i=floor(m_i·{2^i theta}) from one real seed. For each profinite target x, the selected residue event is an interval hit under doubling of the seed. At lag j−i, full grid cells contribute exactly and only two partial pieces contribute to covariance, bounded by 2·2^(i−j)/m_j. Thus the expected surviving Haar mass after K rows is at most 5 divided by the accumulated reciprocal mass. [Proof and exact checks](https://github.com/eliottcassidy2000/math/blob/cb5bd9bfdd650b3216f7fedae6a2f09f84c27000/research/ramanujan_erdos25_doubling_generated_residue_seeds_20261213.md).
+
+**Retained data.** Keep the target residue bin, lag, and the chosen seed; do not assume the generated residues are independent. If reciprocal mass diverges, almost every seed, and a computable seed in every real interval for a computable modulus list, gives natural density one for the forbidden union regardless of finite activation times. The periodic-prefix limit then makes the [canonical startup residual](https://github.com/eliottcassidy2000/math/blob/ff5654f0c8dfbb98e7b8fe1a3732f83857c8aaaa/research/erdos25_startup_residual_is_canonical_modulo_density_zero_20261213.md) naturally null in this family.
+
+**Loss.** Arbitrarily supplied residues need not lie in this dynamical family. Even theta=0 on the even moduli leaves every odd integer uncovered. This is a restricted source of solutions, not an unrestricted answer to Erdős #25.
