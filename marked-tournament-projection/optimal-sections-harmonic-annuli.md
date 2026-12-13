@@ -1,0 +1,3 @@
+# Harmonic annuli: the geometry of the optimal single-mark sections
+
+The mod-seven projective cover has a sharp 16-edge section budget. The 21 equality sections correspond to unordered pairs of complementary harmonic quadrilaterals. Each is a triangulated annulus with those quadrilaterals as its two boundaries; every boundary separately lifts with trivial square return. Use this when a coverage bound leaves an equality case: inspect which marked overlaps make the section a surface, not just its incidence count. [Proof and precise scope](https://github.com/eliottcassidy2000/math/blob/ae0755feda6f902d78f9355e93ec81799d072ebb/research/farey_optimal_sections_harmonic_annuli_20261213.md).
