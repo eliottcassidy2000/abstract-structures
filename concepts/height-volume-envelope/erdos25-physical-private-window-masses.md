@@ -1,0 +1,5 @@
+# Two masses for an activated congruence window
+
+Same physical row, two useful readings: its private period q prices counting within a fixed shared-core cell; its physical modulus m=dq prices actual hits before disaggregating cells. The high-core discard pays private reciprocal weight divided by the core cutoff. The short-window discard instead pays physical reciprocal weight times its marked residence interval, which runs from log m to log q plus the window length. Keeping that distinction gives a geometric-mean choice of cutoff and replaces a square-root private-weight condition by a product condition.
+
+[Proof and separation example](https://github.com/eliottcassidy2000/math/blob/0ae49f14d67b9e0ed0d29a84e6d029d728e3368c/05-knowledge/results/erdos25_physical_private_mass_product_erdos_20261213.md). The conditional coverage test on infinite-weight core fibers remains essential. Neither this entropy-free clock budget nor the earlier prime-escape test handles arbitrary activated congruences.
