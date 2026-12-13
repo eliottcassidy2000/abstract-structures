@@ -16,3 +16,6 @@
 
 
 **One switch erased dynamically, retained arithmetically.** The [exact singular-series comparison](https://github.com/eliottcassidy2000/math/commit/a4da26e47e4e3a635fdc72d1e897db3a80d0a468) turns the sharp cap-ten switch into a six-cell rule: a symmetric adjacent swap at a marked midpoint creates one discrepancy, then a pair swap, then equality. The offset moves from 210 to 214 and the exact prime-tuple singular-series ratio is 11420864/10614483. Conditional on Hardy–Littlewood it is also the consecutive-pattern occurrence ratio. Equality of every later difference row does not preserve that arithmetic weight.
+
+
+**Next cap: 12.** [Cut-68 theorem](https://github.com/eliottcassidy2000/math/commit/4b450d756d04e157ccdd85cde98afd227f72b594): above prime 23, raw-gap-at-most-12 blocks reach a binary normalized row at cut 68; above prime 19, cut 70 suffices. A 69-point, span-536, all-prime admissible witness still has apex 2 at cut 67. The cut-68 integer read is the four-corner XOR on offsets 0,4,64,68. The proof extends one hot parent and prunes duplicate ancestry using the penultimate frontier entry; it does not assume the primes satisfy the raw cap universally.
