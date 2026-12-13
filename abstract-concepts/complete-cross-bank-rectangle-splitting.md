@@ -1,0 +1,5 @@
+# Complete cross-bank rectangle splitting
+
+See [thin triangle fibres](unique-page-fibre-factorization-and-thin-capacity.md) and [wedge budgets](old-wedge-retirement-and-high-codegree-diagonals.md). Freeze the full A–B contact matrix. Each opposite vertex now spends a rectangle of marked cells. With page cap r the two dimensions are at most r. Its incidences are i+j, but its resource use is ij. The upper hull has three active moves: duplicate r×r squares, split squares into strips, split strips into singleton cells. At divisible widths both counts and optima are exact. The first odd-seam obstruction is a row or column load, not a topology invariant.
+
+For potentially missing A–B edges, links stop being rectangles; only the large-third-fibre plateau transports unchanged. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/64c64f71c9245db5301ffb2a231ae264b88dc951/research/ramanujan_erdos600_full_cross_rectangular_page_capacity_20261213.md). When using two balanced color coordinates, whole-page retirement also pays for a sparse set of bad color edges. The next transfer is to see if actual dense one-page hosts give enough low-defect color registers.
