@@ -36,3 +36,6 @@ if(hits.join(';')!=='12,13,3,22')throw Error(hits);
 ## Full-fiber height and recursive prefix counts
 
 The all-five signature has sharp height **3362**: the four labels (2,359,482,3362) form a square-sum K4. The six sums are 19², 22², 58², 29², 61², 62². A bounded common-neighbor sweep excludes all smaller heights. This is a different threshold from 22 for one jointly selected path. Marked prefix deletion also splits the strong fiber **2 transitive : 3 cyclic**, although its ordinary deletion deck is 2:2. See the [proof and replay](../../abstract-concepts/tournament-four-tiling-fibers-square-sum-graceful.md).
+
+
+**Continuation.** [Guarded forests and one global spine](guarded-forest-and-global-spine.md) give a single induced forest label bank with the common elliptic guard on every original triple, including all connectors in ordered joins.
