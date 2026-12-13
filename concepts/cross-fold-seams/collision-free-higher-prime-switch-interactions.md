@@ -1,0 +1,5 @@
+# No residue collisions does not mean no prime-weight interaction
+
+An erased switch can move from an already marked residue to a new one. With distinct new residues for k switches, the missing-count factor is A minus the number of moved labels. Taking the log creates a strictly negative interaction of all orders through k: integrate the corresponding mixed derivative on the unit cube. So a collision graph alone can miss a prime's interaction even when the exact cellular output already agrees for all settings.
+
+[Explicit arithmetic cube and general CRT construction](https://github.com/eliottcassidy2000/math/blob/72a150e73dddc375148ed64b23a13e58c241bcbb/research/gilbreath_three_switch_singular_series_cubic_interaction_20261213.md). The example has a genuine full cubic factor 25059375/25690112 with no cancellation across primes. The arbitrary-order assertion is at a single prime, and the CRT construction leaves the raw gap bound unrestricted. Singular-series weights are not unconditional occurrence frequencies.
