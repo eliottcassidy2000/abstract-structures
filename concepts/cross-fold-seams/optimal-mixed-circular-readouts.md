@@ -9,3 +9,6 @@ General test for one parity repair: on the mod-3 kernel's dual, the selected coo
 
 
 [Exactly two parity reads](https://github.com/eliottcassidy2000/math/commit/c8671a73602bc831fd0cd85e574eddb90aa964a7): if all n−1 windows must be near-full, exactly widths 5 and 9 fail for n>=5. For most widths use a free triple and two singletons, anchoring the remaining span so its multiplicity of the total direction is 1 modulo 6. The two parity windows first expose one singleton and then apply the four-direction read to the remaining projective line. Two explicit layouts cover widths 10 and 11; exhaustive finite collision tests prove the two holes.
+
+
+**Free masks, two fewer reads.** [Sharp site bound](https://github.com/eliottcassidy2000/math/commit/c7c961263fa47f9fc165d3a8cb35d9cf3f4f586e): with ternary rank d>=4 and d−2 parity reads, exactly d+4 sites are needed. For the lower bound collapse repeated ternary check columns by parity of each projective class; a projected signed zero-sum would give a physical collision by pairing the copies. The universal d reduction ends at the 13-point ternary projective plane, where the largest avoiding binary subspace has dimension four. Two rank-two blocks attain the bound. This is distinct from the interval-constrained layout.
