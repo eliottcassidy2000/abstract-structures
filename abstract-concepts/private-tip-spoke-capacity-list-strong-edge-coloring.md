@@ -1,0 +1,7 @@
+# Private-tip budgets are list strong edge colors
+
+Start with the [prism conflict card](book-graft-matching-prism-and-two-page-increment.md) and [two tip budgets](https://github.com/eliottcassidy2000/abstract-structures/commit/2b7d7977a5e3c9cc453eeae8e4b0ce522bd1cffa). The carrier is the complete support on the two rails *including* their rungs. Every new triangle uses one old support edge and can pay for at most two new spokes. Equality in that ledger gives an exact dictionary: color every support edge by its new tip, requiring one induced matching per color and forbidding endpoints that meet or neighbor that tip's original rung.
+
+For base (n,m,Δ), greedy list coloring attains the upper bound 4m+2n at n≥2(Δ+1)^2+1. Unlike coloring only the rail edges, this saturates the rung pages too. Tip-arm edges stay at one page, so distance on the support, not the orientation alone, explains why large tips can be reused. At the opposite scale the three-rung prism permits six spokes and exactly four maximizing spoke sets. The [independent larger-menu prism replay](https://github.com/eliottcassidy2000/abstract-structures/commit/4ce0d5253e6949238cd1d00a242a1ed429cdc52c) keeps the same numeric ceiling even when other sorts of insertions and exterior pages are allowed.
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/f7791a4792c24e17d4d8113c489f6d83ee02b299/research/erdos600_two_rail_private_tip_exact_capacity_20261213.md). Exact only for the no-deletion private-tip menu under the stated hypotheses; no forced appearance in extremizers.
