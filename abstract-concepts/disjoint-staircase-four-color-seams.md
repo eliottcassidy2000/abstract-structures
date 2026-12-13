@@ -7,3 +7,5 @@
 - **Falsifier:** two actual early intervals [21,29), [22,30) force a tile containing binary (21,8), outside even the weak triple wedge. This does not falsify the pointwise prime wedge.
 
 [Proof and replay](https://github.com/eliottcassidy2000/math/blob/a1ce812017daab86f30bcfd4503938fb5c16451b/research/gilbreath-disjoint-staircase-seams-and-knight-boundary.md).
+
+- **Consecutive-prime sparsity:** clean cuts force both outward prefix cones to have cap 2 and constrain both strings with one common free gap. At radius about log log X / log 2, the uniform upper-bound sieve shows their density decays faster than every fixed power of 1/log X. Typical forced overlap spans therefore grow faster than every fixed power of log X. [Sieve proof](https://github.com/eliottcassidy2000/math/blob/acfa6d94bb82f862d72446e6b4a1eb749af23099/research/gilbreath-prime-clean-seams-superpolylogarithmic-sieve.md).
