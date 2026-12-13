@@ -1,0 +1,5 @@
+# One mark on two unequal Lucas paths
+
+[Exact price diagram](https://github.com/eliottcassidy2000/math/commit/9172c08c52370b218ecba21aacbe9ac0dc052636): sort the three final piece prices and evaluate the worst suffix deficit. With ratio r=A/B of the old prices, cut the cheaper path up through ratio 3/2 and the expensive path thereafter. The normalized surcharge has six regimes with breakpoints 4/3, 3/2, 5/2, 4, 6. For integer prices the optimum is the ceiling of the real surcharge. The weighted suffix lower bound from the equal-path extension need not be attained: prices 8,3 give exact 5/3 rather than 11/7.
+
+For more marks and unequal paths, a fixed word of path labels is tested by greedily taking as much as the remaining total on that path and the common growing suffix budget allow. A coordinatewise domination proof makes this exact for the word. Sorting can be restored afterward by adjacent swaps; the resulting finite search retains the marked path constraints. This is observation design on independently priced primitives, not a prime realization theorem.
