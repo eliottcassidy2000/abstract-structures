@@ -1,0 +1,7 @@
+# Two sparse launches turn a bounded probe bank into a density problem
+
+Begin with [the one-launch submask bank](https://github.com/eliottcassidy2000/abstract-structures/commit/a8eea4c85e2cbf3553d3dc29a2801da65cc3fed2) and [the aligned two-tap observer](./gilbreath-odd-width-two-probe-contact-packets.md). Contact existence is different from recovering a particular marked contact or comparing two flags.
+
+For r, let P be the next power of two and S the submasks of P−r. Twins P ticks apart cancel the periodic tail, leaving one translate of S. On the zero transcript the detector must hit *every* such translate, forcing probe density at least 1/|S|. The complement submasks tile all phases exactly once and give that density; a bounded terminal audit resolves the distinct-phase ambiguities for at most three launches. Four launches can XOR two different twin masks, so their signatures must be distinct as well as nonzero. Counting singletons raises the lower density to 2/(|S|+1), strictly higher at non-dyadic width.
+
+At width nine the budgets jump from two raw reads for one launch to n/8+O(1) for two or three, then at least 2(n−16)/9 for four. This carrier is mod-two support with marked time phases, not an arithmetic promise that the prime array gives sparse inputs. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/d813088267dd7011ade25dd1084348092227c4ed/research/gilbreath_sparse_contact_two_three_probe_density_20261213.md).
