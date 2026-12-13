@@ -11,3 +11,5 @@ A short update gives neither cheap robust global reading nor an algorithm for ha
 [Originating atlas entry](../../cards/kaczynski-observation-gluing-atlas.md).
 
 - [Gilbreath bounded-gap binary cutoffs and sharp-witness edits](gilbreath-bounded-gap-binary-cutoffs-and-witness-edits.md)
+
+- [Causal source cones versus the opposite diagonal](gilbreath-causal-source-cones-and-opposite-staircase.md): exact parent marks, retirement, and the one finite turn where the full cone overcovers.
