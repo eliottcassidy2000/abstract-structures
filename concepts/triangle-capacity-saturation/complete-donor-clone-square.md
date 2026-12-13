@@ -1,0 +1,5 @@
+# The missing fourth edge of a donor clone square
+
+Carrier: one-page graph after retiring every old triangle touching the victim set. Double each selected distinct donor into independent twins and lift *all* residual edges. A new edge projects to an old edge, and its exact page count is the size of the unique third vertex's fiber. Hence the block on copies need not be empty: over a donor-donor edge the full two-by-two edge square is legal. The extra charge is exactly the number of donor-donor edges in the retained graph, a mark missed by separate degree counts.
+
+The [fifteen-site calibration](https://github.com/eliottcassidy2000/math/blob/942b8d63d42527a3a55f36590e44a418df530829/research/erdos600_adjacent_donor_full_clone_ledger_20261213.md) splits six underlying letters into two triples, retains the nine cross duads, and duplicates the six off a named matching. This yields 51 edges where the independent-copy menu never improves 45. The random fixed-size donor average reduces a profitable trade to the fraction of triangles retained after deleting a named victim set. The method still needs a suitable victim set in arbitrary high-degree hosts.
