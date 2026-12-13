@@ -23,3 +23,5 @@ A coarse circuit read may not fix a cross-phase address; read the seam directly.
 - [Projective parity repair budget](projective-parity-seam-budget.md): one parity read forces the full projective bank; extra reads sharply lower the physical footprint.
 
 - [Near-full parity chain criterion](near-full-parity-chain-criterion.md): zero-lap rank, nonzero-lap finite-state test, and six-block padding.
+
+- [Dyadic four-corner inverse](dyadic-four-corner-periodic-inverse.md): exact coordinate marks distinguish a base sheet from a missing relative phase.
