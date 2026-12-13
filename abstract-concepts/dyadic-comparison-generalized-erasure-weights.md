@@ -1,0 +1,9 @@
+# Independent ambiguity, not just the first missed response
+
+**Carrier.** The odd-cell parity response is organized by the dyadic comparison tensor of ternary lines. Erasing a coordinate set can hide several independent response directions at once. The sharp threshold is the minimum support of a subspace of that dimension, not an ordered list of individual response weights.
+
+**Formula and mechanism.** In [the complete hierarchy](https://github.com/eliottcassidy2000/math/blob/f78703745df793e6c019208b83f02148d0eddb0e/research/gilbreath-dyadic-comparison-all-generalized-weights.md) the threshold at rank r in depth 2^n is the sum, for 0≤j<r, of 2^(n−popcount(j)). Any two of the three block projections are jointly injective. A binary interval inequality says balancing the two dimensions minimizes support, and product flags attain all minima simultaneously. The extension to projective-line codes over a field of order Q replaces the base in the summand by Q, keeping binary digit counts because the source splits into two factors.
+
+**Worked separation.** At depth 16, the first three nonzero [one-response sizes](https://github.com/eliottcassidy2000/abstract-structures/commit/4a1fe3e44d3c8134414a5d259607adf5fc736547) are 16,24,28. Three independent directions instead require 32 erased cells. Five independent directions require 44. The source quotient removes its global constant as in the original dyadic parity model.
+
+**Cross-links.** The [comparison sidecar](perpendicular-staircase-no-carry-sign-sidecar.md) retains the signs to decide the next integer bit; the tensor theorem only prices loss of the parity addresses. The [repunit mark allocation](dyadic-mark-allocation-mersenne-resonance.md) also depends on binary digit counts, but its powers are price pieces, not support sizes. No integer cooling or actual-prime exclusion follows from the erasure formula.
