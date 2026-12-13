@@ -1,0 +1,7 @@
+# Batch contact tomography is a union of shifted submask sets
+
+Start with the [all-width marked-contact inverse](https://github.com/eliottcassidy2000/abstract-structures/blob/37d2053dff357de76e1c29bc5491c8eb5ec07354/abstract-concepts/gilbreath-four-vertex-all-width-contact-inverse.md). Inside a parity-zero block the wall offsets for one late contact are the submasks of the width r. For multiple contacts, take the union of those translated sets. Every cell of the union is necessary even for deciding whether there is any contact: an unread single flip of an all-zero wall is possible on an even capped tape and changes that answer.
+
+**Consecutive reads.** For k consecutive contacts, sort the width submasks and charge k for the first interval, then min(k,gap) at every next start. The gaps are read from binary carries. A single contact needs eight reads at width seven and two at width eight; eight consecutive contacts instead take 15 vs 16. The difference is about reusing observations, not separate cap or height results. For the [cap-three extension](https://github.com/eliottcassidy2000/math/commit/69272d5715a0c92eb8736e2c361fe0e4206fc2ca) the same rule applies to the corrected wall once the interior injection contribution is independently known; it does not compute those injections.
+
+[Digit formula, lower bound, and exhaustive mask checks](https://github.com/eliottcassidy2000/math/blob/6e4a1b92e21bc5629401b37622db07fcdeed83b6/research/gilbreath_cap_two_contact_exact_wall_read_budget_20261213.md).
