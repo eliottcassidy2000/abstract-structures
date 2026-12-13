@@ -12,4 +12,6 @@ Below the threshold there is also the uniform bound Λ(d,g) ≤ max(d+g−2, d�
 
 **Strict-side bound.** For j=d−1 below the threshold, no driver impulse can have both its preceding and its following spacing >j. In that case no neighboring packet overlaps its own, leaving its forbidden internal zero run untouched. Among cyclic spacings at most half can therefore exceed j. Their mean is at most (j+(j+g))/2=j+g/2. Any smaller rank has mean at most d+g−2. For example d=6 reaches the full slope first at g=3; the bound rules out slope 7 at g=2 without a transfer enumeration. At d=9 the first full slope is 16, at g=8. The strict-side estimate need not itself be sharp.
 
+**Width census.** At a fixed g, in the width octave 2^(k−1)<d≤2^k exactly the last min(g,2^(k−1)) widths attain the full slope. Through 2^m there are exactly 1+Σ_(k=1)^m min(g,2^(k−1)) such widths, so their density is zero for every fixed g. The simultaneous [interior-hole pairing bound](https://github.com/eliottcassidy2000/abstract-structures/commit/34ab4eea1704c6cc865d68d18425f9c976fb4cc9) gives sharper rates below the threshold; the binary computation here turns its row criterion into a closed condition and census.
+
 This prices the worst permitted binary wall; it supplies neither an actual binary prime wall nor a gap bound for its pulses.
