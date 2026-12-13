@@ -52,3 +52,6 @@ On the 45-site box, the [three-pair syndrome cube](https://app.slack.com/archive
 
 
 **Literal zero is not just a projection.** [Rank-aware guards](https://github.com/eliottcassidy2000/math/commit/427d7274767289bacd745324c9956fb39f01bc56) exploit the parity-zero constraint alongside the extreme mark: the 17-site bands 1,2,4 require nine common polynomial projections, but a single literal zero at 5,9,or 13 rules out their parity class. If all bands are allowed on the dyadic width Q+1, with site 1 a literal 1, the unique minimum literal zeros are 2,4,…,Q. Adjacent-cut lifting and true prime occurrence remain separate.
+
+
+**Actual prime lift, with unbounded outer height.** [The two-cliff theorem](https://github.com/eliottcassidy2000/math/commit/7f8ae9db08117cfbccaf6b6075734d38834ad986) extends the consecutive-prime tuple CRT and freezes one bounded inner shape in a prescribed residue class while both exterior prime gaps grow without bound. In that same integral chart the two edge losses are exact signed sums, and their last join is |L−R−κ| for fixed κ. This explicitly separates the known residue overlap from the uncontrolled outer height. It rules out a fixed-depth whole-bulk cap, not the anchored left-edge assertion or the growing-prefix cap in Chase–Hunter–Tao.
