@@ -1,0 +1,3 @@
+# A single seam repairs one pentagon; four repair them all
+
+The Petersen edge carrier has three pairings above each omitted label, but its physical transport has odd pentagon return. In a shared repair of all twelve pentagons a complementary 2|3 cut forces four edits; six voltage choices per cut work, giving 60 labeled optima. Requiring every triangle to connect as well is impossible on K₅, even with unlimited edits. The corresponding odd-cycle requirement is possible on K₄. [Proof on math/main](https://github.com/eliottcassidy2000/math/blob/a2e512d6df9028f17c5034598cdb226904907a7a/research/petersen_minimum_simultaneous_pentagon_seam_repair_20261213.md).
