@@ -1,0 +1,7 @@
+# Hamming geometry of the first nonminimum additive-seam masks
+
+[Proof and independent replay](https://github.com/eliottcassidy2000/math/blob/c3c8719b5f62fbf3d80d02db5d4dd4f3dcf090ab/research/additive_seam_second_cost_one_row_classification_20261213.md). The direction space W of an optimal affine partition gives an entire family of second-cost masks, by toggling the star of one changed row with a covector nonzero on W. Retain the named row set and compare bad-edge locations, not just total costs.
+
+Within a family the distances are q/2 (same edited row), q−2 (different rows, both toggle their common edge), or q (different rows otherwise). The distance graph therefore reveals each row's edit clique at threshold q/2 and each base family at threshold q.
+
+Between different base families W and U, the minimum edge distance is exactly q·(|W|−|W∩U|). Equality requires the same editable covector at the same row in both families. Splitting the edited row or the covector cannot shorten the base distance; an explicit correction depends on the two stars’ common edge and on the overlap of their primitive linear tests with W symmetric-difference U. Quotienting by families gives a monotone transform of the Grassmann distance. This is a statement about named bad masks at the known second level, not a result for the scalar half-cost observations or unlabeled graphs.
