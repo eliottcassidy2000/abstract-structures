@@ -1,0 +1,5 @@
+# Fixed noisy reads can spend less than repeating a noiseless bank
+
+For a graph-cut clock, recovering one unread edge with e lies requires 2e+1 edge-disjoint paths in the multigraph of read copies. The minimum fixed budget repeats a shortest path. The [nongraphic Pascal cutoffs](pascal-cutoffs-and-the-graphic-boundary.md) can do better without adaptivity: the first ternary nongraphic example, period nine and cutoff four, costs 2e+2+ceil(3e/2) reads. Two errors cost nine, versus ten from repetition.
+
+The transfer keeps two possibilities for the common leading digit coefficient. When zero, its marked lane can hide one fewer read location than when nonzero; balance the purchased multiplicities to optimize both cases at once. The other lanes collectively buy any remaining distance at the ordinary polynomial root rate. A small residue check of the total marked purchases gives the exact formula for H=tp+1, including the graphic p-cycle limit. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/8fcd3f9d7ccf66d4f26ee4b743752463d8459e98/research/pascal_nongraphic_fixed_noisy_read_exact_uniform_price_20261213.md).
