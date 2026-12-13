@@ -1,0 +1,9 @@
+# A cycle either enforces closure or determines the phase
+
+**Carrier.** Chart labels are sums of endpoint width residues. On a spanning forest, alternating signs make them increments, and total mass becomes a linear functional of independent tree marks plus root phases.
+
+**Exact transfer.** On a bipartite cactus, each deleted cycle edge supplies a closure equation. Since the cycle edge sets are disjoint, each block has a two-register min-plus table (circulation and mass). The mass-only tables combine by the same residue shortest path as on a forest. On an odd unicycle the deleted edge instead fixes twice the root phase, which is invertible in the odd Catalan modulus; all edge labels can be chosen independently. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/9b864f1abaeb141ba9eca54e0c74d9d65cb2f95a/research/erdos600-catalan-cactus-cycle-bridge-transfer.md).
+
+**Worked contrast.** A bare pentagon charges ℓ(2W). Attach one leaf and the alternating mass of the component becomes zero. The new transfer labels have coefficients zero or one, giving ℓ(W) instead. The local table and the odd cycle both stayed fixed; the way they transmit mass changed.
+
+**Neighbors.** The [forest transfer](catalan-actual-edge-loss-bridge-transfer.md) prices actual edges rather than the count of failed charts. The [mixed checkpoint graph](window-boundary-graphs-mixed-moduli-periods.md) likewise separates cycle constraints from root registration, though its labels are edge differences and its moduli may vary. The odd-cycle root test is not an identification with a Petersen or Moore condition. It gives exact marked allocations on these classes, not a global allocation or a proof of Erdős #600.
