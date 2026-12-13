@@ -1,0 +1,5 @@
+# Endpoint flux and the paired connector
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/8bfb1df9c6ada2c9ff786ff0bf9f05da272fd28d/research/gauss_chanpak_mixed_seam_endpoint_flux_20261213.md). To glue a path block as one run, preserve its vertex-indexed start-minus-end vector. For any connector the one-run count is the product plus its pairing with the connector cut plus a nonnegative gap term. The vector vanishes exactly when every single external connector guarantees the product. Otherwise a connector and its complement form a two-choice bank: the signed terms cancel, so at least one concrete choice still pays the product budget. This is a finite combinatorial transport statement, not absolute-shtuka positivity.
+
+This resolves an actual loss: all 288 mixed interfaces between the seven-rotation banks have nonzero endpoint flux. Its sign gives the majority direction. Heights classify the 100 unmarked bare cores only up to converse, and cannot be substituted for this signed interface read.
