@@ -1,0 +1,7 @@
+# Apex-shell ranking and the extra-guard boundary
+
+Use alongside [exchangeable Hamming-shell rejection](https://github.com/eliottcassidy2000/abstract-structures/commit/db37aab2c0fbbe9c150c9459822495b9d5886664) and [interval cut tomography](https://github.com/eliottcassidy2000/abstract-structures/commit/3c339a07f5077d0805ba841336bb4e11ed93fc5a). The common invariant is the number of ones, not reversal of the word. Rank within the two apex classes of a weight shell, then match equal ranks until its minority class is exhausted. Counts of clamped remaining marks make the rule executable from either end or from the middle, without listing the shell. For equal interval lengths the signed cut evaluations and interpolation give a quadratic arithmetic algorithm for the whole shell table.
+
+An added exchangeable guard makes the fully symmetric apex extractors possible without changing the apex function. For full AND the optimum is 2θ^n(1−θ), whereas unbiased full XOR has acceptance 1−binom(n,⌊n/2⌋)/2^n. One mark is necessary and sufficient for nonzero acceptance, but the symmetric tests still have sharply different efficiency. This is the unconstrained rejection model, not the original AMM deadline or a theorem of exchangeability for prime inputs.
+
+[Proof and formulas](https://github.com/eliottcassidy2000/math/commit/c0b4cbc2e51353b2a4ec754faf5911b1de81c072).
