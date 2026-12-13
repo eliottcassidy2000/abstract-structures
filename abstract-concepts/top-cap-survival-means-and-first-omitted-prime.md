@@ -1,0 +1,7 @@
+# Average an arithmetic cap, not a prime cone
+
+**Carrier.** A maximal capped apex forces all top leaves extreme. In the only long-lived mod-3 case, two marked lengths around the one low leaf have no binary carry. The allowed total depth is cut out by CRT vacancy tests. Averaging the cap varies the inverse step independently across the finite wheels, but does not sample real prime-gap blocks.
+
+**Exact worked result.** The [cap-distribution product and replay](https://github.com/eliottcassidy2000/math/blob/2ab37cb363f5f21f3639b0cf2d2a43d2be677675/research/gilbreath-top-cap-congruence-deadline-distribution.md) show an exact density 14/15 for exclusion by four cuts. All exceptions have the first omitted odd prime at least 7. The mean of the last top-height depth is about 1.547645608153. The first omitted prime supplies both bounds: p−3 survives in the wheels regardless of the remaining residues, while 2p−4 is a universal coarse upper bound.
+
+**Dictionary.** [The one-low-mark rectangle](gilbreath-top-cap-one-low-mark-rectangle.md) retains the marked overlap for actual phase counting, while the threshold averages the yes/no condition. [The exterior boundary](opposite-staircase-boundary-currying.md) needs every large height gone, not just the top. [The four-zero/Pythagorean grid](four-zero-grid-pythagorean-curvature-and-prime-wheel.md) gave the earlier local one-zero constraint. No replacement of actual prime-gap statistics or independent removal of lower heights has been proved.
