@@ -60,3 +60,6 @@ The same proof gives true translated prime blocks where replacing the last half-
 
 
 [Robust moving shallow row in the independent Cramér model](https://github.com/eliottcassidy2000/math/commit/11dc250e0cbe1060b76244e9b1c6bd446b74f7f3): adapting Chase–Hunter–Tao's tower exposure gives a simultaneous depth O(log²N) binary row robust to O(log²N/log logN) bounded replacements in each window (small constant). Parity-preserving changes therefore give the same registered row. A second argument under Theorem 1.6 localizes potential obstructions for k terminal lifts to shortened witnesses in the unchanged prefix; this last statement is conditional and does not assume prime gap independence.
+
+
+[Full-wheel cutoff for the shallow cap-ten strip](https://github.com/eliottcassidy2000/math/commit/11d5159ced7dee5f38697cc8d9c8884b6b395fd1): the old 41-gap maximum through prime 11 drops to 35, 32, and 31 upon imposing 13, 17, and 19. The upper 31 is attained by an all-prime-admissible word, with four oriented extremizers in two reversal classes and one class retaining apex 3. This restricts strips already wholly {0,3} at depth two and does not exclude later-forming traps.
