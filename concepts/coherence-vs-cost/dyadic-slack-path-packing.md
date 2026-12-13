@@ -23,3 +23,15 @@ For integer prices one further gets D≥ceil(min_partition max_i W_i/B_i). The d
 ## The real-to-integer ceiling is universal for free integer splits
 
 For integer total prices W_i, the optimized integer surcharge equals the ceiling of the optimized real surcharge for **any** number of paths and marks, not just the three-piece diagram. The minimizing real split exists by compactness if zero pieces are allowed and then dropped (the budget is at most N pieces). Fix its order and take D equal to the ceiling. The real split is feasible at this new D. The pathwise greedy fill in this same order dominates it on each path, and all the greedy pieces are integers because every update is a min of integers. Drop its zero pieces and sort. This proves the upper bound; the lower bound is just integrality of the surcharge plus the real optimum. No corresponding claim holds when the allowed marks are a restricted subset of integer prices.
+
+## Incompatible prices: distance to the binary partition set prices the gap
+
+Use the [infinite variational formula](https://github.com/eliottcassidy2000/math/commit/c3c6505a5cf6ff55fd70e170a48f1f358295bcec). Normalize path prices to fractions f summing to 1. Let L be the limiting normalized surcharge and let S consist of all fractions g obtained by assigning the atoms 2^−1,2^−2,... disjointly to the named paths. Zero shares are allowed in S. Then
+```
+L ≥ 1 + dist_1(f,S).
+```
+In particular equality L=1 demands actual compatibility, and separation in ordinary L1 gives a quantitative cost rather than just a dichotomy.
+
+Proof: For an optimal descending infinite list w, let T_j be the mass after j entries and E_j=2^j T_j. E_0=1; E_j is nondecreasing because w_j≤T_j. Write Δ_j=E_j−E_(j−1), nonnegative and summing to at most L−1. For the difference between w and the binary atoms, increasing Δ_j contributes −2^−j Δ_j at position j and +2^−k Δ_j at each position k>j. Indeed w_k=2^−k(2E_(k−1)−E_k). The contribution is a transfer of exactly 2^−j Δ_j from one atom to later atoms. L1 distance of w to the pure dyadic list is therefore at most 2 Σ 2^−j Δ_j≤L−1. Sum both lists by the same path labels, which can only shrink L1. The grouped pure list belongs to S.
+
+The simpler largest-path obstruction L≥2(1−max f_i) is recovered immediately when max f_i<1/2, because some coordinate of every g is ≥1/2. This lower bound is sharp there for three equal paths. More generally every finite dyadic prefix gives a computable obstruction: assign its j atoms in every possible way, compare their path sums a_i to f_i, and charge 2 Σ_i (a_i−f_i)_+. This is the exact L1 distance from f to the simplex of all possible nonnegative allocations of the remaining total 2^−j for that prefix (first pay every overage, then allocate the leftover to deficits). Minimize across prefixes. These distances increase to dist_1(f,S) by nested compactness, with an error at most 2^(1−j), since every unrestricted tail allocation can be replaced by one concrete labelled binary tail at that cost. This gives an explicit certified obstruction at any precision, even when the exact infinite variational minimum is not known.
