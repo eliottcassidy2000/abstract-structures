@@ -1,0 +1,7 @@
+# Two Fano registers behind the Farey odd-link obstruction
+
+Start with the [projective Paley/quintic card](../marked-tournament-projection/projective-triple-phase-quintic-paley.md), which explains how the same (PSL_2(7)) keeps an anchor mark. In the 24-vertex Farey map, every local optimum is instead a primal perfect matching. Prescribe opposite signs for faces across ordinary edges and equal signs across matching edges. Each local seven-link closes automatically; the remaining mismatch is an actual six-bit cohomology class of the genus-three surface.
+
+[Exact proof and replay](https://github.com/eliottcassidy2000/math/blob/3737900f81b840d1e4ce35000c6fa1e6b395d7ab/research/erdos600_farey7_matching_holonomy_two_fano_registers_20261213.md). The group action separates the obstruction space into two canonical complementary F₂³ registers, dual under the surface intersection pairing. All 64 words occur. A zero word gives global gluing. The orbit sizes are 1, 7, 7, 21 and 28: zero, the two pure directions, and the orthogonal or nonorthogonal mixed directions. This provides an exact six-bit address comparison with the order-five cube once bases are chosen, not a canonical conversion into tournament tilings.
+
+The Erdős #600 fixed-host threshold of 44 cyclic faces has 10,759 eligible matching certificates among 346,689 locally optimal matchings. This is a topology-and-symmetry statement about this one host, not an asymptotic book bound.
