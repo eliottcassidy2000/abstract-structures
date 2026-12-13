@@ -1,0 +1,3 @@
+# Noise margin of averaged class boards
+
+[Worked PSL₂ example](https://github.com/eliottcassidy2000/math/blob/b66dde81959f411279fc11aa17286b616d7a1d7a/research/littlewood_projective_paley_sharp_class_noise_margin_20261213.md). Averaging a tensor-action board under conjugation projects each isotypic block to its normalized character value. Character-column orthogonality and the multiplicity ratios give exact separation. For the full projective Paley frame with q≥11 the nearest pairs are distinct split classes, at Hilbert–Schmidt distance √(2(q−1)/(q+1)). This controls adversarial errors in the lifted board, not prime cancellation.
