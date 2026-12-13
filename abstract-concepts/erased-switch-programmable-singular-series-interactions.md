@@ -1,0 +1,5 @@
+# One-cut erased switch banks can program arithmetic interactions
+
+The [joint wheel moment calculation](erased-switch-joint-prime-wheel-moments.md) retains shared bits rather than multiplying marginals. The converse construction specifies any finite list of tests of the form “these switch bits equal this pattern.” Assign distinct primes q>16 to the tests. Each wheel contributes bonus (q−5)/(q−6) exactly on its prescribed pattern, by CRT placement of unchanged-first-difference boxes. A final dilation by all small nontarget primes makes the whole union admissible and leaves those wheels as the only varying factors.
+
+In particular an arbitrary number of switches can share one exact full-order interaction 12/11 at prime 17 while all switch bits disappear after a single cut. This concerns unbounded raw gaps; it does not enlarge a cap-ten cube or prove consecutive-prime realizations. [Construction and replay](https://github.com/eliottcassidy2000/math/blob/78cb18e433224be102f71174b466f75b79b1eee0/research/gilbreath_erased_switch_prescribed_singular_series_clauses_20261213.md).
