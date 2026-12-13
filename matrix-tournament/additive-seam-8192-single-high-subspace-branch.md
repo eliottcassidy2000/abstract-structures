@@ -1,6 +1,8 @@
-# The live 8,192-row seam branch has one 512-direction subspace
+# Diagnostic for the weaker 8,192-row recurrence: one 512-direction subspace
 
-**Certified bracket: 4,189,110–4,190,208.** The upper number is the actual three-bit pullback. In any board strictly below it, there are precisely **511 high directions**, and these together with zero form a nine-dimensional subspace. Every other direction has at most 386 bad edges. Thus in address space the remaining branch has 16 cosets of size 512. This does not certify existence below the pullback.
+> **Superseded as an optimum question.** [Shannon’s signed polar count](https://github.com/eliottcassidy2000/math/blob/3302158a54a2620486183bda81fb96e3a3d85236/research/shannon_additive_seam_exact_8192_signed_polar_clique_counts_20261213.md) settles 8,192 at 4,190,208. This independent replay is retained to diagnose what the weaker recurrence permits; the [16,384-row continuation](./additive-seam-16384-coupled-fourier-deficit.md) is the open branch.
+
+**Weaker bracket: 4,189,110–4,190,208.** The upper number is the actual three-bit pullback. In any board strictly below it, there are precisely **511 high directions**, and these together with zero form a nine-dimensional subspace. Every other direction has at most 386 bad edges. Thus in address space the remaining branch has 16 cosets of size 512. This does not certify existence below the pullback.
 
 ## Transfer from rank twelve
 
