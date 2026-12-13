@@ -28,3 +28,15 @@ for(let t=0;t<=8;t++){
 ```
 
 This rules out one literal cover strengthening, not Gilbreath, the actual orange-cell wedge, or other triangle orientations.
+
+## Four colors that exactly decide an infinite seam
+
+Between top indices k and k+1, call a cell crossing if its dependency interval contains both. The cut separates two disjoint hull triangles exactly if no crossing cell is orange. There is an exact local test that does not inspect the crossing magnitudes at all:
+
+- Check the first bridge |a_k−a_(k+1)|≤1.
+- At each subsequent layer, read the two *exterior* parents adjacent to the crossing region, wherever they exist. An exterior height v≥3 breaks the seam. Height 2 keeps it only if its adjacent crossing parent has parity one. Heights 0 and 1 keep it regardless of parity.
+- Every interior crossing child has two crossing parents, and after previous layers have passed these are binary, so the child is automatically binary.
+
+Thus record an exterior color in {0,1,2,≥3} and one adjacent crossing bit; the bit can be computed unconditionally by the Pascal parity rule directly from the top tape. For the one-sided infinite prime tape, simply omit a missing left exterior parent once that boundary hits index 0. The exact seam equivalence follows by induction: if a check fails, the first failure produces an actual orange crossing cell, while if it passes, the next whole crossing layer is binary. This is a finite-state *local* criterion with an infinite trace, not an automatic proof that such cuts occur.
+
+The ports are adversarially asymmetric: height 2 is conditional contact, not a defect the same way height ≥3 is. One can combine this register with any odd-modulus guard, but a guard must certify the required color or bit at the *same* port. Discarding the physical port and keeping only a multiset of residues is not enough. For the literal triple-slope cover this criterion identifies precisely the cut locations a geometric proof would need to supply. In an infinite tail free of the finitely many known failures, the condition on consecutive hulls remains a≥3(b−a); finding enough cuts or sharpening the tile model is separate from verifying a particular seam.
