@@ -1,0 +1,3 @@
+# A metric closure is safe only while its original read names survive
+
+Read [the odd-cut dominant](noisy-endpoint-parity-odd-cut-dominant.md). A shortest-path substitution uses fresh replies for each virtual read, so every wrong virtual reply consumes a distinct physical lie. The full marked metric determines all adaptive and fixed parity costs. Projecting the metric to terminals alone can erase cheap internal reads and increase adaptive cost. Subdividing all edges to mesh at most ε makes the adaptive price differ from its clean-prefix lower bound by at most eε, without changing the fixed cost. [Proof](https://github.com/eliottcassidy2000/math/blob/ff648b888096fbba31605e87c112b5bccb245127/research/gauss_weighted_parity_read_metric_closure_and_refinement_20261213.md).
