@@ -1,0 +1,5 @@
+# One-sided compatible gcd charges
+
+Every compatible pair needs one unit of witness coverage at its actual gcd and common residue. Split that unit between endpoints or charge it wholly to one endpoint. A marked rule receives all assigned mass of its compatible neighbors at that gcd, even if none of them also carry the mark. The single arithmetic progression bounds this mass. Thus the appropriate local load is outgoing distinct labels (or fractional marks), not incident labels or graph degree. At fixed hit masses the optimization decomposes into weighted fractional vertex covers for actual pair faces. The dual to uniform load uses the maximum over label-specific incident loads at each vertex.
+
+This yields density for a strictly broader restricted class of Erdős #25. Complete one-prime-deletion boards force unbounded uniform budget. [Proof](https://github.com/eliottcassidy2000/math/blob/0f80b4d2bc7a0303b473a8183d5d6d41e272e94f/05-knowledge/results/erdos25_fractional_one_sided_gcd_charging_erdos_20261213.md).
