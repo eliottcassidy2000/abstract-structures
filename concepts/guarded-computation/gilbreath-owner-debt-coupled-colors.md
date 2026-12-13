@@ -1,0 +1,13 @@
+# Disjoint orange lineages have an ordered debt register
+
+Input: [forced full-cone mergers](gilbreath-disjoint-cones-forced-merger.md) and [physical parent ports](https://github.com/eliottcassidy2000/math/commit/727671182a41e72afeacbe570b2cc897fadf676f). On the infinite top tape of nonnegative integers, mark every site s with its initial height H_s. At each subtraction assign its owner to the larger parent; break ties by choosing the left parent even when the output is zero. At time t write an entry as H_s−q with debt q, the sum of actual sibling heights along its ancestral route.
+
+**Ordered owners.** The owner labels in every row are nondecreasing. At the next row the choice at position i is among the previous owners at i and i+1, and the choice at i+1 is among those at i+1 and i+2. This proves the ordering at all depths, even through ties and cold cells. A source's full owner fiber is an interval in each row (until it disappears), so owner interfaces never cross. Its orange sub-fiber may have holes; filling those holes is not part of the cover. An infinite assignment of disjoint ancestry regions thus does not require endpoints to be supplied by a limiting packing choice.
+
+**New seam port.** When two adjacent parents have the same owner s, the next height is exactly
+```
+|(H_s−q_left)−(H_s−q_right)| = |q_left−q_right|.
+```
+The common height cancels and the child inherits debt H_s−|q_left−q_right|. If both parents are in the near-top band q≤b, their child has height at most b, independently of H_s. In particular for b=1 it turns binary: two adjacent almost-unspent copies of a source cannot produce another orange cell through their *shared* child. They can still move through separate outer children. This is a direct local constraint on the geometry of lineage fronts, not merely on their number.
+
+More generally, an interval of consecutive same-owner cells with debts in [q,q+b] has its next interior row capped by b and all subsequent cells whose complete ancestor intervals stay in that interval are still capped by b. This is a full triangle one can actually place on the *cold* side when b≤1. Its two boundaries are exterior port traces, and the [four-color seam criterion](gilbreath-disjoint-cones-forced-merger.md) determines whether it can be extended. With multiple debts, reduce H_s and q modulo an odd modulus to read the residue transport; at a same-owner seam the source residue disappears entirely. That mirrors the two-visit subtraction of a shared comparison. A residue computation must still retain the ordered port and a genuine bound on debt spread; it is not a reduction from Collatz or a proof of the real-prime wedge.
