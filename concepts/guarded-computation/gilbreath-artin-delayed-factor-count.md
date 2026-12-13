@@ -1,0 +1,24 @@
+# Count the missed Artin primes, not just the surviving shapes
+
+Input: [the all-polynomial-scale Artin delay law](https://github.com/eliottcassidy2000/math/commit/fe0cda224d333bc5d236af9dc2185c8b7bdc8f12), [the two-tail joint law](gilbreath-artin-packet-joint-law.md), and the same Hooley GRH hypothesis. For a uniformly chosen odd w≤c k^θ surviving Artin primes through k, let J count the Artin prime factors of w greater than k, with multiplicity. Limits below take k→∞ at fixed θ>0 before θ grows. These are admissibility counts, not prime tuples in the actual array.
+
+Define B(θ,s) by inserting s^j into the j-factor simplex term of the original B(θ). Then the limiting probability generating function of J is B(θ,s)/B(θ,1), and it satisfies the marked delay law
+```
+θ ∂_θ B(θ,s)=δ[s B(θ−1,s)−B(θ,s)],
+B(θ,s)=θ^(−δ) for 0<θ≤1;  B(θ,s)=0 for θ≤0.
+```
+Here δ is the Artin density. The proof is termwise in the original finite simplex at fixed θ, so no uniformity in θ or unbounded prime-factor number is assumed. Equivalently use the original Laplace calculation with the kernel reweighted by s; its exponential factor uses δs. This gives the whole marked distribution, including the separate category at θ=2 in the two-tail model.
+
+## The permanent-avoidance share decays with θ
+
+In the iterated limit θ→∞, the fraction of survivors with no missed Artin prime is θ^(−δ)/B(θ,1), asymptotic to
+```
+e^(γδ) / Γ(1−δ) · θ^(−δ).
+```
+Thus survival counts tend to their Euler-product constant while the chance of finding no factor beyond the cutoff tends to zero.
+
+There is also a clean law for the largest missed prime. Normalize its log as U=log(q_max)/(θ log k), taking U=0 if J=0. For any fixed 0<a<1, the event U≤a restricts all t_i to ≤aθ. In the k-limit its numerator is the same finite simplex integral, but with that upper bound. The transform of the restricted numerator on x>0 at a fixed bound R=aθ is
+```
+Γ(1−δ) z^(δ−1) exp(δ ∫_1^R e^(−zt)dt/t).
+```
+This is an exact fixed-scale certificate that distinguishes the number of missed primes from the maximum-size mark. It does not justify replacing the finite cutoff by an infinite one when θ grows along with k. A separate scaling analysis is needed for the full largest-factor limit.
