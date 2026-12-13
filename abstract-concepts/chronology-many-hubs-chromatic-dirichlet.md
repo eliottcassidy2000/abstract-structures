@@ -1,0 +1,7 @@
+# Several macroscopic hubs: chromatic marks and joint spacings
+
+The [one-hub Beta size bias](https://github.com/eliottcassidy2000/abstract-structures/commit/0a1a4d556e2d19e3b34725c16af4d12987940dde/abstract-concepts/chronology-movable-hub-path-cube-bias.md) becomes a coupled Dirichlet law. Keep a marked graph of the hubs and their finitely many blockers; complete the blockers to a clique so their order is recorded. Every leaf order admits the same number of compatible acyclic marker orientations, namely a(G)/b!, by order-polynomial reciprocity. Sparse leaf swaps retain the independent Poisson cube.
+
+A fiber over a marker orientation counts shuffles in the blocker gaps, summed over all legal marked orders. Uniform fibers choose the orientation uniformly and see independent uniform-simplex spacings. Uniform orders weight orientations by their number of linear extensions, then choose a spacing vector with Dirichlet parameters one plus the hub counts in that order. Two hubs that can cross share one blocker gap with probability 1/2 under uniform fibers, but 2/3 under uniform orders; forbidding their crossing makes the probabilities 2/3 and 2/3. This is a permission-graph law, not an arithmetic sampling assumption.
+
+[Proof, chromatic specialization and 92,160 order checks](https://github.com/eliottcassidy2000/math/blob/23a432e795779df030383d111b7c89f6bca70102/research/chronology_many_macroscopic_hubs_chromatic_dirichlet_20261213.md).
