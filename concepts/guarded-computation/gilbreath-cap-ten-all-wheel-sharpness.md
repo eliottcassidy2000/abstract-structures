@@ -19,3 +19,6 @@
 
 
 **Next cap: 12.** [Cut-68 theorem](https://github.com/eliottcassidy2000/math/commit/4b450d756d04e157ccdd85cde98afd227f72b594): above prime 23, raw-gap-at-most-12 blocks reach a binary normalized row at cut 68; above prime 19, cut 70 suffices. A 69-point, span-536, all-prime admissible witness still has apex 2 at cut 67. The cut-68 integer read is the four-corner XOR on offsets 0,4,64,68. The proof extends one hot parent and prunes duplicate ancestry using the penultimate frontier entry; it does not assume the primes satisfy the raw cap universally.
+
+
+**Gap cap 14: height four drops at 51.** [The cut-three strip graph](https://github.com/eliottcassidy2000/math/commit/cfbb960a557169ffc0ec0ef618755ce4317a8ecc) keeps one prime residue and the last three physical gaps. There are 7,156 length-49 hot strips through prime 13, 16 after 17, and none after 19. An all-wheel admissible 52-label pattern of span 456 reaches height 4 at cut 50. This local result reaches height cap 3, not binary, at the larger input cap.
