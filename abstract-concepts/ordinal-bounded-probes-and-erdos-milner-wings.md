@@ -1,0 +1,7 @@
+# Bounded-target profile detection and Erdős–Milner wings
+
+The [ordered finite-probe barrier](https://github.com/eliottcassidy2000/math/commit/b5c5a547fb6991e4be9e6f16ea462811eba2ae7d) can keep only its first condition, in weaker form. A finite family of source anchors may have arbitrarily many probe targets as long as their ordinal supports are bounded. A full-order projection of one triangle-free neighborhood under this cutoff gives a full red copy by dropping the bounded digits and lifting one representative per high part. Otherwise the projections are small and finitely many prior anchors cannot block the increasing zero-profile spine.
+
+For the wing condition, use mixed ordinal Ramsey instead of a coloring cover. At a host ω^β for infinite additively indecomposable β, both 1+δ·2 and 1+δ are below β for each δ<β. Erdős–Milner forces a red ω^(1+δ) inside a triangle-free ω^(1+δ·2)-window. Large second-axis neighborhoods suffice with no bound on chromatic number or number of profiles. The pivot is that wing ranks only need to be cofinal, never equal to the full host at a single step.
+
+This eliminates the second obstruction without proving the unrestricted #592. A negative marked tensor must now evade every finite-source bounded-target bank on full-type first subhosts. [Proof on the actual ordinal host](https://github.com/eliottcassidy2000/math/blob/6eb490f1a2eb5ca1a472dea1b197d800a4cfb640/research/erdos592_bounded_probe_erdos_milner_wings_20261213.md).
