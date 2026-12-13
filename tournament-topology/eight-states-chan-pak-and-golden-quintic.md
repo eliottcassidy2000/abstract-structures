@@ -1,0 +1,9 @@
+# Three actions: board, packet, and path
+
+[Proof and exact replay](https://github.com/eliottcassidy2000/math/blob/2673d9b36982369505e5cdfbb69aa58ad805400b/research/horned_eight_states_chan_pak_golden_quintic_20261213.md).
+
+An Alexander-exterior loop acts through a finite perfect group on a labeled board. A stabilizer of the board acts freely on its **ordered Hamiltonian paths**, so its order divides the path count. On eight moving boards the faithful state image has order 168 and the state stabilizer has order 21. A seven-cycle on vertex labels supplies an induced circulant with at least 175 paths; oddness and divisibility force the exact floor 189. Paley(7) attains it. This is a necessary condition, not a reconstruction of the action from the count.
+
+The Chan–Pak prime lanes p and 7p require at least twenty states for any nontrivial perfect relabeling. If the transport is specifically A₅, for p≥5 it takes exactly sixty states for any attained target; the three-path exception takes twenty. No such action is required in the original Chan–Pak conjecture.
+
+Five points are enough for the simple group A₅ and no fewer points are: this is the common threshold for minimum nontrivial horn monodromy and nonsolvable quintic monodromy after discriminant base change. The old source-flow quintic has that A₅ reduction, despite its cyclic golden pentagon degeneration. The explicit radical golden trace quintic has a solvable affine group instead. Its packet is one of six sets of four regular boards. A₅ moves the six packets and has two twelve-state board orbits, while marking a root gives sixty states in either orbit. The radical affine action has one fixed packet, four board states, and twenty marked states. In particular an intrinsic count (here 15) does not read the packet transport.
