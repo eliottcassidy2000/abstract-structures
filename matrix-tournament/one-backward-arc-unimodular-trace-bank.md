@@ -23,6 +23,10 @@ The raw Smith diagonal is the invariant-factor sorting of 3,…,n, not necessari
 
 For precision p^r replace t by the effective index d obtained by truncating the p-part of t at p^(r−1). If both effective indices d,d′ fit (at most n), two trace functions agree on all n-vertex tournaments iff d=d′ or both d,d′≤2. Indeed, for distinct indices with larger d≥3 the primitive coefficient at d in the difference is ±d, a nonzero class; the literal bank detects it. Thus universal (all orders) prime-power trace aliasing is exactly p-part truncation plus the loop/digon exception. For a composite modulus apply that criterion separately to each prime power; this requires no assertion about a fixed order smaller than an effective index.
 
+## Hamilton and Collatz side read
+
+The same literal boards have exactly H(T_j)=1+2^(j−2) Hamiltonian paths. Besides the increasing path, a path using the flipped arc is two increasing runs, one ending at j and the other starting at 1. Every intermediate vertex can independently be assigned to either run, and vertices above j are forced into the second. In the shortcut Collatz convention (odd: (3h+1)/2; even: h/2), all these counts for j≥4 descend below their start in exactly two steps because H is 1 mod 4. The j=3 count is 3 and first descends in four steps. Thus a family with complete linear trace-testing power can have extremely uniform first descent. This is a concrete contrast, not a convergence or realizability theorem for general tournaments.
+
 ## Replay (Node.js)
 
 ```js
