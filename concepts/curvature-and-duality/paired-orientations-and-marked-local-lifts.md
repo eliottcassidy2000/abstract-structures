@@ -28,3 +28,5 @@ still carries a lift. Equal state counts are not a dictionary.
 
 See nearby [Petersen seam repair](petersen-global-seam-repair.md) and
 [ternary fiber circuits](../../abstract-concepts/petersen-fiber-circuits-and-ternary-lifts.md).
+
+**Sharp follow-through.** [Five seams repair one chiral atlas plus all triangles](https://github.com/eliottcassidy2000/math/commit/8f9dda247b99686fd0e75311041ef461e65ba24d), with the unique bad pentagon forced into the other atlas. [Six bits are necessary for an equivariant Selfridge check](https://github.com/eliottcassidy2000/math/commit/24013560c285da73a99df23ba82991fbbbf2b8ac): the required detector is a primitive ninth-root representation. Both cases keep the same states and change the requirement on transport.
