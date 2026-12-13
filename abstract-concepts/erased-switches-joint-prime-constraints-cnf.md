@@ -1,0 +1,43 @@
+# Erased switches can encode arbitrary joint prime constraints
+
+Start with the [one-cut midpoint erasure cube](./gilbreath-one-cut-midpoint-erasure-cube.md), the [single-prime residue-tree test](https://github.com/eliottcassidy2000/math/commit/ad9d6679a523af3381dd4ba568b3b7bc59a22af9), and the [independent-set count of missing residues](https://github.com/eliottcassidy2000/math/commit/f1e1a24a7132818c196c14935c7c18447c980ea7). Testing a **given** setting prime by prime and testing that **every** setting passes are different from asking whether there exists **one** setting that passes all primes. For that last question, the choices at distinct primes need not be compatible.
+
+## A small cap-eight example
+
+Take the fixed offsets
+
+    0,4,12,16,22,30,36,40,46,52,60,64,72
+
+and insert exactly one of 6 and 10. Both tapes have gaps at most eight; the first normalized four-gap block is 1021 or 1201, so the entire first-difference row is identical. The fixed marks miss only 6 mod 7 and only 10 mod 11. Thus choosing 6 fails mod 7 but passes mod 11; choosing 10 passes mod 7 but fails mod 11. Both settings pass every other prime: check 2,3,5,13, and primes ≥17 exceed the number of labels. Each prime separately admits a setting, but **no setting is globally admissible**.
+
+```js
+const F=[0,4,12,16,22,30,36,40,46,52,60,64,72];
+const out=[];
+for(const z of [6,10]){
+ const a=[...F,z].sort((x,y)=>x-y);
+ const g=a.slice(1).map((x,j)=>(x-a[j])/2-1);
+ const d=g.slice(1).map((x,j)=>Math.abs(x-g[j]));
+ const bad=[2,3,5,7,11,13].filter(p=>new Set(a.map(x=>x%p)).size===p);
+ out.push([d.join(),bad.join(),Math.max(...g)]);
+}
+if(out[0][0]!==out[1][0] || out[0][1]!=="7" || out[1][1]!=="11" ||
+  out.some(x=>x[2]>3)) throw Error("cross-prime witness");
+```
+
+## General reduction: any CNF is an all-prime selector
+
+**Theorem.** Given a Boolean CNF, construct in polynomial time a collection of independent, disjoint midpoint switches with fixed outer labels, such that (i) every setting has the same full first integer difference row when read as normalized gaps, and (ii) a setting is admissible at every prime exactly when it satisfies the CNF. The gap cap is allowed to grow. Consequently **existential all-prime admissibility for unrestricted one-cut-erased switch banks is NP-complete**. This does not concern actual prime realizability, the computational complexity at fixed gap cap, or the truth of Gilbreath.
+
+Drop tautological clauses and repeated literals. Assign each clause a distinct odd prime p greater than twice its length. At that prime leave one unmarked residue u_i per literal, and mark all remaining residues with fixed labels. The i-th literal's own switch should hit u_i precisely on the option for which that literal is false. Its other option and all options of unrelated switches must avoid every hole. Then the prime's selected labels cover all residues exactly when the whole clause is false. The same variable switch must implement its assigned behavior at every clause prime.
+
+Here is how to realize the required switch as an actual one-cut geometric box. For one variable use
+
+    r, r+M, {r+2M−s | r+2M+s}, r+3M, r+4M,
+
+where M,s are positive even integers with M>s (only positivity of M is essential for the ordering; choose s>0 by lifting). Its adjacent raw gaps are M,M∓s,M±s,M, so changing the option swaps the two middle gaps and preserves the first absolute differences. At each clause prime put M≡0. Let H_p be the set of holes. If the variable occurs, choose r outside H_p and also outside (H_p+u_i)/2; these forbid at most 2|H_p| residues. Choose s modulo that prime to make the option for a false literal equal u_i. The other option is 2r−u_i and avoids all holes by the choice of r. Every fixed label of that box is r mod p and avoids H_p too. If the variable is absent, put s≡0 and choose r outside H_p. The CRT allows the same ordered box to meet all these stipulations; shift each box by a multiple of the common modulus so that boxes occupy disjoint successive intervals.
+
+For each clause prime and each marked residue, add one fixed label that lands there and lands off the holes of all other clause primes. Append these after the boxes, in increasing order, again by CRT. Giving one label for each marked residue at its own clock is sufficient, even if some fixed labels incidentally cover the same marked residue twice. The total number of labels in any setting, n, is now fixed: five per variable box, plus these fixed labels. For every non-clause prime q≤n, prescribe all offsets divisible by q by setting r,M,s and the fixed labels to zero modulo q. Include q=2. For q>n every setting automatically misses a residue. CRT preserves all of these conditions. The choice of the integers themselves can have bit length polynomial in n: use the product of the named primes and those ≤n, then lift by multiples to arrange each box and label in order.
+
+For the complexity claim, reduce from 3-SAT: distinct clause primes above 6 can be generated by a polynomial-size sieve, and their sizes and the resulting n are polynomial in the CNF input size (the usual prime counting lower bound suffices). Admissibility is in NP because after guessing the setting one checks only primes ≤n. If no clauses remain the same claim reduces to a trivial always-admissible bank; an empty clause uses a prime with no holes, which is always violated. The entire first-difference row stays fixed because the local midpoint erasures are disjoint and their outer gaps do not change; gaps between boxes are fixed.
+
+This is a precise limit of the local residue graph method: its universal-in-the-switches guarantee remains easy one prime at a time, while the existential-in-the-switches question can encode arbitrary Boolean constraints. In particular neither the shared integer row nor the marginal set of feasible choices at each prime determines a jointly feasible setting.
