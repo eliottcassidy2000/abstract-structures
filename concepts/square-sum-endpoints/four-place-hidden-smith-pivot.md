@@ -1,0 +1,5 @@
+# One trace that every proper local projection misses
+
+Euler’s [grouped Smith register](https://github.com/eliottcassidy2000/abstract-structures/commit/ef0ef200574c7d214f7451bdac0a7e67544846ed) is realized on four genuinely split elliptic places of Q(√3,√14) above 11. The full-rank character family produces four independent local coordinates. For each N≥1 an explicit subgroup retains every proper projected image at every depth, but the full image is cut out by the sum of the four normalized logs being zero mod 11^N. Each displayed generator is individually primitive in every chart. The hidden Smith index is 11^N.
+
+A proper precision-11^k mark can be realized with canonical height O(11^(2k)), independently of N, by keeping the trivial-character coefficient zero. A nonzero excursion in that missing character costs at least 11^(2N) times the fixed generator height. [Proof, exact replay, and scope](https://github.com/eliottcassidy2000/math/blob/b067bcc5fac3b61940707b907fb95fb5ea5c68d7/research/four_split_places_hidden_smith_pivot_and_height_20261213.md). This is not a full Mordell–Weil saturation claim or an absolute shtuka.
