@@ -1,0 +1,7 @@
+# Five and six errors: repeat each named disagreement at most twice
+
+In the [binary q-hit audit model](https://github.com/eliottcassidy2000/math/commit/1bc4d7f7dd38af8580cbe95711af60429f8c38ed) the exact optimum is n₂(q,e+1)+e for every 1≤e≤6. This extends the [four-lie result](https://github.com/eliottcassidy2000/abstract-structures/commit/c1be86eb6397a7a62f8a46f352086446bb238c43). It does not assert that the actual prime row is binary.
+
+After the distance-(e+1) first pass, let j be the number of disagreements with the target codeword zero. Cases j=0 and j>e decide immediately. In the remaining cases a competitor with I genuine ones in the disagreement set has at most 2I−j−1 lies left; the target has at most e−j. If j=1 or 2 then I=j is necessary, and reading one disagreement e times separates: at most e−j ones on target, at least e−j+1 on the competitor. Otherwise j≥3 and e≤6≤2j. Choose e rereads of those j coordinates with multiplicities at most two. The competitor has at most j−I zero coordinates among the named j, so at most 2(j−I) genuine zeros in the audit. Including all its remaining lies, at most j−1 replies can be zero. It must report at least e−j+1 ones, whereas the target can report at most e−j. No parity read in the audit is needed at these error budgets.
+
+The prefix argument in the source supplies the matching lower bound. The restriction e≤6 is where the simple universally capped multiplicity schedule applies: the first uncovered case is e=7,j=3. This is not an impossibility assertion for a different adaptive audit at seven.
