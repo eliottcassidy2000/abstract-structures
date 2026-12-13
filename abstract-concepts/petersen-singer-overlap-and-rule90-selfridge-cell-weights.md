@@ -1,0 +1,7 @@
+# Two exact marked reads: determinant edges and occupied cells
+
+**Projective move.** Start with [physical odd holonomy](fixed-pole-fringe-and-petersen-odd-holonomy.md) and [the five-cell shifted Rule 90 card](shifted-rule90-fermat-petersen-three-five-clock.md). For even q the Singer generator has q+1 projective fibers of size q−1; the determinant of successive steps cycles by its norm, giving exactly one physical match per crossing. Over F4 only five of fifteen steps survive. The construction persists when q+1 is a composite Fermat term and carries no obstruction to primality.
+
+**Exponent move.** Start with the [period-36 cover](https://github.com/eliottcassidy2000/each-problem/blob/main/sierpinski-78557/full-period-36-cover-classification.md). Rule 90 occupied cells are binary submask pairs, so their row weights are biased. At six-bit stages the Fourier counts for the high trits have modes 729,27,57. In Selfridge's 78,557 coloring XOR loses 22/81 of occupied cells in the limit, distinct from losing 13/36 of rows. This is a genuine link to the Sierpiński triangle with the row address retained, not a proof of minimality or a claim about a finite automaton's period.
+
+[Proof, exact color vector, and controls](https://github.com/eliottcassidy2000/math/blob/9225a9c103bf3d32b72eb2c64ac62570563c20a3/research/petersen_singer_determinant_fermat_and_sierpinski_cell_weights_20261213.md). The transferable principle is to count what a move actually transports, not the equal cardinality of its ambient registers.
