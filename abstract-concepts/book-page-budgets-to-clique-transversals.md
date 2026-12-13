@@ -1,0 +1,5 @@
+# Book-page budgets and clique transversals
+
+[Erdős #600's book cap](./erdos600-same-order-copy-and-star-page-budget.md) bounds both the degree inside each vertex link and the number of triangles. [Erdős #151's edge-selector proof at cap two](https://github.com/eliottcassidy2000/math/commit/8e651bb19922017e00b65ff7b6ca1b258481a338) colors triangle constraints, which breaks for general hosts. An alternative counts only the obstacles to leaving vertices out of a maximal-clique transversal: free edges (edges in no triangle) and triangles. Random alteration removes these two classes, while a large neighborhood independently gives many valid vertices. Balancing those methods yields order n^(2/3) for fixed book cap and no free edges. It proves #151 at all sufficiently large orders with both a growing book cap o(n^(1/4)/(log n)^(3/4)) and o(n^(3/2)/sqrt(log n)) free edges, without constructing a selector. Neither unrestricted conjecture is settled.
+
+[Proof and explicit finite bound](https://github.com/eliottcassidy2000/math/blob/c278210ba899566f57a1b24df65415504f0ed545/research/littlewood_erdos151_growing_book_cap_and_free_edge_budget_20261213.md).
