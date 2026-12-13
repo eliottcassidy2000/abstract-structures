@@ -19,6 +19,7 @@ One canonical directory per mathematical mechanism; add related experiments and 
 - [Local edits versus reads](local-update-global-read/README.md)
 - [Matrix halves](marked-binary-matrix-halves/README.md)
 - [Change of size](rooted-size-change/README.md)
+- [Curried Pascal horizons](../abstract-concepts/curried-pascal-zero-defect-horizon.md)
 - [Guarded computation](guarded-computation/README.md)
 - [Across-fold seam](cross-fold-seams/README.md)
 - [Prime-ending flow](prime-ending-circulation/README.md)
