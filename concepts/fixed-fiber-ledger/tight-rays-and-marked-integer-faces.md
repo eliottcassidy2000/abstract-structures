@@ -1,0 +1,7 @@
+# Tight rays and marked integer faces
+
+A local chart with an additive packing operation and a piecewise linear upper envelope need not attain the envelope everywhere. If scaled graphs on the two boundary rays of one sector attain its face, their two periods generate a lattice. Along each lattice coset, adding either graph can only lower the discrete exact deficit. Its minimum is reached somewhere, after which it stays fixed in the positive quadrant. This gives one eventual exact formula across the sector, not a separate stabilization along every slope.
+
+For the cap-two four-center chart, the middle dual face forces B vertices to miss a single center and C vertices to retain a pair. A C type {i,j} splits contact obligations according to which center is shared. The possible number of such vertices ranges from max(u_i,u_j) to 2 min(u_i,u_j), with the simple-edge constraint at tiny counts. Minimizing the total pair spread of the four missing-center multiplicities gives exact finite strip obstructions at the boundaries of the face.
+
+[Proof and hostile width (9,14)](https://github.com/eliottcassidy2000/math/blob/af5ef5b8217589eb9d0ef85aa0bcd1cddab2f539/research/erdos600_exact_middle_facet_and_two_width_periodicity_20261213.md). The older [fixed-short ledger](README.md) is the related lesson about retaining the marks that constrain gluing. Neither argument assigns shared widths across an unrestricted host graph.
