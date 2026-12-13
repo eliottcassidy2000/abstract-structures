@@ -1,0 +1,11 @@
+# Tiling fibers, square-sum availability, and graceful difference use
+
+**Carrier and quotient.** A tiling is a directed-spine witness. Forgetting that witness sends paths to their tournament class, with fiber H(T)/|Aut(T)|. At order four the transitive board has one path, the source and sink extensions of a three-cycle each have one path orbit, and the rigid strong board has five paths. In the complement-line quotient the latter has three edges out and one internal loop, contributing two incidences. Complement lines are not single-arc flips or path exchanges.
+
+**Arithmetic sidecars.** For labels 1 through n, each possible difference d has a parity-restricted sum interval centered at n+1. The nearest square of the correct parity gives the exact difference cutoff. The ambient square-sum graph is missing exactly ceil(sqrt(n+1))−1 differences. Appending a new largest label v adds one available difference, except when v is a square, when it adds none. A path witness must keep a different coordinate: the difference set it has actually used. The ambient cutoff does not know this set.
+
+**Move and exact counterexample.** Grow the directed spine by appending a vertex. The continuation state is the used vertex set, tip, and used-difference set. Two square-sum prefixes with the same used vertices and tip 14 are `6,10,15,1,3,22,14` and `1,15,10,6,3,22,14`. Both can append 11 by the square 25, but its difference 3 is unused only in the first prefix. The projection onto a subset and tip is valid for square-sum existence and not for a graceful continuation that forbids repeated differences.
+
+**Scope and next test.** At n=15,16,17,25 a Hamilton path uses all available differences; at 23, the only edge of available difference 14 is forced out of any Hamilton path. This is about the *same* integer labels and distinct edge differences, not the graceful tree conjecture or an arbitrary reranking of a sparse label set. See the complementary [four-tiling and rank-label concept](tournament-four-tiling-fibers-square-sum-graceful.md) for reranking. The next test is to classify when a forced-edge separator widens the arithmetic deficit.
+
+[Proof, sharp ambient formula, and finite replay](https://github.com/eliottcassidy2000/math/blob/c669b75052af1dff8f11109093e0efcc61fb2387/research/metagraph-tiling-fibers-and-square-sum-difference-defect.md).
