@@ -1,0 +1,5 @@
+# The same page cap can have different marked and unmarked payoffs
+
+A 45-edge doily, after exactly three deletions, can reach 48 edges ignoring directions and 46 when all triangles must be cyclic together. The maximal unmarked repairs choose a directed cycle on the three deleted duads and one anchor in each. Every five-insertion repair sits under a six-insertion repair; in either five-insertion type an eight-step triangle constraint loop flips the orientation bit. Good page counts therefore do not imply global arrow consistency. This is stronger than just exhibiting one nonorientable maximum.
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/1a366a51d19da7e364f10ffb70390f4235fff3ac/research/erdos600_doily_three_deletion_cyclic_payoff_gap_20261213.md); [independent unmarked count and anchor rule](https://github.com/eliottcassidy2000/math/commit/a8aa4e06d968a0afb8444e7bb8de56e2d473de4e); [independent deletion-orbit census](https://github.com/eliottcassidy2000/abstract-structures/commit/354300ecbae448c73f1ea331d5fdf355b6a3c192). The two descriptions concern the marked local host, not the general graph optimum in Erdős #600.
