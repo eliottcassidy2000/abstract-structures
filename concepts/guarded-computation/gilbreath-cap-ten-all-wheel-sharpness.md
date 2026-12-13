@@ -1,0 +1,9 @@
+# From killing one wheel motif to an all-wheel sharp cutoff
+
+- **Carrier:** normalized gap-cap-10 tape on a prime residue wheel, then a second-difference strip in {0,3}. [The fixed motif](gilbreath-five-slot-one-prime-exact-lifetime.md) is only one input to this problem.
+- **Mark:** keep the current residue and last two integer gaps until the strip is known to be binary at height 3. After that keep the Lucas-apex bit. This is not a parity-only reconstruction of integer differences.
+- **Move:** a legal extra gap appends one strip symbol. The DAG at modulus 2310 independently reproduces [Euler's 39-edge bound](https://github.com/eliottcassidy2000/each-problem/commit/f4657bd74200cd90713b327dc7abde6ef636f3e5). At width 30 and modulus 30030 there are 96 paths; all 56 odd-Lucas paths meet every offset class mod 17. This confirms [Gauss’s cut-31 bound](https://github.com/eliottcassidy2000/math/commit/88af63f82aac375fdd4a22432fac36a68c92f2b8).
+- **Sharpness:** the height-3 witness at cut 30 has 32 positions, span 216, and passes **every** local prime wheel. Compare the [admissible-lift test](../../abstract-concepts/prime-residue-or-pascal-pulse.md). Actual consecutive-prime realization at this cutoff is conditional on Dickson plus CRT.
+- **Next cut:** height 2 remains. The new cap at cut 31 now licenses an extremal guard there, but the {0,2} graph starting at cut 2 does not see later height-3 ancestors.
+
+[Full proof, witness and independent replay](https://github.com/eliottcassidy2000/math/blob/b1cdd6349d5652e744ac8e516c69a69fcd090896/research/gilbreath_gap_ten_exact_height_three_wheel_cutoff_20261213.md).
