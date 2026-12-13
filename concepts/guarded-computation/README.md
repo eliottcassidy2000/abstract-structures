@@ -36,3 +36,5 @@ A short update gives neither cheap robust global reading nor an algorithm for ha
 - [Divisor tier budget](gilbreath-divisor-tier-budget.md): positive tolls are multiples of the current divisor until a strict drop.
 
 - [Four-vertex tournament XOR contact](gilbreath-four-tournament-xor-contact.md): two disjoint arc bits encode both types of parity cancellation and expose the single forbidden wall state.
+
+- [No hidden wall cancellation](gilbreath-cap-two-no-hidden-cancellation.md): one common block horizon and a triangular XOR inverse eliminate global contact cancellation.
