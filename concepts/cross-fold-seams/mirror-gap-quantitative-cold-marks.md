@@ -1,0 +1,5 @@
+# Cold marks can pay more than one level
+
+For an unsigned-difference cone capped at H, mark the distance of each interior top leaf from the closer of 0,H. A strict height in the top r−1 levels cannot first appear unless some interior leaf has distance below r: a parent at H has only binary leaves, so its sibling can receive a near-zero value only from its one extra endpoint and only by reflection. Consequently a cone with at least one interior leaf and no near-edge interior leaves has apex at most H−r. This applies to the full top window, including Pascal-invisible leaves.
+
+Under the same alphabet promise, robustness to e false cold claims is exact interval demand e+1 when the unmarked leaves are unconstrained in the alphabet. This transfers the earlier capped interval-budget idea without pretending the primes already satisfy the gap. [Proof, sharpness and replay](https://github.com/eliottcassidy2000/math/blob/8caa922f50d3872f6100d5da4e03c62824e36c26/research/gilbreath_mirror_gap_quantitative_cold_marks_20261213.md).
