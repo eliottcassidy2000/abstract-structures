@@ -1,0 +1,3 @@
+# Decouple the long terminal mark before taking a growing wheel
+
+In the two-tail reset bank, factor the non-Artin local likelihood into the short edit and the new long terminal edit given the short one. Two-prime period counting and ordinary collision bounds remove the entire terminal log tail above (log k)^2, also after Artin screening under the conditional shape count. The dual large sieve separately removes the short-mark band from (log k)^2 through k. The remaining growing band is k<p≤k² for the short mark only; the conditional small-wheel distribution is separate. [Proof](https://github.com/eliottcassidy2000/math/commit/d335f5b5a7831b7811e2e68d24c08a66bf4463dd).
