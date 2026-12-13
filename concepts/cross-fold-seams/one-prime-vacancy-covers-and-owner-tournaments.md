@@ -1,0 +1,5 @@
+# Vacancy covers and singleton-owner tournaments
+
+An exact one-prime vacancy table is a nonnegative sum of Boolean subcube incidences. For a fixed cover the cost on each coordinate is the larger of its positive and negative literal counts: a single midpoint switch can pair one incidence of each polarity. For a unit OR bonus with a common-admissible union, removing the unique permanent hole makes the remaining subcubes an exact partition. Each pair of singleton owners must exclude at least one direction. At exact saturation the exclusion matrix is a tournament, and cyclic triples force new cubes whose literals would overspend the budget. This is a precise bridge to the marked binary-matrix dictionary, not a claim about real primes.
+
+[Proof, bounds and six-bit certificate](https://github.com/eliottcassidy2000/math/blob/bdd80459db0021bbb4efcd629114b9c6e34588ca/research/gilbreath_one_prime_or_vacancy_tournament_budget_20261213.md). See also [exact parity copy cost](one-prime-parity-weight-optimal-copy-count.md).
