@@ -16,3 +16,6 @@ Coherence does not make independently cheapest cuts compatible. Retain excess id
 - [Dyadic slack path packing](dyadic-slack-path-packing.md): disjoint binary slots decide exact saturation, and the slack register records where an early shortfall propagates.
 
 - [Congruence ownership implication certificates](congruence-single-owner-implication-certificate.md): contradictory marked cycles witness failure of the one-gcd budget; arbitrarily inexpensive repair preserves density.
+
+- [Delayed congruence envelope collapse](delayed-congruence-envelope-collapse.md): replace redundant replicas before solving conditional ownership on the surviving classes.
+- [Many-target stopping on a matching](noisy-prime-parity-planar-many-targets.md): the required parity gluing can carry MaxCut even without physical signed cycles.
