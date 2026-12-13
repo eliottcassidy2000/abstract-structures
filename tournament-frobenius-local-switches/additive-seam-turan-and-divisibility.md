@@ -1,0 +1,3 @@
+# Turán stability and divisible codes in seam repairs
+
+[Worked additive seam bounds](https://github.com/eliottcassidy2000/math/blob/fc952d1120682428412f46c473c267088f8b1091/research/littlewood_additive_seam_first_even_gap_fifty_20261213.md). A near-optimal good-comparison graph is almost Turán. Orthogonal blocks then amplify any cross defect, opening a gap between the first two even repair counts. At the next dimension, Walsh-transforming half-board excess builds a short divisible code; forbidden effective lengths exclude candidates. These arguments leave 216–224 errors at 64 rows and say nothing about constructing the full mixed coset cover.
