@@ -9,3 +9,18 @@ Start from [square-sum endpoints](../concepts/square-sum-endpoints/README.md) an
 * **Scope:** the two-prime alphabet {2,3} excludes about log(p)/(4 log 2) eligible first-denominator rows at p≡1 mod 24. This is a negative filter, not a solution or a claim all square rows fail.
 
 [Proof and replay, including the original three first exits](https://github.com/eliottcassidy2000/math/blob/9466a99bdf50ebd3a995f7e73c1420e3daf76335/research/erdos_straus_square_rows_prime_exit_reciprocity_20261213.md).
+
+## The fixed-prime four-edge relay has one usable direction
+
+[Euler's relay](https://github.com/eliottcassidy2000/abstract-structures/commit/ea589ea711bdf7d7dd11eaf1bcec032922440e41) is 43–28181–719–26177–67 with roots 168,170,164,162. The square denominator x is one quarter of the corresponding adjacent sum. Exhausting u,v dividing x and testing u≡−v or u≡−pv modulo the opposite prime q gives:
+
+| Contact | x | Usable prime being decomposed |
+|---|---:|---|
+| 43–28181 | 7056 | 28181 only |
+| 28181–719 | 7225 | neither |
+| 719–26177 | 6724 | neither |
+| 26177–67 | 6561 | neither |
+
+The positive row uses 1/42≡−1 mod 43 and gives the exact identity 4/28181 = 1/7056 + 1/4734408 + 1/198845136. Neither of the two fixed endpoints picks up a solution from the incident edge. Thus the path's only successful arrow is an interior prime solved using the original port as opposite modulus; an undirected return does not transport the divisor-row certificate to either endpoint. This checks only these four square denominators, not solvability of the primes by other denominators.
+
+For a short exact replay, run the card's divisor test for each consecutive p,q in [43,28181,719,26177,67], in both orders, putting x=(p+q)/4. All products u−sv are below 2⁵³ in these eight tests; use integer cross-multiplication for the displayed unit-fraction identity.
