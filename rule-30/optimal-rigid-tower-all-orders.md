@@ -14,7 +14,7 @@ There are at most twelve local possibilities for the fresh four-bit payload: fou
 
 ## Prevent the limit from forgetting its origin
 
-At order fifteen freeze the fourteen vertices whose outdegree exceeds two as a bank, and let u be the remaining, newest vertex. In all subsequent extensions the mandatory winner target rotates periodically through the fourteen bank vertices in their reconstructed creation order. The second target, chosen from the other thirteen, encodes the next payload (at most twelve possibilities). Thus every later vertex still has exactly two old out-neighbors, both in the bank, and the same finite score-two decoder works using the frozen bank and the prescribed phase.
+At order fifteen freeze the fourteen vertices whose outdegree exceeds two as a bank, and let u be the remaining, newest vertex. In all subsequent extensions the mandatory winner target rotates periodically through the fourteen bank vertices in their reconstructed creation order. Exclude the next bank vertex in the rotation from being a secondary target. The second target, chosen from the remaining twelve, encodes the next payload. Thus every later vertex still has exactly two old out-neighbors, both in the bank, and the same finite score-two decoder works using the frozen bank and the prescribed phase.
 
 In the infinite tournament the bank is **exactly** the set of vertices with infinite indegree: each bank vertex is beaten in every recurrence of its mandatory phase, while every other vertex is only beaten by finitely many earlier vertices. The complement is the transitive chronological chain starting at u, since all subsequent vertices lose to every older nonbank vertex. The bank together with that first nonbank vertex recovers the order-fifteen prefix intrinsically. This rigid finite prefix and the ordered complement fix every vertex, proving rigidity of the limit and recovering the complete history.
 
@@ -104,3 +104,13 @@ for(let t=0;t<stages.length;t++){
 }
 console.log(info);
 ```
+
+## An exact Hamilton-path growth law, separate from the bare cone
+
+Refine the frozen-bank rule: in phase j, fix bank vertex b_j as the mandatory target and also exclude b_(j+1 mod 14) from the secondary target. There are exactly twelve remaining partners, still sufficient. The proof and finite/infinite decoders above are unchanged. Now in every consecutive block of fourteen late rows, each bank vertex has a designated row that beats it (its mandatory phase) and a different designated row it beats (its forbidden phase). For m late vertices after the order-fifteen prefix and m>=28, the Hamilton-path count H satisfies
+```
+15^(m−28) <= H <= 14! · 15^(m+1).
+```
+For the upper bound, fix the permutation of the fourteen bank vertices along a path. Every vertex outside the bank goes into one of fifteen runs between those vertices, and each run is already sorted by the unique chronological order of the outside chain. There are m+1 outside vertices including u, so the count of such descriptions is the displayed upper bound.
+
+For the lower bound, fix any bank permutation. Use the first fourteen late rows as the first vertices of runs 1 through 14, assigning to each run the designated row beaten by its preceding bank vertex. Use the last fourteen late rows as the last vertices of runs 0 through 13, assigning to each run the designated row that beats its following bank vertex. The different phase for each bank makes both assignments bijections onto their respective blocks. Put u in run 0. Distribute the m−28 middle rows independently among all fifteen runs and sort each run chronologically. The prescribed endpoints guarantee all bank-to-run joins and each distinct distribution yields a different path. Thus the codec has exponential Hamilton-path growth with exact base 15 for **every** tape. Recovering a crop history does not preserve the factorial-scale Hamilton-path behavior of the separate physical two-wing tournament encoding.
