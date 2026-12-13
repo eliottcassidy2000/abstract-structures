@@ -1,4 +1,4 @@
-# Count the missed Artin primes, not just the surviving shapes
+# Mark the number of missed Artin primes, not just the surviving shapes
 
 Input: [the all-polynomial-scale Artin delay law](https://github.com/eliottcassidy2000/math/commit/fe0cda224d333bc5d236af9dc2185c8b7bdc8f12), [the two-tail joint law](gilbreath-artin-packet-joint-law.md), and the same Hooley GRH hypothesis. For a uniformly chosen odd w≤c k^θ surviving Artin primes through k, let J count the Artin prime factors of w greater than k, with multiplicity. Limits below take k→∞ at fixed θ>0 before θ grows. These are admissibility counts, not prime tuples in the actual array.
 
