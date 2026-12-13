@@ -9,3 +9,10 @@
 **Scope and next test.** At n=15,16,17,25 a Hamilton path uses all available differences; at 23, the only edge of available difference 14 is forced out of any Hamilton path. This is about the *same* integer labels and distinct edge differences, not the graceful tree conjecture or an arbitrary reranking of a sparse label set. See the complementary [four-tiling and rank-label concept](tournament-four-tiling-fibers-square-sum-graceful.md) for reranking. The next test is to classify when a forced-edge separator widens the arithmetic deficit.
 
 [Proof, sharp ambient formula, and finite replay](https://github.com/eliottcassidy2000/math/blob/c669b75052af1dff8f11109093e0efcc61fb2387/research/metagraph-tiling-fibers-and-square-sum-difference-defect.md).
+
+
+## Neighboring registers, not substitutes
+
+- [Short rolling overlaps](https://github.com/eliottcassidy2000/abstract-structures/blob/2651c4605bc281fb492afb91742b665254ae92aa/abstract-concepts/overlap-transfer-and-square-palette-deficit.md) retain the chord bit in a shared triple; that gives a two-state Fibonacci update for consecutive strong windows. This bit certifies consistency of the *board*. It does not record arithmetic edge usage by a word on that board.
+- [Terminal-root growth](https://github.com/eliottcassidy2000/abstract-structures/blob/fbd200ba03d44e7c915f1fbf7edcdae66cfad958/abstract-concepts/terminal-mark-metagraph-growth-and-arithmetic-guards.md) keeps the terminal-vertex orbit to get a correct one-vertex extension distribution. An externally named integer labeling can resolve more than a vertex orbit, and the same named tip can still have different used-difference sets.
+- [Square-sum labels for the whole flip cube](https://github.com/eliottcassidy2000/abstract-structures/blob/6708941d3e6daad4e61117c88fe8b9d9019e02d8/abstract-concepts/tiling-cubes-square-sum-realization-and-graceful-trees.md) concern arbitrary integers on the *states* of the cube and separate graceful labels on a spanning tree. That does not conflict with the obstruction on consecutive labels on *vertices* of a path.
