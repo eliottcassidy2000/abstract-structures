@@ -1,0 +1,9 @@
+# A marked endpoint makes near-sharp cooling a binary-partition count
+
+A capped fold word transports an interval, not just its marked samples. At width `(2^t−1)H−D`, mark the upper endpoint to finish at zero, and require every height to finish ≤H. For 0≤D<2H the pre-last map cannot lose any of its possible monotone branches: losing one costs 2H. The rightmost marked trajectory therefore only subtracts, giving an exact sum of drivers equal to the width. This is stronger than keeping a parity receipt.
+
+Subtract each driver from its descending dyadic template, obtaining d_i. The exact cap inequality is d_i≥sum of all later d_j. The excesses r_i over those suffix sums encode `D=r_1+2r_2+⋯+2^(t−1)r_t` with r_i≥0. Thus integer cooling words are counted by truncated binary partitions, not just bounded in number. At D=2H the canonical word works for an earlier zero without reducing its total driver sum, so the read has a sharp boundary. On a parity shelf use the effective odd cap before doing the same integer count.
+
+The two-mark analogue has midpoint rigidity and one fewer partition generator; [Hadamard's independent derivation](https://github.com/eliottcassidy2000/math/blob/595ce27bfd34ef3e1ed008bb42a84c50345c955d/research/hadamard_gilbreath_near_saturated_clocks_binary_partitions_20261213.md) agrees. [First off-center boundary words](https://github.com/eliottcassidy2000/math/blob/b04e45b4fdc5215e51ec839730e1db302f4193ad/research/gilbreath_first_off_center_cooling_words_exact_20261213.md) handle the first failure of midpoint rigidity. A free-driver census does not show that a given prime tape contains such a word before its own apex.
+
+[Proof, integer replay, and exact max-transport law](https://github.com/eliottcassidy2000/math/blob/5836396ad14289f795a4fbd399a3edb3aea79c84/research/fermat_gilbreath_near_sharp_endpoint_cooling_binary_partitions_20261213.md).
