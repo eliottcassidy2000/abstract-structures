@@ -1,0 +1,5 @@
+# One unit of lost height, not one unit per leaf
+
+The [near-ceiling one-leaf bound](../../abstract-concepts/gilbreath-near-ceiling-sharp-binomial-stability.md) budgets a unit through a marked high-parent path. To price the *total* distance to the extreme alphabet, sum each suffix-response profile before choosing where its unit of loss drops. The resulting two-dimensional recursion has two keep moves and two terminal drops. It evaluates to the central binomial through depth 128 by exact integers, matching the simplex lower construction. On a boundary-following high path the exact budget is the binomial-weighted sum of the observed drops, and every such drop profile is attained by superposing binomial tail rows.
+
+[Proof, scope, and replay](https://github.com/eliottcassidy2000/math/blob/f02945861a5cc0a314835ec8871427d9ead06f84/research/gilbreath_near_ceiling_total_defect_budget_20261213.md). This is not a universal closed form for the recursion beyond the checked depths and still requires actual integer marks in prime cones.
