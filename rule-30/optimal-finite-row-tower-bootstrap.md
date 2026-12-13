@@ -83,3 +83,30 @@ For any rigid parent tournament on n>=24 vertices, let N_j be the count of verti
 There are binom(n−m,k−N_(k−1)) such choices. Both the lower argument and its complement are at least floor(n/2)−4−floor(2n/9), which is at least 3 for n=24,25 by inspection and for n>=26 because it is at least floor(5n/18)−4. Also n−m>=7n/9. Hence this parent has at least binom(n−m,3) >= 4n³/81 > 16(n+1) different rigid children (the coarse cubic bound uses n−m−2>=2n/3).
 
 In the bipartite graph of rigid parent classes versus admissible rigid child classes, any child has at most n+1 distinct parents, one per deletion. Thus every collection of parents has at least 16 times as many child classes as parents. A collection of histories to encode next contains at most 16 extensions per parent, because only four new crop bits are needed. The neighbor count verifies Hall's condition even for arbitrary subsets of those histories. Match and repeat, keeping one representative extending the parent literally. This is an all-orders continuation lemma for arbitrary branching at most sixteen; it does not require a special Rule 30 distribution or any fixed scaffold after the bootstrap.
+
+## Sharp finite-certificate improvement: bootstrap only through order 14
+
+For physical Rule 30 the maximum branching is **12**, not 16. For the right-hand pair of a new crop the two outputs are u=a XOR (b OR c), v=b XOR (c OR d). Here a,b are known from the old crop and c,d are outside. If b=1, u is fixed; if b=0, then c=1 forces v=1 and c=0 leaves only two possibilities for v. Thus there are at most three right pairs and four left pairs. The first two branching bounds are 2 and 8. So Hall needs only 12(n+1) degree-unique children per rigid parent.
+
+The following small exact degree-histogram recursion proves the existence of a score with at least that many choices for all n=14,...,23. It tests every histogram with counts summing to n, total tournament score C(n,2), and each prefix score sum at least C(number of selected vertices,2). These last inequalities are necessary because the selected subtournament itself contributes that many outgoing arcs. It need not assume any characterization of which degree multisets occur. As the next score count is chosen, it tests the binomial number of unique-new-score extensions; a histogram is a counterexample only if all such binomials are below the threshold. At n=13 a degree histogram survives this test, which is not a counterexample to continuing the codec by some other method. Together with the elementary n>=24 proof, a rigid geometric or matching bootstrap just through **time 9** (order 14) is sufficient for infinite continuation.
+
+```js
+function badScoreHist(n,lim=16*(n+1)){
+const C=Array.from({length:n+1},()=>Array(n+1).fill(0));for(let i=0;i<=n;i++){C[i][0]=C[i][i]=1;for(let j=1;j<i;j++)C[i][j]=C[i-1][j-1]+C[i-1][j];}
+const tri=s=>s*(s-1)/2,T=tri(n), mem=new Map();
+function go(k,s,w,prev){
+ if(k===n){if(s!==n||w!==T)return null;return lim>1?[]:null;}
+ const key=[k,s,w,prev].join(",");if(mem.has(key))return null;
+ for(let x=0;x<=n-s;x++){
+ const M=n-prev-x,R=k-prev; // if prev+x>n impossible, already prevented by previous counts
+ if(M>=0&&R>=0&&R<=M&&C[M][R]>=lim)continue;
+ const S=s+x,W=w+k*x;if(W<tri(S)||W>T||W+(k+1)*(n-S)>T||W+(n-1)*(n-S)<T)continue;
+ const ret=go(k+1,S,W,x);if(ret)return [x,...ret];
+ }
+ mem.set(key,1);return null;
+}
+return go(0,0,0,0);
+}
+for(let n=14;n<=23;n++)if(badScoreHist(n,12*(n+1)))throw Error("unresolved degree histogram "+n);
+if(!badScoreHist(13,12*14))throw Error("missing threshold witness");
+```
