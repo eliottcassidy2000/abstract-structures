@@ -1,0 +1,9 @@
+# Triangle current as missing information in a reachability barcode
+
+**Carrier:** fixed directed Hamilton path, bits on nonpath chords, and marked complement pairs. **Map:** keep the first crossing span of each cut at both ends of the pair. The [reachability star](reachability-star-and-cut-geodesics.md) is just the final stage of this finer map.
+
+**Exact gain across the boundary:** if the nonstrong end has ordered component sizes s and m vertices strictly between the end components, its triangle gain is m plus the first internal outdegree and the last internal indegree. Reflection identifies those two degrees. The [joint multiplicity formula](https://github.com/eliottcassidy2000/math/blob/c6d565290820d3f5ff980261c8928cb528913a72/research/tournament_reachability_topology_triangle_current_20261213.md) factors through the end-block degree polynomials; topology alone loses the degrees. Within the indiscrete core, a single line can instead change the triangle count by as much as n−4.
+
+**Loss, even after remembering the whole history:** a shell already closed at both ends by span three can have every possible core current while keeping its entire barcode fixed. On a uniform marked line, the full barcode explains only O(1) of the (n−1)/2 current variance. The cut scan queries few endpoint incidences, even though it reads O(n) chords overall; unqueried endpoint bits remain independent. [Proof and exact law](https://github.com/eliottcassidy2000/math/blob/9dd49275ea88ded6a0046c22bf996c75c2cf4079/research/tournament_cut_barcode_full_triangle_current_20261213.md).
+
+**What to retain:** the two endpoint scores and the orientation of the marked pair once its signed current matters. This is a sufficient sidecar for the current, not for the tournament or its Hamilton-path count. The comparison is on literal marked lines; it does not survive as a uniform probability statement on isomorphism classes.
