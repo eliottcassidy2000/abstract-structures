@@ -1,0 +1,8 @@
+# Common temporal phase: safe for survival, not for a unique history
+
+**Finite-exact temporal-divisor test for an infinite ordinary Rule 30 right-moving front.** [Initial 64-divisor graph](https://github.com/eliottcassidy2000/math/commit/34eeb66549cfdb8d5f9c30a7d55d0138f66bd7c1) · [Hardy's rotation quotient and divisor 128 replay](https://github.com/eliottcassidy2000/math/blob/a467f0ec8237dd6b9037970e45f403d92635be66/research/rule30-ordinary-right-front-through-period-128.md).
+
+- Carrier: root-marked pair of cyclic temporal histories (a,b), and the next history v satisfying Dv=a OR b. Rotate the two histories by the **same** time shift; independent shifts generally change a OR b. The all-zero/all-one root is fixed.
+- Lift: every edge out of a quotient class lifts from every representative, by rotating its witness to that representative. Therefore live quotient paths and live rooted extensions have the same existence. Keep parallel edges, because complementary derivative preimages can merge in the quotient while retaining distinct phase choices.
+- Exact check: 1,121,553 reachable common-time classes represent 143,381,763 labelled history pairs at divisor 128. Sink peeling leaves the root, one alternating entry class, and one alternating pair class; their lifts give precisely the same two phases as divisor 64, one orbit of period two.
+- Firewall: this is ordinary Rule 30 behind the moving rightmost 1, not the complement-reset hole count, not the center column, not a proof for larger temporal divisors or for an arbitrary aperiodic seed. For tournament analogues keep the rooted observation chart, the common symmetry action, and edge multiplicities, rather than passing directly to unmarked A000568 classes.
