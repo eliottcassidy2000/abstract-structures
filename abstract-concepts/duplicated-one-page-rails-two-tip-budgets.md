@@ -9,3 +9,5 @@
 **Scope.** Outside common neighbors can spoil either move; the bare host has none, and arbitrary extremizers need not contain such a guarded patch.
 
 [Proof](https://github.com/eliottcassidy2000/math/blob/21e43c63ce4c587d683f133bab2a5e94dad56101/research/erdos600-duplicated-rails-tip-grafts-and-induced-matching-banks.md).
+
+**Stronger bulk endpoint.** [Exact capacity](https://github.com/eliottcassidy2000/math/commit/f7791a4792c24e17d4d8113c489f6d83ee02b299) is 4m+2n when all rail and rung support edges can be assigned induced-matching tip colors. [Sharper width proof](https://github.com/eliottcassidy2000/math/blob/cf5ad8161a3f025efc6a3bcf1311e25aabd0fe8d/research/erdos600-duplicated-rails-sharper-private-tip-threshold.md) shows n≥2Δ²+Δ+2 suffices by coloring rails before rungs and counting the matched pairs within one-page neighborhoods. This supersedes the larger sufficient width of the separate-bank construction.
