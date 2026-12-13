@@ -1,0 +1,7 @@
+# Stopping reads across an affine syndrome seam
+
+[Boundary-rank decoder](https://github.com/eliottcassidy2000/math/blob/028dd5990b2acb27520efb7fd257871cc1e612d5/research/hardy_noisy_pair_stopping_syndrome_seam_width_20261213.md) applies the code trellis to pair-invariant noisy stopping. After removing unavoidable minority replies, the live state across a column cut is a partial syndrome in the affine overlap of the two spans. Its dimension is the matroid cut rank; forgetting the affine mark confuses incompatible continuations.
+
+- A supplied order of width w uses at most 2^w live binary states per cut. A branching seam has three ports, and the join exponent is the sum of their ranks minus the global rank.
+- The explicit cyclic twin-block example is 3-regular on both incidence sides and has unbounded hard-part rank and nullity, yet only four states per cut in the marked order. This complements the [degree threshold](https://github.com/eliottcassidy2000/math/commit/6a327296ed154329349dad23367a7c9eac01c22f) and [hard-column rank](https://github.com/eliottcassidy2000/abstract-structures/commit/ea0606054017134b9f2e34b8c7ab124535d4250e) tests.
+- The same **exact marking** issue motivated the [cut-tree and cofactor witness](marked-cut-tree-and-cofactor-witness.md). A number summarizing the rank does not by itself say whether the requested answer has a compatible lift. No adaptive policy or number-theoretic realization follows.
