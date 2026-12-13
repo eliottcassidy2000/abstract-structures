@@ -10,3 +10,6 @@
 
 
 **The next cap has a different clock.** [Exact phase-graph pass](https://github.com/eliottcassidy2000/math/commit/b9575a05c3779302f23eb7582bcc0d4e2d92bc17): after cap two is reached at cut 31, a later height-two apex forces top normalized parity to be 32-periodic. Every 16-bit necklace on the 11-wheel has an acyclic phase graph; the longest viable walk is 35 gaps. Thus on 36 gaps or more the remaining address cannot have a shorter dyadic period. This uses the extremal lift plus the actual unit transition at each phase; it does not rule out the full 32-phase patterns.
+
+
+**Binary entry closes at cut 46.** [Two-frontier hot-word enumeration](https://github.com/eliottcassidy2000/math/commit/1522bd5151b2503e673068ded889bb233db75014) grows a hot word from either hot parent without separating their residue histories. At width 47 only 16 marked states survive through prime 17, and every one covers mod 19. This independently confirms [Hadamard's paired-phase certificate](https://github.com/eliottcassidy2000/math/commit/e0040eb529a85e426af519ca8388a5c07355db0b). Four normalized width-46 words pass every prime congruence; span 292 is attained, with height 2 at cut 45. Realization as consecutive primes is conditional via Dickson and CRT; the local upper bound on actual cap-ten blocks above 19 is unconditional.
