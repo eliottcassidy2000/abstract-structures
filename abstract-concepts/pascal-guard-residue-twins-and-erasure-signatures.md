@@ -1,0 +1,9 @@
+# Pascal guard residue twins and erasure signatures
+
+The [weighted fold](https://github.com/eliottcassidy2000/abstract-structures/blob/a5b00b3b77b54b3747ffadce6e1ee3a3efba9c2a/abstract-concepts/fault-tolerant-parity-guards-paired-pascal-fold.md) optimizes the guard you buy. This card asks which physical samples an adversary must remove to make any guard impossible.
+
+**Carrier.** First H Newton columns on P dyadic sites, one trusted one, at most e errors in the promised zero reads. Compress repeated evaluations to Q, the next power of two at least H. If Q>H then weight-two supports in that compressed code are the pairs whose sites agree modulo the next power of two at least Q−H. The exact dual is the complementary Newton cutoff, so column equality is just a low-digit equality. Expand the pair back into full physical residue classes. When H=Q the compressed code is unrestricted, so a single residue class already supports the shortest witness.
+
+**Erasure geometry.** Let d be the minimum physical weight. The first erasure size to make tolerance e impossible is d−1−e. Its fatal masks are exactly subsets of a minimum witness after removing the trusted pin. With several candidates they share only the repeated pin class; this gives a direct union count. At P=8,H=3, nine pairs can destroy tolerance to one wrong zero and every single erasure destroys tolerance to two. A second trusted hot pin outside the first pin's compressed low-digit class doubles the minimum physical witness weight when H<Q.
+
+**What to keep:** arithmetic residue class, physical copies, trusted pin, and read error budget. Counting minimum words alone is insufficient to count fatal masks; their overlap must be retained. This is a parity model, not an integer-lift assertion. [Proof and small replay](https://github.com/eliottcassidy2000/math/blob/9ba9c2cdf48a66d288f1a8a22aa496ec94a93980/research/pascal_fault_ceilings_residue_twin_erasure_signatures_20261213.md).
