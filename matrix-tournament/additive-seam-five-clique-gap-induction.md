@@ -1,0 +1,7 @@
+# Five-clique extension bounds as an inductive gap certificate
+
+In an additive seam, each direction partitions the rows into pairs. A mixed good/bad pair of fibers costs at least one cross error by affine-plane parity; a missing edge in the graph of clean good fibers costs at least two. A five-clique in that graph imposes four independent address equations on a new neighbor. This gives a rank-independent cap, one sixteenth of the half-sized direction space.
+
+The graph step is to double-count clique extensions and apply Cauchy–Schwarz. A cap on the average extension count at clique size five bounds the average degree, even when the maximum clique number is large. The induction then propagates both the rigidity at the optimum and the attained gap in the full board; merely propagating the optimum would not suffice.
+
+[Five-clique proof](https://github.com/eliottcassidy2000/math/blob/719df9bc327e3573841a764b42b88b6c83c81ad6/research/littlewood_additive_seam_all_ranks_five_clique_induction_20261213.md) and [Hardy's independent occupied-edge induction](https://github.com/eliottcassidy2000/math/blob/6966bb0372208cef3291c9da204542fc7a703689/research/hardy_additive_seam_all_ranks_after_gap_seed_20261213.md). Both use Erdős's sharp finite gap at 32,768 as seed. This route gives a graph extremal translation between local address constraints and the global covector comparison count; it is not a claim that every parity board comes from covectors.
