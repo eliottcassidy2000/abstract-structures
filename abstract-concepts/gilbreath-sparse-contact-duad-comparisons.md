@@ -1,0 +1,3 @@
+# One-hot submasks and marked duads
+
+Combine [sparse contact detection](gilbreath-sparse-contact-submask-probes.md) and [Hardy's pair budgets](https://github.com/eliottcassidy2000/math/commit/3ab349860591deccf828b1f05d22ea6176cbd3fa). With one eligible launch, M submask observations form a one-hot bank. Optimal detection uses ceil(M/2) marked XOR comparisons even adaptively. Optimal fixed localization of the bank slot (not the full launch time) uses ceil(2M/3), using two comparisons per triple. Arbitrary comparison schedules obey the same lower bound by restricting to the disjoint witness supports. [Proof and replay](https://github.com/eliottcassidy2000/math/commit/58d93ece8585bdb4a5d6a7bd3895dc2a166d0728). Actual-prime cap and sparsity remain unproved.
