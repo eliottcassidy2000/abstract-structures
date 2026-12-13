@@ -29,3 +29,10 @@ For arbitrary endpoint bits with XOR leg 1, every intervening bit is necessary i
 - For a genuine Gilbreath cone these are conditional on its certified starting alphabets. They neither give a universal entrance bound to the marked rail nor settle Gilbreath.
 
 Finite replay: all 43,690 interleavings in the binary-flank theorem through r=7 were checked against integer differences. Separately checked extremal-apex rigidity plus Lucas on all 97,650 cap-four words of lengths 2 through 7.
+
+
+## Cap three: the exact interval-coefficient screen
+
+[Proof on math/main](https://github.com/eliottcassidy2000/math/commit/9a52b512f075feb833733ab4338f4708ae21315d). Fix the Pascal parity row and let z_i say whether the top symbol is extreme (0 or 3). An odd cell's high bit is the product on its full ancestor interval, and an even cell's high bit is the XOR of its parents. Backward propagation of marked coefficients stops at odd cells and emits interval products. Fix any known top marks and cancel equal products; the zero polynomial is an exact cold certificate even with exponentially many magnitude assignments. The interval [i,j] is literally indexed by the pair of cuts (i,j+1), so its coefficient is a marked arc bit. No binary-flank assumption is needed for this cap-three calculation; the cap itself still has to be certified.
+
+Archive draws: [unitriangular Frobenius gauges](https://github.com/eliottcassidy2000/math/commit/88e34d46de3920548ee2204f4e0cda4d589aff16) keep exact nearest-neighbor comparisons without collapsing to a scalar; [rational diamond paths](https://github.com/eliottcassidy2000/math/commit/65ecc87eefe6b08fe1d2bafaac56a615a9b61728) show the importance of a joint path read; [the directed path-homology explainer](https://github.com/eliottcassidy2000/math/blob/3a5a993ae67be7d3c9f200a37c21310a0f067d7e/03-artifacts/explainers/07-path-homology.md) suggests comparing raw path multiplicity with chain-level cancellation. These are design parallels, not transfers of theorems.
