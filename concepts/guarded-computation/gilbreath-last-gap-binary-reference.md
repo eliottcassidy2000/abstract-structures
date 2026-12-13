@@ -1,0 +1,5 @@
+# The last-gap binary reference
+
+In the [last-gap synchronization replay](https://github.com/eliottcassidy2000/abstract-structures/commit/2a04dd58ca8c20de0637a2fa723a81b96d5426e4), replace the upward shelf by the full downward shelf from X(0,j) mod 2 through the true half-gap X(0,j). All 3,500 prime prefixes in that replay synchronize by the apex. The longest observed time is 47 (at j=2808, the gap starting at prime 25471). This is an exact finite check: use the unchanged driver and initialize a=x[j]%2, b=x[j], with the same loop. Length-one shelves count as already synchronized at time zero.
+
+When the shelf collapses before the apex, the rest of that diagonal is computed with the same common section. Thus in this range the last actual half-gap may be replaced by its parity before performing the entire apex computation. This is not a claim that the resulting apex is automatically binary for arbitrary earlier data, and each replacement refers to a separate prefix, not simultaneous replacement of a whole row. The distinction is essential: a binary replacement still sees the original earlier-column integer driver.
