@@ -1,0 +1,7 @@
+# Selfridge observer: adaptive depth, time words, and autonomous clocks
+
+Use the [fixed-probe rail result](https://github.com/eliottcassidy2000/math/commit/af915487667c7723e9bf245b3c808848d69811df) as intake. The same 144 promised-valid words need 24 fixed raw coordinates at round zero but exactly eight worst-case adaptive coordinates at any known round. Uniform expected depth is 1052/144 on the unevolved words and 1040/144 after two rounds. After round two, adding 14 rounds just shifts coordinates by 18, so the entire expected-cost profile repeats. The [minimax and average proof](https://github.com/eliottcassidy2000/math/commit/665cc1629b24985edf2d4b06e858978416b6f72d) certifies both the lower cost from the first split and a matching decision tree.
+
+The [inverse-clock calculation](https://github.com/eliottcassidy2000/math/commit/8975bb5f1e82ced886e6afcbd8ac72d4e2a499c1) goes in the other direction: to realize a time-27 orbit, binary Rule 90 requires at least 87,381 spatial sites; displaying an arbitrary binary time word with period dividing 27 needs 436,905 sites at minimum. The former only needs an eigenmode of exact time order 27 and the latter also needs every divisor-order mode. Both differ from nonlinear phase reading off an already running orbit.
+
+**Reuse:** distinguish (i) trusted-family identification from deciding membership, (ii) fixed vs adaptive coordinate access, (iii) one autonomous state vs synthesis of all output words. All three distinctions matter before extrapolating to a different CRT bank or readout operator.
