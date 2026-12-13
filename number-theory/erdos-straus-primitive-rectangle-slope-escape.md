@@ -32,6 +32,6 @@ An independent brute-force replay of all 61 odd primes through 300, looping over
 8761	38	I	9	38	47	301
 20521	59	II	29	59	11	3
 ```
-Columns are p, minimum height, edge type, u, v, m, k. For example p=241 needs height at least 14, and the recorded edge gives (1188,1848,334026). The first-column lower bounds are finite checks only; the prime-progression escape theorem above is unconditional.
+Columns are p, minimum height, edge type, u, v, m, k. For example p=241 needs height at least 14, and the recorded edge gives (99,154,334026). The first-column lower bounds are finite checks only; the prime-progression escape theorem above is unconditional.
 
 Starting geometry for further work: add rectangles in height layers, retain the two marks, and ask how the missing residue classes contract with height. Plain local coverage at a fixed height cannot finish by the escape theorem. The archive's [base-42 CRT reduction](https://github.com/eliottcassidy2000/math/commit/5aa765325308b3c7d286f775df12cdcf21f9f6ec) is a complementary finite lane, not a global proof.
