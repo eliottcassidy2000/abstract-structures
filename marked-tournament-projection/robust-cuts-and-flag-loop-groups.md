@@ -1,0 +1,5 @@
+# Reachability, flag loops, and ambient complements
+
+[Exact example and proof](https://github.com/eliottcassidy2000/math/blob/a5109fcf5f78bdabdd31f7ac50146a7f7365af26/research/alexander-horned-sphere-tournament-cut-blind-loop.md). Robust tournament cuts record how hard reachability is to break, not which edge loops are filled. Two five-vertex black complement lines match all endpoint cut matrices under a single relabeling, as well as their cyclic-triangle counts, but the starting directed flag complexes have fundamental groups ℤ and 1. Both signatures persist along their respective lexicographic towers: collapse of uniform-cross-arc substitution blocks induces an isomorphism on flag π₁.
+
+[Alexander’s sphere](https://webhomes.maths.ed.ac.uk/~v1ranick/papers/alex11.pdf) motivates a further distinction: its ambient exterior has nontrivial π₁ but H₁=0. The flag example differs already in H₁ and is not an ambient construction. A future complement dictionary has to specify the ambient complex, the deleted subcomplex, and maps between exterior neighborhoods or exhaustion stages. Do not substitute the intrinsic flag π₁ for that persistent exterior data.
