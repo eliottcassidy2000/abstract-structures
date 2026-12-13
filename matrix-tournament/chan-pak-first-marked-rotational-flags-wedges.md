@@ -27,7 +27,7 @@ The two outgoing-mask rows below retain all 15 or 16 addresses including the fix
 const A15=[16624,16737,16963,17415,18446,20508,24632,14462,12541,8699,1015,1903,3679,7231,16256], A16=[24470,32556,32472,32177,31714,30661,28555,1794,3588,7176,14352,12448,8640,897,49024,16383];
 function complex(A){const T=new Uint8Array(1<<A.length),by=[];T[0]=1;
 for(let m=1;m<T.length;m++){let z=m;while(z){const x=z&-z;z^=x;const j=31-Math.clz32(x),r=m^x;if(T[r]&&(A[j]&r)===r){T[m]=1;const k=m.toString(2).replaceAll("0","").length-1;(by[k]??=[]).push(m);break;}}}return by;}
-w=>w.slice().reverse().map(x=>-x)
+const rev=w=>w.slice().reverse().map(x=>-x);
 function cyc(w){let a=[];for(let x of w){if(a.at(-1)===-x)a.pop();else a.push(x);}while(a.length>1&&a[0]===-a.at(-1)){a.pop();a.shift();}return a;}
 function presentation(A,q){const C=complex(A),E=q?C[1].filter(m=>basis(m)[0]===m):C[1],F=q?C[2].filter(m=>basis(m)[0]===m):C[2], M=new Map();const isTree=m=>q?!!(m&127)&&!!(m&16256):!!(m&1);let treeDone=false,c=0;
 for(let m of E){const tree=isTree(m)&&(!q||!treeDone);if(tree)treeDone=true;M.set(m,tree?0:++c);}
@@ -42,7 +42,7 @@ while(R.length){let W=null,J=0,gi=0,score=Infinity;
 }
 return {gen:[...used],rels:R,steps,max};}
 function rotate0(m){return (((m&127)<<1)&127)|((m&127)>>6)|((((m>>7)&127)<<1&127)<<7)|((((m>>7)&127)>>6)<<7);}
-m=>rotate0(m)|(m&~16383)
+const rotate=m=>rotate0(m)|(m&~16383);
 function basis(m){let b=m,d=m,j=0;for(let i=1;i<7;i++){d=rotate(d);if(d<b){b=d;j=i;}}return [b,j];}
 function sign(m,j){let a=[];for(let i=0;i<16;i++)if(m>>i&1)a.push(i>=14?i:7*Math.floor(i/7)+(i+j)%7);let p=0;for(let i=0;i<a.length;i++)for(let j=i+1;j<a.length;j++)p^=+(a[i]>a[j]);return p;}
 function eliminate(M){let nc=M[0]?.length??0,nr=M.length,piv=0,amax=0;
