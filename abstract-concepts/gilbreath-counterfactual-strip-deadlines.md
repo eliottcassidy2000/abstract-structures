@@ -1,0 +1,8 @@
+# Attribute prime-strip cooling with a frozen row and a controllable boundary
+
+- **Coordinates:** label each gap by its starting prime. Freeze the actual row-5 snapshot; prescribe only the right boundary thereafter.
+- **Lower bound:** before the light cone reaches a site d places left (row 5+d), its observed height cannot depend on any chosen boundary values. A hot untouched site rules out a deadline even if the trial driver were unbounded.
+- **Exact controlled contrast:** span 66 at 5,126,291 reaches 64 binary columns by row 20 and needs one binary boundary pulse to attain that earliest deadline from its snapshot. Six consecutive pulse times work, of which rows 5, 6, 9 occur in the original trace. Span 78 at 11,649,731 reaches 64 by row 30, but an all-zero control reaches them just as early. The actual trace still changes a nearer cell at row 10 and certifies persistence. An observed deadline is not automatically a causal attribution.
+- **Reuse:** [exact first-returning ray](gilbreath-fastest-returning-orange-ray.md) handles the opposite direction of questioning (the effect of a later breakdown), [finite tail wheel](https://github.com/eliottcassidy2000/abstract-structures/commit/1ec85e3db31870237c78fa77f758ab5b3701e1a8) prices possible reset starts, and [marked source versus parity](gilbreath-flat-tolls-and-independent-diamond-swaps.md) keeps source addresses distinct. Neither trial controls nor local persistence prove a reset at the fixed left wall.
+
+[Census, counterfactual proof, and independent local replay](https://github.com/eliottcassidy2000/math/blob/751da68c179e04df376269fcb20cab857b0701de/research/gilbreath_cap32_prime_packets_counterfactual_cooling_deadlines.md).
