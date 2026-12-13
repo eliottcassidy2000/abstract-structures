@@ -22,3 +22,13 @@ There is also a clean law for the largest missed prime. Normalize its log as U=l
 Γ(1−δ) z^(δ−1) exp(δ ∫_1^R e^(−zt)dt/t).
 ```
 This is an exact fixed-scale certificate that distinguishes the number of missed primes from the maximum-size mark. It does not justify replacing the finite cutoff by an infinite one when θ grows along with k. A separate scaling analysis is needed for the full largest-factor limit.
+
+## First moments of the marked factors
+
+Let b=lim_(θ→∞)B(θ,1)>0, and abbreviate B(θ)=B(θ,1). Marking one factor in the finite simplex provides an exact expectation formula. For every bounded test function φ on [1,θ],
+```
+E Σ_(missed factors) φ(log q/log k) = (δ/B(θ)) ∫_1^θ φ(t) B(θ−t) dt/t
+```
+in the fixed-θ limit. Indeed, the j choices of the marked factor change j! to (j−1)!, and the unmarked variables give B(θ−t). The same formula applies to φ(t)=t/θ at fixed θ. Taking φ=1 gives the expected number of missed factors, while φ=t/θ gives the expected fraction of normalized log size carried by them.
+
+Using the source's factorial convergence of B to b and integrability of θ^(−δ) at zero, the number expectation is **δ log θ + O(1/θ)**. Subtract b under the integral and use u=θ−t: on u≤θ/2 the denominator θ−u≥θ/2 and ∫|B(u)−b|du is finite; on u>θ/2 factorial decay absorbs the remaining log θ. Replacing B(θ) in the denominator by b costs still less. The normalized missed log-mass expectation is **δ+O(1/θ)**, directly from δ/(θB(θ)) times ∫_0^(θ−1) B(u) du. These estimates are iterated limits, not claims uniform in k and θ. They quantify separately the number of labels that escape a fixed cutoff and how much of the factorization those labels carry.
