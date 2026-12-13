@@ -10,3 +10,5 @@
 
 
 **Known escape.** The [single-spoke cover](https://github.com/eliottcassidy2000/abstract-structures/blob/d95e54cfc441e19d2b13535bfd26496827225339/abstract-concepts/single-spoke-cover-and-rainbow-contact-alternation.md) changes the move: one endpoint uses its existing recipient contact as first triangle. Its global bound on donors with at most two recipient contacts includes every bundle here. Do not treat sealed pair grafts as a remaining barrier for the enlarged move; donors with three or more contacts still require a separate argument.
+
+[Sharper half-spoke proof and replay](https://github.com/eliottcassidy2000/math/commit/f51bc517d99ceef42470eb75d02a986a8d95f064): the enlarged move breaks all 8,992 sealed endpoint assignments and bounds the low-contact donor count by 29(g+3)/4.
