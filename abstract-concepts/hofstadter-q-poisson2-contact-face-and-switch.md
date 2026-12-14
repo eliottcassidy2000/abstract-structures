@@ -1,0 +1,5 @@
+# A degenerate moment certificate has two independently movable contacts
+
+[Proof and 850 exact sign checks](https://github.com/eliottcassidy2000/math/commit/fcfc23e4168b7e365b6123d13d0aca4d58b090fa). For the degree-d sharp Poisson(2) atom-zero minorant (odd d) or majorant (even d), equality on the positive extremizing support leaves a normalized quadratic factor. Four sign tests reduce its feasible region to a quadrilateral: each of two optional roots can occupy one of two addresses. Poisson shifting factors the expectation difference along each edge by λ−2 times a positive factor (with the parity sign). Thus a nearby lower mean selects both low addresses and a higher mean selects both high addresses. Lagrange weights certify that these choices are truly sharp locally, not merely best among four candidates.
+
+This refines the [two-sided stopped occupancy interval](hofstadter-q-sharp-two-sided-moment-window.md). In the observed band the seven-moment lower support and eight-moment upper support choose the high addresses, but the measured moments are not identified with Poisson moments and late first visits are not controlled.
