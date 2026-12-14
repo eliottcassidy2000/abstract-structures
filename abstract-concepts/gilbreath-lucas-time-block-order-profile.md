@@ -1,0 +1,5 @@
+# Keep the high time-block order in a Pascal toll read
+
+[Proof and prime replay](https://github.com/eliottcassidy2000/math/blob/8bf29d3f47a29a58aec80665c92fa74a29382a8c/research/gilbreath_three_block_lucas_order_profile_toll_20261214.md). A single low gate is reused across its occupied time blocks, but its occupancy is the evaluation of one high Lucas submask. Three adjacent block addresses always have a bit-inclusion constraint; unknown phase means four possible upper models, not a freely chosen occupancy at each slot. Price all seven projected words with a constrained covering table; sum over slots before minimizing the common high phase.
+
+On the actual prime prefix this increases the otherwise identical three-block lower bound from 1,500 to 1,756 odd siblings in the newest-32 route band. The cone must have at least 65,631 half-gaps. This is fixed-width and only a relaxation of path legality. It pairs the [curried Pascal horizon](curried-pascal-zero-defect-horizon.md) with [rooted physical adjacency](../concepts/rooted-size-change/depth-three-fold-ray-hats-and-moment-jumps.md): retaining a correct address does not make all switches legal.
