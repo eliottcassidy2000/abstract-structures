@@ -1,0 +1,8 @@
+# A common borrow cut turns terminal expiry into a finite prefix
+
+* The input to this method is Kaczynski's fixed-band compactness result. Its piecewise-periodic edge inverts to ordinary Lucas columns with a single common shift; no independent high phase is needed.
+* On a prefix of dyadic length T, quotient the unbounded column address by T. Every column sees the same borrow cut. Its two high gates are arbitrary and jointly realizable, so this is an exact finite problem, not a cap on how far an endpoint can lie.
+* Invert the first shore to force the mask set F, then quotient its span on the second shore, leaving only the cost of genuinely new columns.
+* [Proof and replay](https://github.com/eliottcassidy2000/math/blob/70268cd6c50fea3fda481ba1493bf3d0cea9faee/research/gilbreath_finite_prefix_terminal_toll_certificate_20261214.md). The first 64 odd-prime labels certify at least ten odd tolls on the exact newest-gap route for every width ≥64. A finite witness eventually exists for each fixed terminal band and budget. This does not eliminate unbounded-height newest gaps or the moving middle.
+
+Archive routes: [compactness vs construction](../concepts/compactness-vs-construction/README.md), [shared-resource cut](borrowed-witness-half-spokes-and-cut-conflict-cycles.md), and [termwise CRT before large lcm](erdos242-termwise-crt-wide-window-sieve.md).
