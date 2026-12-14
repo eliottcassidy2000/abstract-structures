@@ -1,0 +1,5 @@
+# Endpoint spacing transports an origin sieve without a band-size loss
+
+**Carrier:** an endpoint with a rightmost eligible seed interval. **Mark:** the last black depth s, fixed within a dyadic endpoint band. The mod-three strip's nonmultiple predecessor makes eligible endpoints take steps of at least s. An origin in a width-s seed band can therefore account for at most two eligible endpoints there.
+
+**Read:** sieve the shallow integer budget at the *origin*, then transfer its rarity to endpoints with this bounded multiplicity, not a union bound over s offsets. Only a short prefix of the route is required in the screen; it need not reach the anchored wall. For height five this preserves the quadratic log-log saving in the prime-counting scale. [Proof](https://github.com/eliottcassidy2000/math/blob/a06ab19cf45e2750ea304c8b5ffbd6a03f51da53/research/gilbreath_height_five_endpoint_rarity_bounded_multiplicity_20261214.md). Compare [the terminal predecessor test](gilbreath-first-failure-terminal-mod-three-run.md) and [stacked cuts](gilbreath-endpoint-aware-stacked-cuts.md). It is a necessary-test count, not an exclusion of every height-five route.
