@@ -1,0 +1,3 @@
+# An exact first gap does not fix the wall lift
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/e11507c77b8e830bbc1cdbf456eab3a0a6d50948/research/gilbreath_exact_first_gap_anchored_interior_lift_rank_20261214.md). Keep the first gap exactly 1, the initial interior residues mod 8, and the full interior chart mod 4. A common multiple-of-eight shift of the top interior row leaves every deeper interior cell unchanged and sets all later wall comparisons to subtraction. On the resulting (not necessarily prime) wall lower chart, the interior first-influence pivots still give all 2^(N−2) high-bit profiles. The original low chart on the prime wall itself and further small initial gaps are distinct restrictions and are not preserved.
