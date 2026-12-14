@@ -1,0 +1,5 @@
+# Decimal mirror and periodic prime-gap wheel
+
+The three lists A={1,3,7,9}, 100−A, 100+A have identical folded difference interiors; A and 100−A have exact matching across the square 100, and only 100+A is all prime. Reuse this as a boundary-versus-interior counterexample when a square-sum or local prime marker is inferred from the folded cone.
+
+For alternating prime gaps a,b, reduce the two prime-label lanes modulo ℓ∤(a+b). Two blocked positions in a 2ℓ-cycle give an exact maximal arc length. The 105 quartet sits inside 97,101,103,107,109,113, a sharp 6-label example for gaps 4,2 modulo 5; actual bounding primes 89 and 127 do not continue the word. With gap bound G the smallest missing prime gives O(log(2G)) labels only for alternating/two-level confined runs; periodic words of period r allow O(r log(2rG)). [Proof and replay](https://github.com/eliottcassidy2000/math/blob/909800c14a1dfac6198d601267a6063f9994175b/research/hardy_decimal_mirror_100_gilbreath_alternating_gap_wheel_20261214.md). Compare [Catalan quartet](catalan-cross-ratio-twin-sandwich.md) and [8/9 Pell ports](square-sum-neighbor-shift-pell-loop.md).
