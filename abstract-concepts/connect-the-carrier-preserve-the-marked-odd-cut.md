@@ -1,0 +1,7 @@
+# Connect the carrier without merging marked odd components
+
+**Carrier.** A cubic frame supports a path/cycle/claw packing and a separate matching certificate. A boundary set records the odd components that remain after it is removed.
+
+**Move.** Break one selected cycle edge in each of two components and cross-connect the two open paths through two new marked vertices. Give each new marked vertex one odd lobe by a bridge. The physical graph becomes connected, and the chosen cycles merge. But under the boundary cut, the two old lobes remain separate and the new lobes remain odd.
+
+**Invariant and cost.** Each splice adds two boundary vertices and two odd components. Their difference, the matching-deficiency certificate, is unchanged; the number of chosen claws is unchanged too. This makes the [factor-two claw advantage grow on connected frames](https://github.com/eliottcassidy2000/math/blob/78a309d161e4f795b34392e8a9392a82bec66063/research/erdos600_cubic_frame_connected_sharp_claw_deficiency_chain_20261214.md), rather than relying on disjoint copies. The contrast with [triangle-packet cloning](https://github.com/eliottcassidy2000/math/blob/f6295036e05514e9595f33dc88f9ea2d8838ccfa/research/erdos600_triangle_packet_clone_degree_imbalance_20261214.md): the clone forgets a complete local packet before recomposing, while this splice must preserve which old lobes remain separated at the marked boundary. Forgetting the cut sees only connectedness and loses the deficiency witness.
