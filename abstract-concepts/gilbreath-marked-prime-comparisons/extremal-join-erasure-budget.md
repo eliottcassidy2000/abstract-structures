@@ -1,0 +1,5 @@
+# Shared residue-fiber unions certify nonoverlap
+
+The [original join check](https://github.com/eliottcassidy2000/abstract-structures/commit/c6b42c246733cae4083a4d662e12aae7da6ad54c) sees a mod-23 obstruction in the eleven overlaps of four extremal two-hot windows. The [joint erasure replay](https://github.com/eliottcassidy2000/math/blob/eb0826b4ad65b8f87fcdd48684bdfef7bbe6f811/research/gilbreath_extremal_triangle_joins_nine_erasure_protection.md) instead chooses one full residue fiber per exhausted prime and minimizes the size of their slot union. Its smallest possible cost is ten, so up to nine arbitrary missing observations cannot hide an overlap. Prime 19 alone covers all joins through one erasure; 23 alone does not. The three minimum five-prime banks that give the sharp protection share 7, 11, 13 and 19, plus one of 17, 23 or 31.
+
+The reusable move is to retain a common offset index across all residue projections before minimizing. Summing separate costs is invalid. The model fixes the underlying word and erases observations, not gaps; it is for these four literal templates, not arbitrary covers or the prime-3 edge.
