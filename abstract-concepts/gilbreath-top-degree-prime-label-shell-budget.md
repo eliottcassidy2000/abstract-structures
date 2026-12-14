@@ -1,0 +1,3 @@
+# Telescope gap masks before pricing the reads
+
+Boolean masks that select gaps with one address bit zero telescope into nested sets of prime endpoints. Consecutive masks differ by a disjoint exact-valuation shell, whose sizes double. With even total parity already known, all internal labels are required on a zero certificate in the unconstrained-label oracle, but completing shells coarse to fine costs one read per scale on average under independent fair labels. It optimizes that model, not the real prime distribution. [Exact cost proof](https://github.com/eliottcassidy2000/math/blob/283ccfbbca9591b23992f2e575abcb359024d1d6/research/gilbreath_top_degree_prime_label_dyadic_shell_reads_20261214.md).
