@@ -1,0 +1,5 @@
+# A failed column has a footprint, not merely a Hamming weight
+
+In a cyclic block decomposition with filter Q and complementary cofactor R, a D-periodic prediction for the filtered tape determines a *phase-specific* twisting of the original sign tape. A set P of bad phases spreads only into the modular sumset P−supp(R). Everywhere else the twisted sign chains are exact. Spectral template Hamming lower bounds therefore force genuinely mixed phases, not just several faults that could all occur in one phase. In near-dyadic Gilbreath rows there are unconditionally polynomially many columns each containing both parity colors. This does not locate the columns in a short collar or certify integer heights.
+
+[Proof](https://github.com/eliottcassidy2000/math/commit/fe6536fb2475c5f42ab0e75b28b07359cf5f7780) · [Pascal shift conjugacy](./gilbreath-pascal-shift-conjugacy-and-template-hankel-rank.md).
