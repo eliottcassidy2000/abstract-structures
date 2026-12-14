@@ -56,3 +56,4 @@ One canonical directory per mathematical mechanism; add related experiments and 
 - [Quintic Pascal wheel and Bring’s elliptic trace](../abstract-concepts/gilbreath-quintic-elliptic-trace.md)
 - [Odd-lane decimation for dominant Pascal pulses](../abstract-concepts/gilbreath-pulse-odd-lane-decimation.md)
 - [A half-lattice writes one round of Pascal erasures](../abstract-concepts/gilbreath-half-lattice-pascal-erasures.md)
+- [Fixed fifth-field decoder for the quintic wheel](../abstract-concepts/gilbreath-quintic-fixed-fifth-field-decoder.md)
