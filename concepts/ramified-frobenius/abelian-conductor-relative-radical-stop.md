@@ -1,0 +1,5 @@
+# Exact relative radicals shorten the finite clock stop
+
+Distinguish the number of wild sites (Fourier denominator) from the exponent (length of the p-power chain). At the maximal conductor, correct an approximate relative power by a convergent binomial root. A cyclic relative Galois ratio then becomes a root-of-unity shift, quantizing the primitive valuation. The augmentation ideal supplies strictness at the boundary. Recombine traces only after each gains its own conductor digits.
+
+[Proof and examples](https://github.com/eliottcassidy2000/math/blob/1ba65ef00eac35ba6f5a9f34c4fa198e08f4cf6c/research/rule90_abelian_clock_zero_recognition_kummer_quantization_20261214.md). C₈×C₂ drops from a sufficient 23 digits to 20. This is the zero-augmentation seed test; it does not settle minimality or global descent.
