@@ -9,3 +9,5 @@
 **Failure and next test.** A constant relative loss is not summable, so the argument cannot cover a fixed additional fraction of the window. Look for a cap-preserving overshoot operation with quadratic rather than linear edge-density loss. Do not treat an infinite collection of full windows as all-order coverage.
 
 **Exact application:** [Erdős #600 proof](https://github.com/eliottcassidy2000/math/commit/a79ce1aafc66d1a2d748c44520bd9fccad0bf77e) · [problem docket](https://github.com/eliottcassidy2000/each-problem/tree/main/erdos-600) · [independent appearance of 2](https://github.com/eliottcassidy2000/numerology/tree/main/2) (index only; no proof transfer from the shared numeral).
+
+[Occupancy at the saturation boundary](https://github.com/eliottcassidy2000/math/commit/50539f3c09859efc552ff8f149eee5f6bb131afd): when duplicate witnesses cost the fluctuation scale, separate a compact saturation band from the sparse high tail. Fixed factorial moments approximate the occupied-row probability, and the rescaled boundary contributes an explicit deterministic integral. This is distinct from requiring collisions disappear.
