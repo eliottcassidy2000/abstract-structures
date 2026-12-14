@@ -1,0 +1,5 @@
+# Spectral parity credits for physical slot ledgers
+
+In a fixed binary repair bank with an odd distance threshold, equal-parity answer rows need one extra separation. Their weighted cost on a witness graph is W/2 + xᵀAx/4, with x the parity sign vector. Any certified positive shift A+hI gives a uniform lower bound, regardless of how the physical bank chooses x. This improves the bound obtained from the lightest edges without claiming to solve weighted MaxCut. Integer fraction-free elimination verifies the shift; pair it with the separate sorted physical slot ledger.
+
+[Higher-budget certificates](https://github.com/eliottcassidy2000/math/blob/4477f35c2821f6473eca0793588ccffbf90f6ea2/research/fermat_phase_exact_spectral_parity_credit.md) · [Independent exact matrix certificate](https://github.com/eliottcassidy2000/math/blob/0d86b9649bcf3b5ef4e17d22cc09605b7f79aecc/research/fermat_phase_weighted_parity_psd_certificate_20261214.md) · [Atlas cut-and-parity method](https://github.com/eliottcassidy2000/abstract-structures/blob/24418421be771c88a7d5be268585545bed4c6235/abstract-concepts/fermat-phase-quotient/residue-weight-and-parity-demand.md)
