@@ -1,0 +1,5 @@
+# Shared free-edge marks count as one exterior witness
+
+In [the three-edge quadratic cases](https://github.com/eliottcassidy2000/math/commit/3e807379b69d99278f3549b82e778d1719ae6f1a) the [two-edge marked-path argument](two-free-edges-and-marked-link-paths.md) generalizes by distinguishing two objects: individual free edges, and the distinct exterior vertices that witness them. If three crossing free edges share an inside endpoint x, then a second center that misses x cannot count all three edges as multiple exterior witnesses: they all point to the same exterior site x. An irregular receiving link needs two different exterior sites, so its center must actually neighbor x. For two inside marks, count a neighbor of the double mark only once, then charge other eligible high sites to two incidences.
+
+This second proof confirms the d=8,9 cases of [Hardy's general free-edge budget](https://github.com/eliottcassidy2000/math/commit/5837acad64de977f59e1e7d0585547f3d8e87afc), which instead moves the link center and counts receiving witnesses. The common-witness distinction is specific to the local proof, and neither settles unrestricted Erdős #151.
