@@ -1,0 +1,12 @@
+# Four cap-four wheel primes cannot be replaced by any others
+
+The [one-factor omission replay](https://github.com/eliottcassidy2000/math/commit/c9b8cf13157e2bbf99fb05b49821b1f6cc841da8) showed that 11, 13, 17 and 19 are indispensable inside the wheel through 19. Each is in fact indispensable among **all** prime-residue checks if the target is binary at depth 46. The following normalized raw words each have 47 digits and apex 2; their 48 physical partial sums exhaust exactly the marked prime and no other prime.
+
+| Sole exhausted prime | Word |
+|---:|---|
+|11|`04010402212340423212343432104043404340404321042`|
+|13|`24012340404340404340123434321232422321220401040`|
+|17|`21234343104343434040401040404321012343431043212`|
+|19|`24040401234043434321232122232243404040432122232`|
+
+They were found by retaining the antidiagonals and checking every prime through 47 except the omitted prime. At depth 46 the four banks have 472, 24, 22 and 8 words respectively. The individual witness certificate is simpler than the search: fold the word by integer absolute differences and check the distinct residues of its cumulative sums of 2(g+1) at each prime through 47. No higher prime can be exhausted by 48 offsets. Each word therefore passes even the infinite collection of all other prime-modulus admissibility tests. This does not certify dispensability or indispensability for 3, 5 or 7; nor is this a consecutive-prime realization.
