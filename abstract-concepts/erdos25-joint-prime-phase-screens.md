@@ -1,0 +1,7 @@
+# Joint prime screens can beat all single-prime budgets
+
+Extend [protected local phase screens](erdos25-prime-local-phase-screens.md) and [rational anchors](erdos25-rational-anchor-phase-screens.md). In the [joint screen theorem](https://github.com/eliottcassidy2000/math/commit/5ea3d7a0d84b1df2a9a3d698e56a1f8ee22d283d), a charged residue modulo Q may retain several prime-side marks. Require Q to divide the physical modulus and the full rule to imply its phase. Activation then charges at most 1/Q in every initial harmonic window, also its Haar cost.
+
+When rules outside a finite anchor core admit a tail from a summable family of such cylinders, delete that tail and solve the finite core through shifted divisibility. CRT prices a two-prime screen by 1/(pq), even though pricing both inputs separately gives 1/p+1/q. All pairs in dyadic block j have total width O(1/j²). The witness family forces a nonsummable set of first-digit errors relative to every finite rational palette while the pair screens still succeed. It has divergent reciprocal physical moduli and an exact product for density.
+
+**Loss.** The paired cylinder forgets the other prime factors of its covered rule. That is safe for an outer cover, not for reconstructing exact witnesses. A common small partner can leave the pair cost divergent, so this does not classify unrestricted boards. Compare the [paired trace atlas](conjugate-triple-swap-and-exact-central-cancellation.md) for retaining a joint mark rather than charging separate readings; the mechanisms are distinct.
