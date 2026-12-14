@@ -1,0 +1,7 @@
+# A gap cap can certify the next prefix, not just the wall height
+
+For a trial half-gap x, fold it through the halved even right-edge drivers. The arrival vector e is the next prefix's driver vector. The binary cooling constraints are e_i ≤ 1 + the number of odd entries of e strictly later than i. They imply current wall height 1 and a certified interval of future trial gaps at the new prefix. Satisfying the current wall alone does not imply them: the driver list (2,1) and half-gap 3 give arrivals (3,1,0), with wall 1 but the first budget violated.
+
+The whole list of budget ceilings is fixed once the parity of x is picked. Pull these ceilings back through absolute folds, clipping at each step and retaining the component of the smallest positive reference in that parity class. The two endpoints give the exact largest cap of positive even full gaps preserving the stronger condition. On the first 12,000 genuine prefixes all actual gaps passed; after 225 all positive even trials up to 4 log² p passed. The small reference has to be positive: the virtual zero gap already loses this stronger property at the prefix ending at 29.
+
+[Derivation, counterexample, exact arithmetic replay](https://github.com/eliottcassidy2000/math/blob/9ecfbf926c71e394d24123379b1dbaa8bb2ad132/research/gilbreath_two_step_binary_tail_preservation_gap_cap_20261214.md). This is a one-step result on supplied prefixes and does not warrant induction on arbitrarily altered prefixes.
