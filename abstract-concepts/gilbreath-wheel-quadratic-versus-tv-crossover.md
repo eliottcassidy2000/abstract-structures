@@ -1,0 +1,5 @@
+# Variance hears rare wheel deletions before TV does
+
+Start from the [near-full marked crossover](https://github.com/eliottcassidy2000/math/commit/ad8b1b8f826f71d8ecc0135da2703d2f545cf6d5). The untouched wheel phase contributes variance about 2w²; independently missing sites contribute b e times the Gaussian squared integral. They compete at e of order w²/b, much earlier than the first TV scale e of order w. At the earlier crossover the scaled likelihood still converges in law and first absolute moment to the untouched cosine, but its variance has an extra nonzero term. The missing variance is carried by rare deviations.
+
+The exact split uses Parseval for the phase part and conditional independence for deletions, and works uniformly for growing squarefree cores with vanishing physical period. [Proof and third-moment formula](https://github.com/eliottcassidy2000/math/blob/d234db8d12cf14d7b8c27566ddf89512176d5f20/research/gilbreath_near_full_mark_quadratic_crossover_precedes_tv_20261214.md). This is the limiting thinned-lattice model, not finite endpoint data from primes.
