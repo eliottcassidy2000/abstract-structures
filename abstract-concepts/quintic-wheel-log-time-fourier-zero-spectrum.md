@@ -1,0 +1,7 @@
+# From an unmarked quintic wheel to an elliptic zero spectrum
+
+The [ring decoder](gilbreath-quintic-single-ring-wheel-elliptic-trace.md) recovers individual elliptic traces with one extra digit. A different task does not need the extra digit: average the ordinary mod-p wheel after one logarithmic smoothing and normalize in log time. The finite branch correction has Chebotarev mean zero and disappears in that normalization.
+
+[Exact transfer](https://github.com/eliottcassidy2000/math/blob/1e2c3a8b861ce9648a8a3e27e63458b1a6e724bc/research/gilbreath_quintic_one_log_wheel_fourier_zero_spectrum_20261214.md): boundedness of the normalized signal is equivalent to RH for the Bring elliptic quotient. Under RH, the signal has an absolutely convergent Fourier expansion up to a term tending to zero. Its DC component is one-half minus analytic rank; each nonzero ordinate contributes one coefficient proportional to its multiplicity. Off the line, the limsup growth rate in log time is the real displacement of the rightmost zero supremum. No linear independence or simplicity assumption is involved.
+
+This is a spectrum reconstructed by limits, not an algorithm with a finite error threshold for RH. Neither boundedness nor the eventual sign is asserted unconditionally.
