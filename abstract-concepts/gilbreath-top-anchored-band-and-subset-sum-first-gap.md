@@ -1,0 +1,5 @@
+# The top-anchored zero band stops at the first reverse completeness gap
+
+[Proof and exhaustive replay](https://github.com/eliottcassidy2000/math/commit/92cf495a2599e8e69522e9c91bf9a4938d90e092) · [Full-charge condition](https://github.com/eliottcassidy2000/math/commit/20ab0eeb362b28ac9fa8b6518474fe01cc38aee0).
+
+The total driver charge W always folds to zero. Scan the physical word backwards and accumulate U until its next driver exceeds U+1. At that first failure, the entire connected component of zero's preimage containing W is the same-parity band [W−2U,W]. If there is no failure, it is the whole parity rail up to W. Earlier drivers cannot bridge a gap already separating the marked component. When the order is selectable, sort decreasing in physical time to maximize the band; the reverse scan exactly shares the first-gap calculation for sorted subset-sum denominations. The link is the threshold, not an equality of the full folded preimage and the unrestricted signed-sum set. Actual prime driver words cannot be reordered.
