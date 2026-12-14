@@ -26,3 +26,7 @@ if(a.charts!==3003||b.charts!==5005||a.ans||b.ans)
 ```
 
 This leaves a single nearly regular case beyond the Clebsch range rather than asserting an unverified exact ceiling.
+
+## Update: the interval closes at 41
+
+The [exact replay](https://github.com/eliottcassidy2000/math/blob/61fc086696dfed5da1e104a366c59843c2cf2163/research/erdos151_exact_support_width_17_20261214.md) settles degree five, and the [hand alternative](https://github.com/eliottcassidy2000/math/blob/036c728c2b6876d18886f09c2965ce8303e6a788/research/erdos151_seventeen_support_ceiling_hand_proof_20261214.md) now replaces that part of the search. Root away from the one deficient site. The eleven labels are ten pairs plus an empty site, or nine pairs plus two singletons. In the former, pairs of its neighbors would retain their Petersen common neighbor; in the latter the singleton codegrees propagate opposing forced deletions. The separate degree-six replay still applies. Forty-one is the exact support ceiling, not a bound closing the host problem.
