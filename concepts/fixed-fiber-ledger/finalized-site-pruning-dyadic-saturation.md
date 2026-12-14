@@ -1,0 +1,5 @@
+# A saturation cutoff needs a missing point
+
+An infinite family of explicit witnesses above a boundary proves only an upper bound on the cutoff. For the mixed-prime bank {2,3,5,7}, the [exact conductor proof](https://github.com/eliottcassidy2000/math/blob/c91fb4bd6b6f663c028b0a0f50e46cc97e33b5fb/research/mixed_prime_2357_exact_eighth_grid_saturation_39_over_2_20261214.md) pairs the one-block witnesses from 39/2 onward with the exclusion of 155/8. First pin the unique possible active block by its denominator and the earlier sharp cost. Then take mixed prefixes to bound each coefficient of the finite ledger. A site is safe to charge as soon as its last possible contributing shifted cube is assigned. Only then prune using physical absolute mass, and retain the sitewise maximum for the final test.
+
+This is a [fixed-fiber](README.md) example where a constructive tail and a finite negative certificate do different work. The theorem concerns this finite-model spectrum, not asymptotic cap growth in Erdős #600.
