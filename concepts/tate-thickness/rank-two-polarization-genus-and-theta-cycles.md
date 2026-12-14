@@ -1,0 +1,7 @@
+# Tate rank two: local congruence genus is smaller than integral polarization data
+
+**Dictionary.** A metric theta graph with lengths (a,b,c) gives the cycle Gram matrix [[a+c,c],[c,b+c]]. Use its entries as the exponents of a uniformizer in a symmetric multiplicative period matrix. The resulting split torus quotient is principally polarized. Its paired integral Tate modules allow one symplectic change of basis per coefficient prime; its polarized tropicalization requires one change of basis over the integers.
+
+**Sharp failure of rank-one reconstruction.** The theta lengths (1,11,1) and (3,5,1) both have determinant 23, and their matrices are congruent over every Z_ell, including at the wild coefficient. They have different shortest integral cycle lengths, 2 and 4, so cannot be integrally congruent. All torsion diagrams with pairings agree without pointwise labels, but the polarizations differ; the underlying unpolarized variety is the same. [Proof and explicit matrices](https://github.com/eliottcassidy2000/math/blob/82debb16fda4451d3706f4f1e490df133dca1a71/research/tate_rank_two_polarized_genus_collision_theta_23.md).
+
+**Use.** Before turning complete local realizations into a global reconstruction theorem, ask whether the missing change of basis lies in an integral genus. Contrast the scalar case in [Tate thickness from a framed tame rail](2026-12-14-tame-oriented-pairing-recovers-m.md). This card does not assert a global height bound.
