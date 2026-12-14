@@ -1,0 +1,5 @@
+# Short-span CRT transform for wheel gaps
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/9034afe9f92792d5a56d0f8415d9e46e80690606/research/gilbreath_wheel_short_span_crt_gap_histograms_through37.md). If r new primes exceed the maximum span of r old gaps, a new gap uses at most r+1 old gaps. Apart from coincidence of its two endpoints, all old sites in such a window have distinct residues in every new chart. Inclusion–exclusion on interior survivors makes the full gap histogram depend only on old window length and span, not on the expanded wheel. The first collision batch {29,31,37} above the wheel through 23 is still exact: the short-span extrapolation gets a signed correction of −4 at half-gap 30 and +2 at 31. Largest half-gap 33, occurring 24 times.
+
+Compare [the marked two-prime bridge update](gilbreath-wheel-two-prime-bridge-update.md): the aggregate spectrum forgets the positions of the gaps and therefore cannot recover individual bridge costs. It does determine the cap at which the entire wheel becomes traversable.
