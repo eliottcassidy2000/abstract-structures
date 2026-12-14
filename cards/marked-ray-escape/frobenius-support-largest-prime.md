@@ -18,8 +18,6 @@ Below c, a representation from H_h uses fewer than P copies of each nonunit prim
 
 ## Prime-power degrees, with no field-size restriction
 
-After dividing the nonunit lengths by p, start with A_p≥p−1 unit coins unless (q,p)=(2,3). In general for q=2 and p≥5, (2^p−2)/p≥p−1; for p=2 it also holds; larger q only helps. Before adding length p^j (j≥2), the scaled stock of all earlier lengths is exactly (q^(p^{j−1})−q)/p. To bridge the new scaled step p^{j−1}, it suffices that q^(p^{j−1})−q ≥ p^j−p. This holds already at j=2 except when (q,p)=(2,3), and for all j≥3: for q≥2 its minimum is at q=2, and doubling the exponent dominates the increment of the right side (or use 2^k−2≥k²−k for k≥5, with p^{j−1}≥p; k=2,4 checked directly). Thus in the generic case all scaled lengths make a contiguous interval.
-
-In the exceptional case q=2,p=3, A_3=2, enough for the next scaled step 3: an interval of width L joins its shift by d whenever L≥d−1. In fact 2^3−2=6=3²−3, so the same bridge inequality holds with equality, and the same argument applies. Therefore there is no actual exception. The resulting bands are exactly [jp,jp+h], truncated to the available interval, as in the original theorem.
+After dividing nonunit lengths by p, the A_p coins give [0,A_p]. Before adding length p^j (j≥2), the scaled stock of all earlier lengths is exactly (q^(p^{j−1})−q)/p. Their full interval absorbs the new step p^{j−1} whenever q^(p^{j−1})−q ≥ p^j−p. This holds for all q≥2: writing k=p^{j−1}, the left side is at least 2^k−2, and 2^k−2≥k²−k≥pk−p for k≥5. For k=2,3,4, the possible p are respectively 2,3,2 and the inequality follows directly. Thus all scaled lengths make a contiguous interval, and reinserting the h unit coins gives exactly the bands [jp,jp+h].
 
 The key difference is ordering the moves by divisor size. A lower-degree orbit stock becomes the budget for the next move; the full extension degree need not be paid at the beginning.
