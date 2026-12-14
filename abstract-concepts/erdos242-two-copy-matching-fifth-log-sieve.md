@@ -1,0 +1,3 @@
+# Two auxiliary prime bands and the fifth log-log power
+
+Two small divisor registers and two auxiliary prime factors give the short-window bound X exp(−c_A(log log X)^5). Square a truncated matching polynomial: each copy uses a prime only once, so shared-prime components of the two-copy model are alternating paths and cycles in one row. The isolated component gives the negative sieve mass; larger components pay a small extension factor. [Proof](https://github.com/eliottcassidy2000/math/commit/49e54a6343dfe97812fcd66f761cf5fb0397af49). Compare [Trybushnyi’s combinatorial sieve](https://arxiv.org/html/2611.14167v1#S2). This is localized and almost all primes only.
