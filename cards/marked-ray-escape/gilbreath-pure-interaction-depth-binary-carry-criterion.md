@@ -1,0 +1,5 @@
+# Single-source frozen comparisons: the pure-interaction depth
+
+[Exact bridge criterion and two constructions](https://github.com/eliottcassidy2000/math/blob/00adc4548fe96a58fd670df7d9658187898d9b64/research/gilbreath_all_order_pure_gate_carries_20261214.md). To isolate the top-bit AND of r named comparison signs, each individual Pascal bridge must be odd, and a merged run of ℓ consecutive bridges (2≤ℓ≤r) must carry at least ℓ times. Use monotone increments (0,1),(1,2),(2,4),...,(2^(r−1),2^r), so each overlap is carried through one extra occupied column, and depth is 3·2^r−2. If the flat value itself must vanish, the whole bridge needs r+1 carries, hence depth at least 2^(r+1). The shifted version allowing a nonzero flat reference instead needs at least 2^r+1 for r≥2.
+
+Transfer: an anchored cubical boundary can lose exactly the interaction at the missing corner. This is a statement about independent comparison signs, not actual prime-wall gluing. The lower bound is single-source only. See the proof for transfers from Catalan residue supports, marked Berggren contacts, and modular doubling at interval joins.
