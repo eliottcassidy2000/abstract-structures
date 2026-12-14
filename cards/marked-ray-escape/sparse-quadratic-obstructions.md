@@ -23,3 +23,7 @@ Use z=sqrt(m/N) and divide by binom(N,m)≥(N/m)^m. The failure probability for 
 After multiplying by O(m²q²), this tends uniformly to zero for 3≤m≤7 log q. At fixed m the bound is O_m(q^(2−m)); uniformity follows, for example, since the per-cycle base is O(sqrt(log q)/q) on the entire range. For larger m up to N/2 use the logarithmic-range estimate in the cited result (take δ=1); complement gives the other half.
 
 Consequently a typical translated chart at each of these sizes has only its forced linear involution. The two possible lifts are τ and τ³, both order four, so such a chart is obstructed. Counting pairs as in the translated-only criterion gives the claimed number of classes. The bridge is to keep the forced involution as a mark and use its conjugate as the witness; throwing it away costs four powers of q in the union bound.
+
+## The one-cycle edge always descends
+
+In fact m=1 never obstructs, with or without infinity. A finite τ-orbit on x has the form x+{0,1,b,b+1} with b=x^q+a−x. Since a+a^q=1, b+b^q=1. Translation by b preserves the orbit (and infinity), and its composition with τ is a semilinear involution: its square translates by 1+b+b^q=0. An involutive lift is conjugate to pure Frobenius by the coset index, giving a descended chart. Complement gives the same conclusion when just one finite cycle is omitted. Thus size eight or nine, realized already over F₁₆, is the first possible nontrivial obstruction size; m=2 is the only remaining sparse layer for the asymptotic.
