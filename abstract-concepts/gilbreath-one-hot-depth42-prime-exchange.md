@@ -9,3 +9,5 @@
 **Transfer.** Compare the four-hot and two-hot prime exchanges and the shared-offset erasure problem: the same hitting-set representation works, but erasures change each witness edge before the hitting-set step.
 
 [Full proof and replay](https://github.com/eliottcassidy2000/math/blob/76a4ef1447622522ed2f49f3c744c1cb3415c5f9/research/fermat_gilbreath_one_hot_depth42_prime_exchange_20261214.md).
+
+**Cap 13:** The first binary depth rises to 43. Each of 3, 5, 7, 11, 13 and 19 has a singleton-veto witness at that depth, making the bank unique. Six admissible oriented witnesses remain one depth earlier. [Cap-13 proof and replay](https://github.com/eliottcassidy2000/math/blob/e30ba8a46a9a2ec6c197341467c2c71d8aaa8061/research/fermat_gilbreath_one_hot_cap13_depth43_20261214.md).
