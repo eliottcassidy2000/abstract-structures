@@ -49,3 +49,7 @@ if(rows.length!==19||JSON.stringify(rows.filter(x=>x[2]===1))!=="[[16,34,1]]")
 if(conflicts([...forced,21,26]).length)throw Error("two-read witness");
 
 ```
+
+## Exact census and two errors
+
+[New proof and witnesses](https://github.com/eliottcassidy2000/math/blob/975f88a3c829523a290fe33ead718c194507b76b/research/fermat_phase_preserve_xor_exact_two_error_and_census_20261214.md): 53,546,862 minimum one-error pairs, with 1 and 1611 lexicographically first. Exactly four extra slots suffice for two errors with this same bit. Every minimum one-error addition leaves the same one-dimensional quotient parity space; an error-correcting report need not produce a second XOR circuit.
