@@ -1,0 +1,7 @@
+# Protect residue fibers, not the list of prime tests
+
+[Proof and exact replay](https://github.com/eliottcassidy2000/math/commit/bc140d048ee3290ae71e928b9974fe907588243f). At depth 38 for normalized cap 8 or 9 and at most two hot digits, exactly four bad words pass the intact tests at 3,5,7,11,13,17,19. Each is rejected by 23 alone. If only the 23 instrument can lose offset slots, a protected address set must hit each residue fiber of size at most the fault budget on every one of the four words.
+
+There are 18 compulsory singleton addresses. On the remaining addresses the pair fibers give four two-leaf stars and two isolated edges. The only residual triples each contain one of those edges. Hence 18 protected addresses are necessary and sufficient against one erased address, and 24 are necessary and sufficient against two or any number; exactly four banks attain 24. Knowing the word beforehand reduces arbitrary-erasure protection to 23 addresses. This is finite marked-word geometry, not the shared deletion of the same offset from every instrument.
+
+The input was [noninitial wheel sufficiency](https://github.com/eliottcassidy2000/abstract-structures/commit/588c350ec8fb23a2f61542841e0f653653b19f21), combined with the [shared-address erasure question](https://github.com/eliottcassidy2000/math/commit/3afd1bcb2b56e3efe93dddde6ff4a0df40b57c74). Reuse the fiber-hitting reduction when a fixed intact bank narrows the candidate words and a specific remaining test is vulnerable.
