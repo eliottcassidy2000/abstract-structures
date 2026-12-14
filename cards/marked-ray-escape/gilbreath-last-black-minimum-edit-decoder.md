@@ -1,0 +1,16 @@
+# Exact cost of forcing a last black wall address
+
+Use the [cyclic Pascal decoder](https://github.com/eliottcassidy2000/math/blob/31de92f3ed243d5da285c660720f9e2ae4f82ecf/research/heraclitus_gilbreath_last_black_cyclic_pascal_decoder_20261214.md) and apply the published [Stamp–Martin cost recursion](https://www.cs.sjsu.edu/~stamp/cv/papers/k-error.html). This gives an *exact* finite structural check, not a new general code decoder.
+
+For dyadic width P, reverse the top half-gap bits into the coefficients of R(X), starting at degree zero. The coefficient at degree P−1−j in R(1+Y) (as a polynomial in Y) is the wall bit at depth j: `binom(P−1−i,P−1−j) = binom(j,i) mod 2` by complementing the Lucas submask relation. Therefore forcing all wall bits after s to vanish requires (1+X)^v dividing R, v=P−1−s. Requiring a black bit *at* s specifies the coset R=(1+X)^v modulo (1+X)^(v+1). In the prime-sign metric use P signs c_i relative to prime 3, with c_0=0; half-gap bits are c_i XOR c_(i+1). Pascal gives the sign read at depth j+1 rather than j. Thus the sign problem uses v=P−2−s and sees the wall only through depth P−2. Pin the anchor, rather than letting the solver edit it.
+
+Each top position has a cost for setting it to 0 and to 1. Split R=A+X^M B at P=2M. If the desired exponent is below M, only A+B matters, and the cost of a pair at a given XOR is its least compatible cost. At exponent at least M require equal halves, sum their same-bit costs, and reduce the exponent by M on the common half. At exponent zero minimize the remaining costs independently. This uses O(P) cost operations, and storing the choices reconstructs a smallest edit. For the exact coset flip the costs at the coefficient positions of (1+X)^v and require exponent v+1 instead. The four-vertex XOR gate keeps precisely the required pair relation, not the individual physical choice before minimization.
+
+**Prime replay.** For P=1,048,576 and s=P/2−1, a white suffix costs 262,040 sign edits, rising to 262,248 if s itself must be black. In the two corresponding half-gap tests both costs are 258,101. These are separate input metrics, not additive charges. At P=65,536 both versions cost 16,293 in signs and 16,116 in gaps. This was independently replayed with the code below. The finite costs do not prove an asymptotic bound or a condition on integer wall heights.
+
+```js
+function solve(N=1<<20){let q=new Uint8Array(17000000>>1),p=[];for(let i=3;i*i<17000000;i+=2)if(!q[i>>1])for(let j=i*i;j<17000000;j+=2*i)q[j>>1]=1;for(let i=3;i<17000000&&p.length<=N;i+=2)if(!q[i>>1])p.push(i);function cost(sign,exact){let a=new Int32Array(N),b=new Int32Array(N),v=N/2-(sign?1:0);for(let i=0;i<N;i++){let j=N-1-i,bit=sign?((p[j]>>1)&1)^1:((p[j+1]-p[j])/2)&1;if(exact&&(i&v)===i)bit^=1;a[i]=bit;b[i]=1-bit;if(sign&&j===0){if(exact&&(i&v)===i)a[i]=1e9;else b[i]=1e9;}}v+=exact;for(let l=N;v>0;l/=2){let m=l/2;for(let i=0;i<m;i++){let x=a[i],y=b[i],z=a[i+m],t=b[i+m];if(v>=m){a[i]=x+z;b[i]=y+t}else{a[i]=Math.min(x+z,y+t);b[i]=Math.min(x+t,y+z)}}if(v>=m)v-=m;if(!v){let C=0;for(let i=0;i<m;i++)C+=Math.min(a[i],b[i]);return C;}}}return [cost(1,0),cost(1,1),cost(0,0),cost(0,1)]}
+for(const [p,want] of [[1<<16,"16293,16293,16116,16116"],[1<<20,"262040,262248,258101,258101"]]){
+ const got=solve(p); if(got.join()!==want)throw Error(got); console.log(p,got);
+}
+```
