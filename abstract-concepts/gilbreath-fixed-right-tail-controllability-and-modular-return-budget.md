@@ -1,0 +1,21 @@
+# Extend a fixed Gilbreath tail: exact modular return and valuation budgets
+
+This adds a continuation rule to [Euler's distance telescope](https://github.com/eliottcassidy2000/abstract-structures/blob/dfcefbbd4ad3329481bc6098359aa2dfaa4f14e7/cards/marked-ray-escape/gilbreath-common-driver-straddle-budget.md), [the distance-schedule converse](https://github.com/eliottcassidy2000/math/blob/8c48552574fe63217da99eef9bc1de44c0fe8ed4/research/heraclitus_gilbreath_shared_driver_distance_schedule_sharp_hidden_straddles_20261214.md) and the [actual delayed divisibility fixture](https://github.com/eliottcassidy2000/math/blob/bf69ac3ce599e1a14ce621a2f682f7caa927b9d8/research/gilbreath_depth_eleven_delayed_odd_divisibility_carry_20261214.md). All continuation claims below are about integer half-gap tapes.
+
+## Append one integer to prescribe exactly the next shared driver
+
+Let g be an already fixed nonnegative right tape of length d, and let S_R be the sum of the rightmost entries in its rows zero through d−1. Append the single new half-gap z=S_R+b for any desired b>0. The new right-edge track starts at z and at each step subtracts the old rightmost entry at that level: every comparison is strict because at each step a remaining buffer b>0 is on the new track. Its final value is b; all earlier left-edge drivers are unchanged, since their cones never reach the appended site. Thus an arbitrary positive driver sequence can be programmed **after any fixed initial tape**, one site at a time. This is not an assertion that the next prime after an existing finite prime segment can be chosen.
+
+## Two kinds of returns take the same integer budget
+
+Suppose two tracks currently agree modulo M≥3 with integer distance Δ>0. Write L=lcm(M,2). Count two sorts of completed events before integer merger: (i) a strict comparison disagreement during which the residue agreement is never lost; (ii) an excursion that leaves agreement and later returns to agreement. A positive modular return distance after either event differs from the preceding agreement distance by a positive multiple of L. Strict comparison differences lose an even positive amount, and telescoping between aliases adds the multiple-of-M restriction. Hence there are at most floor((Δ−1)/L) such events while the tracks stay distinct.
+
+Moreover any ordered schedule of these two event types up to this budget is realizable by extending the fixed common tape. For a silent split at distance d>L choose a driver L/2 above the lower track: it spends L in one straddle. For a visible excursion choose a driver 1 above the lower track (spend 2) and then L/2−1 above the new lower track (spend L−2). The intermediate distance differs by 2 and so is not an alias for M≥3; the second step returns to an alias. The same construction spends a final L when d=L, but then it merges, so that last event is excluded from the nonmerging count. This treats visible modular excursions and all-row hidden splits as sharing a single resource, not as independent budgets.
+
+## Exact next valuation pairs, at all odd factors at once
+
+In a separate use of the continuation rule, let the current integer tracks be x,y and write e=v_p(M) for an odd prime power factor of an odd modulus M. Let k=min(e,v_p(x−y)), using v_p(0)=∞. After one common next driver b the truncated valuations of the two new tracks are those of x−b and y−b. The complete list is:
+- If k=e: all pairs (j,j) with 0≤j≤e.
+- If k<e: pairs (j,j) for 0≤j≤k, and (k,j),(j,k) for k<j≤e.
+
+This follows by the ultrametric inequality for the two differences. To realize the diagonal case j=k<e, choose the digit of b at p^k to be neither track's distinct digit; a third digit exists because p is odd. For a larger valuation on one side, put b in its corresponding thinner residue class, and the other valuation is forced to k. Each choice depends only on b modulo p^e. CRT therefore realises any combination of these per-prime pairs with one **positive** shared driver, and one appended half-gap supplies that driver by the preceding formula. This is a valuation-control statement, not simultaneous control of a prescribed straddle loss: restricting b to lie between the two heights is an extra constraint and may preclude the CRT choice. The examples in actual primes establish particular such choices, not all programs.
