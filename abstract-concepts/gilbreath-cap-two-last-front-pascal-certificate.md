@@ -1,0 +1,12 @@
+# At its last possible tick, the cap-two front needs only one Pascal read
+
+This sharpens the [cap-two zero-wall census](https://github.com/eliottcassidy2000/math/commit/6035930388b79b94ff96ffa6bac30eb4d8cbfb70) and the [finite-history transfer](https://github.com/eliottcassidy2000/abstract-structures/commit/6b7aac4d3009cfa5a1e9b69d25e442b26afd357a). Keep the anchored state (1,x₁,…,xₙ), with each xᵢ in {0,1,2}. Update xᵢ to |xᵢ−xᵢ₋₁| simultaneously, with the first, anchored 1 unchanged. The time until the entire suffix stays binary is at most n. It equals n exactly when:
+
+1. All n initial suffix entries are even.
+2. The XOR of xᵢ/2 over i satisfying binom(n−1,i−1) odd equals 1.
+
+Consequently exactly 2^(n−1) of the 3^n suffixes take the full n ticks. The final ambiguous triangle needs only 2^popcount(n−1) named input cells after the all-even guard passes. In particular at n=27 it reads 8 cells; at n=21 and n=24 it reads 4 and 16, respectively.
+
+**Proof.** Encode cap-two values as (p,h), where p records a 1 and h records a 2. The parity update is XOR and an output 2 has a unique orange parent (a 2) and a zero sibling. For any one surviving path from an initial 2 to (j,t), the parity at the path vertex and its sibling vanishes at each backward step. All these zero constraints force the parity to vanish on the whole initial interval [j−t,j], regardless of the path. Indeed the two zero vertices at the first step span a zero interval of length 2 on that row. Going back one more step, XOR zero on a contiguous interval forces parity on its parent interval (length one larger) to be constant; the path has an orange parent inside that interval, so the constant is zero. Iterate. Conversely, if the initial cone has no odd seed, its entire triangle is even and the heights divided by two evolve by XOR. Therefore site j at t≥j cannot be orange because its initial cone contains the boundary 1, while at time n−1 only the last site can still be orange, and its initial cone is exactly the n suffix cells. The binomial rule and census follow. This also proves a general zero-gated Pascal formula for every cap-two cell, not merely the last one.
+
+**Scope.** This is a cap-two certificate for an actual consecutive patch of the absolute-difference array after scaling the even entries. It does not assume such patches cover the prime array or that they shield the marked prime boundary. Exact flags must still show where larger values enter.
