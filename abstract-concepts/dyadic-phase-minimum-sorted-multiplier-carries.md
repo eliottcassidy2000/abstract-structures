@@ -1,0 +1,3 @@
+# Cheapest dyadic phase carries under order constraints
+
+In a tight same-congruence prime bank, real order sorts the small weights by their integer multipliers and residue order forgets the prime identities. Use successive multiplier differences as digits. Carrying a pair to the next digit strictly lowers the weighted mass. For phase 1/D this forces the sharp multiplier pattern 1,2,…,t−1,t−1 and a half-tS leading bill. [Proof and scope](https://github.com/eliottcassidy2000/math/blob/be4788b97a1d499b0852a61e6e7a7d14e88ba809/research/mixed_prime_saturated_star_quadratic_phase_one_barrier_20261214.md): only saturated singleton-star tails are constrained; a cheaper unsaturated trade remains possible.
