@@ -1,0 +1,5 @@
+# Count repaired returns by affine flats, not by witnesses
+
+In a binary quadratic translated-return bank the translation periods of trace one, modulo the forced period 1, form an affine flat or are empty. The latter is exactly the no-fixed-chart obstruction. An ordinary sum over witness periods overcounts split banks; Möbius weights on affine flats correct the counts at every size. For a prescribed j-flat, the quotient return has a constant r/2 fixed cosets independent of j, while its number of paired cosets falls with j. Among the normalized obstructed banks, every projective orbit cuts the normalized slice in exactly r banks. This factor holds in any binary 2-power extension degree.
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/30d249f69034394d492d09d4b8291001d894b310/research/projective_binary_quadratic_exact_chart_obstruction_polynomial_20261214.md) · [Sylow-point deletion](intrinsic-involution-deletion.md) · [Sparse asymptotic](sparse-quadratic-obstructions.md).
