@@ -1,0 +1,3 @@
+# Canonical trace-zero syndrome for a dyadic linked comparison
+
+The common commutator multiplier b is defined modulo F_(2^d). Its canonical syndrome is (1+Frob^d)b in the relative-trace-zero space. Bézout on normalized Frobenius coefficients returns the coordinate; rolling sums recover each residue afterward. Whole coefficient blocks are indexed by a smallest gcd-generating subset, of size at most the number of primes dividing g/d, sharply. Partial block reads follow the subfield chain, costing exactly the telescoping difference g−d. [Proof](https://github.com/eliottcassidy2000/math/commit/615afd9689a3bd5bc237d3ab056402a512b82f7b). These are not fixed edge probes or unlinked tower reads.
