@@ -1,0 +1,7 @@
+# A randomized forecast bank can spend accuracy by gate length
+
+The [common-information lower bound](gilbreath-stochastic-register-common-information.md) charges a mixed state for making the old/new blocks conditionally independent. A complementary upper construction separates the future according to the first 1. On a layer with j live positions, a two-stage binary channel supplies shared likelihood-weighted state laws. A second-moment estimate and j+1 independent lists cover every input word using a common fixed list, with conditional error delta and at most O((j+1) T^j/delta²) states, where T=(2−3q*)/(1−q*). Exact short words can always be stored instead.
+
+The gate gives layer j weight 2^(−j−1), so allow its conditional error to grow as epsilon·2^j/log(1/epsilon). Balancing exact short layers against sampled long layers yields exponent 2/(3−log₂T), with polylogarithmic overhead. At q=1/4 this is 0.883770, below the deterministic exponent one but above the known lower exponent 0.609526. The [copy-mark method](https://github.com/eliottcassidy2000/math/commit/80db04e08a3f5bc036109584bf121e0443ac5eab) supplies a different upper bound near fair divided bits. Neither construction supplies an online updater or a prime-gap law.
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/eac81d477a11c4d4fdc141dc0b0a010050239ae6/research/gilbreath-randomized-forecast-states-second-moment-upper.md).
