@@ -1,0 +1,7 @@
+# Redundant page witnesses in a repair mask
+
+**Carrier.** An edge is kept only if both the edge and at least one entire page triangle survive a host mask. Keep the witnesses separately rather than replacing them by an undifferentiated count of triangles.
+
+**Exact overlap.** In a product of regular forbidden relations, any forest of (h) independent-label constraints costs exactly the (h)-th power of the one-pair rate. For a surviving edge, all pages fail only if one selects a failed spoke per page. Each such list is a forest; different lists first overlap at one more forest edge. Thus a single-page edge pays three leading failure channels, whereas a multiple-page edge pays only its own central failure to first order. The first extra term remembers the number of distinct page witnesses. The many-label no-collision correction is small in the norm-product regime.
+
+[Proof and deterministic edge-focused placement](https://github.com/eliottcassidy2000/each-problem/blob/2cbd1a34c2772ca3661329dc0502f2574460a1b5/erdos-600/norm-product-page-redundancy-sharp-transport-loss.md). This is not an unrestricted Erdős #600 result and requires a verified regular mask and an unchanged template cap. As in the [Gilbreath marked contact atlas](gilbreath-cap-free-two-parity-run-inverse.md), keeping witnesses can separate two failure mechanisms invisible in a coarse color; it does not transfer any prime-gap claim.
