@@ -1,0 +1,3 @@
+# Local cut capacity does not determine cyclic packet gluing
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/924b7fc591b714cb00f3a754259450871efbc901/research/chanpak_closing_cut_not_cycle_packet_gluing_20261214.md). The putative closing matrix (C−1)P+Q on six labels has uniform row and column cost C and at least C across every cut in either direction. Its bipartite support has just two perfect matchings, though: P is a Hamilton cycle and Q is two triangles. The prescribed Q-edges make a decomposition into Hamilton packets impossible. A directed-chain subdivision extends this to every order at least six and every C≥2. This separates two exact levels of marked Chan–Pak data, not possible scalar totals.
