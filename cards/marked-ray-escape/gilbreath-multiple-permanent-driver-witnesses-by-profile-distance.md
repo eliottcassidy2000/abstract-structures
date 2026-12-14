@@ -1,0 +1,3 @@
+# Charge multiple drivers per low-address lane
+
+[Proof and finite prime replay](https://github.com/eliottcassidy2000/math/blob/496cd7daaffe6d956f4e16558a60da8c2362e234/research/gilbreath_permanent_driver_lane_pascal_profile_distance_20261214.md). Keep the whole word of aligned local coefficients in a lane. One paid high-order driver contributes one Pascal profile, so the transcript's XOR word distance is a lower bound on how many drivers paid. Quotient by R-periodic words to remove all orders below RM, then sum over disjoint lanes and minimize over endpoint phases. The first 69,631 true prime labels force 11,337 paid drivers forever, or 9,125 above index 16,383. This counts fixed tails, not a moving neighborhood of the wall.
