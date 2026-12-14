@@ -1,0 +1,8 @@
+# A modular rib has separate reflection and source budgets
+
+In an adjacent absolute-difference triangle a boundary rib folds its outside seed B against the edge of the interior gap triangle. If the inside is divisible by m, the rib remains in the signed residue class of B. Keep two registers:
+
+- The residue floor ρ, the least nonnegative distance from B to a multiple of m, guarantees hot height and prices a reflection: after the last reversal of the comparison, the rib is at most the interior driver cap less ρ.
+- The sum of the sibling heights prices a path that keeps its comparison orientation. A positive first sibling costs m. If the top is a consecutive-prime half-gap tape, then by depth ℓ−1 the charge is at least 2m, where ℓ is the first odd prime missing from m and the run primes exceed ℓ. A single charge m would force an entire constant-gap arithmetic progression hitting ℓ.
+
+The second statement imports actual primality: the abstract constant-inside tape survives with only one charge, no matter how deep. The reflection register matters independently: an actual rib with seed 2 and inside (21,21) climbs to 19 instead of draining. This separates what the parity or modular color preserves from what a budgeted path may use. Compare the [one-toll geometric excision](https://github.com/eliottcassidy2000/math/blob/65b44eb8db9eb925ac12493a3b52c62600eb57fe/research/gilbreath_prime_run_near_cap_excision_20261214.md). [Two-toll proof and consecutive prime examples](https://github.com/eliottcassidy2000/math/blob/aecfb2835a7f7774a010171f5942eafa83b36af6/research/gilbreath_hot_rib_two_toll_prime_bound_20261214.md). Neither register yet locates the prime-3 spine.
