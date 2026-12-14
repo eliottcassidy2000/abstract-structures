@@ -1,0 +1,3 @@
+# A single continuous interval reads both parity rails
+
+Iterate the real interval [0,E] under one whole driver block, where E is its largest driver. Images nest, retain integral endpoints, and never collapse as real intervals. At most E−1 strict returns occur, and (E−1,E) attains the bound. The stable map is identity or reflection and its parity slices are the actual attainable recurrent heights; no parity doubling is needed. This complements the parity-state and fixed-F² tests. [Proof](https://github.com/eliottcassidy2000/math/commit/28b72239c9e8dcd835c4b4b0dff1c392d0c13f2a). A periodic word is prescribed, not proven to occur in a prime difference array.
