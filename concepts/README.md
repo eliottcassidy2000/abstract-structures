@@ -68,3 +68,4 @@ One canonical directory per mathematical mechanism; add related experiments and 
 - [Exact Catalan popcount degree barrier](../abstract-concepts/catalan-tree-popcount-exact-degree-barrier.md)
 - [Logarithmic Catalan support on a subcubic tree](../abstract-concepts/catalan-subcubic-tree-logarithmic-support.md)
 - [Sharp one-sixth cap for pair guards on five-prime rows](../abstract-concepts/fractional-pair-guard-one-sixth-five-rows.md)
+- [Omit-one guard prices by convolution and convex prefix search](../abstract-concepts/erdos25-omitted-one-all-weight-prefix-formula.md)
