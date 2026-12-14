@@ -1,0 +1,5 @@
+# The 75-site cap-ten wheel and its binary collar
+
+The [height-three maximal collar](cap-ten-depth-thirty-maximal-collar.md) starts from a hot marked word and follows its particular wheel address. The [full cap-ten calculation](https://github.com/eliottcassidy2000/math/commit/9039ef50ee8ac4d08151b8f1f779841e4d5137ac) starts instead from all components of the wheel through 19. A gap larger than ten is a barrier. Additional prime screens delete one residue class at a time and can split a component or shrink it, never join two. When a component saturates a prime, its admissible subsets occur in the children of at least one deletion choice.
+
+The exact locally admissible maximum is 75 sites, with three words up to reversal (all have physical span 450). This bounds actual odd-prime runs unconditionally, but attaining the 75 sites with consecutive primes is only conditional on Dickson. Every admissible cap-ten word with 70–75 sites has a binary normalized apex, giving an unconditional binary collar at depths 68–73 for actual cap-ten windows. It gives no assertion about an unrestricted left wall or about the earliest binary cutoff.
