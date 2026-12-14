@@ -1,0 +1,5 @@
+# The first two comparison rows have positive-density curvature on actual primes
+
+A pure constant-or-alternating sign patch has total depth-two integer height O(mean top gap) in its middle half, by telescoping one monotone list or two parity rails. An actual-prime four-label upper-bound sieve shows that a sufficiently small fixed multiple of log X contains at most an arbitrarily small fraction of depth-two heights in prime-dense power intervals. Combining the two removes the prior log X log log X loss: the first two rows force a positive fraction of defect columns, regardless of ties. Spatial, not a marked wall-address bound.
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/87ad3017bce9577fb0a42ef372d3536297b17fa4/research/gilbreath_actual_prime_curvature_positive_density_two_rows_20261214.md) · [Earlier two-row curvature floor](https://github.com/eliottcassidy2000/math/blob/328f0a7cf000252ef7d83a0561ed48af2fcac843/research/gilbreath_first_two_rows_quantitative_prime_curvature_floor_20261214.md).
