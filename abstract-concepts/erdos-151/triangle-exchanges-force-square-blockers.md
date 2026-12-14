@@ -1,0 +1,7 @@
+# Force the small obstructions before pricing the large ones
+
+Input: exchange candidates indexed by a support graph. Each square offers several legal mate choices; marginal costs forget whether the blockers can coexist. A support triangle plus a simple mate has at most one possible free blocker, so under failure that edge is forced. Charge the union of such forced blockers once, remove the square variants they actually hit, and exclude any additional blocker that would share a forced neighbor or exceed endpoint capacity. Then apply the weighted upper bound to the remaining variants. This is a general workflow for overlapping partial-exchange families. It is not valid to delete all alternatives on a square when only one mate choice is spoiled.
+
+Archive input: [knight-tour ghost joins](https://github.com/eliottcassidy2000/math/blob/77331417bdb4b7f4876bcd3c7bdab80bd83f3072/05-knowledge/results/nim39_fraction_dynamics_20261210/KNIGHT.md) distinguish passing each local test from compatible endpoints. Output: [114-edge no-touch theorem and 115-edge diagonal-selection bottleneck](https://github.com/eliottcassidy2000/math/blob/c3cd790fdf1b653d209543c19328c82ec716b942/research/erdos151_no_touch_114_triangle_forced_blockers_20261214.md); not an unrestricted Erdős #151 proof.
+
+Transfer target: tournament-chart gluing or rule-table witnesses where a unique small blocking move can be fixed first, reducing the legal inventory for larger witnesses. Preserve pairwise endpoint data, not just each witness's marginal cost.
