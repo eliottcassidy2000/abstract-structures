@@ -1,0 +1,9 @@
+# A wall 1 excludes every orange output after a bounded last payment
+
+**Carrier:** a marked larger-parent route, the depth at which its current integer height began, and the maximal contiguous run on its birth row divisible by that height and containing the actual height mark.
+
+**Mechanism:** While the route pays zero, each new extreme site is forced divisible by the current height. A marked run of length L at birth depth r therefore bounds the next positive payment by row r+L. Positive payments strictly reduce height, so a DAG of (birth row, integer height) states bounds the last payment for every allowed raw cap, with no turn-by-turn enumeration.
+
+**Anchor:** If the last payment was by row B, an eventual orange wall arrival of height h>=2 has an entirely h-divisible base in row B. Its supporting cone contains every earlier wall address between B and the arrival. A measured integer 1 anywhere there is impossible. This does not assume the arrival was the first failure, and a black bit by itself is not enough.
+
+**Exact replay:** on the first 2^20 actual prime half-gaps, origin cap 15 needs only 96 full shallow rows. All last payments are by 105, and the wall is 1 there (ending prime 593); the short earlier segment is binary directly. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/daf4e4c838ba1b9aa057f7192acda0214ed159f9/research/fermat_gilbreath_last_payment_anchor_small_origins_20261214.md). Compare [Shannon’s exit-residue envelope](https://github.com/eliottcassidy2000/math/blob/98e0924f08198ffe891d22a460dc2f0844e256c0/research/gilbreath_marked_divisor_plateau_deadline_envelope_20261214.md) and [Euler’s positional lift](https://github.com/eliottcassidy2000/abstract-structures/blob/39b41733c194aaba5695a1a4cbdcd3fcd44a5a66/cards/marked-ray-escape/gilbreath-divisor-plateau-position-lift.md). The limit is the lack of infinite bounds for these marked runs, not the orientation of XOR alone.
