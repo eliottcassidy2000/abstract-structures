@@ -1,0 +1,19 @@
+# A matched seam can reset before either folded track is known
+
+Combine the [signed charge ledger](https://github.com/eliottcassidy2000/abstract-structures/commit/8fd7f1f18af5532ced861bc0715819d8af04110a) with the [nonlinear sorting law](https://github.com/eliottcassidy2000/math/commit/b8e519d34976c7d3b8487864be9f4e258a8013f6). Split two driver words into possibly different prefixes and a physical common suffix. Suppose their inputs equal their respective prefix charges minus a common deficit d≥0 (and both inputs are nonnegative). At the suffix entrance, the two heights are in the same arithmetic progression
+```
+I_d = {d mod 2, d mod 2 + 2, …, d}.
+```
+Indeed each prefix map is 1-Lipschitz, vanishes on its charge, and has final parity equal to input minus charge mod 2. This gives a uniform comparison certificate even without knowing the two prefix itineraries. In particular a matched deficit zero or one never produces a discrepancy, irrespective of either prefix word.
+
+**Exact suffix test on this uncertainty set.** If a progression with step two has endpoints a,b and the next shared driver is e, its image has endpoints
+```
+b' = max(|a−e|, |b−e|),
+a' = min(|a−e|, |b−e|)       if e is outside [a,b];
+a' = (a−e) mod 2              otherwise.
+```
+All intermediate points of step two are attained: along each monotone side of the fold they are consecutive and the two image intervals meet at their minimum if both sides occur. Therefore the test can propagate just the two endpoints. At any stage b'−a' is the exact worst possible discrepancy over the original uncertainty set. As soon as the endpoints agree, every matched pair has merged; this persists under any continuation. This is a stronger simultaneous test than tracing one revealed center and width, and uses the actual common driver word rather than substituting a fabricated one.
+
+**Sharp design cost.** If one is designing a suffix to erase *all* possibilities in I_d, rather than checking the available physical suffix, the minimum length is ceil(log₂(floor(d/2)+1)). One fold has at most two preimages per height, giving the lower bound. Choose e=(a+b)/2 at each step, an integer since the endpoints share parity. This takes a progression of K points onto exactly ceil(K/2) points, proving the upper bound by iteration. No claim is made that these drivers can be chosen in the prime array or that every member of the uncertainty set can be realized by a specified pair of prime prefixes.
+
+This supplies a concrete join between the two previously separate techniques: subtract the signed charges to bound the full set of possible first turns, then propagate the exact interval image until it is a singleton. It does not require the actual prime-gap array to be globally capped, but it still needs physical common drivers and an anchored comparison to apply to Gilbreath.
