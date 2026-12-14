@@ -1,0 +1,5 @@
+# Odd-margin involutions transport even-cut noise codes
+
+An odd-total mod-2 anchor has two odd-weight margins. For each margin weight k=2h+1 at size 2t, take I+L⊗J₂, with L a zero-diagonal cyclic h-regular t-by-t board. The matrix is its own inverse, preserves constants and total parity, and each row is a permutation of the margin. After these two basis changes, mixed closed traces are literal edge probes on row-plus-column potentials with even total parity.
+
+**What transfers:** the entire cut distance profile, including erasures and wrong answers. A weight-one anchor gives the reverse reduction for worst-case bounds. Exact one-erasure budget 2n for all even sizes; one wrong bit at n divisible by ten uses 12n/5+1 mixed traces. Both assume the ordinary trace bank is already correct. [Proof](https://github.com/eliottcassidy2000/math/blob/54c8d2904b07fd1db98cd3f453f0b31bcc03bada/research/tied_tournament_seam_even_cut_codes_for_every_binary_anchor_20261214.md); [clean heterogeneous-ring anchor repair](ramified-unit-anchor-mixed-trace-trees.md).
