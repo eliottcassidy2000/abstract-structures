@@ -17,3 +17,7 @@ An interval in a coarser fiber may not overlap any interval in the finer fiber. 
 ## How many first-hit rows survive the complete prefix?
 
 [Exact numerator-four row count](https://github.com/eliottcassidy2000/math/blob/319d400bf4be8706c3430c9909439661bbc04080/research/erdos_straus_full_prefix_complete_m4_and_density_20261214.md): prime rows and compatible 3q rows exhaust the fixed +1 construction. A dimension-3/2 sieve bounds incompatible 3q indices by O(K/(log K)^(3/2)), so the number of forceable first rows through K is (8/3+o(1))K/log K. This is a count over row indices, not over the actual input primes realizing them.
+
+## A fixed row, many numerators, one common prime
+
+[Ordinary predecessor-distance lcm and synchronized Type II lifts](https://github.com/eliottcassidy2000/math/blob/8ea158c6390a49d667a430eb8957418519bde9fc/research/erdos_straus_fixed_row_numerator_periodicity_and_simultaneous_lifts_20261214.md): the terminal overlap is gcd(mY−1,lcm(1,…,Y−1)), so the successful numerator classes are periodic. Only rows 1, 2, 3, 4 and 6 are attainable at every numerator. Growing a fresh prime power along an exponent period preserves the same primitive pair; a single reduced CRT class then realizes any finite group of those numerators at the same row and input prime.
