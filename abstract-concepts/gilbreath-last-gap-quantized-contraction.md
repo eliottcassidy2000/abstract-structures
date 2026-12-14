@@ -1,0 +1,5 @@
+# Price endpoint displacement by contractions at driver crossings
+
+In a fixed right-edge fold, two trajectories never separate further. At a strict crossing of a driver, the loss of separation is twice the smaller output. If the whole lower chart agrees mod H, each loss is an exact multiple of H. With matching input labels mod 2H, the next lift differs precisely when the total loss in H-units is odd. At the smallest displacement 2H, the only possible lift-changing pattern is one strict crossing with output pair (H/2,3H/2). The depth-seven and depth-eight witnesses use prime replacements, but omit the immediate successor. [Proof and finite exclusions](https://github.com/eliottcassidy2000/math/blob/3741c177d87eba6a088d2a25aa646c2e428824b7/research/gilbreath_last_prime_minimal_displacement_contraction_20261214.md).
+
+Related: [staircase address versus survival](gilbreath-staircase-address-survival.md) and [first-hit ledger](../concepts/fixed-fiber-ledger/README.md). This does not prove a constraint on the next prime.
