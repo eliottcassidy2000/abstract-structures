@@ -1,0 +1,17 @@
+# The coprimality graph is the exact universal collision graph
+
+The [joint auxiliary collision 871](https://github.com/eliottcassidy2000/math/commit/8eb9c0475d21ac727db3162616c6d158f206c2bb) and [reciprocal markers](https://github.com/eliottcassidy2000/math/commit/c2343152bb82a1c7ea9971f250ba5998f1f2ac34) suggest a dual question: which *visible sublists* are safe for every auxiliary bank, without choosing markers?
+
+Let D be any finite family of positive integers d≡3 mod 4. Allow a bank of pairwise coprime auxiliary **atoms** B_i≡1 mod 4, coprime to all of D; they need not be prime. Multiply each d by all prescribed nonnegative bounded powers of these atoms. The two lists w and 2w+1 are then collision-free for every such bank and every exponent box **iff every pair of distinct d,d' in D has gcd(d,d')>1**.
+
+**Sufficiency.** A common prime of d,d' divides both w,w' and cannot divide w'−2w=1. A repeated visible address cannot collide with itself either. Within one list, the original visible address is recovered by stripping the auxiliary prime support, and then the exponents by pairwise coprimality.
+
+**Necessity.** Given coprime d,d', solve d' C' − 2d C = 1 with C≡C'≡1 mod 4. For example solve for C modulo d' and impose C≡1 mod 4; C' is then automatically 1 mod 4. The positive solutions form an affine progression C=C₀+4d' t, C'=C₀'+8d t. For a prime ℓ dividing a visible address, if ℓ divides d or d', one of C,C' is automatically nonzero mod ℓ and the other removes at most one class. Otherwise both coefficients are units and at most two classes are removed; all tested primes are odd. CRT therefore gives arbitrarily large positive C,C' coprime to the whole visible bank. They are coprime to one another because their linear combination is 1. These are legal auxiliary atoms, and already at exponent 1 force a collision. This converse is unconditional for composite atoms; it does not assert the coefficients are both prime.
+
+**Unbounded-depth consequence.** Keep every eligible divisor address divisible by a fixed visible port a_1, with no cap on either visible or auxiliary depths. Then there are no collisions for *any* auxiliary bank coprime to the visible ports, even when the characters are unspecified and the auxiliaries are 5 mod 8. With visible bounds e_1,…,e_k and usual odd total visible exponent, the number of rows is
+```
+[e_1 ∏_{i>1}(e_i+1) + 1{e_1 odd and all e_i (i>1) even}] · ∏_j(f_j+1).
+```
+Indeed the first range is 1,…,e_1 and its alternating sum is −1 if e_1 is odd and 0 otherwise. This retains a fraction tending to one as e_1 grows, up to the exact parity correction. The unconditional guarantee needs a common factor between each pair of addresses, not necessarily one common factor for the entire sublist. For example on three independent visible ports, addresses with respective supports {1,2}, {1,3}, {2,3} (with one exponent 2 on each pair to make the total odd) require no common port but are universally safe.
+
+This is a genuine graph dictionary: cliques in the common-factor graph are precisely the lists that need no arithmetic separator against arbitrary coprime auxiliary atoms. The companion denominator identities are the same as in the [two-list construction](https://github.com/eliottcassidy2000/abstract-structures/commit/727758a17595b8146a4138d166b9b4e646d7393c). Collision exclusion holds whenever the divisors are present; imposing selected hits and misses on infinitely many prime inputs is a separate problem.
