@@ -61,3 +61,4 @@ One canonical directory per mathematical mechanism; add related experiments and 
 - [Erdős #25 rational-anchor phase screens](../abstract-concepts/erdos25-rational-anchor-phase-screens.md)
 - [Arbitrarily short rational elliptic RH windows](../abstract-concepts/elliptic-local-rational-sign-arbitrarily-short-window.md)
 - [Product Ferrers profiles and countable prime banks](../abstract-concepts/erdos25-product-ferrers-profile-brackets.md)
+- [Quantitative divisor covers for bounded marked overlaps](../abstract-concepts/erdos25-marked-overlaps-quantitative-divisor-covers.md)
