@@ -13,3 +13,7 @@ All proper faces can agree. One marked joint equation reads the missing directio
 - [Signed sieve interactions from bipartite residue covers](signed-sieve-bipartite-covers.md): a graph test for the sign and vanishing of every local mixed log factor.
 
 - [Mixed cube-root Schur packets](mixed-cube-root-schur-packets.md): shared cubic phases fill mixed strata, and cross-stratum equations can beat separate packing.
+
+### Signed mass before prefix padding
+
+For a two-sheet cycle trade the largest-prime high slice sums to zero in the other direction. Price its *positive* mass in multiples of the largest prime before restricting its support. This removes the separated-prime hypothesis in the exact first fractional cost and retains the unique oriented witness. The sitewise maximizing direction is another genuine mark: [three sheets can have quarter cost](https://github.com/eliottcassidy2000/math/blob/e1642a6dd7aba3a68e06b068203989611121a0fd/research/mixed_prime_quarter_cost_three_axis_trade_20261214.md) even when the maximum of direction totals has only a half. [All-pairs proof](https://github.com/eliottcassidy2000/math/blob/965d37bb734f2472487d073f35611043c7065b37/research/mixed_prime_two_sheet_first_fraction_all_pairs_20261214.md). Next test: first quarter-degree lower bound, not an inference from the two-axis theorem.
