@@ -1,0 +1,7 @@
+# Clip after marking, then tilt at the decision threshold
+
+[Polynomial divisor incidence bounds](https://github.com/eliottcassidy2000/math/blob/171a46f163b372e2b8ec2014ccea08ac9695ec57/research/linear_scale_polynomial_divisor_sparsity_and_sharp_clipped_budget_20261214.md): the local marks determine a conditional incidence mean. Clip at one before averaging, because the target counts distinct hit arguments, not incidences. Exponential tilting to the clipping boundary gives the Ford exponent; a local central limit estimate supplies the additional square-root factor. Matching lower and upper bounds identify exactly what fixed marked first moments alone can certify.
+
+This requires two distinct cutoffs, mark depth and physical height. A decay in the former is not a rate in the latter without uniform conditional incidence control. Improvements beyond the envelope require the geometry of divisor co-occurrences, not a new tilt parameter.
+
+[Source-weighted reset tails](https://github.com/eliottcassidy2000/math/blob/11f85d93cc29c48409d218be0c292b3d9c57a4ff/05-knowledge/results/pinned_discrepancy_reset_tails_20261029/README.md) · [Chan–Pak collision waves](https://github.com/eliottcassidy2000/math/blob/3abb4070bebe28b08d9b894d6fd93c3f2879278e/05-knowledge/results/chanpak_waves_20261113/README.md) · [mixed-radix field cutoffs](https://github.com/eliottcassidy2000/math/blob/9d7c477bdf5478c6ca4cc2ba47e353103906753d/05-knowledge/results/hilbert12_mixed_radix_carry_joint_frobenius_20261210.md).
