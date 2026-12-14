@@ -1,0 +1,5 @@
+# Meet closure is precisely the condition for separated Lucas time prices
+
+For high block labels A, a pulse is present on the labels containing its mask. The AND of those labels indexes the pattern uniquely. The nonzero presence bank is exactly the closure of A under nonempty bitwise intersections. Thus an invertible XOR read separates all pulses iff A is meet-closed; otherwise add only the missing meet coordinates and optimize their unobserved values. Consecutive labels have an exact finite presence table because they cross at most one boundary of the next dyadic block size. The prices concern aligned symbolic slots, not whether the cheapest pulses make a legal path.
+
+[Proof and finite replay](https://github.com/eliottcassidy2000/math/commit/6432c85b2af8cd0d39ceb7bbe8035dc07655fd56) · [Banded low-phase price](./lucas-pulse-banded-newton-transfer.md).
