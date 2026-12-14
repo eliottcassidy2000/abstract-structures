@@ -1,0 +1,5 @@
+# A hyperbolic fraction bank can survive collisions in the mean
+
+The [variable-square witness bank](https://github.com/eliottcassidy2000/abstract-structures/commit/bf44bb3e82da17ead005ecd1df8efd19881a125c) rules out modular collisions by staying inside a square. The [hyperbolic bank](https://github.com/eliottcassidy2000/math/blob/3eb5f53c6e28790ceaffceb0db07cc2952191771/research/erdos242_hyperbolic_fraction_bank_distinct_row_mean_20261214.md) permits all reduced pairs of product at most m^beta. A collision makes the two cross products differ by a nonzero multiple of m, but their product is at most m^(2beta). Weighted by inverse lcm of the occupied divisors, these possible coincidences cost o(1) across the trimmed family for beta<1.
+
+The arithmetic mean retains the whole logarithmic triangle, double the area of the balanced square with the same maximum product, and counts distinct rows rather than merely formal contacts. The collision estimate is averaged over primes, not uniform in the CRT cell, so it does **not** give the same gain in an exceptional-set exponent. This separation is the useful lesson for multiplicative selection problems.
