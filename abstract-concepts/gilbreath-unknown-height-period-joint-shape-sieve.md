@@ -1,0 +1,5 @@
+# Unknown periodic heights are a low-dimensional joint constraint
+
+Overlapping fixed-depth fold cones each pivot on a new rightmost gap with coefficient ±1. After fixing the signs and d−1 normalized initial gaps, the entire block of height reads determines the top gap shape modulo common translation. A k-block with a height period P has only P independent height values, even when the heights must be inferred rather than prescribed. Averaging the tuple sieve along the common gap shift preserves the savings from those k−P constraints.
+
+[Proof, prime replay, and interval consequences](https://github.com/eliottcassidy2000/math/blob/cd06dcc56fc123fee5df53c9ae64a8acae443ee5/research/weil_gilbreath_actual_fixed_depth_exact_height_periodic_run_sieve_20261214.md). For fixed d,P the longest exact periodic-height run in an H-window of polynomial physical length is O(H/log^A X) for any fixed A. A modular residue period is weaker; the same arbitrary logarithmic gain is not asserted for it. Constants depend on the fixed depths and periods. Neither sign coherence nor an upper cap on prime gaps is assumed.
