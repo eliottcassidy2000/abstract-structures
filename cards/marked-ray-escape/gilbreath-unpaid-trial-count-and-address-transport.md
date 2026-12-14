@@ -1,0 +1,5 @@
+# Count unpaid ray addresses, then keep the relevant mark
+
+If E_j is the excess level count at j+1/2 for a fold and S is the sum of its drivers, the exact number of integer trial seeds in [0,S] above height H is sum_(j>H)E_j+ceil(E_H/2). The half-band correction comes from endpoint half-cells. This counts how many trial gaps survive an adaptive suffix's available budget without finding their addresses.
+
+A transferable failure test: two actual prime launches on the same wheel through 13 have the same half-gap, ordered driver parity and full excess profile, but their gap 3 arrives at heights 2 and 0 respectively. An algebraic two-well exchange gives a family of such folds: swap one transported interval for two copies of another, preserving the entire profile while relocating unpaid addresses. Keep the input-side transport mark, not another unmarked height moment. [Proof and actual prime witnesses](https://github.com/eliottcassidy2000/math/blob/fdacc8943a7c40fa59478551ed6740c1cba73994/research/gilbreath_exact_unpaid_apex_count_and_wheel_address_alias_20261214.md).
