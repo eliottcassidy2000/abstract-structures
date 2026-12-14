@@ -1,0 +1,5 @@
+# Unordered intersection budget for long prime-gap tuples
+
+In a truncated prime sieve, each intersection uses a set of primes rather than an ordered list. Count its CRT rounding costs by sum_(j≤r) (ky)^j/j!, where k is tuple width and y is the upper prime cutoff. With r proportional to k, the factorial cancels the otherwise spurious log k cost. Pay collisions by their actual multiplicity in the pair-difference product, not by the total tuple width. Charge large first gaps to their disjoint actual prime intervals.
+
+At k=floor(log X/(8 log log X)), the tuple argument on actual prime labels above the finite wheel gives O(X exp(−4k/25)) starts of k−2 exact ±2 gap changes, without a gap cap. More generally the prime-band endpoint, cutoff degree, and tail exponent satisfy two explicit strict inequalities. [Proof](https://github.com/eliottcassidy2000/math/blob/edd1b8fde062ac3a4f1372e5921f5364d3bd195d/research/gilbreath_cold_near_log_tail_bonferroni_tradeoff_20261214.md). This is a sparsity bound, not an exclusion or a wall theorem.
