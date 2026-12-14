@@ -1,0 +1,11 @@
+# A palindromic shear needs only one half of the residue wheel
+
+Combine the [fixed-entrance shear](https://github.com/eliottcassidy2000/math/commit/321be9e74dffbf9b407326f46881203f502ccfed) with the [folded residue quotient](https://github.com/eliottcassidy2000/math/commit/ed9ecdf34676dc39c881dfd3cf1a43c74af98b27). For a palindromic row of n half-gaps g, write A_j for the sum of the first j entries, T=A_n, and take the shear adding t to each gap. At an odd prime q, translate the actual offsets 2(A_j+jt) by −(T+nt). The translated offset at j is
+
+    ρ_j(t)=2A_j−T+(2j−n)t,
+
+and ρ_(n−j)=−ρ_j. Thus the wheel fails exactly when the values of min(r,q−r), with r the representative of ρ_j mod q for 0≤j≤floor(n/2), fill all (q+1)/2 folded classes. This is a quotient of the arithmetic condition, not a replacement for the fold window. In particular each nonzero witness kills a *pair* of residues, while a zero witness has no partner. If n is even the middle vertex provides zero for free; if n is odd, every bad shear must make one of the paired radii zero.
+
+The odd-width case gives a stricter way to generate candidate bad shears: for every j<(n+1)/2 with 2j−n nonzero mod q, include the single root of ρ_j(t)=0; if the slope vanishes, that radius either never contributes or is identically zero. Evaluate the remaining folded coverage only on this union, unless an identically zero radius makes it the entire field. When q>n no zero slope can occur, so at most (n+1)/2 shear classes can be bad. If q=n+1 is an odd prime then n is even; in that case the wheel fails exactly when the non-middle radii are all nonzero and no two are equal up to sign. For this critical modulus the test is equivalently the nonvanishing of the product of the non-middle ρ_j and of their pairwise differences of squares, evaluated in F_q.
+
+Finally a fixed normalized entrance admits two equal-image first drivers related by reflection about its midpoint. Compute the wheel residue masks only on this two-element pair if exact first-image preservation is required; preserving just the terminal height permits the full interval of the cited shear test. The symmetry here cuts the work of evaluating wheel admissibility and shows which missing class is fixed by the midpoint. It says nothing about actual consecutive-prime occurrence.
