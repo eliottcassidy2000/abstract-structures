@@ -1,0 +1,7 @@
+# A saturated low digit makes a path one signed register
+
+**Operation.** Put the quadratic product sum of adjacent signs in a carry-free low digit. The maximum forces each edge product to be +1, so an entire connected path becomes one ± sign rather than a string of ternary choices. Higher digits count repeats of marked fiber sizes. Each internal site is read twice but each endpoint once; pair the two endpoint tags to replace one internal occurrence without adding a size.
+
+**Independent guards.** For a cap-one triangle cactus with private unit pages, every score edge has a unique page. Unmovable page-to-page links can connect components without changing any sign coefficient. A reservoir's sign can be tested jointly from the score and the length-weighted balance.
+
+**Smallest informative contrast.** With bounded actual degree and a small size alphabet, components of movable degree one have bounded marked types and admit fixed-parameter decision and witness recovery. The same alphabet permits exact-score hardness at movable degree two by its long unanimous paths. The statement is about a physical exact score, not an extremal triangle conjecture. [Proof](https://github.com/eliottcassidy2000/math/blob/330047eb012387f1729a73dfad092a2283cd5e10/research/erdos600_exact_score_path_forest_k_plus_one_alphabet_20261214.md).
