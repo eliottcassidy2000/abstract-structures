@@ -7,3 +7,5 @@ The finite weighted bill is at most the asymptotic unweighted Turán-system dens
 **Failure case.** No constant-factor equality between integral and fractional costs is implied; even a triple packet shows a strict gap. At the exact transition the resulting weighted summability criteria differ. This controls the cost of a specified divisor certificate on one board, not arbitrary activation effects or unrestricted #25.
 
 **Next test.** Compare the two bills at the boundary, or quantify soft coverage with a small allowed mass of missed rows without conflating that mass with the guard union's Haar excess.
+
+**Soft boundary follow-through.** [The unchanged zero-digit board admits a summable integral bank](https://github.com/eliottcassidy2000/math/commit/5970dadd5abf7d0fd7c6f474da9a3dde99f55807) at the undecided exact width. The bank catches all overfull packets (one extra positive flag), and leaves at most a fraction 2 exp(−D/(log D)^(1+η)) of k-set weight per late plateau. This is not all-row coverage: the overfull part uses the guard's divisibility into the actual integer, not into every witnessing modulus, and the exact-k defects are not shown empty.
