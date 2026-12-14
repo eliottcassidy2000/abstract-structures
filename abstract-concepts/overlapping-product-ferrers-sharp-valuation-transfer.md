@@ -1,0 +1,7 @@
+# Overlapping product-Ferrers profiles can be glued with near-linear error
+
+For r distinct integer shifts, compare the valuation arrays of one Haar integer with those of r independent Haar integers. Outside primes dividing a shift difference, either no shifted valuation is positive or exactly one is. The active-cell likelihood ratio is (1−1/p)^(-(r−1)). Its joint L^s norm costs at most O((log(s+2))^(r−1)), so an independent-product error δ becomes at most O(δ [log log(e^e/δ)]^(r−1)) on the actual shared integer. Requiring one positive coordinate at every small good prime shows that order is sharp.
+
+**Use in #25.** The product-Ferrers upper rounding gives independent error (r−1)/L using at most L^(r−1) rectangles. Transfer the excess before evaluating the rectangles along the integers. This proves logarithmic density equal to joint Haar even with arbitrarily overlapping prime supports, provided the shifted-multiples representation and its coordinate-wise chains are given. [Proof](https://github.com/eliottcassidy2000/math/blob/2be85f38180d1d7b2d63609bfdd154ba318f466f/research/erdos25-overlapping-product-ferrers-sharp-haar-transfer.md). Finite unions of rectangles remain logarithmically approximable along the integer diagonal by marginal periodic approximation, not by assuming independence.
+
+**Failure mode.** Distinct shifts are essential to this likelihood comparison; it is on valuations, not full p-adic coordinates. Arbitrary incomparable nonproduct profiles remain outside the hypothesis, and this does not settle Erdős #25.
