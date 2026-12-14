@@ -1,0 +1,9 @@
+# Opposite valuations decode the two ends of a prime difference cone
+
+[Actual consecutive-prime realization and proof](https://github.com/eliottcassidy2000/math/blob/f415d18f0e0745424d9a3f0900ae56396d5b15fb/research/gilbreath_actual_prime_two_ended_valuation_register_20261214.md). Compare [the dimension-uniform inversion card](gilbreath-dimension-uniform-inversion-sieve.md).
+
+There are three different orders on the same finite candidate bank. Real size grows to the right so the rightmost endpoint fixes the comparison sign at every depth. The p-valuation grows to the right so the left endpoint fixes the normalized p-unit. The q-valuation decreases to the right so the right endpoint fixes the normalized q-unit. On the selected consecutive-prime subset the pair of valuations recovers the cone endpoints; the first digits of the two units can be planted independently at their respective vertices. Only the p-unit acquires the sign of the signed difference's leftmost coefficient.
+
+Use this card when a local color claim would require ergodicity at every address. The packet can live on one residue class for as many fixed moduli as desired, have strictly positive entries, and sit inside a constant physical span arbitrarily far out. A bound on all translated runs needs a scale or an anchoring condition. This does not obstruct asymptotic density estimates or address the original first column.
+
+An exact transfer to another system requires additive localization whose leftmost and rightmost terms have unit coefficients, and a realization theorem that is hereditary under taking subsets. Formal CRT marks alone do not realize geometric or tournament examples.
