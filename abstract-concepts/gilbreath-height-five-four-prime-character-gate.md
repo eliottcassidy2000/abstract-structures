@@ -1,0 +1,5 @@
+# A four-prime residue gate on a height-five Gilbreath route
+
+A hot wall arrival from a half-gap of height five must spend 1 twice, carry height three from row two to the last odd Rule 90 row, spend a final 1 there, then carry height two. The middle bridge has an all-multiples-of-three support in row two. The ordered mod-3 prime labels rule out a row-two multiple, independent of signs, whenever they contain a triple repeat touching a switch in four places: 0001, 1000, 1110, 0111. Thus a bridge support requires a constant word or no triple repeat. The mod-4 labels supply Rule 90 and say *how long* the candidate window must be. Neither reduced label alone gives the test.
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/6de555bd71c11b29a600c4e56e6bf51de13b1e24/research/gilbreath_height_five_quadratic_character_four_prime_gate_20261214.md): actual primes through 19,999,999, only six early residues-only candidates, all settled by direct differencing through 53. This does not prove a relation between the two labels in infinite consecutive-prime prefixes. See also the [constant-run strip tests](rule90-constant-wall-runs-exact-strip-tests.md).
