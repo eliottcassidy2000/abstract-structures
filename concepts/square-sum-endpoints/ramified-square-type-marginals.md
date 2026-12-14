@@ -1,0 +1,5 @@
+# Uniform endpoint marks without a uniform edge law
+
+Retain one endpoint's residue and split the divisor z−x by its share of the ramified prime. Each share gives the same radial incidence measure: the multiplicative change of divisor coordinate cancels the scale of its inverse weight. A unit endpoint yields one share, and a divisible endpoint yields exactly two shares reaching another square type. So the inter-type degree sequence is uniform even without an equidistribution theorem for the full joint residue tuple.
+
+This is enough to price cuts on a small quotient. On a triangle, uniform degrees force equal edge weights. On a wheel, they fix only spoke and rim totals; rotate a cut to use precisely those totals and no finer premise. [Exact mod-5 and improved mod-11 cuts](https://github.com/eliottcassidy2000/math/blob/447f9e1c04ca7e5a29e56836b1fb13c0e0ea32c6/research/square_sum_ramified_prime_square_type_marginals_and_wheel_cut_20261214.md). A quotient estimate is not an unrestricted MaxCut or an independence result.
