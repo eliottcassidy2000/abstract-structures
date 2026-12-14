@@ -1,0 +1,5 @@
+# Growing a wheel changes the objective from returning to packing
+
+[Exact formula and expansion](https://github.com/eliottcassidy2000/math/commit/21d98c5b7705be329ef7731f11c98410db63d3d0). Follow the [fixed-wheel maximal-run cut](gilbreath-periodic-motif-seam-edit-price.md). For fixed 6,6 interiors and editable positive multiple-of-three terminal half-gaps, each legal motif head consumes a minimum spacing of 15. The mod-5 phase removes all possible short conflicts except 6 and 9, forcing alternating paths. Modulo 7 caps the path width at six. Consequently the maximum-density packing is an exact alternating sum of finitely many CRT tuple densities, rather than just a sieve inequality.
+
+The first two mean-length terms have orders log³ and log² of the wheel cutoff. Untouched seams, requiring a disjoint six-site offset set, have fraction of order inverse log cubed in every period-wheel length minimizer. A local exotic return can be optimal on one wheel without surviving almost anywhere through the growing wheel. No claim of actual prime occurrence or cooling is made.
