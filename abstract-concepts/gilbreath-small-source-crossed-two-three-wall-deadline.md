@@ -1,0 +1,7 @@
+# Cross the mod-two wall deadline with a mod-three cone
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/a478293dbbd1c48ce5a2eded15a15adc7e6cdd8e/research/gilbreath_small_origins_mod_three_and_last_charge_blackout_20261214.md).
+
+A surviving height-five top half-gap must start by paying 1,1 and reach height 3 in row two. A zero-debt height-3 path requires its entire row-two support divisible by 3, by the signed triangular sibling transform. If it stayed height 3 all the way to the actual wall, that support would contain the initial 1; impossible. To reach height 2 it must pay exactly one more unit. The black/white wall forbids paying that last unit before the final parity reset. Just before paying it, the height-3 cone has to span a definite initial strip in row two. One named cell there, not divisible by 3, excludes the route. The latest odd wall depth s and trailing width w suffice if a nonmultiple lies at q with w≤q≤s−2. Long white runs and larger heights remain open.
+
+Retrieve with [unimodular route gcd](gilbreath-unimodular-toll-route-gcd.md), [cap-two reset horizons](../concepts/guarded-computation/gilbreath-cap-two-no-hidden-cancellation.md), and [common borrow cut](gilbreath-terminal-cut-common-borrow-register.md). Those are different ways to certify which early strip must be read.
