@@ -1,0 +1,5 @@
+# Covariance sees an exact overlap, not the entire support
+
+**Theorem.** For bounded-rank delayed congruence rows, it is enough to bound the size of the exponent menu at primes shared across different supports. Exact common-coordinate projections control the cross-support variance through a pointwise packing estimate. For identical supports use an exponent convolution instead, which handles any private-prime depth. [Proof](https://github.com/eliottcassidy2000/math/blob/772b42062cc1996a559230527d0226adcde82408/research/ramanujan_erdos25_bounded_rank_finite_shared_exponent_menus_20261214.md).
+
+**Do not erase the row mark.** The dual cover buys small projected boxes, but these are *not* automatically activated in the arithmetic problem. Retain the original rows incident to finitely many bought boxes, move only their shared primes into the core, and induct on the remaining rank. Dropping the row mark would add false exclusions. The finite menu only matters on overlap coordinates; imposing it on private fibers would miss a strictly larger class.
