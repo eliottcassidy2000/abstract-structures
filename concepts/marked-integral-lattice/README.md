@@ -9,3 +9,7 @@ Evaluate in a common Newton basis. Divide out the forced factorials; retain all 
 All proper projections can agree while degree-D joint precision loses kD extra digits. [Source](https://github.com/eliottcassidy2000/math/commit/c32339b42f1c827212b5e5b6be84154a300d83fd)
 
 [Originating atlas entry](../../cards/kaczynski-observation-gluing-atlas.md).
+
+### Witt content, marked direction, and a wild query
+
+Fixed-point ghosts on inertia-fixed Tate torsion give the content of the local Kummer vector. The rational extension gives its direction, not its scale. Over odd \(p\), the two recover split Tate thickness together. All tame fixed-point counts can miss unbounded thickness, even with a uniform Tate lifting multiplier of one. A wild probe that kills the unit direction while keeping a uniformizer Kummer character primitive reads the missing valuation to any prescribed depth. [Proof and comparison with Adkins's common multiplier](https://github.com/eliottcassidy2000/math/blob/a7baaa89bf4a66051553a279a289ac733bcd223d/05-knowledge/results/kaczynski_witt_tate_tame_blindness_and_wild_probe_20261214.md).
