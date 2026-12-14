@@ -31,3 +31,5 @@ Fixed-point ghosts on inertia-fixed Tate torsion give the content of the local K
 [Diagonal repair flag and exact census](https://github.com/eliottcassidy2000/math/commit/e45524cef202e15976d434365104f96dd7483cc5): the coordinate support graphs of subfields classify which diagonal masks leave a top-bit ambiguity. One anchor-dependent ordering repairs at every proper prefix rank; in composite rank no ordering works uniformly across anchors. This is a fixed-basis support result, not the all-symmetric mark census.
 
 [Universal diagonal erasure banks](https://github.com/eliottcassidy2000/math/commit/302efad70489671f3f1310f4cd40f4e41ffb8f79): for weight-four masks a quadratic Gauss sum gives the sharp two-survivor budget in ambient rank divisible by four. On eight sites, the three-survivor problem becomes pencils of lines in the Klein quadric and admits exactly twenty marks.
+
+[Complete eight-site survivor spectrum](https://github.com/eliottcassidy2000/math/commit/2ff9a8a0d53f07afd0d304a3eea07f3de428781c): pencil multiplicities unify the exact bank maxima for two through seven surviving marks: 5, 20, 35, 40, 55, 70.
