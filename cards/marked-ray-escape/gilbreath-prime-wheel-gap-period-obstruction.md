@@ -1,0 +1,7 @@
+# A repeated gap pattern pays for its prime wheel
+
+A P-periodic actual gap residue patch on an odd prime wheel Q through B gives an arithmetic progression of prime labels on each phase. Once a patch has at least 2B turns, its P-gap step must be divisible by every wheel prime, or two of the labels are divisible by one of those primes. Long patches therefore cost at least Q per completed turn; short patches cost one fault boundary each. With N gaps, sum S and E faults in a shift or fixed template, this gives N ≤ (2BP+1)(E+1)+2PS/Q, hence a polynomial defect floor for suitable wheels at sublinear P. It uses the mean gap, not the maximum.
+
+This is specific to the top gaps (or the joint wheel in the immediate first difference for P=1). Quadratic offsets j(j+1) have gaps 1,2,… and a zero second row, yet every finite packet is admissible because a quadratic omits residues at each odd prime. Trial division verifies an actual finite packet with seven such gaps. Arbitrary length prime realization would require more than admissibility.
+
+[Proof and finite replay](https://github.com/eliottcassidy2000/math/blob/ef03868fe743190a1bef092d6906d355269f5065/research/gilbreath_actual_gap_wheel_period_obstruction_and_quadratic_barrier_20261214.md).
