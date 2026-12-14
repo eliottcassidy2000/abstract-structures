@@ -1,0 +1,5 @@
+# Bounded exact-height runs are charged to mean gaps
+
+The dimension-explicit tuple sieve needs only a positive fraction of launches with a cheap first d-gap prefix. A mean-gap budget supplies those prefixes even when other gaps in the run are large. All subsequent gaps are counted through the newest-gap inverse and its at most 2^d branches per height. Thus at fixed depth and alphabet size an actual run of length R forces mean input gap at least exp(c log R/loglog R). Summing overlapping run spans then gives nearly-polylogarithmic cutoffs for almost all starts without assuming Cramér.
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/70986a9c11c0b7f80729682d2cb55266e827eb87/research/weil_gilbreath_bounded_height_runs_mean_gap_cost_unconditional_20261214.md). A deterministic bound uniform in the launch uses the measured local mean, not a Cramér bound. This is about at most K distinct integer heights per run, with no periodic order required. It does not constrain arbitrary fixed-modulus color runs whose heights may vary over an unbounded alphabet.
