@@ -1,0 +1,3 @@
+# Fixed-span robustness as integer flow
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/3d468d2ae6a7b421ed7cc4bb8ce8cac314f0b468/research/gilbreath_marked_sheet_fixed_span_exact_interval_flow_20261214.md). To test the first broken comparison under conserved integer spans, convert gap perturbations to prefix potentials and identify the endpoints of each fixed span. Remaining coordinate caps are directed difference bounds; row margin objective is the dual of min-cost transshipment. Integral potentials decode a sharp first-wall witness even for overlaps. For one span the answer is simply the smaller of the receiving and donating budgets. Exact span conservation is materially stronger than a parity read; it does not ensure all changed labels are prime.
