@@ -1,0 +1,5 @@
+# The extra state in an unbalanced cut knows which bit is biased
+
+Start from the [balanced open/closed sheets](gilbreath-open-closed-bias-exact-hidden-width.md). For a past of length a and future of length b, the open sheet is shifted by the image W of the rectangular consecutive-binomial map. If a<b, a biased even-noise law translated along W cannot span the all-zero auxiliary row: its Fourier quotient varies on W-perp. If a>b, the closed parity sheet can reach zero shift using a **nonzero** old history in the Pascal kernel. The directional one-state terms are [a<b] for divided-bit bias alone and [a>b] for parity bias alone. With both biases, the exact rank is 2^(min(a,b)+1)−1.
+
+A concrete sequential generator changes from raw histories to suffix-offset prototypes in the middle. The exact odd-horizon hidden widths for 2m+1 samples are 2 if both bits are fair, 2^m+1 if one is biased, and 2^(m+1)−1 if both are biased. This is an iid model result. [Proof and 96 cut checks](https://github.com/eliottcassidy2000/math/blob/a81846cae286a15ae5f4f646978c7ec1658454d4/research/gilbreath_rectangular_cut_and_odd_horizon_exact_state_width_20261214.md).
