@@ -1,0 +1,3 @@
+# A shared minus phase forces a companion count, not a shared total
+
+[Proof](https://github.com/eliottcassidy2000/math/commit/cdfc8ac7d395ad892f68cec435ef6a43706a72f0). On the hard progression, simultaneous minus phases at r and 2r+1 force the three distinct centered ratios P, 2r and X/r² at the companion; the factor 3 separates the last two. The triple floor is unconditional and attained. In the large-port count model, carry the 3-adic marks of both rows explicitly: at (P\bmod9) each row excludes at most one digit, so both exact valuations can be imposed. This makes any positive base count independently compatible with the sharp companion floor or its displayed progression families under Dickson. It does not prove a universal successful port.
