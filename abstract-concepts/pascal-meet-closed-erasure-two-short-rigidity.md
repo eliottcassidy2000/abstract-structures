@@ -1,0 +1,5 @@
+# Near-saturated one-erasure Pascal reads collapse to chains
+
+[Proof and 173,200 checks](https://github.com/eliottcassidy2000/math/blob/83fb4d916caea67d671eb29d672bee1a94bef5a2/research/gilbreath_pascal_meet_closed_one_erasure_two_short_rigidity_20261214.md). Read with the [single-erasure atlas](https://github.com/eliottcassidy2000/abstract-structures/blob/04b52b5f83b94228e340b3d6b82ae46b096aad11/abstract-concepts/pascal-optimal-read-single-erasure.md).
+
+For a meet-closed address set, erasing q makes one inverse-zeta column freely toggleable. Its support includes q and all its upper covers. If the protected floor is k−2, there can be at most two dark buckets. Count light and dark entries in the columns, then take meets of competing lower covers. For k≥7 the result is an exact classification: an all-odd chain, and nothing else. The six-lane exception makes the cutoff sharp. A 37-lane one-erasure-protected read at the calibrated nine-bit board must therefore break meet closure. This is not a lower bound of 38 on unrestricted read layouts.
