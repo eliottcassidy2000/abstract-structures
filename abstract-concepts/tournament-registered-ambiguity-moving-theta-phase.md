@@ -1,0 +1,5 @@
+# A moving theta phase in the rare spectral fiber
+
+The [complete registered fiber](tournament-registered-spectrum-fibers-and-balanced-component-repair.md) separates regular-block twins from rearranged constant lines. For a fixed Bernoulli bias p, the second mechanism dominates by a factor exponential in n log n. Its common margin is a pinning of n binomial sums to one integer. Raising the local binomial probability to the nth power keeps an order-one spread and retains the lattice phase rather than washing it out.
+
+The resulting discrete Gaussian is centered at (n−1)p+1/2. Its periodized Gaussian sum is the sharp factor in the ambiguity probability: parity only for fair bits, a periodic or dense phase orbit at a rational or irrational bias. [Proof and numerical check](https://github.com/eliottcassidy2000/math/blob/3f71a4c13d9f28db760397630d9255aec37d70d8/research/ramanujan_tournament_biased_spectral_ambiguity_theta_law_20261214.md). This is an exact finite-observer dictionary in a random matrix limit, not an assertion about a modular-form or Frobenius lift of the tournament itself.
