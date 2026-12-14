@@ -15,3 +15,7 @@ where remaining choices differ by multiples of n. Accordingly this component can
 If no generator is present, use g=m. These conditions are necessary and sufficient: chord checks give all vertex solutions, and their phase variations supply the full subgroup gZ/mZ. For even m a balanced-tree sign count χ may erase the surviving binary phase in the mass; if χ is odd, it still changes the mass by m/2. Thus the odd chord is not just a failed inverse: it yields one explicit parity test and a precisely described residual choice.
 
 For pricing arbitrary edge-label tables, keep the first normalized odd-chord expressions A as additional finite registers, along with all remaining closures and the uncompensated mass Σq_v. Their contributions are linear in the edge labels, so an ordinary min-plus pass prices them; at the end apply the displayed division only in the states where A is divisible. This avoids dividing by two inside the original ring. For odd m one can remove these extra registers by substitution and recover the previous algorithm. No unrestricted Erdős #600 claim follows.
+
+## Arbitrary gains and several quota depths
+
+[Mixed-depth gain comparison](https://github.com/eliottcassidy2000/math/commit/5a701c2ca1512435b254694484a9e100e87ac8c6): t_j is the least valuation of 1 minus the cycle holonomy in a component. At precision e, its quota column survives with multiplier p^max(e−t_j,0). The resulting quotient keeps interacting deep marks. Identical mod-two marks and holonomy depths can still give 32 versus 64 states modulo four.
