@@ -62,3 +62,14 @@ F(x)−F(−4/5)=(x+4/5)^2(x³−3x²/5+8x/25−16/125).
 | Nonzero critical, K=0 | 0 | 0 |
 
 Why: geometric intermediate-cover branch points are inertia I-orbits of ordered triples. If Φ is local Frobenius, the number of rational orbits equals (1/|I|) times the sum over i∈I of the number of triples fixed by iΦ. Count triples by distinct ordered choices from the individually fixed root labels. This average follows by counting the pairs (triple, element of the coset IΦ fixing it); a Frobenius-stable I-orbit contributes |I| pairs, others none. At infinity and zero the clustered roots have leading ratios the fifth and fourth roots of unity respectively, by the same local Hensel argument as at four. Thus Φ multiplies their cyclic labels by p, up to an inertia translation. At infinity any nontrivial multiplication fixes just one cyclic label, while the identity case contributes (5·4·3)/5=12. At zero there is one extra simple fixed label and, for p=3 mod 4, the two reflections with two fixed cyclic labels give (2·3·2·1)/4=3. If p=1 mod 4 the answer is 60/4=15. At the simple critical branch we may choose Φ to fix the two clustered labels, leaving its action on the other three. The average of the two ordered-triple counts from K+2 and K fixed labels gives 33,3,0. For the full splitting cover rational points above a branch occur exactly when this local Frobenius coset is inertia itself, giving the middle column. Substitution and the pair count give the compact formula. It matches direct counts of both the cubic and the wheel for every prime 7 through 503 (93 primes).
+
+
+## Identification with Bring's curve and its actual elliptic quotient
+
+Keeping **all five** reciprocal roots projectively gives e1=e2=e3=0: in characteristic >5 this is equivalent by Newton identities to the first three power sums vanishing, the standard model of Bring's curve. The same unique scale −e4/e5 gives the inverse on the generic open. Thus the identification is by explicit birational maps, not only by a shared automorphism-group size or genus. See [Braden–Disney-Hogg, Bring’s curve: old and new, §4.5](https://link.springer.com/article/10.1007/s40879-023-00706-0) for the established transposition quotient.
+
+For a direct check on our model, put u=a+b, v=a−b, z=2u+c. Then the cubic reads z v²=20u³−35u²z+20uz²−4z³. On z=1 set X=20u and Y=20v to get
+```
+Y²=X³−35X²+400X−1600,   j=−25/2.
+```
+This agrees with the transposition quotient in that reference. The new readout here is its explicit contribution to the wheel: the genus-four splitting surface enters the integer offset problem through just this elliptic trace, with coefficient 1/30 and the two branch corrections above.
