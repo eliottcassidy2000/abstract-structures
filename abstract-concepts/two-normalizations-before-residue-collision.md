@@ -1,0 +1,5 @@
+# Two normalizations before a residue collision
+
+**Carrier:** marked divisors d,e<Y, with de≡Y² mod D=mY−1. **First read:** reduce de/Y² to coprime A/B; set b=Y²/B and keep A|b. This exposes the shortcut A=1, B=mY. **Second read:** the remaining cases satisfy Y=bkm+j, b|j². Keep the actual quotients ℓ=j²/b and u=ℓ(b/A)(k+ℓ)/j. The second normalization gives u²≥ℓ≥um; retaining only the first sign or one bound on a determinant does not enforce this.
+
+**Result:** the first algebraic nonshortcut is at Y=m(m²+1)(m²+2); its modulus splits into two old coprime factors, so the extremizer is never a fixed-prefix hit. The refined necessary bound for a collision on an attainable row is 2m⁵+6m³+3m. [Proof](https://github.com/eliottcassidy2000/math/blob/9c8c9230f5c25abbccb4e16c684ad38dede94604/research/erdos_straus_first_nonshortcut_terminal_collision_sharp_quintic_20261214.md). Compare the [fresh-prime subgroup card](fresh-prime-residue-subgroup-saturation.md): that counts successful rows, while this compares fibers within one row.
