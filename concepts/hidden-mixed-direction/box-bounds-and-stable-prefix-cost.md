@@ -1,0 +1,7 @@
+# Four-box bounds and stable prefix-cost offsets
+
+**Mechanism.** In a finite signed array whose coordinate lines sum to zero, any marked Cartesian rectangle and the complementary coordinate rectangles have signed totals equal up to sign. With k axes the absolute mass thus bounds 2^k times the marked read. This holds for partial prefixes, not just a marked cell. It is the dual price of the cancellation used in this directory's product-chart examples.
+
+**What it buys.** If a prime r enters one high slice, the divisibility r and the box bound can force all other coordinates in that slice to be binary. For fixed low-slice budget the exact sitewise max prefix norm becomes a finite sum of maxima of integer-slope affine functions of r. The box bound gives a uniform intercept cap, so a finite test plus one stable region covers all large primes. In [the {2,3,r} calculation](https://github.com/eliottcassidy2000/math/blob/21895e383615a0e22fb53d60c89f25e84bf2d012/research/weil_first_quarter_mixed_prime_23r_20261214.md), this proves the first two quarter thresholds r+25/4 and r+27/4, each with one footprint up to sign. The conclusion is not a solution of Erdős #600 or a formula for all larger banks.
+
+**Failure test.** Maximizing after summing erases the quarter; projecting onto any two axes only retains a half-integral norm. Preserve the site that selects the winning direction, much like a marked overlap in the [correlated cubic packet](mixed-cube-root-schur-packets.md).
