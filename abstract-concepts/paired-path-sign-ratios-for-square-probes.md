@@ -1,0 +1,7 @@
+# Paired path sign ratios for square probes
+
+**Pattern.** To swap every adjacent sign ratio on a path, multiply its vertex signs by the checkerboard character. There is no consistency obstruction on a path. On a cycle, flipping all ratios is possible exactly when the length is even: their product must stay 1. On a general graph the prescribed flipped edges must form a cut. This is the same ℔/2 potential-versus-cycle distinction that makes shared labels matter, not a correspondence between orbit counts.
+
+**Worked instance.** For odd-prime Gilbreath chamber probes, a greedy signed predecessor gives a dense difference row. Toggle the checkerboard before taking its paired difference row. At an interior site the two squared coefficients differ by ±4 times the adjacent units' product. This makes a lone interior unit visible, while the dense row bounds every square atom for a two-unit input by 3/4. The pair tests with probability at least 1/4 at every odd prime power. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/9d7e0817a92cc15624d53c528f029fbe7177e32e/research/gilbreath_paired_checkerboard_square_probes_20261214.md). Compare [the two-random-layer sampler](gilbreath-two-sign-layer-random-test-all-odd-primes.md).
+
+**Limits.** The dense row is chosen for a prime. A CRT combination of individual sign assignments is not necessarily a physical sign assignment. These probes compare chamber formulas on arbitrary lifts; they do not say which chamber consecutive primes choose or bound a divisible run.
