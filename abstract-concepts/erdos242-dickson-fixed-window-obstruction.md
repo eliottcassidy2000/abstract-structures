@@ -1,0 +1,3 @@
+# Dickson forces arbitrarily wide near-quarter misses
+
+[Proof](https://github.com/eliottcassidy2000/math/commit/8710f165ba9a33c4a9819c8db786613ebae29fcf). For every fixed H, an explicit admissible family of H+1 linear forms, if simultaneously prime as in Dickson, gives infinitely many primes p for which no x with 0<4x−p≤4H−1 can belong to a three-unit-fraction decomposition. In row a, large factors are 1 modulo 4a−1 and leave only the divisor residues of a². The paired divisor involution rules out the target −a. This defeats the full divisor box, not just selected witness families. Conditional on Dickson; does not decide Erdős #242 beyond the bounded window.
