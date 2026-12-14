@@ -54,3 +54,4 @@ One canonical directory per mathematical mechanism; add related experiments and 
 - [Optimal deletion queries for four-point Gilbreath masks](../abstract-concepts/gilbreath-four-point-optimal-deletion-queries.md)
 - [Pascal prime wheels and symmetric monodromy](../abstract-concepts/gilbreath-pascal-wheel-symmetric-monodromy.md)
 - [Quintic Pascal wheel and Bring’s elliptic trace](../abstract-concepts/gilbreath-quintic-elliptic-trace.md)
+- [Odd-lane decimation for dominant Pascal pulses](../abstract-concepts/gilbreath-pulse-odd-lane-decimation.md)
