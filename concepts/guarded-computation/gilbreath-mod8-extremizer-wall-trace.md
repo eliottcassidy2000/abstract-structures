@@ -1,0 +1,11 @@
+# A ternary clock prices the wall of every full extremizer
+
+The [punctured tensor-code theorem](https://github.com/eliottcassidy2000/math/commit/78ccb19cf8b83c2b7463edf5dae85452fed31f17) classifies the full maximum-weight words as trace monomials over F4, of full weight 2·3^(m−1). Their wall restrictions can be priced exactly: the number of zeros on the wall is either
+```
+ (2^m + 2(−1)^m)/3   or   (2^m − (−1)^m)/3.
+```
+For each choice of exponents in the classified monomial, the first value occurs for one choice of its leading scalar, the second for the other two. Therefore puncturing the best of these words constructs a mask of weight 2·3^(m−1)−2^m+floor((2^m+2)/3). This attains the previously enumerated punctured maxima for m=1,2,3,4; it is a lower bound, not a claim that all larger punctured maximizers must come from full maximizers.
+
+Identify F4* with a three-clock of exponents. Trace is zero on exactly one nonzero field element, the identity. Each factor on the binary wall is allowed two distinct exponents (squaring or reversing an input chart still gives two distinct exponents). Let ω be a complex primitive cube root. The Fourier coefficient for each two-point exponent choice is ω^u+ω^v=−ω^w, where w is the omitted phase. Convolving the m independent two-point choices multiplies these coefficients; the product is (−1)^m times a unit phase. Fourier inversion shows that one residue receives (2^m+2(−1)^m)/3 words, the other two receive (2^m−(−1)^m)/3. The free scalar translates which residue is tested. Punctured weight equals full weight minus the wall's number of ones, proving the bound and the exact parity distinction.
+
+For comparison, let M_m denote the true punctured maximum. The encoder decomposition into slices (U,V,U+V), with the last slice entirely retained, gives M_m≤2M_(m−1)+2·3^(m−2) for m≥2. Using the verified M_4=44 gives M_m≤2·3^(m−1)−10·2^(m−4) for m≥4. The explicit construction loses only approximately (2/3)·2^m from the full maximum, so the two bounds leave an interval of width about 2^m/24. The unresolved question is whether deliberately sacrificing full weight can save more wall weight. This analysis concerns the comparison mask, not its signed sum on primes.
