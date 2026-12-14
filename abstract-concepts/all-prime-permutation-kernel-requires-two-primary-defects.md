@@ -1,0 +1,3 @@
+# Independent prime charts forget only mixed primary defects
+
+For finite abelian carriers the common integer-local permutation-lattice kernel is exactly the sum of pairwise products of cyclic-mark kernels at distinct primes. One prime chart reads its full primary subgroup lattice and just cyclic marks on the other factors, so one-defect components are visible somewhere. Two-defect components escape every chart. [Proof and rank formula](https://github.com/eliottcassidy2000/math/blob/72bf5706e0e19d94d68e8291f8c5d89fd38beadc/research/artin_all_prime_local_permutation_kernel_exact_pair_ideal_20261214.md). This is the exact finite abelian defect, not a global arithmetic gluing construction.
