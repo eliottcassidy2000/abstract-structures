@@ -1,0 +1,9 @@
+# Marked row-two births rule out height five in a finite prime wall
+
+**Carrier:** the actual half-gap tape, the black/white Rule 90 wall, and a second label that says whether a live height-five origin can still feed orange.
+
+**Exact arithmetic before the relaxation.** Heights up to 4 are impossible at the prime-3 wall. Mixed parity in its first three gaps closes the all-odd height-3 case; the mod-3 wheel (and Euclid's two-row refinement) closes height 4. Height 5 has to skip 1 then 1: its only birth triples up to reflection are (4,5,1), (6,5,1), (5,1,2), all producing height 3 in row two. An even arrival then needs one additional 1 and only zeros; an odd arrival would need all zeros thereafter.
+
+**Update and cutoff.** First label q uses XOR. For the candidate bit z after the real first two rows, use OR when parent parities match, otherwise inherit z from the odd parent. A residual-3 segment still needs all its row-two base sites divisible by 3, so mark these with AND. That excludes every odd height-five wall arrival, since its first row-two site is 1. Just before the final 3→2 toll at the last odd wall depth r, the row-two support has at least r−1 consecutive multiples of 3 and must contain a marked birth. A finite upper bound on those marked runs, plus one later anchored odd bit, certifies the entire remaining scanned range without deep rows.
+
+**Verified case and gap.** On 50,847,532 consecutive odd-prime half-gaps through 999,999,937, the longest marked run is 18; an odd wall bit at depth 21 suffices, with the initial segment checked directly. This certifies only the height-five lane (and lower ones) on that finite tape; a moving marked run and a long blackout remain possible in the as-yet-unproved infinite argument. [Proof and streaming replay](https://github.com/eliottcassidy2000/math/blob/a4d515bbbfbc9b55bf97419db8753254651c2433/research/fermat_gilbreath_height_five_rule90_wall_automaton_20261214.md).
