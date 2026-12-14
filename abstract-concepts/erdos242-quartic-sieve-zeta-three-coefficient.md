@@ -1,0 +1,3 @@
+# Totient density and the ratio bank multiply to ζ(3)
+
+In the variable-cutoff coprime-ratio sieve, the progression density loses the local totient factor at a prime already consumed by either divisor. The bivariate harmonic convolution marks that loss. Multiplying its odd-prime Euler factor by the progression factor gives exactly 1−1/ℓ³, not the crude coprime factor 1−1/ℓ². The quartic-log threshold is [3/(14ζ(3))]∫₀ᴬ min(u/2,1)²du; at A=1 this is 1/(56ζ(3)). The [canonical square-divisor footprint](erdos242-minimal-square-root-divisor-register.md) has the same Euler factors but half the leading mass. [Proof and scope](https://github.com/eliottcassidy2000/math/commit/a2e32a608d221a0a85dae18626034c2f0db46b38).
