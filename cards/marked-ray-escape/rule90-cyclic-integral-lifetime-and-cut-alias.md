@@ -20,3 +20,8 @@ The same D and the same marked tape commute with every projection Z/2^(a+1)→Z/
 ## Primitive-three cancellation and integral marked restoration
 
 [Dyadic Frobenius defect across the three projects](https://github.com/eliottcassidy2000/math/blob/3c0ba30af38306104131de8fdeede5ecd384cdb6/research/rule90_dyadic_frobenius_defect_odd_cycles_chanpak_mark_20261214.md): the first normalized defect for 1+Z is Z(1+Z+Z²)(1+Z)^(2^k−4) mod 2. In an odd cyclic chart the primitive-three section is exactly neutral; on its dyadic thickening the first defect loses precisely one layer. Mark one arc of a directed triangle and its path enumerator is 1+2Z: the normalized marked defect is a unit on the whole triangle section, while the scalar count misses the first bit. Commuting substitution lifts Z→Z^p carry the same comparison through distinct-prime composition. This is a toric test object, not an absolute shtuka, and absolute prime folds still require their orientation corrections.
+
+
+## A physical mod-four switch need not be a small exact move
+
+[Exact outer-seam jumps](https://github.com/eliottcassidy2000/math/blob/a38d1ec6c60ee166916ed0f5c3a97518cf3ef0b7/research/chanpak_rule90_outer_contiguous_half_switch_exact_gap_20261214.md) in the adjacent-half Rule 90 compiler: with spine 2m, a contiguous m-arc switch starting one contact in has minimum absolute Hamilton-count jump 3·2^(m−1)−10 for m≥3. At two contacts in the minimum is 22. More generally for a p,q split with p≥2 and q≥3p+6 the exact minimum is 3·2^p+10. A noncontiguous m-arc bundle can give exact two at other widths, so this is an obstruction to a specific physical compiler, not Chan–Pak noncoverage.
