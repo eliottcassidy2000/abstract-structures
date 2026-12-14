@@ -1,0 +1,11 @@
+# One minor, not a full matroid representation, suffices for the randomized optimum
+
+Refines [the dual-rank broadcast algorithm](https://github.com/eliottcassidy2000/math/commit/f1bd1486cd91ffaca0bc3812fc4ed2799ffac26e). Its exterior-algebra stage only needs to preserve one optimum, not every independent set of the private matching matroid. The field size therefore drops from an exponential union bound to a linear-size bound for fixed confidence.
+
+Write n for the number of requests, r for the maximum private matching size, and d=n−r. Choose a true optimum broadcast set A*. Its covered requests contain a basis B of the true rank-d dual. The complement J\B has size r and admits a private matching. Fix a single r by r minor using that matching and its matched slots. Over any field that determinant is a nonzero polynomial of total degree r, because the matching contributes a monomial with coefficient ±1 different from all the others.
+
+Randomize the allowed entries as in the original algorithm, independently and uniformly in F_q. With probability at least 1−r/q this single minor survives. Then the evaluated total rank is r (it never exceeds matching rank), and the complement of B has rank r as well. Thus B still spans the evaluated dual and A* remains feasible there.
+
+On every draw where total rank is r, any evaluated feasible solution is genuinely feasible: for each set of covered jobs, its evaluated dual rank is at most its true dual rank by the dual rank identity and the evaluated private rank upper bound. Hence if the single optimum minor survives, the algorithm returns exactly OPT. Otherwise it can fail the total-rank check or return a valid repair of higher price. Its actual repair is independently certified by matching.
+
+Take the smallest binary extension field with q>=r·2^λ (and handle r=0 directly). No union bound over optima or future wedges is necessary: the theorem fixes a single true optimum before drawing the field entries, even though the algorithm never finds that witness explicitly. Independent trials and keeping the cheapest certified repair amplify success. This gives arithmetic using O(log r+λ) bits per field element, with the same 2^O(d) dependence on deficiency. It is an abstract menu result and does not assert that prime triangle repairs have such menus.
