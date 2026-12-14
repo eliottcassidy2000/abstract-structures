@@ -1,0 +1,5 @@
+# Book caps at fixed matching number, versus fixed order
+
+With one through b triangle witnesses per edge and sufficiently large maximum matching size k, the fixed-matching edge optimum is (2b+1) floor(k²/4). Its unique nonisolated graph completes every edge of a balanced bipartite k-vertex core with b private vertices. The order of this optimum is k+b floor(k²/4); **changing b changes the order**, so the exact adjacent gap here says nothing by itself about Erdős #600's fixed-order eventual gap.
+
+The Tutte–Berge cut separates internal edges that can pay for two cross edges from singleton components whose witnesses can be charged only to the cut. A large non-singleton budget is ruled out separately by triangle removal. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/1be1f95de2f2f495bae88082c416603aa54b6dd5/research/erdos600_cap_one_fixed_matching_number_exact_extremum_20261214.md).
