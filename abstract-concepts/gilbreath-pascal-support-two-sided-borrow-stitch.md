@@ -1,0 +1,3 @@
+# Align the address window, not the read rows
+
+When a borrow splits residue phases into two groups with high addresses differing by one, do not discard the smaller group. Offset its physical read window by one so both groups see the same aligned logical block. A moving Lucas column then still contributes to at most one shared low address. In the terminal Gilbreath phase-union test this retains all P−r good phases rather than half, with exact permanent certificates on early prime labels. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/5190e6ff8571fe46bd49fd9e75e66ba841c0488f/research/gilbreath_terminal_align_both_phase_sides_pascal_support_20261214.md).
