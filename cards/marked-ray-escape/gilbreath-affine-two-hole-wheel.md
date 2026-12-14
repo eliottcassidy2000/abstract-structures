@@ -1,0 +1,13 @@
+# The correlated two-hole prime filter reduces to at most two forbidden addresses
+
+Combine the [changing-driver affine register](https://github.com/eliottcassidy2000/math/blob/f08b59771726d2f2191647195b3e0834bfbe4e74/research/gilbreath_changing_driver_joint_register_and_actual_prime_phantoms_20261214.md) with the [two-hole wheel](https://github.com/eliottcassidy2000/math/blob/cac29d044a0ed4950e33bd9f4573f4487d8d22cc/research/gilbreath_two_hole_prime_wheel_mixed_apex_20261214.md). Fix the middle prime offsets S, and let the two endpoint offsets from that same base be A(k), B(k), both affine integer functions in a shared integral address k. A specified comparison history clips k to one interval and a CRT class. Parameterize that progression as k=k₀+Dt; there is no independent choice of the ends at different times.
+
+For a prime p, take the unused middle residues. With one hole, a bad endpoint gives one affine congruence in t, hence all, none, or one residue class. With two holes h₁,h₂ the bad addresses satisfy one of
+```
+ A=h₁, B=h₂;    A=h₂, B=h₁   (mod p).
+```
+Each ordered pair of equations is all/none/one. If one endpoint is constant mod p and the other is not, at most one residue is removed. If both are constant, the whole bank is either retained or rejected. If both slopes are nonzero, **two distinct addresses are bad exactly when A+B is identically h₁+h₂ as an affine function modulo p**. Necessity: the affine sum takes this fixed value at two distinct field points; sufficiency: the two addresses at which A takes the two holes then force B to take the opposite hole. When the sum instead has nonzero slope, the sole candidate comes from that sum congruence and must still pass the endpoint check. A constant wrong sum removes nothing.
+
+This is exactly the missing marked comparison: the independent wheel filter does not distinguish the two possible swapped orders until it sees the sum of the physical offsets. Over all relevant primes, intersect the clipped address interval with this finite list of per-prime forbidden classes, using CRT or inclusion-exclusion. This is an **exact symbolic** composition of chamber legality and prime-offset admissibility on the same address. One can also impose an affine target apex or a congruence on the two original seeds before applying the wheel; a nonconstant target height fixes at most one address inside a fixed chamber. This does not establish how many admissible addresses are actual consecutive prime blocks.
+
+An exact check covered all 3,107 choices of two slopes and two offsets at primes 3, 5, 7, translating the two holes to 0 and 1. The bound and the iff test on the nonconstant arms follow uniformly from the field calculation.
