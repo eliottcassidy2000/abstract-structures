@@ -1,0 +1,7 @@
+# Page redundancy is a without-replacement transport law
+
+For an allowed image pair x,y, a template edge with j old pages loses all of them iff all j distinct page vertices land in the union U of the two forbidden neighborhoods. The probability is the falling-factorial ratio (|U|)_j/(N−2)_j. This is independent of how those pages interact globally. In a regular forbidden reservoir, add the probability η that the central edge itself is forbidden. [Exact norm-tensor expansion and concentration](https://github.com/eliottcassidy2000/math/blob/d9867dab1f50ecd393b4868950ae496e71402851/research/erdos600_norm_tensor_exact_page_profile_transport_20261214.md); [independent hypergeometric calculation](https://github.com/eliottcassidy2000/math/blob/f37909eabc6e9bd033f0ca3ee39d234d09d92bac/research/erdos600_tensor_norm_reservoir_two_page_redundancy_20261214.md).
+
+**What the mark buys:** One old page gives loss 3η−3η²+o(η²); two give η+4η²+o(η²); three or more give η+o(η²). A transposition of the labeling can change retained edges only on triangles incident to the two moved vertices. Reveal in decreasing old degree to obtain a variance-scale bound in terms of Σ d_i². In the dense norm tensor this makes deviations smaller than η²E, even with a growing page cap.
+
+**Scope:** Expected and typical losses under this transport are not lower bounds on the best possible repair. This is a test-host theorem, not the asymptotic Erdős #600 extremal gap.
