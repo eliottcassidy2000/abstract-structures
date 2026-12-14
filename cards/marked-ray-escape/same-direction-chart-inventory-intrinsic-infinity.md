@@ -1,0 +1,3 @@
+# Two populated sublines recover the missing mark
+
+For at least three equal-direction binary quadratic four-cycles, the two sublines with at least five bank points are intrinsic, and their intersection recovers infinity. The affine difference span excludes slopes, leaving the exact translation period. There are binom(q/2,m) normalized projective classes for m same-direction cycles. In every containing extension, one chart class has 2m rational finite members, and all others have none. [Proof](https://github.com/eliottcassidy2000/math/blob/52fed4d2acc38fdf34b944f0df23844318b91403/research/projective_binary_same_direction_all_bank_sizes_marked_chart_inventory.md).
