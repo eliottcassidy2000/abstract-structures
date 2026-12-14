@@ -1,0 +1,5 @@
+# Polynomial middle wheel: finite local palette, sharp tensor maximum
+
+For degree d middle offsets at N sites with a,b movable labels, only p≤d(a+b)+1 or p=N+h with 2≤h≤a+b can have rank beyond one. Newton sums force a nonpermutation at larger p to miss too many classes. Local maximizing reductions can be realized simultaneously by CRT, including monotone even integer middle offsets and all endpoint categories. A cubic with two labels each end has exact maximum rank 151,263, reached with 15 sites using the twin exceptions 17 and 19. The rank is for admissibility, not actual prime tuples.
+
+[Proof and explicit polynomial](https://github.com/eliottcassidy2000/math/blob/753458e20ae58ec3fa5b6a0aedce14fd73bd468e/research/gilbreath_polynomial_middle_multi_end_prime_rank_exact_crt_20261214.md) · [Multi-hole inverse](multi-hole-wheel-rank-and-inverse.md) · [Cubic one-label rank 81](https://github.com/eliottcassidy2000/math/blob/31668691a6149d2d6b73008177ffd20474c85ec7/research/gilbreath_cubic_middle_prime_wheel_rank81_20261214.md).
