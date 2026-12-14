@@ -17,3 +17,6 @@ The linked proof gives |Im rho|>1/4 and sum |rho|^−2<11, under RH. With g=1/32
 The prime-only positive bias strictly dominates every zero contribution.
 
 Conversely, the Mellin singularity argument is unchanged: the kernel has no poles or zeros in Re(s)>1 and is positive on the real axis there. An off-line zero forces a singularity right of 1, whereas the rightmost real singularity required by eventual positivity cannot be a pole of strictly negative residue. The functional equation handles zeros to the left. This is a sign criterion, not a proof that the sign holds.
+
+
+[Hadamard independently obtained the same shifted-kernel mechanism at exponent 19/20](https://github.com/eliottcassidy2000/math/blob/ae2e93715e885aecb75a16d2faa5ddb5da31680a/research/hadamard_gilbreath_quintic_one_log_rh_prime_knots_20261214.md). After removing the positive factor X^(31/32), the present statistic is likewise affine in log X between successive good primes, so the prime knots suffice. In the normalization with square bias 1/2, the bound here is 187/1024, leaving margin at least 325/1024 before the o(1) term. One can choose the exponent even closer to 1 for a larger guaranteed normalized margin, at the cost of weakening the power saving in the remainder from the shifted contour.
