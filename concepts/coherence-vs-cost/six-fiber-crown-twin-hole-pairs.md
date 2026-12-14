@@ -1,0 +1,3 @@
+# An omitted pair forces its own twin pair
+
+At the sharp six-fiber cap-two mask, every local split degree is 4+4. A retained edge must see disjoint omitted pairs in the opposite shore. Therefore the two omitted columns of one site have exactly the same two omitted row neighbors, and these twins assemble into three common labels. The key precursor to the equality argument is to check edges that would lose *all* pages when the splits are uneven. [Unique 72-edge theorem](https://github.com/eliottcassidy2000/math/blob/6f8438c149ce817142ed23da0dcd4cbdd1414e88/research/erdos600_six_fiber_two_page_unique_72_mask_20261214.md). This is a local mask for a unique old page, not an unrestricted same-order extremal bound.
