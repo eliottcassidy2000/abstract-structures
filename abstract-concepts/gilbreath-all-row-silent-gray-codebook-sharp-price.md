@@ -1,0 +1,5 @@
+# All-row modular silence prices a Gray codebook differently
+
+A strict branch switch between two starting seeds in one class mod M hides from the next residue only if its pulled-back tie c satisfies 2(c−a)=0 mod M. For odd M the tie must occupy a point of the starting grid, so two strict seed choices need two grid spacings. For even M the tie can sit halfway. A full depth-r codebook with the same residue record on every row has minimum span K(2^r−1) and minimum driver sum a+K(2^r−2)+K/2, where K=M for even M and 2M for odd M. A shifted geometric right tape attains both and makes the final integer height the same across all sign words.
+
+[Proof, prime fixture, and replay](https://github.com/eliottcassidy2000/math/blob/801a0d9365bcbff5ddae7966cbb1a85df52c5b7a/research/weil_gilbreath_all_row_silent_full_gray_codebook_exact_span_20261214.md). This is the common-right-tail model. The explicit depth-two mod-3 prime bank is unconditional; arbitrary-depth use of the centered geometric family separates a local wheel test from conditional prime realization. Distinct final heights are a different cost constraint.
