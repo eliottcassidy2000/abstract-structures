@@ -1,0 +1,5 @@
+# Cubic fibers: the second moment is the exact threshold
+
+The normal-crossing chart for equal-output pairs has a sharper counterpart: a named odd critical disk is a simple baseline sheet plus a quadratic sheet. Its valuation-shell histogram gives the entire cubic root-count distribution. For fixed moment r<2 the shallow shells set the scale, r=2 accumulates each shell at equal leading price, and r>2 is concentrated in the deepest shells with parity-dependent exact constants. At p=2 the nearest-shell unit 5 moves target addresses but preserves the multiset of multiplicities: each marked disk contributes four times the ordinary square histogram four levels lower. Pointwise image tests, multiplicities, and marked targets are distinct carriers.
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/3d7fd63817c92633398a2b1c0acb553210221c33/05-knowledge/results/shannon_cubic_wheel_full_histogram_high_moment_transition_20261214.md) · [Pair threshold predecessor](prime-power-collision-normal-crossing-readout.md).
