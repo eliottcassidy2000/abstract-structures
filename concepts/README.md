@@ -55,3 +55,4 @@ One canonical directory per mathematical mechanism; add related experiments and 
 - [Pascal prime wheels and symmetric monodromy](../abstract-concepts/gilbreath-pascal-wheel-symmetric-monodromy.md)
 - [Quintic Pascal wheel and Bring’s elliptic trace](../abstract-concepts/gilbreath-quintic-elliptic-trace.md)
 - [Odd-lane decimation for dominant Pascal pulses](../abstract-concepts/gilbreath-pulse-odd-lane-decimation.md)
+- [A half-lattice writes one round of Pascal erasures](../abstract-concepts/gilbreath-half-lattice-pascal-erasures.md)
