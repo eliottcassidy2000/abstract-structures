@@ -1,0 +1,5 @@
+# Opposite prime blocks force a whole Pascal row of odd cells
+
+A corridor between opposite constant blocks of at least d+1 prime-ending bits forces at least 2^popcount(d) actual odd cells at difference-row depth d. Constant extension makes the derivative a finite polynomial of exact multiplicity d at z=1; splitting exponents by parity gives the sharp support lower bound, attained by a step. Applying the localized proof of Maynard's same-residue strings on disjoint numerical scales gives Ω(2^popcount(d) log X) for primes through X uniformly at depths d≤c log log X. [Proof](https://github.com/eliottcassidy2000/math/blob/133600bf091f7c61c2feecd19ebd5704d7ecdb50/research/gilbreath_prime3_odd_cells_from_opposite_maynard_blocks.md).
+
+There is a separate [stronger count at shallower depths](https://github.com/eliottcassidy2000/abstract-structures/blob/51e7c2870c1c5496ec664f3df341da970d017df8/abstract-concepts/gilbreath-prime-row-odd-defects-short-intervals-corrected.md) using a short-interval theorem. The corridor method gives a deeper uniform range and an exact deterministic cost per opposite-block transition, not a solution at the apex.
