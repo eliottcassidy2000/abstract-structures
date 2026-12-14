@@ -1,0 +1,5 @@
+# Different observation lengths can witness one rank
+
+A family of history-dependent mixtures still has one common mixing matrix. Apply different *unconditional bounded future tests* to that matrix, each observing exactly as long as its marked character needs. At quarter bias a test indexed by S has strength 2^(-max S−|S|); tests above a precision threshold form a Fibonacci-sized orthogonal family. Conditioning separately would change row normalizations and hide the common rank factorization.
+
+[Proof](https://github.com/eliottcassidy2000/math/commit/d07616b53008bac523bd67f6c3960b7fa180d116). Ramanujan's [parallel projected-shell proof](https://github.com/eliottcassidy2000/abstract-structures/commit/0cd68afcf42e1be03b001b68829261a6fff435d7) finds the same exponent but uses one shell. Pooling all valid observation lengths gives the Fibonacci count and removes the inverse-square-root log loss in the lower bound. This is a known-cut randomized bank, not a prime-gap model or an online update lower bound.
