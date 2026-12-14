@@ -1,0 +1,5 @@
+# Count common-neighbor capacity before solving the chart
+
+[Proof and integer test](https://github.com/eliottcassidy2000/math/blob/862072dcd450614a52545564539405fc997361f9/research/ramanujan_erdos151_half_touched_neighbors_six_cell_threshold_20261214.md). The untouched-center contact ledger yields a lower count on simple supports. Mantel stops at a touched fraction of √2−1. The six-cell exchange says the support is also K₂,₃-free, so each nonedge carries at most two common neighbors and each edge carries zero. That subquadratic ceiling permits k below d/2−√d/4−45/16 (with any fixed extra margin for large d). At d=100 the exact integer test allows 44 touched neighbors; at d=1000 it allows 489. This concerns an untouched center, not unrestricted Erdős #151.
+
+The [joint degree-flow test](wedge-blocker-tournament-score-capacities.md) applies after a chart is fixed. Here the overlap limit prevents a dense chart from existing in the first place.
