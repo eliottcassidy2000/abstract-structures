@@ -1,0 +1,3 @@
+# Peel a relative rail before charging its precision
+
+When a high power of a primitive value lands near the smaller field, its relative Galois ratio is close to a root of unity. A norm test determines the rail; an eigenspace projector descends its valuation. At odd p successive descent plus the first wild augmentation-ideal seam forces e output digits from eD input comparison digits. A character-shell witness comes within s digits of that bound on p^s rails. [Proof](https://github.com/eliottcassidy2000/math/blob/ade6985f9a830466bfa7077cf6572e70d69e0ba0/research/rule90_wild_clock_valuation_quantization_saves_p_digits_20261214.md). See [the first-layer finite census](first-wild-clock-finite-ghost-lift-counts.md).
