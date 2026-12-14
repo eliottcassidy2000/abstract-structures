@@ -64,3 +64,4 @@ One canonical directory per mathematical mechanism; add related experiments and 
 - [Quantitative divisor covers for bounded marked overlaps](../abstract-concepts/erdos25-marked-overlaps-quantitative-divisor-covers.md)
 - [Exact subset loss profiles in Catalan decoders](../abstract-concepts/catalan-minimum-loss-subset-profiles.md)
 - [Sharp likelihood transfer for overlapping rational prime tapes](../abstract-concepts/erdos25-overlapping-anchor-sharp-likelihood.md)
+- [The Hölder ladder for profinite anchor collisions](../abstract-concepts/erdos25-profinite-collision-holder-ladder.md)
