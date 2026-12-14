@@ -1,0 +1,7 @@
+# The clock can expose every Fourier mode at one delay
+
+The [cap-two zero-run forecast](https://github.com/eliottcassidy2000/math/commit/b41e23e5f524e286ca9b9f4b5fcbec93c56c6ec8) gives a dyadic clock, and the [inverse Ducci card](gilbreath-temporal-ducci-inverse-ring-period.md) suggests keeping an annihilator rather than just a period. At lag 2^r, the height-two forecast across past zero-run lengths has a square Hankel matrix of rank exactly 2^(r+1) whenever the nonzero divided-bit bias c=1−2q is not an algebraic unit. This includes every biased rational q strictly between zero and one.
+
+After subtracting the constant Fourier part, the unique smallest and largest Pascal-mask cardinalities are both tagged by roots of unity. At any Fourier zero the resulting polynomial and its reversal would make both c and 1/c algebraic integers. Thus all modes survive at a *single* delay, complementing the [multi-delay phase decoder](https://github.com/eliottcassidy2000/abstract-structures/commit/28cbf937a93880d4e86cf165e3ef1a29ba878775). At an algebraic unit of degree D at least 2^r/D primitive modes still survive via conjugacy. These are exact scalar prediction bounds for an iid cap-two tape, not approximate-state estimates or a prime-gap law.
+
+[Proof and 462 exact checks](https://github.com/eliottcassidy2000/math/blob/34f8cb22b48a37897eadd3bfe1cc68be169a931f/research/gilbreath_hidden_pascal_clock_full_fourier_rank.md).
