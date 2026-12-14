@@ -1,0 +1,7 @@
+# Independent pre-apex registers have a mixed carry
+
+If the middle top tape is fixed, the two boundary paths evolve independently up to the last comparison. On fixed prefix chambers each path transports its endpoint interval isometrically, possibly reversing it. If [a₀,a₁] and [b₀,b₁] are the ordered transported intervals, the mixed final difference of the four absolute outputs is −2 times their overlap length. Two separate additive corrections cannot reproduce an interlaced rectangle, though the two registers plus a comparator do suffice.
+
+Four actual consecutive-prime blocks have the same inner tape, the same full prime labels modulo 12, and the same first five comparison rows. Changing each seed by one period gives intervals [2,8] and [3,9]. The apices are 1,5,7,1, with mixed difference −10. Their squares agree mod 6. For fixed prefix chambers with admissible endpoint progressions, the exact modular read is a bounded arithmetic progression followed by absolute value, so testing for a multiple reduces to one linear congruence on its index.
+
+[Proof, verified prime lists and scope](https://github.com/eliottcassidy2000/math/blob/1d24c73500ea3098d31014179d4c272f46493657/research/gilbreath_two_boundary_overlap_mixed_carry_actual_primes_20261214.md).
