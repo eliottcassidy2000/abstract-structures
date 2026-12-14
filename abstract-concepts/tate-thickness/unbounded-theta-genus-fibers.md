@@ -1,0 +1,7 @@
+# Unbounded paired Tate fibers from theta cuffs and CRT signs
+
+**Carrier:** two pairs of pants glued into a theta graph, or a split surface with two independent multiplicative period coordinates. **Read:** paired Tate towers at every coefficient prime. **Move:** choose an integral comparison separately at each coefficient prime. **Defect:** a local genus need not supply a single integral comparison. **Mark:** a shortest integral cycle distinguishes the theta polarizations; local determinant signs normalized at one prime resolve the CRT slope family.
+
+For odd M, all small divisors s of M give theta cuffs (2s²−1, 2(M/s)²−1, 1), the same determinant 4M²−1, and distinct shortest cycles 2s². For squarefree M with k odd factors this gives 2^(k−1) polarizations on one underlying product of Tate curves, whose paired towers agree. The two-coordinate family instead has 2^(k−1) **geometrically distinct underlying surfaces** in one simultaneous local-lattice genus, from independent prime-power signs modulo a single integral sign. Among these orientation marks, k−1 independent relative signs are exactly sufficient.
+
+[Proof and finite replay on math main](https://github.com/eliottcassidy2000/math/commit/4a3c4322d3730908d422a9876f21c550ae0dda93) · [Original theta genus card](../../concepts/tate-thickness/rank-two-polarization-genus-and-theta-cycles.md). This is a failure of integral compatibility even with all coefficient depths, not a precision or global height bound.
