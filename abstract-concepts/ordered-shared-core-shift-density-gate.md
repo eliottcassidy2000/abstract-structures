@@ -1,0 +1,7 @@
+# Ordered shared-core shift density gate
+
+In an ordered pool, view each m-subset as an arrow from its (m−1)-prefix to its (m−1)-suffix. Two composable arrows shift all common interval slots by one. For a target local array with a nonconstant row, good arrows cannot both enter and leave the same core. Count good arrows at both ends instead of just forbidding unanimous (m+1)-decks.
+
+**Worked test.** For Gilbreath winner masks, a fixed target having a nonconstant row occurs on at most a fraction 3/4 + m/(4P) of the m-subsets of a P-entry pool. At a core with L candidate left extensions and R right extensions, lose at least min(L,R) incidences; summing its tail counts only trimmed cores. [Proof and exact finite bound](https://github.com/eliottcassidy2000/math/blob/cbfc6ac2fd48a132471bea503cbdec3bf79e6daf/research/gilbreath-nonconstant-winner-row-quarter-density-obstruction.md).
+
+**Transfer.** The counting part is independent of the triangle's update rule; it needs overlap consistency and a nonconstant target row. The actual carrier is a directed shift graph, not a complete tournament. Row-constant masks, even when their directions vary across depths, do not trigger this gate and require the [signed endpoint witness](https://github.com/eliottcassidy2000/math/blob/d1c327d718a24b64a79285d2486c034f374dbcf1/research/gilbreath_one_spare_sharp_all_subset_winner_masks_20261214.md). Neither statement prescribes selections for prime sieves.
