@@ -1,0 +1,9 @@
+# Permanent old-origin cuts from one-sided Pascal rails
+
+**Carrier.** Absolute-difference cells are intervals [a,b]. A larger-parent descent gains the height of the skipped sibling, so a lower bound on each skipped value yields an upper bound on the height carried by an old seed.
+
+**Transfer.** Fix all candidate origins j<=J. When dropping b, pay the bit q(a+1,b) on the skipped sibling, where q is exact cell parity. Every path to an old origin must drop every right endpoint above J. Allowing the left endpoint to advance freely gives a suffix-max recurrence; retaining its sibling parity gives a two-sided recurrence. Start the latter at the exact frontier h(a,J). The maximum residual decreases as b grows. Once below threshold it is a permanent certificate independent of later gaps.
+
+**Prime input.** If a fixed rail had finitely many ones, its Pascal inverse would be periodic at a dyadic period. Prime half-gap parities cannot have an eventual period: this would make prime endings mod 4 eventually periodic, contrary to Shiu's arbitrarily long constant strings of both classes. Descending induction on the finite left-address register makes every finite budget expire. Compare [Hadamard's independent zero-ray proof](https://github.com/eliottcassidy2000/math/blob/8b9fa5aa4d1c6bc75cdd96eef3f1e0b5f99c75b7/research/gilbreath_prime_origins_all_finite_budgets_expire_20261214.md).
+
+**Test and failure mark.** For the first 4096 half-gaps, the two-sided residual permanently falls to <=1 at prime 39047 and <=0 at prime 84719. [Proof, scales and exact replay](https://github.com/eliottcassidy2000/math/blob/b0c89b2851ff8efa5c1b9e45a1d2ba8a43b976e6/research/fermat_gilbreath_fixed_origins_permanent_parity_excision_20261214.md). This does not exclude moving origins. An arbitrary positive nonperiodic tape can retain an old origin for any finite time by delaying the first change after an initial large gap and a long constant tail.
