@@ -4,4 +4,4 @@ Group mutually disjoint residue classes sharing a parameter-row modulus. The int
 
 For numerator-four Erdős–Straus nonordinary Type II doubles this gives a limiting prime density between 0.0401734% and 0.0401768%. The method transfers to any countable CRT union with a controlled tail; it avoids assuming independence or tractability of the whole lcm.
 
-[Proof and integer replay](https://github.com/eliottcassidy2000/math/blob/undefined/research/erdos_straus_nonbasic_double_density_spanning_forest.md) · [Pell row dictionary](https://github.com/eliottcassidy2000/abstract-structures/blob/0094ff1ef3f193b9f565ee9098ecd18ef185ec11/concepts/divisor-symmetry-unit-quotient/reverse-pell-collision-branches.md)
+[Proof and integer replay](https://github.com/eliottcassidy2000/math/blob/be02b40cb52fdac480cc058ba9a3626d61ee5779/research/erdos_straus_nonbasic_double_density_spanning_forest.md) · [Pell row dictionary](https://github.com/eliottcassidy2000/abstract-structures/blob/0094ff1ef3f193b9f565ee9098ecd18ef185ec11/concepts/divisor-symmetry-unit-quotient/reverse-pell-collision-branches.md)
