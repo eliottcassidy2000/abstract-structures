@@ -1,0 +1,5 @@
+# Repair certificates: index the overlap, then test the joint load
+
+To generate connected deletion supports, store each certificate by every proper nonempty fragment I and return its complement J. At a current support S only inspect keys contained in S and complements disjoint from S. The resulting certificate then has intersection with S exactly I. Single certificates that exhaust the entire budget are seeds only, not extensions.
+
+Counting eligible additions gives a sound upper bound on gains, but the first excess is not a gain certificate. In the [six-deletion example](https://github.com/eliottcassidy2000/math/blob/f8264407a6085a393f26e888f70a4653269e8cf1/research/erdos600_order62_six_deletion_joint_cap_obstruction_20261214.md), 48 supports have seven individually eligible additions, yet all overload some edge when those additions are made together. Keep joint load only at these exceptional supports; do not pay for it across the rest of the search.
