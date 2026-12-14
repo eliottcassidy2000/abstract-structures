@@ -1,0 +1,5 @@
+# Adaptive rail palette versus minimum cycle mean
+
+The [next-safe state graph](rule90-adaptive-unit-gap-two-form-jacobsthal-cap.md) gives peak and exact total span when all multipliers are available. A palette restricts the edge lengths. Universality then needs just one directed cycle; the optimum long-run span per one is its minimum directed cycle mean. A missing next-safe gap forbids keeping both endpoints on the lifted cycle. A matching of such edges bounds the unavoidable skips per winding. Full mean Q/M is possible only if the palette contains every distinct next-safe gap.
+
+At Q=5005 the unique best four-symbol bank is {5,13,15,17} at the optimal peak 17. It has a 497-step, one-winding cycle. At Q=105 the three-symbol mean is 105/13, while four symbols restore 7. These are modular writing costs, not prime occurrence. [Exact frontier and verifier](https://github.com/eliottcassidy2000/math/blob/1f9e06de59aa29faabe8db9b13d831f7dde29da3/05-knowledge/results/shannon_rule90_adaptive_peak_palette_span_frontier_20261214.md).
