@@ -1,0 +1,5 @@
+# Exact rounded transfer bounds for finite sign languages
+
+For a nonnegative integer transfer M, propagate high-scale integer weights with floor or ceiling after each fixed rational rescaling. Monotonicity keeps the rounded propagation on the required side of the exact path count, avoiding huge integers state by state. An upper certificate uses all endpoints and a maximum; a lower certificate uses a specified target set and a minimum over the same set so blocks can be concatenated. Negation-folding preserves counts if parallel transitions retain multiplicity; a fixed starting state then gives distinct labeled words.
+
+For 3·5·7·11 the cold-gap sign language has growth base strictly between 1.222 and 1.232 via 640-step certificates. [Proof and exact replay](https://github.com/eliottcassidy2000/math/blob/a9195a12f84b5133135e849cffe806667901d33f/research/gilbreath_cold_sign_wheel_entropy_two_sided_rational_20261214.md). The upper also applies to prime-gap sign menus; the lower does not. Truncating to a smaller range of first gaps or weighting paths by a singular series gives a different problem.
