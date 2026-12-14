@@ -18,6 +18,7 @@ Verified cases:
 | 512 | 2048 | 255 | 2,097,664 | 2048 | 1792 |
 | 1024 | 2048 | 511 | 4,195,328 | 2048 | 1536 |
 | 1024 | 2048 | 767 | 4,195,328 | 2048 | 1280 |
+| 1024 | 2048 | 1007 | 4,195,328 | 2045 | 1037 |
 
 In the [first-failure collar](gilbreath-first-failure-terminal-collar.md), if the last earlier black depth s is at most r, an orange first failure must come from a top half-gap at least U−r+1. In particular, when n≥2,097,919 and s≤255, that band must contain an actual prime gap of size at least 3,588. This does not certify unbounded moving origins or last-black depths.
 
@@ -28,5 +29,5 @@ function proof(P,M,r){const N=P*(2*M+1), lim=Math.ceil(N*(Math.log(N)+Math.log(M
 const mask=(1n<<BigInt(M))-1n,C=Array.from({length:P},()=>[]);for(let y=0;y<P;y++){let x=0n;for(let t=0;t<=2*M;t++){x=((x<<1n)|BigInt(a[t*P+y]))&mask;if(t>=M-1){let v=x;for(let j=1;j<M;j*=2)v=(v^(v<<BigInt(j)))&mask;C[y].push(v)}}}
 let U=M,at=null; for(let w=0;w<=M;w++){const pref=[0n],suf=Array(P+1).fill(0n);for(let y=0;y<P;y++)pref.push(pref[y]|C[y][w+1]);for(let y=P-1;y>=0;y--)suf[y]=suf[y+1]|C[y][w];const len=P-r,lg=Math.floor(Math.log2(len)),L=2**lg;let st=C.map(row=>row[w]);for(let k=1;k<=lg;k++){const q=2**(k-1);st=st.slice(0,P-2*q+1).map((x,i)=>x|st[i+q]);}for(let s=0;s<P;s++){let v=s>=r?(pref[s-r]|suf[s]):(st[s]|st[s+len-L]);let u=0;for(let x=mask^v;x;x&=x-1n)++u;if(M-u<U){U=M-u;at=[s,w]}}}
 return {P,M,r,N,U,toll:U-r-1,at};}
-for (const x of [[32,1024,15],[128,1024,63],[512,1024,255],[512,2048,255],[1024,2048,511],[1024,2048,767]]) console.log(proof(...x));
+for (const x of [[32,1024,15],[128,1024,63],[512,1024,255],[512,2048,255],[1024,2048,511],[1024,2048,767],[1024,2048,1007]]) console.log(proof(...x));
 ```
