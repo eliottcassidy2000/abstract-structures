@@ -1,0 +1,5 @@
+# Reachable intervals of a marked dyadic Gilbreath rail
+
+Fix every other real input. The reverse triangle inequality bounds the even-depth apex by the largest two-step gap of that rail. At depth 2k with k a power of two the entire interval from zero to that bound is reachable. Midpoint companions erase the first compressed row; one sufficiently large companion at a maximal gap writes its seed. Its hot bits then mark exactly the unequal-parent comparisons of the programmed rail. Continuity supplies all intermediate values. [Proof and exact replay](https://github.com/eliottcassidy2000/math/blob/a18199f602432ef4e1848b7e804aa22766e32b7e/research/ramanujan_gilbreath_parity_rail_exact_dyadic_reachable_interval_20261214.md).
+
+**Transfer.** The [dominant-pulse atlas](gilbreath-dominant-pulse-cooled-return-lanes.md) propagates hot/cold marks. Here the companion pulse is a control that ensures exact half-rate XOR even when the fixed input rail is arbitrary. At other depths the odd entries of the Pascal row give a guaranteed lower bound; equality outside dyadic depths is a separate problem. Prescribing companion midpoints is not a permitted move on actual prime gaps.
