@@ -1,0 +1,5 @@
+# Forced companion collision: phase excludes an inversion collision
+
+[Three-count theorem and actual sharp example](https://github.com/eliottcassidy2000/math/blob/8e049ae0ff75d4875cd99f445f76dffa2fd47870/research/erdos242_forced_companion_collision_sharp_count_three_erdos_20261214.md). When d and r=2d+1 are both frozen minus phases, the companion row has signed factors P, 2d and X/d². Equality of the last two would force P≡−1 mod 3, so in the hard progression these are three genuinely distinct inversion classes. The minimum is attained for d=131, r=263.
+
+For a squarefree forced core 6d and a private minus factor, the cofactor exponent couples to both the 2 and 3 coordinates. Keeping this relation produces core counts 3,11 mod 15, not the no-collision core counts. Admissible prime-cofactor families give conditional infinitude; the lower bound and sharp seed are unconditional. Compare the [unforced minus-phase spectrum](https://github.com/eliottcassidy2000/abstract-structures/commit/47cdee7ce4d4ab383f2867e0f17a58d875dc71b4).
