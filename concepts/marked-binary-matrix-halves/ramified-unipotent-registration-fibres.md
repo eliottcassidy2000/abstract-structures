@@ -7,3 +7,7 @@ This is a different boundary from the split constant/zero-sum story. Over F₂ t
 ## Zero-total strata
 
 [Complete residue-field classification and replay](https://github.com/eliottcassidy2000/math/blob/64fec9cd84ff0d9239101f8e3ce9d8e68b854de3/research/tournament_registered_spectra_complete_size_prime_fibres.md). With both margins nonconstant, exactly the unipotent gauge remains, but the third coefficient is essential at zero total: the first two leave an extra scalar J. The classification still lifts through every local precision when both margins remain nonconstant modulo the uniformizer. With one constant margin the field fiber is a zero-sum rank-one affine family; with two constant margins the only additional discrete choice is exchanging the two scalars at the ends of the nonsplit flag. The thickened constant-margin cases remain open.
+
+## Sharp physical marks modulo two
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/5501951dd8b99bb3963cbab5b9ca5097a7d1a1cc/research/tournament_mod2_registered_fiber_mark_budget.md): for even-order binary boards with both margins varying, n fixed marks or one adaptive bit is optimal. Over all binary boards, 2n−2 marks are necessary and sufficient even adaptively. The fixed bank criterion is a connected bipartite mark graph or precisely two odd components; the bound is attained by leaving one isolate and taking a tree on the remaining labels. This applies to the modulo-two spectral read, not exact integer spectra.
