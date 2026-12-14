@@ -38,3 +38,27 @@ W_p = M2/2 − (p+1−A_p−B_E)/6
               − binom(s,3) + binom(s,4).
 ```
 In particular the coefficient of A_p is 1/6−4/30=1/30. The correction terms are supported only on three bounded-degree fibers. This explains exactly which added arithmetic read the quintic case needs; it is not an arbitrary genus-four error term.
+
+
+## Evaluating the branch correction
+
+The formula simplifies exactly to
+```
+30 W_p = 11p + A_p − 4 − 24 [p=1 mod 5] + 15 η_p,
+η_p = [z³−3z²+8z−16 has a root in F_p].
+```
+
+For clarity, the following table gives the rational points above a base branch. At the simple critical branch K is the number of rational roots among the three simple roots, so K∈{0,1,3}, s=K+1 and η_p=[K>0]. The critical factorization is
+```
+F(x)−F(−4/5)=(x+4/5)^2(x³−3x²/5+8x/25−16/125).
+```
+
+| Base branch | Points on C | Points on E |
+|:--|--:|--:|
+| Infinity | 24 [p=1 mod 5] | 12 [p=1 mod 5] |
+| Zero | 30 [p=1 mod 4] | 3+12 [p=1 mod 4] |
+| Nonzero critical, K=3 | 60 | 33 |
+| Nonzero critical, K=1 | 0 | 3 |
+| Nonzero critical, K=0 | 0 | 0 |
+
+Why: geometric intermediate-cover branch points are inertia I-orbits of ordered triples. If Φ is local Frobenius, the number of rational orbits equals (1/|I|) times the sum over i∈I of the number of triples fixed by iΦ. Count triples by distinct ordered choices from the individually fixed root labels. This average follows by counting the pairs (triple, element of the coset IΦ fixing it); a Frobenius-stable I-orbit contributes |I| pairs, others none. At infinity and zero the clustered roots have leading ratios the fifth and fourth roots of unity respectively, by the same local Hensel argument as at four. Thus Φ multiplies their cyclic labels by p, up to an inertia translation. At infinity any nontrivial multiplication fixes just one cyclic label, while the identity case contributes (5·4·3)/5=12. At zero there is one extra simple fixed label and, for p=3 mod 4, the two reflections with two fixed cyclic labels give (2·3·2·1)/4=3. If p=1 mod 4 the answer is 60/4=15. At the simple critical branch we may choose Φ to fix the two clustered labels, leaving its action on the other three. The average of the two ordered-triple counts from K+2 and K fixed labels gives 33,3,0. For the full splitting cover rational points above a branch occur exactly when this local Frobenius coset is inertia itself, giving the middle column. Substitution and the pair count give the compact formula. It matches direct counts of both the cubic and the wheel for every prime 7 through 503 (93 primes).
