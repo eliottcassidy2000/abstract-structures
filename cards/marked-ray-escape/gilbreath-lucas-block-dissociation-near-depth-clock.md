@@ -1,0 +1,5 @@
+# Consecutive Lucas ratios force short gate blocks to be dissociated
+
+A subset-sum collision at K consecutive Lucas-supported gates becomes a polynomial in the block start after clearing the coefficient denominators. The K numerator polynomials are triangular at u,u−1,…, so every nonzero bounded candidate vector has at most K−1 bad starts. Use actual prime gaps on the anchored first block and the literal-zero sieve to obtain many disjoint fully dissociated groups. Their subset sums fill every prime clock from 3N/5 to N−N exp(−log N/(200 log log N)) for one freely signed, otherwise flat layer. On compact interior ratios p/N>1/2 the biggest antipodal class is o(N). This is a frozen-sign result, not a law of the actual comparison signs.
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/736656ad6adb6475ad2489e2174efbe8fe574017/research/gilbreath_lucas_gate_dissociation_scalar_clock_near_depth_20261214.md) · [Antipodal pair refinement](gilbreath-scalar-clock-antipodal-gate-pairing.md).
