@@ -1,0 +1,3 @@
+# A first singleton has a fixed terminal height
+
+In normalized shared Gilbreath folds, the [exact charge identity](https://github.com/eliottcassidy2000/math/blob/271dfad7e29affeee0bbef021b9e7e96031e7cb2/research/gilbreath_capped_reset_charge_and_terminal_height_20261214.md) separates erasing the starting height from delivering a prescribed output. The first singleton is always 1: two successive heights on one parity rail are folded together at their midpoint. The total charge to that point is the initial ceiling minus one plus a sum of midpoint overshoots. A capped greedy reset simultaneously minimizes fold count and charge; finishing at the cap itself (cap at least two) costs two further folds. This does not assume a prime triangle supplies the drivers.
