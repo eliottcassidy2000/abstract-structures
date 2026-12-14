@@ -1,0 +1,9 @@
+# Rule 90 as the parity layer of a two-branch integer comparison
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/cf05a8c20d78e8e3e9d98c22084fec3ea413c54c/research/rule90_absolute_fold_gluing_and_chan_pak_dyadic_read_20261214.md).
+
+- **Gilbreath:** parity is the only informative finite *cellwise* quotient that can evolve by itself on all nonnegative integer tapes. To read mod four retain the ordered mixed-parity source; do not assume that another independent color evolves autonomously.
+- **Arithmetic charts:** the two subtraction branches meet in the ideal 2(x−y); their integral comparison ring is the pullback of the branches along that quotient. Odd-prime Frobenius lifts preserve both branches. At two, every lift preserving the base polynomial chart drops one branch generically, so the branch correspondence is strictly more information than a self-map.
+- **Chan–Pak:** a single transitive module expansion on each of four explicit six-vertex strong seeds gives an exact exponential count. At dyadic precision the even exponential disappears, and the odd exponential has an exact 2-adic distance law. Every odd class modulo every power of two is represented by these strong families, one block-size bit per extra target bit. This is not an exact-count existence theorem.
+
+Retrieve with [marked Witt ghosts](../concepts/marked-path-jet-comparison/2026-12-14-witt-ghosts-and-vertex-marks.md), [Frobenius arc carry](../concepts/marked-binary-matrix-halves/arc-equivariant-frobenius-carry.md), and [Petersen's literal versus scalar clock](petersen-fifteen-rule90-physical-versus-scalar.md).
