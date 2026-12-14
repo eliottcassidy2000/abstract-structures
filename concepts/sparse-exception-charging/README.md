@@ -19,3 +19,5 @@
 [Two-scale overlap fluctuations](https://github.com/eliottcassidy2000/math/commit/b3c6a0ff61372b47ca814e1b7c512d64a77c6657): extended rowwise centered interactions to all residuals, and found the smaller Gaussian scale for actual overlaps. High-residual changes are charged only if a changed row has a hit; the full label totals and smaller overlap deviations have independent limiting laws.
 
 [Outer overlap Poisson clocks](https://github.com/eliottcassidy2000/math/commit/6b54811a96467a7be587cb1b56db547688cecfe5): after the Gaussian saturation band, rare pairs and triples have different outer scales. The last overlapping row follows an explicit extreme law, with a totient mark weighted by the overlap order and independent uniform auxiliary-prime marks.
+
+[Thin witness cluster clocks](https://github.com/eliottcassidy2000/math/commit/090d537daf12d3eed7f0b282d818977e2f361eb8): bounding overlap by connected physical-prime supports gives Poisson cluster laws even when unrelated witnesses saturate the row. At the critical width, one must retain the shared residue environment and distinguish counts of clusters from counts of rows.
