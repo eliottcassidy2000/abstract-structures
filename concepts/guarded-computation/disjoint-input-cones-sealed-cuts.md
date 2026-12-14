@@ -1,0 +1,5 @@
+# Disjoint input cones must merge along shared ancestors
+
+Use when each mark forces its full triangular dependency cone, and cover pieces cannot overlap. Project every cone onto its ancestral tape interval. Intersecting intervals force the same piece; hence the smallest pieces are exactly the interval-overlap components. For an infinite tape each component must be bounded, and its forced merge apex must pass the boundary test. This turns disjointness into a one-dimensional sealed-cut criterion.
+
+Fast color extinction is not sufficient: an alternating gap tape passes any given finite wheel, becomes zero after two difference steps, yet its first-difference marks force one unbounded piece. This does not assert that consecutive primes have that obstruction. [Proof and worked wedge obstruction](https://github.com/eliottcassidy2000/math/blob/300f3a5ea00792b7d1736d1a53b8189e97490b90/research/gilbreath_disjoint_cones_exact_cut_criterion_wheel_obstruction_20261214.md).
