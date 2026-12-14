@@ -16,3 +16,7 @@ The mechanism transfers to any odd prime p for which doubling has odd order h, v
 113+114=100,  108+109=90,  124+125=122    (mod 127)
 ```
 use eighteen different orbits. This can be checked by replacing each entry by the smallest representative attained by its seven doublings. In both examples the arithmetic lift is unconditional and the statement is only about the finite reflection-clock routes.
+
+### Exact character criterion and prime-depth law
+
+The [cubic-character packing](https://github.com/eliottcassidy2000/math/blob/e0bdd092b288bb669e898ed9754cdc1d9aad490e/research/cubic_character_exact_schur_stratum_criterion.md) replaces the old requirement that an actual cube root survive in the doubling quotient: a unit stratum of odd doubling order tiles iff its quotient order is divisible by three. Apply a cubic character, choose both additive colors at one active prime by a nine-cell Jacobi bound, and use the character kernel as a common multiplier. The [full depth calculation](https://github.com/eliottcassidy2000/math/blob/cfc0f900cf39b4960ef4a86530ca2c6d3a36405b/research/odd_schur_clock_prime_density_exact.md) is independent of the odd-order test at each finite level because no nontrivial 2-extension of the cubic tower is unramified at 3. At exact depth b=v₃(p−1), the tail probability of v₃(index)≥k is 3⁻ᵏ for 1≤k≤b. This counts one unit stratum; for a mixed-level counterexample to necessity of separate tiling use the [511 exchange](https://github.com/eliottcassidy2000/math/commit/091c29fd9ec6207a6bf38ce9dc0990116e20bf13).
