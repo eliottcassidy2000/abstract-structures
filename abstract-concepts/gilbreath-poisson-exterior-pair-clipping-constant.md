@@ -1,0 +1,3 @@
+# Two subunit lifts give the first exterior clipping loss
+
+In the Poisson residue profile, let φ(r)=λ, and condition on no central lift. Rescale exterior distance by y=r(|x|−r). The exterior rate is η=2λ/r and each weight tends to e^(−y). The clipped mass lost is (1−π²/12)η²+o(η²), computed by the integral of (e^(−u)+e^(−v)−1)_+ over a pair of exterior sites. A uniform tail truncation uses the earlier pair-overlap bound. Keep the central-hit probability exact, because its correction is larger. This mechanism belongs to the limiting independent-retention model, not prime data. [Proof](https://github.com/eliottcassidy2000/math/blob/f9ddb62e5051cd53951f0c7d045df2627914333f/research/gilbreath_sparse_poisson_two_lift_clipping_constant.md).
