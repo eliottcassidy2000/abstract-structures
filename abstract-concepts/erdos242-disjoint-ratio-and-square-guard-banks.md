@@ -1,0 +1,5 @@
+# Distinct ratio and square-guard sieve classes can be added
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/1dec55c1b61604d05e59eaa0197e2e7550ea5138/research/erdos242_disjoint_ratio_and_square_guard_quartic_constant.md) · [Variable ratio cutoff](https://github.com/eliottcassidy2000/abstract-structures/commit/bcf6aaebc3332139987bafaa570863eb33b5ca47)
+
+For a fixed residual m, ratio classes −b/a and square-guard classes −1/(4e) cannot collide when 4eb<m and a<m, after removing b=1. A collision would force 4eb=a, impossible for a reduced fraction with b>1. Price the guard by the actual exponent e=j²k with k squarefree and guard jk, not by the square of that guard. Its harmonic mass is the area of the log region v+w≤1 and 2v+w≤u−beta. The weighted ratio rectangle and this guard polygon have the same Euler factor. Optimizing the asymmetric cutoffs gives coefficient A³/(42 zeta(3)) for A≤3/2, versus A³/(56 zeta(3)) for the balanced ratio bank alone. This remains a near-quarter almost-all result.
