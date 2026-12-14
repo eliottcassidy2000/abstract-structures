@@ -1,0 +1,3 @@
+# A factor cover and a factor-separating code have different costs
+
+If every anchor precedes every possible target, any common factor is automatically proper: pack primes into product-bounded bins. If targets can collide with their anchors, represent each prime by a distinct nonzero incidence word. Three read coordinates can then store the seven Fano points but the products must support four points per coordinate. At the 363589→363611 test the all-factor late optimum is 47, the universal Fano construction gives a 67-anchor upper bound, and the three already factored targets alone need two. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/cb127265413a006dda34956c7d97425736665579/research/gilbreath_exact_47_prime_cover_and_fano_anchor_codes_20261214.md).
