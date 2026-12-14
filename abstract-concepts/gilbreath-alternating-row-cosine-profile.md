@@ -1,0 +1,7 @@
+# Alternating row-direction tapes have a cosine length profile
+
+**Input.** Use the [integral endpoint coordinates](gilbreath-endpoint-mask-integral-cones.md) of a strict, constant-per-row winner word. The minimum tape sets each coordinate to one. Its contributing depths carry binomial times permutation-descent weights. Alternation maximizes all those coefficients at once, hence minimizes the integer-cone leading volume at fixed tie rank. [Exact formulas and proof](https://github.com/eliottcassidy2000/math/blob/2e1fde0eb6990c7d5b0f016edcd9f4a1784f9667/research/ramanujan_gilbreath_alternating_row_span_and_cosine_profile_20261214.md).
+
+**Two marked limits.** For the full alternating n-gap tape, pick a length unit and retain both the contributing row and the source site. Its deficit from deepest row tends to Poisson(pi/2), and independently its relative site has density (pi/2)cos(pi*x/2) for first direction left, reflected for right. The row law is a binomial convolution of zigzag counts. The site law retains the first rank of an alternating permutation; the paired comparison integral has kernel 1−max(x,y), so the leading mixed-boundary eigenfunction is the cosine. For the endpoint-only deck the cheapest tape omits the deepest strict term, conditioning the Poisson variable to be positive.
+
+**Boundary.** These are length-weighted observables of cheapest abstract tapes, not uniformly sampled fits or distributions on consecutive primes. The arbitrary mixed-row inverse need not have unit minima at its optimum.
