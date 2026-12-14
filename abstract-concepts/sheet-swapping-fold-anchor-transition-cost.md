@@ -1,0 +1,5 @@
+# A sheet-swapping fold charges for anchor transitions
+
+The [across-fold seam](https://github.com/eliottcassidy2000/abstract-structures/blob/main/concepts/cross-fold-seams/README.md) asks what survives an identified boundary. The [sheet-swapping capacity](https://github.com/eliottcassidy2000/math/blob/5c299b9e425af4fef3943d5a51057eb3ecd245b2/research/erdos242_sheet_swapping_alternating_anchor_runs_20261214.md) folds a two-sheet cycle to two rails over a path, deletes vertices that conflict with their own reflected mates, and charges an exact run of h blank slots for every switch between prescribed rails. This is not the [sheet-preserving component count](https://github.com/eliottcassidy2000/math/commit/dff5a4f00508d14cfa5f51a43b2038cb7d483d2f): those components come from fixed-sheet anchors and expansion on a cycle.
+
+The arithmetic output is a criterion for one proposed Erdős–Straus denominator. At p=2741, x=704, one forced switch drops capacity from eight to six, below the observed eight divisor residues. The certificate allows either legitimate target, −1 or −p, and gives no universal row existence result.
