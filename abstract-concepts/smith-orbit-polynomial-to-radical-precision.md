@@ -1,0 +1,3 @@
+# The same orbit polynomial supports two different depth reads
+
+Over characteristic two an orbit with Smith entry 2^i in a rank-m elementary abelian action contributes (1+z)^(m−i) to the augmentation layers. Therefore reverse and substitute in the signed Smith orbit polynomial to recover intermediate modular image ranks. In the Grassmann image circuit, every interior radical depth alternates while the initial two and full norm depths tie. This is distinct from alternation as the coefficient modulus changes. [Exact coefficient proof](https://github.com/eliottcassidy2000/math/blob/12f463f27738c9c2ba7ae2e21d51b00f0f8b270a/research/grassmann_binary_circuit_radical_depth_alternation_20261214.md).
