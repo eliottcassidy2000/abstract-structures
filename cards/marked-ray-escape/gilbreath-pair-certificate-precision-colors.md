@@ -1,0 +1,5 @@
+# Frozen pair certificates: precision counts colors
+
+Modulo 2^(K+2), after forcing singletons, every pair edge rises at least two levels in the prefix valuation clipped at K. Thus floor(K/2)+1 colors suffice and are necessary: a weighted flat Pascal cone makes a clique on the valuation ladder 0,2,4,... by programming suffix values against unit leading coefficients. The pair-cover LP gap is exactly 2−2/q for q colors. This models the transition from matching to the mod-64 triangle and beyond. It does not bound the full system of higher-order demands or assert real prime independence.
+
+[Proof and imports from tournament sheets, Catalan stabilization and odd-doubling packing](https://github.com/eliottcassidy2000/math/blob/7c197dabf807282c5cc040f8d31319f6f734b94b/research/gilbreath_pair_certificate_sharp_precision_chromatic_bound_20261214.md).
