@@ -1,0 +1,5 @@
+# Cap-ten Gilbreath cones: mark the extreme two rows down
+
+Gaps ≤10 have normalized row-two cap three. Any later height-three cell forces every ancestor on row two to be zero or three. The proper register is the marked row-two output together with both preceding gaps and the prime wheel residue, not merely an orange ancestry flag. The return graph has cycles, but no path to or from an edge emitting three can cycle in the 3,5,7,11 wheel. Lucas parity and 13,17 veto all depths beyond 30; both additional primes are necessary relative to the fixed base. At depth 30 there is one fully admissible word up to reversal. For actual consecutive odd primes, every cap-ten cell from depth 31 onward has height ≤2, not necessarily binary. [Proof and literal replay](https://github.com/eliottcassidy2000/math/commit/02646fe2448a2a097c69754f0534769e617078bc).
+
+Compare [disjoint triangles and odd phase marks](gilbreath-disjoint-triangles-odd-phase-colors.md) and [marking the transition operator rather than only its carrier](schur-phase-puncture-run-remainders.md).
