@@ -1,0 +1,5 @@
+# Residue-sensitive supply, parity-sensitive demand
+
+When a fixed physical binary bank must achieve an odd minimum distance across classes, same-parity response rows demand one extra separation. A cut bound on the full witness-pair graph gives a universal minimum number of these pairs; multiplying by the least pair weight gives a rigorous surcharge. Combine that with an independent inventory bound for the top distinct physical query scores. In the Fermat quotient, splitting lag classes by their start residue preserves the rotation-by-four census, so refining the weights does not require enumerating every slot separately.
+
+[Proof and certified vectors](https://github.com/eliottcassidy2000/math/blob/f4a8788052522b4e03d09f87d46d71525bd72330/research/fermat_phase_residue_sensitive_weighted_parity_bounds.md) · [Literal cut and CRT embedding](https://github.com/eliottcassidy2000/abstract-structures/blob/c9b74df255917cdd28911be4d0bcfc504a72e7f0/abstract-concepts/fermat-phase-quotient/physical-cross-block-cut-ledger.md)
