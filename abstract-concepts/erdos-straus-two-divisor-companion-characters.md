@@ -1,0 +1,5 @@
+# Changing which multiple of the first denominator is used changes the character
+
+Fixing the largest denominator to c p x gives a divisor parametrization: choose r|cp+1 with r≡−1 mod 4c, write d=(cp+1)/r, and take x=d(r+1)/(4c), y=cp x, z=p(r+1)/4. The c=1 family reads the character of (p+1)/2 modulo 4. The c=2 family instead reads (−2/·) on 2p+1: exactly one quarter of the difference between the divisor count and the corresponding signed divisor sum is retained. Their two missing characters act on different linear forms, so together with primality they give a dimension-two upper-bound sieve. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/7e4603994c0689b036dcd0d7ecd43036d61f429b/research/ramanujan_erdos242_second_divisor_companion_and_two_character_core_20261214.md).
+
+The [original divisor companion](https://github.com/eliottcassidy2000/math/commit/41420dddbd49be3e805914fbed171dd1daf2f1c2) is not merely enumerated again: p=9241 fails that family and passes c=2, whereas p=4201 has the opposite behavior. The decay is for misses of these two explicit families; no unrestricted conjecture is settled.
