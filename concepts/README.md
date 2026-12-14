@@ -50,3 +50,4 @@ One canonical directory per mathematical mechanism; add related experiments and 
 - [Cap-three Gilbreath pulse and dyadic delay](../abstract-concepts/gilbreath-cap-three-single-contact-dyadic-delay.md)
 - [Divisor-period banks across shared prime cores](../abstract-concepts/divisor-bank-null-address-core.md)
 - [Prime tags and limits of forcing Gilbreath comparison masks](../abstract-concepts/gilbreath-prime-tags-and-all-subset-obstruction.md)
+- [Gilbreath rootless wheel colors and the lost gap constraint](../abstract-concepts/gilbreath-rootless-wheel-colors.md)
