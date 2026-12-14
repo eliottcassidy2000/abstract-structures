@@ -20,3 +20,8 @@ Consequently the fiber count is constant eventually if v is not periodic. If v i
 A first-entry point in that basin contributes exactly once per q iterates to each specified v∈C; other entry points do not contribute. For v=0 the positive-only count subtracts the indicator F^m(0)=0, which is already q-periodic whenever v is periodic and is eventually zero otherwise. Thus the same eventual increments apply to positive fibers. This gives a direct finite functional-graph computation of the slopes and a uniform transient bound in M even for an unbalanced packet.
 
 There is no contradiction with quadratic growth for alternating A,A+1 when the largest center grows with depth. A repetition count below the fixed-M transient can show that growth. The new conclusion concerns a fixed packet, not actual prime frequency, and is not an improved prime-wall certificate.
+
+
+## Moving the first fold and pricing the transient
+
+[Cyclic transport and two-center formulas](https://github.com/eliottcassidy2000/math/blob/14c7ccf55b6e23ab8ed47bab5ba9c0fbb8b57646/research/gilbreath_periodic_fold_cycle_slopes_rotation_and_pair_transient_20261214.md): moving an initial block of total shift S_H to the end translates each cycle's exterior basin residues by −S_H modulo the full sum. Eventual fiber increments per cycle are preserved even though first-entry representatives and times can change; reversing the packet need not preserve them. The two centers a,a+b take exactly ceil(a/b) repeats to reach the attracting interval in either cyclic order, and the first-entry weight is one everywhere plus one on the points 1 through a−1. A nondegenerate all-reflection interval of a drift-balanced packet is the full attractor.
