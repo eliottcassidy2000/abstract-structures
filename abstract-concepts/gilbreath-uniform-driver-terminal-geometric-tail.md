@@ -1,0 +1,5 @@
+# A common final state gives a uniform geometric tail, not just its rate
+
+[Proof and exact replay](https://github.com/eliottcassidy2000/math/commit/8c9c7184e015623a4be307c42f928f4068bcc11d) · [Size chain](https://github.com/eliottcassidy2000/math/commit/bfefba8305a89f49d1e45c6e2393c0f6ad7038d1) · [Fixed-C tail exponent and mean coefficient](https://github.com/eliottcassidy2000/abstract-structures/commit/f843c19a2e3af04a2c02e4440999dc3b166072ee).
+
+A fold cannot collapse three points to one. Hence inside [0,C] with fresh independent uniform drivers, every nontrivial parity shelf first hits two heights, and the final waiting time is an independent geometric clock. If q=C/(C+1), then failure at time t is between q^t and 3q^t uniformly. The exact prefactor for k adjacent pairs is the exponential moment, at 1/q, of the earlier time to reach two heights. It is independent of C, grows with k and is bounded by 3k/(k+2). Keep the observable that every run must pass through; it can govern the tail more tightly than a bound on the average duration. This does not apply to an arbitrary schedule sharing the same histograms, or to prime gaps without a separate input theorem.
