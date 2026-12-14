@@ -1,0 +1,5 @@
+# Sharp product bounds by slicing a shared probe layer
+
+[Exact CRT comparison](https://github.com/eliottcassidy2000/math/blob/9e958cb8efe17584850725666072042c7d67cdf7/research/erdos242_probe_miss_sharp_relative_independence_erdos_20261214.md): with every other probe fixed, a decreasing row miss is a valuation threshold. One common-input layer sees the union of its excluded cylinders; independent row copies see the product of individual avoidances. The exact ratio is bounded locally, and the sharp ratios multiply under sequential layer replacement.
+
+The lower factor depends only on the number of coarse residue groups. The upper factor is 1 without collisions; when collisions occur it needs the finite collision tree up to one beyond the largest pair-valuation. For fixed k rows and distinct residues above Z, the worst relative loss compared to a product of marginal misses is asymptotically binom(k,2)/(Z log Z). This supplements the [one-sided occupancy law](https://github.com/eliottcassidy2000/math/commit/12598cc3d3e7e990d8c8b6a52a6956e38d3aa7fd). It applies to fixed-phase probe laws, not to unconditionally growing input moduli.
