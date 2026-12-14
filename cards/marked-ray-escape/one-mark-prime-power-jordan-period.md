@@ -1,0 +1,3 @@
+# A single affine orbit can carry the additive descent obstruction
+
+Normalize one ordered mark to infinity and remove the slope using the coprime norm. A nonzero trace forces the affine return's cycles to use a whole extra p-factor. To realize the lower bound, use an orbit whose Frobenius difference chain reaches the nonzero trace: mod that trace line, any extra translation period would contain a Frobenius-fixed shift, contradicting the chain length. The sole binary quadratic exception is exactly where the chain inequality ceases to be strict. [Minimum size and repair proof](https://github.com/eliottcassidy2000/math/blob/9e31b49e2d6594720e92a8613d76dd4d06cbd3b2/research/projective_one_mark_prime_power_extension_first_obstruction.md).
