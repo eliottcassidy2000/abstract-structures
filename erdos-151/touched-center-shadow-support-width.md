@@ -1,0 +1,3 @@
+# Keep the support width after paying the shadow
+
+At a touched center, retain the isolated link sites and restrict newcomers to avoid their entire exterior shadow. This avoids charging the overlap separately for each exchange. Then count common neighbors at the *remaining simple-support width*, not at the host maximum degree. The six-cell wedge obstruction lowers the uniform correction from a half-order density loss to a quarter square root. This bound complements the exact small-link ceilings and sharper m≥16 shadow criterion. [Uniform proof](https://github.com/eliottcassidy2000/math/blob/9eafd8b1a186c2766d23ae07eb71471e10594b1b/research/erdos151_touched_center_shadow_quarter_root_margin.md).
