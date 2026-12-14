@@ -1,0 +1,7 @@
+# Statistical sample cost of a repeated dual wheel
+
+[Exact repeated enumerator](pascal-wheel-dual-distance-and-repeated-enumerator.md) and [matched-tag derivatives](pascal-wheel-matched-tag-weight-derivative.md) are exact counting reads. For samples, keep the first differing dual weight r. With n unread replicas and at least two raw tagged replicas, the observable likelihood difference is of order (p−1)^(-nr) and the sample requirement for fixed error is of order (p−1)^(2nr). The sum of the tagged replicas is sufficient. The leading Fisher-scale constant is the variance of the first exposed Fourier layer; under nearly Haar tag sums it is the number of first-weight codewords in the symmetric difference.
+
+The matched cancellation histogram has the analogous exponent with all replica depth used in the attenuation: its distinction is the first differing weight-enumerator coefficient. Addressing upgrades this to first differing support counts. Raw tagged sums can see distinct dual words even where the support counts agree.
+
+[Full proof, critical Gaussian risk and exact replay](https://github.com/eliottcassidy2000/math/blob/3dba00d77d83a974bad805b5975cea5753231995/research/gauss_gilbreath_pascal_dual_sampling_exponent_20261214.md). This is an independent rootless-word sample model, not a theorem about empirical samples of primes.
