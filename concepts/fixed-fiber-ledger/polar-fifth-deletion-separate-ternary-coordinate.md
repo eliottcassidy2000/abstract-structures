@@ -1,0 +1,3 @@
+# Keep the deletion count, full section, and fifth deletion separate
+
+The projective orbit of a deletion set determines which nested diagonal anchors it can use. Through five polar deletions, count the whole removed plane section separately from the fifth deletion: the former adds two rational null directions, while the latter contributes an additional ternary coordinate. Mixed incompatible types are handled by seeding a full pair once and then reusing either coordinate as a nested anchor. [Exact Smith and peeling theorem](https://github.com/eliottcassidy2000/math/blob/41f2182c85816fb6f47b4b03c58313a2b7126a43/research/polar_tensor_five_deleted_directions_sharp_peeling_and_smith.md). See the [four-deletion anchor split](mixed-incomparable-polar-anchors.md).
