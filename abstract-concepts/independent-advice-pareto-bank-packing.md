@@ -1,0 +1,5 @@
+# Independent advice indices have individual capacity
+
+A bank with H^c storage and H^alpha choices can pay a Pareto mark at exponent cost (V−c)_+. Opening b banks with independent indices makes the limiting admission problem exact bin packing, not one pooled sum bound. A single shared index over layouts of b banks leaves only H^alpha effective union layouts, so does not buy the same exponent gain. This separates correlated lookups from independently selectable resources, and applies only to factor-aware advice on furnished marks.
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/df65a6e83095879c307ba4e367a6a72544867a20/research/gilbreath_factor_bank_independent_advice_indices_pareto_bin_packing_20261214.md). Adjacent: [least-factor Pareto law](gilbreath-prime-launch-least-factor-pareto-marks.md), [raw factor coverage versus separation](anchor-product-bin-versus-fano-incidence.md).
