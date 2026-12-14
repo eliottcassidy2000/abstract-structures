@@ -1,0 +1,7 @@
+# Frozen-box compression: exact minima at divisor-port collisions
+
+Use the [full proof](https://github.com/eliottcassidy2000/math/commit/6edafd3451da1d06f4aa4b4194005638ff1f4eb2) rather than dropping bank factors to regain independence. Retain all frozen prime exponents separately and group the entire remaining cofactor as one centered coordinate. The grouped box injects into every completed box and is the whole box when the cofactor is prime. Finite simultaneous realization of the minima follows conditionally from Dickson in a single refined progression.
+
+The two forced centered directions at r=2d+1 on the shared minus phase are P and X/d². They cannot coincide because only the first involves the input prime. Thus a collision can increase, not merely limit, what the congruence certifies.
+
+Hard-progression example: P=22060081 ≡ 1 (mod 840) and ≡ −1 (mod 11·23). The 11 row has X=3·1838341. The 23 row has X=2·3·11·83561. Both remaining cofactors and P are prime. The grouped count is 2 and 6 respectively. These minima apply on the corresponding frozen-valuation stratum, not across uninspected valuations. Both are attained simultaneously infinitely often on that refined stratum conditional on Dickson.
