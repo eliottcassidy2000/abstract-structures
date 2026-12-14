@@ -1,0 +1,5 @@
+# Adaptive Rule 90 write: two-form Jacobsthal threshold
+
+Start from the [fixed unit-gap codebook](half-lattice-rule90-fixed-unit-gap-wheel-repair.md). Keep the physical alternating rail but let the high multiplier k depend on the current residue phase. Removing the marked alternation turns a zero into a stay and a one into a positive step k on the cyclic safe set gcd(a(2a−1),Q)=1. The least universal cap on k is its largest cyclic gap; below that cap the largest remaining run gives the exact number of writable ones. The next-safe rule also minimizes total span for a fixed starting phase, and the long-word cost per one is Q/product_(p|Q)(p−2), not Q.
+
+The gap is on residue addresses, not actual twin primes. The retained state accounts for the savings without changing the Rule 90 quotient. [Proof](https://github.com/eliottcassidy2000/math/blob/01ec739e8de6e790a5067058a408ce36592bf690/05-knowledge/results/shannon_rule90_adaptive_unit_gap_wheel_exact_jacobsthal_cost_20261214.md).
