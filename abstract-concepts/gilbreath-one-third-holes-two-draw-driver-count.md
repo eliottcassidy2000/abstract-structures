@@ -1,0 +1,5 @@
+# One-third holes is the sharp threshold for a particular two-draw bound
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/commit/41682dfaddc12e48815a7b2e29d8d1a9c9a196a8) · [Quarter-hole precursor](https://github.com/eliottcassidy2000/abstract-structures/commit/12cef03eb9e8bb615e7455d5d892aed8d57196e2) · [Concurrent longer-return half-hole law](https://github.com/eliottcassidy2000/abstract-structures/commit/06a5c2f8e551c3fd21a2ee7747b32ed34d6bbca3).
+
+To hit a small virtual output y in two folds from x, choose any first driver e, then designate |x−e|+y for the second. With h exceptional sites, at most h first choices and 2h second choices are lost, plus at most 2y upper-bound losses. This gives a common small-output two-step minorization strictly below hole fraction 1/3, and a growing-width shrink chance on the same two-step event. The stationary-weight and two-rail arguments give their usual mean-rescaled fresh-iid laws there. An exact bank with lower-third holes shows the two-step mass at zero can already be only O(C^−2) at the boundary. This does not bound what longer returns can do. No conclusions about actual prime-gap randomness.
