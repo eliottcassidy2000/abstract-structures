@@ -1,0 +1,5 @@
+# First unseen odd Walsh moment: minimum support and first new folded direction
+
+If all odd Walsh moments below odd degree t vanish but one of degree t is nonzero, the board needs L=2^(t-1) sites. At equality all extra columns are signed duplicates. After folding across antipodal classes the first genuinely independent extra column needs 3L/2 sites; the realizing column is the majority of a signed triple, with one added pair exactly where all three agree. At threshold every genuinely new folded direction agrees up to sign. For t=5 the thresholds are 16 and 24. These are exact discrete cut-model statements, not prime gap estimates.
+
+[Proof on math/main](https://github.com/eliottcassidy2000/math/blob/528d0cdf8d59740de7476282e324ffee72e9f9a5/research/gilbreath_odd_walsh_shell_minimal_rigidity_20261214.md). Compare [four cubic counts](lucas-four-bit-cubic-matching.md), [balanced completion](completed-cubic-median-defect.md), and [Frobenius erasure palette](frobenius-odd-prime-erasure-palette.md).
