@@ -1,0 +1,5 @@
+# Physical factor reach and direct square cost can move oppositely
+
+[Exact formulas and actual-prime replays](https://github.com/eliottcassidy2000/math/blob/28ddd142c7e34e92930aeafae9caab43af9f75e4/research/gilbreath_actual_hot_rough_marks_fermat_square_certificates_20261214.md). For an odd semiprime n=qr, q≤r, the closest distinct odd labels sharing a factor are n±2q. But the first successful difference-of-squares midpoint is (q+r)/2, only (√n/2)(ρ+1/ρ−2) above √n, where ρ=q/√n. As the local gcd window grows toward its maximum, direct square cost drops quadratically in 1−ρ. These are different resources.
+
+One ordinary Fermat square test clears all 659 previously detected hot squares or 1%-balanced semiprimes through 64 million. In the complete separate census through 200,000, one parity-aware test clears only 116 of 1,177 marks invisible to the padded ten-rank bank, and 32 tests clear 556. Success proves a proper factor; failure proves no primality statement. This supplies a fallback certificate at furnished hot addresses, not a proof that the reduced budget, full reserve, or Gilbreath wall universally works.
