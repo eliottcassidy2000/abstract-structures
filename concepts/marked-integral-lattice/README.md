@@ -37,3 +37,7 @@ Fixed-point ghosts on inertia-fixed Tate torsion give the content of the local K
 ## A signed-gain block sends one scalar through an articulation
 
 [Hall block-cut decoder and joint signed row marks](https://github.com/eliottcassidy2000/math/blob/8f3f8e5ba2f2f67e0e91f57f6aac902061a2ba18/research/erdos600_hall_articulation_scalar_messages_local_defects_20261214.md): a child sharing only one parent first checks for a negative witness at zero boundary. Otherwise its full continuous message is a scalar times the absolute boundary value. Local gain and sign defects stay in their own blocks; a joint row mark can control both without deleting the row's leakage cost.
+
+### Actual fold chambers: the all-apex coincidence basis
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/6f501370eab7a0a7dd729ce054c219d4b0b33ec5/research/gilbreath_all_chamber_common_coincidence_integral_basis_20261214.md). Flip the leftmost comparison at each level of the all-positive Gilbreath chamber. These are physical neighboring walls, and their apex differences divided by 2 are a unit-triangular Newton basis. The common divided-Frobenius ideal is (2d_i,d_i²) in adjacent increments, with all squarefree mixed directions surviving at 2. This is common-input coincidence, not the algebra of compatible tuples on the chamber graph.
