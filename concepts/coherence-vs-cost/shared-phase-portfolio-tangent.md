@@ -1,0 +1,7 @@
+# Shared-phase portfolio certificates from one tangent
+
+**Carrier:** all chosen rows see one shared phase, with factorized misses only conditional on that phase. The bank's miss probability is an average of products, not the product of average misses.
+
+**Move:** log the local miss factors. This makes the fractional relaxation a convex sum of exponentials. At a trial bank, weight each phase by its actual remaining miss; take the resulting directional scores for all row options. A tangent lower-bounds every other miss probability, and choosing the largest k scores gives a cardinality-wide certificate without enumerating subbanks. A strict top-k selection proves uniqueness. Outward rounding of the logarithms makes the comparison exact; greedy is only a way to propose a bank.
+
+**Example:** within the 337 named Erdős–Straus rows up to offset 5000 and the shared valuation phase, 9 rows are necessary and sufficient for 95%, 21 for 99%, 49 for 99.8%, and 254 for 99.98%. These are minima for this fixed conditional CRT certificate, not for all decompositions. Compare [coherence versus cost](README.md), [bridge-mask set cover](bridge-set-cover-single-charge-compression.md), and [far-prime occupancy](../../abstract-concepts/far-prime-joint-wheel-gap-occupancy.md). [Proof and replay](https://github.com/eliottcassidy2000/math/blob/33dca742f7774e9760e7093611e7e1a52e07e294/research/erdos242-shared-valuation-phase-optimal-port-budgets.md).
