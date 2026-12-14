@@ -1,0 +1,3 @@
+# Bare-wedge mate capacity
+
+For a triangle-free, K2,3-free support chart, square wedges force one of two cyclic choices. This consumes one blocker slot per incident mate, irrespective of direction. Bare wedges join their leaf endpoints in a graph J. They fit the residual mate capacity exactly when every vertex subset can absorb the edges induced on it, by Hall's theorem. This decouples square orientation from mate allocation, not from coupled representative budgets in a general host. [Proof](https://github.com/eliottcassidy2000/math/blob/b33baef6c579efde765387477f0d86025f24ff32/research/erdos151_bare_wedge_hall_mate_capacity_20261214.md).
