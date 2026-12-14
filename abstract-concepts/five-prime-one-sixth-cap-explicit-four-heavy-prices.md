@@ -1,0 +1,5 @@
+# Explicit saturated prices for the five-prime one-sixth cap
+
+At total weight six and cap one, the quadratic separator leaves at most four residual coordinates. The difficult four-unit shape has residual weights in the octahedron {sum a=2, 0≤a≤1}. Assign a residual triple omitting i a price proportional to (4−a_i) times the other three weights' product. The remaining pair and singleton prices come from exact marginal equations. The two resulting inequalities have nonnegative barycentric coefficients on the four tetrahedra of the octahedron.
+
+This gives explicit **exactly saturated** K₅ prices, not just a dual inequality that permits overpayment on selected pairs. The other shapes use uniform prices, an omitted-pair inverse, or pair residuals. The exact fractional pair-guard bill is e₂(w)/10 at cap 1/6; six distinct near-equal weights preclude a larger universal cap. [Proof and 1,736-coefficient integer replay](https://github.com/eliottcassidy2000/math/blob/9c6fe1b7cbc3fb07d5f604c912b2d2d56c18e752/research/erdos25-five-prime-rows-sharp-one-sixth-fractional-pair-guards.md). These are finite prices, not a result about Erdős #25 density.
