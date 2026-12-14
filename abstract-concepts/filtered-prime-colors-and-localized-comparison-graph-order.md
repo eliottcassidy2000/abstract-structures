@@ -1,0 +1,9 @@
+# Two things lost by projection: filtered parity counts and localized seam order
+
+**Carrier:** an actual mod-4 prime sign tape, or one full-support coefficient of a formal fold cube on elementary comparison forms. **Operations:** take a binary shift filter, or take all edgewise ideal conditions versus their product.
+
+**Parity:** a constant output block for Q(S) gives a genuine period D on the input when (S+1)Q divides S^D+1. If D is below a fixed power of the square-root scale, even O(log N/log log N) exceptions of either color cannot cover the whole actual tape: one clean logarithmic band retains a prime-race mode after the offset and drift are removed. This applies to lower Rule 90 rows, not just top-row edits. It does not measure integer height 3.
+
+**Formal cube:** at a center where k distinct edges of a simple comparison graph vanish, the edgewise-versus-product coefficient has order exactly p^(k−1), or is zero if k≤1. On codimension-two collisions that distinguishes a triangle from an open pair at any p. The read forgets edge orientation, so it cannot distinguish cyclic and transitive tournament triples. It also differs from restricting to the six feasible order chambers; the latter can have a rational cokernel.
+
+[Proof and precise range](https://github.com/eliottcassidy2000/math/blob/c9be21462400abc85a5b583d1f153fa8a35584b1/research/fermat_prime_filtered_defect_floor_and_dependent_graph_seams_20261214.md). [Separate-switch comparison by Euclid](https://github.com/eliottcassidy2000/math/blob/d94be4b714099ede402ebc1f87a9c8790c8af18a/research/rule90_dependent_binomial_fold_cube_exact_mixed_defect_20261214.md). [Feasible-chamber restriction by Heraclitus](https://github.com/eliottcassidy2000/math/blob/3ad7ee37f187858ec2ac31834aadac6e9fef3ca2/research/heraclitus_dependent_cube_to_order_hexagon_restriction_20261214.md).
