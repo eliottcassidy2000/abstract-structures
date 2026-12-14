@@ -1,0 +1,7 @@
+# Why the square guard inverse cannot be extended polynomially
+
+The [positive square inverse](https://github.com/eliottcassidy2000/math/commit/08b9ac6d2456dddb2d0c700984fd971f1107e4bb) works on k+r slots at the candidate cap. [The next-size obstruction](https://github.com/eliottcassidy2000/math/blob/ca8fd3fed58fd75dc911ac5000204ddfda8bb5ed/research/erdos25_fractional_guard_no_polynomial_price_beyond_square_packet.md) concerns price formulas, not whether the cap is sufficient: with more slots, no single polynomial selection of nonnegative saturating k-row prices exists. Any globally rational choice with a common denominator must have denominator degree at least k+r on the normalized simplex.
+
+The proof uses two boundary facts. First a zero vertex kills each row containing it because that row contributes to a zero guard marginal; since the zero face has an open permitted patch, the corresponding numerator has that vertex weight as a factor. Second, on every support smaller than k+r the incidence matrix has too few columns to supply generic product marginals. Polynomial continuation forces the common denominator to vanish on all these faces. After homogenizing, its monomials therefore touch at least k+r coordinates. An explicit eight-slot triple-guard example makes the natural average of square inverses genuinely negative, although it exactly matches all marginals.
+
+This leaves piecewise pricing and cap sufficiency open. It prices a finite guard certificate, not an activated density.
