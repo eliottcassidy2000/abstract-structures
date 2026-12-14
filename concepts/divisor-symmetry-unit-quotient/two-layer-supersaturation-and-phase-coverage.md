@@ -1,0 +1,7 @@
+# Two sign layers retain supersaturation and phase coverage
+
+**Operation:** an odd generator exchanges the two cosets. Each new half must therefore be at least as large as the preceding larger half. A square generator thereafter grows each half independently until it fills. This makes the one-hit weight charge valid as a count of double-occupied antipodal bins even after the first hit.
+
+**Phase read:** keep the target's parity. One cross-difference already sees at least the total weighted budget when the target is odd; when it is even, either self-difference suffices. This uses prime half-order. A full short arc attains the bounds but is not an assumption of the inequalities. A box with no opposite residues can still succeed via the translated exit.
+
+**Sources to transfer:** [marked matrix halves](../marked-binary-matrix-halves/README.md) distinguish two action layers from independent bits; [fixed-short ledger](../fixed-fiber-ledger/README.md) keeps the occupation beyond the first witness; [sparse exception charging](../sparse-exception-charging/README.md) separates the charged witness count from the support. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/d323a30b7c7a984a22667810a8e316bcb1eacb54/research/erdos-straus-weighted-opposite-supersaturation-and-exit-phases.md). No count here is a count of distinct integer decompositions or a uniform good-row theorem.
