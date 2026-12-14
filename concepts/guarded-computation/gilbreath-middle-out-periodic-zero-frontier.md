@@ -101,3 +101,7 @@ The same proof gives true translated prime blocks where replacing the last half-
 ## Exact low-budget comparison density for general stencils
 
 [The two-/three-contact theorem](https://github.com/eliottcassidy2000/math/commit/08d2e491bcc57f3a86841ab5cc11308f26a85010) expresses the optimal noiseless pair-read density as half the minimum raw pin density. A finite acceptance automaton computes the raw density via a cycle mean. For (1+z+z²)^3 the respective densities are 1/10 and 1/6. This is a guarded binary tape result, not a theorem about actual prime contacts.
+
+## Actual prime tape: charge long residue runs before counting exits
+
+[Paired modular boundaries from almost-all short intervals](https://github.com/eliottcassidy2000/math/blob/a5f53df740d4bc4ddf1ec7571014b549b5e02aa1/research/gilbreath_modular_run_boundaries_almost_all_short_intervals_20261214.md) gives at least X^(14/15−ε) disjoint maximal same-residue runs, each supplying named left and right nonzero residues at every depth through c log log log X, for any fixed modulus of the half-gap tape. The guard is a disjoint charge to opposite-class-free intervals: discard *long runs* before dividing the number of sifted starts by a bound on starts per short run. This gives horizontal inventories, not a proof that any given spine meets one. Modulo three, dominant paired cliffs cannot cancel at first meeting.
