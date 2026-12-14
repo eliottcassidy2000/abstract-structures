@@ -1,0 +1,5 @@
+# A saturated mixed divisor box has just one missing quotient
+
+[Weighted-boundary proof and counterfamily](https://github.com/eliottcassidy2000/math/commit/2db070e7814d050de914c90542153d4ad9eab7b4). After a nonsquare opens both parity layers, a square adds to both. Equality gives one generator direction plus its square, but one copy below the two-nonsquare cutoff there is a uniform non-short counterfamily. Its layers fill different lengths and together take exactly one representative from every antipodal pair.
+
+At that saturation, the complement is the antipodal translate of the box. Any other missing quotient would make a second complementary translate, yielding a nontrivial period. A mixed opposite-free box permits none. Thus both exits fail only for the marked input class 1, whether the box is a short arc or not. This extends the [two-exit short-arc test](https://github.com/eliottcassidy2000/abstract-structures/commit/d2c00ab06340e2f9ed2de595ad77d526950a951/abstract-concepts/erdos242-safe-prime-two-exit-short-arc.md). These are fixed-row certificates for Erdős–Straus, not a universal row-selection theorem.
