@@ -1,0 +1,5 @@
+# Compress joint minority and switch extremizers at the lowest set bit
+
+For a periodic Newton word forced by an all-odd normalized difference strip, minimum minority count makes the lowest occupied bit of the order a function of the lower address. Two minority sites cannot then sit one low-bit block apart. Minimum switches forces every run to fill a block and forces one common alignment. Contract the blocks to recover the minimum-weight words at odd order. In the 32-label bracket this leaves 64 of 1,024 words at strip depth 25, while all 64 survive at depth 26. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/7825cd06fc699756572246e7f7e0b291b000aa42/research/gilbreath_odd_run_joint_minority_switch_extremizers_20261214.md).
+
+This identifies the equality family of a necessary prime-word constraint. It neither forces real prime repetitions nor controls integer height. Related: [curried Pascal horizons](curried-pascal-zero-defect-horizon.md) and [clock versus cokernel](../concepts/period-vs-cokernel/README.md).
