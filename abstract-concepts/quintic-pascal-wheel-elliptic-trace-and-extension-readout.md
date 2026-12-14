@@ -1,0 +1,7 @@
+# Quintic Pascal wheel: elliptic trace and extension readout
+
+[Euclid's Pascal monodromy chart](gilbreath-pascal-wheel-symmetric-monodromy.md) identifies the jump from genus zero to genus four. In degree five the reciprocal roots give Bring's curve over the base field, and the ordered-triple cover is its transposition quotient E. The signed standard representation makes the genus-four trace 4a_q, but inclusion-exclusion leaves only a_q. The remaining critical cubic is exactly the 2-division field of E via X=v²−5 and v=10/(X+10).
+
+For characteristic >5, if W(q) counts the omitted outputs of x⁴(x+1), then 30 W(q)=11q−4−24[q=1 mod 5]+15[a_q even]+a_q. The two wheels over F_p and F_(p²) determine the signed trace, hence the whole local elliptic zeta numerator. The trace recurrence and the parity read remove the quadratic ambiguity. An extension field is not a prime-power residue ring; see [the distinct prime-power normal-crossing readout](prime-power-collision-normal-crossing-readout.md).
+
+[Proof and replay on main](https://github.com/eliottcassidy2000/math/blob/cd07650a2fa5cded4b0a2be15a6e549b803f220e/research/gauss_gilbreath_quintic_wheel_bring_elliptic_trace_20261214.md). This is a finite-field local statistic, not a consecutive-prime existence or Gilbreath result.
