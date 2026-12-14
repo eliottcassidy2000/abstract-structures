@@ -1,0 +1,5 @@
+# Preserve a marked divisor fiber and scale its multiplicity
+
+[Exact row-count lift](https://github.com/eliottcassidy2000/math/blob/d744190a908e2371d7c21235164ace5a8b991e3b/research/erdos242_exact_row_count_dickson_lift_erdos_20261214.md): freeze the seed input phase and original denominator factors; use distinct inert auxiliary primes (residue one at their own row) for programmed valuation extensions. A final prime cofactor also has residue one. The local tuples are admissible even with composite residuals. Under Dickson, every signed fiber in row i receives the independently chosen multiplier 3(2e_i+1). This strengthens the [support-only pattern lift](https://github.com/eliottcassidy2000/math/commit/dd1030a680d894813821f0f45be1d83ac827edc8).
+
+**Transfer:** quotient-state preservation is weaker than knowing multiplicities. Track the fiber of the neutral label and check disjoint auxiliary-prime coordinates before multiplying. Compare [rooted change of size](../concepts/rooted-size-change/README.md). The construction proves admissibility, not simultaneous primality.
