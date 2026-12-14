@@ -1,0 +1,5 @@
+# The tight fold bank can still maximize terminal information
+
+In the minimum full-codebook seed bank, the last two children of every prefix are adjacent seeds exactly M apart. Their positive integer apices sum to M. Shift the inner zeros by a signed subset-sum pattern while keeping the last zero at its original minimum. This attains the maximum possible output alphabet at the same time as both minimal budgets: min(2^r,M−1) for odd M, min(2^r,M/2) for even M. The extra output value 0 available in wider odd-modulus banks is excluded here by strictness and sibling reflection.
+
+[Proof](https://github.com/eliottcassidy2000/math/commit/7d93988f1e571438351db10362cde2f5147c2444) · [Wider hidden-branch capacity](./common-driver-full-branch-memory.md). Integer tape theorem, not a prime-wall estimate.
