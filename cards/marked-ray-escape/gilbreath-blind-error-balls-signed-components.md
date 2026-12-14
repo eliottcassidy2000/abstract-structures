@@ -1,0 +1,5 @@
+# Shift the trusted chart before buying raw error correction
+
+A one-bit checksum for doubleton fibers is constant on each possible received ball. Collapse intersecting balls, then require the native pair edges to connect opposite colors. Signed cycles, not minimum collision distance alone, govern correction. Unlike permanent flagged erasures, the encoder cannot choose its formula from the lost slot. Unlike a Golay decoding ball, balls here can overlap across trusted fibers only when their checksum colors agree. The grouped metric distinguishes bit faults from whole-gap replacements.
+
+Cap-14 mode 2 at 58 labels: depth 45, width 10, seven collision pairs, six taps for one unflagged bit flip and seven for one unflagged gap replacement. These are optimal on the selected chart; no narrower chart at depth 45 works, and no deeper chart admits one-bit full recovery. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/8520ccfd19c3f852b03d8b84a28dfb4078cc22bc/research/gilbreath_cap14_blind_bit_and_register_corruption_20261214.md).
