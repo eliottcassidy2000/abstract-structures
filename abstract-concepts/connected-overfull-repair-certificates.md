@@ -1,0 +1,5 @@
+# Overfull repair certificates have a connected component witness
+
+Suppose a proposed insertion can be enabled by several minimal deletion supports, and eligibility is monotone in the deletion set. Construct a hypergraph on the deleted edges from the supports fully contained in the given deletion set. Count distinct newly enabled insertions, not certificates. The count is subadditive over components because every support is in one component, even if the same insertion is enabled in several. Thus a strict excess over the number of deleted edges must occur on a connected component.
+
+This reduces a universal no-small-repair test to intersecting unions of local supports, without presuming that mutually eligible insertions are jointly legal. Check genuine ties separately against joint and lower constraints. [Erdős #600 example](https://github.com/eliottcassidy2000/math/blob/361f462ad99092a34b599865385409a2a713ca88/research/erdos600_order62_connected_repair_certificates_five_20261214.md) reduces nearly a trillion five-edge deletion sets to 101,412 connected supports.
