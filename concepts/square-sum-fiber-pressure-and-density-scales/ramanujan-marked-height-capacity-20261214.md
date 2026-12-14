@@ -1,0 +1,7 @@
+# Reachability is not bounded-height coverage
+
+**Proved.** Square-sum lift: an unramified local chart has p²+pχ(p) admissible full marks and p² choices at each extra digit. Positive physical triples have global capacity O(M) through root height M. A fixed realized bad-prime mark and CRT leave no local obstructions, yet a split primorial presents Θ(N²√log log N) marks. A positive fraction consequently need this height scale. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/38be4193fd817d3f9f9ed61674e800bdf6865c56/research/ramanujan_square_sum_marked_lift_liouville_height_obstruction_20261214.md).
+
+**Arrow.** Exact local-to-global conjugacy → count independently addressable marks → count globally available witnesses at a fixed height → compare on the same normalization. The obstruction is not entropy hidden by forgetting the square-root witness: all three residues are explicitly marked. Likewise, it is not a failure of the determinant-sign lift.
+
+**Transfer test.** For a different archived lift (a Frobenius schedule or a marked tournament return), calculate the distinct admissible marks and actual witness supply with the exact same marks retained. A CRT product with a slightly larger local factor can defeat a seemingly correct power scale. Do not infer a sharp rate from the pigeonhole floor. Next on square sums: vary the centralizer coordinate rather than insisting on lifting one prescribed matrix; this is the gap between the floor and the known constructive exponent four.
