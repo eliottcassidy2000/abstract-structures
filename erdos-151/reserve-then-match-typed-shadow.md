@@ -1,0 +1,3 @@
+# Reserve coupled pairs, then match the remaining single supports
+
+Choose the simple-side support graph and the matching of doubled nonsimple pairs; subtract their actual endpoint loads first. The remaining singles form an ordinary cardinality b-matching with mixed and nonsimple edges, not necessarily bipartite. In the seven-site path-plus-two-edges example, moving one contact loss can change feasibility even when the total is unchanged: the exact reserved test excludes 25 of 84 labeled three-loss patterns. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/66398306ff0501a465cc66d80364368aab232f85/research/erdos151_typed_shadow_three_lost_contact_classification.md).
