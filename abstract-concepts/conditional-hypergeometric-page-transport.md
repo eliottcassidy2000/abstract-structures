@@ -1,0 +1,5 @@
+# A large page fiber needs only two endpoint probes
+
+Condition on any partial relabeling, not only an initially uniform one. For one template edge, enumerate at most two free endpoint images. A mapped page either already certifies survival or does not; the remaining named page labels are sampled without replacement. One falling factorial counts total failure, even for a page fiber of size growing with the graph. Sum exact expectations over template edges and use conditional expectation to make every next choice deterministic.
+
+[Uniform polynomial exact transport](https://github.com/eliottcassidy2000/math/blob/600a1f86c01b7fa65650e9d3cf2dcc88137e6b86/research/erdos600_norm_reservoir_exact_page_transport_polynomial_conditional_expectation_20261214.md) preserves the full random-placement edge guarantee for a given template. It keeps the page count in the statistic but eliminates it from the running-time exponent. [Designated-page version](designated-page-transport-uniform-in-cap.md) is simpler when first-order retention suffices.
