@@ -1,0 +1,5 @@
+# Chart selection under compacted deletion
+
+[Exact 58-label scan](https://github.com/eliottcassidy2000/math/blob/6d7d18fd112e42682fc86c02f6a638fa80de502c/research/gilbreath_cap14_best_contiguous_charts_for_compacted_deletion_20261214.md). Begin with the target and build the conflict graph for each trusted chart. Reuse the same weighted overlap graph: two raw words first share a compacted descendant at N minus their longest common subsequence length. Add zero-parity overlap edges in weight order to the unit-parity conflict graph; stop on the first inconsistent component. This puts optimization on the chart rather than on checksum truth tables.
+
+Track bit and register channels separately. Even the optimal seven-cell charts split: the best bit-deletion radius 26 uses depth 50 offset 0, while best whole-gap radius 18 is achieved with a distinct chart. If a predecessor changes the target, rebuild the conflict graph rather than reusing the stopped-suffix optimum. This finite scan does not certify prime occurrence or the prime-2 wall.
