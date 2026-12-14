@@ -1,0 +1,7 @@
+# One mark: center before trace
+
+[Proof and exact first sizes](https://github.com/eliottcassidy2000/math/blob/1742ed636a76db1e3d244c580e287388e2cde0a1/research/ramanujan_one_mark_affine_descent_two_channels_and_exact_mixed_degree_minima.md). A one-mark semilinear bank has translation periods W and a group U of stabilizing slopes. A nontrivial U forces a unique center coset modulo W, killing the additive obstruction; the two-mark [norm quotient](two-mark-necklace-chart-obstruction.md) then controls descent. With U trivial, it is the trace class in (W∩F_q)/Tr(W) that controls descent. The two mechanisms never require a mixed product of repair multipliers.
+
+**Staircase dictionary.** Use the successive Frobenius translates of a trace-one seed as the independent basis. Prefix differences are interval indicators. After the common translate is quotiented out, a period would name the same interval at every prefix; there are at most two occurrences. The same endpoint annotation appears in the [curried Gilbreath staircase](https://github.com/eliottcassidy2000/math/blob/main/research/ramanujan_triangular_grid_zero_seed_residual_gilbreath_20261213.md), but this does not constrain actual prime gaps. In the binary mixed-degree exception the prefixes must be replaced by two odd Frobenius packets, each with zero sum. These packets have a sharper constraint than their sizes alone.
+
+**Next read:** With no ordered marks, replace the unique center coset test with an intrinsic recovery of infinity. A one-mark obstruction need not persist after that mark is forgotten.
