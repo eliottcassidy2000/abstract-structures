@@ -1,0 +1,7 @@
+# A closed magnitude gate does not erase a biased parity history
+
+[Finite-cut hidden width](https://github.com/eliottcassidy2000/math/commit/8f8b0c09ae9ca82fe76b210ca6baa58f510f1fdb) exhibits a second history bank. The [periodic translation](gilbreath-whole-future-translation-and-history-recovery.md) explains why it survives indefinitely: inverse Pascal on the future parity gives a Bernoulli(p) tape XORed with a periodic encoding of the old parity vector. A single infinite trajectory identifies every mask bit by its residue-class frequency if p differs from 1/2. Thus distinct closed parity histories are mutually singular, whereas at p=1/2 all closed histories give the same law.
+
+At fixed cut N a shared bank (even randomized state selection) uniformly covering just closed histories in whole-future TV tolerance epsilon<1 needs exactly ceil((2^N−1)/floor(1/(1−epsilon))) laws. Below half error there is no compression; this sharpens finite-prefix exponential lower bounds only for the stronger infinite-forecast requirement. With fair parity the open-to-closed distance is instead the probability of ever exposing height two, evaluated by the geometric stop and the same periodic lift mask. It is 1/3 for fair divided bits as well.
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/2e2af2e50da73aa65bc9b4d97893a31b96c581f8/research/gilbreath_closed_gate_whole_future_singularity.md). Model only: neither iid parity nor frequency-based recovery is asserted on actual primes.
