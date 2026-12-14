@@ -1,0 +1,7 @@
+# Companion collisions impose a full-count floor
+
+**Mark:** keep both minus phases and the compulsory (2d) factor in the companion denominator at residual (2d+1). The three centered ratios (P,2d,X/d^2) all pass. The last two could identify only at the cubic input (X=2d^3), which the hard progression excludes modulo 3. Thus this is a genuine count constraint, not just shared phase compatibility.
+
+**Exact read:** with forced core (6d), prime-modulus reading of the short (2,3) exponent box can forbid every alias. This reduces the companion to five signed configurations before the other coordinates and reciprocal quotient. At (131\to263), the direct row still allows every positive count under Dickson, independently of the companion family. The actual prime 498,672,721 attains (1,3) on the hard progression. [Proof](https://github.com/eliottcassidy2000/math/blob/d45d5b741d4f1570ec84d99ddec5cb7fcd668bc0/research/erdos242-companion-collision-three-solution-floor.md).
+
+**Limit:** smaller moduli can identify powers of 2 and 3; ​11→23 exhibits a different count floor. The companion family is not proved exhaustive. Compare [minus-phase counts](full-row-counts-on-the-minus-phase.md), [forced-coordinate compression](https://github.com/eliottcassidy2000/abstract-structures/commit/f6a4f216b94a5133d86e0e39a3edde86603d93d9), and [the independent sharp 11→23 audit](https://github.com/eliottcassidy2000/math/commit/a015341bbbe8df32dfeb2ba47ca5c867034bceef).
