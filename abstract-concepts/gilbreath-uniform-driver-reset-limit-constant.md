@@ -1,0 +1,3 @@
+# Bounded uniform folds: a linear mean with a certified constant
+
+For iid drivers uniform on 0,…,C, the width 2k of a parity interval inside [0,C] is a Markov state. The mean time is (C+1)τ_k, where τ_k increases to a value in (1.83619189964,1.83619856630). Subtracting consecutive recurrences gives increment bound 2/[k(k+1)] and certifies the numerical limit. State k=1 is always visited before collapse and sets the exact exponential tail. This model does not approximate prime-array driver supply without additional hypotheses. [Proof and exact replay](https://github.com/eliottcassidy2000/math/blob/8e7853bf8cfd312dc0c322afa84d50b2df4be473/research/gilbreath-uniform-driver-bounded-reset-constant.md).
