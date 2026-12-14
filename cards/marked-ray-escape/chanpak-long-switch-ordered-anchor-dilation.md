@@ -1,0 +1,3 @@
+# Long switches as marked disjoint chord blocks
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/db7e20ee143ad97e27af8d4a44af014957e62800/research/chanpak_long_switch_symmetric_interlace_dilation_and_fpt_decoder_20261214.md). Replace each anchor of a long alternating component by an ordered chain on the Hamilton circle. Disjoint swaps from that chain to the other cycle labels reproduce the original packet exactly under first return, provided the entire block is switched together. Thus there is an alternating interlace carrier even for long components, and pinning the long blocks then running the Pfaffian decoder costs O(2^ell m^3). At the 9-vertex fixture, dropping the common block flag admits 60 false complementary splits.
