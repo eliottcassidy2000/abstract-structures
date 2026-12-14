@@ -1,0 +1,5 @@
+# Deletion–restriction prices the failure of concurrency
+
+Each k-fold affine intersection has one marked multiplicity. Subtract the concurrent baseline from the last inclusion–exclusion term. Deleting one hyperplane and restricting the others to it split this signed excess exactly; the Pascal recurrence gives the least nonzero excess and forces a one-coordinate outlier. This upgrades a mere strict inequality to a distance-one stability theorem.
+
+At distance two, normalize the two outlier equations to value one and retain the difference of their normals. The correction counts the pencil secants through that marked vector, not the number of changed symbols. On a full conic the secant test is an involution with a square-class-dependent number of fixed points. [Proof](https://github.com/eliottcassidy2000/math/blob/d1daa190e96fb80e0847226853617b8ec875f934/research/grassmann_affine_arc_sharp_first_escape_gap_and_two_offset_secants_20261214.md).
