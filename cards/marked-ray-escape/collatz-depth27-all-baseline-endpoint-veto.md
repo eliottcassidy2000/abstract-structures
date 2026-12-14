@@ -1,0 +1,5 @@
+# Overlapping depth-27 binary Pascal masks fail a four-corner integer endpoint on every baseline
+
+Scan the four corner words backwards and retain the already fixed ternary digits of the endpoint congruences. Earlier odd bits add higher digits only, so inconsistent simultaneous suffixes are impossible. This exact finite scan covers all 27 shifts and all baseline bits in the window (56,703 compatible prefix states), regardless of a common prefix, suffix, or the sign of the odd map. At depth 127 shifts 1 through 25 are exhausted; larger shifts are not asserted. At depth 8, two masks sharing site 8 do share endpoint 101 after adding fixed odds at 13,14, so the method does not rule out overlapping masks in general.
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/b93140fa3ccc9ca2b67149f979689ef26685c42b/research/collatz_overlapping_depth27_rule90_masks_no_common_endpoint_any_baseline_20261214.md) · [Single-toggle zero-baseline obstruction](https://github.com/eliottcassidy2000/math/blob/099bfc971e61ff6c56870bbb12be0baa410536c4/research/fermat_collatz_pascal_mixed_gate_seam_27_127_20261214.md).
