@@ -1,0 +1,7 @@
+# Prime points and finite exclusion wheels on a sign chamber
+
+Start from [the tie-rank atlas](gilbreath-tie-rank-sharp-selection-exponent.md) and [Euler’s prime-realization bridge](https://github.com/eliottcassidy2000/abstract-structures/commit/27982290db5894bf6a785b068568f371c76e90e4). The constant diagonal belongs to the exact tie lattice. That one vector proves both local admissibility at every prime and that proportional source forms would have to be identical, which strict ordering excludes. Thus the convex signed chamber is a finite-complexity linear-forms problem, with prime count proportional to X^(m−k)/(log X)^m.
+
+The same diagonal coordinate makes a common isolation wheel possible. For each fixed nonzero offset h choose a fresh prime q_h not dividing h, and put all marked primes in residue −h modulo q_h. This forces every such offset to be composite while retaining a positive prime count. The same method can force finitely many nonproportional affine probes to be composite by choosing a point on their zero hyperplanes that avoids the marked prime hyperplanes.
+
+[Full proof and boundary](https://github.com/eliottcassidy2000/math/blob/6cab5e83a590f936f3e1734f547d094d547857ff/research/gauss_gilbreath_prime_chambers_gtz_20261214.md): the wheel is fixed before the large-X limit. It gives neither a growing-window estimate nor a consecutive-prime patch.
