@@ -1,0 +1,5 @@
+# Shared-factor reach across marked prime corridors
+
+Precompile candidate factor classes from offset differences, not candidate integers. A residue class meeting one of the two prime endpoint addresses cannot be a selected factor class. The exact joint CRT private-label probabilities are products of the fractions of surviving translation residues. In a one-short reserve all unpaid addresses have one parity, so shared factor ell forces a half-gap difference of at least 2ell; local batches below this diameter cannot work. [Proof and cross-launch audit](https://github.com/eliottcassidy2000/math/blob/6c961d44af1968f492fb5b8588f3eda152457e08/research/gilbreath_shared_factor_reach_and_endpoint_conditioned_crt_20261214.md).
+
+The actual audit clears nothing locally but clears all 5,947 wheel survivors in sufficiently wide offline blocks. A sorted product-tree query can recover a nearest proper divisor even when the global gcd is the whole label. This is a gluing operation with the mark and permitted displacement intact, not an arithmetic all-depth guarantee.
