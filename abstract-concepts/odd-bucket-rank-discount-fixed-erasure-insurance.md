@@ -1,0 +1,5 @@
+# Odd buckets discount the rank budget of a fixed repair
+
+Choose each odd bucket's occupied cell as the center of its local star of parity-preserving moves. If the new readings have rank r on those stars, r independent directions cost at most one instead of two. Two erasures whose odd-bucket sets cover the entire chart must share the same total new rank in a fixed extension, even though their feasible completions differ. On the calibrated chart this gives 46 lanes for any extension of the old 35 that protects all single erasures. A redesigned layout and an adaptive repair after seeing the failed address are different problems.
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/ec3bb07a3d0b21ab251ca6ac90b82ac5c9ab6f1c/research/gilbreath_pascal_fixed_erasure_insurance_rank_46_lane_barrier_20261214.md). See [Pascal odd-fiber single erasure](pascal-optimal-read-single-erasure.md).
