@@ -1,0 +1,5 @@
+# A physical facet costs more than a free probe
+
+In the 64-chamber depth-three Gilbreath fan, the modulo-three universal-square test needs four reads but five physical facet moves in the worst case with free start. The all-one transcript reduces the adaptive lower bound to an exact walk census. A single physical seam and two randomized reads give optimal worst-case rejection 4/9 even if the second chamber adapts to the first reading; uniform random seams give only 1/4, and unrestricted pairs give 6/11. The optimized law keeps track of which endpoint and middle coefficients change. Same ternary read inventory; different movement geometry.
+
+[Exact edge classes, walk proof and finite replay](https://github.com/eliottcassidy2000/math/blob/cdfb56a626d18b7a386ab88f3ea0a72192f4e528/research/gilbreath_depth_three_local_physical_square_probe_walk_20261214.md). This is a read-design theorem, not a stochastic claim about actual prime chambers.
