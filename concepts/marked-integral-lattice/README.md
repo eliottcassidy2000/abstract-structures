@@ -33,3 +33,7 @@ Fixed-point ghosts on inertia-fixed Tate torsion give the content of the local K
 [Universal diagonal erasure banks](https://github.com/eliottcassidy2000/math/commit/302efad70489671f3f1310f4cd40f4e41ffb8f79): for weight-four masks a quadratic Gauss sum gives the sharp two-survivor budget in ambient rank divisible by four. On eight sites, the three-survivor problem becomes pencils of lines in the Klein quadric and admits exactly twenty marks.
 
 [Complete eight-site survivor spectrum](https://github.com/eliottcassidy2000/math/commit/2ff9a8a0d53f07afd0d304a3eea07f3de428781c): pencil multiplicities unify the exact bank maxima for two through seven surviving marks: 5, 20, 35, 40, 55, 70.
+
+## A signed-gain block sends one scalar through an articulation
+
+[Hall block-cut decoder and joint signed row marks](https://github.com/eliottcassidy2000/math/blob/8f3f8e5ba2f2f67e0e91f57f6aac902061a2ba18/research/erdos600_hall_articulation_scalar_messages_local_defects_20261214.md): a child sharing only one parent first checks for a negative witness at zero boundary. Otherwise its full continuous message is a scalar times the absolute boundary value. Local gain and sign defects stay in their own blocks; a joint row mark can control both without deleting the row's leakage cost.
