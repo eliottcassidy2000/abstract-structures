@@ -1,0 +1,3 @@
+# Ternary shift calibration: price the batch boundaries
+
+A shifted inertia read reveals the first mismatching digit and a Legendre sign. In base three that sign names the mismatching digit. A batch of q shifts cannot touch every suffix prefix of length 1+floor(log₃ q); pick one untouched full subtree for the lower bound. For the upper bound, pick one address in each penultimate prefix of a block, at cost 3^(t−1) for t digits. Balanced blocks give the exact fixed-to-adaptive round tradeoff, including 9,4,3 at depth three. The ability to link cyclotomic coordinates across shifts would change the oracle. [Proof and replay](https://github.com/eliottcassidy2000/math/commit/5cd51aa0201609422213c5ca544df8101aa0cdfe).
