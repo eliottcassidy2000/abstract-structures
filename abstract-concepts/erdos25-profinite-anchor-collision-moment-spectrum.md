@@ -1,0 +1,7 @@
+# Profinite anchor tapes: collision spectrum gives sharp error power
+
+[Absolute continuity](erdos25-profinite-ferrers-collision-threshold.md) tests the reciprocal sum of collision primes. Finer moments separate the largest first-digit cluster m at each prime from the largest group e that coincides at all depths there. For the existence of an L^(1+δ) read, sum p^(−1+δ(m−1)) over each first-digit cluster stratum and independently require δ(e−1)<1 locally. The abscissa σ of a stratum gives the upper limit (1−σ)/(m−σ) on its error-power exponent; a local exact e-cluster gives limit 1/e. Take the minimum of these limits.
+
+Those exponents are sharp even for increasing events: require all tapes of some selected prime's colliding cluster to have positive depth, or require a local exact group to reach an arbitrarily deep common level. For a reciprocal-summable set of collision primes with abscissa one, absolute continuity holds but *no* positive power bound does, even though every such collision can end after the first digit.
+
+[Proof and two-tape calibration](https://github.com/eliottcassidy2000/math/blob/fc86ca7785c972873faac828bfea8c90b0615e94/research/gauss_erdos25_profinite_likelihood_moment_collision_spectrum_20261214.md). This prices the overlap transfer in a Ferrers bracket; no conclusion about arbitrary activated boards without that bracket.
