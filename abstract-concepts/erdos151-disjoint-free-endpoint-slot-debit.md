@@ -1,0 +1,5 @@
+# Free-edge endpoints also debit clean-witness capacity (#151)
+
+Retrieve with [the book-page budget](book-page-budgets-to-clique-transversals.md). A free edge crossing a neighborhood uses one of its marked site's exterior slots. If free edges are a matching, that slot cannot be counted again as a clean witness; subtract the number of exposed outsiders in addition to charging the sites' degree deficiencies. At the remaining marked-center equality, designated match-pair incidences imply an unmarked true-twin pair. At even degree without a marked center, the twins can be deficient: use their star link and two nonadjacent outside vertices instead of insisting on a maximum-degree center.
+
+This permits d−3 disjoint free edges irrespective of placement, and d−2 for the safe-set conclusion at even d. If every full-degree vertex avoids free edges, a local exposure cap of d−2 suffices for either parity, even without a global cap on the matching. [Proof and arithmetic boundary audit](https://github.com/eliottcassidy2000/math/blob/5876ec2ee85defed535e032414bd7fe1afeae92a/research/erdos151_matching_free_edges_degree_minus_three_erdos_20261214.md).
