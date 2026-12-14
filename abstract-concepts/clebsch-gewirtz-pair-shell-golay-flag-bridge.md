@@ -1,0 +1,5 @@
+# Pair shells from Petersen to Tutte–Coxeter
+
+Read after the [Clebsch/Petersen support ceiling](clebsch-nested-support-ceilings-and-petersen-shell.md) and [Moore, Fermat and Golay registers](moore-petersen-fermat-pollock-sierpinski-marked-register.md). In a triangle-free strongly regular graph with nonadjacent codegree two, each second-shell vertex is labelled by a pair of first neighbors. The neighbors of such a pair are a 2-factor on its complementary first-neighbor symbols. At Clebsch degree five it is a triangle, so the shell is Petersen.
+
+The [Golay-octad replay](https://github.com/eliottcassidy2000/math/commit/4e6a03bc7f02fd31a979721e6016c0e6d53d3a62) gives two disjoint four-cycles for every such local factor in Gewirtz. The opposite pairs in those cycles define a different graph O on the same 45 sites. Its triangles reconstruct the Tutte–Coxeter incidence graph (pairs and pair partitions of six symbols), so O is its line graph. The actual Gewirtz shell has adjacency O²−O−4I, i.e. the distance-two graph of O. This is a literal finite dictionary, not an assertion about all possible degree shells or unrestricted #151.
