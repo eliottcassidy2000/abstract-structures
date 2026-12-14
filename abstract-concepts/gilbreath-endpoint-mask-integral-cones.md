@@ -22,3 +22,12 @@ Let w_j be the sum of the gap row when one coordinate is 1 and the others 0, usi
 These are nested directed cumulative sums: in the constant-top case with every sign pointing right, w_j = binom(m,j+1) by the hockey-stick identity. Turning one row reverses just that summation. For instance m=5 with (R,L) then ties, the minimum rows above the zero tail are Y_2=(1,1,1), Y_1=(4,3,2,1), Y_0=(1,5,8,10,11). The three weights are (5,10,20), so the minimum span is 35; the cone itself has exactly three positive integer coordinates. In contrast, (R,R) then ties has weights (5,10,10), minimum 25. Both have the same number of free coordinates, but the turn in the middle changes the cost.
 
 The marked endpoint is the information that makes the integration reversible, as in Ferrers-style cumulative sums. No claim is made that these integer gaps occur in prime blocks.
+
+
+## Extremal turn patterns
+
+Fix the depth, the marked minima and the sorted terminal row. The sorted output of one integration is the marked minimum followed by that minimum plus successive prefix sums. Increasing input order minimizes every prefix sum, and decreasing order maximizes every prefix sum. Both extreme prefix-sum maps are monotone under componentwise comparison of sorted inputs.
+
+Iterating gives componentwise least and greatest sorted gap rows. Alignment of all successive integration directions attains the least row, and alternating directions attain the greatest. Traverse the terminal row in the respective optimizing order. Indeed the new row strictly increases away from its marked minimum; changing the direction for the next integration reverses exactly the list being summed. Thus alignment minimizes and alternating turns maximize span, largest gap, and every order statistic simultaneously. Every wrong turn across a strictly monotone row of length at least two strictly worsens the associated span extremum. Equal terminal entries make the first choice immaterial. This also extremizes the minimum integer realizations, whose coordinates are all ones.
+
+Compare [the sharp endpoint-height budget for a pure direction](https://github.com/eliottcassidy2000/math/blob/626101806c8f0bc32dadbd04f1325c2ba12982ff/research/hadamard_gilbreath_left_run_simplex_height_20261214.md).
