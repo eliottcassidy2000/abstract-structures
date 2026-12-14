@@ -1,0 +1,3 @@
+# Partial-support cut code: outside bits raise the adaptive price
+
+With support h≥3 and t independent outside bits, each truthful path must read a 2-edge-connected support graph and each outside bit twice. Flipping the last reply when this minimum is met leaves an ambiguity. Thus h+2t+1 is necessary. A support cycle followed by repeated outside singletons attains it when h≤2^(t+1). More generally split the support into cycles sharing one root; at the first failed block, all later reads are honest. This also gives a block proof of the full-support sphere bound. [Proof and bounds](https://github.com/eliottcassidy2000/math/blob/6df7003bba3729da3afbd26dcf6b41b742bb8efa/research/tate-dyadic-one-lie-partial-support-cactus.md).
