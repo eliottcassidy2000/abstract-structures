@@ -1,0 +1,5 @@
+# Read the leading unit after the cyclotomic carry
+
+A prime-power cyclic lattice is the fiber product of the preceding clock and the primitive cyclotomic integers over the quotient where their first overlap digit agrees. This gives the exact common valuation and the surviving Newton order of a product of finite differences. The leading coefficient remembers the unit part of every charged step and the prime-to-p character values of the others. Equal valuations therefore do not imply equal visible digits. A tournament or shtuka application must first produce this literal carrier and factorization.
+
+[Integral overlap, leading coefficient, and replay](https://github.com/eliottcassidy2000/math/commit/6b63f78b2902f3978b0a9717bd2c1109b62e2357) · [Weighted reduction proof](https://github.com/eliottcassidy2000/math/commit/873663a9e990e2786a8f242c447d224f25cedd0d) · [Defect survival under bonding maps](./defect-survival-under-bonding-maps.md).
