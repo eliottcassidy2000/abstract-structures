@@ -1,0 +1,5 @@
+# A binary guard has a fixed odd clock and a classifiable seed pole
+
+[Proof and 32,258 finite checks](https://github.com/eliottcassidy2000/math/commit/0b6e77f444837efec14fffb928ec5b44b9a58e31). After a periodic binary guard and L attached columns are binary, time integration over F₂ leaves every nonunit-root-at-1 factor Q of the reduced denominator unchanged. A pre-existing pole at 1 of order e grows to e+L for every seed. In the absence of that pole, exactly one of the 2^L seeds leaves it absent, and 2^(r−1) seeds give pole order r for 1≤r≤L. The exact clock is the lcm of the fixed period of Q and the least power of two ≥ max(1,r).
+
+This refines the [binary boundary guard](https://github.com/eliottcassidy2000/abstract-structures/commit/c044cf95ed4641685c66cf498fb9fa014fdb407f) and borrows the [repeated-factor clock](https://github.com/eliottcassidy2000/abstract-structures/commit/217c9d46e17bf887098ca08c860361fbfe82e5f2). The relevant distinction is between a factor already present and a factor introduced by the marked seed. It assumes a binary guard exists and says nothing about forcing one for the primes.
