@@ -1,0 +1,5 @@
+# Error balls and Pascal carries
+
+[Exact formula and proof](https://github.com/eliottcassidy2000/math/blob/28c8c2806d1e4dc2d7601e01bc80d3ef4002e0b6/research/boolean_error_ball_separator_exact_degree_pascal_carries_20261214.md). To separate two disjoint Boolean Hamming balls of radii a and b by a polynomial with values 0 and 1, first freeze common coordinates. Aggregate monomial coefficients by degree. The resulting ordinary polynomial is zero to order a+1 at 0 and equals 1 to order b+1 at 1. Chinese remaindering and the last nonzero Pascal coefficient give degree a+1 plus the largest j≤b with no base-p carry in a+j. Over characteristic zero it is a+b+1. Restriction to a+b+1 differing coordinates and a threshold match the lower bound.
+
+**Reuse:** compare against this pairwise degree before testing a common rule across collision pairs. In characteristic two radius-one pairs need degree two, so a quartic on a bank is a gluing obstruction. Independent parity rails give an explicit case where every pair can be routed to one repeated pair of centers. This tests noisy finite observations; it does not prove an integer wall or a Hamilton-count claim.
