@@ -24,3 +24,17 @@ This is a finite geometric seam/observer result, not an equivalence with unmarke
 ## Retain the ray partition, not the ray names
 
 [Rainbow pentagon read](https://github.com/eliottcassidy2000/math/blob/f0fcdf5b59441a9baeb63446aff547c578a4b578/research/grassmann_marked_pair_graph_rainbow_pentagons_escape_aliases_20261214.md): count closed passages that visit all five rays without repeats. The ordinary fifth walk traces tie in the F₂₃ example, but the normalized rainbow counts are 76 and 74. The same signed difference appears in the scalar fifth correction coefficient for this pair and two independent pairs over F₃₇. The matches are exact examples, not a general identity.
+
+
+## Equal pair graphs can hide a golden four-ray return
+
+Over F₅₉ take the four normals (x,y,x+y,x+λy) with λ=3 or 25. The latter is golden since λ²−λ−1=0. For every named pair of rays, the entire exceptional bipartite graph is abstractly isomorphic in the two banks, even if the two shores are distinguished. In lexicographic pair order the gain-ratio orders are (29,58,29,29,58,29) for both. A pair graph is precisely a disjoint union of (q−1)/ord(g) cycles of length 2 ord(g), so every separate pair's spectrum, Gram traces, and Smith form agree. Each ray's site relabeling is allowed to be different for each pair here.
+
+Yet the full joint graphs have different ordinary fourth traces, 264·58 and 280·58, and the counts of rainbow quadrilaterals per scale in the three orders (0123,0132,0213) are (0,0,0) and (0,2,0). Thus no relabelings consistent across all rays can realize these pair isomorphisms. The scalar difference for this example is also 2(z−1)^4 by the four-direction census. These are differences of independently specified observers, not a claim that the two quantities agree in all fields.
+
+Code to replay the pair orders and ordinary traces:
+
+```js
+const data = function test(p,l){const n=[[1,0],[0,1],[1,1],[1,l]],N=p-1;let inv=a=>{let b=1;for(let i=0;i<p-2;i++)b=b*a%p;return b};let d=(i,j)=>(p+n[i][0]*n[j][1]-n[i][1]*n[j][0])%p;let s=(i,j)=>i===j?[]:[0,1,2,3].filter(k=>k!==i&&k!==j).map(k=>d(i,k)*inv(d(j,k))%p);let M=[0,0,0,0,0];for(let k=3;k<=4;k++){let rec=(path,a)=>{if(path.length===k){M[k]+=s(path.at(-1),path[0]).filter(x=>x*a%p===1).length;return;}for(let j=0;j<4;j++)for(let x of s(path.at(-1),j))rec([...path,j],a*x%p)};for(let i=0;i<4;i++)rec([i],1);}let counts=[];for(let i=0;i<4;i++)for(let j=i+1;j<4;j++){let [a,b]=s(i,j);let c=a*inv(b)%p,n=1,z=c;while(z!==1){n++;z=z*c%p;}counts.push(n)}return{M,counts}};
+for (const lambda of [3,25]) console.log(data(59,lambda));
+```
