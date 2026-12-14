@@ -8,3 +8,5 @@
 **Repair and boundary:** retain the erasure mask; if the checksum sees the trusted block first in the doubleton case, pair distance is sufficient. To transport to an older prime prefix, retain separately the predecessor transfer and stopped decision. This card is about finite relative shapes, not actual prime occurrence or a global wall bound.
 
 See also [the observation-layer distinction](README.md) and [marked matrix halves](../marked-binary-matrix-halves/README.md).
+
+[When losses compact an ordered word](https://github.com/eliottcassidy2000/math/blob/b86a6b0409544678a9ec55ba5b81f1d916d35daf/research/cauchy_gilbreath_compacted_loss_substitution_frontier_20261214.md): replace same-address equality by minimum mismatch between two subsequences with the same retained length. Two corrupted neighborhoods intersect once this minimum is at most twice the substitution budget. Contract these equalities before applying decision inequalities. On a capped suffix, three deleted bits and two flips suffice to force an obstruction even though no individual opposing pair collides until 19 flips.
