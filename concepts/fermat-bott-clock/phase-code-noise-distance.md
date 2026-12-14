@@ -1,0 +1,3 @@
+# The two-mask Fermat phase code has distance 1211
+
+[Exact proof and replay](https://github.com/eliottcassidy2000/math/commit/7d9b0a379e05561316b0bd2c5a5a0301cd48f39f). The [phase decoder](near-square-probe-exact-period.md) recovers n modulo 20,160 from the two complete masks at 274177 and 2521. Its binary minimum distance is 1211; 605 wrong bits or 1210 known erasures are correctable, and the joint criterion is 2s+e<1211. The witness phases are 18 and 16,466. The underlying character correlation comes from the genus-one curve Y²=f(X)g(X) for coprime quadratic probes, with extra terms at marked zeros. Shared roots use a different exact sum. This is noise protection for phase decoding only, not a replacement for the factor sieve.
