@@ -1,0 +1,5 @@
+# Positive fiber weights bound the unknown cofactor shape
+
+[Counts 9–12 at the hard 11→23 collision](https://github.com/eliottcassidy2000/math/blob/a18315819b911423315b51b011edeb9febdf5dd9/research/erdos242_collision23_exact_counts_9_to_12_erdos_20261214.md): exactly ten never occurs. Keep the marked exponent-count deck rather than its set of occupied residues. Since every deck entry is positive, each extra reciprocal divisor pair consumes at least one unit of any small count budget. This bounds the cofactor's entire exponent shape before testing CRT phases. The non-smooth cases do not generate ten, and the two smooth candidates have the wrong hard phase. Counts 9,11,12 have actual witnesses.
+
+**Transfer:** a finite exact-support gap may be arithmetic even when a formal fiber can attain the missing count. Apply the input congruence after summing multiplicities and before claiming support. Compare [the joint count and local-product card](erdos-straus-gaussian-counts-shared-local-product.md).
