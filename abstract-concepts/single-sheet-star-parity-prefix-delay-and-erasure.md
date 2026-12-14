@@ -1,0 +1,5 @@
+# A parity flag forgets visible shifts until the next sheet
+
+Taking two finite differences converts one-bit center flags into the residual-height polynomial modulo two. A change at one sheet factors as the earlier binary subset polynomial times the changed two monomials times the suffix polynomial. If the suffix rank is even, its constant term vanishes and the first parity read is delayed by the next prime. If the changed sheet is penultimate and the primes differ by two, the change is exactly the earlier subset-sum parity mask, shifted to the first disagreement.
+
+[Proof and hostile fixtures](https://github.com/eliottcassidy2000/math/blob/80b6f5ce29407600610c856fbe0dabd04cf3c65a/research/mixed_prime_star_parity_single_sheet_distance_20261214.md): with even the exact zero-center cost supplied, {3,13} and {5,11} disagree in just one flag. Thus parity-only inversion has no one-erasure guarantee. Compare the [inverse spectrum read](mixed-prime-sheet-bank-inverse-spectrum-cutoff.md): it retains exact multiplicities at each selected cost and is not the same observation as a denominator bit from a controlled star.
