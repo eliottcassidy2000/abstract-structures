@@ -1,0 +1,7 @@
+# A phase wheel sees a union, not each phase independently
+
+**Input.** A rising half-gap tape whose two phases are a+rd and b+rd. The ordinary prime wheel argument for a single linear phase does not transfer.
+
+**Exact map.** Summing gaps produces two quadratics with common lead 2d. Away from d their images are translates of the same square set (the diagonal of the odd multiplication table, including zero). The omitted-residue count of distinct translates is (p−3+χ(δ/(2d))+χ(−δ/(2d)))/4, where δ=a−b+d/2. Hence only 3 and 5 can kill by overlap when p does not divide d. The same character expansion gives a finite cutoff for more phases via [Weil's character-sum estimate](https://pmc.ncbi.nlm.nih.gov/articles/PMC1079093/). Compare the [joint two-hole address filter](https://github.com/eliottcassidy2000/abstract-structures/blob/92bcf35676ce06c42e948df4f4d41697bb13e333/cards/marked-ray-escape/gilbreath-affine-two-hole-wheel.md): the objects differ, but both require retaining one common phase, not testing each branch in isolation.
+
+**Barrier.** The first fold alternates two unequal positive increments, yet the second fold can stay at any prescribed **positive** height on arbitrarily long admissible tapes. A verified consecutive-prime packet gives four 3s; arbitrary-length prime realization is conditional on Dickson. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/1aee9a774f94d50b486275830ec65379fcb0097d/research/hardy_gilbreath_period_two_quadratic_wheel_proper_positive_runs_20261214.md). No upper or lower asymptotic run scale is claimed.
