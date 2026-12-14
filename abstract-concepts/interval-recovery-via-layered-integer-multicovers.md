@@ -1,0 +1,7 @@
+# Layered copies retain the integer multicover in endpoint recovery
+
+Start from the [modular-doubling interval lists](interval-list-decoding-modular-doubling-matching.md) and [noisy integer-cover rate](two-contact-inverse-motif-covering-and-pair-repair.md). [Proof and 147,264 exact endpoint checks](https://github.com/eliottcassidy2000/math/blob/0e5efa1674b9efd885b32abe83098ba6dc5f2f85/research/gilbreath_noisy_two_contact_constant_overhead_integer_multicover_20261214.md).
+
+**Dictionary:** An integer multiplicity is not a majority vote. Give each requested copy of a phase rail its own transcript. A pulse is shorter than the spacing of a phase rail, so its multicover score counts distinct copies. At most s copies can be spoiled by s lies. Each endpoint pulse meets at least s+1 copies, guaranteeing one clean witness for each endpoint without identifying the reliable copies. Gather the bounded interval lists, use endpoint windows, and robustly filter the bounded Cartesian product. The terminal-nonzero branch skips the large bank entirely.
+
+**Payoff:** Full adaptive two-contact recovery achieves the noisy detection coefficient with only bounded additive overhead for every fixed stencil. At {0,1,3} and one lie, keep the actual integer-cover density 3/4 to get 3n/8+O(1), rather than repeating the clean cover to get 2n/5+O(1). No claim for nonadaptive full recovery or real prime-gap sparsity.
