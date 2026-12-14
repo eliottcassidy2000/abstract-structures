@@ -1,0 +1,5 @@
+# The binary seam guard needs a height bound
+
+[Proof](https://github.com/eliottcassidy2000/math/commit/5fb80865d6fbea19662da8b72d44720afb971e6b). Combine the [binary boundary guard](gilbreath-periodic-tail-binary-boundary-guard.md) with [the hot packed wheel](gilbreath-growing-wheel-motif-packing-and-edit-density.md). At distance d the downstream height is at most the Pascal-weighted sum of d+1 consecutive heights at the anchor. Hence a height pulse H recurring at the tail forces an anchored pulse of at least ceil(H/2^d) with only d more rows of waiting. The factor is sharp on the dyadic spatial fixed row.
+
+On a fixed wheel, multiplying the entire periodic tail by a positive integer congruent to one preserves the synthetic label residues but scales all downstream heights. One bridge and the required amplification produce recurring nonbinary readings beyond every finite genuine prime prefix, still with bounded periodic gaps for each construction. This rules out a finite-prefix/fixed-wheel proof without a stronger bound or input; it does not preserve a preassigned gap cap, pass all prime tests, or realize consecutive primes.
