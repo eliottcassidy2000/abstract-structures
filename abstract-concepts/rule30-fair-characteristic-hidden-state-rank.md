@@ -1,0 +1,3 @@
+# The fair Rule 30 characteristic already needs 54 hidden states on a 13-bit test
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/commit/9c99c493be284a7b5b3895e962bc25838275cb4b) · [Infinite Markov order](./rule30-fair-characteristic-geometric-runs-infinite-memory.md). Conditional independence at a hidden-state cut bounds the joint past/future matrix rank by the number of states. Direct counting of 24 raw bits and modular elimination give at least 48 for 6+6 flips and 54 for 6+7 trace bits. This is a finite lower bound on hidden states, not an impossibility theorem for every finite HMM or a fixed-seed result.
