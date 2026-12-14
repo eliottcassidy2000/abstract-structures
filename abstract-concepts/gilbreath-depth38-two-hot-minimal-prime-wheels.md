@@ -1,0 +1,3 @@
+# The depth-38 wheel is a vertex cover
+
+At most two hot digits, normalized cap 8 or 9, depth 38. The individually mandatory primes are 3,5,7,23. Passing those leaves a finite prime-exhaustion clutter. At cap 8 its minimal edges are the triangle on 11,13,17, so choose any two. At cap 9 it gains the pendant edge {11,19}, so either keep 11 and one of 13,17 or keep 13,17,19. The wheel depth does not change, but its minimal certifying sets do. A complete bad-word census and exact exhaustion witnesses establish both directions. Restricted finite cone only; not actual prime realization or an apex theorem. [Proof](https://github.com/eliottcassidy2000/math/blob/9d72eaa268978f26386983ba44af65e6ffd75730/research/gilbreath_depth38_two_hot_all_minimal_wheels.md).
