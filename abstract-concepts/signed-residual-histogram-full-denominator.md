@@ -1,0 +1,5 @@
+# Signed residual histograms and denominator loss
+
+In a singleton-shift checkerboard star, retain two separate registers, one for each sign. Within each register form the histogram of subset sum minus the largest selected element. The relevant height is the difference of the two residuals, so its histogram is a product of Laurent polynomials after inverting one variable. The exact normalized cost reads a sum of absolute distances from the center to these heights.
+
+The cost's numerator changes parity exactly when the cumulative height histogram is odd. Reduction mod 2 factors this test into the two sign registers: an isolated sign duplicates every height, an empty sign contributes the unit, and a sign class of size at least two has a unique highest residual. Thus full denominator occurs iff neither sign class is a singleton. For the first seven primes the strongest mixed-sign witness still costs more than the best common-sign one. [Proof and finite optimizer](https://github.com/eliottcassidy2000/math/blob/9c066f780d7e94440cd3de96360dd44e5159b69a/research/mixed_prime_signed_singleton_stars_exact_denominator_obstruction_20261214.md).
