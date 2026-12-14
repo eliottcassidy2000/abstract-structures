@@ -1,0 +1,5 @@
+# Localize a Pascal transport budget before summing it
+
+[Proof and prime replay](https://github.com/eliottcassidy2000/math/blob/89b91bf90ab39d901d3d8c9d3295e8e7d22cb1db/research/gilbreath_moving_driver_bands_face_projection_and_sharp_budget_20261214.md). Two marked high masks specify a face; XOR its named input blocks and invert the low zeta transform. Each output bit is the parity on its corresponding lane of the prescribed high-order band, not a global total. Shortening the band may require a larger face. For nested bands, XOR away child measurements and count the disjoint residual zones. Their total Hamming weight is exactly the minimum number of paid bits compatible with the band observations.
+
+At the chart ending at 38,891, two 64-label blocks already certify 32 paid drivers among the last 2,048 orders. This is localizing observed mass on a given tape, not a future bound for genuinely consecutive primes. Read it beside the permanent fixed-cutoff panel and the full terminal-block high-order pair test.
