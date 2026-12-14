@@ -1,0 +1,5 @@
+# Trim recurrence before synchronizing sign graphs
+
+A vertex survives trimming zero in- or outdegree exactly when a two-sided walk passes through it. Every two-sided walk in a sign-synchronized product projects to two-sided walks in its factors. Consequently the final recurrent core is unchanged if one trims after every intermediate product. This is a filter on a common sign tape, not independence of the local sign densities. In a finite graph the discarded portion of any walk has bounded length, so it changes only the multiplicative constant in the asymptotic count.
+
+[Cold prime-gap application and exact replay](https://github.com/eliottcassidy2000/math/blob/5c550e3ce45f3c4a40b02da22de514144b7e0391/research/nemenyi_gilbreath_trimmed_cold_sign_wheel_13_20261214.md): the wheel through 13 gives an exponential upper base of 617/500 for possible sign tapes of exact step-two runs. Related: [sieve tail on actual consecutive primes](gilbreath-cold-step-two-consecutive-prime-sieve-tail.md), which counts starts for fixed run length rather than counting possible tapes. Neither proves a longest-run bound or Gilbreath's conjecture.
