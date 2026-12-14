@@ -1,0 +1,5 @@
+# Counting cold prime-gap signs by a two-label transfer
+
+[Proof and exact replay](https://github.com/eliottcassidy2000/math/blob/1acf2fdf48563df9f5c6b80799603b4f93dc9065/research/gilbreath_cold_sign_word_wheel_transfer_20261214.md). For exact full gap changes ±2, a sign sends a residue pair (a,b) to (b,2b−a±2). Delete states where either label is not a unit. The count of legal sign words is the row sum of a power of this sparse, nonnegative transfer matrix. Modulo 3 the equal/different quotient is Fibonacci; retaining odd wheel primes through 11 gives an exact 120-step max row sum below (5/4)^120, so the uniform exponential base is at most 5/4.
+
+This works on the actual prime tape above 11, without a gap cap, as an upper bound on the sign menu, not on the longest run. A cold word can be represented by different initial residue pairs, and compatible signs need not be realized by consecutive primes. Use the operator to prune the menu before a sieve; a location-uniform conclusion additionally needs a growing-dimensional sieve and control of large first gaps, not just path counting.
