@@ -1,0 +1,3 @@
+# Keep the additive semigroup after the residue test
+
+With three or more ordered marks the normalized return fixes a chart. For degree D, q≥D+1 and h free rational sites, feasible unmarked sizes are exactly those for which both the size and its complement belong to the semigroup of prime divisors of D shifted by 0 through h. Two coprime cycle-length stocks create an interval, letting the other finite stocks extend it without gaps; both endpoint deficits are exact. Freeing p−1 rational sites removes every size hole, where p is the smallest prime divisor of D. [Proof](https://github.com/eliottcassidy2000/math/blob/a908a4162ca9cf5abd678e72a126de6f13ebf56a/research/projective_frobenius_near_saturation_exact_semigroup_support_20261214.md).
