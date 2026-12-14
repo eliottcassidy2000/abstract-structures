@@ -1,0 +1,15 @@
+# The complete low-degree isogeny spectrum of the hexagonal Pell family
+
+The [Pell minimum theorem](https://github.com/eliottcassidy2000/math/blob/054c2009bc57d2ca529a6ec140cd7e3a915813dd/research/tate_pell_hexagonal_exact_minimum_isogeny.md) gives blocks t_k+s_k√3=(1+√3)(2+√3)^k, n=s_kt_k, and the slope f=(n+n_previous)/4. It derives the palindromic fraction with positive length L=4k−1 and the convergent products q_i q_(L−i−1). This note classifies every **distinct degree strictly below n²/4**, rather than only the first.
+
+Let u_0=1, u_1=4, u_(j+1)=4u_j−u_(j−1). The complete list is
+```
+      (u_a u_(2k−1−a))²,      a=0,...,k−1,
+```
+in strictly increasing order. Each unsquared product is realized by exactly two convergent denominators with a positive map coordinate (and the sign of the nonzero other coordinate is fixed by the residue). In particular the second degree, for k>=2, is (4u_(2k−2))². For n=2911 the unsquared list is 780,836,840.
+
+**Proof.** If |ab|<n/2 and b=fa−nh with a>0, reduce h/a before applying Legendre. A common divisor d>=2 would imply |ab|>=4f>n, by the already proved minimum. Therefore the pair is primitive and h/a occurs before the final convergent. For odd index the source formula gives product at least s_k², which exceeds n/2 since t_k<2s_k. For even index i=2a the source gives u_a u_(2k−1−a). The strict log-concavity identity u_j²−u_(j−1)u_(j+1)=1 shows these products increase strictly to the middle pair of indices; mirror indices give equal products. Their maximum is u_(k−1)u_k. The Pell recurrence gives s_k=u_k−u_(k−1), and the invariant u_k²+u_(k−1)²−4u_ku_(k−1)=1 follows directly from the recurrence and the initial values. Thus the maximum is (s_k²−1)/2<n/2 since s_k<t_k. All listed products occur and no other one does. An integer replay exhausts positive denominators a<n/2 in the first four cases and obtains 1,2,3,4 distinct products respectively. This is a spectrum of degrees of integral maps in this explicit family, not a spectrum of tropical lattice lengths.
+
+## Erdős–Straus: keep both stopping targets
+
+The [three-copy packet example](https://github.com/eliottcassidy2000/math/blob/97e8d48c24cf61bab6af79319e3c5b3b3d201320/research/erdos_straus_parity_packet_triples_and_quotients_20261214.md) proves that the antipodal packet-size certificate at p=2357, x=595 needs a triple to pass. The [full divisor-row graph](https://github.com/eliottcassidy2000/math/blob/6284b3363e86c28df8ebc5855b882a4ea58146a1/research/erdos_straus_divisor_residue_cayley_graph_20261213.md) has a second multiplier, −p. Here a=23 and 5·7≡−p mod 23, so that second target costs just two copies. The corresponding hyperbola parameters b=px and t=p²·17 give (y,z)=(4167176,61880), hence another solution on the same row. Exhausting divisors 1,5,7,17,35,85,119,595 gives minimum factor-support three for −1, two for −p (count support after canceling the gcd). Thus “needs three for the antipode” and “needs three for a solution” are different even on this small example. Neither result is a uniform row-selection theorem.
