@@ -1,0 +1,5 @@
+# Dense fold clocks allow rough masses and holes
+
+[Full-support quantitative proof](https://github.com/eliottcassidy2000/math/commit/60bcf90333199acf78491ab5b29790a8454e983f) · [Holes](https://github.com/eliottcassidy2000/math/commit/cd6c103320d6ba56d0251167a6b6056718adb0a1) · [Smooth model](./gilbreath-random-driver-renewal-and-finite-reset.md).
+
+Move the hazard offset from the jagged probability to the monotone stationary residual-life weight. Conditioning on survival perturbs one mixing step by O(1/C), yielding O_k(1/C) total variation to the discrete geometric marked-jump clock. For holes, compare pairs of kernel rows rather than seek one common minorizer. A fixed waiting block then supplies multiplicative shrink even if an entire instantaneous shrink window is missing. A sufficiently small positive fraction of arbitrary holes is allowed. The mean-rescaled dense-driver limit survives, but iid freshness is essential to this argument.
