@@ -1,0 +1,3 @@
+# Upgrade cycle multiplicities to explicit orbit addresses
+
+A chosen normal basis turns Frobenius into rotation. To rank primitive minimum rotations above a threshold, forbid a smaller first difference at any cyclic start. The suffix-match state has only two allowed destinations: equality extends, a larger digit resets. Trace powers count cyclic readings, and divisor Möbius inversion keeps exact periods. One threshold per cycle length then specifies the actual bank with membership and random access without expanding it. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/9a45eb6faf36a865b7e9443c70ec04706c58dbaa/research/projective_frobenius_compact_actual_bank_via_normal_basis_necklace_rank_20261214.md).
