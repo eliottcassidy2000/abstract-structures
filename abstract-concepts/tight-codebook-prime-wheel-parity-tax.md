@@ -1,0 +1,5 @@
+# The prime wheel charges an even-depth parity tax
+
+At the smallest odd modulus supporting distinct apices in a tight sign codebook, the perturbation multiset must be the binary powers: all subset sums have to fill their entire interval. At even depth the required zeros of the right suffix modulo 3 demand the opposite multiplicity of residues among these powers. The first modulus is therefore impossible; the next even one runs out of apex residues. Through depth 10, the resulting least admissible modulus is exactly 2^r+3 at even depth and 2^r+1 at odd depth. The even-depth lower bound is general. This is prime-offset admissibility, not unconditional prime realization.
+
+[Proof and witnesses](https://github.com/eliottcassidy2000/math/commit/eeae3e71e8bf5071c57e99479e74be6b29cec72c) · [Tight apex alphabet](./minimum-fold-span-maximal-apex-alphabet.md).
