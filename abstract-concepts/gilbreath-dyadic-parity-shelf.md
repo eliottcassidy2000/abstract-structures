@@ -1,0 +1,11 @@
+# A dyadic parity shelf is a literal repeat in the original half-gap word
+
+Combine the [wheel handoff to cap two](https://github.com/eliottcassidy2000/math/commit/46a19835a51ce9b238b07f0a31ab780adfaf6b2d) with the [maximum-height Pascal guard](https://github.com/eliottcassidy2000/abstract-structures/commit/90ad63ed54a83c21fe30e900de4178decedf39a8). Let g be a half-gap strip and suppose its depth-D row is capped at two, with D=2^s. This holds at D=64 in any applicable cap-five depth-41 certificate cone, taking care to include the whole raw predecessor support. For a depth-D+t apex with starting index i, its depth-D predecessor strip has t+1 cells. To remain orange (height two) it is necessary that
+```
+g_j ≡ g_(j+D) mod 2   for all i≤j≤i+t.
+```
+If that exact parity repeat holds, the apex is orange iff the sparse XOR of the depth-D cells divided by two, at offsets j whose digits are submasks of t, is one. This is necessary and sufficient, not just an upper bound. Only those capped cells need their full integer heights evaluated.
+
+Proof: modulo two the difference is XOR and (1+S)^D=1+S^D. Thus precisely the stated comparisons test whether the entire depth-D input to the cap-two apex is even. The maximum guard then reduces to ordinary binary Pascal on the scaled cap-two row. At any nondyadic D, the corresponding comparisons are not simple lag checks: the exact parity mask uses all submasks of D. On a raw block of length D+t+1 the lag condition identifies positions in D free chains, so among unrestricted parity words it retains exactly a proportion 2^(-t-1), without an independence assumption between overlapping lag comparisons.
+
+There is a further concrete representation for prime words. Set c_j=(p_j−1)/2 mod 2 on the odd primes, so the half-gap parity is c_(j+1)+c_j. The lag test is equivalent to the relation c_(j+D)+c_j being constant over the t+2 prime vertices in question. The two possibilities are *same mod-4 class* or *opposite mod-4 class* for every lagged pair. A single change of this relation kills the orange apex; a completely constant lag relation still needs the residual height-two XOR test. This is an exact named-color certificate after the cap-two handoff, not a claim that actual prime-ending words must break that repeat at every required place.
