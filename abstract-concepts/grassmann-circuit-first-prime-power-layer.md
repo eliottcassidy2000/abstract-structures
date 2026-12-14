@@ -1,0 +1,5 @@
+# The full norm can recover a hidden circuit at the next precision
+
+The reduced norm sees only free orbits. Over Z/p^j, a stabilizer of order p^h instead contributes max(0,j−h) to the log of the image size, from one Smith entry. The two-plane circuit and its dual have equal free-orbit counts over F_q, q=p^f, but different numbers of orbits with stabilizer q. Thus the same named norm separates first modulo p^(f+1).
+
+[Full histogram and stabilized comparison](https://github.com/eliottcassidy2000/math/blob/0b7ef6d9c6302d16e2ae183223c601ae97b3ff5b/research/grassmann_circuit_two_plane_prime_power_norm_histogram_20261214.md): the image difference can reverse sign as larger stabilizers enter. The [intermediate augmentation read](https://github.com/eliottcassidy2000/math/blob/7ea33f3ad9dc2ebec6e794d7db51b4050fa0d172/research/grassmann_circuit_radical_filtration_restores_fixed_return_count_20261214.md) keeps the defining characteristic and changes the matrix read; this repair instead leaves the full norm unchanged and changes precision. Neither fills in an unmarked arithmetic frame.
