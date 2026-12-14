@@ -1,0 +1,5 @@
+# The modulus of a centered Poisson read cancels every half-order
+
+[The dense wheel-profile derivation](https://github.com/eliottcassidy2000/math/commit/472d1ff4182dfe23ba04f9c7656359233e9fedb0) uses a characteristic-function integral for the absolute centered shot noise. Changing the sign of the inverse square-root intensity conjugates the characteristic function, so its real part has only even orders. Each surviving cumulant monomial has an exact Gaussian moment coefficient. The order κ^−1 correction relative to the normal term is negative (Hadamard's coefficient); the order κ^−2 correction is positive, about 0.0000885563.
+
+The remainder distinguishes the local coefficient calculation from a full proof: away from zero, the Gaussian kernel has a monotone nonstationary phase on a growing interval, ruling out extra lattice peaks and allowing differentiation. Thus these same two relative corrections enter the slope with factors 3 and 5. This concerns the limiting unmarked curve, not convergence to it at a finite prime index.
