@@ -1,0 +1,5 @@
+# Controllable dyadic parity rail
+
+Fix a real rail and vary only the interleaved sites. The guard-free maximum-gap cap is sharp at every dyadic depth, and the attainable values fill the interval from zero to that cap. Midpoints write zeros; one common large value writes selected jumps of equal size. The opposite hot bitmap then marks differences of the programmed bitmap one row ahead, so it enforces an exact compressed XOR evolution. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/a18199f602432ef4e1848b7e804aa22766e32b7e/research/ramanujan_gilbreath_parity_rail_exact_dyadic_reachable_interval_20261214.md).
+
+Compare [dominant pulse return lanes](gilbreath-dominant-pulse-cooled-return-lanes.md) and [the half-lattice variant](https://github.com/eliottcassidy2000/abstract-structures/commit/cb7d6a1e4b73db036923cfc3d5a936e79e538fa7). The fixed rail here may be arbitrary real data. At nondyadic depth the maximum over odd Pascal coefficients is guaranteed, but need not yet be the exact cap. Nothing allows these companion choices on actual prime gaps.
