@@ -1,0 +1,5 @@
+# A wheel can forbid two motifs even without overlap
+
+Hadamard's six locally extremal five-hot words are the input. The [global packing check](https://github.com/eliottcassidy2000/math/commit/141def889f9696286430b150edb0e92e27db577d) translates a strip's omitted residue classes to zero and interprets the bounded-gap strip as a short-step walk on units. On the five-prime wheel through 13, the only two permitted motif heads lie in distinct components for steps at most seven. No component contains two lifted heads, so spacing the second cone farther away cannot help.
+
+At normalized cap six, if every 38-gap window has at most five hot entries and the local prime tests hold, one whole depth-37 strip has at most one bad cell. If raw cap seven is allowed between these six fixed motifs, the short bridge becomes possible, but it forces seven hot steps in a 38-gap window. This separates the geometric packing constraint from nonoverlap and from cooling of arbitrary larger-cap words. For actual primes the asserted application still needs the raw cap and local quota.
