@@ -1,0 +1,3 @@
+# Nest first-return gates by checking the witness timestamp
+
+A lower-threshold return can supply an earlier witness in a higher band. To iterate, check not just the value but its successor: the pair must not be a reused prefix event. For the Hofstadter thresholds 8 and 10, that check makes the earlier events genuinely late and separates the first-return windows at thresholds 15, 10 and 8. Price the two local drops on the same address tuple before summing over disjoint time windows. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/d59291eed3df5bd155dfa0918e8703c78b00c658/research/erdos422-nested-first-late-return-crash-ledgers.md).
