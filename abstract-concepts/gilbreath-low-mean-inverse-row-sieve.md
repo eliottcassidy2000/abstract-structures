@@ -1,0 +1,5 @@
+# Inverse-row counting gives a sieve for growing shallow depth
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/c6247ae1e8468f00b10e229fe77c1c9fff4c3bec/research/gilbreath_uniform_shallow_low_row_prime_sieve_20261214.md). On k real consecutive prime labels, a row of unusually small integer mean costs a stars-and-bars count. Recover the preceding rows from one left seed per row and the literal comparison signs. This gives a small enough menu of distinct prime-offset tuples to use a growing-order Bonferroni sieve. Large physical gaps are charged to their disjoint intervals and to at most k launch windows.
+
+For k=(log X)^θ, the resulting scarcity is uniform in all depths through (1−θ)log log X/8, with no gap cap: except for O(X exp(−k/4)) starts, all these rows have mean above (log X)^((1−θ)/32). A growing unknown alphabet or a growing number of arbitrarily large discarded entries also fits the same budget, with a slightly weaker rate. This extends the exact step-two tail and the two-valued inverse-row test; it is not a bound for residue-only runs, arbitrary depth, or the prime-2 wall.
