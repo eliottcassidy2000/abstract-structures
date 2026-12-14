@@ -61,3 +61,7 @@ for(let N=2;N<=6;N++)for(const s of parts(N))if(s.length>=2){
 }
 if(validated!==91)throw Error("gate count "+validated);
 ```
+
+## Adaptive exact range: delayed star centers
+
+The [online-star proof](https://github.com/eliottcassidy2000/math/blob/71f285c8c564add4be60cb8c866436437ff6ac6e/research/tournament_endpoint_fault_greedy_star_exact_multipartite_20261214.md) establishes worst-case lower bound max(L,3L−N) on every carrier and attains it on a feasible complete multipartite carrier whenever N≥ceil(3L/2). Singleton query groups preserve both potential centers until a new edge meets one. Their disjoint endpoints and the distinct committed centers enforce the lower bound without a fixed-batch assumption. Below that range adaptive gains such as seven versus ten remain possible.
