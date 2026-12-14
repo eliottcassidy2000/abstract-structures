@@ -1,0 +1,5 @@
+# Ceiling repair: charge the complementary residue bank
+
+Once the main observer is fixed, minimize auxiliary slots by projecting its nearest cross-class pairs to the side observer. Take one worst pair in each compatible parity type; its entire bipartite side fiber inherits the same distance obligation. Aggregate over those named side pairs to lower-bound added slots. For upper bounds, prune a feasible bank and replay exact distance minima, retaining all mandatory slots. Here the mixed quotient ceiling permits 218 small slots, and the two opposite-residue cuts force at least 162. The bound refers to the specific large bank and fixed (nonadaptive) slot inventory.
+
+[Proof and explicit reduced bank](https://github.com/eliottcassidy2000/math/blob/ac700063cc5af0c05843c0aec258c2398fcdc7c6/research/fermat_quotient_ceiling_small_bank_162_to_218.md) · [Physical cut ledger](https://github.com/eliottcassidy2000/abstract-structures/blob/c9b74df255917cdd28911be4d0bcfc504a72e7f0/abstract-concepts/fermat-phase-quotient/physical-cross-block-cut-ledger.md)
