@@ -1,0 +1,5 @@
+# Finite Abel bank resolution for logarithmic cutoffs
+
+At logarithmic scale T, observing A(i/T) for i=1,...,n reads n polynomial moments after t=exp(−u). The worst ambiguity for the sharp cutoff at exp(T) is exactly the L1 distance of 1_(t≥1/e)/t from polynomials of degree n−1, hence of order 1/n. Approximation gives a certificate; an orthogonal square wave supplies the lower bound, even with constant-half answers to all probes. [Proof and integer-set realization](https://github.com/eliottcassidy2000/math/blob/03e576e502f3eaaa853cbded05e94aa3e1a1ab08/research/ramanujan_erdos25_finite_abel_bank_sharp_resolution_20261214.md).
+
+Compare [geometric phase aliases](erdos25-geometric-abel-phases-and-log-periodic-aliases.md), which demand observations on whole geometric sequences instead of at integer multiples of a common scale. Here the integer-set alias proves a resolution limit for general indicators. Its existence in the ambient class does not assert realizability by congruence boards, and reliable activated Abel probes are still an arithmetic obligation.
