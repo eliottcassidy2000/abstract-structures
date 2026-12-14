@@ -1,0 +1,3 @@
+# A fixed coefficient of variation can hide a Farey parameter
+
+[The exit readout](https://github.com/eliottcassidy2000/abstract-structures/commit/1e7464bd80a464658bf23b2f8ae65c6cf9a2e909) gives three centered Brownian exit radii a,b,a+b. In [the cumulant calculation](https://github.com/eliottcassidy2000/math/blob/6211ddbcd3cdeec968256724fbca2a19bdf9e036/research/gilbreath_farey_three_exit_cumulant_identification.md), their additive relation forces the variance to be the square of the mean divided by three. But skewness rises strictly with the balance of the two parents, and so identifies their unordered split even after unknown time scaling. This is a stochastic inverse certificate, not a statement about actual Gilbreath prime drivers.
