@@ -1,0 +1,3 @@
+# Recover parity from an overlapped frame before compressing it
+
+In a binary three-row return frame, record the count of images outside each Fano line. The single-row average loses a parity constraint: summing those four counts that see a fixed image gives twice the total marks plus twice the multiplicity of that named image. One surplus unit cannot be realized at any line. Use these named overlaps (rather than only the marginal average), then build independent covector blocks by direct sum. [Exact formula with seeds and rank checks](https://github.com/eliottcassidy2000/math/blob/7da9ad1bcb2db83508b49aa61423ed69e73ad2c7/research/grassmann_binary_three_row_minimal_frames_20261214.md). This is a finite Grassmann observer, not a global unframed realization.
