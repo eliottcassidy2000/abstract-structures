@@ -1,0 +1,14 @@
+# Least-factor marks at fixed prime offsets have a conditional Pareto law
+
+This is a marked refinement of the [two-height prime launch sieve](https://github.com/eliottcassidy2000/abstract-structures/blob/3d3cb9c8ded6b026eeda4ca088733138dad5943e/abstract-concepts/gilbreath-growing-factor-bank-two-height-prime-launch-sieve.md), not an independence assumption about either primality or long fold-selected addresses.
+
+Fix a nonempty finite set of positive addresses A with {0} union 2A admissible. Assume H→infinity, max A≤B≤H and B log H=o(log X). Sample a prime launch P uniformly from [X,2X], conditioned on the true next prime exceeding P+2B and on every P+2a being H-rough. For a∈A write L_a for the least prime factor of the composite P+2a. Then the vector (log L_a/log H) converges in distribution to **independent Pareto variables of index one**. In particular, for fixed real numbers c_a≥1,
+```
+Pr(L_a>H^c_a for all a | all L_a>H and true corridor) → ∏_(a∈A) 1/c_a.
+```
+
+For proof, use separate small-prime cutoffs H_a=H^c_a. For each prime ℓ the forbidden phases are −2a mod ℓ, excluding zero, for exactly the addresses whose threshold reaches ℓ. The dimension is uniformly bounded by |A|. The largest threshold is still subpower (log H=o(log X)), so the same fundamental lemma on prime launches, with the same weighted Bombieri–Vinogradov estimate, gives its own product density. The genuine corridor can still be imposed at relative error o(1): add the possible extra prime label j≤B and sieve it up to J=X^ε. Beyond max H_a the new condition alone contributes O(log(max H_a)/log X), a fixed constant times log H/log X. Below that threshold adding a condition can only shrink the product; B log H=o(log X) gives relative removal. This covers possible extra prime labels coinciding with a named offset as well as those outside the named set.
+
+Beyond H, for sufficiently large X the fixed offsets yield distinct nonzero forbidden residues at every prime. Dividing by the original H-product, write each factor as a product of its one-address factors up to a relative error 1+O_A(ℓ^(-2)). Their cumulative error is 1+o(1); Mertens gives log H/log(H^c_a)=1/c_a for each address. This proves the asserted joint survival functions and hence the continuous joint limit. The least factors of different named labels are also necessarily *distinct* once H exceeds every pairwise half-distance, independently of the distribution calculation.
+
+For example, the fraction for which none of k named composites can share a factor with an odd neighbor even at half-distance H² tends to 2^(-k), within the H-rough true-corridor population. This law is for fixed addresses and fixed exponents, and does not imply the same law after selection by a long Gilbreath fold or mark the prime-rank distance to the first useful factor anchor.
