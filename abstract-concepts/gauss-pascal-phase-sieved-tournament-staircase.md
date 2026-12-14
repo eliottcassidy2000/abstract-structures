@@ -1,0 +1,7 @@
+# Gauss windows on a phase-sieved Pascal staircase
+
+Fix a Hamiltonian path and write a free arc as (x,x+y+2). Rule 90 keeps it exactly when x AND y=0. Thus the same marked address is a Pascal cell, a staircase Young tile and a square-matrix entry of the tensor product of [[1,1],[1,0]]. Add free vertical coordinates for solid windows. The shear from (x,y) to the arc coordinates explains why a round window can look ellipsoidal on the other chart.
+
+Color each active address by x+y modulo the phase-36 Selfridge arithmetic cover. Modulo 4 the four weights are 1,2,2,4; modulo 9 the nontrivial six-step Fourier cycle is 57, less than 2^6. The phase error in a dyadic cell therefore grows more slowly than its ordinary boundary-cell count. Summing over maximal dyadic cells localizes the 22/81 XOR loss to every fixed disk, sphere, spheroid, simplex or cuboid with positive digital mass. Error O(2^m) in the plane, O(4^m) in the 3D lifted mask, at grid side 2^m. This is a concrete reason not to use arithmetic OR coverage as a substitute for the parity of the prime-gap fold.
+
+[Proof, past archive routes, and exact replay](https://github.com/eliottcassidy2000/math/blob/29a227c5699e45cb1f2e3036cfbc7bc905dc0f42/research/gauss_pascal_sierpinski_phase_staircases_spheroids_20261214.md). Not a Gauss circle discrepancy bound for the ordinary lattice, not a statement about arbitrary unlabeled tournaments, and not a proof of Gilbreath.
