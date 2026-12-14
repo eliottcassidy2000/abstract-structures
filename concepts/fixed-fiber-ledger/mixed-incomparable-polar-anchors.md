@@ -1,0 +1,3 @@
+# Seed an incomparable pair once, then keep both anchors
+
+Nested diagonal copies are unavailable for two inequivalent four-deletion polar factors. Instead pay for the exact mixed pair once and use its two full coordinates as separate anchors thereafter. Cheaper deletion types can attach to either. The coplanarity bit changes the ternary seed budget and cannot be inferred from the number of deleted directions. [Proof, classification, and exact certificate](https://github.com/eliottcassidy2000/math/blob/c8336eea8d816db0b1d0a4253fb09a3ec66ebef0/research/polar_tensor_four_deleted_directions_mixed_peeling_exact_20261214.md). Compare the [nested bridge case](deleted-direction-polar-nested-bridge.md).
