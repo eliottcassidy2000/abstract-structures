@@ -1,0 +1,5 @@
+# Rational Frobenius phases as a Kakeya line cover
+
+In an elementary p-clock's dual two-plane, a homogeneous phase chooses exactly one affine line per direction in the physical quotient. A site hit A times has coefficient (A−1)/p. Uncovered points are precisely the negative coefficients, which makes the real norm read the hole count rather than an abstract denominator. All but one line through one center minimizes holes among non-pencil covers. Hence every nonshift costs at least 3−2/p in real ℓ1 norm. A nonadditive higher-dimensional phase has a witness on a dual two-plane; the physical quotient can only reduce coefficient norm.
+
+The dictionary keeps chosen lines, intersection multiplicity, and sign in the marked shift basis. It loses cancellations along fibres when quotienting and gives no general weighted tournament or global shtuka statement. [Proof and small-plane exact checks](https://github.com/eliottcassidy2000/math/blob/756c66c6147a4f776e226217feb5a640f47d9892/research/heraclitus_frobenius_common_rational_kakeya_real_norm_gap_20261214.md).
