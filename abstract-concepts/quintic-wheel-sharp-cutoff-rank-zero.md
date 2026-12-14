@@ -16,3 +16,7 @@ If the limit exists, [Goldfeld's constant, Conrad Corollary 5.7](https://kconrad
           = C * 2^(−1/242) exp(5 gamma/121) * (log X)^(5/121).
 
 The three conversion factors have different origins: 2^a from the doubled Mellin argument, exp(gamma a) from the sharp Mertens cutoff, and 2^(−1/22) from the elliptic central second moment. Goldfeld's implication to RH for the elliptic curve explains why this sharp limit would be a substantial strengthening, not just a routine change of cutoff.
+
+## RH-only intermediate statement
+
+Assuming RH for this particular elliptic curve, Sheth's theorem gives the same sharp-cutoff constant outside a set of finite logarithmic measure. This is weaker than the all-cutoff statement, and stronger than just the continued Abel asymptotic. [Derivation for the wheel, using Sheth's Theorem 4.2](https://github.com/eliottcassidy2000/math/blob/2e71f183c554368db165a059dfa7918e6584f3a6/research/gilbreath_quintic_wheel_sharp_abel_constant_bridge_20261214.md).
