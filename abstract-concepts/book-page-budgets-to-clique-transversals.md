@@ -14,3 +14,7 @@
 
 
 [Arbitrary free-edge budget](https://github.com/eliottcassidy2000/math/commit/f9884323b6d79aa1f143990069ad77aa9c219ba9): at n≥floor(d²/2) and d≥max(6,2f+4), at most f free edges allow a safe one-vertex extension of a degree-d neighborhood. A surplus visitor pays only for an actual isolated link edge it touches. On a good edge, the two endpoints are true twins and switching centers exposes a star. The critical matching boundary needs a second-center test, not a stronger bound on the total number of free edges. No edge is deleted from the host, because ambient clique maximality must survive.
+
+## Swap pools when extension is too rigid
+
+[The degree-nine swap allows 22 arbitrary free edges at order at least 40](https://github.com/eliottcassidy2000/math/commit/6bb70a1493eafae4645e86c311da927ac9db4e17). Keep zero-contact exceptions, simple free mates and clean pair visitors as different fibers. A zero group and a compatible clean or good group form a bipartite added block; one unaccounted free edge can spoil at most one pairing when the candidate groups are disjoint. The exchange removes marked sites from the candidate set, never from the host. It yields a safe ten-set but need not extend a maximum-degree neighborhood. Keep distinct the one-site extension bounds and the unrestricted conjecture.
