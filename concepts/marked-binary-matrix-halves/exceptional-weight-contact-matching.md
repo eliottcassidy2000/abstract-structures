@@ -1,0 +1,5 @@
+# Odd support of an exceptional weight blocks a local matching
+
+**Operation.** Keep the full incidence rows with multiplicity. When forced one- and two-coordinate margins give the first two binomial moments of row weight, look for a nonnegative polynomial that vanishes on ordinary row types. Its total measures the supply of exceptional types.
+
+**Exact obstruction.** In the [order-20 Erdős #600 repair](https://github.com/eliottcassidy2000/math/blob/88b76f014f4725d57537e571b77a88244b754a7b/research/weil_erdos600_same_order_gain_through_twenty_20261214.md), seven full words in four coordinates have total weight 12 and total pair-weight 6. Summing (w−1)(w−2)/2 forces one row of weight zero or three, and no row of weight four. A low-contact matching must complement the other three bits; hence its exceptional types have to come in a zero/three pair. A single exceptional row makes matching impossible. The moments and the marked pairing must both be retained; the conclusion is finite-order, not asymptotic.
