@@ -1,0 +1,3 @@
+# Keep the hidden lift, not just the rib signs
+
+With the interior and all comparison signs fixed, each rib height is ± its starting height plus a fixed constant. Observing full dyadic valuation and odd unit mod odd M restricts the starting height to a clipped congruence class of step M·2^(1+maximum observed valuation). The two hidden steps combine by gcd at the seam. Residue plus an independent cap below that gcd can force exact cancellation, but the colors alone need not do so. [Proof and actual prime seams 0 vs 12 with all pre-seam colors matched](https://github.com/eliottcassidy2000/math/blob/e90333856fd0d538f04860746e8c4fdcb5f59a42/research/gilbreath_dyadic_rib_phase_exact_seam_step_20261214.md).
