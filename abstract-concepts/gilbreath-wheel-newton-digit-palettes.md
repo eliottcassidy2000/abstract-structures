@@ -1,0 +1,7 @@
+# Newton digits at small wheel primes
+
+[Large wheel primes](https://github.com/eliottcassidy2000/math/commit/6faa8eaa78b265e02ed74f254647c072f516118f) see ordinary polynomials; small primes see Newton binomial functions on several base-p digits. If r=a·p^k+b, split into lower digits and the highest digit. Over each lower-digit word there is an ordinary degree-a polynomial in the highest digit, with the leading coefficient supplied by a shared lower-digit Newton form of degree at most b.
+
+**Exact transfer.** [Counting by the number of zero leading coefficients](https://github.com/eliottcassidy2000/math/blob/98c0276ffcac4fa492efa38aa3c6f441bea0ff43/research/gilbreath_small_prime_wheel_lucas_digit_palette_20261214.md) gives the rootless palette. If a=1 every fiber must be constant: the entire block q≤r<2q is a plateau, with no rootless color of exact Newton degree r. When a≥2 exact-degree colors exist, even with the initial half-gap fixed to 1. At p=3 the eight depth-two colors persist unchanged through depths 3, 4, 5, and the palette expands to 62 at depth 6.
+
+**Failure boundary.** A plateau restricts the marked wheel colors, not the binary strip itself: lower-degree rootless choices still lift every strip. Coprimality is not prime occurrence or consecutiveness.
