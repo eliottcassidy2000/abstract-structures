@@ -1,0 +1,3 @@
+# Rounding ideals and the two-score boundary
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/2a40f0e36bf957ee6f72239e9d76f138a162f806/research/gilbreath_fixed_chart_rounding_ideals_two_margin_hardness_20261214.md). In an integer difference chart, a floor-tight arc is the only obstruction to independently rounding coordinates up: its head can be rounded up only if its tail is too. The allowed upper rounds are therefore ideals of an implication graph, and one signed score is optimized by a closure cut. Two arbitrary dense ±1 scores are already strongly NP-complete on the physical driver variables, via edge and vertex quotas of a clique. The reduction does not claim that two rows of one marked periodic fold sheet have the same hardness.
