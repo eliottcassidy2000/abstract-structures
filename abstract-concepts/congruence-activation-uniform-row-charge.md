@@ -1,0 +1,5 @@
+# Uniform row cost and the activation-delay spectrum
+
+**Carrier:** delayed CRT rows with distinct moduli and fixed labels. **Operation:** freeze a finite prefix until its count is near its period density, then release new rows in order and stop at the first prefix whose future infimum crosses a target. For both normalized harmonic and ordinary counts, the uniform cost of releasing one row of modulus m is at most 1/m. Thus the overshoot vanishes along successive stages. **Preserved mark:** each row's residue and modulus remain fixed; only its activation changes.
+
+The exact reachable liminf interval with limsup at the Haar survivor mass δ is [fast liminf,δ]. This assumes arbitrary additional delays; it cannot by itself give a fast/Haar discrepancy or counterexample to Erdős #25. [Proof and endpoints](https://github.com/eliottcassidy2000/math/blob/8d342bb4a3f88da3a54c868140a701ae44340c4e/research/erdos25_fixed_labels_exact_delay_liminf_spectrum_20261214.md). The complementary primewise compression changes labels and holds activation out of the Haar comparison; this operation does the opposite.
