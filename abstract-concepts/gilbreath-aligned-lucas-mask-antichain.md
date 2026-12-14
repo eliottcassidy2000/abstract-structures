@@ -1,0 +1,7 @@
+# Aligned Lucas reads share an address trie
+
+Read with the [terminal sparse prime-label cube](gilbreath-terminal-origin-sparse-prime-label-cube.md) and [sparse integer right-band certificate](gilbreath-right-band-integer-toll-certificate.md). A local read in either does not by itself count how many different global Pascal columns an observation demands.
+
+The [permanent terminal certificate](https://github.com/eliottcassidy2000/math/blob/02b638c6af2a6633cc8c27aaa0c1aec9e0e802de/research/gilbreath_terminal_lucas_antichain_permanent_budget_20261214.md) supplies a concrete dictionary. Decompose a decreasing read-address interval into aligned dyadic windows. In each window a moving Lucas column acts either as zero or as the Pascal column with its low-bit mask. A lit transformed read forces that low-bit label. Two such demands are incompatible exactly when the labels disagree at a bit both retain. Their maximal incomparable set counts a necessary number of moving columns; one actual column can satisfy only one maximal demand. The partition is by physical dyadic addresses, not by arbitrary array lengths.
+
+This is a lower certificate, not a reconstruction: it forgets which high-bit gates activate on which windows and does not enforce all cancellations. At a fixed prefix of 65,536 labels it improves the permanent newest-32 parity toll from 406 to 487, not the exact integer wall height. A next test retains gates at a shared borrow and asks when the antichain minimum is unattainable.
