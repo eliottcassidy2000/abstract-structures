@@ -1,0 +1,17 @@
+# Exact maximum-degree cost of a Catalan popcount tree
+
+[Hadamard's connected-tree lower bound](https://github.com/eliottcassidy2000/math/commit/8732e8090a42b236a432add3f457e4952c6d0ee3) used large compensating branches, and [Fermat's palette realization](https://github.com/eliottcassidy2000/math/blob/b1352b509daf5f5abf4e96c7d612e5fea17e918d/research/fermat_catalan_scalar_decoder_tree_realization_20261214.md) gives exact popcount on a tree at a Mersenne modulus for the shared least-residue test table. The high degree is not a matter of their constructions: there is an exact degree barrier for realizing the entire profile.
+
+For r≥2 set M=2^r−1. In the balanced tree scalar decoder, use the common cost L(b)=least nonnegative residue in Z/M. Among trees with minimum-loss function D(w)=popcount(w) at every natural representative 0≤w<M, the minimum possible **maximum degree** is
+```
+2^(r−1)+1.
+```
+The lower bound also holds if only balance modulo M is assumed. Zero columns may be present. The result concerns the entire cost profile and a synthetic test loss within the marked reduction, not one extremizing target or the physical loss table.
+
+**Force the palette from the one-loss reads.** A balanced tree's coefficient h_e is characterized by incident sums equal to 1 modulo M: eliminating leaves reconstructs it, and summing its edge-label pairing reproduces total mass from arbitrary realizable labels. A target of cost exactly one is precisely a nonzero column coefficient, since a cost-one assignment consists of one label 1 and all others 0. Thus the full popcount law forces the palette of nonzero columns to be precisely 1,2,...,2^(r−1) in powers of two. A zero column, if present, never changes the minimum.
+
+**Lower bound.** Root any finite realization and take a deepest edge whose column is neither 0 nor 1. At its child endpoint all descendant edges have columns 0 or 1. If its column is h∈{2,4,...,2^(r−1)}, the number j of unit child edges satisfies j≡1−h mod M. Its least nonnegative representative is 2^r−h≥2^(r−1). The child endpoint has these j edges plus its parent edge, giving the degree bound. No arrangement of zero columns evades it.
+
+**Construction attaining it.** Put H=2^(r−1). Give a root two children of column H, so its incident sum is 2H≡1. Terminate one H-child with H unit leaves. At the other, use children carrying columns 1,2,4,...,H/2 and one additional unit: these sum to H as required. At a child carrying h between 2 and H/2, put one H-child and H−h unit leaves, for child-column sum 2H−h. Terminate each of these new H-children with H unit leaves. Unit children are leaves. Every incident column sum is 1 mod M, every power occurs, and maximum degree is H+1. To get honest integer shore balance, take two copies with opposite bipartitions, remove a corresponding unit leaf in both, and join the two former neighbors by a single unit edge. Their degrees and incident sums are unchanged; the resulting connected simple tree has both shores equal, and all powers still occur. Integer coefficients satisfying the vertex equations reduce to these modular coefficients by the unique leaf recursion.
+
+By cyclic binary carrying as in Fermat's proof, the power palette gives the complete popcount cost function. This shows a distinction absent from the abstract support bound: at M=31, the exact all-target law needs a shore vertex of degree at least 17. It leaves open whether bounded-degree trees can force logarithmic optimal support for only one selected target with a different palette.
