@@ -1,0 +1,8 @@
+# Pascal tapes: when a wheel has enough labels to see the upper digit
+
+**Start with** [curried Pascal horizons](curried-pascal-zero-defect-horizon.md), then [the constructive proof](https://github.com/eliottcassidy2000/math/blob/80fe5dcdb092d7839d22bf9a265da0c9071271b3/research/fermat_gilbreath_pascal_affine_digit_wheel_cutoff_20261214.md). Cauchy's [independent small-prime palette](https://github.com/eliottcassidy2000/math/blob/98c0276ffcac4fa492efa38aa3c6f441bea0ff43/research/gilbreath_small_prime_wheel_lucas_digit_palette_20261214.md) supplies the same full-block collapse; the new step is the exact prefix length and its just-before census.
+
+- **Carrier:** source labels in integer Newton coordinates, degree at most q+b with q=p^e and 0<=b<q. Mark the low index x and the high digit y separately.
+- **Operation:** Pascal digit splitting gives F(x)+yG(x). A full affine fiber avoids zero precisely when G(x)=0 and F(x) is a unit. The product F^p-FG^(p-1) is the exact finite Frobenius norm identity.
+- **Sharp threshold:** the first (p-1)q+b+1 source labels force the whole high band to vanish modulo p. One label earlier, its residual is a scalar multiple of binom(x,b); the size of this support follows from the digits of b. For p=3, q=9, b=4, the counts are 576 at length 22 and 512 at length 23.
+- **Boundary:** degree two in the high digit permits rootless nonconstant quadratic fibers. The finite-complexity prime linear-forms theorem realizes every surviving affine-digit class on arbitrarily large *nonconsecutive* prime tuples; no conclusion for the consecutive-prime wall or absolute shtukas.
