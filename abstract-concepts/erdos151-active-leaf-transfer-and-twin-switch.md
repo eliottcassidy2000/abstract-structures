@@ -1,0 +1,5 @@
+# Active-leaf transfer and the tight twin switch
+
+At a maximum-degree center v, let a be a full-degree leaf in the link. A clean exterior witness seeing a and its link neighbor turns v into an active leaf in the link at a. The receiving center must spend one nonfree surplus incidence to pay that leaf. Count transfers over all maximum-degree centers; the number of nonleaves is bounded by the total excess link degree, so the argument uses every full-degree leaf, not only isolated matching edges.
+
+If a free edge meets a maximum center, the residual tight cases instead leave a full-degree true-twin pair. Moving to one twin creates a universal vertex in the new link without carrying over enough free-edge exceptions to pay its surplus. This gives a safe ten-set at n=40,d=9 with up to four free edges. [Proof and general limits](https://github.com/eliottcassidy2000/math/blob/d36282080415c72a6f6af040b521835413d85f30/research/erdos151_three_free_edges_by_active_leaf_transfer_20261214.md); [earlier marked two-edge paths](book-page-budgets-to-clique-transversals.md). Unrestricted Erdős #151 remains open.
