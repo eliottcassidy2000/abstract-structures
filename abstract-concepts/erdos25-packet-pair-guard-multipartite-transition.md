@@ -1,0 +1,5 @@
+# Pair-guard transition uses a ladder of balanced multipartitions
+
+[Exact asymptotic](https://github.com/eliottcassidy2000/math/blob/c47f9aa2346e4c07154495b390f1a0741066c912/research/erdos25_pair_guard_price_exact_constant_multipartite_policy_20261214.md) for the #25 triple-packet board of mass c/√j. The cost for missing at most ε Haar mass has the known leading term (c²/2)log(1/ε), a packet-dependent fully covered constant, and a universal transition correction. Penalizing the missed mass reduces each diffuse packet to the triangle-density curve. Its concavity between consecutive Turán points forces endpoint minimizers: balanced multipartitions, not arbitrary edge densities.
+
+At penalty times packet mass below 1, buy nothing; above 9/4, use a bipartition. Between those endpoints, successively more banks give the optimum, at explicit rational thresholds. Resolving this transition determines the entire additive constant, not just O(1). This is about row-wise guards in one model, with unchanged activation, not unrestricted #25.
