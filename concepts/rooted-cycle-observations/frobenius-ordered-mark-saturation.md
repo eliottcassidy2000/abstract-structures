@@ -1,0 +1,5 @@
+# Ordered marks can exhaust the residue adjustment
+
+Three ordered projective marks uniquely fix the chart. Additional fixed marks consume singleton cycles, so they do not just contribute a falling factorial: at saturation they can remove the only way to correct the target residue. In extension degree D, the remaining nontrivial lengths generate the subgroup of multiples of the common gcd of divisors d>1. The exact small-binomial residue law replaces uniform mixing when few rational sites are left unmarked.
+
+[Exact count and uniform dense proof](https://github.com/eliottcassidy2000/math/blob/68d7d51f00589c997fb2cbecf51c789092cbab9c/research/projective_frobenius_many_ordered_marks_exact_and_residue_saturation_20261214.md). In quadratic degree this replaces the usual fair parity loss by 0 or 2 at full saturation. This is different from the [two-mark ratio read](frobenius-two-ordered-marks-and-density.md), which still has a projective normalizer.
