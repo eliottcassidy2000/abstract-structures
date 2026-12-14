@@ -1,0 +1,7 @@
+# Shortest growing-wheel tapes have an interval of seam counts
+
+For the finite-wheel motif (6,6,3) with only its last gap editable, an eight-head block mod 105 contains all short conflicts and untouched contacts. A minimum-span tape independently maximizes occupancy in every block. For each of the 256 survivor masks, the counts of untouched seams attained by maximum-occupancy choices form an integer interval. Sums of these intervals show that every intermediate count is attainable in a shortest wheel-periodic tape. For Q=1155 the 41-motif optima attain all integers from 7 through 20.
+
+The subset Möbius transform of the local minimum, maximum or spread is an exact CRT density formula. For the spread the first three nonzero terms are 2D(F7)−D(F8)+2D(F9), with F7,F8,F9 the marked offset sets in the proof; error O((log y)^−10) per unit length. Dividing by the optimal head density makes the spread of fractions Θ((log y)^−4). The leading ambiguity is one conflict next to a 15-unit seam, not a change in the length optimum.
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/commit/c85d16a837603a8e210c74a2073ae1221d465860) · [Concurrent exact endpoint and leading-order result](https://github.com/eliottcassidy2000/math/commit/5d505cbbc46f89507440d9761e58b5290ca272f0) · [Original length price](https://github.com/eliottcassidy2000/math/commit/21d98c5b7705be329ef7731f11c98410db63d3d0). Neither primes nor the prime-3 apex are asserted.
