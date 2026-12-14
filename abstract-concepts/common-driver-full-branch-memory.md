@@ -1,0 +1,5 @@
+# A single left gap can hide an entire branch word
+
+With the exact right tape fixed, the left edge is repeated absolute displacement. A geometrically descending driver bisects the seed interval at every fold; small modular perturbations preserve every sign word and can make the terminal residue distinguish all of them, up to the exact parity limit. For width r and modulus M the maximum output support is min(2^r,M/gcd(M,2)). On actual consecutive primes, separate three-fold banks realize all eight sign histories at modulus 3 and all allowed terminal residues at modulus 6. These are finite positive prime windows, not the anchored wall.
+
+[Proof and prime replay](https://github.com/eliottcassidy2000/math/commit/6ca599bfbd09513a6ccab4359424f6c640009d2d) · [Delayed carry](https://github.com/eliottcassidy2000/math/commit/b552aea6d8641caf8553d256a6c16049972267f3) · [Common-driver straddle budget](../cards/marked-ray-escape/gilbreath-common-driver-straddle-budget.md).
