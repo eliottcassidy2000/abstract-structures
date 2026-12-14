@@ -1,0 +1,9 @@
+# Heavy stars and light edges in the semiprime residue graph
+
+[Restricted Erdős #25 theorem](https://github.com/eliottcassidy2000/math/blob/a7704a6cc9aaecb8a129079fefecde912713ca9c/research/erdos25_squarefree_semiprime_marked_graph_density_20261214.md): arbitrary residues at squarefree semiprime moduli have logarithmic density equal to unactivated Haar mass, under the original activation n≥m. One may add arbitrary prime powers. One prescribed resolution per prime also allows the two factors to be prime powers.
+
+**Carrier.** A named residue a mod p is a vertex of weight 1/p. An activated rule mod pq is an edge; profinite Haar picks exactly one mark per prime independently. Distinct marks at a prime are incompatible, not independent. Arbitrary edge residues and nonnested profiles are allowed.
+
+**Mechanism.** If the aggregate weight of very high-degree marks would diverge, conditioning on the first active mark of a finite list independently deletes only earlier residue classes. Its available neighbors then force Haar mass close to one. Below mass one, high-degree marks have summable total weight: pay the protected one-mark costs on the tail and handle the remaining finitely many stars. In the light graph the degree cap makes the edge-count second moment at most M²+(1+2D)M, so the total edge weight is summable below Haar mass one. The unactivated mass-one case needs only finite subunions.
+
+**Scope.** This derives screens rather than assuming the [prime-local phase-screen hypotheses](https://github.com/eliottcassidy2000/math/commit/83dddd4a221e2f5ae771e1bb30e963dd715cec99). Unlike [finite Abel probes](finite-abel-phase-cluster-sharp-window-resolution.md), the argument uses the actual rule graph; it does not remove the arithmetic restriction on the moduli. It does not handle arbitrary triples of primes or arbitrary composite moduli.
