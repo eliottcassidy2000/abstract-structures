@@ -1,0 +1,7 @@
+# Add the reward edges before splitting wheel packing into blocks
+
+The [length-only packing](https://github.com/eliottcassidy2000/math/commit/21d98c5b7705be329ef7731f11c98410db63d3d0) cuts at conflicts below 15. A second objective, retaining untouched seams, couples components at distance exactly 15. Add those reward edges before finding components. Modulo 105 each phase gives an identical eight-head block followed by a gap of 39, independent of every larger modulus. Boolean Möbius coefficients on the live masks turn the exact extremal values into CRT products.
+
+On the wheel through 11, minimum span permits either 7/41 or 20/41 untouched seams at the extremes. On the growing wheel the width of that interval is of order log(y)^(-4), one order smaller than the common leading retention. The size-seven coefficient is six, from three-head wedges. Both periodic extrema are hot by the odd-circumference parity test. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/5d505cbbc46f89507440d9761e58b5290ca272f0/research/ramanujan_gilbreath_minimum_span_seam_tie_20261214.md).
+
+For another same-lift packing where it is essential not to multiply separate marginals for competing heads, compare the [four extremal template spacing and exact packing](https://github.com/eliottcassidy2000/math/commit/bce39ebf56e6784a3f7634c6b58244ecf55bd302). The reusable dictionary is **conflict + reward graph, bounded base components, joint CRT live mask, exact tie range**. These models do not settle prime occurrence.
