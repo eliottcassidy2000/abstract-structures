@@ -32,3 +32,7 @@ For p=11 the single count W_2=43 has quotient 3 and remainder 10; the trace is �
 - [Aliquot square-sum prime-power edges](https://github.com/eliottcassidy2000/math/blob/088b07ec8bb8b2084c194c1f09af338311e4732b/05-knowledge/results/session82_decimal_aliquot_square_sum_20261028/SQUARE_SIGMA_EDGES.md): a square condition is an actual arithmetic filter, not just a parity label. The critical p-adic disk requires both even valuation and the appropriate leading square class before a target is occupied.
 
 No implication for prime occurrence, consecutiveness, Gilbreath's wall, or an absolute-shtuka construction is asserted.
+
+## The exceptional prime 2: mark the source
+
+The unmarked quintic image is every even value at all dyadic precisions, because odd inputs lift uniquely. [The even-source image](https://github.com/eliottcassidy2000/math/blob/265b3af0eab95647074f2fa4ac4803e7bb6fccb6/research/gilbreath_quintic_dyadic_marked_image_20261214.md) splits into ordinary valuation shells and a nested critical region at x=−4/5, visible inside v₂(x)=2. Those classes occupy exactly 161/5120 of the even targets. Thus the good-prime elliptic carry does not transfer to the unmarked dyadic image; a named source branch is needed.
