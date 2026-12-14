@@ -1,0 +1,5 @@
+# The complement makes the translated exit an exact doubled convolution
+
+The [Pollard profile](https://github.com/eliottcassidy2000/math/commit/fa79815baf19d29cf8d59c3039dab1f7c9022c75) strengthens the [binary phase count](https://github.com/eliottcassidy2000/math/commit/d323a30b7c7a984a22667810a8e316bcb1eacb54). Complementation identifies the two directed cross-layer correlations, or the two within-layer autocorrelations, depending on parity. Thus one prime-order convolution counts exactly half of the starting divisor residues for each compatible phase.
+
+If a,b are the minimum layer sizes at weight W, the least clipped sum at threshold h is min(h,a)·min(r,a+b−min(h,a)). The same box with exponents 1 and 2 attains the minimum at every threshold. The first threshold reads coverage; the others distinguish diluted coverage from repeated witnesses. This is a count of starting divisor residues for a fixed safe-prime row, not distinct integer decompositions or an assertion about the distribution of the actual input phase.
