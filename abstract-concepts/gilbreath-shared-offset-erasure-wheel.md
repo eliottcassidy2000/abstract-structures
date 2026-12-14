@@ -1,0 +1,7 @@
+# One missing offset is shared by all wheel primes
+
+The [depth-38 ordinary wheel classification](gilbreath-depth38-two-hot-minimal-prime-wheels.md) assumes the full tape of offsets is visible. Its correct fault analogue comes from [sparse positive-depth certificates](pascal-sparse-positive-depth-certificates.md), except one erased physical slot now strikes every residue chart at once.
+
+Represent each slot as a hyperedge with one endpoint in each prime's residue part. To bypass all vetoes, choose one residue vertex per initially exhausted prime and erase the union of their incident hyperedges. For one erasure the budget is exactly the intersection of the primes' singleton-slot sets. Two tests with disjoint singleton slots can protect one another even though either fails alone.
+
+The depth-36 four-hot 17/23 witness exhibits this exact two-erasure cost, but it does not save the entire wheel. Single interior erasures defeat every prime simultaneously at depth 37 (four hot, cap 6) and 39 (two hot, cap 8 or 9). [Proof and replay](https://github.com/eliottcassidy2000/math/blob/3afd1bcb2b56e3efe93dddde6ff4a0df40b57c74/research/ramanujan_gilbreath_shared_offset_erasure_wheels_20261214.md). The robust cutoff is at least 38 or 40 respectively, not yet located exactly here. This data erasure neither alters the fold nor proves actual prime occurrence. For an edit of the tape rather than a missing observation, consult the [periodic seam analysis](https://github.com/eliottcassidy2000/math/commit/5cc14bc722cff30b5370abb4b09c12f0d94022ce).
