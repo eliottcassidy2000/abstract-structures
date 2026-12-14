@@ -1,0 +1,3 @@
+# Keep the late-hit mask until after taking moments
+
+[Proof and exact replay](https://github.com/eliottcassidy2000/math/commit/b561456d309580ebfe53994f15ed6b716477d9e1). Given early occupancy C and late-hit bit Y, use E binom(C,j) minus E[Y binom(C,j)], including zeroth mass. Apply the nonpositive integer-root minorant to that submeasure instead of subtracting a separate hit budget. It is sharper pointwise, and finite sharpness follows by Lagrange weights on contact nodes. An even moment helps when there is a genuine occupancy cap. The [first-visit criterion](hofstadter-q-stopped-first-visit-repairs.md) and this certificate both leave the infinite late-hit control open.
