@@ -1,0 +1,5 @@
+# Dependency-cone overlap is a cut cost
+
+[Exact proof](https://github.com/eliottcassidy2000/math/blob/6d3fb6029f7bc4a9da9c20adee4153f62b0d3aa9/research/ramanujan_gilbreath_wedge_cover_exact_overlap_ledger_20261214.md). For a supplied set of ancestor intervals, the inclusion-maximal intervals can be ordered by both endpoints. Enclosing cones may be shrunk to hulls of consecutive groups. Each repeated cell is charged once for each adjacent covering pair; this makes the cost of a cut the triangular number of the top overlap, independent of both remote endpoints. The zero-price limit recovers disjoint covers, while positive prices record geometry hidden by orange-only coloring. For an infinite wedge with finite right wall, the best cost is the supremum of finite-prefix costs.
+
+This exact cover ledger doesn't prove the required prime-gap frontier. It is a transferable instance of the marked-boundary principle: the shared dependency cell isn't consumed by either neighbor, but its duplicate occurrence has a specific measurable cost.
