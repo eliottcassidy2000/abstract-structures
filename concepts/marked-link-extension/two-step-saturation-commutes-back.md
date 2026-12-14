@@ -1,0 +1,7 @@
+# When a two-step matrix forces regularity
+
+**Mechanism.** In a triangle-free K₂,₃-free graph, adjacent vertices have zero common neighbors and nonadjacent vertices have at most two. If the two-step budget saturates every nonedge, then A²=diag(d)+2(J−I−A). Commuting with A yields (2−A_ij)(d_i−d_j)=0 entry by entry, so A is regular. The degree sequence can already disprove saturation before any orientation or flow computation starts.
+
+**Exact transfer:** [marked-center supports](https://github.com/eliottcassidy2000/math/blob/1811294843988b8036a2449735eca98154b6c1f0/research/erdos151_exact_simple_support_density_7_8_9_20261214.md), where eight sites and thirteen supports would require total degree 26 and saturation. Together with max-degree-neighborhood partitions on seven and nine sites, this gives sharp local thresholds 10,13,15. The sharpness witnesses are bounded-degree hosts for just the square/wedge exchanges, not counterexamples to Erdős #151.
+
+**Scope and retry.** This pressure comes from the two-step matrix, not the spectrum of A alone. If the nonedge codegrees do not saturate, retain their deficit matrix E in the identity. The commutator records which degree differences that deficit must absorb. Use that address-level identity before applying a global Cauchy–Schwarz estimate. The example belongs with [square spins and capacities](wedge-square-spins-and-capacitated-hall.md), but the tests answer different questions: does a support graph exist at that density, and can a given support graph realize the requested blocker capacities?
