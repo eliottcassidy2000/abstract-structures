@@ -1,0 +1,9 @@
+# Far-prime joint gaps are an occupancy law, not independent thinning
+
+**Object:** an ordered block of new wheel gaps, rooted at a surviving old unit. Annotate every gap by how many old sites it skips. The gap sums are a second read of the old physical tape.
+
+**Move:** if the new primes exceed the longest relevant old span, each CRT coordinate can delete at most one of the inspected sites. Require all boundary sites and inclusion–exclude the internal sites. The exact allocation weight depends on the total deletion count only, so all compositions with that total are equally likely at each rooted old start.
+
+**Unexpected equivalent read:** the flags for whether a gap skipped anything are exactly occupied boxes after one independent choice per added prime; prime p chooses any named box with probability 1/(p−1), otherwise none. The flags are negatively correlated, and box occupancy counts are not the actual multiplicities of skipped sites. The full ordered gap read also retains old lengths. Across successive far lifts the aggregate dictionaries can be recovered by triangular subtraction because the top coefficient is k!.
+
+**Failure test:** if a new prime can see two old sites at the same residue, keep the whole incidence pattern instead. Compare [two-prime bridge updates](gilbreath-wheel-two-prime-bridge-update.md), [local edits versus reads](../concepts/local-update-global-read/README.md), and the [fixed-short ledger](../concepts/fixed-fiber-ledger/README.md). [Proof and replay](https://github.com/eliottcassidy2000/math/blob/fb7b9eb9e3119499bb378d93079ca203d03789d2/research/far-prime-wheel-joint-gap-law-and-occupancy.md). Finite wheels only.
