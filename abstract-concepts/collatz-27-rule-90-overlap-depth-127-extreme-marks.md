@@ -1,0 +1,36 @@
+# Collatz 27 and overlapping Rule 90 cones at depth 127: endpoint marks versus integer span
+
+**Status.** Exact statements for Collatz parity cylinders, finite signed comparison boards, and arbitrary positive integer input tapes. The tapes used to falsify height recovery are not asserted to be consecutive-prime gaps. This does not prove Gilbreath or Collatz.
+
+## The dyadic seam and two different clocks
+
+For adjacent-XOR propagation put A_d(i)=(1+S)^d b_i over F₂. This is the parity of the d-fold absolute-difference row of an integer tape, and is Rule 90 in moving coordinates. Lucas gives support at those displacements whose bits are a submask of d: at depth 27 there are 16 out of 28; at depth 127 all 128 positions participate. Adjacent cones at depth 127 have 127 shared top cells. Precisely
+`A_127(i) ⊕ A_127(i+1) = A_128(i) = b_i ⊕ b_(i+128)`.
+The common interior cancels; the two extremes do not. This is a statement of characteristic two, not a signed integer cancellation when the comparisons on two real cones differ.
+
+The [Collatz-27 descent cylinder](https://github.com/eliottcassidy2000/math/blob/8d2cd2e6a387729eea8c53118ca3b2c1669c5f98/05-knowledge/results/collatz27_moore27_thresholds_20261129/README.md) fixes a different mark: it prescribes the first 59 shortcut parity bits and the first strict descent at time 59 for positive starts n≡27 mod 2^59. The [inverse delay clock mod 27](https://github.com/eliottcassidy2000/math/blob/138f9653e47a0a3d298f419f97bb16c34acf1983/05-knowledge/results/lagrange_collatz27_inverse_moore_carousel_elliptic_dictionary_20261212.md) instead cycles through 27 residues under 4x+1 for eligible inverse targets, and cannot start above the target 27 itself. In particular the depth 127 used here is not the prime characteristic of the [older XOR-mask Smith defect](https://github.com/eliottcassidy2000/math/blob/2e0615294fb324ceb56653816fd47d3814070130/05-knowledge/results/slack_seminar_dyadic_prime127_exact_all_depth_mask_law_20261211.md).
+
+## The two adjacent depth-127 apex bits leave all 18 unit endpoints modulo 27
+
+Take the shortcut map T(x)=x/2 for even x and (3x+1)/2 for odd x. Let b_i=T^i(n) mod 2. For every choice (a,c)∈F₂² and every unit r modulo 27, there exist infinitely many positive starts n≡27 mod 2^59 with
+`(A_127(0),A_127(1))=(a,c)` and `T^128(n)≡r mod 27`.
+Those are all possible endpoint residues on this cylinder: its initial word contains an odd step, after which the value is a unit mod 3 forever. Both apices are evaluated on one actual Collatz parity tape.
+
+**Proof.** A length-m parity word specifies one residue modulo 2^m (the finite parity-vector conjugacy, [Bernstein–Lagarias](https://www.cambridge.org/core/journals/canadian-journal-of-mathematics/article/3x-1-conjugacy-map/6975BB4A8C46CF6842217043AAF9EC13)). Equivalently, lifting a word of length j by changing the residue by 2^j shifts the j-th iterate by an odd number, giving each next bit exactly once. For odd positions i_1<...<i_h<m, direct affine composition gives
+`2^m T^m(n)=3^h n+Σ_{j=1}^h 3^(h−j) 2^(i_j)`.
+Prescribe the cylinder's original bits 0–58. At times 59–127 use zeros except for mandatory ones at 60, 61 and i∈{110,...,127} and a spare adjustable bit at 59. Since the row-127 read is total XOR, use the spare bit to set the first apex a. Use bit 128 to set the second apex c by the exact overlap identity; that bit does not affect T^128. Modulo 27 only the last three odd times contribute, so
+`T^128(n)≡2^(−128)(9·2^60+3·2^61+2^i) mod 27`.
+The powers of 2 have order 18 modulo 27 (2^9≡−1 and 2^6≠1), so as i varies, the displayed expression runs through all units exactly once. Each full 129-bit prescription gives a whole positive residue class, and later lifts change T^128 by a multiple of 27. A BigInt replay independently inverted all 72 words and checked the common first descent, both apices, and the 18 unit endpoints in each case.
+
+More generally, a *fully marked* m-bit parity word with h odd steps has exactly 3^(max(0,k−h)) possible terminal residues modulo 3^k, because lifting the start by 2^m shifts the terminal iterate by 3^h. Thus the full word freezes the mod-27 terminal mark once h≥3, while the two overlaps do not. This distinguishes transport of a whole address from transport of a projection.
+
+## What saturation does not buy
+
+The [single-gate Bernstein/Smith calculation](https://github.com/eliottcassidy2000/math/blob/4242955f4b433fbc986c0135ae09a6844100d077/research/gilbreath_signed_wall_single_gate_integral_transport_lattice_20261214.md) leaves index 125=2^7−3 at coordinate 124 in the depth-127 minimal binary bank. [Coexisting gate chains](https://github.com/eliottcassidy2000/math/blob/41e3b09cd2e18a6e099e16e5329e9fcd5d33ff88/research/gilbreath_dyadic_coexisting_gate_interactions_erase_integral_defect_20261214.md) repair that coordinate at order two and saturate the integral response lattice in full. Independent Pascal recurrence and elimination mod 3 reproduced ranks 78, 113, 127 at orders 1, 2, 3. These ranks concern linear combinations of variations, not the image of an individual board. Either extreme coefficient of one full signed board is still ±1: there is exactly one path from that extreme to the wall. On the normalized response (relative to a fixed reference and divided by 2), that coordinate has just two values, including 0, even though taking integer combinations can span the full coordinate.
+
+A direct loss test: take 129 positive inputs all equal to 2 except endpoints 2+2u and 2+2v, u,v≥0. The two adjacent depth-127 cones have the same all-even parity tape and identical interiors, yet their integer apices are exactly 2u and 2v. After the first difference each cone has only its one extreme pulse, which travels unchanged to the wall. The concrete proof target is therefore to retain a same-tape integer endpoint/sibling-height restriction alongside the overlap phase, not to add more rank alone.
+
+## Three separate archive routes
+- [Ternary Sierpiński tournaments](https://github.com/eliottcassidy2000/math/blob/26967fe4cb106d34c489cc5279c11103d1080739/01-canon/theorems/THM-4754-three-adic-sierpinski-tournament-collatz-arc-flip-steiner-midpoint.md): an older exact Collatz comparison uses first nonzero 3-adic digit and a mod-three midpoint. That triangle is not the binary XOR wall; the affine factor 3^h is the protected mark when a dyadic cylinder is carried to a ternary modulus.
+- [The 6–8–10 norm/root filter](https://github.com/eliottcassidy2000/math/blob/fec390dba91c1585367fe2b02b985bf095b36c5c/05-knowledge/results/zeta7_root_filters_pythagorean_127_163_20261205/README.md): its exact identity 127=100+27 uses multiplication and a norm; it is independent of the overlap identity. Its method isolates unwanted modes by literal annihilation, just as shared addresses cancel here only in characteristic two.
+- [Exact 127# wheel lift](https://github.com/eliottcassidy2000/math/blob/f02fb22925c2dd6caf5b9a7b18a301f623882dde/05-knowledge/results/gauss_gilbreath_gap20_sharp_wheel_lift_127_20261212.md): the two successful extra-prime pairs make different physical exchange lengths. This is a concrete precedent for checking a complete exact CRT carrier rather than inferring simultaneous realizability from a quotient. It does not produce these patterns on consecutive primes.
