@@ -21,3 +21,5 @@
 [Outer overlap Poisson clocks](https://github.com/eliottcassidy2000/math/commit/6b54811a96467a7be587cb1b56db547688cecfe5): after the Gaussian saturation band, rare pairs and triples have different outer scales. The last overlapping row follows an explicit extreme law, with a totient mark weighted by the overlap order and independent uniform auxiliary-prime marks.
 
 [Thin witness cluster clocks](https://github.com/eliottcassidy2000/math/commit/090d537daf12d3eed7f0b282d818977e2f361eb8): bounding overlap by connected physical-prime supports gives Poisson cluster laws even when unrelated witnesses saturate the row. At the critical width, one must retain the shared residue environment and distinguish counts of clusters from counts of rows.
+
+[Conditioned arithmetic void](https://github.com/eliottcassidy2000/math/commit/bfd339273ef465a3dd091c9ceab601c17bc46a86): squeeze a dependent row intensity by independent prime factors using disjoint small cofactors below and forced early prime powers above. The resulting Laplace cost gives a sharp residue cutoff and an empirical description of the exceptional environment.
