@@ -20,3 +20,5 @@ for(let n=lo;n<=N;n+=64){
 }
 if([p[N],D,Kmin,probes,N-lo+1].join()!=="600727,56,8211,257,16385")throw Error("certificate mismatch");
 ```
+
+**Exact affine transport.** [One-anchor distance and real-prime audit](https://github.com/eliottcassidy2000/math/commit/e5fdd72d3c6f732eb5f12dab77c5acb4ad987f8f): turn the forced earlier parity word into an affine Pascal coset and minimize the entire later odd count. One measured antidiagonal forces every budget from ranks 32,768 to 65,195; two measured anchors cover through 65,536. A separate actual row-94 height audit plus those budgets gives finite completeness. Neither the affine cost nor the measured cap is an all-order theorem.
