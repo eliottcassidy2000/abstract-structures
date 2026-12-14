@@ -1,0 +1,3 @@
+# Joint Pfaffian for the two complementary packets
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/bb2d0b6d9f1779e97137bf907f3ea41327d65fbb/research/chanpak_transposition_interlace_pfaffian_packet_decoder_20261214.md). In characteristic two, the coefficient on S of Pf(A+DAD) is Pf(A[S])Pf(A[complement S]). A finite-field identity test decides existence with one-sided error. Once nonsingular, fix either admissible color at each vertex while preserving nonsingularity; the inverse updates by rank two, so total extraction is cubic. This is a marked transposition-switch decoder with a supplied Hamilton base, not a result about all closing matrices or unmarked Chan–Pak totals.
