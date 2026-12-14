@@ -1,0 +1,5 @@
+# A consecutive cost runway and a reserved address
+
+When normalized minimum costs form an additive direct sum across independent addresses, avoid allocating one costly address per fractional bit. Reserve a single address for a positive integer step. On a cheap address, realize a complete consecutive residue block modulo that step in the fine numerator lattice. Then a target uses its unique representative and a nonnegative integer filler.
+
+Here a signed-star library at address 1 gives all 88 eighth-numerators from 172 through 259, and an ordinary checkerboard at address 11 adds steps of 88 numerator units. Hence all eighth-grid degrees from 43/2 occur for sheets 2,3,5,7. [Constructive proof and replay](https://github.com/eliottcassidy2000/math/blob/47cb7466e1cd089067fa97c96adc54bc776c831d/research/mixed_prime_2357_saturation_from_43_over_2_20261214.md). This certifies an upper bound for saturation, not the location of the last gap. The separation is about the exact minimum norm across prime-free blocks, not common padding of a fixed discrepancy.
