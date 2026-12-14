@@ -53,3 +53,5 @@ for(const [O,count] of [[S,498600],[S.slice().reverse().map(x=>216-x),498604]]){
 ```
 
 The surviving locally admissible geometry, the unconditional finite exclusion, and the conditional prime realization are three separate statements. None controls the left wall for the infinite prime array.
+
+[Depth-45 terminal height-two switch](https://github.com/eliottcassidy2000/math/blob/97f44b2eec04820f1976b4e7921c0dc9efc30361/research/gilbreath_cap_ten_two_depth45_terminal_switches.md): this is a separate terminal-height problem at the same gap cap. Exactly two all-prime-admissible words survive up to reversal, differing only by an interior site +210 versus +214. The raw words reconverge at difference row 3; neither orientation occurs at prime starts through 10^15.
