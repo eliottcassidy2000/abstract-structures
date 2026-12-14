@@ -1,0 +1,7 @@
+# An anchored wall chart can lose one last-prime degree of freedom
+
+[One-coordinate fiber, actual prime starting data, and binary-precision bounds](https://github.com/eliottcassidy2000/math/blob/518a44bb88b7a03a7ec17d9a893bf8c99afe3134/research/gilbreath_actual_wall_last_prime_mod4_chart_countermodel_20261214.md). Compare [the sparse situated Rule 90 chart](https://github.com/eliottcassidy2000/math/blob/d47d5701bbe4904ac684638ca5ee17df21dc7f69/research/gilbreath_sparse_rule90_lift_chart_count_20261214.md).
+
+Fix all gaps except the last one. The change travels down a single right-edge sequence of scalar absolute-value folds. At mod 4 the interior residues are even, so all their sign choices disappear; the final odd residue still pins its sign. A positive final comparison gives every positive height in one mod-4 class; a negative one caps that class by the exact previous wall height. At higher precision the first negative-fold height not divisible by half the modulus pins that comparison and bounds all matching last gaps.
+
+The depth-seven comparison replaces terminal 23 by prime 31 and preserves all original prime labels mod 8, the complete situated mod-4 chart, and the earlier exact wall. The last height is 5 instead of 1. What breaks is **consecutivity**, not primality or the anchored first gap. When using a local prime surrogate or an interval-cover argument, test whether it distinguishes the immediate next prime from arbitrary later primes in a wheel class.
