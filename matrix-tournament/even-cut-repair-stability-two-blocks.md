@@ -1,0 +1,16 @@
+# Stability of the sharp even-cut repair slope
+
+In the [all-distance modular repair theorem](https://github.com/eliottcassidy2000/math/blob/4692da0772daadaef8e3cb5d64292619ece3d21a/research/mod2_spectral_repair_all_fixed_distances_asymptotic_gauss_20261214.md), opposite biregular blocks attain the sharp slope. Conversely, **every** near-optimal repair bank has those two blocks, after ignoring a number of exceptional probe edges proportional to its excess. This holds even if a bank repeats entries. No assertion that either block has a particular internal wiring is needed.
+
+Fix D≥4, a=ceil(D/2), b=D+2−a, and C=1/a+1/b. Let G be the bipartite multigraph of reads, on n+n sites, with every nontrivial even shore having cut width at least D. If m≤2n/C+K with K≥0, then:
+1. All but O_D(K+1) edges join a degree-a site to a degree-b site.
+2. Each side has bn/(a+b)+O_D(K+1) degree-a sites, an/(a+b)+O_D(K+1) degree-b sites, and only O_D(K+1) other sites.
+3. Ignoring just O_D(K+1) edges, the bank splits into opposite low-row/high-column and high-row/low-column blocks. On each block the total missing degree relative to biregularity is O_D(K+1). If K=o(n), the fraction of bad reads and exceptional sites tends to zero.
+
+**Proof.** The two-site cuts imply that at most one vertex has degree below a. Delete from the charging sum edges incident to that vertex (at most a−1). With each edge charge 1/d(u)+1/d(v), the remaining charge is at least 2n−2: each nonisolated vertex contributes one over all its incidences, and an exceptional positive-degree vertex costs one plus at most one from the neighbors (each neighbor degree is at least the exceptional degree). An isolated exception costs one only.
+
+On each unremoved edge, degrees p,q≥a have p+q≥D+2=a+b. The maximum charge C is attained only at {p,q}={a,b}: for fixed sum use strict convexity of reciprocal, with extremes at the endpoint a; larger sums decrease the maximum. There is a uniform positive gap γ_D from C for every other integer degree pair. For instance, choose an integer M with 1/M<1/b; pairs with maximum degree >M are bounded away from C using 1/a+1/M, while the remaining pairs form a finite set. If t is the number of unremoved exceptional edges, 2n−2≤Cm−γ_D t, implying t≤(CK+2)/γ_D. The initially removed edges add only O_D(1). A truly repeated edge cannot be a good edge: for its endpoint pair, cut width equals p+q minus twice the multiplicity, so multiplicity two or larger with p+q=D+2 would violate the target.
+
+Each vertex whose degree is not a or b either is the single possible isolate or is incident to a bad edge. Let L_R,H_R,L_C,H_C be the counts of the two degree types on each side. The good edges give aL_R=bH_C+O_D(K+1) and aL_C=bH_R+O_D(K+1), and the two side sizes imply H_R=n−L_R+O_D(K+1), H_C=n−L_C+O_D(K+1). Solving the two equations (b>a for all D≥4) gives the asserted balance. Missing degree within a good block is exactly the incidence it loses to bad edges, proving the third claim.
+
+The converse is not being asserted: near-biregular blocks with arbitrary wiring can still fail an even cut. The stability law supplies a bounded interface for every exact optimizer at fixed D, reducing the unknown rounding constant to the structure and parity of O_D(1) bad reads rather than the bulk construction.
