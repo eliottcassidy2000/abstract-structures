@@ -1,0 +1,5 @@
+# A wheel shear has an exact worst-case survival count
+
+For n prime sites modulo an odd prime p, [the shear calculation](https://github.com/eliottcassidy2000/math/blob/c5c59659f75777e38e654d2c479989a860dc4989/research/gilbreath_shear_wheel_sharp_blocking_and_density.md) counts **pairs** of common gap translation and starting residue, not just whether a translation exists. The sharp minimum number of pairs is p(p−n)+n−1 up to n=p, and max(0,2p−1−n) thereafter. Below p the exact bound counts pair collisions across slopes; above p each missing projection line would need one more point to complete an affine blocking set. Collinear points and two intersecting lines give the equality patterns, checked in 571 explicit (p,n) controls. CRT combines the local pair counts. Compare [the parallel sharp threshold](https://github.com/eliottcassidy2000/math/commit/378683c264fdedf80f9e12728329064b0ebc8ff7).
+
+This only makes the gap packet admissible in the wheel. Moving its entrance together with the shear preserves its first fold; a fixed normalized entrance may admit no successful shear. Neither assertion makes the packet consecutive-prime data.
