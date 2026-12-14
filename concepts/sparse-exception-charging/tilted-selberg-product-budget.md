@@ -1,0 +1,3 @@
+# Tilt the product budget, not the physical distribution
+
+[Proof and rational check](https://github.com/eliottcassidy2000/math/blob/ee5ea8d94839592b0357b4b1483ae333fa07aea5/research/gilbreath_cold_selberg_tilt_triples_near_log_scale_20261214.md). In the centered Selberg square, normalized divisor weights split as independent prime choices. Tilt those weights by a small negative power until their mean log product lies below the cutoff. Concentration gives the tilted mass of a narrow slice; undo the tilt only there to lower-bound the original retained weight. The CRT discrepancy and the separate large-gap charge are unchanged. This certifies exponential rarity for k=3 log X/log log X on actual cold runs, not a maximum or independence of the actual primes.
