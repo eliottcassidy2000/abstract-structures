@@ -15,3 +15,7 @@ This is a different boundary from the split constant/zero-sum story. Over F₂ t
 ## Composition of observed frames
 
 [Relative alignment theorem](https://github.com/eliottcassidy2000/math/blob/3f16122297f2c9d8f24028551dca28a068506a01/research/tournament_ramified_relative_frame_two_mixed_traces.md): after the individual spectral fibers are known, two independently registered mixed traces differing in one swap align a pair with residue-nonconstant margins, even when both totals vanish. A spanning tree aligns the whole bank. For lower-precision contrasts inside the gauge family, the cross-margin product ideals give each edge's usable digits; connectivity of the surviving edges is exact at each precision. These are compatible finite frames, not global descent.
+
+## Dense-noise repair
+
+[Exact budgets](https://github.com/eliottcassidy2000/math/blob/15ee20bdaba6b83f5a5590053e966feab8ed9c2b/research/tournament_mod2_even_cut_dense_noise_exact_budgets.md): near m full rounds of cell reads, an even distance deficit 2u saves nu reads; an odd deficit 2u+1 saves nu+u+1 in the stated range. Opposite two-label cuts and parity of row/column deficits prove necessity. Matchings, or a deleted square plus matchings on its complement, attain the bound for all even cuts. The worst-anchor mixed-trace transfer carries over the same budget; the initial modular spectra are assumed intact.
