@@ -1,0 +1,7 @@
+# One total: root proximity is controlled by component imbalance
+
+**Inputs:** [tight pair-cover proximity](https://github.com/eliottcassidy2000/abstract-structures/commit/3f28049d3f6a26b8c8f7213a6ad37cefa03dbe17) and [marked shore mass](https://github.com/eliottcassidy2000/math/commit/b15b3a9b350783d57f96908f079d18bee3db3704). **Proof:** [one-mass equality submodel](https://github.com/eliottcassidy2000/math/blob/f92b0e5b3bab94a8d387eca6adb74e104ace2acd/research/shore_one_mass_quota_component_imbalance_proximity_20261214.md).
+
+Propagate signed equalities to free roots inside integer intervals. A global mass row sees each root through a single signed component imbalance. LP vertices have at most one fractional root. Unit displacements from an integer optimum toward the LP vertex would be removable at no cost if some nonempty group of their imbalances added to zero: the reverse group displacement is feasible from the LP optimum too. Order the remaining unit displacements by alternating the prefix sign. Prefixes stay in a bounded integer interval and cannot repeat, giving a root-sum distance less than 2Δ+1 with Δ the largest absolute component imbalance.
+
+Two paths of sizes b−1 and b force a root to move b−1 despite an LP optimum at zero there, so half-unit clipping cannot be retained when a total is added. Large perfectly balanced components do not contribute to Δ. The proof is for signed pair equalities, not the full pair inequality polytope or the physical Catalan model.
