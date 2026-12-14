@@ -21,3 +21,5 @@ Coherence does not make independently cheapest cuts compatible. Retain excess id
 - [Many-target stopping on a matching](noisy-prime-parity-planar-many-targets.md): the required parity gluing can carry MaxCut even without physical signed cycles.
 
 - [Noisy parity column defect syndrome](noisy-parity-column-defect-syndrome.md): retain a small joint syndrome for arbitrarily many high-incidence pairs, then solve the residual T-join.
+
+- [Tight junction skeleton and seam prices](tight-junction-skeleton-and-seam-prices.md): synchronize named endpoint gains before minimizing the independent seam envelopes.
