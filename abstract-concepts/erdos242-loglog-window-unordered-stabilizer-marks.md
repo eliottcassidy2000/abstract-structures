@@ -1,0 +1,3 @@
+# Unordered exceptions preserve a growing sieve gain
+
+A growing stabilizer sieve for [Erdős #242](https://www.erdosproblems.com/242) uses every residual a≡3 mod 4 up to c log log X. With x=(p+a)/4, at most O(X exp(−c' (log log X)^2)) primes in [X,2X], p≡1 mod 4, miss all these choices. The cycle expansion traps each failed row in a proper subgroup with a budget of outside factors; the uniform sieve charges unordered exceptional marks and retains their factorial gain. It does not solve every input or improve a claim on the unrestricted exceptional set. [Proof](https://github.com/eliottcassidy2000/math/blob/2a160bf7d6b4abf4512d7d048f4796b90a60275e/research/erdos242_growing_loglog_residual_bank_stabilizer_sieve.md).
