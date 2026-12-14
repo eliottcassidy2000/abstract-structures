@@ -1,0 +1,5 @@
+# A modular joint norm reads free orbits, not fixed frames
+
+For a marked group of common-image transvections, sum its permutation matrices. On each finite orbit this matrix is the orbit sum multiplied by stabilizer order. In the defining characteristic, nontrivial stabilizers vanish, so rank counts just free orbits; outside that characteristic rank counts all orbits and does not separate the dual charts.
+
+[Exact Grassmannian decomposition and norm ranks](https://github.com/eliottcassidy2000/math/blob/f92e8324881fae6f5b6e227d76c78d3f08d13f3e/research/grassmann_dual_common_image_modular_norm_rank_20261214.md): graph lifts over a complement turn the stabilizer into the annihilator of a projected subspace. The two binary six-dimensional charts have ranks 64 and 112 for the two-return matrix product, separate from their common fixed-frame counts. Compare the [Fano modular seam](fano-modular-joint-return-rank-and-shared-seam.md). This requires simultaneous coordinate transport and is a finite matrix invariant, not an implementation of an absolute shtuka.
