@@ -1,0 +1,9 @@
+# When gate interaction covers are one cut
+
+[Full proof, two precision boundaries, and actual-prime replay](https://github.com/eliottcassidy2000/math/blob/9bad40d9e1fec37f941c5e7c84e1e7fb02898888/research/gilbreath_mod32_joint_pair_cubic_mincut_and_mod64_triangle_20261214.md). Compare the [individual-sign versus XOR-probe dictionary](https://github.com/eliottcassidy2000/abstract-structures/blob/623c3a6a1e2ef02b0313be6be2f1055350386135/abstract-concepts/gilbreath-mod16-two-bit-query-cost-and-actual-gate-certificates.md).
+
+On a supplied board, expand in toggles from that board. After charging forced singleton reads, nonzero Boolean monomials become a hypergraph of simultaneous blind spots. Mod 16 leaves pairs and a matching. Mod 32 leaves pairs and triples, but both fit one weighted vertex cut: direct sender-to-receiver edges share vertices with sender/relay/receiver paths. The middle class is disjoint from both pair endpoint classes, so union routes give no spurious constraints.
+
+At mod 64 the residual **pair** graph can itself contain a triangle (a unit named source at depth 18), so this layered argument fails there. This is a boundary of the reduction, not a hardness theorem. A depth-13 actual-prime reference board has a pure three-way mod-32 response with three strict marked gates, but the alternative sign boards are frozen choices, not separate prime inputs.
+
+Transfer test: in a hypergraph-cover problem, try a shared cut only after proving that every mixed route corresponds to a genuine support or contains an already mandatory sub-support. Counting pairs and triples separately does not establish this property.
