@@ -1,0 +1,5 @@
+# Parity completes a binary board to square zero
+
+[Square-zero completion and spectral replay](https://github.com/eliottcassidy2000/math/blob/e9d14994eaf77706495dd894fae4518d8cf03e54/research/square_zero_binary_completion_quadratic_spectral_read_erdos_20261214.md): over any field, keeping A as a principal block and forcing the completion to square to zero takes exactly rank(A²) extra coordinates. The sharp lift uses the quotient by ker(A²); necessity is the upper-left equation for the square.
+
+In characteristic two the resolvent is now I+zC. The shared return spine only has to separate one unknown coefficient per marked pair; known identity terms may overlap and are subtracted. This recovers a t×k marked adjacency rectangle with tk+rank(A²) extra vertices, or the entire n×n board with at most n²+n, from the mod-2 coefficients of one augmented characteristic polynomial. Compare [matrix halves](../concepts/marked-binary-matrix-halves/README.md). This does not preserve exact integer open-transfer entries of a partial port family, nor repair the unaugmented spectral bank.
