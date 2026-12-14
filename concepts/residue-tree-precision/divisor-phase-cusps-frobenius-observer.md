@@ -1,0 +1,5 @@
+# Prime-power cusp magnitudes as a Frobenius observer
+
+The clipped divisor phase is read modulo log 2, but its jumps still carry the odd part of the integer valuation product. Restrict to cusps with odd label ℓ^j for one prime ℓ. Unique factorization filters the retained coordinates, and the first power at each good prime dominates the saddle. The leading log sizes have universal terms of order j log j and j log log j, followed by a term reading the fractional moment of the number of fixed roots. Vary ℓ and recover the Frobenius fixed-point-count distribution by uniqueness of a finite exponential sum.
+
+[Proof and exact constants](https://github.com/eliottcassidy2000/math/blob/cd74f255b15b55ce3d63b98ce805677b9709779c/research/polynomial_divisor_cusp_sizes_recover_frobenius_root_counts_20261214.md). This is an observer within the finite-prime clipped model. It does not recover the full Galois group, a different phase's cusp size by continuity, or co-occurrence of divisors in actual polynomial values. The [octave average](../../abstract-concepts/polynomial-divisor-budget-octave-average.md) intentionally forgets this same phase information.
