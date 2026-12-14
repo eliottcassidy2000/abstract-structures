@@ -1,0 +1,3 @@
+# Universal tests collapse to their constant reads
+
+[Proof](https://github.com/eliottcassidy2000/math/commit/0e7c399e3e584072d1540685964624fd09a7e5d5). In the complementary-factor chart for a fixed prime port, parity leaves only four moving conditions besides two independent of the guessed factor. Each moving condition covers at most one forced-ratio set’s worth of guesses; sufficiently large ports outrun their total coverage. Exactly the two constant reads survive. They are explicit denominator constructions using only the forced block, and their CRT union has residual proportional to inverse eighth power of log Y on the hard progression. The estimate uses the prime density at each fixed bank first; the actual unrestricted exception set is not counted here.
