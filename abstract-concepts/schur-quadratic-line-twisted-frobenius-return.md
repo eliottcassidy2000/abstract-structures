@@ -1,0 +1,5 @@
+# A semilinear return can glue local packings until a scalar loses its cube root
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/f29f0b64e45e715f678890451b7c923bf9c61209/research/ramanujan_schur_quadratic_line_descent_threshold_20261214.md). On a Frobenius orbit of projective lines over the quadratic subfield, the return map is z↦λ z^(p^d). The trace-one seed bank absorbs odd-return scalar colors by rescaling; for even returns it needs λ to be a cube. If the cubic depth of the extension is smaller than that of p+1, all even returns qualify. When the depth reaches equality, noncube eigenlines exist. For odd-order doubling, each such line has an unavoidable moving packet deficit. Perfect packings that use triples crossing different lines are a separate question.
+
+This uses the same distinction as the [finite loop gluing test](https://github.com/eliottcassidy2000/math/commit/6867766f483a5e957d3b27238fa001c08868beeb): transport around a loop is not determined by adjacent local pairings. Here the loop holonomy is seen by a cubic character, and the obstruction is visible in the eigenspaces of the return.
