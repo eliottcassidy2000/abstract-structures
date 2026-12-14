@@ -1,0 +1,5 @@
+# Give a noisy decision tree an inexpensive tail reserve
+
+Read [the Fermat phase replay](https://github.com/eliottcassidy2000/math/blob/6cd34acc0856efcfb9b89a27d490b92200e635a9/research/fermat_phase_twenty_reads_reserve_slots_20261214.md) beside the [fixed inventory and adaptive repair](https://github.com/eliottcassidy2000/math/commit/77c01f35da0a46a8fcdbdbe001fba98393bc10da). Maintain zero-lie and spent-lie ledgers. When a child has r reads remaining, its packing weight is (r+1)|Z|+|O|. Choose the coordinate that minimizes the larger child weight; that score is necessary, not a proof that the remaining subtree can be realized. Verify both children recursively.
+
+A stable 31-slot inventory handles the first 15 questions. Only the final five need access to a separate reserve of 28 slots per prime. With this change the exact replay drops from the previous 21-read upper bound to 20, with 19 still the unrestricted lower bound. The usable late queries need not form a smaller fixed code. Compare the noisy tournament case: in both problems it matters whether two surviving candidates still have a lie available, not merely whether they survive.
