@@ -47,3 +47,5 @@ A short update gives neither cheap robust global reading nor an algorithm for ha
 
 - [Low-wheel residues after full Artin conditioning](gilbreath-artin-low-wheel-valuations.md): fixed marked units and valuations jointly recover the random relative likelihood.
 - [Growing likelihood wheel tail](gilbreath-artin-likelihood-diagonal-tail.md) and [marked missed-factor moments](gilbreath-artin-delayed-factor-count.md): keep finite-wheel likelihood separate from cutoff factorization.
+
+- [Hofstadter Q rebound transfer](https://github.com/eliottcassidy2000/math/commit/c42f9a9f1a25780eca1bfa9d522cfe1c3b6cf6a4): when a proposed rebound is weak, its two shifted rows force a new witness in the same value band with an explicitly larger successor. Retain the receiving address and the first-return guard. This strengthens necessary finite-prefix tests, not eventual legality or divergence.
