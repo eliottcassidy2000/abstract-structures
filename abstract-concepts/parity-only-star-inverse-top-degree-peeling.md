@@ -1,0 +1,7 @@
+# Parity-only inverse by top-degree peeling
+
+**Read:** For each controlled singleton-star center retain only whether the full dyadic denominator occurs. Two-step differences of those bits give the subset-address polynomial mod 2. The [top-degree peeling theorem](https://github.com/eliottcassidy2000/math/blob/9f181cc3814f47ba96260329f5fc5e44f4161109/research/mixed_prime_sheet_bank_inverse_from_star_denominator_parity_20261214.md) recovers all but the last prime without exact multiplicities. One exact zero-center measurement supplies the sum for the last prime; it is provably absent from the bit polynomial.
+
+**Why it survives:** The last prefix product has one top term and one term just below it obtained by omitting its smallest axis. Every earlier product ends below those two. Their exponent gap survives mod 2, after which divide out 1+X^p from the nested polynomial. The method is a dictionary between an observable denominator bit and hidden prime factors, not a claim about arbitrary noisy flags.
+
+**Choose the right read:** [Whole-spectrum inverse](./mixed-prime-sheet-bank-inverse-spectrum-cutoff.md) uses counts and a known minimum. [Adaptive controlled-cost inverse](https://github.com/eliottcassidy2000/math/blob/d378baf96b72258a1402dda1eb0a2a18b4d323/research/mixed_prime_star_curve_adaptive_noisy_prefix_inverse_20261214.md) needs fewer, stronger, approximately accurate scalar queries. The parity inverse uses weaker data but can require a full one-bit scan.
