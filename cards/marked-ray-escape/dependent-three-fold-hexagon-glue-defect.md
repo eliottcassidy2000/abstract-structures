@@ -7,3 +7,5 @@
 **What survives.** In characteristic zero one linear class survives, supported on the common diagonal. In integral degree two the defect is one cyclic group of order four and two of order two. Ordinary Frobenius sees the order-two image of the linear witness; a specified divided lift has order four. This contrasts with independent folds, and does not identify the overlap algebra of a deeper circuit.
 
 [Proof and explicit six-chart witness](https://github.com/eliottcassidy2000/math/blob/c6a8d43d05b387b601ffd17b150bfe47fa64cdd0/research/heraclitus_dependent_three_fold_hexagon_glue_torsion_20261214.md).
+
+**Physical depth two is a different fan.** The eight sectors of the actual Gilbreath apex have four walls. Its arithmetic-progression wall has a doubled-diagonal repair. With separate repaired hinges on all four walls, the quadratic defect is Z ⊕ Z/4 ⊕ (Z/2)^4; this is a quotient of the defect for the actual three fold outputs. [Physical octagon calculation](https://github.com/eliottcassidy2000/math/blob/613c9fe5c276585108d4a186e660e888e6a411f5/research/heraclitus_physical_gilbreath_depth_two_octagon_gluing_20261214.md).
