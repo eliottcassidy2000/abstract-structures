@@ -1,0 +1,6 @@
+# Keep exactly the shared address, not just its two readings
+
+* [Gilbreath primorial recrossings](https://github.com/eliottcassidy2000/math/blob/3267e03d54c7b4204b77342eac920b8b1a5b19b3/research/gilbreath_primorial_weighted_rail_recrossing_20261214.md): in a pure comparison patch the prime wheel gives a cost at each paired gap sum. First visits cost only linear mass. Repeated visits charge addressed level-crossings, and each primorial layer may use the cheaper time orientation. The residual is concentrated in opposite-direction rails. This does not prove wall transport.
+* [Simultaneous real and 101-adic Hamilton prefix](https://github.com/eliottcassidy2000/math/blob/8b3b76349b8593c67d35a11a0edb374c097f7ec3/research/chanpak_primitive_cube_simultaneous_real_101_chart_20261214.md): one normalized address has two quantitatively linked metrics, with sharp first-disagreement scales. Removing normalization makes every finite unit residue reachable, while the exact integer count set has only order X^(log 2/log 1372) values up to X. This is a concrete common-chart test, not an absolute shtuka.
+
+Search terms: two-row Gilbreath curvature, Ferry/Ferrers monotone baseline, discarded direction, prime-wheel recrossing, continuous/discrete transport, Chan–Pak physical root cube, section budget.
