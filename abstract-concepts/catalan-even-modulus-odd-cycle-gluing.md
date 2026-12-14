@@ -19,3 +19,7 @@ For pricing arbitrary edge-label tables, keep the first normalized odd-chord exp
 ## Arbitrary gains and several quota depths
 
 [Mixed-depth gain comparison](https://github.com/eliottcassidy2000/math/commit/5a701c2ca1512435b254694484a9e100e87ac8c6): t_j is the least valuation of 1 minus the cycle holonomy in a component. At precision e, its quota column survives with multiplier p^max(e−t_j,0). The resulting quotient keeps interacting deep marks. Identical mod-two marks and holonomy depths can still give 32 versus 64 states modulo four.
+
+## Extending a minimum physical mod-five chart
+
+[Three-relation rigidity](https://github.com/eliottcassidy2000/math/commit/d0e658d46d3e5d0fc6d367e81ba02ca58a468320) retains all four scalar margins of a twisted four-port block. A positive margin forces a −32 phase. As a result, a three-space containing an eight-port two-space needs twelve ports; equality splits into three disjoint circuits. The unrestricted three-space support bound is ten.
