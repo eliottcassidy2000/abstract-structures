@@ -1,0 +1,5 @@
+# Periodic cover: full clock versus the arithmetic modulus
+
+For a motif mask B of size h, let D be the product of its distinct cyclotomic factors. The lcm of all their orders bounds the exact-cover period; the eventual admissible multiplicities are precisely the multiples of h/D(1). These are different readouts of the same polynomial. Only prime-power clocks contribute to D(1), once per distinct order. The residual polynomial J=(1+⋯+z^(L−1))/D constructs a signed exact cover, and constant layers eliminate its negative coefficients at a stated finite cutoff. When the removed modes are all unit-circle zeros and simple, the Laurent inverse of B/D prices the gap at forbidden residues even if the original mask has no Wiener inverse.
+
+[Proof, positive repair, and exact replay](https://github.com/eliottcassidy2000/math/commit/d617b48baa993f8b45193dbe522bb772754d4013). Builds on the seminar exact-cover period criterion, cached adaptive stencil recovery, and inverse-Laurent bounds. This is a result about periodic stencil cover prices, not the infinite prime-gap wall.
