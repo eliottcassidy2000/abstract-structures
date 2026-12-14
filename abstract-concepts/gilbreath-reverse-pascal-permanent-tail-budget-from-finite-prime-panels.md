@@ -1,0 +1,22 @@
+# Permanent prime-wall driver budgets from finite reversed-Pascal panels
+
+The [compactness proof of divergent binary driver mass](https://github.com/eliottcassidy2000/math/blob/346632633e1545853ef0d8e2ba933662ceab3b5d/research/gilbreath_reverse_pascal_prime_driver_binary_mass_diverges_20261214.md) and the [suffix-mass cap](https://github.com/eliottcassidy2000/math/blob/f9709104ff4ac250a0115092011b2add5dc82baf/research/gilbreath_terminal_fold_exact_suffix_mass_envelope_20261214.md) leave an effective question. A finite label prefix can certify a fixed mass **at every later depth**, even after discarding a fixed early portion of the driver list. This differs from scanning the driver lists for a finite range of endpoints.
+
+## Panel certificate
+Let q_i be the odd primes indexed from zero, b_i=(q_i−1)/2 mod 2, and c_(N,k)=Σ_j binom(k,j)b_(N−j) modulo two, j=0,…,k. For k≥1, c=1 means the interior driver of order k (row k−1) equals 2 mod 4. At endpoint N binary Pascal inversion writes b_(N−i)=Σ_(k⊆i)c_(N,k), where ⊆ is the bit-submask order.
+
+Fix P=2^s and read the first T true labels. For each residue a mod P, and each local order r<P, record which values occur among c_(j,r) as j ranges over the endpoints P−1≤j<T, j≡a mod P. These values need just the P local labels ending at j. Let V_a count the orders r taking **both** values across this family. Then for every N≥T−1 there are at least V_(N mod P) nonzero c_(N,k) at orders k≥P.
+
+Proof: for an allowed endpoint j put h=(N−j)/P. On its reversed block j,j−1,…,j−P+1 the variable i in the inverse formula is hP+ℓ, with ℓ in 0,…,P−1. Decompose global order k=JP+r and invert the low-address Pascal matrix. Its local Newton coefficient is exactly
+`c_(j,r)= ⊕_(J⊆h) c_(N,JP+r)`.
+If the coefficient varies across aligned blocks, the J=0 term alone cannot account for it. Some J≥1 in that low residue class must contribute. Distinct r require distinct global orders. Likewise every r that appears as 1 in at least one block requires some global order, though possibly k<P. The inferred paid locations are after the initial P−1 orders; the lemma does not say they lie inside a bounded number of rows from the final wall.
+
+## Exact prime certificate
+The first **20,480 odd primes** give, at P=1024, a minimum V_a of **1,023 across all alignments**. Hence at every later prime prefix there are ≥1,023 drivers equal to 2 mod 4 at orders ≥1,024, a permanent parked mass of at least **2,046** beyond the first 1,023 orders. Already the first 8,192 odd primes give 991 varying orders at that scale; the first 12,288 give 1,020. P=256 gives all 256 varying orders using the first 5,120 odd primes. These are permanent finite certificates, not an all-depth upper gap bound or a lower bound for every moving tail. They do not check the final individual suffixes where the cap inequality can still fail.
+
+**Replay.** Sieve from 3 up through the first T odd primes. For each new bit b_j keep a truncated row C: C_new[0]=b_j, C_new[r]=C_new[r−1] XOR C_old[r−1]. For j≥P−1 set the corresponding 0- or 1-seen bit in the matrix entry (j mod P,r). Count entries that saw both values in each row. This uses O(TP) binary steps and O(P²) small counters and does not use a random prime model.
+
+## Three older archive routes
+- [Unit-distance bisector](https://github.com/eliottcassidy2000/math/blob/3c1000cca68d920058f1c1cd465897da97cf2289/07-reflections/the-perfect-bisector-is-off-the-ladder-rational-cosine-not-rational-angle.md): geometric proximity did not preserve the arithmetic alignment that delivers contacts. Here matching the endpoint's dyadic alignment is what makes a finite panel valid at other endpoints.
+- [Unit-fraction triplet landscape](https://github.com/eliottcassidy2000/math/blob/6d70e0a05e088f611d8b261ba1146556d15478b8/05-knowledge/results/triplet_landscape_s116j.out): an exact arithmetic cutoff can distinguish families despite similar aggregate statistics. Here observing both values in one order class is stronger than a large overall parity count.
+- [Expiration-word Bockstein](https://github.com/eliottcassidy2000/math/blob/df84cc12db5450cbf7d1150ef755e2a86e57a078/01-canon/theorems/THM-2337-expiration-word-residue-invisibility-and-first-bockstein-sidecar.md): retaining a second marked read can expose a contribution invisible to the first residue. Here differences between aligned panels erase the low-only term and force a higher driver.
