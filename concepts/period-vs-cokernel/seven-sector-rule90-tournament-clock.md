@@ -1,0 +1,7 @@
+# An automaton can be a relabeling on each axis without being one on their product
+
+On the seven-site even-parity module, rotation acts as (a,a⁻¹) on the two reciprocal F₈ sectors. Rule 90 acts as (λ,λ), λ=a+a⁻¹. On the pure axes it does nothing up to rotation. On mixed states, the product of coordinates is the complete rotation invariant, and Rule 90 moves it through all seven nonzero values. A Paley Hamilton count recovers this mixed phase in three consecutive ticks, a carousel count in one. The two pure axes remain indistinguishable under these Hamilton reads.
+
+This is a mechanism for retaining a *relative* mark after quotienting by symmetry. Mod-4 prime labels give exact cut switches and can seed all phases. On the 7-power tower the XOR fold intertwines Rule 90 and doubling Frobenius, but not integer heights. Indeed for one folded adjacent edge with signed fine differences d_i, folding the heights after the absolute-difference step gives Σ|d_i| = |Σd_i|+2 min(Σ(d_i)_+,Σ(−d_i)_+). The integer defect vanishes exactly when all nonzero differences have the same sign; it is invisible modulo two. Thus a lift must track cancellations between the two signs, not just preserve the binary module. No global prime tape or shtuka is constructed.
+
+[Proof, finite enumeration and replay](https://github.com/eliottcassidy2000/math/blob/9df0bc70100117aebd04e2b08c694766e4a257a9/research/gilbreath_rule90_seven_sector_tournament_readout_20261214.md).
