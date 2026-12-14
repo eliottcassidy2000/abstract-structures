@@ -25,3 +25,18 @@ Delete m−3 entries at each end. Every triple of the remaining core can be the 
 If successive positive gaps grow by a factor B≥2m, all of their ordinary forward differences through order m−2 are strictly positive. The last term of an order-t difference has coefficient 1; the absolute sum of earlier terms is at most the last term times (1+1/B)^t−1<1. Hence taking unsigned differences changes nothing, and every comparator wins right (the next signed difference is positive). If reversed, every comparator wins left. Since every m-subset was assumed to have the common mask, this determines it.
 
 This locates a proof-strategy obstruction absent from the tag result. An arbitrary-subset existence theorem can still *give* mixed patterns, but once the pool is large enough, requiring the desired mixed pattern on **every** possible subset cannot force one. Prescribing a mixed actual-prime cone calls for control of which slots are occupied, or a further argument on the set of possible selections. The tag construction *reads* whichever selection and comparison branches actually occur; it does not choose them. Neither result says that a finite local patch can reach the prime-3 wall.
+
+
+## Sharp threshold: just one extra slot
+
+[Kaczynski's position-by-position proof](https://github.com/eliottcassidy2000/math/commit/8666861efb2896176180489fe90dcf709011d31f) replaces the earlier thinning bound by a near-linear one. In fact **m+1 slots suffice for every m≥3**, and this is sharp if the allowed marks are left, right and tie. The key is to bootstrap the *common shallower signs*, not to beat the worst-case total of many unrelated subtractions.
+
+Restrict to any consecutive m+1 points x_0<...<x_m, and suppose all size-m choices give the same mark triangle. Their first and last consecutive size-m subsets place each shared triple at neighboring positions, forcing the first comparison row to have a single mark (automatic at m=3). Every consecutive triple of the m+1 pool is in one of those two subsets. If the mark is tie then the pool gaps are equal; deleting x_2 makes the initial triple x_0,x_1,x_3 unequal, contradiction. Reflect if needed so the mark is right. All consecutive pool gaps g_j=x_j−x_(j−1) now strictly increase.
+
+Induct on the ordinary difference order k≥3 for the comparisons, with the first comparison row corresponding to k=2. In the prefix m-subset, suppose every shallower comparison is right. Its realized gaps and lower rows are the ordinary signed differences Δ^j x (ignoring the global factor 1/2). Nonnegative right-minus-left subtraction gives 0<Δ^(k−1)x_i≤g_(i+k−1): keep following the right parent back to the last gap in that interval. At any target with i+k≤m−1,
+```
+Δ^k x_i = Δ^(k−1)x_(i+1) − Δ^(k−1)x_i > −g_(i+k−1).
+```
+Now delete x_(i+k) from the full m+1 pool, so at that target only the last input changes, to x_(i+k+1). The new subset shares the already established shallower signs, so its signed comparator is again the ordinary kth difference. The terminal coefficient is +1 and adds g_(i+k+1)>g_(i+k−1). The new comparator is strictly positive. Its common mark therefore forces the same right win in the prefix and in every subset. Repeat at each position and depth. Reflection gives the left case.
+
+At m slots, the all-subsets condition just checks a single subset: equally spaced inputs produce ties, and for m≥4 a gap tape starting 1,4,1 gives both signs immediately. So the exact threshold is m+1 including ties, or also m+1 for strict masks when m≥4; at m=3 a strict mask already has only one comparator. Tested all 349,504 gap tapes on m+1 slots with m=3..9 and gap alphabet {1,2,3,4}; every homogeneous subset family was consistent with the theorem. The proof does not rest on that replay.
