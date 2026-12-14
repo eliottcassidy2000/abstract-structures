@@ -1,0 +1,3 @@
+# Comparison-chart span only pays for overlapping CRT moduli
+
+[Proof](https://github.com/eliottcassidy2000/math/commit/2a2e569ea4e4150543d29cd6b8385faf659ed030) · [Uniform-modulus height theorem](https://github.com/eliottcassidy2000/math/commit/fb39733366b102d119dfb46fb1bd388e6683a6b1). If every raw site has its own modulus, use the lcm of pairwise gcds for the shape and the full lcm only to translate the shape. Pairwise coprime moduli impose no additional span. A single adjacent overlap g can be paid by shifting the first difference row, not by scaling the entire triangle: the sharp worst-case surcharge at an end is (n−1)(g−1). Arbitrary positive integer lifts, not prime existence.
