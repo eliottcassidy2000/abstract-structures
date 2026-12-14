@@ -1,0 +1,7 @@
+# Adjacent CRT deletions must be priced together
+
+Start with the [isolated prime update](gilbreath-wheel-single-prime-bridge-update.md). Two new prime vetoes can each be isolated and still touch one another in the old wheel. For a consecutive deleted pair, the order of the two colors determines one common CRT lift. Keep that lift and delimit the entire removed run, not the sum or the maximum of the isolated edits. The ends of a queried bridge must be surviving marked sites; they make the cut compression exact.
+
+**Diagnostic:** each of 29, 31 and 37, tested separately above the wheel through 23, allows indefinite repetition of the named Gilbreath cones at physical cap 46. The simultaneous 29-and-31 wheel fits just two at cap 46, up to 136 at 56, and first repeats at 58. The separate +31 and +37 responses exchange order between caps 42 and 44. This is a certified finite-phase capacity, not a model of prime occurrence.
+
+[Proof and three single-prime controls](https://github.com/eliottcassidy2000/math/blob/18d227921fc2ff24465b19b21a02970d1f3a1ab5/research/gilbreath-two-prime-joint-wheel-bridge-frontier.md) · [Independent joint census](https://github.com/eliottcassidy2000/math/commit/879eab7ea4fafe8b9659aff66a80e7609e421c22) · [Coherence versus cost](../concepts/coherence-vs-cost/README.md).
