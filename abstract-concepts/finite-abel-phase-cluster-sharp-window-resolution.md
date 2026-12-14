@@ -1,0 +1,7 @@
+# Finite Abel clusters have a sharp-window resolution
+
+Probe a nonnegative bounded integer sequence at j/t, j=1,…,K. The coordinate x=n^(−1/t), with an extra x in the mass, turns the probes into consecutive polynomial moments. The full weighted integer measure has cumulative discrepancy O(1/t) from Lebesgue. A positive Jackson smoothing of the sharp cutoff inherits bounded variation and gives L¹ error O(1/K), while the Chebyshev basis bounds amplification of noise.
+
+**Worked use.** For t=q^N the integers j reduce to at most K geometric phases. If the cluster's probes are within ε of one value h, the whole corresponding log-scale window is within C_q(1/K+7^Kε+1/t) of h. In the noiseless one-cluster model an orthogonal sine perturbation gives ambiguity of order 1/K. [Exact statement, proof, and scope](https://github.com/eliottcassidy2000/math/blob/73cec9da400b5babecfa53f5f9a6f403dfbf2fdd/research/erdos25-finite-abel-phase-cluster-quantitative-sharp-window.md).
+
+**Transfer.** The probe design uses consecutive powers of one flattened address, rather than arbitrary distinct phases. The lower bound is for a single cluster, not the entire history of those phases. Neither bound asserts that arithmetic residue boards have the required measurements; compare [the qualitative phase theorem](https://github.com/eliottcassidy2000/abstract-structures/blob/59f72a93bf8ca80ed7b466499ecddf2ed181b186/abstract-concepts/erdos25-geometric-abel-phases-and-log-periodic-aliases.md).
