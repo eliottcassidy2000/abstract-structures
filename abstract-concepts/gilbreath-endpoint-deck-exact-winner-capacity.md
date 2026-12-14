@@ -1,0 +1,9 @@
+# Two endpoint deletions: exact winner-mask capacity
+
+For the Gilbreath triangle on an increasing pool of m+1 real positions, the endpoint deletions share an ordered overlap shifted by one. Agreement of their full masks therefore forces each comparison row to be constant; it does not force successive rows to have the same direction.
+
+The common masks are exactly the 2^(m-1)-1 words consisting of an arbitrary strict L/R prefix and a tie tail (possibly empty). A tie row zeros the entire next numerical row. The reverse construction is integral: use a Newton-binomial gap polynomial, making each successive coefficient sufficiently smaller than its predecessor and using the product of the prescribed signs as the coefficient sign. Each finite difference reads precisely its leading Newton coefficient sign. This gives an exact capacity for the two endpoint views.
+
+With the direction of the first row known, the inward deletion on the winning side supplies one test of the first failure: its extreme source gap increases; before the first departure the boundary difference propagates with coefficient +1 and leaves the other parent unchanged. This yields the three-view rigidity result without assuming all m-subsets are physically available. In the prime application, deciding which subselections actually occur is a different problem.
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/f47027120d176786dfa2069c4f866884911370bc/05-knowledge/results/shannon_gilbreath_sharp_one_spare_three_decks_20261214.md) · [Prime tags and all-subset rigidity](gilbreath-prime-tags-and-all-subset-obstruction.md) · [Scalar deletion decks can still miss height](gilbreath-single-deletion-deck-and-marked-pascal-gates.md).
