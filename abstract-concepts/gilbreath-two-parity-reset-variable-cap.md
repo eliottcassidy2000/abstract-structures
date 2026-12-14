@@ -1,0 +1,5 @@
+# A moving cap requires two registers if the reset endpoint is marked
+
+[Exact forward algorithm and proof](https://github.com/eliottcassidy2000/math/commit/eaa1d6cb5f0d3e0696648d0fbbe7d4b8e2570c97) · [Constant cap](./gilbreath-capped-driver-matched-suffix-reset.md).
+
+For each output parity retain only the smallest feasible normalized step-two interval. For each permitted driver parity choose a driver nearest the midpoint under the current cap. A taller translated competitor gains no advantage: subtract its even translation from the driver, preserving parity and cap validity, or the competitor loses nothing. Normalized intervals in one parity are nested, so the dominance survives every suffix. The odd and even registers need not have the same size. This is a selectable-cap result; the physical driver-word problem requires a different feasibility test.
