@@ -1,0 +1,5 @@
+# Opposed radial jumps localize a quadratic mark
+
+In the physical depth-three Gilbreath fan, the vertex return equations allow a pair of radial jumps with proportional columns to cancel at their orthant center. Their other endpoints vanish. Quadratic nodal interpolation then confines the mark to the wedge between them. The four rational degree-two modes missing after all divided linear marks have supports on 1,1,2,2 chambers; all single-chamber marks together contribute only two modes. Thus two adjacent chambers are genuinely needed for a complete repair in this degree. This is not integral generation, higher-degree gluing, or a height estimate.
+
+[Exact support certificate](https://github.com/eliottcassidy2000/math/commit/7a4a7c968fcc8936b828d37f464936515a995ab4) · [Original four-mode dimension](https://github.com/eliottcassidy2000/math/commit/9923c1feacd5ca5807ca818686f9910fa43805e9) · [Depth-two stopping rule](./physical-octagon-integral-repair-and-stopping-degree.md).
