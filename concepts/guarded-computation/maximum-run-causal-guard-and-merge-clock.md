@@ -1,0 +1,5 @@
+# An extreme endpoint guard and a separate merge clock
+
+When a binary extreme interval is opened by one new endpoint, that endpoint has a unique outer propagation route and can only be kept or reflected about half the cap. Thus a strict intermediate value cannot create a maximum, and a separation δ from the endpoint values improves the cap by δ on every affected cone. When both parents are affected they already share the lower cap.
+
+The surviving binary runs have two independent reads. The nearest binary transition times the first cover across each cut; the last nonzero Newton coefficient times the maximum's disappearance. An alternating infinite run loses its maxima after depth one but has already forced an infinite disjoint-cover merger. This supplies a reusable boundary-versus-lifetime test rather than another orange count. [Proof](https://github.com/eliottcassidy2000/math/blob/e9ebbe64cc6e27f7b91f08e998b179d37936bcac/research/gilbreath_arbitrary_cap_maximum_runs_truncated_mergers_20261214.md).
