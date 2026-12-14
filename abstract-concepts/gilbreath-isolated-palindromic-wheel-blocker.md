@@ -1,0 +1,3 @@
+# Isolate one prime in a palindromic shear blocker
+
+At width 2q−2 the two-line affine blocker can be realized by positive palindromic gaps. Keep this geometry mod q while imposing at most three offset classes mod every other odd wheel prime ≥5. At 3 an admissible palindrome must use only its middle residue, forcing gcd at least 3 if q≠3. One selected gap can be fixed exactly at this minimum (and at 1 if q=3), yielding global wheel isolation with least gcd. This is a prime-tuple admissibility statement, not an occurrence among prime gaps. [Proof and local family count](https://github.com/eliottcassidy2000/math/blob/26312b1ea8324f7521b4139e9428876b9493870f/research/gilbreath-palindromic-wheel-shear-sharp-blocking.md).
