@@ -1,0 +1,3 @@
+# Expose the exact mismatch register before squaring the synthesis error
+
+[Proof](https://github.com/eliottcassidy2000/math/commit/a863c316b6a7f3dc50751044eb6c10f994807a87) · [Shifted codebooks](./gilbreath-stochastic-forecast-sublinear-upper-exponent.md). The BSC mismatch vector has its exact marginal in every latent codebook. Conditional on it, only agreements contribute to the second moment. Taking square roots before averaging improves the stopped-forecast upper exponent at q=1/4 to 0.874905. The common-information lower bound remains 0.609526. This is an iid forecast bank, not an online updater or a prime result.
