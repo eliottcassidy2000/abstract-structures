@@ -1,0 +1,5 @@
+# Pinned starter → a span interval with a ceiling
+
+Prime residue labels impose a directed order between adjacent half-gaps in a putative height-five bridge. Exact values of the three birth gaps are pins. Lower limits propagate along arrows, upper limits against them. Feasible endpoint separations fill the whole residue-step interval between the minimum and maximum. There is a finite ceiling exactly when every sink is pinned.
+
+[Proof and prime replay](https://github.com/eliottcassidy2000/math/blob/df2c38e533b29930012cfbdb9ab9ed37b8bd88b0/research/gilbreath_pinned_seed_exact_span_interval_20261214.md): the labels mod 12 and measured span of (277,281,283,293,307) pass the unpinned test. The only compatible starter (2,1,5) bounds the true span by 18, below the measured 30. This is a local veto, not a proof of a global wall statement. Compare [Weil's shared-gap gluing](https://github.com/eliottcassidy2000/math/blob/f8393897c12ed9836a0ae445cfbba5c2d388314c/research/weil_gilbreath_residue_span_overlap_interval_20261214.md) for where another endpoint span acts like a pin.
