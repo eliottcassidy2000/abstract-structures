@@ -1,0 +1,5 @@
+# Reconstruct both energy anchors from endpoint curvature
+
+[Proof on math/main](https://github.com/eliottcassidy2000/math/blob/a1ed151330b33af20852c9fbac5e4f9b67eb1ed6/research/gilbreath_squared_loss_tomography_without_mass_or_mean_20261214.md). For a fixed integer batch, two squared-loss probes near either endpoint give two quadratics. The two interior roots are the means excluding the respective endpoint. The ratio of their curvatures is strictly monotone in the true mean when there is a third occupied height. Inverting the ratio fixes the mean, and absolute curvature fixes the previously unknown total mass.
+
+This adds to [the known-mass endpoint decoder](gilbreath-squared-energy-tomography-without-mean-anchor.md). Two heights retain only the product of the masses. Without a positive-loss interior read or known bracket, finding even three adjacent occupied heights can require a linear scan in the worst case. Once the support is reached, the sparse convex subdivision applies. These are unnormalized reads on fresh copies of one batch, not actual-prime controls.
