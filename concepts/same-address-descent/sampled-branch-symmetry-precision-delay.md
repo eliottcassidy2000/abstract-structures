@@ -1,0 +1,5 @@
+# Sampling delays symmetry rigidity but does not remove it
+
+**Carrier:** finite odd-adic charts for a contraction and inverse doubling, with the two labels fixed. **Mark:** the sample interval r and the valuation d of the resulting translation. **Move:** compare two equal-slope maps, one conjugated by a sampled halving power. Their difference acts transitively on an entire image fiber. A fixed anchor on that fiber forces every equivariant read to be identical modulo all but d digits.
+
+**Scope:** a nontrivial branch symmetry on one finite chart is not compatible across levels. At even r on the pure 3-tower the exact delay is 1+v₃(r), attained by a finite affine symmetry; the full tower is rigid. Compare the marked-integral gluing problem, where a shared residue shadow likewise need not provide a compatible global map. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/4c78d58eac6d8dd5d831e5cc29ecc145494140ab/research/signed_collatz_sampled_branch_conjugacy_precision_loss_20261214.md).
