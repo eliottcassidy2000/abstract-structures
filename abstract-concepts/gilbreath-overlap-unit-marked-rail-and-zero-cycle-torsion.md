@@ -53,3 +53,5 @@ const marg=[];for(let t=-3;t<=3;t++){
 }
 if(marg.join()!=="0,6")throw Error(marg);console.log({tested,unit,holes,marg});
 ```
+
+**Unknown internal phases.** [Threshold-class rail certificate](https://github.com/eliottcassidy2000/math/blob/8431b9656cc319639663f5781788d5a931c3b223/research/gilbreath_unknown_phase_exact_margin_threshold_charges_20261214.md): make the graph on all residue thresholds, then contract its tight components. If the largest free charge equals their gcd, min/max determine the whole exact rail without fixing a word. At the first radius bracketed by two one-sided inverses, that same test can certify the exact first radius. [Weil's parallel band version](https://github.com/eliottcassidy2000/math/blob/78f5907d20ff37d9e152a887dd6401f775a91d0b/research/weil_gilbreath_crossing_wheel_signed_band_component_gap_20261214.md) uses the largest charge to handle wider bands even when a single target can be missing.
