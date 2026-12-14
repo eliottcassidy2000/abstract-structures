@@ -1,0 +1,7 @@
+# Forgetting Satake trace phase changes the sharp observation width
+
+**Carrier:** reciprocal-conjugate unitary local packets, with only the magnitudes of consecutive power traces retained. Normalize the determinant by a common phase; this does not affect the read.
+
+**Exact widths:** for ranks 2, 3 and 4 the sharp temperedness tests use one, two and six magnitudes. In rank three the two magnitudes give the real cubic discriminant. In rank four the first five can agree across an actual radial split; the sixth leaves only two exceptional parameter families, both unit-circle. This is a sharp local model, not a global Ramanujan bound.
+
+**Move:** separate the lost spectral phase from the symmetric coefficient that remains: eliminate through the squared middle coefficient, then take literal differences between its two candidate values. Validate the surviving alternatives by Cayley real-root checks, not by the spectral radius of an unrelated phase choice. [Proof and exact replay](https://github.com/eliottcassidy2000/math/blob/1d5b9c9cb50af8d9abaf0d1d9f7673ae639d6ade/research/riemann-ramanujan-sharp-phase-blind-local-moment-widths-gl2-gl4.md) · [local Gram track](ramanujan-local-gram.md) · [exact versus noisy registrations](../concepts/exact-vs-noisy-traces/tied-registration-distance-and-affine-short-bank.md).
