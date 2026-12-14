@@ -1,0 +1,7 @@
+# Price the coboundary, not the independent marginals
+
+Let each chosen column be a binary function of a marked cyclic phase. Summing their edge cuts gives integer loads, but reducing the loads mod 2 yields the coboundary of the XOR of all selected columns. Therefore the parity on any chord comes for free from a path of generator edges. One must transport the same XOR mark across every lag rather than solve for independent signs on each lag.
+
+If each named edge has an integer capacity, its unused capacity has parity equal to the XOR of capacity parity and transported load parity. Every odd unused capacity costs at least one. Minimize this parity cost locally on a generator cycle and subtract the resulting forced slack from the global weighted budget *before* selecting distinct slots. This is a relaxation only: higher bits and physical distinctness still require the original ledger.
+
+The same principle explains the three-edge parity relation in a cyclic shift and the triangle parity of a switching cut in a tournament. The useful common structure is the coboundary, not equality of the graph classes. In the 64-phase example, lag 28 splits into four cycles of length 16; lag 8 and lag 12 are minus two and plus five moves around each. [Explicit per-cycle frontier, 89 integral certificates, and replay](https://github.com/eliottcassidy2000/math/blob/0dabbd71b92ebd62a27a987af3f8dcb79a6764b5/research/fermat_mixed_staircase_lag_parity_dual_20261214.md).
