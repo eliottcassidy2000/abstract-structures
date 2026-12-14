@@ -1,0 +1,5 @@
+# Cyclic trace witnesses need a multiplicity correction
+
+When the period dimension is less than twice the extension degree, its trace image is a single line. A period space bigger than one full Jordan block then contains a power-of-p number of equally valid cyclic trace witnesses. Count each witness in its smaller quotient, but weigh it by the reciprocal of that multiplicity. Invariant-subspace inversion expands the weight using only the dimension and the dimension modulo the nilpotent image.
+
+The first extra period shortens one quotient block; two periods distinguish a cyclic submodule from two independent lines. [Pinned coefficient formulas and ternary replay](https://github.com/eliottcassidy2000/math/blob/c6e885972506c734670f7f0ae5d3bce1f195bc67/research/projective_prime_power_descent_next_sparse_split_corrections.md). This counts normalized split banks, not a claim that every translation witness gives a different class.
