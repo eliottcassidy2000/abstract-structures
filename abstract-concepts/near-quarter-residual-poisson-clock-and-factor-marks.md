@@ -1,0 +1,5 @@
+# One marked row family has two scales
+
+[Global count](https://github.com/eliottcassidy2000/math/commit/77cd1dc1b9ddf80b97640cfb9d0a9d0f86e1bd3d): about (log log X)² single-antipode-certified rows in a polylogarithmic band, Gaussian fluctuations. [Local count](https://github.com/eliottcassidy2000/math/blob/8c681a9fe1c49b3769eaa779fa1e78d8dc18a415/research/erdos_straus_near_quarter_poisson_gaps_and_factor_marks_20261214.md): center at an interior residual scale and compress log m by the reciprocal harmonic intensity. Counts in bounded boxes become Poisson, with independent uniform marks from the logarithmic size scale of the witness prime.
+
+Two checks make the transfer genuine: 1/phi(m) has the same logarithmic asymptotic even on the thin multiplicative slice, and fixed factorial moments only ask prime distribution in products of a bounded number of witness primes. Distinct-row collisions disappear in the trimmed range. Enlarging the witness family can create new correlations and requires a new argument; Poisson does not describe the unrestricted set of solutions or settle the conjecture.
