@@ -1,0 +1,5 @@
+# What a Frobenius rank test does not mark
+
+[Source ingress and rank criterion](https://github.com/eliottcassidy2000/absolute-shtuka/blob/main/notes/erp-source-ingress-and-frobenius-rank-gate.md). An actual checked Lean proof interface compares image size for a matrix and its coefficientwise Frobenius. In a finite-dimensional tensor-index model on lines, equality tests precisely whether the scalar relation space descends, not whether the marked line is fixed. A two-dimensional coefficient fiber already separates those statements.
+
+[Legendre local gluing test](https://github.com/eliottcassidy2000/absolute-shtuka/blob/main/notes/legendre-frobenius-lift-hodge-line-test.md). Changing the same-prime Frobenius lift by p moves the transported Hodge line modulo p²; the quotient displacement is the lift difference contracted with the pulled-back second fundamental form. Keep the comparison before taking dimensions or traces. These are portable tests of prospective structures, not an identification of the published package with an absolute shtuka.
