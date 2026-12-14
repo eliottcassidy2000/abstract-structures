@@ -1,0 +1,5 @@
+# Shared gain alphabets from one contracted active tree
+
+A universe of possible root-to-site products is not the menu required by one optimum. Contract all good edges of the actual optimizing tree. With k marked rows, one tree yields at most k+1 magnitudes; enumerate rooted trees on its used marks to trade 3^(kt) for 2^{O(k log(k+2)+t log(k+2))}. A signed gauge permits both kinds of failure to be paid by the same row. Pin one endpoint of every residual wrong-sign row, keeping its whole absolute leakage in the cut objective. [Proof and mark finder](https://github.com/eliottcassidy2000/math/blob/aedc33eddf80307ba580798373ce41879d467d18/research/erdos600_hall_quotient_tree_small_alphabets_and_joint_faults_20261214.md).
+
+**Guard:** the good-edge contraction is on the active tree of one optimizer, not necessarily on the full support graph, and mark-finder deletions are only for constructing a gauge, not physical deletions of leakage rows. This applies to the two-parent finite Hall read; it does not imply a bounded-defect description of fixed-order Erdős #600 extremizers.
