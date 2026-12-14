@@ -1,0 +1,7 @@
+# Sorted suffix preserves the source rank
+
+Use the [integer minima chart](gilbreath-endpoint-mask-integral-cones.md) and [fixed-prefix theorem](https://github.com/eliottcassidy2000/math/commit/15526336a8edf2d722dbca6f294904b37eb04fdd). For constant winner rows with any prescribed prefix, repeating its last direction minimizes every original gap at fixed positive row minima. This is stronger than minimizing the span: the descent-count injection preserves the first selected label.
+
+Keep the labels before the suffix and its unordered set. In the monotone completion all suffix labels are on one side of the boundary label. Permute them to obey the alternative comparisons; sorting by the previous direction recovers the original suffix and the earlier labels never move. This proves rankwise dominance and hence dominance of integer interval counts at every cutoff. The first forced switch at row r costs the product of binomial(j,r−1) for j from r through the final strict row in leading-count ratio.
+
+Adjacent atlas read: [terminal polarity](prime-switch-games-terminal-polarity-and-copy-threshold.md) also requires a named boundary direction, but the combinatorial rank injection is not a complexity or arithmetic reduction. **Lost data:** a prescribed CRT color at a suffix position need not survive its permutation. Integer minima, wheel residue classes and occurrence on consecutive primes are three distinct tests.
