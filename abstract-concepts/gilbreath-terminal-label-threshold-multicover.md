@@ -1,0 +1,3 @@
+# When a threshold is enough, price uncovered units instead of recovering every read
+
+With the singleton and pair labels known, a triple sibling bit takes exactly one fresh label. The remaining terminal tall-gap proof is a multicover: a triple supplies at most one unit at each origin, and each origin has its own remaining demand. On actual finite prefixes this shrinks 299 ending labels to 136 through one million, or 160 through two million. The smaller bank misses 75 on the second million, so it is not an extrapolation. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/b0821e15f63ac6cee458a93c59bca99fc63336af/research/gilbreath_sparse_terminal_certificate_multicover_compression_20261214.md).
