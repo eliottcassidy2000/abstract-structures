@@ -1,0 +1,5 @@
+# A splitting mark need not read both split directions
+
+The single regular ternary family has only one possible spectral collision. A diagonal edit at one parent splits its sine and cosine directions; the sine direction still vanishes at that parent. The neighboring parent sees both and its cofactor is coprime to the characteristic polynomial. Hilbert specialization then selects an irreducible branch, while the original positive median prices certify the physical objective.
+
+[Proof in the finite Hall model](https://github.com/eliottcassidy2000/math/blob/a02192e39ab7e37ac8781d15509d426a983185d5/research/erdos600_hall_full_degree_single_regular_ternary_family_20261214.md). This is an instance of indexing which coordinates perform repair and which preserve observation, rather than treating all marks as equivalent. A later [Eisenstein construction](https://github.com/eliottcassidy2000/each-problem/blob/e91e41526a7e4396229c60bb0ec7353dc7d71fa9/erdos-600/hall-ternary-rows-full-degree-all-orders.md) gives a different small-integer route.
