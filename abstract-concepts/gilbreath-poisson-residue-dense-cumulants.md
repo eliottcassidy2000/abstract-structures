@@ -1,0 +1,3 @@
+# Dense Poisson residue overlap: odd Fourier terms disappear
+
+For the Gaussian-weighted Poisson residue curve, the absolute-moment Fourier integral projects onto the real part of the centered characteristic function. The normalized TV bracket has no half-integer powers at the computed orders. The relative 1/λ coefficient is (2/3−1/√2)/(24√π), negative by Cauchy–Schwarz on the kernel moments. The relative 1/λ² coefficient is +0.00008855632036…, from cumulants through order six, and the remainder in the bracket is O(λ^−3). This is a limiting-profile expansion, not finite-rank error control. [Proof](https://github.com/eliottcassidy2000/math/blob/23697b1cfdb7eda391b617a0d5b50566f7da4273/research/gilbreath_poisson_residue_dense_edgeworth_correction.md).
