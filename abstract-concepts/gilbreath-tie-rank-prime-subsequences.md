@@ -1,0 +1,14 @@
+# Every realizable Gilbreath winner mask occurs on infinitely many prime subsequences
+
+This extends [Gauss's tie-rank pool count](https://github.com/eliottcassidy2000/math/blob/403d84aae9eca8f890b1cf68371ad8b48d1e40a3/research/gauss_gilbreath_deletion_span_and_tie_rank_20261214.md). These are selected primes, not necessarily consecutive. Use the compiled signed forms as in [the selection compiler](gilbreath-signed-mask-selection-automaton.md), and use [Green and Tao, Linear Equations in Primes, Theorem 1.8](https://annals.math.princeton.edu/2010/171-3/p08) with the finite-complexity hypotheses supplied by [Green–Tao–Ziegler's inverse theorem](https://arxiv.org/abs/1009.3998) and [Green–Tao's Möbius–nilsequence theorem](https://arxiv.org/abs/0807.1736).
+
+Fix a realizable mask on m ordered positions. Its tie equations define a rational linear subspace V of dimension d=m-k, where k is their rank. The strict comparisons, positivity and strict source order cut out a relatively open cone in V. Here ties at intermediate rows may be compiled as zero, or their putative nonzero forms may be kept and constrained to zero; both give the same subspace. Choose an integer basis for the lattice V intersect Z^m, and write its coordinate functions as integer linear forms L_i on Z^d.
+
+There are two checks.
+
+1. **Finite complexity.** Every comparison form annihilates the constant vector 1, so 1 belongs to V. If two coordinate forms were proportional, evaluating at 1 would force the proportionality factor to be 1. But a strictly increasing witness separates every pair. Consequently none of the forms are proportional, and each is nonzero.
+2. **Local admissibility.** The same vector 1 is an integer lattice vector. Its coordinate representation supplies an input where every L_i equals 1, simultaneously modulo every prime. No additional congruence obstruction can arise from ties.
+
+Choose a compact convex body of positive d-dimensional volume inside the open cone, scaled so that every L_i lies between fixed c>0 and 1. Apply the finite-complexity prime linear-forms theorem to X times this body. The local factors are positive and their product converges to a positive constant. Removing prime powers in the weighted asymptotic costs o(X^d): fixing any coordinate value leaves O(X^(d−1)) lattice points in the body, and O(sqrt(X) log X) coordinate values are proper prime powers. Since all retained primes lie in [cX,X], division by the logarithmic weights gives an asymptotic of order X^d/(log X)^m with positive leading constant in this body. The injection into ordered tuples follows from the lattice basis.
+
+In particular this works even with a mix of strict left/right winners and exact ties. It does not ensure that no other primes intervene. The transfer isolates the missing requirement: the equalities and inequalities of the marked triangle are jointly attainable in primes, while specifying absent intervening primes is extra information.
