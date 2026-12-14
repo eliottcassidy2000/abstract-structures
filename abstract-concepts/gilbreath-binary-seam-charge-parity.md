@@ -1,0 +1,11 @@
+# The two-sided seam charge keeps a Pascal parity bit
+
+Use the [first merger across a bounded prime packet](https://github.com/eliottcassidy2000/math/commit/832a7dd7a9b113296c52f0e4f2e5308783aadfdb). For a binary shelf b=(b_0,…,b_(k−1)) between two larger contacts, write C=L_k−R_k, the left endpoint sum minus the right endpoint sum of its difference triangle. Then
+```
+C mod 2 = XOR over 0≤i<k of [binom(k+1,i+1) mod 2] b_i.
+```
+Indeed the left endpoint of depth j has binary coefficients binom(j,i); summing j=0,…,k−1 gives binom(k,i+1). The right sum reverses these coefficients and hence has binom(k,i). Add the two over F₂. Consequently **every** charge is even exactly when k+1 is a power of two. At any other width the parity of C is one nonzero linear read; under unrestricted binary seeds it is balanced, regardless of the arrow choices in the full tile. In particular for k=7,15,31 the merger height necessarily has the raw parity of A−B, even though the strip changes the signed height by up to k−1.
+
+There is also an exact model second moment. Under a uniform binary seed, the first k−1 left endpoint bits are independent fair bits: their coefficient rows have distinct last nonzero sites. The same is true of the first k−1 right endpoint bits. A left endpoint mask includes the first seed and not the last, while a right endpoint mask includes the last and not the first. Thus any cross pair is independent (distinct nonzero binary linear forms); the last apex cancels. It follows that Var(C)=(k−1)/2. The whole two-side array of endpoint reads need not be independent. Cauchy–Schwarz nonetheless gives E exp(λ C)≤cosh(λ)^(k−1), by factoring within each side after centering and doubling λ. In particular for k>1, Pr(|C|≥u)≤2 exp(−u²/(2(k−1))). This is a control distribution, not a prime law.
+
+This separates two inexpensive reads of the seam: the parity rule is deterministic and can be carried between certified shelves; the variance estimate tells what a random binary control would predict but does not bound the actual gap difference or establish that the real shelf is binary. The merger formula uses the entire bounded driver strip, so the scale-free parity calculation remains valid after dividing out a common even factor and restoring that factor at the end.
