@@ -1,6 +1,6 @@
-# The wheel moves the endpoint transition to sqrt(rank)
+# The wheel moves the endpoint transition to sqrt(rank) times log(rank)/loglog(rank)
 
-**Growing-sieve random model only.** Let M be a power of two, S=√n log n, and let A be the sieve cut-off in a block near the endpoint's mean location. In the model of [Perez Ibarra–Flores Rodriguez, §9](https://arxiv.org/html/2612.17568v1), the endpoint modulo M has TV distance from uniform odd residues tending to zero if M log A/S→0, and tending to one if M log A/S→∞. In this model log A~log n, so the scale is √n. This narrows the [previous logarithmic window](https://github.com/eliottcassidy2000/math/commit/642cc18b717d85bee44b998c46f389b6587c5a51). No limiting profile at a fixed nonzero M/√n and no result about actual prime endpoints are claimed.
+**Growing-sieve random model only.** Let M be a power of two, S=√n log n, and let A be the sieve cut-off in a block near the endpoint's mean location. In the model of [Perez Ibarra–Flores Rodriguez, §9](https://arxiv.org/html/2612.17568v1), the endpoint modulo M has TV distance from uniform odd residues tending to zero if M log A/S→0, and tending to one if M log A/S→∞. In this model log A~log log n, so the scale is √n log n / log log n. This narrows the [previous logarithmic window](https://github.com/eliottcassidy2000/math/commit/642cc18b717d85bee44b998c46f389b6587c5a51). No limiting profile at a fixed nonzero M log A/S and no result about actual prime endpoints are claimed.
 
 ## Endpoint envelope
 
