@@ -11,3 +11,5 @@ Radix plus CRT and repeated rounded-time reads solve different error models. Nei
 [Originating atlas entry](../../cards/kaczynski-observation-gluing-atlas.md).
 
 [Exact time repair with Pascal-constrained phase twists](https://github.com/eliottcassidy2000/math/blob/23be2e19bade5399a0aaef37378010524bacd598/research/gilbreath_exact_temporal_pascal_twist_decoder_20261214.md): convolve defects first, then take the lightest antiderivative. The exact edit norm decodes a weighted repeated-root cycle code on dyadic phases in linear time. This is a finite prime-sign template distance, not an integer fold provenance or moving-collar bound.
+
+[Exact mixed error-and-erasure budget for the quadratic apex digit](https://github.com/eliottcassidy2000/math/blob/a7bd7223546973abdbd718ac4308ab5942e45678/research/gilbreath_quadratic_apex_mixed_error_erasure_exact_budget_20261214.md): the complement requires an all-ones code. For odd-length distance-four codes, shortest odd circuits force five deficient fibers near the binary cap ceiling. This keeps one wrong read plus one marked erasure separate from simultaneous bounded errors and the actual integer wall.
