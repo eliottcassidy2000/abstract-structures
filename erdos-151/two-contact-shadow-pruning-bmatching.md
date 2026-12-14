@@ -1,0 +1,3 @@
+# Prune contact pairs, not just expensive individual visitors
+
+A two-contact outsider loses one unit of the direct support lower bound when discarded, but it can lower two of the largest nonsimple-parent capacities. For a fixed hypothetical simple-mate count, the two contacts form an edge of a multigraph. Express the sum of the largest capacities via a threshold penalty. At each threshold, overfilled endpoints can drop a chosen edge without worsening the objective; the remaining optimum is a cardinality b-matching. This sits beyond the scalar signed-closure score and does not certify arbitrary marked hosts. [Exact reduction](https://github.com/eliottcassidy2000/math/blob/eabb06a088adecc26766f7bab878fc92462461e9/research/erdos151_two_contact_pruning_bmatching.md).
