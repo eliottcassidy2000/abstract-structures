@@ -1,0 +1,5 @@
+# Keeping unit adjacency gives exact cover length and logarithmic gauges
+
+[Proof and exhaustive prefix replay](https://github.com/eliottcassidy2000/math/commit/27fd85039caf76b1f2773dcc1b79bebce818ddb0) · [General carry gauge](https://github.com/eliottcassidy2000/abstract-structures/commit/92e24817b88396d8877eb8bd50a704dced1c5d39).
+
+For integer half-difference centers, keep their count N and the number A of unit-adjacent pairs. The total length of the normalized union at depth n is (2N−A)/8^n. The four- and six-branch steps leave the cover unchanged. Each two-branch defect multiplies its length by (3+x)/8, where x=A/(2N−A) is updated by a two-entry register. Long stretches of four or six drive x to 1/3 or 1, respectively. Consequently the same defects at powers of two produce exact Hausdorff gauges r(log(1/r))^log₂(12/5) and r log(1/r) in the two backgrounds. Both supports have dimension one and zero length. The digit-sampling measure is a different observable; the calculation does not assert anything about actual prime-derived driver words.
