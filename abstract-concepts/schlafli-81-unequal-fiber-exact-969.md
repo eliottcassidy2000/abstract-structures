@@ -75,3 +75,5 @@ for(let r=0;r<=9;r++){
 ```
 
 The next actual improvement must leave the three-symbol template or change the base; optimizing the same marks no longer increases the 81-vertex count.
+
+**Order-62 exterior repair barrier.** A different result concerns the specific 648-edge witness, not all small-fiber assignments. Any improvement after at most five deletions would need an edge outside the template; such an edge seeds a complete branching on retained paths and pages. The 32 equal-count candidate sets all fail the joint check. [Independent exterior-seeded certificate](https://github.com/eliottcassidy2000/math/blob/d485925662b64ce7fedf60b66448a0625e804d83/research/erdos600_order62_648_cross_page_no_gain_five_deletions_20261214.md).
