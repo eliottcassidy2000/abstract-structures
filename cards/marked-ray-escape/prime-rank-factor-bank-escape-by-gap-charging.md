@@ -1,0 +1,5 @@
+# Charge rank windows to gaps, not launches
+
+[Proof and finite replay](https://github.com/eliottcassidy2000/math/blob/b33f7ef2b50c922773533b203e878e943ccf85ac/research/gilbreath_finite_prime_rank_factor_bank_positive_density_escape_20261214.md). A K-neighbor rank interval can be physically wide, but each gap is charged by at most about 2K launches. In (X,2X] at most (2K+1)X/R internal launches have completed blocks wider than R. Compare this upper bound with the mass of the desired arithmetic cylinder, not with all primes.
+
+Power-radius roughness at ≫X/log^(m+1) launches yields complete two-sided rank blocks of order X^δ/log^(m+1) with no shared factor for the fixed admissible targets: includes **all offsets** of those gaps. Separately, a fixed address alphabet admits a positive lower density for any fixed rank K by truncating width at L log X and bounding rare large-divisor collisions with a two-prime sieve. The key is the summable 1/q²: one 1/q from launch phase, one from allowed differences. A growing wheel gives a distinct polylogarithmic rank argument. Do not conflate a fixed admissible mask with the actual fold's selected hot addresses.
