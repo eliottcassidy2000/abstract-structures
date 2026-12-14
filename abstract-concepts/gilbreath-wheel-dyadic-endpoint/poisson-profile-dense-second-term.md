@@ -3,7 +3,7 @@
 For the [Poisson-weighted critical curve](https://github.com/eliottcassidy2000/abstract-structures/commit/e4b0b6fdaab6d74c745ddc2bfffb7b64bb6fad95), put I_j=∫φ(x)^j dx, where φ is the standard normal density. As λ→∞,
 ```
 F(λ) = 1/(2π^(3/4)√λ) [1 + (I_3²−I_4 I_2)/(24 I_2³ λ) + O(λ^(-3/2))]
-     = 1/(2π^(3/4)√λ) [1 + (8−6√2)/(144√π λ) + O(λ^(-3/2))].
+     = 1/(2π^(3/4)√λ) [1 + (8−6√2)/(288√π λ) + O(λ^(-3/2))].
 ```
 In particular the leading Gaussian estimate overstates the curve for sufficiently large λ. This is the dense counterpart to the [sparse second term](https://github.com/eliottcassidy2000/math/commit/c0fdc6995e88d7f8fa3c2fbac88e82c439765218), for the limiting model curve, not for actual primes.
 
