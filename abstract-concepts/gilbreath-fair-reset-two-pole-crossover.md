@@ -1,0 +1,3 @@
+# Quadratic reset time, cubic crossover to the final tail
+
+The [two-exit factorization](https://github.com/eliottcassidy2000/math/commit/f66e711fc6eaa1d5b9d47f8f2aba102e0ed8e5ba) gives an exact signed sum of spectral modes. The two dominant poles are cos(π/(2C−1)) and cos(π/(2C−3)); their coefficients have opposite signs. Although the usual reset clock is quadratic, the poles separate on the cubic scale. Relative to the first mode and after normalization the cubic correction is 1−exp(−2π²u). [Proof and exact finite formula](https://github.com/eliottcassidy2000/math/commit/68706dfb73ae8379fa23761f5c7be5bcac8337c0). This is for independent fair adjacent drivers.
