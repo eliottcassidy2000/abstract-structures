@@ -1,0 +1,5 @@
+# Two comparison rows close the free defect lane
+
+Normalize the right-half spike and preserve its location. The right-half lane proof leaves just two residues modulo the complete dyadic period. One boundary check makes the first residue constant; the rightmost extra defect gives a check whose far endpoint is the only uncovered residue, so translation controls the rest. The time normalization costs at most one additional period doubling. Combine with no-transient Smith descent to obtain an exact infinite verifier on only 2P rail bits.
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/70da01f5ee78c8ab5266f6d0aa5aca15de61b3f8/research/gilbreath_finite_defect_clean_rails_explicit_transient_and_period_20261214.md). The observed sharper (P) bound through rightmost position 12 is not proved; this is a clean-palette theorem with stipulated finite defects, not a prime-gap result.
