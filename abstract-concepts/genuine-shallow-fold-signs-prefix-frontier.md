@@ -1,0 +1,7 @@
+# Genuine shallow folds are local; arbitrary marks need not be
+
+[Exact bounded decoder and actual 313–347 fixture](https://github.com/eliottcassidy2000/math/blob/7b14415685c5d051a87bcdac297fdcb070721433/research/gilbreath_genuine_shallow_fold_wheel_frontier_exact_counts_20261214.md). Compare [the global exact-score hardness boundary](https://github.com/eliottcassidy2000/abstract-structures/blob/3fafacbaf3ff87604af286017cd962978e6d08bc/abstract-concepts/gilbreath-one-exact-margin-clique-constant-wheel-radius.md).
+
+A true depth-T comparison depends on at most T+1 adjacent input gaps. While choosing gaps from bounded boxes, carry the most recent T and the cumulative edits at still-open span locks. Append one gap, recompute only the new right edge, and check the true signs, ties, heights, and shared wheel phase. Equivalent states count the same continuations, so the number of marked shallow gates need not itself make the search exponential.
+
+At radius one on 313,317,331,337,347, the anchored mod-105 wheel admits one alternate label 319. Both tapes have the same first-round comparisons and the same apex. In round two the alternative has a tie where the true prime tape decreases. This shows why a whole-apex observer is weaker than exact situated fold signs, and why arbitrary long-range sparse quotas are not a faithful complexity model for bounded-depth physical marks. The wheel and signs do not in general force prime realization.
