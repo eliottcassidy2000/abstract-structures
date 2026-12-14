@@ -1,0 +1,3 @@
+# A fixed class can still fail descent in odd characteristic
+
+Quadratic Frobenius fixes every projective subset class over F9 but a unique five-point class has no fixed chart. Harmonic four-deletions distinguish it from all pure-fixed charts. A split involution is the square of its semilinear lift, and a scalar square root over F81 repairs the lift. The [cycle-index upper bound and witness](https://github.com/eliottcassidy2000/math/blob/b66853f5a2346ec1899d6c02fd31322ba5108252/research/pgl2_f9_fixed_classes_without_fixed_charts_harmonic_pentagon_20261214.md) certify uniqueness. This is complementary to the F16 translated-class obstruction, not a claim of an absolute shtuka.
