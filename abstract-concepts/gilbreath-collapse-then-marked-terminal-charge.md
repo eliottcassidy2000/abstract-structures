@@ -1,0 +1,5 @@
+# Every first collapse passes through height one
+
+[Proof and 98,496 finite checks](https://github.com/eliottcassidy2000/math/commit/4d50b5dce14057c8ec06c2e017e361255c4e3b14) · [Two-parity frontier](./gilbreath-two-parity-reset-variable-cap.md).
+
+Every first collapse of a nontrivial same-parity interval lands at 1, because it identifies two points distance two across their midpoint. Selectable caps always allow zero, so an earliest collapse can imitate any later collapse by waiting at 1. The rest is exact scalar reachability: the integer interval [L,U] becomes [max(0,L−C),max(U,C−L)]. Minimum total charge from normalized ceiling d is d−1 at terminal 1, d at terminal 0, and d+H at every feasible terminal H≥2. Neither the idle driver nor the chosen cap word is supplied by the prime array in this result.
