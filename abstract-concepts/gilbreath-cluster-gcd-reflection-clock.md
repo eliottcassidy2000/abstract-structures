@@ -1,0 +1,7 @@
+# Overlapping reflections reduce an entire width cluster to one residue clock
+
+Start with the [reciprocal handoff independence](gilbreath-reciprocal-handoff-independence.md) and [two-order dyadic decoder](gilbreath-exact-two-order-parity-repair.md). Composing adjacent prefix reversals creates a period on the longer prefix. Fine–Wilf fuses the old accumulated period and the newest gap when their overlap reaches their sum minus their gcd. Only one reflection of the resulting gcd residue ring remains, so the exact joint probability is 2^(reflection-orbit count minus retained length), even though any two widths pass independently. Sets of consecutive widths are controlled by one shared bit rather than independent palindromes. A coprime-gap cluster under this condition is impossible in a known nonconstant depth row.
+
+**Transfer:** the dyadic repair decoder now enumerates reflected gcd phases for an entire cluster, not the phases of the individual gaps. For a fixed target general-depth Pascal row, solve the triangular coefficient-one recurrence from its first r raw bits; at dyadic depth the raw edits instead split into chains. This is a deterministic parity compression, not an integer fold or prime independence result.
+
+[Proof, sharp overlap example, and 52,587 exact checks](https://github.com/eliottcassidy2000/math/blob/102a8d7cb4c595b09febe39ff47b07cfeee59ec2/research/gilbreath_joint_parity_handoff_gcd_clusters.md).
