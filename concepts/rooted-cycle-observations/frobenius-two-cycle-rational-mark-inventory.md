@@ -1,0 +1,5 @@
+# A descended chart may have no rational member to mark
+
+For two translated quadratic Frobenius cycles with equal directions, the affine union is a three-plane. A nontrivial slope would identify its translations with F₈, contradicting its nonzero trace. The exact translation stabilizer has eight elements. Trace divides its lifts into two involution classes and two order-four classes.
+
+Only one involution class fixes finite bank members. Over the original extension a descended eight-point class consequently has two rational projective chart classes, but their rational-member counts are four and zero. Adding infinity shifts the two counts by one, without changing the chart inventory. [Pinned proof and replay](https://github.com/eliottcassidy2000/math/blob/28c93f377f5651a3eef251680838b4a416239335/research/pgl2_binary_two_cycle_full_stabilizer_and_chart_fixed_mark_inventory_20261214.md). Chart existence and mark capacity are different questions.
