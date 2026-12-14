@@ -1,0 +1,5 @@
+# Two-way live-slot forest deficit
+
+Use the same bipartite neighborhood demand graph in both directions, but preserve which vertices are mates of a shared neighbor. They are one-endpoint donors when their direction is read and mere scarce slots when it is reversed. Each all-marked tree has a marked leaf (or is a marked isolate). It gives one direction a feasible move, and components reserve independent slots. An unmarked leaf is not a certificate.
+
+[Exact graph proof](https://github.com/eliottcassidy2000/math/blob/6e35f01c25ae479630aaf86f34e8658a24e150e4/research/erdos600_two_way_clone_tree_components_20261214.md): with 2s marks and m demand edges the larger directional gain is at least max(0,ceil((2s−m)/2)). A realizable six-cycle is the sharp local zero-deficit counterexample. Compare the [two-way extension ledger](extension-ledger-and-arithmetic-guard-separators.md): reversal reuses the same labels, not arbitrary unmarked representatives. This is a finite/local criterion for actual #600 graphs, not an asymptotic density theorem.
