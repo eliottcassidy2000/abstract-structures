@@ -1,0 +1,15 @@
+# Every critical k-packet has a sharp logarithmic pair-guard bill
+
+Extend [the triple-packet exception theorem](https://github.com/eliottcassidy2000/math/commit/8a89c56d948395f8bdcdd58fca90a31a1a5fba4c). For any fixed k>=3, construct the same legal board using k-element rules in disjoint packets of reciprocal mass s_j=c j^(−1/2)+O(j^(−2)), with summably small within-packet squared weights and divergent private-prime extensions. Use guards of width at most two and allow ε Haar mass of uncertified original rows. The optimum satisfies
+
+    C_k(ε) ~ [c² / ((k−1)(k−2))] log(1/ε).
+
+For k=3 this recovers the constant c²/2; the source proves the stronger bounded remainder in that case. For other k the present proof gives just an asymptotic equivalence.
+
+The exact reduction to pure packet guards and the identity of the exception with unprotected k-cylinder mass carry over: for a fixed k-set, paying for private-prime guards individually cannot protect more than a summable private subbank at finite price. Replacing pure singleton guards by all incident pairs does not increase cost, because s_j≤1. Write U_j for the weighted sum of unprotected k-sets in packet j. Counting the disjoint events that the hitting packet primes are exactly that k-set shows u_j≥e^(−1)U_j when s_j≤1/2. Independence of packets then gives Σ U_j=O(ε).
+
+For the upper bound, cover the first J=ceil(C ε^(−2/(k−2))) packets by a near-balanced (k−1)-bank partition, purchasing the intra-bank pairs. Each early k-set is covered and the tail exception is bounded by Σ_(j>J) s_j^k/k! = O(J^(1−k/2)). The cost is (c²/[2(k−1)]) log J+O(1); balancing errors and squared weights are summable by choosing the primes sufficiently diffuse. This is the claimed upper coefficient.
+
+For the lower bound, fix η>0. By ordinary Turán and random sampling, if the normalized weighted unbought graph has ordered edge density ≥1−1/(k−1)+η, then its ordered K_k density is at least a positive constant a_(k,η), independent of the finite weights. Indeed draw a fixed large number t of independent samples with the normalized weights, making a simple graph on the t sample indices and declaring a nonedge whenever they sample the same vertex. Its expected density equals the weighted density. For t large Turán's finite upper bound for K_k-free graphs is below 1−1/(k−1)+η/2, so the sample contains a clique with probability at least η/2. The union bound over its binom(t,k) potential cliques proves the constant. Therefore every violating packet has U_j≥a_(k,η) s_j^k/k!.
+
+Let J=floor(ε^(−2/(k−2))) and split the violating packets before J into dyadic intervals [R,2R). In such an interval their total s_j² is at most O_(k,η)(R^((k−2)/2) Σ_(j in interval) U_j). Summing, or simply using R≤J, gives O_(k,η)(1). In every other packet the purchased weight is at least s_j²(1/(k−1)−η)/2 minus half the squared-weight sum. Summing through J, then letting η decrease to zero after taking ε to zero, gives the matching lower coefficient. The model still measures missing row certificates, not the excess of a measurable guard cover or unrestricted Erdős #25.
