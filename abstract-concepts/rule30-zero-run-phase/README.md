@@ -38,3 +38,5 @@ if(a.slice(3).some((h,i)=>h[28]!==[60,71,36,89][(i+3)%4])) throw Error("five");
 if(b.slice(6).some((h,i)=>h.some((x,j)=>x!==b[i+4][j]))) throw Error("four");
 if(b[4].every((x,j)=>x===b[5][j])) throw Error("period one");
 ```
+
+**Fork-free support law.** After n≥16(2k−1) zero observations, the next k≤26,604 fair-input characteristic flips have less than six bits of conditional entropy. For k≥210 the support contains exactly 32k−3376 words. First-nonzero position plus the phase of the classical left-diagonal orbit suffice for the forecast; the weights can retain the phase even though the support does not. [Proof and replay](https://github.com/eliottcassidy2000/math/commit/e4dd79fd0c0ab33212a357305e0906c6648b541f). The [cap-two fold counterpart](https://github.com/eliottcassidy2000/math/commit/b41e23e5f524e286ca9b9f4b5fcbec93c56c6ec8) has unbounded dyadic phases despite an iid fair parity trace, and no finite hidden-state model except at its exact two-state law.
