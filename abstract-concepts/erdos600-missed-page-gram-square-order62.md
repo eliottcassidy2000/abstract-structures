@@ -1,0 +1,9 @@
+# Keep missed pages in the neighborhood Gram matrix
+
+[Proof and three exact arithmetic checks](https://github.com/eliottcassidy2000/math/blob/13012b5dc87f1fd603d680e4d4b46057553222ec/research/erdos600_order62_cap_one_upper_651_20261214.md).
+
+**Carrier.** An arbitrary 62-vertex cap-one graph (each edge in exactly one triangle). At the two highest remaining edge counts, an incidence budget and local charge collapse force every vertex above degree 20 to have degree 22.
+
+**Mechanism.** On the high vertices, the full-neighborhood Gram matrix is 11I+11J_all−10J−M, where J is induced adjacency and M records missed pages. Each missed page contributes at most two to its row of M. Removing the all-ones direction and testing with centered columns of 6I+J retains the positive square (J−I)². A triangle-free trace calculation beats the remaining missed-page budget. The independent weighted Perron certificate supplies the other 654 cases.
+
+**Outcome.** Unrestricted F₁(62)≤651. The explicit F₂(62)≥648 witness still falls short of strictly separating the two extremal values at this order. This is not the 648 ceiling for small fibers, and not an asymptotic theorem.
