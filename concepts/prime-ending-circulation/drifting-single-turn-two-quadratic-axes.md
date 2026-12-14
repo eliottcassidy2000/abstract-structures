@@ -1,0 +1,3 @@
+# Two quadratic axes of a drifting period
+
+[Proof and exact replay](https://github.com/eliottcassidy2000/math/blob/efdc1857fd885120c90ab69e8e01338150687656/research/gilbreath_shortest_210_drift_rotation_exact_lifetime_20261214.md). In a one-turn period, keep both phase k and block index n. Completing the phase image gives square translates whose centers are themselves quadratic in n. At a fixed small wheel, project out the free first gap only after checking the omitted residue; retain the physical rotation until the surviving exceptional phases have met the next wheel. For period 107 and drift 210 the exact maximum is 877 cold comparisons, and the next comparison is jointly vetoed by 31 and 29. This is a finite wheel calculation, not prime-tape recurrence.
