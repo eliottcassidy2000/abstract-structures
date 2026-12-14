@@ -1,0 +1,5 @@
+# Find the common admissible phase by conditional expectation
+
+The middle-wheel influence bound can charge E[X²] by the maximum hit count times its actual mean m/p. Controlling raw hit multiplicity (an upper bound on deletions) gives a variance-sensitive Chernoff potential and saves a factor (log log log n)^2 from the previous box width. Choose a rational exponential base and minimize the conditional sum of potentials at each middle prime. At large primes, a future-empty probability depends only on remaining count and obeys a one-hit recurrence; its exact conditional sum can be minimized as well. Thus a common phase can be found with polynomial-bit arithmetic without scanning the primorial. [Proof](https://github.com/eliottcassidy2000/math/blob/774a6bb0e8a99bf9674444e82371d9f48f08b0bc/research/gilbreath_admissibility_boxes_bennett_derandomization_20261214.md).
+
+This changes the constructive complexity of all-prime admissibility, not the prime-occurrence hypothesis or the actual wall bound.
