@@ -1,0 +1,27 @@
+# Wall parity defects must occupy many dyadic address scales
+
+Start from [the weighted wall transfer](https://github.com/eliottcassidy2000/math/blob/864171575285bf0035b8d89dbd4116a36ede3949/research/gilbreath_weighted_wall_template_defects_hockey_stick_20261214.md), [off-anchor mismatch for short periods](https://github.com/eliottcassidy2000/math/blob/8560861b2e6f62570d20cbee39c8306045e9b005/research/gilbreath_no_short_dyadic_wall_templates_after_small_prefix_20261214.md), and [the stronger sign theorem on fixed logarithmic rank bands](https://github.com/eliottcassidy2000/math/blob/04a6155d578700636ddfa31c9a8b3b4f024cadb7/research/gilbreath_mismatch_in_every_fixed_log_rank_band_20261214.md). An ordinary (unweighted) count follows without any popcount restriction if one records the scales of the defects, not just their union weight at a single endpoint.
+
+## No empty stretch of scales can last too long
+
+Let W_i be the actual prime-3 normalized wall bit at depth i, and T any binary template of dyadic period q. Use the defect **address** a=i+1 if W_i differs from T_i. Let P₀ be a dyadic cutoff at least q, and forgive all addresses below P₀. For each A>1 there is C_A such that for every dyadic P≥P₀, a new defect occurs in [P,C_A P^A], provided the comparison is observed through that interval.
+
+To see this, suppose there are no defects with addresses from P through M. For all top-rank indices i with q≤i≤M, Pascal inversion cancels the template T: its inverse is supported at indices <q by pairing opposite submasks in any set bit above the block. The remaining contributions are from defect indices j with j+1<P, so the top parity is P-periodic on [q,M]. Equivalently, for the prime-sign bits, the contribution of a defect at address a is exactly binom(i,a) mod 2 by the hockey-stick identity, and all early contributions are P-periodic. The inverted template contributes a constant to the sign bit past rank q. The off-anchor mismatch theorem applies with starting rank q≤P and bounds M by O_A(P^A). This avoids using a union bound on influential columns.
+
+For a finite comparison through depth N, let k be the number of occupied dyadic address shells at or above P₀, a shell meaning [2^e,2^(e+1)). Restart the argument at the first power of two above each occupied shell. If the next shell is occupied, its right endpoint is at most twice the bound for the next defect. If there is no subsequent shell, apply the same bound to the observed horizon. Thus in at most k+1 steps, scale evolves by x↦C'_A x^A from P₀ to at least N. Taking logs and adding c_A=(log C'_A)/(A−1) yields
+```
+k+1 ≥ log[(log N+c_A)/(log P₀+c_A)] / log A.
+```
+For fixed q and a fixed forgiven prefix this is **ω(log log N)** distinct occupied shells, because A>1 can be chosen arbitrarily close to 1 before N grows. More generally if P₀≤N^γ for any fixed γ<1, the number of occupied shells still tends to infinity uniformly over the templates (choose A close enough to 1 for each desired fixed count). This does not give a cutoff uniform in A.
+
+## The location of the weighted mass
+
+Fix γ<u<v≤1, u<v, and allow q≤N^γ. Forgive every address before ceil(N^u), copying its actual value, then use T from there onward. The predicted prime signs past rank q have a dyadic period P≤2(ceil(N^u)+q); this follows by the same hockey-stick formula. In the band from ceil(N^u) to floor(N^v), the [off-anchor sign theorem](https://github.com/eliottcassidy2000/math/blob/04a6155d578700636ddfa31c9a8b3b4f024cadb7/research/gilbreath_mismatch_in_every_fixed_log_rank_band_20261214.md) forces at least N^(v(β−ε)) prime-sign errors for each fixed ε>0, for large N. Only wall defects in that band can affect these signs. Hence their Lucas-column weights, **truncated to this band**, sum to at least N^(v(β−ε)). Earlier influential bits cannot spend the budget for a later band. In particular every fixed logarithmic sub-band above γ contains defects; the shell clock strengthens this to a recurrence that can be iterated as the horizon changes.
+
+These are statements about wall parity, not orange integer height or bounds for the growing mod-3 entry of 6→2. In particular the last-white-run application still gives only a lower bound of the form N^(1−ε) for the latest black depth, not a linear lower bound.
+
+## Three archival inputs
+
+- [Tournament complement and grid reflection](https://github.com/eliottcassidy2000/math/blob/6438efc9c9c44982bd97ab3d965913acc2be716e/05-knowledge/results/walsh_saddle_anatomy_s28.out): two binary operations can share a presentation but differ on the endpoint count. Here the wall-template defect and the integrated sign defect likewise need their two different addresses.
+- [Gaussian moment and lonely-runner weight obstruction](https://github.com/eliottcassidy2000/math/blob/d8b311b6d6089d638f33515f328defca3af5add2/07-reflections/can-nc2-prove-lrc14-the-implication-landscape-macmini-S157.md): the same relation lattice with different weights need not transfer its obstruction. Recasting defects as scale gaps avoids equating weighted influences with unweighted counts.
+- [Locked two-hub path frames and cubic overlap](https://github.com/eliottcassidy2000/math/blob/8d2d70178f9d17b191b93dcaffa6c1a8e25dbcb6/05-knowledge/results/session336_overlap_inverse_and_intercyclic_20261114/cubic/BALANCE_CUBIC_OVERLAP.md): factorization only applies inside a named frame. Likewise each prime-rank band has a new template after its left prefix is fixed; it need not share a single period with the next band.
