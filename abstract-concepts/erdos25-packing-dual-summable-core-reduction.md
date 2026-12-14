@@ -1,0 +1,8 @@
+# Unbounded packing or a summable addressed cover
+
+Under bounded variances, unbounded finite row packing forces zero Haar avoidance. A bounded packing has a countable LP dual. Round it to a summable family of addressed cylinders; a finite part moves the involved primes into the core, while actual delayed hits in the tail are bounded by the cover's reciprocal cost. Retain original incident rows, not all points of the covering cylinders.
+
+- [Two outside primes, arbitrary powers](https://github.com/eliottcassidy2000/math/blob/f3ffa5c530afa7cb74fe1e33b3e7e57e90756a42/research/erdos25_two_outside_primes_no_overlap_restrictions_20261214.md): at distinct supports a shared prime gives nested p-adic balls. Capacity on ancestors controls that overlap, identical supports use the Toeplitz block, and dual path sums round to a disjoint first-crossing antichain. A finite cover part reduces to one outside prime.
+- [Bounded outside prime multiplicity](https://github.com/eliottcassidy2000/math/blob/f0bc00035e6266565725dbf65c22ad5a01d5435a/research/erdos25_bounded_prime_multiplicity_divisor_packing_induction_20261214.md): address each nonunit divisor; the gcd identity bounds second moments, and finitely many divisors per row allow simple threshold rounding. A finite cover part reduces Ω inductively. For polynomial-root labels, local Hensel pruning needs only a bound on distinct outside primes.
+
+Cross-nesting in genuinely unbounded product faces is not settled by the one-prime ancestor argument. Haar-small arbitrary unions of such faces still need an activation-compatible arithmetic tail estimate.
