@@ -4,7 +4,7 @@
 
 The named hit-law agreement itself is correct: x↦x¹⁶⁹ has exactly five multiplier phases and sends the finite differences (37,128,36,127,91) to (37,191,36,190,154), as required by the slope criterion. This is a labeled hit-law match whose unordered projective geometry is the same.
 
-A genuine six-phase example is x↦x¹³ on F₇₃: the cross-ratio 17 maps to 56, and its difference from 1 maps from 16 to 55. The cross-ratio orbits are disjoint. The minimum is therefore either five or six, using the at-most-four-phase rigidity result. The five-phase case is not settled by the former witness.
+A genuine six-phase example is x↦x¹³ on F₇₃: the cross-ratio 17 maps to 56, and its difference from 1 maps from 16 to 55. The cross-ratio orbits are disjoint. The [later complete computation](https://github.com/eliottcassidy2000/math/blob/52b50d83ba163c3f7c6ac8aa76b6b85b732e7cd4/research/grassmann_five_phase_semilinear_rigidity_and_exact_six_phase_threshold_20261214.md) puts the non-semilinear minimum at six for arbitrary banks. If only projective equivalence is allowed, five phases suffice in characteristic two: see the [complete F₁₆ orbit census](frobenius-orbit-census.md).
 
 ## Five phases cannot fake a quartet: a uniform proof
 
