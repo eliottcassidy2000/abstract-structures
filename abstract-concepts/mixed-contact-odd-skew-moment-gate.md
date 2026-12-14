@@ -1,0 +1,5 @@
+# Mixed contacts can delay the spectral reversal witness
+
+**Carrier:** an old tournament with skew matrix S and one newcomer's binary contact word x. **Move:** reverse the old internal arcs, keep the contact word fixed. **Read:** the integral spectrum of the extended tournament agrees exactly when all odd xᵀS^k 1 vanish. The first nonzero odd k appears in coefficient degree k+2. **Defect:** keeping labeled cyclic triples sees every mixed contact under reversal, while ordinary spectra can fail forever, even on a nonregular core. **Comparison:** the [shared feedback spine](shared-feedback-spine-open-transfer.md) recovers signed endpoint data by giving its entries separate degrees; this natural one-vertex closure groups them into one scalar, and the odd Krylov moments say exactly what survives. Compare [change of size](../concepts/rooted-size-change/README.md) and [unsigned triple run transport](../matrix-tournament/unsigned-cycle-triples-module-run-transport.md).
+
+[Proof, first witnesses at degrees five and seven, and replay](https://github.com/eliottcassidy2000/math/commit/8541296340091eeae4985caffe2813a97130810f).
