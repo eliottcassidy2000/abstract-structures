@@ -1,0 +1,5 @@
+# Group small signed packets before taking a support bound
+
+[Matching nonsquare pairs](https://github.com/eliottcassidy2000/abstract-structures/blob/a86554af04ed20131f045e73eb45d50ff3462e89/abstract-concepts/tate-noisy-mixed-count-bank-and-pin-multicover.md) trades exponents for even moves. The [triple-packet extension](https://github.com/eliottcassidy2000/math/blob/97e8d48c24cf61bab6af79319e3c5b3b3d201320/research/erdos_straus_parity_packet_triples_and_quotients_20261214.md) retains both parity layers. Three nonsquares may collectively cover the required odd layer even when every partition into singles and pairs has inadequate additive-growth budget. A subset split with a parity bit optimizes the fixed-size certificate. Compare the simultaneous quotient requirement for [composite half-cycles](https://github.com/eliottcassidy2000/math/commit/750c27be0b139ed346bffd266749650287e4c8e5): fix a grouping and project its supports, rather than independently combining incompatible quotient witnesses.
+
+For Erdős–Straus this only certifies a proposed denominator. The strict witness is p=2357, x=595, modulus 23. A general proof still needs a row for each prime.
