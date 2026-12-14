@@ -1,0 +1,5 @@
+# A triangle and a pendant edge govern depth-38 wheel availability
+
+For [two hot sites and finite normalized gap cap 8 or 9](https://github.com/eliottcassidy2000/math/commit/14c6b1607ca7503434f87610fc6f09a938564a55), the four prime tests 3,5,7,23 are mandatory. The optional subset must be a vertex cover: the obstruction graph at cap 8 is the triangle on 11,13,17, and cap 9 adds the pendant edge 11–19. [Independent census](https://github.com/eliottcassidy2000/abstract-structures/commit/6a3474e1c3ffd9ca7eae435de9271255dae2dfee).
+
+With mandatory tests protected, tolerance of one optional test outage needs all three triangle tests at cap 8 and all four optional tests at cap 9. The sole pattern that changes its answer between caps keeps 13 and 17 and loses 11 and 19. If every test is independently available with probability t, the unconditional reliability drop is exactly t^6(1−t)^2, at most 729/65536, with equality at t=3/4. This is a probability model for test outages, not for primes or gap words.
