@@ -1,0 +1,7 @@
+# Affine transport and displaced zero
+
+An additive cochain on two-exterior rows can be removed by vertex potentials when its cycle sums vanish as linear forms in the named terminal values. After this gauge, the row comparisons are ordinary differences, but a physically zero coordinate is an anchor at **minus its potential**. Forgetting that affine trace changes the active rank and the physical source norm.
+
+If k marked rows retain a shift, each oriented simple active path contributes one of at most 3^k shift forms. A simple fundamental cycle uses each marked shift at most once and combines at most two anchor forms. Fixed terminals still give Monge pair costs even on those marked rows; none are removed from the objective. The marks themselves can be found by finite group feedback: reduce integer coefficient vectors modulo a modulus larger than every simple-cycle sum. The finite shadow preserves all balance tests after deleting rows.
+
+[Decoder, exact replay, and sharp weight-oblivious menu examples](https://github.com/eliottcassidy2000/math/blob/3ad1971ce1cd3ff9d100d8b274adc204a17b38b3/research/erdos600_hall_conservative_two_exterior_shift_decoder.md). Compare [finite Hall–Collatz holonomy shadows](https://github.com/eliottcassidy2000/math/blob/29c0c21d27e7eb52d830e5d004c19228aebbfa91/research/ramanujan_hall_collatz_finite_holonomy_shadows_20261214.md): both retain the translation coordinate, but this card concerns a linear-form gradient in a finite leakage model, not Collatz dynamics.
