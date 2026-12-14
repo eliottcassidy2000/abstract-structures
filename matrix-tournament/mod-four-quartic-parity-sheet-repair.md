@@ -1,0 +1,13 @@
+# How many parity marks repair a mod-four quartic table?
+
+The [mod-four quartic fiber](https://github.com/eliottcassidy2000/abstract-structures/commit/0cf876cd2b1a85651d53c0466f6c499232a244a5) gives two linear systems, one for each switch parity. Expose the parity of the switch relative to any known reference board. On either nonempty parity sheet, **exactly k labeled arc bits recover the whole tournament**, adaptively or nonadaptively, where k is the dimension of an explicit homogeneous kernel on that sheet.
+
+For even n fix a reference A from the quartic table and write c=A1 mod2. A switch has binary indicator u with u_0=0 (complementary indicators encode the same switch). On sheet s it satisfies Σu=s, and (A+diag(c)+(n/2−s−1)I)u is constant. Thus the allowable u form an affine space with homogeneous space
+```
+W_s={ w : w_0=0, Σw=0, (A+diag(c)+(n/2−s−1)I)w is constant }.
+```
+The arc between 0 and i reads u_i after XOR with the reference arrow. Pick k independent coordinate restrictions on W_s by Gaussian elimination and query those k anchored arcs. They distinguish the entire affine space. Every binary protocol needs k bits in the worst case because the sheet contains 2^k different boards. If the parity bit is charged separately, this is a 1+max_s dim(W_s) upper bound (or no charge when only one sheet exists); no optimality is asserted for that combined protocol.
+
+**When the two sheets coexist, they have equal dimension.** Work on the space V=1^⊥/<1> of dimension n−2 over F₂, which has its induced nondegenerate dot pairing. Write L=A+diag(c), so L1=0 and 1ᵀL=1ᵀ (the indegree parity is 1+c). Therefore L acts on V. Also L+Lᵀ=J+I, so the induced operator satisfies L+L* = I. The same relation holds for the operator T induced by L+(n/2−1)I. The homogeneous spaces W_0,W_1 are identified with ker T and ker(T+I) on V: every vector of the quotient has a unique representative with w_0=0. Since T+I=T*, the nullities agree, even when one sheet is empty. The two kernels intersect trivially, giving k≤(n−2)/2. This half-dimension bound is sharp for n≡2 mod4 on the transitive tournament: on adjacent paired slots each pair-equal vector maps to the constant vector zero under L (the number of full later pairs contributes zero; the outgoing partner term cancels the diagonal parity), and these vectors give dimension n/2−1 after quotienting <1>.
+
+This supplies a sparse exact repair of the whole board, hence also its induced path counts. It is distinct from the unconditional sufficiency of three quartic bits with no side information, and does not claim that the path polynomial itself always needs all the repair bits.
