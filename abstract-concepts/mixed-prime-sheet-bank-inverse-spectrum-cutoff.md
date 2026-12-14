@@ -1,0 +1,16 @@
+# Exact inverse cutoff for a prime bank with a known minimum
+
+The observable is the complete normalized spectrum of least padded degrees of oriented mixed-prime cycle discrepancies, **with multiplicities**. Fix a smallest sheet prime (p). For two finite banks (A,B) with that same minimum, let (r) be the smallest prime in their symmetric difference. Then:
+
+- Their spectra agree strictly below (p+r+1/2).
+- At (p+r+1/2) the bank containing (r) has exactly two more oriented discrepancies, or one more up to global sign.
+
+Indeed start both banks at (Acap B), which still contains (p). Apply the [sharp fresh-sheet insertion law](https://github.com/eliottcassidy2000/math/blob/eb82d441fb4e6a7b4d4177a3ce9af4cfc4f1d432/research/mixed_prime_even_slice_mass_removes_separation_and_extends_insertion_20261214.md) successively to each prime in each difference. Every prime larger than (r) first changes its current spectrum at a strictly larger cost. Only the insertion of (r) can affect the counts at the stated location. This telescoping argument works even when earlier fractional costs exist and even when different primes occur on both sides.
+
+**Exact reconstruction.** Given (p) and a cutoff (K), the spectrum through (K) determines exactly which primes (r>p) with (p+r+1/2le K) are in the bank. Start with the singleton bank ({p}); compare against its computed spectrum and add the prime read from the first differing cost (c) by (r=c-p-1/2). Repeat until agreement through (K). No data through (K) can distinguish the inclusion of any larger sheet, since inserting that sheet leaves every such count unchanged. Thus the cutoff is both sufficient and necessary, not just an upper bound for an algorithm.
+
+For example, ({2,3,5,13}) and ({2,3,7,11}) first differ at (15/2), where the former has two additional oriented trades. Both already have the earlier half-unit defect at (11/2). This example separates the first *fractional* cost from the first cost that distinguishes two prescribed banks.
+
+**Insertion of a new minimum.** The first-change formula holds for a prime (r<p) as well, by another argument. The [universal first-fraction census](https://github.com/eliottcassidy2000/math/blob/5d8295a31f6a61da88decb1abd6cbee5a6e0e22a/research/mixed_prime_first_fraction_universal_two_smallest_sheets_20261214.md) gives ordinary overpartition counts at the integers and no fractional value before the two-smallest-primes threshold. The new bank first breaks it at (r+p+1/2) with two orientations, while the old bank stays at the ordinary spectrum through that cost. For an old singleton the same follows from the [one-direction overpartition law](https://github.com/eliottcassidy2000/math/blob/9c38a4531f38e025335ef02cdaf79b1b3edd2518/research/mixed_prime_collision_overpartition_bijection_20261214.md).
+
+The known-minimum mark in the inverse claim may not be silently deleted: for instance ({5,13}) and ({7,11}) have identical truncated spectra through (37/2), by the same universal first-fraction census. This is a limitation of that cutoff, not a claim that their entire infinite spectra agree. The theorem is exact on the cycle-trade model and says nothing by itself about unrestricted graph book gaps.
