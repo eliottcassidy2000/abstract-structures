@@ -1,0 +1,5 @@
+# Regular triangle reports have a built-in error syndrome
+
+[Exact distance-four theorem](https://github.com/eliottcassidy2000/math/blob/3be30a4b40678fbaa32d71f6238cdb78af185b20/research/tournament_regular_unsigned_triangle_deck_distance_four_erdos_20261214.md): on regular labeled tournaments of every odd order at least five, one wrong unsigned triangle flag is correctable, or three known erasures, when the output is the labeled induced path counts. The per-vertex cyclic-triangle degree is fixed; its discrepancy directly identifies the vertices of one flipped flag. Distance four is attained by reversing a triangle with just two mixed-contact outsiders, realized at all those orders.
+
+**Transfer:** use incidence sums of the unsigned deck, not the arrow labels or the newcomer words. This naturally protects the path polynomial; it does not recover old orientations or supply a noise code for arbitrary irregular tournaments. Compare [noisy newcomer orientation reads](https://github.com/eliottcassidy2000/abstract-structures/commit/2d16f67092445cd8e880bd870569fdb311b5faff).
