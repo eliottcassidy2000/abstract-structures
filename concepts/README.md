@@ -59,3 +59,5 @@ One canonical directory per mathematical mechanism; add related experiments and 
 - [Fixed fifth-field decoder for the quintic wheel](../abstract-concepts/gilbreath-quintic-fixed-fifth-field-decoder.md)
 - [Rational knots and one-sided Bring zero detection](../abstract-concepts/bring-wheel-negative-excursion-exponent.md)
 - [Erdős #25 rational-anchor phase screens](../abstract-concepts/erdos25-rational-anchor-phase-screens.md)
+- [Arbitrarily short rational elliptic RH windows](../abstract-concepts/elliptic-local-rational-sign-arbitrarily-short-window.md)
+- [Product Ferrers profiles and countable prime banks](../abstract-concepts/erdos25-product-ferrers-profile-brackets.md)
