@@ -1,0 +1,21 @@
+# Polynomially many actual prime parity rails have growing full affine rank
+
+This sharpens [mixed-color rails](https://github.com/eliottcassidy2000/abstract-structures/blob/b10c972d2c2095d70c024543ada315c7945d99c0/abstract-concepts/gilbreath-mixed-color-residue-rails-sparse-sign-cofactor.md) and [Newton's independent cofactor argument](https://github.com/eliottcassidy2000/math/commit/fe6536fb2475c5f42ab0e75b28b07359cf5f7780). Instead of merely seeing both bits, each counted rail detects **every** nonzero Walsh mask of a growing width on that same rail. No zero-location assumption is needed.
+
+Let x be the actual odd-prime sign bits modulo four. Let Q divide 1+z^D in F₂[z] with Q nonzero, C=(1+z^D)/Q, W=|supp C|, and y=Q(S)x. Fix 0≤u<v≤1, 0<δ<v−u, and ε>0. Assume D→∞ and N^u≤D≤N^(v−δ). Then for some fixed c>0, for every integer 1≤w≤c sqrt(log₂ D), at least order D^(β−ε)/W distinct residues modulo D have the following property: the consecutive w-tuples **along that rail** of y, with rank stride D, inside the band [N^u,N^v], affinely span F₂^w. Here β≥1/2 is the mod-four Dirichlet zero supremum, so 1/2 can be used unconditionally. This applies in particular to row h=D−1 for dyadic D (W=1). The full affine span does not require all binary words to occur.
+
+## Synchronize only the clocks of the deficient rails
+
+A rail whose windows do not affinely span has one nonzero F₂ mask F(T) of degree <w and a constant a for which F(T)y=a on all its window starts, with T the shift by one step along the rail. Different rails can use entirely different F and a. Applying one difference kills either constant. Remove the initial monomial factor of (1+T)F; the resulting polynomial with nonzero constant divides 1+T^L for the single choice
+```
+L = 2^ceil(log₂(w+1)) ∏_(1≤j<w)(2^j−1).
+```
+Each irreducible factor not equal to T has roots of odd order dividing 2^j−1 where j is its degree (at most w−1 unless it is the extra linear factor). Each multiplicity is at most w. The displayed choice therefore works simultaneously, and log₂ L=O(w²). By the [local finite-word period lemma](gilbreath-filtered-row-defect-floor-and-midpoint-split.md), every deficient rail is L-periodic on its core (delete at most w rail sites at either end). This is only a clock synchronization; contents and phases need not agree.
+
+Let B be the residues of the full-rank rails. On a sign residue outside B−supp C, every cofactor term belongs to a deficient rail, so (C(S)y)_i is DL-periodic as i runs along that core sign rail. Since C(S)y=(1+S^D)x, summing over any L consecutive comparisons along the rail shows x_{i+DL}+x_i is constant as i advances by D wherever both translates are defined. Advancing DL preserves that constant and doubling cancels it. Equivalently (1+T)(1+T^L) divides 1+T^(2L), so x is 2DL-periodic on each good core rail. Endpoints cost O((w+2)D) ranks on each side: trim w rail sites for the local lemma and allow the cofactor range ≤D and the short boundary indexing. This produces a single 2DL-periodic sign template by filling the other residue classes arbitrarily. If the observed core contains M ranks, its Hamming error is at most ceil(M/D)|B−supp C|≤ceil(M/D)W|B|.
+
+## Prime-sign obstruction
+
+Take a fixed A>1 close to 1, period P=2DL, and upper rank floor(P^A). Take the output observation interval enlarged on the right only by O((w+2)D) to allow the preceding trim and stencils. By choosing c small and A close enough to 1, L≤D^γ for a small fixed γ and A(1+γ)(v−δ)<v; this lies in the band for large D. The left edge of the core is O(D(w+1)), hence at most P^κ for any fixed 1<κ<A and large D. The [suffix-robust Hamming bound](https://github.com/eliottcassidy2000/math/blob/0698e03062b7d82aa249c658abf597ba2dd864b7/research/gilbreath_prime_sign_hamming_distance_from_periodic_templates_20261214.md) then forces Hamming error >P^(Aβ−η). Since M=O(P^A), the footprint |B−supp C| is bounded below by order D·P^(−A(1−β)−η). Choose γ,A−1,η small enough relative to ε to make this ≫D^(β−ε), and divide by W. Counting full-rank rails over the entire band can only increase the count from the observation interval.
+
+This extends the w=1 mixed color observation to growing width even when the failed masks differ from rail to rail. It does not bound orange integer heights, give an iid model, or imply that all rail words occur.
