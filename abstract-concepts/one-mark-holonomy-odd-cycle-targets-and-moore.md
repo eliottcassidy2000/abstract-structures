@@ -1,0 +1,5 @@
+# Single-mark winding torsion is an odd-cycle target problem
+
+A cyclic graph potential exists iff all signed cycle windings vanish modulo the specified order. For nonbipartite graphs m≥3 is odd and feasible iff the graph maps to C_m; such a map is automatically onto. A diameter-two graph mapping to C5 must be its complete-fiber blow-up. If there are no four-cycles this forces the graph itself to be C5. The remaining C3 target is proper 3-coloring, which survives in Petersen but fails spectrally at Moore degrees 7 and 57. This is the one-mark obstruction, not an obstruction to Hadamard's multicolored construction or a statement about Hamilton path counts.
+
+[Math proof](https://github.com/eliottcassidy2000/math/commit/a356cfb356fe13be1ce26387bdc5b32cf44db3ac) · [Shared-mark homology](./comparison-graph-gcd-holonomy-and-vertical-torsion.md) · [Transition-map survival](./defect-survival-under-bonding-maps.md).
