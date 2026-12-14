@@ -1,0 +1,5 @@
+# Sampling more fold differences smooths coarse reads but never yields a density
+
+[Proof](https://github.com/eliottcassidy2000/math/commit/e033a2f6174cc8d45b4a95ab737506e970b6da21) · [One-bit stationary entropy](./gilbreath-fold-difference-measure-entropy-gap.md) · [Persistent Fourier read](./gilbreath-mixed-inverse-bank-difference-singularity.md).
+
+Convolve the natural difference law on the circle m times. Every raw octadic Fourier mode except the constant contracts by a fixed factor per copy; the carry from the future only translates the raw residue. Reverse conditional coupling then makes the observed number approach uniform in Wasserstein distance exponentially, uniformly over deterministic order itineraries. At unbounded frequencies the persistent octadic mode remains nonzero at every finite m; a tail zero-one argument gives pure singularity. Local dimensions approach one uniformly from below, while total variation distance to Lebesgue stays one. This is a constructed sampling measure, not a prime-gap model.
