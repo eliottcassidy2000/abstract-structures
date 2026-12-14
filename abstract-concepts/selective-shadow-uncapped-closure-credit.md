@@ -1,0 +1,5 @@
+# Deliberately drop the expensive outsider before counting support
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/4e360443d138d8e593fd13697888c14693dab4c2/research/erdos151_uncapped_shadow_credit_and_voluntary_outsiders_20261214.md). Eligible newcomers may exclude more than the retained isolates force. Once their required shadow is discarded, no remaining outsider contacts a retained isolate; the exact contact count is therefore the original link-to-exterior count minus the full link contacts of the discarded set. The apparent isolate–outsider coupling cancels. An outsider with at least three link contacts is always safe to discard *for the support-count certificate*: it raises the required simple count and cannot lower the simple-support lower bound.
+
+The closure cut gets isolate weight d+2 and outsider weight 2c−6, rather than capping c at three. This is an exact optimization of the chosen sufficient cut test, not of all safe sets. The finite support test can use the [nested small ceilings](clebsch-nested-support-ceilings-and-petersen-shell.md). The construction is a selective proof filter, not deletion from the ambient graph.
