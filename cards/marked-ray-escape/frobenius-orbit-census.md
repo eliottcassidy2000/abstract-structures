@@ -56,3 +56,7 @@ function sums(types){
 if(sums(H[0]).slice(0,9).join()!=="1,1,1,1,3,4,8,10,11")throw Error("ordinary");
 if(sums(H[2]).slice(0,9).join()!=="1,1,1,1,3,4,4,6,7")throw Error("twisted");
 ```
+
+## All extension degrees
+
+The [subfield Shintani read](https://github.com/eliottcassidy2000/math/blob/53aeaf1e3e86dd351a49df7badd1a1c0f775fb3a/research/pgl2_frobenius_coset_all_extension_degrees_cycle_read_20261214.md) replaces the coset scan by a return order and a rational-eigenline count over the smaller field. It gives every fixed-power count by a gcd rule, then recovers cycle lengths by Möbius inversion. For fixed extension degree n, pure Frobenius dominates, with a middle-size factor 1/√n. The count concerns stable projective classes; it does not certify a fixed representative or remove a descent obstruction.
