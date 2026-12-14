@@ -64,3 +64,7 @@ for(const [whole,Q0] of [
   if((whole||(i>>2)!==(j>>2))&&pop(V[i]^V[j])<5)throw Error("upper witness");
 }
 ```
+
+## Sharp update
+
+[The three-phase cut proof](https://github.com/eliottcassidy2000/math/blob/e83cf6ae110b1c88bc7d859f6dc14e7fdf85a30e/research/fermat_phase_retained_xor_triangle_exact_six_20261214.md) closes both brackets at six. The two distance-one pairs share a vertex and their third side is itself a distance-two witness, so every jointly eligible slot misses the same named discrepancy. More strongly, each binary column adds at most two to this triangle's total Hamming distance. The note verifies a six-slot repair for all 64 local phases and gives the general lower bound of 3s further slots for s wrong replies.
