@@ -1,0 +1,7 @@
+# A circular staircase's Smith obstructions live on its boundary
+
+[Full integer reduction, odd torsion, and actual-prime signs](https://github.com/eliottcassidy2000/math/blob/77149bcf8f206606fa8b0f5de14ac6109ceb7759/research/gilbreath_pascal_disk_boundary_smith_compression_odd_torsion_20261214.md). Continues the [Pythagorean first contact](pascal-pythagorean-contact-circular-staircase-matrix.md).
+
+Above the circumscribed half-square threshold, each deleted no-carry tile pair has a unique large endpoint. The square matrix is unimodular. Group the deleted pairs into stars at those endpoints, then eliminate the bulk by integer operations; c distinct centers leave only a 2c-square presentation. The inverse entries of the undeleted matrix are signed superset sums in {−1,0,1}, but the contracted multi-star presentation can contain genuinely odd torsion.
+
+At side 256 and radius 199 the surviving circular matrix has one nonunit factor 10. Side 128 has two neighboring-radius cuts of the same determinant magnitude 4 but Smith lists (2,2) and (4), with respective lost sign XORs 0 and 1 on the supplied actual prime chart. The matrix certificate sees integral modes of the geometric observer, not whether it retains the marked comparison bit.
