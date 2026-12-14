@@ -1,0 +1,3 @@
+# Turn a Lucas address into a prime-wheel cutoff
+
+A positive binary-height tape attaining the cheapest nonconstant odd paired rib budget is a complemented Lucas column. Its first lit address h gives an initial constant run; the first missing odd prime bounds that address. Its shortest power-of-two period then has known mass, so another missing prime bounds the number of repetitions. For the wheel {5,7}, only h=1 or h=3 could get past the first constant run, and each is eliminated inside one short prefix. [Proof and general finite cutoff](https://github.com/eliottcassidy2000/math/blob/6b4966255b898543b8c76a54cd74604f793f8312/research/gilbreath_odd_bilateral_one_hot_two_prime_obstruction_20261214.md).
