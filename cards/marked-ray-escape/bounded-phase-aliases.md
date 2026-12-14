@@ -1,0 +1,15 @@
+# Few multiplier phases force small slope aliases
+
+Use the [coherent hit-law slope criterion](https://github.com/eliottcassidy2000/math/blob/725b4dc425faaeff9358f0f0f94bf85cb819f625/research/grassmann_coherent_ray_hit_law_power_alias_and_additive_repair_20261214.md): a named power comparison f(t)=t^u must preserve every slope difference within a bank normalized to contain ∞,0,1. Put r=|im(t↦t^(u−1))| and call χ(t)=t^(u−1) the multiplier phase of t≠0. This is the [marked observer](README.md) applied before discarding the finite slope labels.
+
+## The general budget
+
+Let s,t be nonzero slopes of distinct phases a,b. If c=χ(s−t), compatibility on that pair is exactly (a−c)s=(b−c)t. Thus c can be neither a nor b. For any fixed outsider t, each of the r−2 allowed phases c gives **at most one** possible slope s of phase a. In a mixed bank every nonempty phase has an outsider and therefore at most r−2 slopes. There are at most r(r−2) nonzero slopes, or r(r−2)+2 projective directions. A bank with one phase has phase 1 (it contains 1), so every slope, and by compatibility every slope difference, is fixed. For r=2 no mixed bank exists.
+
+## Exact cubic threshold
+
+Take q odd with 3|(q−1), k=(q−1)/3, and f(t)=t^(1+k), assuming the exponent is a unit modulo q−1. Write ω for a primitive cube root of unity. If a slope x changes, its phase must be ω or ω². Compatibility with slope 1 forces the phase of x−1 to be the *other* nontrivial phase. Solving x·ω−1=(x−1)ω² gives x=−ω (or x=−ω² by exchanging the roots). Both candidates really satisfy the required phases precisely when k≡1 mod 3: χ(−ω)=ω^k because the cubic character sends −1 to 1, and −ω−1=ω². The two candidates cannot coexist in odd characteristic: a compatible difference would have phase 1, but f(−ω)−f(−ω²) is minus the actual difference. Since the phase of 1 can have only one element in a mixed cubic bank by the general budget, there are **at most four projective directions**, with equality precisely for {∞,0,1,−ω} or {∞,0,1,−ω²} when q≡4 mod 9. They are golden-like in having two different signed charts but are not a projectively inequivalent example: the exponent swaps x and 1−x, one of the six ordinary cross-ratio transforms. Consequently this entire cubic family cannot produce any false projective bank in odd characteristic, even without the [additive repair](one-additive-port.md).
+
+For completeness, in characteristic 2 the two candidates can both occur when k≡1 mod 3, since their difference is 1. The resulting full five-direction bank is P¹(F₄), and the power acts on it by Frobenius. For an exponent 1+2k the identical phase argument exchanges ω and ω² in the character; the condition becomes k≡2 mod 3. There are no larger mixed banks with these cubic phases.
+
+For comparison with the five-direction F₅₉ alias from the source: its exponent 17 has 29 multiplier phases, not three. This shows precisely why the cubic-clock mechanism cannot account for it. The general bound above is a bound by phase count, not a claim that it is attained for arbitrary r.
