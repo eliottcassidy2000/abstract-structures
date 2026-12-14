@@ -52,3 +52,5 @@ One canonical directory per mathematical mechanism; add related experiments and 
 - [Prime tags and limits of forcing Gilbreath comparison masks](../abstract-concepts/gilbreath-prime-tags-and-all-subset-obstruction.md)
 - [Gilbreath rootless wheel colors and the lost gap constraint](../abstract-concepts/gilbreath-rootless-wheel-colors.md)
 - [Optimal deletion queries for four-point Gilbreath masks](../abstract-concepts/gilbreath-four-point-optimal-deletion-queries.md)
+- [Pascal prime wheels and symmetric monodromy](../abstract-concepts/gilbreath-pascal-wheel-symmetric-monodromy.md)
+- [Quintic Pascal wheel and Bring’s elliptic trace](../abstract-concepts/gilbreath-quintic-elliptic-trace.md)
