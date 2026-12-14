@@ -1,0 +1,7 @@
+# Each stride phase has its own Pascal checksum
+
+The [opposite-block minimum](https://github.com/eliottcassidy2000/abstract-structures/commit/75d6d3f9f7d390f9419933a7304a6a52ea8f6567) counts actual odd cells, while the [single-difference phase law](https://github.com/eliottcassidy2000/math/commit/2e0aea3070e587d074b73379bd5a2595f2a20ba7) separates starting indices. Decimate by any stride s: opposite length-sk ending runs give opposite length-k runs in every index residue. For the kth strided difference, each residue has at least 2^popcount(k−1) odd reads; its first nonzero binomial moment is exactly k−1. Lower moments vanish. The ordinary parity checksum at k=1 is just the zeroth moment.
+
+For dyadic s these are actual row sk−1 constraints. The total agrees with the old bound but defects cannot concentrate in one phase. For fixed s,k each phase is witnessed in every sufficiently large numerical box of length Y^(7/12+eta), using the [short-interval isolation packet](https://github.com/eliottcassidy2000/math/commit/f1f60dff172e5a732a5bc7b8686a7959fe6a235d). For growing sk up to a small c log log X, disjoint scales still give a logarithmic number of witnesses per phase. Odd does not imply orange, and this does not locate the apex.
+
+[Proof and 4,483 exact corridor/observer checks](https://github.com/eliottcassidy2000/math/blob/21f9e5f3029329ba6c4d34b2e1f984ffcc5a0942/research/gilbreath_prime_odd_cells_separate_pascal_rails.md).
