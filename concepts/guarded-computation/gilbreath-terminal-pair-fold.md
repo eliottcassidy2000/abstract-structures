@@ -1,0 +1,5 @@
+# Terminal pair fold
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/94b62815484a4010a9c36ead203e96e212628775/research/ramanujan_gilbreath_global_half_period_by_terminal_pair_fold.md). A finite defect tape ends at j, and P is the first power of two above j. Instead of assuming a chosen rail period, difference any surviving half-shift discrepancy to the constant flip. The last two live tests of that normalized rail force aligned defect pairs. The checks on the last physical pair kill the internal rail differences; checks across pair boundaries become the identical problem at half the clock. The one possible left-end singleton is caught by a separate terminal check. Hence only the single-spike Pascal phase h−1 can support a flip across h=P/2, and outside the spike orbit the clean rail period divides h from the very first site.
+
+Read alongside [single-spike lanes](gilbreath-single-defect-dyadic-lanes.md): the latter identify a stationary lane; the fold identifies the branch phase compatible with a moving boundary. It concerns fixed defect tapes, not the realization of the prime frontier.
