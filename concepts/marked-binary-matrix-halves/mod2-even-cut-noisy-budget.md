@@ -1,0 +1,5 @@
+# Mod-2 entry repair is an even-cut budget
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/commit/a8ed3e3c3dc684c91d66f43764e4529d0b70ebb3). For even order n, after an intact modular spectral bank, every proper nonempty even cut needs distance two for one known erasure and distance three for one unknown wrong answer. This is not the [balanced-cut condition for the integer bank](noisy-individual-spectral-repair.md).
+
+One erasure costs exactly 2n: the cycle attains it, and a cheaper connected tree would force all vertex degrees odd, impossible with an even shore size. One lie costs ceil(12n/5)+1_{n≡0,2 mod 5}. The high–low partition gives the edge lower bound, and in the two exceptional classes its shore parity rules out the cheaper graph. Cubic prism splits and three-edge gluing lift the construction to every even order, extending the [multiples-of-ten case](https://github.com/eliottcassidy2000/math/commit/e021352828d7cad09cd562c8f73c37b6156c2bc4). There is a repeat-free optimum from order four onward; at order two, use six reads with repeats.
