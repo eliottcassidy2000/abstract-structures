@@ -1,0 +1,5 @@
+# Clear the quadratic autocorrelation mesh before the pth power
+
+When a quotient certificate on a finite abelian p-clock has mesh 1/q, round each fiber to one marked representative. The section autocorrelation has mesh 1/q², independent of the pth-power degree. On a p-local rational p-clock, exact unitarity forces every character value to be a root of unity: p is the unique possible denominator prime in a totally ramified field, and complex norm one removes it. Two such rational unitaries have coefficient-distance at least one by Galois conjugation. Thus a sufficiently near section is not just exact but the original operator. [Proof](https://github.com/eliottcassidy2000/math/blob/a981917dfbed279b5016255590b2a955ab92fae2/research/rule90_autocorrelation_mesh_polynomial_norm_gap_20261214.md).
+
+For the cheapest nonshift this gives an explicit uniform exclusion at least 1/(4(6p+1)p²). A 5-local unitary on C4 shows why replacing p-primary with an arbitrary coefficient localization fails. No global height or prime-gap bound is asserted.
