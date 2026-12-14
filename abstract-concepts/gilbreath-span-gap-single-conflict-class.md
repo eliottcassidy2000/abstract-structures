@@ -1,0 +1,5 @@
+# Span and maximum half-gap: a one-class conflict
+
+[Proof and exact replay](https://github.com/eliottcassidy2000/math/blob/e46c87d763b0f95ea34f6e7e625dc8689738f51f/research/gilbreath_five_site_span_gap_tradeoff_all_moduli_20261214.md) extend the dyadic result to every prime-site modulus (2Q) divisible by eight, with (Q≥8). At minimum height and span the two optimization orders agree except in `Q ≡ 32 (mod 60)`. In that class shortening the physical span by four requires raising the maximum half-gap by two. A mod-three screen controls a separate low-span family when 3 divides Q, while the combined mod-3/mod-5 wheel determines when span and height can both be minimized.
+
+**Reusable mechanism:** retain the exact signed local key, bucket by opposite output, and rank by two different costs; do not assume the first successful witness optimizes both. Then affine candidate stabilization reduces the infinite parameter to a finite residue table. This is about local admissibility and interior windows, not prime realization or the prime-3 apex.
