@@ -1,0 +1,5 @@
+# Almost every power-close prime clock fills by actual-source frozen signs
+
+Keep the same actual prime-gap blocks across all p∈[N−2H,N−H]. On the anchored first block their integer binomial-weighted subsets are distinct by superincreasing weights. After removing a common binomial and denominator, each pair collision modulo p is paid by a nonzero integer of log size O(log²N), hence O(log N) such primes. Collision energy and sumset addition leave O(N log²N/H) exceptional clocks. For H=N^α and α>17/30 this is o of the number of primes in the window. It is a single-clock one-board result; actual comparison signs and simultaneous control remain unproved.
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/70dc34671c0626d3412ce744fafa0d47190ae0ce/research/gilbreath_almost_all_power_close_wall_clocks_collision_energy_20261214.md) · [Deterministic near-depth erasures](gilbreath-near-depth-scalar-clock-erasure-optimization.md) · [Actual signed wall cancellation](gilbreath-actual-dyadic-wall-signed-cancellation.md).
