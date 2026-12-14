@@ -1,0 +1,9 @@
+# Critical-cycle capacitated cut packing
+
+**Read this when:** a finite observation bank almost exhausts its worst-case error budget, and you want to remove redundant observations without destroying it.
+
+Build a graph of label pairs whose full-bank distance is minimum. Each candidate deletion consumes one unit at each edge its binary column separates. A gap to the next distance lets the other edges be ignored only if the total candidate deletions cannot eat that gap. At the last feasible error budget the selected cut masks must be disjoint. One error below, the same incidence data works, but capacity goes from one to three on each edge. This is a capacity change, not a new state-space encoding.
+
+At Fermat port 274177 the checked critical graph is two 32-cycles. One below the physical ceiling, the minimum number of added slots is bracketed by 274154 and 274155. An explicit ten-slot omission proves the upper bound. The gap is precisely whether ten nonempty physical cuts fit at edge capacity three; the zero slot is free. The pair graph is cross-quotient, and all omitted cuts are from the fixed physical bank.
+
+[Proof, scope and replay on math/main](https://github.com/eliottcassidy2000/math/blob/5c4959de63da2c544e25e5457609c1dd57aca2e8/research/fermat_phase_one_below_physical_error_ceiling_20261214.md). Distinct from the mixed-prime ceiling, analytic primality, and arbitrary-question balanced cuts.
