@@ -1,0 +1,5 @@
+# A shared pivot basis prices several possible erasures together
+
+In the kernel of an old bucket chart, use star vectors sharing one representative per bucket. Choose a pivot basis for whatever new reads are prescribed, independently of the erasure hypothesis. If t pivots belong to a bucket of parity ε, the worst increase from their subset is t+(1−2ε)(t mod 2). When two hypotheses have opposite parities there, these costs add to 2t, not 4t; both odd is cheaper still.
+
+The two adverse single losses at 40 and 248 have disjoint sets of flipped buckets and leave 19 each. Their odd buckets together cover all 35 old buckets. Thus one of the losses still has a compatible completion of weight ≤19+r for any common r extra read locations. Fixed insurance retaining the original layout needs at least 51 total lanes; 58 suffice by adjoining the protected 56-lane redesign. Adaptive repair after learning which lane was lost and arbitrary redesign are different problems. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/db0df0d7aaf54137435bf473741c5e154e46d55c/research/gilbreath_pascal_fixed_single_erasure_insurance_51_lane_barrier_20261214.md).
