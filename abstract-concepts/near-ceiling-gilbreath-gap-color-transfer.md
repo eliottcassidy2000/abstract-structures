@@ -1,0 +1,7 @@
+# Color a maximum by the pair that produced it
+
+A high cell at the row-one ceiling can be produced by either of two gap alphabets. Zero edges preserve the raw gap. Once every ancestor is an endpoint, the whole connected dependency interval must keep one alphabet. A residue rule either forces that alphabet to alternate (one row later it cannot carry a high cell), or allows an isolated seam whose visibility is a no-carry Pascal digit. This turns an endpoint theorem into a one-below-endpoint theorem without a quantitative stability loss.
+
+For Gilbreath with physical C=2 mod 6, at depths >=2 the value C/2-2 is equivalent to an exact-ceiling witness at cap C-2, on the *same* gaps. At cap 8 the actual prime gap array is therefore binary at depth four and later. The least missing wheel prime q bounds each run length, and the disjoint binary supports sharpen the depth to 2^(1+floor(log2(q-2)))-1; the bound is attainable among locally admissible words by choosing the cap by CRT. A circular-interval coverage test decides remaining prime obstructions at each fixed cap.
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/831e26e7e9c549fb0731c42390681492aca55866/research/ramanujan_gilbreath_near_ceiling_gap_color_transfer_20261214.md) · [Geometric stability](gilbreath-near-ceiling-sharp-binomial-stability.md) · [Wall compatibility in a different rule](ordinary-rule30-directed-walls-and-shear-necklaces.md). Interior bounded-gap result only, not the anchored Gilbreath conjecture.
