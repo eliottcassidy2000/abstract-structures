@@ -1,0 +1,5 @@
+# A collision can impose more witnesses than the colliding templates
+
+When r=2d+1 and both d,r divide (P+1)/2, with d≡3 mod 4 and P prime ≡1 mod 24, write X=(P+r)/4=dT. Both named templates exist at r. The full residue equation has three distinct reciprocal ratio orbits: P, d/T, and 2d. Parity forces the dyadic factor in X, and the mod-3 input phase rules out the sole equality of two of these orbits. Composite d and r are allowed in the lower bound.
+
+**Transfer.** In any named-witness graph, list operations can collide before witness orbits do; a frozen input phase can force additional witnesses not represented by any named edge. Compare the [free nongeneric phase](https://github.com/eliottcassidy2000/abstract-structures/commit/47cdee7ce4d4ab383f2867e0f17a58d875dc71b4), which allows count one if no collision is demanded. [Proof and exact (1,3) witness](https://github.com/eliottcassidy2000/math/blob/9c6ddd0ebfcaf2b40e5e4f737cd8147c7480402c/research/erdos242_collision_ports_force_three_full_representations_20261214.md).
