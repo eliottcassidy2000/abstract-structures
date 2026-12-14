@@ -1,0 +1,5 @@
+# Binary boundary guard for periodic hot tails
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/4b0328c9629987d2b4591dc0781ce47baedbc4d4/research/gilbreath_periodic_trap_prime_prefix_splice_20261214.md). An indefinitely hot interior does not imply an indefinitely hot anchored edge. A column that eventually stays in {0,1} while continuing to see ones makes every finite prefix to its left eventually binary. The scalar fold against an incoming periodic trace has at most a two-cycle per drive period; after a binary guard, the XOR recursion instead raises the pole at z=1 by one per column, so the transverse clock grows at most linearly for fixed incoming period. This is an exact interface, not a claim about prime gaps.
+
+At 273 valid phase splices of two mod-105 hot tails onto true odd-prime prefixes through 3673, the anchored edge was binary from depth 88 onward. Use this alongside the [periodic wheel repair](gilbreath-marked-prime-comparisons/periodic-repair-preserving-failure.md): local wheel legality, periodic internal nonbinary behavior, and what crosses a marked seam are three different tests.
