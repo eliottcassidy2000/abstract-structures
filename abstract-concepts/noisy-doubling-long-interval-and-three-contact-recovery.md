@@ -1,0 +1,7 @@
+# Noisy doubling lists decouple long intervals from short pulses
+
+A half-to-half modular doubling matching maps a crossing interval to a word with two separated right-end markers. One left boundary cannot hide both, and a bounded lie budget cannot erase the remaining long constant runs. Thus a corrupted word has only boundedly many long interval preimages. Short interval preimages can be numerous for one rail, so detect them instead with the joint integer multicover and anchor at a surviving positive pair.
+
+**Transfer.** At up to three contacts and terminal silence, every phase has an even number of switches and hence at most one interval. The two outer gaps have the inverse-pulse pattern, so if all observed intervals are short the entire contact span is bounded. Otherwise one long interval localizes two contacts. Subtract those two in the cached bank and decode the one-contact suffix without a second scan. This achieves optimal noisy recovery with O(1) overhead on the silent class. The whole three-contact model has the same overhead when the two-contact coefficient is strictly smaller (for example the stencil 1+z+z²). [Proof and scope](https://github.com/eliottcassidy2000/math/blob/aa01f77d333aa21bc9aadd3cc7230d2b37f8658f/research/gilbreath-noisy-interval-long-lists-terminal-silent-three-contact-recovery.md).
+
+This is complementary to the clean-copy two-contact proof. The equal-coefficient warm-suffix case and four silent contacts are not covered. No assertion about prime-gap contacts follows.
