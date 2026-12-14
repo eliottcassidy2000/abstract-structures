@@ -1,0 +1,7 @@
+# Two-bit addresses for paired cheap rib paths
+
+In a dyadic absolute-difference triangle, reduce both edge columns modulo two. On the Boolean lattice of index bits, the edge reversal is the *upper subset transform*: a mark at x toggles every submask of x in the reversed-edge read. Undoing the forward edge uses the lower subset transform. These are exact maps of binary marks, not of heights.
+
+A positive initial gap costs two units when its mark is zero, not zero. Including that cost, joint budget three permits exactly 2+2k+3 binom(k,2) forward supports at width 2^k. Each depends on at most two address bits. With gap heights restricted to {1,2}, the low-cost model lifts uniquely. Fixing higher address bits at zero gives an eight-site trace; moduli 5 and 7 remove its 17 candidates by 17→2→0 when both primes are missing from the run modulus. Arbitrary positive integer heights need not lift uniquely and survive the same wheel. See the [complete classification, prime bound, and contrasting examples](https://github.com/eliottcassidy2000/math/blob/1f1cec969440c1d4b35105c68fb8c516a7c881d7/research/gilbreath_dyadic_paired_three_toll_binary_wheel_20261214.md).
+
+The useful translation is from *two sparse boundary reads of the same object* to a low-dimensional address atlas. One sparse boundary read alone does not give this paired restriction; checking row supports separately also forgets whether they lift to the same integer tape.
