@@ -1,0 +1,5 @@
+# Two prices are enough on an incidence forest
+
+**Carrier:** a bipartite incidence tree between named parents and rows. Eliminating a child subtree at fixed parent value leaves one homogeneous scalar price, or a negative direction at zero boundary. For a high-arity row, divide child prices by its coefficient magnitudes. Only the two smallest adjusted prices matter: one may buy arbitrarily much if below −1, or two may offset one another for negative total cost. Otherwise all requested signed mass can be sent through a single cheapest child. [Proof](https://github.com/eliottcassidy2000/math/blob/fc3ada48b3777ffa3d0cfc4f14e60806fee18078/research/erdos600_hall_incidence_forest_unbounded_row_arity_20261214.md).
+
+**Guard:** a clique in the primal graph may come from a single row, so primal width is not the right descriptor for this case. Two distinct factors sharing multiple parents can destroy the tree recurrence: an incidence width-two hardness example already exists. This is a finite decoder, not an extremal #600 theorem.
