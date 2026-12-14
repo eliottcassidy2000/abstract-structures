@@ -11,3 +11,7 @@ This is a different boundary from the split constant/zero-sum story. Over F₂ t
 ## Sharp physical marks modulo two
 
 [Proof and replay](https://github.com/eliottcassidy2000/math/blob/5501951dd8b99bb3963cbab5b9ca5097a7d1a1cc/research/tournament_mod2_registered_fiber_mark_budget.md): for even-order binary boards with both margins varying, n fixed marks or one adaptive bit is optimal. Over all binary boards, 2n−2 marks are necessary and sufficient even adaptively. The fixed bank criterion is a connected bipartite mark graph or precisely two odd components; the bound is attained by leaving one isolate and taking a tree on the remaining labels. This applies to the modulo-two spectral read, not exact integer spectra.
+
+## Composition of observed frames
+
+[Relative alignment theorem](https://github.com/eliottcassidy2000/math/blob/3f16122297f2c9d8f24028551dca28a068506a01/research/tournament_ramified_relative_frame_two_mixed_traces.md): after the individual spectral fibers are known, two independently registered mixed traces differing in one swap align a pair with residue-nonconstant margins, even when both totals vanish. A spanning tree aligns the whole bank. For lower-precision contrasts inside the gauge family, the cross-margin product ideals give each edge's usable digits; connectivity of the surviving edges is exact at each precision. These are compatible finite frames, not global descent.
