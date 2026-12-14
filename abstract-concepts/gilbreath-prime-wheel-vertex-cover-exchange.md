@@ -1,0 +1,7 @@
+# Exact wheel exchange as vertex cover
+
+In the [depth-38 sparse-hot computation](https://github.com/eliottcassidy2000/math/blob/f696a0f433d25219b67eec16ad03035b2a7187d2/research/gilbreath_depth38_exact_wheel_exchange_erdos_20261214.md), label each nonbinary word by its entire set of exhausted primes. Successful wheels are transversals of that family. Keep literal witness signatures for necessity and a complete enumeration for sufficiency; one omitted test in a known wheel does not distinguish unique necessity from replaceability.
+
+With at most two digits ≥4 and raw height at most 8, the mandatory vertices are 3,5,7,23 and the remaining constraints form the triangle on 11,13,17. Raise the cap to 9 and one pendant edge 11–19 appears. This is a deletion/exchange problem like the [rooted size-change register](../concepts/rooted-size-change/README.md), not evidence the gaps are consecutive primes. [Rootless wheel colors](gilbreath-rootless-wheel-colors.md) explain why local residue legality alone cannot force the actual prime language.
+
+**Transfer test:** Compare this entire-exhaustion mark with [minimal loss supports](catalan-minimum-loss-subset-profiles.md): only inclusion-minimal obstructions are needed for a transversal, but individual-prime tests erase edges. The next real-prime step is to control overlapping depth-window failures (hot density or exceeding the cap) rather than adding another prime to an already sufficient wheel.
