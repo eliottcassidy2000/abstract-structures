@@ -1,0 +1,19 @@
+# Count and sample prefix-optimal walks by their occupancy profiles
+
+The [sharp coherent-walk theorem](https://github.com/eliottcassidy2000/math/blob/04ee94c4c080e512f483082bc2b3c2c8181d2a9a/research/projective_frobenius_coherent_minimax_bank_walk_20261214.md) supplies one walk with a minimum edit bound at every prefix. Here is an exact decoder for the *whole family* of such walks, retaining actual orbit labels for sampling while doing the counting only on integer occupancies.
+
+Let the available blocks of weight w_j have multiplicity n_j. At a given size, an occupancy is a vector a_j of chosen counts, with Σ w_j a_j equal to the size. The number of next physical banks of occupancy b accessible from a fixed actual bank of occupancy a with edit distance at most E is
+
+    [z^≤E] ∏_j Σ_c binom(a_j,c) binom(n_j−a_j,b_j−c) z^(w_j(a_j+b_j−2c)),
+
+where c is the number of old blocks retained in that denomination, and binomial coefficients outside their range are zero. This counts physical points edited, not the number of changed orbit labels. It is independent of which actual blocks occur in the initial bank because every denomination admits independent permutations of its names.
+
+For a complete stock and step h, choose E at target k h to be the sharp prefix bound 2L(kh)−h from the theorem. Multiply the corresponding transition matrices, beginning at the empty occupancy. A physical walk is prefix-optimal at every prefix iff every actual move stays within its respective E, by the matching minimax lower bound. Thus the matrix product counts exactly these walks, with no assumption that the canonical walk is unique. Replacing each matrix by its polynomial before truncation also records the total edit cost of every allowed walk. Keeping only the smallest total degree and its multiplicity at each stage gives the minimum *cumulative* cost among prefix-minimax walks and its exact number of ties.
+
+Backward continuation counts make an exact uniform sampler: at the current actual bank choose the next occupancy and vector of intersection sizes with weights equal to the two binomial products times the continuation count. Then sample the indicated retained and new subsets uniformly from the named blocks. This lifts every probability to the physical bank in a fixed frame. The algorithm need not be efficient when there are many occupancy states; its exact compression is by denominations rather than by all site subsets.
+
+## A forced first seam and a small example
+
+Let W be a new weight and S the capacity of all strictly smaller weights. The bank at S must contain every smaller block and no heavier block: before the first capacity break, a heavier insertion would exceed the optimal prefix edit bound. At S+h the walk must add exactly one block W (two would already exceed the new bound) and remove exactly W−h from the previously full bank. So the number of legal immediate branches is the number of named W-blocks times the coefficient for W−h in the smaller stock's subset polynomial. This statement counts possible one-step branches after the forced bank, not their equally weighted long continuations.
+
+For q=2 and extension degree 8, the nonrational orbit stocks are one block of size 2, three of size 4 and thirty of size 8. The forced 14→16 seam therefore has ninety physical branches: choose any of the thirty octads, remove the unique pair and one of the three four-blocks. All ninety branches have edit cost fourteen and can extend to full prefix-optimal walks by permuting same-weight labels on the fixed canonical construction. At that seam the two possible count profiles are not the relevant distinction: the single resulting profile still has ninety labeled successors. This is the same separation between an occupancy index and an actual ordered mark emphasized by the [residue-tree card](../../concepts/residue-tree-precision/README.md).
