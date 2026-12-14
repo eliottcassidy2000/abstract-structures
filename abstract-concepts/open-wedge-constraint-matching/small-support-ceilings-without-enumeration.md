@@ -17,3 +17,7 @@ At n=7 and Δ≥4 the formula gives at most nine. If ten edges were possible at 
 Nine on seven is attained by deleting one vertex of the cube. The surviving twelve minus three edges give nine, and the forbidden-subgraph property is hereditary.
 
 These are bounds on the support carrier, not on its free-mate graph or the original graph in Erdős #151.
+
+## Orders 9 through 16
+
+[Hand proof and witnesses](https://github.com/eliottcassidy2000/math/blob/181e191303fadd66df465c9ae6bc76f5ca2fa27b/research/erdos151_small_support_9_10_11_hand_ceilings_20261214.md): the successive support ceilings are 14,17,20,24,27,31,35,40. Four labels make the full two-label sites induce a matching, via complementarity and uniqueness of a pair. Five labels make the full-site graph a Petersen subgraph. The Clebsch chart gives the five largest witnesses by deletion. On nine vertices there are exactly three extremal charts, which can be reserved before a residual mixed-flow test.
