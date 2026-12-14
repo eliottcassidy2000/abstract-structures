@@ -1,0 +1,5 @@
+# A median price can be smooth while its denominator is not
+
+Use the [star proof](https://github.com/eliottcassidy2000/math/blob/f7c98df0de53471d7fe2d8d411b5622b42aff179/research/mixed_prime_singleton_star_prime_bank_gaussian_cost_third_term_20261214.md) and the [exact oriented prefix correction](fresh-sheet-oriented-prefix-discount.md). For a fair subset of a prime bank, subtract its largest sheet from the subset sum before taking a median absolute deviation. The smooth part of the cost has three resolvable scales on consecutive primes: half the sum, Gaussian fluctuation, and one largest prime. The third term needs an absolute-moment error smaller than the largest prime, obtained by controlling the characteristic product on a whole interval of medium frequencies, not by a central limit theorem alone.
+
+Exact denominator information is a different read: the coefficient parity of the residual histogram is not captured by this smooth limit. The replay sees parity-feasible centers close to the minimizer through rank 120; the asymptotic price with parity enforced remains open. This is the [coherence versus cost](README.md) distinction in a probabilistic optimizer.
