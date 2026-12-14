@@ -1,0 +1,5 @@
+# A star quotient can hide a hard temporal fold
+
+A literal prefix fold with height states 1 (live) and 3 (dead) reads three literal excursions then resets using the same four physical drivers. The machine is capped at 21, with a constant wheel and edit radius. Each branch of the static prefix star needs only four visits, but the variable locks remember values across far apart clauses. A sparse static graph therefore does not bound temporal width. The reset block preserves only the piece of information that the next clause needs.
+
+[Reduction and replay](https://github.com/eliottcassidy2000/math/blob/50c1dc57214569be753c6077a44d88b660c6264f/research/gilbreath_scalar_fold_constant_height_star_quotient_sat_20261214.md). Compare [exact rigid fold quotas](gilbreath-one-exact-margin-clique-constant-wheel-radius.md) and [frozen comparison charts](common-chart-frozen-at-first-real-radius.md). This concerns arbitrary synthetic drivers, not the prime gap triangle.
