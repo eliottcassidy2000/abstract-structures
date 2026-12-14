@@ -1,0 +1,3 @@
+# Recover a twisted cycle index from its square and two marked eigenpoints
+
+For PGL₂ over F_(q²) with q even, the quadratic Frobenius coset splits into four explicit families: the pure involution, a translated order-four element, and odd-order twists from split and nonsplit F_q tori. Squaring isolates the ordinary torus rotation; the marked eigenpoints distinguish two fixed sites from one exchanged pair. Counting centralizers exhausts the coset, and weighted cycle polynomials give all Frobenius-stable subset orbit counts. [General proof](https://github.com/eliottcassidy2000/math/blob/2ba6d94d72545e1d4222637582a27f5e9e432984/research/pgl2_quadratic_frobenius_coset_exact_even_field_cycle_index_20261214.md).
