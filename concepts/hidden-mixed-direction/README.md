@@ -11,3 +11,5 @@ All proper faces can agree. One marked joint equation reads the missing directio
 [Originating atlas entry](../../cards/kaczynski-observation-gluing-atlas.md).
 
 - [Signed sieve interactions from bipartite residue covers](signed-sieve-bipartite-covers.md): a graph test for the sign and vanishing of every local mixed log factor.
+
+- [Mixed cube-root Schur packets](mixed-cube-root-schur-packets.md): shared cubic phases fill mixed strata, and cross-stratum equations can beat separate packing.
