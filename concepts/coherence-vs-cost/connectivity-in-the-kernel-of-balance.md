@@ -1,0 +1,5 @@
+# Raise host connectivity in the kernel of balance
+
+For an exact balanced score, adding a common constant to every movable degree adds precisely zero. Realize the shift by hanging the same number of private light triangles at every movable site, then identify the light sites with distance-three codewords of a ternary cube. Each cube edge has one page. Distance three rules out both mixed-edge triangle shapes, while the cube and the light ports keep the whole host connected after any prescribed number of deletions. This does not alter the eligible interaction graph, available sizes, or number of exact witnesses.
+
+Read alongside the [marked neighbor budget](marked-degree-deficits-page-budget.md): actual extremal expansion uses quantitative cuts, whereas connectivity by itself can come entirely from score-invisible infrastructure. [The compact-lift exact-score application](https://github.com/eliottcassidy2000/math/blob/8890918d33a36b6a833fbae78b4330f8f34a3b3a/research/erdos600_exact_score_alphabet_balance_saves_two_sizes_20261214.md) preserves the k+2 alphabet and parsimonious clique reduction. It does not settle Erdős #600 or assert expansion of an extremizer.
