@@ -1,0 +1,7 @@
+# Fixed deficit bands and common-core fringe splicing
+
+**Carrier:** named separation constraints with a reference bank. Every deleted binary column costs at most one separation per row.
+
+**Operation:** if a family of moves can remove at most r slots of the reference bank, only rows of reference slack less than r can acquire a deficit. Cache that band once and update it by the actual slot identities, even along neutral moves. If combining two valid banks, freeze their common core, retain each remaining near-pair deficit, and let its named cut mask live on the symmetric difference. Then a cardinality cap can be tested by a finite covering search on the fringe only.
+
+**Failure witnesses:** the 205-slot mixed Fermat bank has just 636 relevant rows for all 167 named one-swap neighbors of its six 204-slot repairs; none permits an immediate shrink. A wider path reaches 203. Two valid 203 banks share a core of 192, but none of the 10-of-22 fringes completes it to 202. Local blockage is not a global lower bound, and a successful splice in one naming need not survive averaging within rotation orbits. [Neighborhood census](https://github.com/eliottcassidy2000/math/blob/841fcb0d403f8cb7e02ef4a6496a74b89dea80cd/research/fermat_mixed_167_neutral_neighbors_636_row_certificate_20261214.md) · [Second 203 bank and splice obstruction](https://github.com/eliottcassidy2000/math/blob/26dfbbdec1e6e8a9144d09bd0a00aa20c8a1ee23/research/fermat_mixed_endpoint_second_203_and_failed_fringe_splice_20261214.md).
