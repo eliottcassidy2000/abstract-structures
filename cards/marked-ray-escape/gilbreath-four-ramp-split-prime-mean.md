@@ -1,0 +1,3 @@
+# An ideal budget must retain split versus inert primes
+
+For four equal-peak movable-valley ramps, the abs-norm-v² ideal count in Z[√2] has Dirichlet series ζ(s)²L(s,χ₈)/[ζ(2s)(1+2^(−s))]. Only split primes have 2e+1 choices. The exact mean is a positive constant times Y log Y with a linear secondary term, saving a logarithm versus treating every prime as split. The resulting all-integral-norm four-ramp deficit must reach order sqrt(B/log B) in every large dyadic band. This does not apply to distinct arithmetic marks. [Proof](https://github.com/eliottcassidy2000/math/blob/903e93de54cf7d9c486adb15cfb212cb6c6998e6/research/gilbreath_four_ramp_norm_deficit_split_prime_mean_20261214.md).
