@@ -1,0 +1,7 @@
+# Noisy fixed parities for rank-one K5 targets
+
+For all rank-one reductions at once, a fixed parity bank must encode every nonzero decomposable binary bivector at the stated output distance. Clean costs five, one erasure costs six, one lie costs nine, and one lie plus one erasure costs ten. These are not the costs for adaptive raw edges of a known target.
+
+**Why eight cannot correct one lie.** Each mask is an alternating form in odd dimension, so some four-dimensional star has that bit identically zero. Its other seven outputs would be a perfect Hamming code and thus contain the all-ones word. This forces all eight complements of single coordinate vectors into the global image, making the bank full rank. A two-dimensional kernel remains. Up to GL(5,2) there are two eligible kernel types. In their quotient graphs, good cosets avoid all decomposable bivectors and good pair sums define edges. The largest independent cliques have sizes four and five, neither an eight-vector basis.
+
+**Construction.** Compose the clean finite-field five-bit bank with a length-nine distance-three linear code. Append parity for distance four. The finite quotient certificate and explicit masks are in [math](https://github.com/eliottcassidy2000/math/commit/d865003da009a00709cc63d5d77ee891b10308ca).
