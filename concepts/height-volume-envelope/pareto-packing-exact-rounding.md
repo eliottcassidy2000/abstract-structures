@@ -1,0 +1,5 @@
+# When a volume floor becomes the exact packing count
+
+Pack the few large items, then give the remaining small items all the bins that the volume floor permits. If the first small item cannot enter any bin, every bin has less than one small item's slack, contradicting the total reserve. A medium scale is useful when the required reserve is nearly inverse-linear.
+
+In the conditional Pareto anchor model this produces exact ceiling rounding with error O(k^(-c)(log k)^2) for every c<1. One observation conditioned to exceed a threshold supplies a bounded density modulo one and controls the terminal reserve. [Proof](https://github.com/eliottcassidy2000/math/blob/6d2429bfdc5829145db0dd55cf4190107c75dab4/research/gilbreath_pareto_anchor_exact_rounding_near_inverse_linear_rate_20261214.md). The fixed-menu sieve limit comes first; this is not a claim about dynamically selected marks.
