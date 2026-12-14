@@ -1,0 +1,5 @@
+# A Lucas defect can pay only after its address, and can be absorbed at later scales
+
+A wall-bit defect at j acts on prime signs by the shifted Lucas column [j+1 is a bit-subset of rank]. To test a rank band with exponents u<v, absorb all columns with j+1<=N^u into the comparison template; their combined period divides one dyadic power at most 2N^u. Columns with j+1>N^v vanish in the band. The off-anchor sign-race lower bound thus forces each fixed band above the original template period exponent to supply its own defect and its own Lucas weight. A bound on total weight alone would let one low-popcount address pay for many scales. This is a parity result, not an integer-height certificate.
+
+Read with [prime-sign periodic Hamming obstruction](gilbreath-prime-sign-periodic-hamming-obstruction.md) and [dyadic shift first mismatch](gilbreath-dyadic-shift-first-mismatch.md). [Proof](https://github.com/eliottcassidy2000/math/blob/1c26c8d15fa6bdd8eee1982fa507a27746231595/research/gilbreath_wall_template_defects_in_every_power_band_20261214.md).
