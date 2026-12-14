@@ -1,0 +1,7 @@
+# Wild Kummer kernel persistence
+
+**Carrier:** the finite Kummer classes of split Tate periods over a p-adic field K. **Mark:** the cyclotomic line and fixed target of the Weil pairing. **Read:** restrict the level action to wild inertia. **Defect:** a cyclic group of unramified Kummer classes. **Move:** compare at a higher level, then reduce. **Composition:** it is the image of the upper blind group in the lower one, not merely the size of either, that controls recovery.
+
+Let R count the p-power root levels in the maximal unramified extension and r those in K. At target depth j, if r>0, exactly max(0,R−j)+min(j,r) further wild levels recover the comparison class for full Galois at depth j; if r=0 nothing is lost. The first max(0,R−j) levels may preserve the whole defect. A diagonal subfield of a ramified/unramified pair has r=1 and R=2, so one blind digit persists through two additional depths before disappearing.
+
+[Proof, sharp example and 7,020 finite checks](https://github.com/eliottcassidy2000/math/commit/1246e6ef1592de8fee0a40ad795d05f769130cbf). Compare the [Tate thickness card](../../concepts/tate-thickness/README.md), [residue-tree precision](../../concepts/residue-tree-precision/README.md), and the distinct [cyclotomic-line lookahead](https://github.com/eliottcassidy2000/math/commit/b29cf14ed05d1156541550ff3846ada4df8a4495). This recovers a finite local comparison class, not the exact comparison map or an absolute shtuka.
