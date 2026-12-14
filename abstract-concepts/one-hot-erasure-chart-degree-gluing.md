@@ -1,0 +1,7 @@
+# The degree cost of gluing named erasures
+
+On a one-hot family of marked charts, a global degree-d Boolean polynomial has a shared degree-d part. Each local correction can have degree at most d−1, because its chart indicator costs one degree. Test the residual of the shared candidate modulo the span of the allowed lower-degree corrections. If every chart separately has degree d, degree d+1 always suffices; the extra degree can be necessary.
+
+[Exact example and replay](https://github.com/eliottcassidy2000/math/blob/b38695359495d0abe62abf6a66fe5c5d69f38ec2/research/nemenyi_gilbreath_cap14_erasure_degree_gluing_20261214.md): six mixed Gilbreath half-gap taps have quadratic checksums in every erasure chart, but the system that also takes the erasure indicator as input has exact joint degree three. At one eight-tap bank used without the erasure indicator, degree three also suffices and degree two fails. This separates polynomial-chart compatibility from read counts, and never assumes the strips occur as consecutive primes.
+
+Related carriers: [Exact versus noisy traces](../concepts/exact-vs-noisy-traces/README.md), [simultaneous tame returns](frobenius-joint-tame-return-character-and-digit-budget.md), and the [four-bit Hadamard/Fourier sidecar](https://github.com/eliottcassidy2000/math/blob/6b26d73e1b255b52b9a168c48c45a80008453ca7/01-canon/theorems/THM-3396-four-bit-pairwise-independent-fourier-cone.md). This is a finite gluing test, not a global descent construction.
