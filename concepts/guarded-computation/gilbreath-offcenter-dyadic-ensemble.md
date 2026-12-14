@@ -7,3 +7,7 @@ Here is the common approximation. Split the highest ℓ=ceil(3 log₂ k) dyadic 
 Their total mean weight is at most (ℓ+1)s/d=O(m log k). Thus with probability tending to one their total weight is at most m (log k)^2. On that event the upper and lower simplex bounds are both (1+o(1)) C s^d exp(−dz/s), uniformly. On the whole bank the normalized weight ratio is uniformly bounded: compare the upper bound with exp(−dz/(s+δ)); for z≤s the difference from exp(−dz/s) is bounded by exp(dδ/s)=1+o(1). For z>s the actual weight is zero. Hence the unnormalized ratio tends to one in L¹ of the tilted product law. Renormalizing proves joint total variation for the growing bank relative to its k-dependent independent geometricals. Its fixed marginal limits follow from dm/s→1/β and d·2^(k−j)/s→2^(−j)/β.
 
 So checking the largest few dyadic letters does not detect the crease chosen by the Mersenne letter in the limit; the coupling is only in the remaining aggregate deficit. This is the combinatorial partition ensemble, not a statistical claim about prime gaps.
+
+## Sharp bank-size threshold
+
+[The Gaussian bridge proof](https://github.com/eliottcassidy2000/math/commit/b57e99f29ab5e8dcb322162a0153d5ba14b3db37) moves the simplex tangent to the typical remaining budget. A sublinear bank has product law in total variation; a fraction ρ retains one aggregate Gaussian direction with variance 1−ρ. The likelihood depends on this weighted sum exactly. At full asymptotic fraction the TV separation tends to one.
