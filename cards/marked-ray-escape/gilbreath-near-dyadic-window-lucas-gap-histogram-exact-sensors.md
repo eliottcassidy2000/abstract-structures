@@ -1,0 +1,7 @@
+# Count a shared Sierpiński chart via complementary gaps, not bounding boxes
+
+**Map.** A target window ending at 2^S−1 thickens the allowed complementary Lucas submask addresses in each column. A vertical jump 2^j−U contributes its length capped by the window width W. Over all columns the free high bits give multiplicity 3^(S−1−j) to each jump of length 1 through 2^j. This prices the eligible centers for *every* width, not only dyadic widths.
+
+**Exact parent overhead.** To obtain the required lower residues, take the union of the two parent sets, not their parity difference. At a parent column i>0 the two complementary submask families merge into high blocks with low interval [0,2^v₂(i)]. The center-gap and parent-interblock-gap histograms agree off the dyadic jump lengths. At width W=2^b the number of extra cells beyond the centers is exactly W(3^(S−b)+1)/2. At the sixteen targets ending in 4095 the whole stipulated lower chart has 2,060,296 cells, rather than three times the 2,007,800 centers. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/d12ec308a179383e6387d5e81bc92f6ba4cdb370/research/hardy_gilbreath_arbitrary_width_dyadic_window_exact_sensor_chart_20261214.md).
+
+**Boundary.** This is the size of the specified exact residue stencil, not a lower bound for arbitrary compressed observations or a count of the active sign bits. The full chart can be shared even when the precise active-sign ranks at the next bit differ greatly.
