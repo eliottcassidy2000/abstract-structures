@@ -1,0 +1,3 @@
+# Equal-support fold difference measures can have separated entropy dimensions
+
+[Proof](https://github.com/eliottcassidy2000/math/commit/738421ca11b5114fd06ae419eeda6a75bf1e8903) · [Total zero fibre](./gilbreath-zero-fibre-versus-connected-band.md). Two base-eight driver orders give the same difference support but singular natural difference measures with dimensions in disjoint ranges (0.99433,0.99852) and (0.88521,0.98482). The sole tail carry averages neighboring cyclic counts. Condition it away for a block lower entropy bound; keep it for a block upper bound. The uncertainty is at most one bit per block, giving a computable dimension without inferring mass from support. This is a supplied-word statement.
