@@ -1,0 +1,3 @@
+# Replacing a one-hit lattice cell by a Poisson cell raises threshold loss
+
+[Proof and finite replay](https://github.com/eliottcassidy2000/math/commit/7a9257e746684850f17b244f5999a3a3824050ca). At matched intensity and low Bernoulli survival η, the Poisson endpoint profile is larger by η times a strictly positive integral of a tent around the threshold. Centering continuum positions within each cell costs o(η), even for the kink of the absolute loss: the linear term has conditionally vanishing leading mean and the residual lives near a non-atomic threshold. The correction comes instead from two hits in one small cell. This is a comparison of model limits, not an endpoint error rate for primes.
