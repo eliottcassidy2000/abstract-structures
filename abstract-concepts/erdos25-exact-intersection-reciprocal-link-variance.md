@@ -1,0 +1,5 @@
+# Erdős #25: group variance by the exact common prime face
+
+For row weights xᵤ=1/√u, compatible joint mass factors into xᵤxᵥ times a product Toeplitz kernel on common exponents and one-sided weights off the intersection. Group pairs by their **exact** common support I. For the off-face fiber sums, Cauchy–Schwarz turns weights p^(−e/2) into reciprocal link weights 1/(p−1). On the common face, the ℓ¹ convolution mass bounds the ℓ² norm. The two factors have different jobs; disjoint supports have zero covariance.
+
+[Density theorem](https://github.com/eliottcassidy2000/math/blob/8b43581f152dab66d840098dcd1d401528b0d231/research/erdos25_overlapping_prime_supports_reciprocal_links_20261214.md): bounded support size and uniformly bounded reciprocal links imply Var Z=O(E Z) after conditioning on the finite core, hence Haar and natural avoidance densities agree with arbitrary activation delays. For pair supports this allows unbounded degree and cycles, including p<q<p². It is not a theorem for unrestricted residue systems.
