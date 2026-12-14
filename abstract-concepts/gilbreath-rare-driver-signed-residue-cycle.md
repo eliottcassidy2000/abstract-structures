@@ -1,0 +1,5 @@
+# A rare-driver reset clock on the signed residue cycle
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/de88b8c71e36d1b83d9e167cd9312eee6bdca0e3/research/ramanujan_gilbreath_critical_residue_cycle_reset_20261214.md) · [Parity endpoint](https://github.com/eliottcassidy2000/math/commit/377e294c419103f5ed500f08e8f8c44f61a78a92) · [Deterministic sign obstruction](https://github.com/eliottcassidy2000/math/commit/a5ea12a100a48bd7718edffddfb062a402403826).
+
+Most drivers are multiples of fixed q; other residue classes occur with total probability asymptotic to λ/C. Fast mixing washes out the actual center and its sign, but not its sign orbit modulo q. Rare jumps induce a symmetric walk on the cyclic group followed by the sign quotient. A two-height bank is killed only at orbit zero, at rate q. At any fixed radius, retain that same orbit together with radius; an interior fold updates both registers. For rare jumps of unit residue the limiting pair mean is 1+r(q−r)/λ. This is a supplied iid law, not an actual prime-tape model; no claim about exchanging the wide-radius limit is made.
