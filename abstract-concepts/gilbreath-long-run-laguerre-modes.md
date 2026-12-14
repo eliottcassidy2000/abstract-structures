@@ -1,0 +1,7 @@
+# Long balanced runs: Laguerre modes after the first corner
+
+The [Volterra transfer](gilbreath-periodic-direction-volterra-span.md) uses the top mode of V^a(V*)^a to price long constant-row Gilbreath direction tapes. The [fixed-index spectral proof](https://github.com/eliottcassidy2000/math/blob/f7e095230e43812ab4ff72d8a67c9020d2351741/research/gilbreath_long_balanced_runs_laguerre_spectral_ladder.md) separates growth from relaxation: the latter reads the small modes that the rank-one limit hides.
+
+Rescale input and output at opposite endpoints. The symmetric normalized kernel is (1−(u+v)/a)_+^(a−1). Its exact corner factorization into two one-variable weights and one product interaction gives a sequence of rank-one corrections. Their vectors tend to weighted monomials, but they are not orthogonal. Successive Gram determinants remove lower modes, producing Laguerre norms. For fixed j, its signed mode j has leading coefficient (−1)^j j!/(2^(2j+1) a^j); the positive loop squares the spectrum. Thus the first subleading multiplier relative to the dominant one is ~1/(16 a²) per period.
+
+**Transfer pattern:** separable corner weights → graded product interaction → Gram volume ratios → individual mode scales. This is not a statement about prime gaps, and it is not uniform in the mode index. See the [periodic phase profile](https://github.com/eliottcassidy2000/math/commit/6a7a66774115097aa46124839f482f944b07b8fb) for the complementary location law with fixed run length.
