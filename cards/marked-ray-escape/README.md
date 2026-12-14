@@ -20,3 +20,7 @@ Replay: for each unordered pair of forms in (y,x,x+y,x+3y,x+b y), take logs base
 * b=7: (141,93,93,99,93,93,99,141,99,99).
 
 This is a finite geometric seam/observer result, not an equivalence with unmarked tournaments or a global positivity theorem.
+
+## Retain the ray partition, not the ray names
+
+[Rainbow pentagon read](https://github.com/eliottcassidy2000/math/blob/f0fcdf5b59441a9baeb63446aff547c578a4b578/research/grassmann_marked_pair_graph_rainbow_pentagons_escape_aliases_20261214.md): count closed passages that visit all five rays without repeats. The ordinary fifth walk traces tie in the F₂₃ example, but the normalized rainbow counts are 76 and 74. The same signed difference appears in the scalar fifth correction coefficient for this pair and two independent pairs over F₃₇. The matches are exact examples, not a general identity.
