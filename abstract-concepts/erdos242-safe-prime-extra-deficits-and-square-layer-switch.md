@@ -1,0 +1,5 @@
+# Two extra deficits in the safe-prime short-arc inverse theorem
+
+[Proof](https://github.com/eliottcassidy2000/math/commit/ef87168c553aebcdf160929c33aa5d40f971563e) · [Cayley's initial range](https://github.com/eliottcassidy2000/math/commit/ece3a12acb3284c2cf3dd8c861188c2c54c76fcc). For a safe-prime port q=2r+1 (r≥5 prime), a fixed divisor box at deficit j=r−k, through floor(r/3)+2, misses opposite residues only when all factors are squares or their total least absolute log is at most r−1 in a single generator coordinate. The additive +2 is sharp uniformly, by Cayley's existing q=23 example at the next deficit.
+
+At the two new thresholds, a triple of distinct inverse directions buys more growth than a pair. This forces a majority direction, but at the last threshold the majority need not be a generator. Keep the two square/nonsquare layers: the spare growth budget forces all nonsquare outliers into one inverse pair whose square is the majority direction (up to reversal). Reading in that new coordinate preserves the exact integer-span certificate. This classifies fixed Type II ports, not the existence of a successful port for every prime of Erdős #242.
