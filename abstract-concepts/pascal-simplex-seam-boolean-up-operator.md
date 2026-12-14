@@ -1,0 +1,7 @@
+# Pascal simplex seams are Boolean incidence operators
+
+[Integral proof, 28 Smith replays, and the actual-prime parity read](https://github.com/eliottcassidy2000/math/blob/62c762d49a26d7b1784411b9805401f3ed0f4831/research/gilbreath_pascal_simplex_cut_boolean_up_operator_smith_20261214.md). Compare the [circular boundary](https://github.com/eliottcassidy2000/abstract-structures/blob/a3bbcc0bd110759bea566d158aab78baa4782dce/abstract-concepts/circular-pascal-staircase-boundary-smith-compression.md): it prices quadratic contacts, whereas the straight seam factors by address masks.
+
+After complementing row indices, the carry-free disk's straight replacement i+j≤2^m−1−r acts as multiplication by the sum of monomials with mask at least r in the square-zero Boolean ring. At r=2^a, a low-bit unit splits off 2^a identical high-bit blocks. A triangular *integral* substitution turns the high-bit product-minus-one into the sum of its generators; Wilson's adjacent inclusion diagonal then gives every primary torsion multiplicity. The first p^e factor appears when the high-bit count reaches 2p^e−1. Contrast the full square, which is unimodular.
+
+For a higher-dimensional carry-free simplex, flatten any nontrivial bipartition of the axes. Overlapping internal masks give zero rows or columns, and internally disjoint tuples with the same union give duplicates. After subtraction this is the same two-axis presentation plus zero padding. This transfer requires the additive simplex cutoff; it does not say the same for spheres or certify nonlinear prime signs.
