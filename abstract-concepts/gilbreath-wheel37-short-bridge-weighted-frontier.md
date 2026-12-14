@@ -1,0 +1,5 @@
+# Short bridge caps and long-gap weights after a shared lift
+
+[Prime-37 frontier](https://github.com/eliottcassidy2000/math/commit/689cdc513afeecfbf56888cb7298e87af1b0e395): for the ten marked depth-37 cones the first physical bridge cap is 42, with six labeled phase edges. Cap 44 has ten, none composable. Mixed bridges force three gaps at least 42; the five-hot to five-hot bridges force 27 at cap 44. These are necessary conditions for actual consecutive-prime occurrences above 37; sharpness is wheel-only.
+
+**Mechanism:** enumerate low-cap arcs before introducing the next prime, then keep only joint endpoint lifts and scan the old arc at each surviving phase. Record the counts of large holes, not just the maximum hole. Distinct holes of length at least 42 cannot merge under cap 44, which transfers the wheel obstruction to actual primes. This extends [joint two-prime cuts](gilbreath-wheel-two-prime-bridge-update.md) and the [through-23 weighted moat](https://github.com/eliottcassidy2000/abstract-structures/commit/59db6fc1c5b23dd1832b280c2132533e2578fca0). It does not control the whole Gilbreath triangle.
