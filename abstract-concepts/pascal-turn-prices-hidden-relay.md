@@ -1,0 +1,9 @@
+# Price the two sides of a relay before asking for higher-order data
+
+**Look up by:** situated relay; first-visible gate; mixed sign order; two independent turns; degree versus individual visibility.
+
+Given a single named target coefficient in a signed Pascal triangle, a specified gate cuts the contributing paths into two segments. Each segment pays either its unmarked binomial's 2-adic valuation or one extra sign bit to mark a turn and split into two pure-direction segments. The optimization separates across the gate. At mod 32 with an odd half-source, the first sign that matters only at degree three needs two side binomials divisible by 4, each requiring at least four steps. Depth eight is sharp, including on actual consecutive-prime cones with an identical named gap and all lower-order-visible signs individually matched. [Proof and three fixtures](https://github.com/eliottcassidy2000/math/blob/223336c39ccc3cfa7e640de3268141a95d4615b2/research/fermat_gilbreath_cubic_only_gate_sharp_depth_actual_primes_20261214.md).
+
+**Preserved:** minimal attainable coefficient valuation containing the marked relay, with all layers available. **Lost:** whether a frozen sign change can be effected on the actual prime tape, whether multiple named sources cancel, and whether a thin dyadic bank contains either turn. For the latter, compare [Euclid's endpoint compression](https://github.com/eliottcassidy2000/math/blob/b11f39cc17d57e4f4d0d8cd7479a2be0daa5421e/research/gilbreath_dyadic_all_precision_endpoint_certificate_20261214.md).
+
+**Distinguish from:** a pure cubic gate cube; a global vertex cut; affine parity-query rank; the Hadamard lift with its situated lower chart. All have different supplied observables. Next test: weighted source cancellations at depth ≤7, or whether the actual prime-2 wall's named source strips ever avoid the first relay bit for all large dyadic times.
