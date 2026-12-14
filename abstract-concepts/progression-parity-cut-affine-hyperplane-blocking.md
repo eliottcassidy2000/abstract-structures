@@ -1,0 +1,7 @@
+# Progression parity cuts detect affine hyperplane blocking
+
+Fourier over a characteristic-two extension turns triangle-incidence constraints for (A_x,B_(x+t),C_(x+2t)) into three-column Vandermonde matrices with row labels χ(t). A projective direction contributes binary marks precisely when its projection of the shift set uses fewer values than the full ternary line. [Exact proof, weights and replay](https://github.com/eliottcassidy2000/math/blob/251f80a63cad4b40843214662973365606fcdc3a/research/erdos600_progression_cube_and_norm_lift_exact_parity_weight_spectrum_20261214.md).
+
+**Exact dictionary over F₃:** a nonzero even mark below half the vertices exists if and only if the shift set misses some affine hyperplane. A one-value projection gives a mark of weight 2n/9, and a two-value projection one of weight 4n/9. A set meeting every affine hyperplane leaves only two-part marks. Thus the exact obstruction is affine hyperplane blocking, not merely a dimension bound on the kernel.
+
+**Contrasting carriers:** The binary-shift ternary cube misses coordinate hyperplanes and has a dimension-2+2k mark code with minimum weight 4n/9. The paraboloidal norm shift meets every hyperplane and keeps only the constant-part marks, even in synchronized powers. Its rich [repair palette](https://github.com/eliottcassidy2000/math/blob/e9184efb96ea43e565808836ff804884c146c4be/research/erdos600_norm_repair_maximum_cliques_unique_sink_cubes_20261214.md) nevertheless admits a large joint insertion reservoir. Affine blocking obstructs one repair mechanism, not all graph gains.
