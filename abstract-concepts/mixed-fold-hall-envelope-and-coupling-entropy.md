@@ -1,0 +1,5 @@
+# Marginals give a sharp threshold envelope, not the mixed histogram
+
+At the final absolute difference, the union of far-neighbor sets for any left group is determined by its two extreme heights. Hall deficiency then gives the exact minimum near count from two interval counts, and sorted greedy matching gives the maximum. Extra marked prohibitions can narrow the envelope. In the two-height example the histogram is a discrete derivative of a balanced assignment word; inversion shows that even two constant marginal runs can hide Ω(2^d) bits across arbitrary couplings. This is a lossless capacity bound, not a lower bound for one prescribed affine coupling.
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/commit/50fcc2d6d2c837d8ab0b61f9a1afb9ed077a1420) · [Mixed prime-wheel holes](https://github.com/eliottcassidy2000/math/commit/cac29d044a0ed4950e33bd9f4573f4487d8d22cc) · [Shared branch memory](./common-driver-full-branch-memory.md).
