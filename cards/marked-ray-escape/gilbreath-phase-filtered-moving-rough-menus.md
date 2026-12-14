@@ -1,0 +1,5 @@
+# Pinned phase makes a bounded wheel-filtered menu admissible
+
+Start with a raw k-address menu that may be inadmissible. Pin a reduced phase of a wheel containing primes through k+1, and discard addresses visibly divisible on that phase. No outside prime can be saturated by at most k+1 forms. A weighted sieve can then protect the **entire surviving menu** on the same genuine launch: all marked labels composite and rough, finite short prime tape blank. The addresses may move polynomial distances and vary arbitrarily by polylogarithmic macro-block and phase. [Proof on main](https://github.com/eliottcassidy2000/math/blob/acdf18716897070caff42a5899a49562d8c5be4f/research/gilbreath_phase_filtered_moving_rough_menus_20261214.md).
+
+The new uniformity comes from splitting the collision product at the tape scale. Larger factors contribute only o(1) even for distant marks, while shifted small-divisor weights have a translation-uniform first moment. This allows any fold-dependent choice from the surviving finite menu; it does not show that the true hot fold fits such a menu.
