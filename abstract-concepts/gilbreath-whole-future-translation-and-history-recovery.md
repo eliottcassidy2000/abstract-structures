@@ -1,0 +1,7 @@
+# Fixed-cut history differences give periodic noise channels
+
+The [arbitrary-history covering result](https://github.com/eliottcassidy2000/math/commit/6e24b7890ecc16780e9ba74c22de0a10573f78d4) and [product-noise cut](https://github.com/eliottcassidy2000/abstract-structures/commit/5f58e829c37c78418032d593bc1a4b9e0ec8cf78) price a forecast from a known history. To infer an unknown past, keep the entire future but condition on the visible first 1. The Pascal involution reduces a fixed-cut history disagreement to repeated XOR shifts of independent divided-even bits, with period the least power of two at least the cut length. At dyadic cuts they repeat the raw disagreement word itself. Averaging over the geometric stop produces closed symmetric KL and Hellinger formulas.
+
+Recovery of the first K raw bits from independent future episodes at a dyadic cut costs order 2^K log(1/error)/(1−2q)^2. The same bit can be revisited later, but only through an exponentially thinner gate; geometric per-bit costs remove a spurious log K penalty. This is history inference. It differs both from forecast-state covering and from the [asymmetric zero-run phase shear](https://github.com/eliottcassidy2000/abstract-structures/commit/5cee4d1729fc81c9591afb5c7a6a7ab6e0c55c1b), which moves the cut.
+
+[Proof and exact block-identity replay](https://github.com/eliottcassidy2000/math/blob/f40cfc3f63abd51d84a78cdf69213fd881f20ce3/research/gilbreath_whole_future_history_translation_and_episode_cost.md).
