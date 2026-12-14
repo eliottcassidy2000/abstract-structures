@@ -8,3 +8,5 @@
 - **Scope:** a finite shared-frame comparison. No canonical joint Frobenius or absolute shtuka is constructed.
 
 [Proof and replay](https://github.com/eliottcassidy2000/math/blob/33792c5c47bfca2ea58bad9ce011a29cafde379d/research/grassmann_common_image_norm_prime_power_reversal_20261214.md). Compare [the modular Fano seam](fano-modular-joint-return-rank-and-shared-seam.md) and [rotation-period prime-power counting](rotation-period-prime-power-count-compression.md): norm blocks pay stabilizer order, whereas weighted counting pays orbit length.
+
+**A sharp failure outside the common-image charts.** In the [triangular class-two Artin carriers](https://github.com/eliottcassidy2000/math/blob/648a3469efe011d08e6ff49a1fc0f8d457a892c2/research/triangular_artin_full_norm_smith_three_precision_reversals_20261214.md), the same probes at all precisions give three reversals at p=2 and first arity at least five (one reversal for odd p). The signed orbit-size differences come from the triangular rank recursion, not from a low–middle–high three-band ordering. This is a counterexample to transporting the one-reversal conclusion along the Smith-block dictionary alone.
