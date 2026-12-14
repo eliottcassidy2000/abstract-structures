@@ -1,0 +1,5 @@
+# The greatest legal gap can carry arbitrary lower labels
+
+A delayed index-two sign quotient has one phase rectangle per stable level. Horizontal and vertical arithmetic triples tile it except for a corner of size 1, 2, or 4. A vertical pair in that corner can feed *any* target exactly s−1 levels below, the largest gap the band permits. On each residue rail, the reserve demand transfers modulo three. The only special case is the 2-by-2 corner, where one extra triple's worth of reserve lets the schedule continue.
+
+This makes the symmetry loss bounded independently of tower depth for every delay s≥2, contrasting with the extensive loss at s=1. See [proof and phase-grid replay](https://github.com/eliottcassidy2000/math/blob/c53458eec1b485850b91f7016589a2ee79a5721d/research/ramanujan_schur_signed_arbitrary_delay_bounded_loss_20261214.md) and [the finite-band theorem](sign-quotient-schur-finite-band-and-delay.md).
