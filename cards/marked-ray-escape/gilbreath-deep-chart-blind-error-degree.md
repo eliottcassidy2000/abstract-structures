@@ -1,0 +1,3 @@
+# Glue decoder equations across every error neighborhood
+
+Signed components decide whether any one-bit checksum works; monomial evaluation on their equality and inequality rows decides the smallest algebraic degree. On the cap-14 depth-45 width-10 Rule 90 chart, eight six-tap supports repair a blind wrong bit and each requires a quartic. A certified seven-tap whole-gap layout is cubic. This is not the flagged-erasure chart or a prime wall result. [Replay](https://github.com/eliottcassidy2000/math/blob/e7cec8d9538b7a35f70be660410a063a4b8c2571/research/gilbreath_cap14_blind_wrong_bit_quartic_optimum_20261214.md).
