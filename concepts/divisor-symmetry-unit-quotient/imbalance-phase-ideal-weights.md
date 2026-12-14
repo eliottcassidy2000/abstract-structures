@@ -1,0 +1,5 @@
+# Imbalance phase changes ideal weights
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/35ab5c14620312ab180577b224f6192d301a4298/research/gilbreath_unequal_ramp_ramified_norm_mean_and_cap_constant_20261214.md). For unequal peak pairs, retain the imbalance h=b−c before counting norms 2−h². Pair divisors below h, then average each root lane together with the fixed class modulo M. Split-prime root classes acquire extra small divisors; mod 7 the two root classes carry 13/6 times the leading ideal count of a nonroot class. At the ramified prime 2, the even-class excess is exactly canceled by the ideal multiplicity discount. A dyadic cap band is narrower than the next positive norm-one unit ratio, so each ideal contributes at most one marked peak pair before interval weighting.
+
+**Reuse:** if an additional wheel restriction fixes a phase, replace uniform aliquot weighting by marked harmonic local factors. Scope is fixed modulus and a count before wheel filters or cap-interval overlap, not an asymptotic for caps and not prime occurrence.
