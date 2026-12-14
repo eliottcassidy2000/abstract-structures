@@ -1,0 +1,7 @@
+# Tame Tate counts reconstruct a cyclic subgroup
+
+**Carrier:** the finite Kummer module over an unramified cyclotomic base. **Probe:** a cyclic radical extension. **Read:** a maximal torsion count is exactly the incidence test that the cyclic probe subgroup contains the hidden class. Intersect positive probes to read the full cyclic subgroup, even though one count over the base reads only its order.
+
+**Exact ambiguity:** over a finite local field of residue characteristic p the all-tame count orbit is (m,ω)→(p^h m,ω^(p^h)). A paired unmarked system restricts h to even values. If the known residue unit has even Frobenius orbit length, there is no extra thickness information in the pairing; with odd orbit length there is one bit. [Proof and finite banks](https://github.com/eliottcassidy2000/math/commit/cc953912829dfd4b4187b119722534f836585380). Compare Hadamard's [paired tier](https://github.com/eliottcassidy2000/math/commit/3e370b8beaefa74bcb2357021bb54444c4575f36) and the [larger residue field](https://github.com/eliottcassidy2000/math/commit/df70bd890130d166b40c7e4626f98c2c06ba4739).
+
+**Transfer prompts, not identities:** the junction-tree separator retains a parity correction after aggregation; the Petersen cofiber asks whether richer fixed-cell reads recover more than dimension; one-mass proximity points to that single shared scalar rather than independently fitting valuation and residue. No global height estimate follows.
