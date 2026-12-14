@@ -67,3 +67,4 @@ One canonical directory per mathematical mechanism; add related experiments and 
 - [The Hölder ladder for profinite anchor collisions](../abstract-concepts/erdos25-profinite-collision-holder-ladder.md)
 - [Exact Catalan popcount degree barrier](../abstract-concepts/catalan-tree-popcount-exact-degree-barrier.md)
 - [Logarithmic Catalan support on a subcubic tree](../abstract-concepts/catalan-subcubic-tree-logarithmic-support.md)
+- [Sharp one-sixth cap for pair guards on five-prime rows](../abstract-concepts/fractional-pair-guard-one-sixth-five-rows.md)
