@@ -1,0 +1,3 @@
+# Intermediate augmentation images recover marked orbit counts
+
+An orbit of size p^r for an elementary abelian p-group contributes (1+t+⋯+t^(p−1))^r to the augmentation-layer polynomial. The top norm sees only free orbits, whereas the intermediate image ranks recover the full size distribution. Reduction modulo the pth cyclotomic polynomial gives the common fixed count. Repeating on marked subgroups and inverting the subgroup lattice recovers the entire finite action. [Proof and Grassmann circuit replay](https://github.com/eliottcassidy2000/math/blob/7ea33f3ad9dc2ebec6e794d7db51b4050fa0d172/research/grassmann_circuit_radical_filtration_restores_fixed_return_count_20261214.md). This is a finite modular shared-frame invariant, not an absolute shtuka.
