@@ -1,0 +1,7 @@
+# Rowwise curvature shares a two-factor stencil
+
+If the signed diamonds have constant holonomy across each comparison row, that row is either flat or alternating (the choice can change by depth). Move the alternating sign operator J past the spatial shift using SJ=−JS. The complete transport, up to output signs, becomes (S−1)^A(S+1)^B. In the all-alternating chart it reduces to stride-two Pascal factors; in depth 2p^j at the odd place p only endpoints survive. An actual depth-six consecutive-prime chart verifies the coefficient pattern (1,0,−3,0,3,0,−1).
+
+On an all-multiple strip the factors divide a prime-power-period shift. The prime wheel forces the drift to vanish on a long strip, hence periodic prime labels themselves. The spectral veto therefore prices either nonmultiples or **changes of diamond holonomy within a row**; below square-root rank the joint count is at least order log N/loglog N on a fixed power band. It is a disjunction, not a longest-run bound. An all-multiple strip may pay entirely in curvature changes.
+
+[Proof and actual-prime check](https://github.com/eliottcassidy2000/math/blob/869fa612aa9e6e647e74b4078666081f40daea67/research/gilbreath_odd_prime_row_curvature_period_veto_20261214.md).
