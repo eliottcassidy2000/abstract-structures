@@ -1,0 +1,5 @@
+# Exact Frobenius lift iff each unramified component has one p-rail
+
+For finite abelian G split off its p-group H. In each unramified factor of Z_p[G/H], the prescribed residue seed must be zero or one H-monomial times a scalar. Its exact lift is unique: replace that scalar by its Teichmüller lift and retain the H mark, independently in each factor. Fourier reduction of a normalized torsion unit gives integer coefficients, then Parseval forces one monomial. Width 36 has exactly 16,445 binary seeds that pass, though the nearest-neighbor stencil fails. [Proof and finite rejection bound](https://github.com/eliottcassidy2000/math/blob/e748b2a1bd7a198e1394192694c2d4a62911218f/research/rule90_arbitrary_stencil_frobenius_lifts_abelian_group_rings_20261214.md).
+
+The stronger global integral model allows only zero or one signed group monomial, by complex Parseval on the finite character dynamics. Local comparison charts with a good lift therefore need not come from one integral stencil. This is a sharply formulated test object, not an absolute shtuka construction or a prime inequality.
