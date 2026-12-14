@@ -1,0 +1,3 @@
+# Almost all primes have the nearest possible first denominator
+
+For fixed residual cap M≥3, the single-antipode tests give an exceptional bound X/(log X)^κ, where κ=1+Σ1/φ(m) over m≤M with m≡3 mod 4. Forbid the additional class p≡0 mod each auxiliary prime when counting prime inputs; that adds exactly one to the sieve dimension. M=3 gives x=ceil(p/4) outside O(X/(log X)^(3/2)) exceptions. On the p≡1 mod 4 side, the corresponding row fails exactly when p≡1 mod 12 and all prime factors of (p+3)/4 are 1 mod 3. [Proof](https://github.com/eliottcassidy2000/math/blob/5bf43f3ea3bcf58e3337b3f76938a6b0ab773f14/research/erdos-straus-fixed-window-prime-aware-sieve.md). The characterization is for this row only, not for failure of the conjecture.
