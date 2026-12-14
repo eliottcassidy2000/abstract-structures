@@ -2,9 +2,9 @@
 
 Extend the [mod-four marked-fold identity](https://github.com/eliottcassidy2000/math/commit/27ca02f81b3d81c25670c184265231853a5e4526), using a single forward chart rather than separately reflecting the second endpoint. For a row x of length n write W_n(x) for left endpoint sum minus right endpoint sum under **linear** differences Lx_j=x_j−x_(j+1), through the final cell (which cancels). It is a linear functional; its coefficients, indexed from j=0, are
 
-    W_n[j] = (−1)^j binom(n,j+1) − (−1)^(n−1−j) binom(n,j).
+    W_n[j] = (−1)^j binom(n,j+1) − Σ_(h=0)^j (−1)^h binom(n−1−j+h,h).
 
-This is the signed hockey-stick sum on each endpoint, including the canceled final cell. Equivalently W_1=0 and W_n=e_first−e_last+W_(n−1)L.
+The left endpoint gives the ordinary hockey-stick sum with fixed sign (−1)^j. For the right endpoint the contributing depths are n−1−j+h, with sign (−1)^h, so that sum cannot be replaced by the reflected left sum. Thanks to the [independent correction and asymptotic](https://github.com/eliottcassidy2000/math/commit/481c78238c693803b359f8afa797e34d98fcdfff). All of the counts below used the recurrence, which is unchanged. Equivalently W_1=0 and W_n=e_first−e_last+W_(n−1)L.
 
 For the actual difference rows x^u define the nonnegative marked excess g_u[j]=max(0,x^(u−1)_(j+1)−x^(u−1)_j). Then x^u=Lx^(u−1)+2g_u and the exact signed merger charge is
 
