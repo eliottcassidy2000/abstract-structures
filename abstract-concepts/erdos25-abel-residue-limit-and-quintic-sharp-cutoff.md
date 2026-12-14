@@ -35,3 +35,7 @@ Indeed 30W_p−11p=a_p+O(1), so Chebyshev bounds the branch error by O(X). If α
 ## Delay-only preservation of all chart peaks
 
 [Freeze-and-release reduction](https://github.com/eliottcassidy2000/math/blob/e0023e34380a5f3d378261c828105f36e82615b7/research/erdos25_delay_only_exact_lower_upper_reduction_20261214.md): modifying only auxiliary activation times, without removing any congruence, produces Haar as a lower cutoff and preserves every original joint logarithmic limit across charts. For one board it keeps the exact original upper density. Existence of the actual-indicator Abel limit remains equivalent to density; this reduction supplies neither positive excess nor its impossibility. The pinned original problem activates at the modulus, so only the separate subfamily extraction directly returns a legal original instance.
+
+## Floors on overlapping charts
+
+A vector of future-minimum loss reserves prevents a post-release dip on every chart at once. Stopping at the first crossing protects all finite prescribed floors, attains at least one nontrivial boundary coordinate, and retains every old joint limit. It does not independently prescribe all chart minima. [Vector proof](https://github.com/eliottcassidy2000/math/blob/52a4aceebecdabc3abd0051f12587d6b00d31433/research/erdos25_simultaneous_chart_floors_by_future_surplus_20261214.md).
