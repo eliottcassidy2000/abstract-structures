@@ -1,0 +1,5 @@
+# Actual prime tails do not retain a shared driver under long translations
+
+Keep actual prime positions instead of just the residue or fold record. The two-form sieve gives a uniform upper bound on real-prime overlap under any nonzero translation in the search range. Comparing its local weights to the dimension-two baseline retains the arithmetic price of primes dividing the displacement. Conversely, grouping source primes by a small primorial gives a shift attaining the same order, without any lower-bound sieve on a fixed shift.
+
+[Proof, fixed-piece alignment extension, and finite replay](https://github.com/eliottcassidy2000/math/blob/48a2257e94695f1ddd7a77233cb2e08f33a0c51f/research/weil_gilbreath_actual_prime_tail_sharp_translation_overlap_20261214.md). On dense bands the strongest translation retains a fraction of order loglog X/log X, even if chosen after seeing the data. Guth–Maynard gives dense bands at length X^(2/15+ε) for almost all starts. A modular fold transcript, a short repeated tail, and a contiguous parity or divisibility run are different objects.
