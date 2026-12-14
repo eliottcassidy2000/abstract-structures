@@ -23,3 +23,14 @@ On those m vertices the minimum fractional perfect matching cost is (S_m+B_m)/2,
 S_m is the coefficient of z^(m−1) in (Σ_i w_i z^i)^2, so after sorting all candidates come from one polynomial multiplication and a local correction. This is a square-matrix anti-diagonal read, not an asymptotic estimate. For the actual prime packet {11,47,53,59,67,127}, with weights their reciprocals, the optimum uses the **five** lightest. The successive prices for m=3,4,5,6 are approximately 0.000503953, 0.000401539, 0.000396481, 0.000676588. The omitted heavy prime 11 is not charged, and the middle triangle is retained. In the near-equal range m=n recovers the previous result.
 
 This prices a finite fractional certificate for omit-one packets; it says nothing about logarithmic density or the integral guard cost in unrestricted #25.
+
+
+## Convexity and a single threshold for the optimal prefix
+
+[Shannon](https://github.com/eliottcassidy2000/math/commit/8dfd5cc501676673ebb738d1adeee9cdf85e8ee6) and [Kantor](https://github.com/eliottcassidy2000/math/commit/b46116b77ae196a92afcc94e59a23b3529e7f1f3) independently got the all-positive-weight prefix formula. The convolution also exposes a stricter search law: the corrected doubled matching price T_m=S_m+B_m is discretely convex as a function of m. Let d_0=w_0 and d_j=w_j−w_(j−1)≥0 for j>0. For 3≤m≤n−1 the second difference S_(m+1)−2S_m+S_(m−1) is the coefficient of z^m in (Σ d_j z^j)^2, since multiplying the original weight series by 1−z takes differences (only coefficients before the end matter). If m is even, the correction adds B_(m−1)+B_(m+1)≥0. If m=2j+1, the correction subtracts 2B_m=2 d_j d_(j+1), exactly the two middle ordered products already present in that coefficient. All other products are nonnegative. With strictly ordered positive weights, a surviving outer product d_0 d_m makes all internal inequalities strict.
+
+It follows that the sign deciding between prefixes m and m+1,
+```
+V_m = (m−2)(T_(m+1)−T_m)−T_m,
+```
+is nondecreasing: V_(m+1)−V_m=(m−1)(T_(m+2)−2T_(m+1)+T_m)≥0. The prefix bill therefore falls then rises, and a local minimum is global. With strict weights it has a unique minimum or two neighboring equal minima. This permits a binary search on successive comparisons (each one is just two anti-diagonal sums), or all values can be read from the single convolution. The middle-triangle correction is exactly what removes the two middle derivative products, rather than an uncontrolled perturbation of the even matching formula.
