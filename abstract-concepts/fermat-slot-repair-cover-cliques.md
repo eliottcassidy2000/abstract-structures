@@ -1,0 +1,3 @@
+# Multiple repair hits force cliques in the one-hit repair family
+
+For a fixed set of obligations, if k+r−1 extra slots hit every obligation at least r times, then every k-subset of these slots is a one-hit cover. This gives a clique test in the k-uniform cover hypergraph. In the Fermat phase bank, the 221 local repair triples have no tetrahedron and the 463 local repair pairs have no triangle. The CRT join gives 17,424 exact five-slot distance-four repairs; two-error distance-five recovery needs at least nine additions, with an explicit eleven-slot extension. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/3c4d50e46162fd0b73a6a473263cf53923133023/research/fermat_phase_named_repair_census_and_distance_five_20261214.md).
