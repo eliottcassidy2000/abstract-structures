@@ -1,0 +1,5 @@
+# Shared-driver folds: silent batch diameter
+
+Use all candidate heights in one coset mod M and one common right driver b. Strictly between the extrema, b can keep the outputs in one coset only if 2(b−a)=0 mod M. The diameter loss is the endpoint clearance plus the distance of b from the actual seed set. The latter matters at half-integer lattice positions. A strict silent fold spends one whole modulus or more: with initial diameter LM there can be at most L such folds for even M, L−1 for odd M and L≥1. Complete progressions give sharp transition intervals and fastest halving. Unlike a named pair, the extremizers of a batch can change.
+
+[Proof, exact replay, and a three-block consecutive-prime fixture](https://github.com/eliottcassidy2000/math/blob/22f99262a5b536347575327c015141a690bf249d/research/weil_gilbreath_shared_driver_modular_alias_batch_exact_diameter_20261214.md). Same right tail and uninterrupted alias are essential. This does not bound contiguous runs across actual prime windows, and does not contradict many-branch examples without the silence condition.
