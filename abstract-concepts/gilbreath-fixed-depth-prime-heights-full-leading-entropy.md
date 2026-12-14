@@ -1,0 +1,5 @@
+# Exact prime-fold heights have full leading entropy at fixed depth
+
+In a dense actual-prime interval of polynomial physical length, take k adjacent true height reads at fixed depth d. Cut the input gaps into dyadic shells. The total gap mass controls the shell probabilities, while the newest-gap pivots and common-gap sieve control the largest atom *inside* each shell. Interpolating and adding the shell laws gives Shannon and Rényi entropy k log₂ log X + O(1) for 1<q<1+1/d. The geometric maximum-entropy law supplies the matching upper bound and a bounded relative-entropy comparison.
+
+[Proof and finite description](https://github.com/eliottcassidy2000/math/blob/9310729bedb318076fe48a00b3762631cf9e8c7a/research/weil_gilbreath_actual_fixed_depth_joint_shannon_renyi_entropy_20261214.md). Full leading entropy of integer heights is not uniform parity, not independence, and not a claim uniform as depth or the number of reads grows. Restricting to one residue modulo a fixed integer can cost only O(1) in this regime.
