@@ -1,0 +1,5 @@
+# XOR two sparse samples to repair a clock while preserving overlapping checks
+
+Ordinary fixed-cardinality flips can never satisfy some parity constraints. The XOR of two sparse samples is in the kernel of any rank-r check matrix with probability at least 2^−r, by syndrome agreement. Conditioning the two words costs 4^r in off-diagonal collision energy; the diagonal still has negligible mass. Against after-clock arbitrary overlapping checks and arbitrary fixed-fraction pins, actual-source frozen scalar boards retain repairs of size at most 4^r N^(1−α)exp(O(sqrt(log N))) at almost every clock, so long as r≤β log₂N with β<α−1/2. No assertion about the true board's actual signs.
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/d9c9fb3430783510f27617c519975cb56b2a4d71/research/gilbreath_short_scalar_repairs_preserve_arbitrary_overlapping_binary_checks_20261214.md) · [Parity rank ledger](gilbreath-parity-conditioned-rank-profile-bound.md) · [Sparse pins](gilbreath-sparse-flip-repair-arbitrary-fixed-pins.md).
