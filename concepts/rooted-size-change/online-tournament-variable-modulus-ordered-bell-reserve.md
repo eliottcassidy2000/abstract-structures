@@ -1,0 +1,7 @@
+# The rooted tournament has a priced online reserve
+
+A marked right boundary turns one-vertex extension into bottom-up additions and subtractions. The signs are the new arcs; the raw residue is a bijective affine read of the newborn apex modulo the current modulus. To attack any specified old row, the adversary subtracts there and adds at all deeper rows. Pascal coefficients price this charge exactly.
+
+The resulting [winning test](https://github.com/eliottcassidy2000/math/commit/56470c4980420c3d2830587bd9f68dbeec18f0be) is a list of sharp inequalities on the old boundary and a backward ordered-Bell convolution on the modulus schedule. For one old vertex and t appends, modulus M at step u costs binom(t,u) F_u times M, where F_u is the ordered Bell number. For every old depth the weights increase strictly, so putting higher moduli earlier saves reserve simultaneously everywhere.
+
+This is a finite positive-integer sign-lifting game, not a selector of Hamilton-path counts, a prime realization, or an infinite frozen lift. Compare the [Rule 30 Cartier archive](https://github.com/eliottcassidy2000/math/blob/7ec2a727e7d09d5a7e1225b5d7867c872f7b1d03/01-canon/theorems/THM-4210-rule30-lossless-dyadic-block-current-cartier-tree.md): it likewise keeps the extra boundary coordinates until the step rule has used them, and distinguishes free ambient inputs from the actual cellular-automaton trajectory. There is no transfer of one dynamic to the other here.
