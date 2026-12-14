@@ -17,3 +17,10 @@ For optimality below, a row fixes the first omitted index and the returned mixed
 | 2 | RLL | 1,1,3,2 | 1,1,4,3 | – | 1,4,1,2 | 1,3,2,2 |
 
 Replay each entry by dropping the first/last gap at an endpoint omission, and merging the two adjacent gaps at an interior omission. This is a finite adversarial lower certificate, not an estimate from a search. The open query-design question is whether three fixed omissions suffice at every m; three adaptive ones already suffice.
+
+
+## Necessary form of a fixed three-query certificate at every size
+
+For every m≥4 any fixed certifying family must contain **both endpoint omissions**, even if only strictly mixed masks are considered. This uses the [outlier construction](https://github.com/eliottcassidy2000/abstract-structures/commit/08aebb13a06d0a16d437982a2a0e2848e8a93ead): take a tail whose gaps grow geometrically so that every selected tail wins exclusively right. Prepend a point so far left that every fold touching it wins left (only the first-column parent contains its contribution; over finitely many cones one separation beats all the sibling debits). All omissions except the left endpoint then agree on the strict mixed pattern of an all-left first column and all-right remainder. Reflection supplies the right-end witness.
+
+Two fixed queries therefore have to be exactly the two endpoint omissions. But these fail at every size: give the full pool the m gaps g_i=K(i+1)−2^i for i=0,...,m−1, with K>2^m. Both consecutive windows have the row word R,L,R,R,..., since the first differences are positive and strictly decreasing, the second unsigned differences are consecutive powers of two, and those produce strictly right comparisons at every further depth. So at least three fixed reads are necessary at every m≥4. When three fixed reads are enough, they have the form {0,d,m}; the general search is over the interior d only. Four fixed reads (or three adaptive) give the known upper bound.
