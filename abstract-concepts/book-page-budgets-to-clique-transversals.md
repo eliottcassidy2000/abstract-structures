@@ -5,3 +5,7 @@
 [Proof and explicit finite bound](https://github.com/eliottcassidy2000/math/blob/c278210ba899566f57a1b24df65415504f0ed545/research/littlewood_erdos151_growing_book_cap_and_free_edge_budget_20261213.md).
 
 [One-free-edge quadratic extension](https://github.com/eliottcassidy2000/math/blob/da9a39a1beed0b86eab3d639ba94b022793440b8/research/erdos151_one_free_edge_neighborhood_boundary.md): charging a free edge's extraordinary incidence and its degree deficiency at the same endpoint prevents the budget from paying for two link leaves. This retains the order floor(d²/2) at d≥6 even if a maximum-degree vertex touches the free edge. The marked same-coordinate idea also appears in finite Schur reserve gluing; the statements themselves are not equivalent.
+
+## A tight local budget can force a new center
+
+[Two free edges at a maximum-degree neighborhood](https://github.com/eliottcassidy2000/math/commit/9389f2dbc08bbc909dc396f215852123a43fa64f): discard isolated coordinates in the link, and exclude outside vertices incident to a free edge before counting. At the equality case the surviving link is a matching whose endpoints have equal closed neighborhoods. Changing to one of those endpoints exposes a star link and allows an extension. Keep ambient maximality: two adjacent outside vertices in the same pair bucket would make the candidate obstruction triangle nonmaximal. This is a restricted #151 bound, not its unrestricted solution. The case in which both free edges miss all degree-maximal vertices is not covered.
