@@ -1,0 +1,5 @@
+# Which palindromic wheel repairs are duplicated?
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/209c32674b48a0a9a56c9102afc05ccab928a0ef/research/ramanujan_gilbreath_palindromic_wheel_shear_overlap_rates_20261214.md) · [Mod-three marked anchor](https://github.com/eliottcassidy2000/math/commit/2f90e7a476757fc2c9fa1c8f82006d4791faf91d) · [Affine shear threshold](https://github.com/eliottcassidy2000/math/commit/378683c264fdedf80f9e12728329064b0ebc8ff7).
+
+Center the offset row and separate the missing orbit label from the shear. Over a full prime period each column is an independent finite-field coordinate; counting an intersection means multiplying allowed column sizes. In even width the leading two-shear overlaps miss different sign pairs; in odd width both omit the center. An extra labeled line cannot be hidden inside a union of four others at p≥5, so triple intersections are strictly smaller. Unlike a worst-case blocking threshold, this prices the rarity of repairs and duplicates in uniform residue-pattern space. It supplies no actual consecutive-prime frequency and no prime-3 anchor.
