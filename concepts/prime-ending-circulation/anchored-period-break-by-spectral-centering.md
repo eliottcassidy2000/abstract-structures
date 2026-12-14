@@ -1,0 +1,5 @@
+# Anchored prime-period breaks by exact rank centering
+
+**Carrier:** an anchored consecutive-prime colour word or half-gap word at a fixed modulus. **Mark:** the rank period and exact mean over that period. **Move:** subtract that mean before moving from discrete rank to a continuous logarithmic window. **Read:** retain one Dirichlet zero mode while annihilating the auxiliary pole, the constant, and all other nearby frequencies. Deep repetition would force that named mode to disappear.
+
+**Scope:** the first shift-P mismatch is O(P^(1+ε)) for every ε>0 and each fixed modulus. This rules out sufficiently late low-origin routes that force a growing anchored period with a fixed power saving. A divisible row in odd-characteristic absolute differencing does not automatically produce such a period. [Proof and wall consequences](https://github.com/eliottcassidy2000/math/blob/f6634d38d762a931c27c720304b0c7acd10e6a61/research/gilbreath_anchored_prime_colour_mismatch_all_fixed_moduli_20261214.md).
