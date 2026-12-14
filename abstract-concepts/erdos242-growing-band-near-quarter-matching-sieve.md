@@ -1,0 +1,3 @@
+# Growing-band near-quarter Erdős–Straus sieve
+
+For L=log log X, use on the order of sqrt(L/log L) disjoint auxiliary prime bands. Squaring the truncated matching sum lets every prime appear at most twice; a positive fraction of the events in each overlap component must introduce fresh primes. Those purchases pay for the growth in possible overlap shapes. The resulting exceptional count for the polylogarithmic first-denominator window is O_A(X exp(−exp(c_A sqrt(L log L)))). [Proof](https://github.com/eliottcassidy2000/math/commit/aed014cafa68c085ce95a124a90be5bdeb71310c). This exceeds every fixed log-log power in the localized exponent, not the unrestricted literature and not the all-prime conjecture.
