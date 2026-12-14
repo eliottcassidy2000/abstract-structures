@@ -1,0 +1,5 @@
+# A filtered denominator spectrum is a translated kernel
+
+Start from the [oriented prefix discount](fresh-sheet-oriented-prefix-discount.md) and the [product versus sum bound](mixed-sheet-product-vs-sum-threshold.md). Below twice the smallest large prime, even a sparse second large axis would overflow the budget. Every observation in the next denominator layer therefore has one named large carrier; all other large axes are binary and disappear from the normalized price.
+
+The [lifting theorem](https://github.com/eliottcassidy2000/math/blob/651590d6c0f78efd3d39d200711e3058a2aa393a/research/mixed_prime_top_denominator_spectrum_universal_lifting_kernel_20261214.md) keeps the old companion's exact discount as a kernel. The denominator filter survives addition of all exterior blocks, whose denominators are smaller. The only dependence on the large carrier is its translation of the kernel. Deconvolution recovers large primes from this denominator layer without observing the lower ones. The interaction bound is essential: this does not assert a single-carrier kernel at higher costs.
