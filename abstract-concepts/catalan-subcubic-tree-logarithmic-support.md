@@ -32,3 +32,18 @@ The original 2S starts as k signed powers. Pair equal coins on each given physic
 s ≥ 2n−b−3−k = n+Δ−b−3 ≥ n−3.
 ```
 This proof permits arbitrary signs in the auxiliary carry calculation, so it gives a valid lower bound on the original one-sided coin problem. It shows support at least (1/2)log₂(M+1)−3 on this explicit target and subcubic host. Exact support for W was n in a direct dynamic program through n=8, but n−3 is the proved global bound here.
+
+
+## Exact optimum n: the only one-digit loophole fails modulo 3M
+
+The explicit target W in the previous section in fact has minimum loss n and every minimum-loss assignment requires n edges. Pair at each **denomination** (across physical copies if necessary) and let s' be the number of distinct denominations used; the resulting count is bounded by (k+s')/2. For Δ≥6, b+3≤Δ, so the transition bound yields s'≥n. For Δ=0 the alternating word loses no transitions. For Δ=1,2,3,4,5 the exact losses of transitions, read from the suffix of the alternating word and its cyclic join, are 2,2,2,2,4 respectively, for the applicable n≥Δ and n≥2. Thus except at Δ=1 the count yields s'≥n, so k≥n. The only remaining possibility is k=n−1 and s'=n−1, i.e. a set of distinct levels, each used once.
+
+For those levels the integer S=Σ selected (−2)^j lies between
+```
+S_min = −2(4^(n−1)−1)/3    and    S_max = M/3.
+```
+The length of the interval for 2S is M−1. The congruence 2S≡2M/3+1 mod M therefore forces 2S to be its lower endpoint, since 2S_max+1−M=2S_min. This is possible only by taking every odd level and no even level. Let T_o be the actual denomination sum on those odd levels and W the even-level sum. The unreduced identity gives
+```
+3(W−T_o)=1+2(S_max−S_min)=M.
+```
+So W−T_o=M/3 is **not** zero mod M. Reduction to 2S mod M had temporarily forgotten this carry; the actual constraint for that equation lives mod 3M. This excludes the last possibility. Since the even-level code uses n coins, any optimum has k=n, and its unperturbed alternating transitions force n distinct denominations and hence n physical edges. Thus the subcubic construction has an explicit exact half-logarithmic optimal-support target at every n≥2.
