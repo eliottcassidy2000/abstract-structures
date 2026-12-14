@@ -1,0 +1,3 @@
+# Two individually easy valuation clocks can be jointly hard
+
+[Physical reduction](https://github.com/eliottcassidy2000/math/blob/11947e3bb27c7c54b88ec5add43ecfb546740c0d/research/gilbreath_mixed_two_three_clocks_individually_easy_joint_hard_20261214.md). The 2-clock imposes disjoint odd-parity triples on named color choices, and the 3-clock uses only pair constraints. Both are independently satisfiable and polynomial, but sharing one Boolean address is equivalent to graph 3-coloring. The coefficients fit a single marked Pascal layer, preserving nonnegative source convention and both fixed primes. This is a gluing obstruction for finite frozen boards, not for the actual consecutive-prime problem.
