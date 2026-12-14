@@ -1,0 +1,5 @@
+# A missing degree pays for a submaximal receiver
+
+Each clean exterior site produces two ordered wedges in receiving links. A maximal receiver is globally charged once per wedge. If the receiver has degree deficiency δ, charge it instead to the sender at cost at most d−2−δ. The sender's exact cross-incidence identity credits (d−t−1)δ, where t counts its incident free edges. These charges cancel whenever t≤2. For higher t, retain the explicit correction instead of pretending the graph is regular.
+
+The remaining test reads the free-edge contacts with maximum-degree centers, not global regularity. At degree nine and order forty, arbitrary placements of six, seven, or eight free edges are allowed with 29, 33, or 38 full-degree sites respectively. [Proof](https://github.com/eliottcassidy2000/math/blob/bb52b38885705fd8a572e453b720bf9510970f70/research/erdos151_nonregular_shared_wedge_contact_budget_20261214.md). Compare [the shared wedge count](../concepts/local-update-global-read/receiving-link-wedge-double-count.md).
