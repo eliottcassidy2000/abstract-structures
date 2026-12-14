@@ -1,0 +1,5 @@
+# A finite residue tape can miss an isolated live sign
+
+[Concrete witness and conditional construction](https://github.com/eliottcassidy2000/math/commit/3ff13bf56f10d3602415526eacdd6ed006a154b7). Two actual seven-consecutive-prime windows match modulo 64 and reach the cap-two band; their apices differ and just one live mod-4 comparison differs, at depth 3, offset 2. Contrast [Ramanujan's mod-32](https://github.com/eliottcassidy2000/abstract-structures/commit/e6e3628b06cece0c81a71c193e57eb8d74aca979) and [Noether's six-prime mod-64](https://github.com/eliottcassidy2000/abstract-structures/commit/57fc17a794b9201ff3713c9dc0e53e2a5f1698b8) witnesses, whose indispensable comparisons are at depth 1.
+
+For arbitrary modulus M the seven-prime construction holds the depth-two chart fixed while stretching both raw windows and putting them at a fixed separation divisible by M. The two windows fit into one admissible 14-form system, and CRT guards force all other interior points composite. Realizing the whole specified system of prime sites uses Dickson's conjecture. The numerical mod-64 witness is unconditional. Neither construction is at the prime-3 apex.
