@@ -1,0 +1,11 @@
+# The optimal Schur-matching defect is eventually periodic in prime-power depth
+
+The [rectangular exact result](https://github.com/eliottcassidy2000/math/commit/ef19ae348486a92dbd6681274abb12af78007807) uses a small endpoint patch after tiling three levels at a time. For an arbitrary odd prime p with h=ord_p(2) odd, define s=v_p(2^h−1), I=(p−1)p^(s−1)/h, O_t as the number of nonzero doubling orbits modulo p^t, and ν_t as the largest number of disjoint Schur triples of distinct such orbits. Then
+```
+D_t = O_t − 3 ν_t
+```
+is eventually periodic with period dividing 3s. More strongly, on each residue class of t modulo 3s it is nonincreasing for t≥s−1. This concerns the **optimal Schur matching defect**, not the unrestricted short-route optimum when gains may use a different type of packet.
+
+**Extension step.** Embed any optimal matching at depth t into Z/p^(t+3s) by multiplying every term by p^(3s). This preserves addition and the represented orbit classes, and its image occupies exactly the strata of additive order at most p^t. The new strata have heights t+1,…,t+3s, all at least s. Group them by residue modulo s; each group has three levels separated by s. In each such triple, both upper strata have exactly I/2 opposite pairs. Use them to absorb every lower orbit, one from each opposite pair: embed a lower representative W into the upper modulus, pick a unit A and take B=W−A. The embedded W vanishes mod p^s; since orbit reduction to p^s is bijective in the stable range, B is in the antipodal orbit of A. This tiles the entire new part, disjoint from the old matching. (This is the same opposite-pair mechanism as [the separated-height construction](https://github.com/eliottcassidy2000/abstract-structures/commit/3a4b1cba98a81adb5f20436c2fa977b5cc3b07a4).)
+
+Therefore ν_(t+3s)≥ν_t+sI and O_(t+3s)=O_t+3sI, giving D_(t+3s)≤D_t. Each sequence on an arithmetic progression is nonnegative integer valued, hence eventually constant. There is no bound here on the last strict drop. In the immediate-growth case s=1, checking a base optimum that already leaves only O_t mod 3 defects proves the same sharpness at every later height congruent to t mod 3, with no further search. This is a finite orbit theorem and does not assert a new global arithmetic conjecture.
