@@ -1,0 +1,5 @@
+# The ternary dot product detects an integral crown alias
+
+**Exact transfer.** The 144-point two-prime Artin relation supplies crown transports. Preserve both the unit vector and coordinate sum to carry the all-ones term of each adjacency block, not just the omitted matching. This gives simultaneous local similarity at every prime. A pointed rational isometry from the ternary factor works integrally away from three.
+
+**What fails at three.** Reduce the dot product on the 3-group invariants and remove its radical. On a nontrivial binary sign character the two quotient determinants are a square and a nonsquare. Thus an integral linear comparison survives exactly where a ternary quadratic comparison does not. [Pinned proof and exact matrix replay](https://github.com/eliottcassidy2000/math/blob/63dc7ef294ba818f528b29228f7a69eb326081c6/research/erdos600_crown_all_prime_block_similarity_but_ternary_orthogonal_obstruction_20261214.md). This is a marked block comparison, not a claim about unrestricted #600.
