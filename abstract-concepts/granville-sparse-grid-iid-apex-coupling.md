@@ -1,0 +1,3 @@
+# A near-square-root rank grid gives independent Granville apex pulses
+
+[Proof](https://github.com/eliottcassidy2000/math/commit/de029fc3e6a1e01890cebe597a4ed5ffd73e398c). In each dyadic rank band of size n, use a dyadic grid of spacing n^(δ+o(1)), δ>1/2. Lucas makes its endpoint-parity to apex map triangular. Conditional relative entropy adds quadratically across the fresh order statistics, so the model apices couple to independent fair bits with finitely many disagreements. The same grid preserves c log₂ n jointly uniform low endpoint bits if c<δ−1/2. The other endpoint bits do not transfer to the capped apex. Independent Granville survival only, not the true prime tape.
