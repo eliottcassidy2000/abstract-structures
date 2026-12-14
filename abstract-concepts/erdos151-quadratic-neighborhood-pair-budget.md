@@ -1,0 +1,5 @@
+# Neighborhood pair budgets and saturated link incompatibility
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/17163476a35fb262d2b169a7e50791371bb67461/research/erdos151_neighborhood_extension_quadratic_boundary.md). In a triangle-supported graph, a neighborhood and a nonneighbor form a safe set unless the common neighborhood contains an adjacent pair. At the quadratic order bound, failure leaves only two units of slack among degree deficit, extra outside incidences, and surplus link edges. The local equality cases are matchings, or matchings with a single K₃. Pairing two such links through an outside obstruction creates an induced three-vertex path that those shapes cannot contain. Thus the counting argument closes without a triangle edge selector and without assuming K₄-free.
+
+The proof requires d=Δ≥6, n≥floor(d²/2), and support of all edges. It gives a d+1 safe set; it is not an all-order bound for Erdős #151. Compare [the book-page budget](erdos151-book-cap-and-clique-transversals.md) for a size bound that prices free edges separately.
