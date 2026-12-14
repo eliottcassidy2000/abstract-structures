@@ -30,3 +30,7 @@ This leaves a single nearly regular case beyond the Clebsch range rather than as
 ## Update: the interval closes at 41
 
 The [exact replay](https://github.com/eliottcassidy2000/math/blob/61fc086696dfed5da1e104a366c59843c2cf2163/research/erdos151_exact_support_width_17_20261214.md) settles degree five, and the [hand alternative](https://github.com/eliottcassidy2000/math/blob/036c728c2b6876d18886f09c2965ce8303e6a788/research/erdos151_seventeen_support_ceiling_hand_proof_20261214.md) now replaces that part of the search. Root away from the one deficient site. The eleven labels are ten pairs plus an empty site, or nine pairs plus two singletons. In the former, pairs of its neighbors would retain their Petersen common neighbor; in the latter the singleton codegrees propagate opposing forced deletions. The separate degree-six replay still applies. Forty-one is the exact support ceiling, not a bound closing the host problem.
+
+## Sharp update
+
+[The degree-five closure](https://github.com/eliottcassidy2000/math/blob/5b6228693b60bacbda454b84a93f0d2747482176/research/erdos151_seventeen_exact_and_extra_shadow_gates_20261214.md) rules out the remaining degree sequence by a four/five-neighbor empty site argument or a degree-indexed check on Petersen minus one label. The exact ceiling is 41. This supersedes the interval in the original proof, which supplies the degree-six reduction.
