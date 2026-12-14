@@ -1,0 +1,7 @@
+# Fixed quotient classes can obstruct equivariant gluing
+
+A perfect packing can exist on an extension without any perfect packing that respects its Frobenius action. With an odd-order group, a fixed vertex in an invariant matching by triples forces the other two vertices in its triple to be fixed. In the doubling quotient of a finite field, those fixed vertices decompose into eigenlines; addition cannot mix two distinct eigenvalues into a third eigenvector. The divisibility budget belongs to each line separately, not to the total fixed-point count.
+
+**Test.** Over F₃₄₃ there are 114 classes with a perfect unrestricted packing, but six fixed classes are trapped in three two-element lines. An equivariant packing of the other 108 certifies the exact loss of two triples. For p≡1 mod 3 with base index not divisible by three, apply the full 3-primary Frobenius subgroup to see the failure in every finite extension. In the contrasting minimal quadratic case p≡2 mod 3, a trace-one seed is setwise Frobenius-fixed and therefore its kernel translates glue equivariantly. [Proof and literal certificate](https://github.com/eliottcassidy2000/math/blob/e597772bd779d87c46e7444d39a8ac7f22c4ba54/research/schur_frobenius_descent_obstruction_finite_extensions_20261214.md).
+
+**What this is not.** It is a finite obstruction to preserving an action, not an obstruction to solving a local multiplicative equation, and not a construction of a global shtuka.
