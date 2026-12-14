@@ -1,0 +1,5 @@
+# Crop-inherited deletion obstruction
+
+Two same-length words that can coincide after deleting one symbol from each differ by a one-place shift inside an interval and agree outside. Every common-address contiguous crop inherits confusability: in the crop's shifted subinterval delete its first position from one word and its last position from the other. Thus it suffices to test whole rows to rule out every contiguous row window. Hamming error neighborhoods are different.
+
+On the homogeneous 18-shape cap-14 catalog, every parity row has a deletion collision, while suitable rows correct three flips with no checksum. The minimum contiguous widths for one, two, three flips are 13,19,27. A reliable binary color of the radius-one overlap graph lowers the one-flip width to nine. [Exact replay](https://github.com/eliottcassidy2000/math/blob/50151315ec27f01529cfb721884e657678a588f4/research/gilbreath_cap14_homogeneous_noise_deletion_separation_20261214.md). This only concerns the finite suffix channel and code target.
