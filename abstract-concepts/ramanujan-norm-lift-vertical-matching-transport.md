@@ -1,0 +1,5 @@
+# Norm-lift transport and invisible vertical repairs
+
+[Exact graph model](https://github.com/eliottcassidy2000/math/blob/d4d71c0884555891cf31f27e7c12135e0c21c094/research/ramanujan_erdos600_quadratic_norm_lift_vertical_batch_20261214.md): the horizontal quotient is complete tripartite, each cross-fiber graph is a perfect matching, and the quadratic norm counts how many lift paths close. Distinct points of the same vertical fiber have zero old-codegree; outside vertices meet that fiber at most once. Thus internal edges cannot form triangles using any outside edge, and the legal upgrade problem splits exactly over fibers.
+
+The comparison with the [two-tiling matrix chart](https://github.com/eliottcassidy2000/abstract-structures/blob/main/atlas/weil-foundations.md) is the marked transport condition: do not confuse a quotient path with a lift that closes. Here this distinction yields a rigorous obstruction to one-center search, even though entire fiber triangles are legal. The model is a graph construction, not a tournament equivalence or a result on dense extremizers.
