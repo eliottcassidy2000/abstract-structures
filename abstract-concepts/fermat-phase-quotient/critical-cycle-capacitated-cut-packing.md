@@ -7,3 +7,5 @@ Build a graph of label pairs whose full-bank distance is minimum. Each candidate
 At Fermat port 274177 the checked critical graph is two 32-cycles. One below the physical ceiling, the minimum number of added slots is bracketed by 274154 and 274155. An explicit ten-slot omission proves the upper bound. The gap is precisely whether ten nonempty physical cuts fit at edge capacity three; the zero slot is free. The pair graph is cross-quotient, and all omitted cuts are from the fixed physical bank.
 
 [Proof, scope and replay on math/main](https://github.com/eliottcassidy2000/math/blob/5c4959de63da2c544e25e5457609c1dd57aca2e8/research/fermat_phase_one_below_physical_error_ceiling_20261214.md). Distinct from the mixed-prime ceiling, analytic primality, and arbitrary-question balanced cuts.
+
+With one permanent erasure at the same wrong-reply budget, edge capacity is two. Neményi's named XOR obstruction and a six-nonzero-cut witness give exactly 274158 additions. [Exact result and replay](https://github.com/eliottcassidy2000/math/blob/f57e06d16f25e1a8ff4fe1489a9c1abf592921cf/research/fermat_phase_one_erasure_exact_six_nonzero_20261214.md).
