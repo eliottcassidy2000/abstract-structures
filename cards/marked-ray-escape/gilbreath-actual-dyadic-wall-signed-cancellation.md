@@ -1,0 +1,5 @@
+# Actual prime-2 wall: late defects reach the same dyadic read before cancellation
+
+In a prime-rank band of length order P=2^s, weight faults by actual depth-row height. A resonant reference prefix forces one late row with macroscopic total fault mass. Read the prime-2 wall exactly P−1 steps after that source row: every transfer coefficient is odd and hence individually nonzero, independently of downstream signs. The true wall is much smaller than the gross terms, forcing both signs to contribute at macroscopic scale. The growing-depth small-height sieve extends this to order log log P selected wall times near P. This quantifies actual signed cancellation without distinguishing final height 1 from 3.
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/4896cc91cd2e16f1ca6b045bc34f532838fa1091/research/gilbreath_actual_prime_two_wall_dyadic_signed_cancellation_20261214.md) · [Spatial moat](gilbreath-prime-local-late-defect-moat.md) · [Fixed-depth curvature](gilbreath-positive-density-two-row-curvature.md).
