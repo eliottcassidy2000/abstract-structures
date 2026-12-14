@@ -1,0 +1,19 @@
+# A named path is an invertible parity encoder
+
+Start from the [fixed-origin parity toll](gilbreath-fixed-origin-parity-toll.md) and the [terminal-band expiration theorem](https://github.com/eliottcassidy2000/math/blob/4e047362f90036806e000a3fa88504d27cde4519/research/gilbreath_fixed_terminal_band_all_path_budgets_diverge_20261214.md). The latter uses structure of actual primes when band size and budget are fixed. Here the question is what the path code alone yields with growing bands, in a random or min-entropy model.
+
+Let a binary top tape have n+1 gap bits on positions 0,...,n. Fix a backward path from the apex: at each step remove the left or right endpoint of the current interval, ending at a singleton j. Write its n skipped-sibling parity bits in removal order, followed by the final singleton's bit. This is an invertible linear coordinate change on the top tape.
+
+At a deletion, the skipped sibling's interval contains the endpoint being deleted and otherwise only indices not yet deleted. The Pascal coefficient of that endpoint is exactly 1, whether the endpoint is on the left or right. Thus the matrix of the code in removal order is upper triangular with unit diagonal. Decode in reverse order, using a single XOR (the four-vertex chart) to recover each disappearing endpoint from its named sibling bit and the already recovered coordinates. No equality of different paths is asserted. The skipped-sibling toll is exactly the Hamming weight of the first n readout bits.
+
+## A growing-band guarantee under a precisely stated input assumption
+
+Suppose the random tape has maximum atom probability at most 2^(-(n+1)+D), so D measures its min-entropy loss from fair bits. Then for any fixed path the chance of skipped parity toll ≤K is at most
+
+    2^(D−n) * sum_(i=0)^K binom(n,i).
+
+If the endpoint lies among the last r+1 positions there are exactly sum_(j=0)^r binom(n,j) possible path words. A union bound therefore multiplies the previous answer by that count (and can be capped at one). The same holds for the first r+1 positions. More generally for a prescribed terminal set J, use sum_(j in J) binom(n,j). The estimate uses no independence between paths and hence does not incorrectly combine individual path minima.
+
+For r=floor(ρ n), K=floor(κ n) with 0≤ρ,κ≤1/2, the upper bound is 2^[D−n(1−h(ρ)−h(κ))], where h is binary entropy. In particular it is exponentially small under iid fair top bits whenever h(ρ)+h(κ)<1. At r=o(n), any fixed κ<1/2 works under D=o(n). Opposite endpoint colors also give a cheap check on the parity of the allowed toll. The per-path count is exact under fair inputs, and is attained in the min-entropy bound for a specified path as long as its right side is at most one, by allocating the maximum atom mass on its cheap tapes first.
+
+This supplies rates and growing bands in the surrogate, not a prime-side claim. Actual anchored prime tapes are deterministic. To transfer a rate, one needs a distribution estimate or structural exclusion for this *union of triangularly decoded low-weight codes*. Independence of two rib reads is not enough, and the path-count bound does not control the moving middle with a nonzero toll fraction.
