@@ -1,0 +1,3 @@
+# The two-unit toll gate
+
+[Proof and finite replay](https://github.com/eliottcassidy2000/math/blob/e7b8e2b5fa4951260f4d2d7339da3ac70227bcb6/research/hardy_gilbreath_two_unit_loss_mod_six_and_row_one_20261214.md). Positive first toll plus the anchored row-two gcd forces a zero second toll when the total budget is two. It is an equality of adjacent heights, so consecutive-prime wheel obstructions force a doubled origin divisible by 3. An even endpoint therefore lies in residue 4 mod 6; its last odd layer requires a row-one block divisible by the endpoint plus one. This is a separate charge lane from height five, and it excludes some endpoints, not all endpoints of a given tier.
