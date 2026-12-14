@@ -1,0 +1,30 @@
+# Joint mod-16 Gilbreath read: exact two-bit parity cost and sharp physical gate certificates
+
+**Scope:** independent frozen sign observer, evaluated on two pairs of tie-free actual prime cones. The inputs are consecutive primes but we do not claim gates can be freely toggled on actual prime tapes. Neither calculation controls the left wall at prime 2.
+
+[Two-gate wall ledger](https://github.com/eliottcassidy2000/math/blob/839c28ac6f3d65d9ca059fccc872d100f338e4ca/research/gilbreath_dyadic_wall_mod_sixteen_joint_gate_certificates_20261214.md): after subtracting the known flat answer and dividing by 4, the exact correction is f(x)=Σ l_i x_i +2Σ_{i<j} q_ij x_i x_j mod 4. [Carry-aware parity probe](https://github.com/eliottcassidy2000/abstract-structures/blob/561dc5233617a7a8c7e4f05e04e6f1e14c465c42/cards/marked-ray-escape/gilbreath-mod16-top-bit-quadratic-query-rank.md): its low bit is ℓ=a·x where a_i=l_i mod 2; its high bit Q has polar matrix B_ij=q_ij+a_i a_j for i≠j and zero diagonal. The carry term is essential. That card gives the tight separate cost for Q. Here are the two exact joint observers.
+
+## Both bits with adaptive parity queries
+
+If ℓ is nonzero, let H₀=ker ℓ and let 2u be the rank of B restricted to H₀. The exact joint cost is **u+2** when Q is nonconstant on at least one ℓ-fiber, and **1** otherwise.
+
+Indeed it is without loss to query ℓ first. In any correct parity decision tree, the normals queried along a leaf span ℓ because the leaf is an affine subspace and its low bit is fixed. Simulate any original tree after asking ℓ and drop the first original query whose normal makes ℓ enter the span. Its answer is determined from ℓ and preceding answers; prior redundant queries may also be dropped. On each path at least one original query has been saved, offsetting the extra first query. The converse then follows from the known optimal single-quadratic cost on the two affine hyperplanes; their polar ranks are the same, while their linear terms need not agree. If ℓ=0, use the single-quadratic cost with no extra query.
+
+Equivalently, when rank B=2t>0 and ℓ≠0: the answer is **t+1** if ℓ annihilates rad B and **t+2** otherwise. In the first case H₀ projects to a hyperplane in the nondegenerate quotient; its restricted rank is 2t−2. When t=1 that rank is zero but the affine restrictions cannot both be constant: translate one hyperplane by e with ℓ(e)=1 to see that their difference has derivative B(e,·) on H₀, nonzero. In the second case translate along a radical vector with ℓ=1 to map H₀ surjectively onto the symplectic quotient, so its rank is 2t. For rank B=0 the two queries are simply the rank of the linear output pair.
+
+## Read individual physical gates instead
+
+For a fixed actual board x define the forced set F(x) by the nonzero entries of d_i(x)=l_i+2Σ_j q_ij x_j modulo 4. For vector-valued f use nonzero vectors. If G is the graph of nonzero q_ij, the exact input-specific number of individual reads is
+`|F(x)| + τ(G − F(x))`,
+where τ is minimum vertex cover. Every gate in F(x) is necessary since flipping it alone at the actual assignment changes the output. Every unread pair must have no edge (the two-point mixed difference is nonzero on any edge). Conversely if the unread set is independent, its linear terms after substitution equal d_i(x), so no gate outside the chosen cover can affect the answer. This extends the flat-board cover to all boards. A gate visible at the flat reference need not be forced at the actual board, and conversely. These are input-specific certificates, not a promised strategy for discovering the certificate, and not a lower bound for parity probes.
+
+## Exact replay of the actual prime examples
+
+The whole depth-three cones starting at 5717 and 7741 have same source residues mod 4 and signed flat term mod 16, so identical symbolic quadratic/linear residue data. The rank of B is 2; ℓ lies in its row space. Two adaptive XOR reads recover both bits, versus five fixed individual reads, or four individual reads certified on either actual board. The unique forced set of four, in (layer,address), is (0,0), (1,0), (1,1), (2,2). This swaps out (2,1) from the flat first-order read for the root (0,0). The three nonroot marks agree; the root separates apex 12 from apex 20.
+
+For the depth-seven named single-source cones starting at 941023 and 6037639, B has rank 6 and ℓ is outside the row space, so both bits need five adaptive XOR reads (the high bit alone needs four). The optimal individual-sign certificates have sizes 14 and 15 respectively, with 17 fixed signs needed across arbitrary frozen boards in that same source chart. This is not a rank change: after imposing the 12 and 14 forced vertices respectively, the remaining cover costs are 2 and 1. Replay via the cited prime lists, the displayed pair coefficients, binary row reduction, and branching on the two ends of each remaining cover edge.
+
+## Three older routes
+- [Beatty–Pell crossover](https://github.com/eliottcassidy2000/math/blob/57d1d8e6b6ef1501bc5a09d23d9e41095c846e8a/07-reflections/beatty-pell-crossover-word-and-lrc-address-ledgers.md): the visible side-token word is not its Sturmian address word. Here the high output bit likewise is not the bare pair-interaction graph because the low linear form generates a carry clique.
+- [Tournament plus construction](https://github.com/eliottcassidy2000/math/blob/4d3b0f90f4cd3c0ca22942a5ddd9b910ffdf61a4/01-canon/theorems/THM-4892-tournament-sites-plus-construction.md): a cyclic triple is a minimal obstruction to gluing pairwise orders. Here mixed differences likewise expose an unread pair even when neither is individually forced at the actual assignment. No common sheaf theorem is asserted.
+- [Fano matroid calculation](https://github.com/eliottcassidy2000/math/blob/86829f7d4168e7e56ef492bfd87c0093e182f640/05-knowledge/results/matroid_fibonacci_88.out): it explicitly separates the binary rank-three Fano matroid from the cycle matroid of K₇. This is why rank and a graph-cover number are kept as separate observers, not traded merely because they use the same gates.
