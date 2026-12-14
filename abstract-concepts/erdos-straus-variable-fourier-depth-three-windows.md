@@ -1,0 +1,5 @@
+# Variable Fourier depth and reciprocal-prime windows
+
+For one-copy local Fourier factors, read exactly \(|1+2\cos\theta|/3\). Characters of small order are sparse. Separate two regions where prime distribution is usable from a small-prime region where instead we average over characters. Give each small prime q a Fourier depth proportional to 1/log q: its powers stay small enough to be distinctly registered, yet the accumulated tails cost O(1). This yields an exponential moment and recovers a missing harmonic window. Exact valuation-one thinning can be carried by squarefree sieve supports with squared CRT lifts, still within the ordinary mean theorem.
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/1ade378028e8824ac177ab3d7cf1c2a93480c803/research/erdos242_critical_fourier_variable_depth_gauss_20261214.md): the density-one bank reaches (log x)^β divided by any arbitrarily slowly diverging V, with β=4/9−√3/(3π). A real exceptional character is kept in the late-window calculation. Nothing here gives a bare-endpoint or pointwise result.
