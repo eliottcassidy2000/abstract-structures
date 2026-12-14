@@ -1,0 +1,3 @@
+# Separate the readout interface from the graph certificate
+
+On the ten-cell depth-45 trusted Rule 90 chart at 58 cap-14 labels, named XOR or polarized-fill erasure costs 4 taps, blind zero-fill or compacted erasure costs 5, one unflagged flip 6, wrong gap register 7, and a compacted deletion plus a flip 12. At 12 taps the exact joint polynomial degrees are four on 199 and five on 141 ordered profiles. Even padding the shortened word with a zero and dropping the length indicator entirely can attain degree four on the exhibited bank; no cubic works even with the indicator. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/1ece424c62c50e32d21db28f925c4ca3cd1001e2/research/gilbreath_cap14_deep_chart_fault_and_degree_tradeoff_20261214.md).
