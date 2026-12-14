@@ -1,0 +1,5 @@
+# A prime wheel separates a symbolic sharp cap from a real one
+
+[Proof and exact replay](https://github.com/eliottcassidy2000/math/blob/7f621c5d13ffa4d5a943b97d65099d49d2a98a49/research/gilbreath_mod_six_delayed_carry_prime_wheel_sharp_cap_five_20261214.md). For shared-tail delayed mod-6 carries, the [integer cap](https://github.com/eliottcassidy2000/math/blob/b059958cad78a0e0d6171f4fb796c116e49f332a/research/gilbreath_sharp_bounded_right_tape_delayed_odd_place_split_20261214.md) is three. On actual prime packets above 13, a finite wheel excludes every right tape with cap four, at every depth at least three. Cap five is verified sharp at depths three through five.
+
+A bounded-gap wheel walk stops at a certified large gap in the cyclic residue space. For each possible right path keep each preceding seed’s feasibility separately; join their flags only by the exact right tape and the required label modulo 12. The two packets have implicit and potentially different larger wheel classes. Requiring a common wheel class would miss candidates. This is a bounded-gap obstruction for the exact alias, not a proof about the lengths of actual wall plateaus.
