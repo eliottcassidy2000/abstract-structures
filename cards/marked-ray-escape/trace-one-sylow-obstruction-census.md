@@ -1,0 +1,5 @@
+# A Sylow mark turns binary quadratic descent into addition
+
+A chart stabilized by translated Frobenius descends exactly when a trace-one translation preserves the bank. To find it, conjugate any repairing involution into the Sylow subgroup containing the translated return. The linear subgroup then fixes the unique point of the forced involution and consists of translations.
+
+The four-cycles break into additive quotient blocks labeled by the trace residue. One mixed translation subgroup has just two orbit lengths. Sum those fixed-subset polynomials with the signed subspace weights to count all repairing charts exactly; for two cycles, equal trace labels are the sole descent criterion. [Pinned proof and replay](https://github.com/eliottcassidy2000/math/blob/18daab5ff65d86553840147b9dec027e105cb0a4/research/pgl2_even_quadratic_chart_obstructions_exact_all_sizes_via_translation.md). This is a finite chart obstruction, distinct from finding a Frobenius-stable class.
