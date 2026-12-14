@@ -37,3 +37,7 @@ if(String(chart.map(x=>x[0]))!=="2,0")throw Error("apex");
 if(String(chart[0][1].filter((x,i)=>x[2]!==chart[1][1][i][2]))!=="1,4,0")throw Error("live bit");
 ```
 This is a finite witness away from the prime-3 edge. It does not claim that every fixed precision fails, nor that this comparison threatens the anchored conjecture.
+
+## Minimal-width witness and conditional lift to arbitrary precision
+
+Five consecutive primes suffice and are minimal when the precision is a multiple of 8 and the whole penultimate row is already in {0,2}. At starts 278353 and 883121 the mod-32 tapes agree; only the first half-gap changes, 5→21; the capped rows are (2,2) and (0,2). Its first odd comparison is the single differing carry. A symbolic five-prime family with one altered half-gap yields the same obstruction modulo any fixed R, and an admissible joint ten-offset packet with CRT isolation makes the two windows consecutive conditional on Dickson. The finite examples are unconditional. Neither statement controls the prime-3 apex. [Theorem and replay](https://github.com/eliottcassidy2000/math/blob/9eb061cdaf6fdfa2a100effe52de0564d0aea183/research/gilbreath_five_prime_residue_collision_all_precisions.md).
