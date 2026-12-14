@@ -1,0 +1,5 @@
+# Physical Catalan rounding from bounded defect cores
+
+[Exact compression proof](https://github.com/eliottcassidy2000/math/blob/3f44b4a046d294eaa3b9e8aa87576b8bf4508fe8/research/catalan_bounded_defect_core_effective_rounding_preperiod_20261214.md). Mark isolated vertices, spoke-page deficiencies and endpoints of non-tight contacts. All other vertices contribute a full K-regular demand in every permitted partner type. Inside each connected tight orientation, type sizes can differ by at most twice the number of marks. Remove equal numbers of unmarked vertices from each type, keep the marked data, and rebuild the remaining tight pairs from their degree lists. The cost and width-lattice class survive exactly. The result is a graph, not a fractional solution.
+
+This gives an explicit central-chamber threshold after which every physical rounding loss is obtained by lifting a bounded core. Use it with [the flexible-width rounding atlas](catalan-rounding-flexible-widths-and-signed-blocks.md), not as a claim that an arbitrary Erdős #600 extremizer has a marked central chart.
