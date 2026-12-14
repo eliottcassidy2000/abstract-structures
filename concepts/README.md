@@ -57,3 +57,5 @@ One canonical directory per mathematical mechanism; add related experiments and 
 - [Odd-lane decimation for dominant Pascal pulses](../abstract-concepts/gilbreath-pulse-odd-lane-decimation.md)
 - [A half-lattice writes one round of Pascal erasures](../abstract-concepts/gilbreath-half-lattice-pascal-erasures.md)
 - [Fixed fifth-field decoder for the quintic wheel](../abstract-concepts/gilbreath-quintic-fixed-fifth-field-decoder.md)
+- [Rational knots and one-sided Bring zero detection](../abstract-concepts/bring-wheel-negative-excursion-exponent.md)
+- [Erdős #25 rational-anchor phase screens](../abstract-concepts/erdos25-rational-anchor-phase-screens.md)
