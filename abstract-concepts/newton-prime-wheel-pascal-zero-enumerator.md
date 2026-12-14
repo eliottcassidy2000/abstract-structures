@@ -24,3 +24,7 @@ The surviving coefficient fraction for any prefix spanning a full period is W_(h
 ## Initial prefix, not necessarily a whole period
 
 The same recursion works with two variables to retain the split between the complete v-blocks and one partial block. More directly, for the prefix length L<=p^h, slice v sees exactly r_v=max(0,1+floor((L−1−v)/n)) values of t. Replace binom(p,j) in each factor by binom(r_v,j) and multiply those factors over v, choosing B or Z according to the marks of C(v). Since r_v takes at most two consecutive values, a joint zero enumerator on two groups of lower indices suffices at this step. Unlike substituting d or p alone, this keeps the truncated boundary and prime-base carry exact.
+
+## First moment that detects dependence
+
+On a full period N=p^e, the dimension-D Newton code and dimension-(N−D) code are dual. The first zero-count binomial moment that differs from independent sites is the smallest dual support. Its size is min over digit indices i≥D of the product of (1+digit); the first excess is the number of minimum dual words divided by p to that support size. A prefix must contain an actual dual support, and conditioning on the first gap is another constraint. [Proof and example](https://github.com/eliottcassidy2000/math/blob/main/research/gilbreath_newton_wheel_first_nonbinomial_moment_20261214.md).
