@@ -1,0 +1,3 @@
+# Missing-meet witnesses for read relocation
+
+[Proof and exact census](https://github.com/eliottcassidy2000/math/blob/abf59a13d20aa41928cc8b61f4e20ec222e24697/research/gilbreath_pascal_optimal_lane_relocation_meet_witnesses_20261214.md). To avoid a banned old lane x in any meet-closed replacement, all retained supersets of x must share a bit outside x. Choosing one such bit for each erasure gives an exact union-of-deletions optimization for structural retention. In the calibrated 35-lane witness, either 40 or 248 forces eight old lanes out, and together they force sixteen. These are fixed-budget relocation obstructions, not the append-only protection bound, and the remaining parity tests may force more changes.
