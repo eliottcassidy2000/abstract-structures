@@ -1,0 +1,5 @@
+# A mod-3 guard grows the fixed-center square-sum port bank
+
+[Center-three proof and finite incidence checks](https://github.com/eliottcassidy2000/math/blob/3fed2f9a4a296b273a420f57d0f1e30860659108/research/square_sum_subdivided_star_fixed_center_three_36_over_25_20261214.md). Ports t²−3 on all even roots and all odd units modulo 3 avoid one another. Even/odd disagreements are read modulo 8; odd/odd pairs are read modulo 3. The resulting port density 5/6 lets a rough prime-gap marker supply leaves at height at most (36/25+o(1))r², below the sharp center-two coefficient 16/9. The leaf marker uses a prime P with 6 nonsquare, while roughness of 2t+Pq excludes alternate gap divisors.
+
+A pure 2-adic certificate cannot exceed 3/4 for any center. At center 3 the 5/6 certificate is sharp among moduli 2^a3^b: match each excluded odd multiple of 3 to a distinct odd unit, using a square-class involution at 32 and t↦t+1 on the 3-adic component. This finds **modularly possible** conflicts, not actual square contacts, and does not provide a lower bound of 36/25. The port-disjointness palette and the private-leaf marker are separate interfaces.
