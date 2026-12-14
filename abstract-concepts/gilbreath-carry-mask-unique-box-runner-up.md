@@ -1,0 +1,5 @@
+# One nearly full slice pins a global comparison pattern
+
+**Carrier:** even-line tensors on a ternary cube, the active comparison supports for a dyadic Gilbreath second bit. **Marks:** maximal supports have affine zero hyperplanes; a minimal defect is a flip of one two-symbol box per axis. **Move:** slice along an axis and use the XOR relation of the three slices. A sufficiently dense nonmaximal tensor has one maximum slice and one runner-up. If the maximum slice does not share the runner-up's affine slope, a whole box has too few points to repair the loss. With parallel slices, the two box flips glue into one box.
+
+**Read:** in k≥4 dimensions the second-densest masks are unique box flips of maximum masks. Their deficits are (2^k−4)/3 for even k and (2^k−2)/3 for odd k. [All-depth proof](https://github.com/eliottcassidy2000/math/blob/8510cbf4d7f5ca8a9a51778b73241c0e21a25af6/research/gilbreath_carry_tensor_exact_second_maximum_all_depths_20261214.md). Compare [the sparse-shell end of the same tensor](gilbreath-carry-mask-small-shells-transition-face.md). This is a classification of potential carry sites, not of their integer signs or of orange wall heights.
