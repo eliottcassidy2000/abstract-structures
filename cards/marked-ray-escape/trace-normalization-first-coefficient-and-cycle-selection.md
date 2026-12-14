@@ -1,0 +1,3 @@
+# Keep the first coefficient, not the whole frame
+
+Normalizing the trace of a normal generator restricts basis changes to units v with v(1)=1. The gcd is still read, and a nonzero linear primary component now retains its first nonzero coefficient. Each such gcd stratum splits into q−1 equal pieces. At trace one the linear piece has q^(E−1) points and period E for E=p^v_p(D), giving the exact single-cycle gate and a q-ary carry law in pure prime-power degree. [Proof and examples](https://github.com/eliottcassidy2000/math/blob/a76d70c1d2b24302d2cd9ef2a2637770a8033a6e/research/frobenius_trace_normalized_basis_blind_strata_and_single_cycle_classification.md).
