@@ -1,0 +1,3 @@
+# Local matched exposure and a parity obstruction
+
+At each maximum-degree center take the free edges incident to it or crossing from its link to its exterior. It suffices for each of these local sets, separately, to be a matching. The budget is degree minus three at even degrees and degree minus four at odd degrees, at order floor(d²/2) and d≥8. The even incident-edge equality would force a perfect matching on d−1 sites, impossible by parity. In the no-incident case, charge each active leaf through the receiving link and discount one crossing incidence per distinct deficient endpoint. [Proof](https://github.com/eliottcassidy2000/math/blob/e7bea843386e6bb05714a7020eb5887153bb25f8/research/erdos151-local-matching-exposure-parity-bound.md).
