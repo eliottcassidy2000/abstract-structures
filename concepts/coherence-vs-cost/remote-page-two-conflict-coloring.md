@@ -1,0 +1,5 @@
+# Two conflicts for overlapping page repairs
+
+In a cap-one graph, repairing one edge by a new remote center is easy; overlapping repaired edges need two independent records. At each center, the chosen old edges must form an induced matching. At each old endpoint, all chosen centers must form an independent set. These exclude the two types of triangle with two new spokes; old distance two excludes triangles with one spoke.
+
+The [strong-coloring theorem](https://github.com/eliottcassidy2000/math/blob/f688573f8e337c8ed1d07bce2d96a26d96a05e1a/research/erdos600_remote_centers_every_edge_strong_coloring_20261214.md) batches this over all edges outside a small center reservoir and permits multiple pages per edge. This extends the marked-endpoint pattern in the [extension ledger](../../abstract-concepts/extension-ledger-and-arithmetic-guard-separators.md): tracking only the donor side loses the other conflict. The simple maximum-degree budget applies to sparse hosts, not to large cap-one extremizers, which the progression lower bound makes much denser.
