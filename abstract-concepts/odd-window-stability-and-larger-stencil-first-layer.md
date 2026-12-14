@@ -1,0 +1,7 @@
+# Odd windows control both wasted amplitude and phase defects
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/c9d00555dc1a4bc7db9d17a49f6eedeb154a069a/research/gilbreath_pair_stencil_sharp_clipping_and_third_motif.md) · [Pin multicovers](two-contact-inverse-motif-covering-and-pair-repair.md) · [Odd pair price](https://github.com/eliottcassidy2000/math/commit/e5d1352e3c250a1c0874017bb132250b9710c356)
+
+For an integer shared pair-stencil schedule of odd demand, an L-cycle with L odd upgrades the neighbor inequality behind clipping: on a translate of that cycle every nonempty set of low marks forces at least one additional high mark. The mean distance to the two adjacent integers is at most L times the mean price lost on clipping. For two distances whose normalized sum is odd, consecutive L-windows are such cycles; the leftover density gap is exactly their mean integer deficiency divided by L. Zero gap forces one of L phases on each gcd lane. This is local phase rigidity, not a claim that two long separated phases cannot coexist near optimality.
+
+A larger motif at demand 1 can forbid every tied phase even if it never changes the optimum at higher demands. For distances 1,2 the motif {0,3,…,3(s−1)} forbids s−1 successive short gaps of the unmarked set. The resulting sharp extra demand-1 cost is 1/[3(3s−2)]; the next uniform layer absorbs it. Search for an exact small-demand failure before deleting larger motifs from a shared bank. No automatic prime or paired-query transfer.
