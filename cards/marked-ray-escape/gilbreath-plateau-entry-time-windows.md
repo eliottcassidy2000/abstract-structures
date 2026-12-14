@@ -1,0 +1,5 @@
+# A marked plateau carries an entry-time interval, not just a deadline
+
+A maximal h-divisible run [a,b] with first and last exact h marks f,l admits a next exit by row t+b−a+1. The earliest possible exits are t+f−a+1 on the left and t+b−l+1 on the right, since the support must abut the charged exterior and contain an h mark. Carry the union of left/right time intervals separately for each allowed toll from the exterior residue. Compare the [position lift](gilbreath-divisor-plateau-position-lift.md), which also keeps the target column.
+
+The first 262,144 consecutive odd-prime half-gaps certify all wall targets from raw origins of height at most 21, scanning 98 possible entry rows; the older deadline envelope also certifies this cap while retaining one extra (height,row) state. This is a finite source-tier certificate, not unrestricted Gilbreath. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/124e2abdfbfc37b62fb5d46f67f4a5912c9ba478/research/gilbreath_plateau_entry_windows_origins_through_twenty_one_20261214.md).
