@@ -8,6 +8,6 @@ Suppose the raw origin has height G=h+2. The whole route pays only two units. Si
 
 For every odd prime divisor q of h+1, the corresponding s+2 consecutive primes advance by 2 mod q. If they all exceed q, this implies s+2<q, since any q consecutive terms of that modular progression exhaust the q residues. Equivalently s≤q−3. If the block includes q, inspect the actual beginning through that prime rather than applying the reduced-residue argument to it.
 
-**Height six to height four is impossible at the first failure.** Here q=5 and s≥2, so the marked support must include 5. With the odd primes indexed starting at 3, a block of at least four primes containing 5 necessarily includes the step 7→11 of half-gap 2, contrary to the required class 1 mod 5. Alternatively for a block above 5 the bound s≤2 combined with the actual wall value 1 at depth three already suffices to bound d≤3. This leaves the possible channels 6→3 and 6→2, plus higher origins.
+**Height six to height four is impossible at the first failure.** Here q=5. The depth-three wall value is 1 as well, so s≥3 and the marked support must include 5. With the odd primes indexed starting at 3, a block of at least four primes containing 5 necessarily includes the step 7→11 of half-gap 2, contrary to the required class 1 mod 5. This leaves the possible channels 6→3 and 6→2, plus higher origins.
 
 This uses a single marked route plus the prime wheel on its actual support; it does not assume that a wheel-admissible tape is a prime tape, nor does it count disjoint candidate packets as independent.
