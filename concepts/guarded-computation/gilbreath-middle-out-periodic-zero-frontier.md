@@ -91,3 +91,9 @@ The same proof gives true translated prime blocks where replacing the last half-
 [All-width two/three-contact detection](https://github.com/eliottcassidy2000/math/commit/384c7312f6b2361e6419150a11ba28032299a679): if P is the next power of two at least r and h is the number of submasks of P−r, the exact read densities are 1/h raw and 1/(2h) with pairs. Complementary binary digits tile the period; the raw tail also detects all odd contact tapes. At width nine this gives 1/8 and 1/16, not the different requirement for fixed recovery of two contacts.
 
 [Twisted two rails at width nine](https://github.com/eliottcassidy2000/math/commit/3558b944003283fcd72956af2e6a0b28d0178c76): match rail residue i to 3i modulo 16. The eight-phase interval of a weight-two inverse cannot persist in both rails. This gives exact comparison density 1/2 for detection budgets 4 and 5 and fixed recovery of two contacts, in the sparse model.
+
+## Exact transport: near-ceiling inverse, sparse seams, and two rails
+
+- [Cap-free inverse deficit budget](https://github.com/eliottcassidy2000/math/commit/571d5101790663dcd0c23d347306c06f1529b069): at deficit ≤2k, positive tolls above the tip can occur only on the two edges; independent one-register passes and an O(k)-branch tip give exact feasibility. A pass does not certify actual prime height.
+- [Six-prime support of cap-seven seam promotions](https://github.com/eliottcassidy2000/math/commit/2b2d4cf5e9efc9c033ce87bbe917dbff4c407c01): 53 globally admissible five-gap words account for the leading sieve scale, with O(X/log⁷X) remainder. A positive main term still needs prime-tuple input.
+- [Two-set-bit widths and width-nine seven-contact rails](https://github.com/eliottcassidy2000/math/commit/57eb9fb6c1c96d8f1b4e3bc09c212b77c51e68a7): half density is sharp through detection five at all two-set-bit widths and through detection seven at width nine. This is a sparse contact theorem.
