@@ -12,8 +12,20 @@ Proof: the last-black strip in row s is (1,...,1,h+1). Read in reverse, its bit 
 
 This can be tested without knowing h or the geometric turn sequence: if P is the least power of two above s, each positive-index reversed residue class modulo P is now prescribed exactly. There are exactly 2^(log2(P)−popcount(s)) zero bits in each full positive-index P-block. The exceptional index 0 is marked, not wrapped around. For example, the anchored bits b_0,b_1,b_2=(1,1,0) imply that s is a submask of d−3 but of neither d−2 nor d−1 for d≥3. The exact parity template, plus the already required terminal mod-(h+1) progression, is a potential joint sieve that the unanchored ramp alone cannot test. No uniform prime exclusion is claimed.
 
-## The first seven actual gaps already veto this template, at every depth
+## Unconditional exclusion of every odd two-unit first failure
 
-The exact anchored top half-gaps (1,1,2,1,2,1,2) come from the consecutive primes 3,5,7,11,13,17,19,23. Thus at forward indices i=0,...,6 the zero-bit pattern is precisely i=2,4,6. At depth d≥7 all those indices correspond to positive reversed indices, so zero is exactly the test that s is a submask of d−i−1. Put m=d−3. Then m, m−2 and m−4 must all contain the bits of s, while m±1 and m−3 must not.
+For d≥24, the anchored bits b_1,b_2,b_3=(1,0,1) say that m=d−3 contains s while neither neighbor m−1,m+1 does. If m were even, m+1 would retain all its binary bits, impossible. Hence m is odd, and m−1 differs from m only by clearing its lowest bit, so s is odd. But then the submask template cannot have zero at two adjacent positive reversed indices: both corresponding consecutive values of j−1 would need to be odd. The consecutive primes 89,97,101 give two adjacent even half-gaps (4,2) at forward indices 22 and 23, contradiction since both are positive reversed indices for d≥24.
 
-If m is odd, the failure of m−1=m with its lowest bit cleared forces s odd. If m is even, m+1 contains all its bits, contradiction. Therefore m and s are odd; write m=2u+1, s=2v+1. Now u,u−1,u−2 all contain v (the consecutive submask hits obtained by keeping only the odd positions i=2,4,6). This alone is possible, so the first seven bits do not yet provide an exclusion; they reduce the first three hits to three consecutive tests for v. A genuine contradiction requires an additional anchored bit that breaks the consecutive-hit geometry. The finite seven-bit reduction is provided only as a filter.
+For d≤23, direct differencing through the first 25 odd primes verifies the wall is binary, independently of ancestry. The exact replay below confirms this and the short anchored parity words.
+
+```js
+const p=[3,5,7,11,13,17,19,23,29,31,37,41,43,47,53,59,61,67,71,73,79,83,89,97,101];
+let a=p.slice(1).map((x,i)=>(x-p[i])/2);
+if(a.slice(1,4).map(x=>x%2).join()!=="1,0,1"||a.slice(22,24).join()!=="4,2")throw Error("anchor");
+while(a.length){
+  if(a[0]>1)throw Error("nonbinary wall");
+  a=a.slice(1).map((x,i)=>Math.abs(x-a[i]));
+}
+```
+
+This rules out the Mersenne exception **at the anchored first failure**, despite the unbounded all-wheel examples off the wall. It applies to every odd h when the seed is h+2. It does not cover odd first failures with three or more units of total toll or general even first failures.
