@@ -1,0 +1,5 @@
+# Invert only the newest boundary to keep the sieve uniform
+
+When prescribing several consecutive exact outputs, the newest input gap runs through a one-dimensional chain of absolute differences. It has at most 2^d inverse images at depth d. This avoids enumeration of whole sign cones. Common translation of all gaps leaves the outputs unchanged and averages the tuple-sieve penalty. With explicit Selberg weights the resulting prime count is uniform for both depth and exact alphabet size of order log log X. No ordering of the alphabet is assumed. This does not apply just to a small residue alphabet.
+
+[Uniform proof](https://github.com/eliottcassidy2000/math/commit/fc6e82214b3a551cc9d66575a052f8e9247839a3) · [Boundary inverse replay](https://github.com/eliottcassidy2000/math/commit/c3dfdb89254e3957b55357334a83392f959f7d75) · [One-edge branch capacity](./common-driver-full-branch-memory.md).
