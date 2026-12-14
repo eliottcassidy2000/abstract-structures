@@ -1,0 +1,5 @@
+# Weighted shore quotas expose a dyadic carry flag
+
+Follow the [single-total odd chord](catalan-even-modulus-odd-cycle-gluing.md) and [dissociated support bound](catalan-cycle-decoder-dissociated-support.md). When a chart reads several integer-weighted totals, take the signed shore vectors in the quotient H of the total lattice by the bipartite shore vectors. The odd chords add half of their marked shore vectors. At level e only the projections to Smith factors of H of order at least 2^e (and free factors) enter the binary rank r_e. Exactly r_e carries are visible; drops r_e−r_(e+1) lengthen those factors of order 2^e. A triangle with two isolated quota controls has equal first-level ranks but can produce C8×C2 or C4×C4. One binary rank, and even one large state count, misses the distinction.
+
+[Proof and exact replay](https://github.com/eliottcassidy2000/math/commit/88c14d97c3f1e74d23014e5f3b62d68b2b3caff9). The mechanism is a filtered integral overlap, not an even physical Catalan-width theorem or a solution to unrestricted Erdős #600.
