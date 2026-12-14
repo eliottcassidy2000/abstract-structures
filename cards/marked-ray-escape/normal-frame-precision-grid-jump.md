@@ -1,0 +1,3 @@
+# Frame marks can change attainability, not just edit cost
+
+In relative degree a power of p over F_q, pin the scalar and require Frobenius invariance. With a normal frame known mod (z−1), principal-unit atoms give size step q. One more coefficient lowers it to p, and all later precisions retain the p-grid. Only over the prime field is there no grid change. At fixed precision the complete stock still has a sharp fixed-frame carry budget. If the scalar is also partly forgotten at precision one, capped radix digits give the exact holes and carry costs. [Proof and F₄ example](https://github.com/eliottcassidy2000/math/blob/4d1eceeb00b24b8460ed611f698f35b85999ebe4/research/projective_frobenius_normal_frame_precision_grid_jump_20261214.md).
