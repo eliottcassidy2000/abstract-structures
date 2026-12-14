@@ -15,3 +15,7 @@ For d≥24 the anchor supplies both obstructions for **either** c, at positive r
 - For c=1, b xor 1 contains 11 at indices 22,23 (the half-gaps 4,2 from 89,97,101), and 101 at indices 2,3,4 (where b is 010).
 
 For d≤23, the [same direct replay](gilbreath-two-unit-mersenne-reverse-word.md) verifies the wall. This proves the claim. It can be applied to a higher source whenever another argument makes its entire terminal support one parity, even if the intermediate route has many paid tolls. It gives no assertion for a mixed terminal support or for even first failures.
+
+## Robust version for either failure color
+
+Interpolate the discrepancy word at a dyadic shift on the terminal collar. Each nonzero value is a product of two translated Lucas functions; a dyadic anchor rectangle sees at most two borrow cuts and therefore rank at most three per discrepancy. The actual early prime rectangle gives a permanent lower bound on broken shift pairs rather than merely one veto on exact periodicity. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/b3b3ce56bbe0b91c19e8e2cc4f78181e15d258a2/research/gilbreath_first_failure_robust_collar_rank_veto_20261214.md).
