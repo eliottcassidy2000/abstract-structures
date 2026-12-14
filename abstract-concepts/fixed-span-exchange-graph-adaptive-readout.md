@@ -1,0 +1,5 @@
+# Unit exchanges identify which coordinates have to be read
+
+Inside a fixed total, fixed residues and DAG difference bounds, every pair of feasible lifts is joined by a shortest sequence of unit transfers, without touching an already shared coordinate. Choosing the latest coordinate to raise and the earliest to lower in topological order keeps all comparisons valid. Read coordinates determine every lift iff they cover all pair-transfer edges. After each adaptive answer pin that coordinate and recompute; unlike one fixed-lift graph, the union of pair choices can overstate the adaptive cost.
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/1e7d0283f60070e555c8e9cdf906ef3f8e3fc496/research/gilbreath_span_fiber_exchange_graph_and_adaptive_advantage_20261214.md): one consecutive-prime measurement has 15 possible integer lifts, and 3 adaptive reads versus 4 fixed. Reading the exact measured data here is not a wall exclusion, and the other lifts are not claimed to be made of primes.
