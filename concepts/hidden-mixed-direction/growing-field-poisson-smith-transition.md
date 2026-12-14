@@ -1,0 +1,3 @@
+# A growing field changes the binomial precision regime
+
+In the [growing-field circuit comparison](https://github.com/eliottcassidy2000/math/blob/86815ad80610ada762e032b76a97885277d38cc5/research/weil_grassmann_circuit_growing_field_poisson_transition_20261214.md), weighting the near-end orbit layers puts the reversal window at a Poisson mean m/q, not near a fixed-field entropy fraction. The local mass has a square-root prefactor, and the marked projection term contributes 1/4; together they set the critical shift. Keep the endpoint parity because only one lattice class can oppose the circuit correction. This is a finite precision comparison, not a canonical cross-prime gluing.
