@@ -1,0 +1,3 @@
+# Alternating hot-run transfer
+
+[Proof and primal strip replay](https://github.com/eliottcassidy2000/math/blob/a42f62d6d218b4e8bcbeba28f9c3ad6a2b7e9a50/research/gilbreath_alternating_hot_run_exact_two_phase_transfer_20261214.md). For drivers a≤b the pair map is high translation by −(a+b), low translation by b−a, and reflection in between. The stable core is [a,b]. There is at most one bridge reflection before the low phase. The reversed phase peels the first and last individual folds, so arbitrary internal odd depths remain recoverable; no terminal-only read is sufficient. Consecutive drivers can take a pairs to settle when starting at 2a, so this is exact drift compression, not a uniform rapid cooling claim.
