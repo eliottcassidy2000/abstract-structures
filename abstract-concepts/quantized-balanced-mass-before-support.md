@@ -1,0 +1,7 @@
+# Quantize balanced mass before counting support
+
+When a zero-sum slice has entries in rZ, its positive and negative masses are separately multiples of r. A cost ceiling below 2r makes a nonzero slice a two-site signed transfer. A ceiling derived from the number of nonzero entries alone can miss this rigidity. In the two-sheet bank the cost pays each outgoing absolute prefix; the high q-slice therefore carries one signed q-part, and its first column carries precisely the old p-parts up to p+q. The local maximum of prefix costs, not the separate global sums, isolates the first extra half-unit.
+
+- [Exact all-pairs proof](https://github.com/eliottcassidy2000/math/blob/681b107ecb2343904049cc3d48970b3c49cabc58/research/mixed_prime_all_two_sheet_first_fraction_20261214.md) extends [the separated-prime proof](https://github.com/eliottcassidy2000/math/blob/dd550e1a240bd6adcc95c94b70977b881a98d327/research/mixed_prime_fresh_sheet_invariance_and_separated_first_fraction_20261214.md).
+- [Golay flag parity](https://github.com/eliottcassidy2000/math/blob/eb2ef272f58769e56e46363ae4b3f1c4391fa0e0/05-knowledge/results/chanpak_packets_octahedral_20261203/GOLAY.md): a different congruence restricts how supports intersect. The common move is quantizing a conserved quantity before counting candidate supports.
+- Scope: exact for two directions (additional sufficiently large directions may be alternating binary factors). With more low directions, mass granularity of a high slice is a separate problem from the nonlinear cost of its overlaps.
