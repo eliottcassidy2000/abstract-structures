@@ -1,0 +1,5 @@
+# Carry the driver jointly, even when each marginal is a two-point interval
+
+For genuinely independent step-M driver intervals, the difference is exactly a grid interval; fold and filter to get one grid interval again. For one affine driver address and a named sign history, retain one clipped congruence class of the address; never Cartesianize the two driver registers. The prime blocks starting 331 and 1123 have exact driver pairs (5,4),(11,10), apex 2 in both, and all signs and residues match. Their falsely recombined pair (5,10) yields 8 while still passing those signs and residues. A second prime fixture admits a phantom zero if signs are unmarked.
+
+[Proof and twelve prime pairs](https://github.com/eliottcassidy2000/math/blob/f08b59771726d2f2191647195b3e0834bfbe4e74/research/gilbreath_changing_driver_joint_register_and_actual_prime_phantoms_20261214.md) · [Fixed-driver interval](gilbreath-shared-driver-residue-interval.md) · [Joint prime wheel index](gilbreath-geometric-partial-wheel-count.md).
