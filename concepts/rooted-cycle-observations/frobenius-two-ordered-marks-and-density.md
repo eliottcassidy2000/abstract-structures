@@ -1,0 +1,5 @@
+# Two ordered marks can expose an unmarked Frobenius alias
+
+For a four-set, the Klein four already moves any single marked member to any other. Two ordered marks instead leave a ratio up to inversion. The quadratic Frobenius test is then rationality or norm one, and over F₁₆ it exchanges two pairs at size four despite the unmarked delay to six.
+
+The [same proof dossier](https://github.com/eliottcassidy2000/math/blob/a4ed41b3d80a0875227690c7daa0daf1478ef0f0/research/projective_quadratic_frobenius_fixed_density_prefactor_and_five_sets_20261214.md) gives exact unmarked five-set counts and a dense tilt calculation. Keep the parity from the singleton cycles and their mean shift separately from the entropy exponent. Stable orbit, descended representative, and marked stable orbit are three readings, not interchangeable.
