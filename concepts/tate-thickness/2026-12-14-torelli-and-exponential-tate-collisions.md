@@ -1,0 +1,3 @@
+# The Tate gluing collision reaches actual Jacobians
+
+In the [CRT sign family](2026-12-14-exponential-sign-gluing-fibers.md), the shared geometric endomorphism order has only units ±1 and no nontrivial idempotents. That makes the geometric principal polarization unique and rules out an actual product, though an isogeny to a product still exists. In dimensions two and three the classical Jacobian criterion then yields smooth geometrically distinct curves over a common finite local extension with identical paired Jacobian Tate towers. This is different from a fiber containing many polarizations of one product. No claim for Jacobians in dimension at least four. [Proof](https://github.com/eliottcassidy2000/math/commit/3e3b455aff6b86ed31fbea9892091549294a8286).
