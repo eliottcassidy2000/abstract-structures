@@ -62,3 +62,7 @@ if(new Set(L.map(i=>i>>2)).size!==16||totals.join()!=="72,101,138,181,230,289,35
  throw Error("nested cut certificate");
 
 ```
+
+## Actual distinct physical columns
+
+[The physical-slot bound and exact endpoint](https://github.com/eliottcassidy2000/math/blob/a20788c67636f3376146c93d75baaf48b67005c5/research/fermat_phase_physical_cut_cap_and_maximal_error_packing_20261214.md) subtract within-block cuts from the ordinary cut capacity. No raw slot reaches more than 994 cross-quotient separations, giving leading coefficient 1920/497 before using the histogram. The full possible error budget is 68,360. At that radius, the lag-14 pairs turn omissions into disjoint-mask packing, permitting exactly three omissions from the full physical bank.
