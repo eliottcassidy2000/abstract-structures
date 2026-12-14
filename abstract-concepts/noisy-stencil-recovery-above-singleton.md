@@ -15,3 +15,7 @@ The theorem includes non-Pascal stencils and nonsingleton inverse pulses. It doe
 ## Below singleton weight: noise as a raw multicover
 
 [General low-contact density](https://github.com/eliottcassidy2000/math/commit/bf3fe22f40df323ddd2fb23c2c559d0cf1781fd5) and [Gauss's adaptive recovery replay](https://github.com/eliottcassidy2000/math/commit/c41552aa9111869224b2988705f389b18d398ee0) identify the sharp two-/three-contact coefficients via raw endpoint multiplicity. [Cyclotomic saturation](https://github.com/eliottcassidy2000/math/commit/cd6805b9742d2f1778af9071f5cd1ef5f9eb2d7d) decides exactly which noise thresholds attain the elementary translate-counting bound at two contacts: Fourier limits the period, and a nonnegative integer circulant test gives the precise multiplicities.
+
+## Exact boundary of positive cyclotomic clock splitting
+
+[The converse and binary realization](https://github.com/eliottcassidy2000/math/commit/fe67181134f6d94b97d63bd6eb4fc926496890e9) characterize universal nonnegative integral decomposition by a junction tree. Chordless cycles and missing cliques give positive-cone witnesses with a zero in every facet fiber. A single exponent shift realizes the exact requested common Fourier orders with two binary inverse motifs. For cyclic families this obstructs splitting individual covers, not automatically equality of the numerical semigroup.
