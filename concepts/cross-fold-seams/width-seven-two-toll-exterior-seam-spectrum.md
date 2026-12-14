@@ -1,0 +1,3 @@
+# Two forbidden seam classes from a one-sided reflection
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/2ffc0dc1ec05a5e7cbf8fe9200602b854e880974/research/weil_gilbreath_width_seven_complete_admissible_seam_spectrum_20261214.md). At m=3 on the maximal width-seven packet, both outside half-gaps must avoid 3 mod 5 and 2 mod 7. The double fold normally preserves mod 3; a multiple-of-three nonzero seam therefore requires exactly one exceptional reflecting outside gap. Its two candidate pairs give the exact forbidden classes 30 and 36 mod 105. All other nonnegative heights are locally admissible; realization as consecutive primes is conditional on Dickson. This separates arithmetic impossibility from fixed-packet occurrence and wall alignment.
