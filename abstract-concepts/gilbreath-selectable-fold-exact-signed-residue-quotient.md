@@ -1,0 +1,17 @@
+# Exact signed-residue quotient for selectable Gilbreath folds
+
+The [step-two midpoint criterion](https://github.com/eliottcassidy2000/math/blob/7ec2a727e7d09d5a7e1225b5d7867c872f7b1d03/research/gilbreath-sparse-driver-gcd-synchronization.md) applies to complete same-parity intervals. The [signed congruence obstruction](https://github.com/eliottcassidy2000/math/commit/a5ea12a100a48bd7718edffddfb062a402403826) applies to arbitrary heights. For a genuinely selectable alphabet it is also sufficient; disconnected height banks can reset even when their filled interval cannot.
+
+**Theorem.** Let E be a finite alphabet of nonnegative integer drivers with C=max E>0 and g=gcd(E). For arbitrary nonnegative integers x,y, some word in E merges their heights if and only if x≡y or x≡−y modulo 2g. Consequently, on any finite bank, a single selectable word merges every class in this quotient simultaneously, and no word can leave fewer heights than the number of represented classes.
+
+**Necessity.** Subtracting e≡0 or g mod 2g commutes with sign on that modulus. Taking an absolute value changes only sign. Each F_e therefore induces the bijection [x]↦[x−e] on the quotient by sign; a different pair of classes cannot become equal. This is a single global sign, not independently chosen CRT signs.
+
+**Sufficiency.** Suppose a pair in one class never merges. Among all words choose one making its positive gap as small as possible. All further folds must then preserve that gap by 1-Lipschitzness; in particular none can lie strictly between the two heights. Their midpoint is an integer because the congruence implies equal parity. Under any continuation it therefore follows the ordinary scalar fold rule exactly, since there is no strict straddle.
+
+The midpoint can first be brought into [0,C) by repetitions of C. On that range the sparse-driver lemma implements subtraction by e modulo C with one fold if no wrap is needed and two otherwise. Those subtractions reach exactly the midpoint's coset modulo g. If its coset is zero, drive it to zero: two distinct nonnegative heights cannot have midpoint zero. Otherwise the same-sign case x≡y mod 2g implies their positive half-gap is at least g; the opposite-sign case would have had midpoint divisible by g. Drive the midpoint to the member of its coset in (C−g,C), and use C as the next driver. It is strictly between the endpoints, decreasing the gap, a contradiction.
+
+Process a spanning collection of pairs within each original class to get one word for a finite bank. Once an equality is reached no subsequent fold can split it; the quotient bijection prevents accidental mergers across classes. In particular on the full bank [0,C] there are exactly g+1 possible permanent residue classes and one finite word achieves exactly g+1 outputs. The outputs are consecutive integers, because every fold images an integer interval to an integer interval.
+
+Example: E={6,10}. Heights 0 and 4 merge by (6,10,6); 1 and 7 merge by (10,6); 0 and 2 cannot merge. Thus filling holes before checking the signed class can turn a synchronizable bank into a false obstruction. An exhaustive pair-graph replay checked 17,272 pairs over every nonempty alphabet contained in {1,...,7} and initial heights up to 16.
+
+For prescribed periodic words the criterion is only necessary: the [periodic core tests](https://github.com/eliottcassidy2000/math/commit/5e2f555f013247526084496c25fa25592580e2c9) retain the actual word order. None of these results make the prime-array drivers selectable.
