@@ -1,0 +1,3 @@
+# The rational-divisor sieve has a ζ(3) density
+
+Keep the actual totient weight in the coprime ratio bank. Its local correction cancels the quadratic term from the coprime pair count: each odd prime contributes 1−ℓ⁻³. The density is 3/(14ζ(3)), and integration over logarithmic residual bands gives a guaranteed quartic coefficient below A³/(56ζ(3)) up to A=2, and below 3(A−4/3)/(14ζ(3)) above that. The density is of the auxiliary sieve mass, not a law for the number of distinct successful rows. [Proof](https://github.com/eliottcassidy2000/math/blob/8734269b7e68f391e267ad9999dbbe2d8b4d12f4/research/erdos-straus-rational-sieve-exact-euler-density.md).
