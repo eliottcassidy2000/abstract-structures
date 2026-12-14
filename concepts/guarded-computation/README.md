@@ -49,3 +49,7 @@ A short update gives neither cheap robust global reading nor an algorithm for ha
 - [Growing likelihood wheel tail](gilbreath-artin-likelihood-diagonal-tail.md) and [marked missed-factor moments](gilbreath-artin-delayed-factor-count.md): keep finite-wheel likelihood separate from cutoff factorization.
 
 - [Hofstadter Q rebound transfer](https://github.com/eliottcassidy2000/math/commit/c42f9a9f1a25780eca1bfa9d522cfe1c3b6cf6a4): when a proposed rebound is weak, its two shifted rows force a new witness in the same value band with an explicitly larger successor. Retain the receiving address and the first-return guard. This strengthens necessary finite-prefix tests, not eventual legality or divergence.
+
+### Finite defect tapes and the one missing Newton residue
+
+For clean four-color Gilbreath cones with finitely many defects, keep one full Pascal defect period and regard the checks as a module of Newton-coordinate rows. The single-spike phases miss exactly one residue per dyadic period; every other finite defect tape fills the period span. Localizing the same check module only at the two dyadic factors shows generic surviving infinite rails must be eventually dyadic-periodic. [Entropy, residue proof, and replay](https://github.com/eliottcassidy2000/math/blob/feffd5b7e8fb4b283bb4457dd960e5764b376e7d/research/gilbreath_finite_defect_clean_rail_entropy_pascal_orbit_20261214.md). This keeps clean-prefix guarantees separate from middle-color recovery and from a frontier proved for primes.
