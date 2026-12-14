@@ -1,0 +1,3 @@
+# A signed-box shape may still miss the hard input phase
+
+[Exact filter and prime certificate](https://github.com/eliottcassidy2000/math/commit/a2c78304eba3ced5f7a3eb6b5b6f5cfd9712230b). At the 131→263 collision, the invisible log-box test admits 26 exponent shapes before specifying the hard phase. The full phase forces U≡26 mod 35, whose mod-7 component has order six. Thus the gcd of six and all exponents must be one, removing precisely eight shapes. Seventeen surviving shapes contain a first power and lift by admissible linear Dickson pairs; the remaining pure fifth-power form has an unconditional explicit prime but no claimed infinitude. Keep the signed log pattern, the outer residue phase, and actual primality as three distinct tests.
