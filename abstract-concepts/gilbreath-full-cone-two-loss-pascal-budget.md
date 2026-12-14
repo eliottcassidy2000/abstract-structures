@@ -1,0 +1,5 @@
+# Full-cone Pascal transport pays two different losses
+
+[Proof and consecutive-prime fixtures](https://github.com/eliottcassidy2000/math/blob/f9b6c2f210a475778b38b3d7c73fe907d357d775/research/gilbreath_full_cone_pascal_transport_straddle_and_cancellation_20261214.md). At each child, add the unsigned parent errors and subtract twice the comparison straddle and twice the cancellation of neighboring same-sign errors. The binomial budget is then exact on every full cone. A truly shared driver has no cancellation term; an interior source branches, so the cancellation term is necessary.
+
+A verified prime lift pair with one interior gap edit and all labels equal mod 12 has zero strict reversals yet loses all 120 units of its unsigned Pascal envelope. The total cancellation debit before doubling is 60. This is qualitatively different from [the one-driver budget](../cards/marked-ray-escape/gilbreath-common-driver-straddle-budget.md) and directly uses the [curried Pascal address](curried-pascal-zero-defect-horizon.md). Neither local arithmetic law bounds the actual path charges on a growing wall collar.
