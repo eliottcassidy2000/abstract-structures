@@ -1,0 +1,7 @@
+# Duplicate a forced connector, not its choice variable
+
+**Move.** A common frame may be imposed without imposing a common optional choice. Join the r cycles of an arbitrary base packet by a tree of r−1 disjoint dummy transpositions. In the resulting circle those chords are mandatory in both output colors. Put one private copy of each mandatory chord in each color's alternating matrix; ordinary chords are still single vertices. The combined Pfaffian has one monomial per ordinary color assignment, with coefficient the product of the two marked Pfaffians. Euler's Fourier tags continue to measure ordinary quotas unchanged.
+
+**Payoff and test.** No Hamilton starting packet is assumed. The shared–shared block is zero; each color must span the r−1 connector rows by its chosen ordinary columns. At exactly 2(r−1) ordinary chords, both must be bases, and that budget is sharp. Beyond the threshold, the alternating form on the kernel of each color's connector incidence is the additional test. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/2fd23003a9174d7c26aa36bbe14c968c55df1896/research/chanpak_shared_connector_pfaffian_arbitrary_base_and_sharp_budget_20261214.md).
+
+**Transfer boundary.** Useful when two quotient tests share mandatory evidence, including integral-comparison attempts and Rule 90 seam bookkeeping. Duplicating freely chosen variables would accept incompatible lifts; passing these binary forms does not pay an integral height cost or constrain actual prime cooling.
