@@ -1,0 +1,7 @@
+# Named rectangle debts turn a local repair into a set intersection
+
+Use the [CRT rectangular handoff](crt-residue-rectangular-handoff.md) to obtain a target separation for each named small-bank pair. If a move removes r columns and inserts t, only starting rows within r−1 of the target can be endangered. For a fixed removal, subtract its contributions. A row with debt >t excludes it, and the new columns must cover each surviving row as many times as its positive debt demands.
+
+For **one** insertion this is a literal intersection of the separating-column sets over debt-one rows. For **two**, first intersect the separating sets of debt-two rows to get the shared candidate pool. After choosing one new column, intersect only the sets of debt-one rows it misses to get the second-column pool. Distinctness and mandatory slots are explicit side conditions. If only the total debt or the histogram of pair distances survives, the intersections cannot be reconstructed.
+
+At the Fermat mixed ceiling the [exact census](https://github.com/eliottcassidy2000/math/blob/4ee53829e3429a75a7aa16f3ec8b18be353e04df/research/fermat_mixed_endpoint_204_slots_exact_local_repair_20261214.md) gives six two-out, one-in repairs of one 205-slot bank. Each yields 204 slots and none has another such move. This is a statement about all outgoing moves from seven named banks, not a lower bound on the global slot width. Wider moves and neutral replacements between equally wide banks are different operations.
