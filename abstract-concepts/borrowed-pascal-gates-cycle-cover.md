@@ -1,0 +1,5 @@
+# A borrowed bit turns one coefficient into an edge, not an arbitrary smear
+
+Use the maximal-borrow shear on all low phases. The shifted binomial creates its original high coefficient and its predecessor; at index zero the carry can instead wrap to the last coefficient. One pulse therefore occupies a vertex or an edge of a cycle. Phased gate vectors give demands and a weighted independent set charges them without paying for the same pulse twice. The slots that do not borrow have a stronger, single-center rule and can be subtracted first in a combined bound.
+
+[Proof and actual-prime replay](https://github.com/eliottcassidy2000/math/blob/e671fbbd122ccc2456d2ff97d8150836ce46003d/research/fermat_gilbreath_borrow_cycle_pascal_gates_20261214.md). With the first 131,200 labels this proves at least 640 odd tolls through radius 127; last-black depth ≤127 and n≥131,327 force full source gap ≥1,284. The same tape gives 1,472 tolls through radius 63 using the no-borrow two-gate dictionary. The certificate is fixed-radius, not a growing-collar or full Gilbreath theorem.
