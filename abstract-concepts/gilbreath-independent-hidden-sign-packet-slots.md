@@ -1,0 +1,5 @@
+# Disjoint hidden comparison marks combine independently
+
+Start from the [arbitrary-depth hidden sign](https://github.com/eliottcassidy2000/math/commit/148247f095ada8e2fbbbd3330a21a440b389a6dc) and the [Dickson CRT guard card](dickson-consecutive-prime-packet-crt-guards.md). For each small prime, shift every local packet so its two versions omit the same residue as all the other packets. CRT combines these shifts and separates the slots. Both local versions already have equal residue words. Therefore k disjoint slots can carry any of 2^k capped-apex vectors with the same ordered residues and just one varying marked sign per slot.
+
+The wheel certificate is unconditional. Making all selected sites consecutive primes uses Dickson and separate guards. This prices the k **local** apex reads, not the cross-slot comparison chart or the whole-packet apex. [Construction](https://github.com/eliottcassidy2000/math/blob/01a5ca25a81d85f5e2cf33dc9b8f508d608b0b40/research/gilbreath_independent_hidden_comparison_packets_crt_20261214.md).
