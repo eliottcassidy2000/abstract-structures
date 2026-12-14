@@ -1,0 +1,5 @@
+# Phase forests and common rational denominators
+
+The character subgroup of order p^r carries a phase digit over its unique order-p^(r−1) parent. The scalar power comparisons enforce the parent-child reduction but no sibling relation. Cyclic clocks have only a path and give literal shifts; noncyclic clocks branch.
+
+A p-primary component of order p^N contributes every denominator from 1 through p^(N−1) in powers of p if noncyclic, and contributes 1 if cyclic. The first two Ramanujan trace digits detect the upper limit and sharpness. Prime-primary choices are independent. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/9620011f09cc2597912709d09fa9ab8b4c086c8a/research/rule90_common_rational_abelian_frobenius_phase_forest_denominators_20261214.md). This is a common rational-group-ring classification, not a descent claim for absolute shtuka.
