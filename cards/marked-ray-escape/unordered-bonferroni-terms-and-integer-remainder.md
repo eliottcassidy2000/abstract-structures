@@ -1,0 +1,3 @@
+# Unordered Bonferroni terms and the integer remainder
+
+For k translates, an i-prime CRT intersection has at most k^i residue classes. But the sieve enumerates subsets, not ordered prime tuples. Counting the subsets retains the factorial, canceling the leading log k term in the integer-endpoint error when the truncation degree is proportional to k. This separates the choices of truncation depth, prime range, and the first-gap cutoff. [Actual-prime rarity bounds](https://github.com/eliottcassidy2000/math/blob/0be8210ec92aade0a50d17aa78d0b2c501cab677/research/heraclitus_gilbreath_cold_run_optimized_bonferroni_constants_20261214.md). It does not exclude every launch.
