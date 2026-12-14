@@ -9,3 +9,8 @@ Partition the oriented facing boundary into maximal constant runs of lengths l_1
 More formally, if a class of depth-d reconstruction branches has at most m_t positive-center runs of total length ≤t−1 at step t, then each surviving old tape in that class has at most (1+(t−1)/m_t)^(m_t) children for m_t>0, by AM–GM, and one child if m_t=0. If m_t is bounded uniformly, the full branching exponent on that class is O(d log d) rather than Theta(d²). To apply the improvement in a sieve one must actually control this class or separately account for the tapes with many changing centers; cheap total sibling height alone has not been shown to force constant-run structure.
 
 This uses the four-vertex sign chart without assigning two labels to a zero driver. The conserved variable on a repeated-center stretch is the residue u together with the parity of the time since entering [0,a]; the discarded binary signs did not represent independent possibilities.
+
+
+## Changing centers in a narrow arithmetic band
+
+[Band/outlier multiplicity](https://github.com/eliottcassidy2000/math/blob/1df16d4b3bd8d79cf74fb958e006b4640a2c4a6c/research/gilbreath_narrow_band_inverse_folds_sharp_quadratic_20261214.md) needs no repeated centers: with m drivers in A+g[0,B] and h arbitrary outliers there are at most 2^(h+1)(m+1+B floor(m²/4)) distinct candidates. First fix signs of the outliers and count the number of plus signs among the in-band drivers; only their bounded fine displacement remains. Alternating A and A+1 at a boundary target genuinely gives quadratic growth, while a target deep inside one band has the exact linear count. This saves branching on marked reconstruction classes, not on all cheap prime paths without a prime-side band lemma.
