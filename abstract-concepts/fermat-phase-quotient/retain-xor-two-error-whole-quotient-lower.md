@@ -12,6 +12,8 @@ For each raw slot separating both, mark its failures (no separation) on the 25 d
 
 For each occurrence count on the 25-bit masks, subset-zeta sums count all partners inside its bitwise complement. They are all zero for nonself partners. The zero-mask bucket is empty anyway. This uses the full named failure ledger, not a comparison of total Hamming weights.
 
+**Constructive upper bounds.** Appending the six slots 3284, 258656, 175669, 100487, 78979, 151153 gives cross-quotient distance at least five. Appending the seven slots 81102, 123418, 33985, 168459, 101147, 248921, 33267 instead gives distance at least five for every pair of the 64 phases. Thus the retained-pair brackets are **five to six** further slots for the quotient and **five to seven** for the full phase.
+
 ```js
 
 function sqpow(a,n,p){let z=1%p;for(;n;n=Math.floor(n/2),a=a*a%p)if(n%2)z=z*a%p;return z;}
@@ -51,4 +53,14 @@ for(let k=0;k<p;k++)if(!B.includes(k)&&k!==133547&&k!==135026&&L.every(([i,j])=>
 const table=new Uint32Array(1<<25);for(const [k,m] of a)table[m]++;
 const zero=table[0];for(let q=1;q<table.length;q*=2)for(let i=0;i<table.length;i+=2*q)for(let j=i;j<i+q;j++)table[j+q]+=table[j];
 if(a.length!==68480||L.length!==2||M.length!==25||zero||a.some(([k,m])=>table[F^m]))throw Error("disjoint pair");
+for(const [whole,Q0] of [
+ [false,[3284,258656,175669,100487,78979,151153]],
+ [true,[81102,123418,33985,168459,101147,248921,33267]]
+]){
+ const slots=[...B,133547,135026,...Q0];
+ if(new Set(slots).size!==slots.length)throw Error("duplicate");
+ const V=words(p,128,64,slots);
+ for(let i=0;i<64;i++)for(let j=i+1;j<64;j++)
+  if((whole||(i>>2)!==(j>>2))&&pop(V[i]^V[j])<5)throw Error("upper witness");
+}
 ```
