@@ -1,0 +1,5 @@
+# Under an affine gauge, zero is a marked moving anchor
+
+**Carrier:** two exterior sites in one hub-dependent exit. After a signed magnitude gauge the row is a translated absolute difference, so it remains Monge when hubs are pinned. A second gauge integrates the additive shifts on the good rows. A physically zero site then has coordinate equal to the negative of the named gauge potential; preserving those moving anchors is necessary.
+
+With k residual shift rows, one active tree propagates an anchor through at most k signed shifts. The resulting linear-form menu pins the hubs by the active rank certificate; exact ordered min-cut charges every original row. [Proof and example](https://github.com/eliottcassidy2000/math/blob/890366b3d42d0f84fbffd43cd11446277909730c/research/erdos600_hall_two_exterior_parents_affine_gain_defects_20261214.md). This extends the case of one exterior site and is related to the [shared connector menu](terminal-connector-menus-vs-local-fault-count.md). It does not treat arbitrary three-exterior rows, nor the Erdős #600 extremal gap.
