@@ -1,0 +1,5 @@
+# A wedge blocker has two simultaneous degree costs
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/f5d33d9373f70a81ee2e084a7dbab76783eaaa3c/research/ramanujan_erdos151_wedge_blocker_degree_flow_boundary_20261214.md). In triangle-free K₂,₃-free simple support, square spins fix their degree costs: subtract one slot at each mate and representative of a square. Bare wedges at a center are orientation jobs on its neighbor graph. Their local score toward a consumes capacity on mate a; their complementary score consumes capacity on representative ab. Landau-type subset inequalities give the exact admissible local score vectors, and reciprocal score sums glue the representative caps.
+
+If the support is r-regular and C₄-free, the precise local ambient maximum-degree threshold is 2+r(r+1)/2. Below it the mates run out of slots; at it an Euler orientation of the wedge-end graph balances them, and representative caps are automatic. Thus the cube/grid obstruction and the degree obstruction are different. This is a reduced chart criterion, not an embedding or a solution of the marked Erdős #151 case.
