@@ -1,0 +1,7 @@
+# Swap the observer: contacts as parity checks on the wall
+
+The [forward marked-K4 read budget](gilbreath-marked-k4-joint-contact-read-budget.md) needs each wall site in a union of submask translates. In the reverse observer, exact contacts are side information. Two compatible walls differ by a truncated Pascal word with Δ^r=0. This changes the invariant from sumset size to minimum Hamming weight.
+
+For non-dyadic r=h+k, h the largest dyadic not exceeding r, every 2h-block is (u,u+v) where u is arbitrary and Δ^k v=0. For v≠0, each differing pair can put its one on the cheaper site. After L=2hc+b reads, the lower-half remainder is free to avoid and only the first max(0,b−h) pairs are charged twice. This gives an exact recursion rather than a generic coding bound. With width 7, eight exact contacts protect fifteen wall flags against one wrong read or two erasures. With r consecutive trusted wall flags the exact contacts propagate in both directions.
+
+[Proof and exhaustive small replay](https://github.com/eliottcassidy2000/math/blob/8dfa440f6d9c60e63a76916caaf1e20d0403eb7c/research/gilbreath_contact_side_information_exact_wall_distance_20261214.md). The scope is the unpadded cap-two model, not the prime-gap cap. Read alongside the [endpoint fault vertex cover](tournament-shuffle-endpoint-fault-vertex-cover.md): when two explanations can share a transcript, the cost of hiding their difference depends on whether errors are on individual bits or on shared endpoints.
