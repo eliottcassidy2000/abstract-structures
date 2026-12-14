@@ -1,0 +1,5 @@
+# A biased parity projection defeats global bounded-state approximation
+
+Keep the two separately decoded parity blocks of a dyadic cut. They are the pair U, U xor V, with independent Bernoulli(p) raw coordinates. For biased p their square-root joint matrix has operator norm σ<1, while a hidden state factors the decoded law into a mixture of products. Tensorization and Cauchy–Schwarz bound the affinity to any D-state model by sqrt(D) σ^m. Consequently the first 2m outputs already force exponentially many states for *any* fixed error below one, and any bounded-state full-path generator is singular to the target. No rare height-two gate appears here.
+
+This contrasts with the fair-parity cap-two model, which can be approximated by stopping the pre-odd memory at a finite cutoff. The distinction is about unconditional process generation, not uniform forecasting from chosen histories or a claim about primes. [Proof and exact rate](https://github.com/eliottcassidy2000/math/blob/1101f934e7b8ae01a29517c9fab1f2d2ddfdf5c2/research/gilbreath_biased_parity_global_hmm_tv_one_20261214.md).
