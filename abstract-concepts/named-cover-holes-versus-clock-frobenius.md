@@ -1,0 +1,5 @@
+# A cover can work on a clock that fails Frobenius lifting
+
+A fixed Selfridge divisor cover on 36 sites has a residual nine-site rail and exactly five named pair-overlap repairs to turn OR into XOR. The Fermat dyadic sibling chain is disjoint and leaves a single hole. The Pascal transport bit checks previously computed reports, not arithmetic phase coverage. The nearest-neighbor Rule 90 lift meanwhile exists exactly on widths not divisible by four, with complete loss of existence modulo eight at width 36; its 18-site divisor uses one shifted nine-site rail.
+
+[Proof and exact replays](https://github.com/eliottcassidy2000/math/blob/b002adfedd8308fb5e049f327569bc62535f71c6/research/selfridge_fermat_pascal_named_holes_and_rule90_clock_lift_20261214.md). Adjacent: [Moore/Petersen/Fermat/Sierpiński marks](moore-petersen-fermat-pollock-sierpinski-marked-register.md), [factor cover versus code](anchor-product-bin-versus-fano-incidence.md).
