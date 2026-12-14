@@ -1,0 +1,5 @@
+# A full circuit is invisible on all its proper restrictions
+
+[Construction and exact count](https://github.com/eliottcassidy2000/math/blob/74363d69620ec79a5ca973ecf1416e19e6759154/research/ramanujan_grassmann_duality_arbitrary_arity_transvection_circuit_20261214.md). Commuting rank-one returns have zero products here. The image lines form one circuit; covectors are free. A proper subbank admits a common alternating pairing and an equivariant annihilator read, but the full bank does not. The first discrepancy is a coordinate-hyperplane avoidance count. The exact common fixed-plane formula uses the two labeled matroid rank functions, not an individual scalar trace.
+
+This gives a concrete limit on local-to-global dictionaries: identifying each proper restricted action is not the same as choosing one compatible identification for all generators. The full return bank can be distinguished in every nonmiddle dimension at twice the circuit rank parameter. This is an exact finite model, not a realization over Spec Z.
