@@ -22,3 +22,8 @@ This supplies rates and growing bands in the surrogate, not a prime-side claim. 
 ## Positive integers: exact full-branching test on a straight route
 
 [Factorial budget for straight inversion](https://github.com/eliottcassidy2000/math/blob/532ef5bceb0b695b5394d2bacbfc657f02255b18/research/gilbreath_straight_inverse_full_branching_factorial_budget_20261214.md): the unsigned sibling list v is the left edge of the new gaps. Its maximal inverse multiplicity is attained precisely when v_t strictly exceeds the binomial envelope of all later v's. The least fully branching positive bill grows factorially; when the last positive toll sits at a fixed depth r, it instead grows as a polynomial of degree r. This certifies failure of full saturation under log-scale budgets but not enough loss in multiplicity to improve the all-route sieve.
+
+
+## Actual-prime almost-all toll near the prime-gap scale
+
+[Rescaled whole-bill sieve](https://github.com/eliottcassidy2000/math/blob/427a638ebe8bbbf5a2bc061f9740729ecc5656af/research/gilbreath_typical_origins_near_prime_gap_scale_toll_20261214.md) applies to all turns. Set L=log X, ell=log log X and take log log ell = o(q), q≤log ell. For almost every actual prime origin every route pays >L exp(−q) by depth floor(q/log 2). The arithmetic moves are to shrink the packet to about q³ and keep the extra prime's factor in the tuple sieve; no new inverse entropy claim is needed. A growing exceptional set of origins and heights above the toll are still outside the test.
