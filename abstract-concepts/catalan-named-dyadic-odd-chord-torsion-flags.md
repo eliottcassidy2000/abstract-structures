@@ -1,0 +1,7 @@
+# Named parity flags, beyond all the Smith counts
+
+[The even-port atlas](catalan-even-modulus-odd-cycle-gluing.md) and [the multi-quota dyadic rank flag](https://github.com/eliottcassidy2000/math/commit/88c14d97c3f1e74d23014e5f3b62d68b2b3caff9) count carry states at each depth. The [named extension theorem](https://github.com/eliottcassidy2000/math/blob/08cec5293d696177bab7beb93eb1564afff99529/research/catalan_named_dyadic_carry_flags_complete_extension_invariant.md) retains which parity words have a lift killed by 2^e. Those words form K_e, the kernel of the named mark map projected beyond the quota factors shorter than depth e.
+
+For a fixed quota group H, the flag K_e classifies the extension up to automorphism of H while fixing each named odd-chord parity coordinate. Equality of flags lets one extend an isomorphism of the two mark images using bases adapted to the Smith-depth flag. The resulting flag-preserving binary automorphism lifts on H by diagonal changes and shears from taller factors into shorter ones.
+
+With H=C₂⊕C₄ and two chords, three inequivalent markings have identical state counts and the same unmarked group C₄⊕C₈. The first chord, second chord, or their sum can be the unique nonzero name admitting an order-four lift. This distinguishes what a parity rank sees from what a physical named chord carries. It is an even-modulus algebraic decoder fact, not a physical odd Catalan loss calculation or an unrestricted #600 result.
