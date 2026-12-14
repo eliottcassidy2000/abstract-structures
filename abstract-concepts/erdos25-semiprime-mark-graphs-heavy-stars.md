@@ -1,6 +1,6 @@
 # Heavy stars and light edges in the semiprime residue graph
 
-[Restricted Erdős #25 theorem](https://github.com/eliottcassidy2000/math/blob/a7704a6cc9aaecb8a129079fefecde912713ca9c/research/erdos25_squarefree_semiprime_marked_graph_density_20261214.md): arbitrary residues at squarefree semiprime moduli have logarithmic density equal to unactivated Haar mass, under the original activation n≥m. One may add arbitrary prime powers. One prescribed resolution per prime also allows the two factors to be prime powers.
+[Restricted Erdős #25 theorem](https://github.com/eliottcassidy2000/math/blob/32448b8397ab9bd1b0b1770e063ff32ba3f7923f/research/erdos25_squarefree_semiprime_marked_graph_density_20261214.md): arbitrary residues at squarefree semiprime moduli have natural (and hence logarithmic) density equal to unactivated Haar mass, under the original activation n≥m. One may add arbitrary prime powers. One prescribed resolution per prime also allows the two factors to be prime powers.
 
 **Carrier.** A named residue a mod p is a vertex of weight 1/p. An activated rule mod pq is an edge; profinite Haar picks exactly one mark per prime independently. Distinct marks at a prime are incompatible, not independent. Arbitrary edge residues and nonnested profiles are allowed.
 
