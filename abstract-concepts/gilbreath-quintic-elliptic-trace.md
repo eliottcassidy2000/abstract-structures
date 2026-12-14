@@ -73,3 +73,7 @@ For a direct check on our model, put u=a+b, v=a−b, z=2u+c. Then the cubic read
 Y²=X³−35X²+400X−1600,   j=−25/2.
 ```
 This agrees with the transposition quotient in that reference. The new readout here is its explicit contribution to the wheel: the genus-four splitting surface enters the integer offset problem through just this elliptic trace, with coefficient 1/30 and the two branch corrections above.
+
+## From one prime to the growing wheel
+
+[The Euler-factor calculation](https://github.com/eliottcassidy2000/math/blob/8ff1fa6c63acfd36fefb13819a82ff6424ad847a/research/gilbreath_quintic_wheel_elliptic_euler_factorization_20261214.md) removes an elliptic factor at s=1, a symmetric-square factor, the finite branch characters, and a scalar factor, leaving an absolutely convergent product. The effective symmetric-square prime sum and fixed-field Chebotarev then give an exact asymptotic: after dividing the normalized wheel product by the partial central elliptic Euler product to exponent 1/11, it is asymptotic to a positive constant times (log Y)^(5/121). This does not evaluate the remaining central prime-cutoff product.
