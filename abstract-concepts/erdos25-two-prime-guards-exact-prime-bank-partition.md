@@ -1,0 +1,7 @@
+# Two-prime guard cost is exact bank partition
+
+**Input:** [Strict guard-width hierarchy](https://github.com/eliottcassidy2000/abstract-structures/commit/bd1914d957525f04031bb4da694d2965d1eb1eb5), then the [Turán packet estimate](https://github.com/eliottcassidy2000/math/commit/c418f7c0ed505ec89dafb364b9f6776544fe42ea). **Proof:** [exact bank partition](https://github.com/eliottcassidy2000/math/blob/e32d60672014b4431d29d5dfafeaf78719715e63/research/erdos25_exact_finite_two_prime_guard_partition_20261214.md).
+
+A bought pair is an edge missing from the free graph; covering all k-sets says the free graph has no K_k. Unlike the uniform-weight asymptotic, the finite problem must retain the actual reciprocal weights. At a weighted optimum nonadjacent vertices have equal weighted degree, by cloning; a second use of this rule forces nonadjacency to be transitive. Thus *every* optimum buys all intra-bank pairs of a (k−1)-way partition (up to empty banks), minimizing the sum of squared bank masses. Reciprocal prime weights make the two-bank optimum unique up to swap, by multiplying an equality of subset sums by the prime product and reading one prime coordinate at a time.
+
+**Hostile/limit:** Greedy bank balancing can fail, already on primes 5,7,11,13,17. This is an exact finite-width certificate price, not a density defect. Higher uniformity keeps the hypergraph Turán question; the edge-clone proof is not supplied there.
