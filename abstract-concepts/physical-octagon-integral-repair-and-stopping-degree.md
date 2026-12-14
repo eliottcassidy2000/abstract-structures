@@ -1,0 +1,5 @@
+# One unrestricted wall gives a finite stopping degree
+
+For a cyclic fan write a tuple as its base value and jumps with sum zero. Once one wall ideal is unrestricted above a fixed degree, eliminate its jump. The other jump modules stabilize at their generator degrees. This reduces integral generation in all degrees to finitely many lattice comparisons.
+
+In the physical Gilbreath octagon the arithmetic-progression seam has mod-2 quotient F₂[u,w]/(w²,u⁴), so degree five suffices. The three tents and the divided read at 2 generate all compatible tuples. [Finite stopping proof and exact replay](https://github.com/eliottcassidy2000/math/commit/e220fda7b8b26ce725b5f5872bf7443d1eb9c5c2) independently confirm [Weil's explicit generator proof](https://github.com/eliottcassidy2000/math/commit/8835346e0b8bb4c0b6c9a5862197c75a7e341daa). The unaugmented algebra has a [linear gap](./gilbreath-depth-two-physical-eight-chamber-linear-gap.md). This does not control prime heights.
