@@ -10,7 +10,7 @@ Work in Z[y]/((1+y)^B−1), setting y=S−1, and use the basis 1,y,...,y^(B−1)
 
 ## A four-vertex cut that already vanishes early in parity
 
-Feed a length-four vertex cut tape s to the transitive tournament ordered 0<1<2<3. A comparison flips exactly on the XOR of its endpoint bits. Tapes (0,0,0,0) and (1,0,1,0) become identical after two Rule 90 steps in the sheared form: (1+S)^2=1+S², and both are 2-periodic. Yet the two tournaments have respectively 1 and 5 Hamiltonian paths. The latter paths are (0,2,1,3), (1,0,3,2), (1,3,2,0), (2,0,3,1), (3,1,0,2). The signed integral D² on the alternating cut is nonzero modulo four: its values alternate 2 and −2. Thus the next lift separates these two legal cut inputs exactly at the first time their parity tapes coincide. This does not establish that keeping one extra bit determines the Hamiltonian count for all cuts, or that either spectrum realizes the Chan–Pak targets.
+Feed a length-four vertex cut tape s to the transitive tournament ordered 0<1<2<3. A comparison flips exactly on the XOR of its endpoint bits. Tapes (0,0,0,0) and (1,0,1,0) become identical after two Rule 90 steps in the sheared form: (1+S)^2=1+S², and both are 2-periodic. Yet the two tournaments have respectively 1 and 5 Hamiltonian paths. The latter paths are (0,2,1,3), (1,3,0,2), (2,1,3,0), (3,0,2,1), (3,2,1,0). The signed integral D² on the alternating cut is nonzero modulo four: its values alternate 2 and −2. Thus the next lift separates these two legal cut inputs exactly at the first time their parity tapes coincide. This does not establish that keeping one extra bit determines the Hamiltonian count for all cuts, or that either spectrum realizes the Chan–Pak targets.
 
 ## Compatibility and scope
 
