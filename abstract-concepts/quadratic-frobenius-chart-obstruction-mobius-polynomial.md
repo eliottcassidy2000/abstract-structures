@@ -1,0 +1,7 @@
+# Trace of translations detects quadratic chart descent
+
+[Exact polynomial, proof, and replay](https://github.com/eliottcassidy2000/math/blob/bb5a75ef3d1aa06dbd11ca2eed11f23e80f48f08/research/projective_even_quadratic_descent_exact_mobius_polynomial_20261214.md).
+
+A stable projective class over F_(s²), s even, can have no stable chart. Normalize a potentially obstructed lift to translated Frobenius x↦x^s+b with trace one and retain the bank's period space L of additive shifts. A fixed chart exists exactly when 1 lies in the relative trace of L. Sylow conjugacy kills the ambiguity from non-affine maps, while the trace residue rules out nontrivial multiplier stabilizers on an obstructed bank. Exactly s normalized banks then represent each obstructed class.
+
+Keep only the translation subspace above the two-element line in the trace field. Möbius inversion on its subspaces turns the residue test into a sum of orbit polynomials; on each quotient the translated Frobenius has a known number of fixed and paired cosets. This is a finite exact polynomial for every size, not only the dominant term from the translated coset. At size 8 or 9 its coefficient is s²(s−2)/32. The same trace test and normalization multiplicity extend to higher relative power-of-two degrees, but the short polynomial uses the quadratic two-cycle quotient specifically. Distinguish this from the count of classes that Frobenius moves.
