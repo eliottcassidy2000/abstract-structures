@@ -21,3 +21,7 @@ In terms of the unperturbed output Δ^k b, the error is the Pascal evolution Δ^
 ## Keeping both rails
 
 Allow the two outside half-lattice values as distinct marks. Each active edge points toward the farther marked endpoint. The complementary rail is its mod-two indegree vector: one parity constraint per active component, unique orientation on a padded finite path and two orientations around an active cycle. Both rails are binary at the end of the write. [Joint programming classification](https://github.com/eliottcassidy2000/math/blob/29a072c617ae2af2f679932e453068f290969a94/research/gilbreath_half_lattice_joint_rail_orientation_parity_20261214.md).
+
+## Joint wheel constraint
+
+The unit-gap adaptive writer pays an extra magnitude on the complementary rail. At 3, a fixed unit marked half-gap and arbitrary zero words force B≡−2 mod 3, and each nonzero multiplier is then divisible by 3. An isolated one makes both adjacent complementary heights at least 2B, so the second rail cannot stay binary. A unit half-gap placed immediately **outside** the programmed region does not have this obstruction: scale all three internal symbols by the wheel and start them in a unit phase. [Exact formula and proof](https://github.com/eliottcassidy2000/math/blob/44af62d3f4da6d5917b7275fe7756cf142e72812/research/gilbreath_two_rail_unit_gap_ternary_obstruction_20261214.md).
