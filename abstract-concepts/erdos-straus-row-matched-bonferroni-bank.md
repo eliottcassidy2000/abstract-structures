@@ -1,0 +1,5 @@
+# Match each row's budget before truncating the sieve
+
+[Erdős–Straus growing bank](https://github.com/eliottcassidy2000/math/blob/d8ee1aecb6bc3c66a94536dbd18e204d91f2b712/research/erdos242_growing_loglog_prime_residual_bank_erdos_20261214.md): a failed antipodal search at an odd prime q≡3 mod 4 can contain at most (q−3)/2 nonsquare factor copies. Keep the budgets by row, give a collision at row q survival weight q/L, and truncate the weighted product at even degree. CRT is only used between distinct auxiliary primes; different targets at the same auxiliary prime are disjoint, not independent.
+
+With L=log log X the resulting allowance-vs-mean charge is (L/2) times the sum of 1−u+u log u for u=q/L. Integrating gives the leading 1/16 in the bound for exceptions to q≤L. This extends the [fixed-row stabilizer sieve](https://github.com/eliottcassidy2000/abstract-structures/commit/cf01721ef6267b77e1536af87695aa0c69634cd6) without needing uniform stabilization constants. The transfer only bounds a count for prescribed denominators; it does not supply one for every individual p.
