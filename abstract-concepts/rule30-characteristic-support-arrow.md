@@ -1,0 +1,3 @@
+# The fair Rule 30 characteristic has an exact support-level arrow
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/commit/fa8284ab1b37573b902b24572aaa352f1bc59f0c) · [No-flip run memory](./rule30-fair-characteristic-geometric-runs-infinite-memory.md). Every word 1101 followed by any number of zeros has a periodic spatial witness. From four zeros onward the reverse word is ruled out by the eight-bit image of the trimmed boundary. Eight flips is the first support asymmetry, although the forward and reverse weights already differ at four. This gives infinite finite-window relative entropy from length eight. Fair-input speed-one characteristic only.
