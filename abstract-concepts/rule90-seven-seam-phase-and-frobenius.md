@@ -1,0 +1,7 @@
+# Rule 90, two seven-seam phases, and finite Frobenius
+
+The [marked matrix-halves chart](../concepts/marked-binary-matrix-halves/README.md) retains the two tournament shores. On a pair of seven-orbits the shared binary cross-mask is a polynomial on a cyclic address. Restore its augmentation as a separate constant mark under Rule 90. What remains splits into two reciprocal F₈ evaluation modes. A relative origin shift adds equally to their exponents; Rule 90 adds oppositely. Thus the difference of the exponents survives relabeling by relative shift but detects the CA mutation.
+
+On two Paley banks, an order-three center exists in the both-lit sector exactly when the two exponents agree. The [proof and exact path replay](https://github.com/eliottcassidy2000/math/blob/f7f5dc38b2ffc877a0e811d5d5c312b9623311c8/research/rule90_chanpak_seven_seam_frobenius_phase_20261214.md) show one CA step taking a seam from H/7 divisible by 3 to H/7=2,163,467 prime. The count and centered lift cannot be recovered from the CA orbit alone. Reversal-complementarity reconstructs the opposite arrows but never supplies the missing integer count.
+
+The coefficient read of actual prime gaps is Pascal XOR (Rule 90 on the parity-shifted grid). Dyadic address refinement and the odd seven-clock live together in Z₂×C₇; the prime-ending word itself does not extend to that group continuously. Squaring the seven-orbit coordinate is conjugation from one CA step to two. Keep this finite Frobenius square distinct from descent or an absolute-shtuka construction.
