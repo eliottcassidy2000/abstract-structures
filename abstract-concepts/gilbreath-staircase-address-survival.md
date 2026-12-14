@@ -29,3 +29,7 @@
 ## Sparse hot provenance forest
 
 Every cell above 1 has one larger parent, itself above 1. Its integer source therefore labels a forest while the cold background can be read exactly by grouped Pascal parity. Component disjointness does not imply disjoint input triangles. A prefix's cooling row is one plus the deepest hot cell already ending within it. A source can survive on a forced terminal arm for 158 steps in actual prime data, and on a different arm for 160 once later gaps are allowed. This is a mechanism for auditing barriers and origin coverage, not an arithmetic proof of anchored avoidance. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/deed8da8fa3749c5ccc99f135d5a49d6a13c9785/research/gilbreath_sparse_hot_provenance_forest_20261214.md).
+
+## Mersenne-framed reflection on paired Pascal edges
+
+With top length 2^k−1, extend by one zero but reflect at the actual terminal coordinate. Then the reversed edge of two named left addresses is the symmetric difference of their lower binary subcubes, shifted by one. Weight two forces two singleton masks or a singleton included in a two-bit mask. The resulting two-height optimal patterns fail 5 and 7 together, but the identical marked edge pair for one pattern has an unbounded integer tent lift admissible at all primes. The integer lift and synchronized wheel are separate marks. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/73b7cb1af19e9c1442b3d59a4c26d445bc65effd/research/gilbreath_mersenne_two_toll_reflection_and_wheel_20261214.md).
