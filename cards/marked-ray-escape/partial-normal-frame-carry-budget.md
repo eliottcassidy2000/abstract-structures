@@ -23,3 +23,9 @@ The same theorem gives every sharp prefix budget by taking the first denominatio
     254, 254, 254, 126, 126, 62, 30, 14.
 
 This quantifies what the marked frame buys: one may keep only enough precision to fit a required edit budget, without choosing a full normal basis. It is a statement about the specified coordinate symmetry group, not an equivalence with chart descent.
+
+## Exact average cost in the partial frame
+
+For the canonical walk, record the edit cost C_i of step i with total stock S. Appending an atom of weight W adds a new step of cost 2W−2 followed by exactly the last W/2−1 steps of the old walk, by the canonical reset. Thus the full list of costs is represented by concatenation and suffix extraction; a shared tree storing each node’s length and sum gives the exact sum without listing each step separately. Repeated equal atoms produce repeated copies of the same W/2-step pattern, so a denomination can be processed as a single repetition node. This is the canonical walk’s average, not a minimum over all walks.
+
+In binary degree 8 the exact cumulative costs for k=1,…,8 are 1538, 1538, 1538, 1290, 1290, 1066, 874, 746, each over 127 steps. In particular the fully named mean is strictly below the bound of 6 edits per step.
