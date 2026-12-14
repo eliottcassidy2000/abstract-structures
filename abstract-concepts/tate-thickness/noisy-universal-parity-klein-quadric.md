@@ -1,0 +1,7 @@
+# Noisy universal parity and the Klein quadric
+
+**Carrier:** the affine rank-one dyadic ambiguity, whose difference space for a known vector w is w∧V. **Read:** fixed binary parity masks on edge coordinates. **Defect:** an error-correcting bank must be distant only on decomposable bivectors, not on the whole wedge space. **Move:** arrange that all weight-one and weight-two output words lift to rank-four rather than rank-two alternating forms. **Mark:** the known rank-one target selects the star where decoding takes place.
+
+In rank four this gives a sharp bank of six parities for one lie. The Klein quadratic form becomes w+binom(w,2) in the six output bits, so nonzero decomposables have weights 3 or 4. Appending overall parity gives a sharp seven-bit bank for one lie and one erasure. In rank five a different obstruction excludes seven: each star image would be a perfect Hamming code containing the all-one word, but there are 31 stars and every nonzero wedge preimage belongs to three. [Lovelace's independent finite certificate](https://github.com/eliottcassidy2000/math/commit/d865003da009a00709cc63d5d77ee891b10308ca) excludes eight and gives the exact rank-five costs nine and ten.
+
+[Rank-four proof and explicit masks](https://github.com/eliottcassidy2000/math/commit/9628b6e3731e22edf154def2bb2035da3b14b020) · [Clean universal parity compression](../tate-dyadic-rank-one-universal-parity-bank.md). This is a fixed parity bank, not a bank of individual edge reads.
