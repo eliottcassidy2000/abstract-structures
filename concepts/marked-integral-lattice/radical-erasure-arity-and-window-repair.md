@@ -1,0 +1,5 @@
+# Erased ranks become monomials and synchronized probes become roots
+
+For a binary elementary abelian permutation module, subtract the orbit-size polynomials of two carriers and substitute t=1+x. After removing the forced linear factor from equal dimension, each erased radical-depth rank becomes one monomial. The mean fixed count of s independently selected returns evaluates that polynomial at t=2^(1−s). A sparse root bound therefore limits how many simultaneous return tests can all miss an erased set. Subgroup Möbius actions turn mean cancellation into pointwise cancellation at the sharp consecutive-band size.
+
+When the allowable repair uses integral depth–precision windows, each query instead reads an interval of missing ranks. A discrete derivative charges exactly two endpoints to each query, giving the sharp adaptive query budget from the parity changes of the missing depths. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/d7e817775bf3926150d8a7d39f9e1386b7c5f67a/research/artin_binary_radical_erasure_arity_sharp_cardinality_20261214.md).
