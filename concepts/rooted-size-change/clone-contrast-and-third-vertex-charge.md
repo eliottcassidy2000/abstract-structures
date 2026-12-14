@@ -1,0 +1,7 @@
+# Measure cloning contrast and support separately
+
+[Proof and 4,000 finite checks](https://github.com/eliottcassidy2000/math/blob/03d20d76fcd6e1695fa0b314240cf1fed240cbc7/research/erdos600_clone_delete_one_sided_spectral_and_parity_barrier_20261214.md). In a regular one-page host, batch clone/delete gain has a one-sided spectral term minus a marked page charge. Where the positive nontrivial spectrum is o(degree), a successful batch must move nearly half the vertices and meet nearly every old triangle evenly on its deleted shore. A cap-one parabola graph realizes the small positive spectrum; its exact binary parity code is shore-constant. Robust parity stability and actual extremality are not proved.
+
+Transfer: let the signed multiplicity contrast pay its spectral energy, but retain the marked third witness on each support edge. Dropping that second register would turn an obstruction at almost half the graph into a vacuous regular-degree count.
+
+[Paley phase census](https://github.com/eliottcassidy2000/math/blob/5df2594f127d4bda64fbdca4b0dfaab6d98a9d80/05-knowledge/results/pythagorean_hourglass_census_tower_20261025.md) · [polarity clone trades](https://github.com/eliottcassidy2000/math/blob/623850f3e27a96e30c75949d2fad16b762ad09c3/05-knowledge/results/conjectures_io_clone_splits_clique_witnesses_20261129/README.md) · [dyadic Gram exact prolongation](https://github.com/eliottcassidy2000/math/blob/6c648841fecabceaf54c4639dc56de002dfff7de/05-knowledge/results/shannon_dyadic_gram_exact_prolongation_two_hidden_digits_20261212.md).
