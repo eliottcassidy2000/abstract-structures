@@ -1,0 +1,5 @@
+# Filtered cyclic norms for Frobenius frame graphs
+
+[Exact criterion and replay](https://github.com/eliottcassidy2000/math/blob/6867766f483a5e957d3b27238fa001c08868beeb/research/tournament_frobenius_unipotent_mixed_precision_gluing.md). At each retained precision, contract a spanning tree of the comparison graph and keep affine Frobenius loops. They must be powers of one lift of their projected cyclic generator, with norm-one translation. A digitwise Hilbert 90 argument solves this principal-unit equation even at 2. As precision rises, components may split, but unramified fixed-frame reduction is surjective, so there is no extra lifting obstruction between levels. Each component contributes one factor p^d per digit, where d is the degree of its Frobenius fixed field.
+
+Two soluble loops can demand disjoint full frames yet agree one digit below. The result assumes the finite graph of registered coefficient transports and an unramified coefficient ring. This is not descent across unspecified places.
