@@ -1,0 +1,3 @@
+# A zero supremum equals a periodic approximation exponent
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/42f8c1aa711cbe88e8c06fee3933af3663349ae8/research/hardy_prime_rank_periodic_minimax_discrepancy_exponent_20261214.md). On a moving rank band ending at T, any sublinear-period complex template has an optimum worst-prefix sum error of T^(β+o(1)), where β is the real-part supremum of the character's zeros. Whole periods remove the exact slope; the otherwise uncontrolled starting intercept is an additional filter root. A zero-mean cycle gives the matching exponent. Unlike a Hamming count this detects that errors cannot all cancel in rank; unlike a residue-pattern theorem it says nothing directly about the integer height of a Gilbreath cell.
