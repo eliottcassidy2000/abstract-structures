@@ -1,0 +1,11 @@
+# Noisy binary phase demands retain the matching boundary
+
+For the [binary intrinsic quotient model](https://github.com/eliottcassidy2000/math/blob/16646dc202f629fb3378ba3f0fae24d18439280e/research/satake_binary_intrinsic_quotients_load_three_set_cover_20261214.md), replace the bare connectivity objective by a redundant one: each nontrivial binary quotient j must receive at least D_j distinct live reads. Take each supplied quotient and its live incidences as fixed. This is a stronger maintenance policy for those local tests, not automatically an exact adversarial-noise theorem for the raw spectral deck (which may also have alternative, larger-layer ways to restore a failed implication).
+
+At intrinsic load at most two, the minimum weighted redundant bank is exactly a **capacitated b-matching** computation. A read with two live occurrences is an edge on its two demand labels. A read with one occurrence is an edge from that demand to a private dummy leaf. Repeated incidences of different candidate reads give parallel edges, and every edge has capacity one. Let d(j) be the total incidence degree of demand j in the complete candidate bank. If D_j>d(j) the problem is infeasible. Otherwise choose which reads to **omit**, rather than which to keep. At each real demand exactly the constraint
+```
+degree_of_omitted_edges(j) ≤ d(j)−D_j
+```
+is needed. Every private dummy has capacity one. Giving an omitted edge the original read cost, maximize the saved cost by weighted capacitated b-matching (e.g. the algorithmic framework of [Edmonds–Johnson](https://research.ibm.com/publications/matching-euler-tours-and-the-chinese-postman)); the complement is the cheapest redundant bank. Thus arbitrary individual read costs, distinct-read constraints, and differing local noise budgets are all allowed, with no factorization or reconstruction of the actual prime labels.
+
+For unit costs this supplies an exact defect-from-full formula: optimal reads = number of useful candidates − maximum cardinality integral b-matching with the indicated degree caps. On setting all D_j=1 it gives ordinary edge cover with singleton choices. At load three, even D_j=1 gives the cited NP-complete phase instance. The one-to-two-versus-three boundary therefore persists even when the output specification remembers how many distinct copies certify each binary seam.
