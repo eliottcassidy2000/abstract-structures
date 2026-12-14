@@ -1,0 +1,5 @@
+# The top reset band and the total zero fibre are different objectives
+
+[Proof](https://github.com/eliottcassidy2000/math/commit/b197038cb52f2c210e62c67cda80469054ff5b56) · [Connected top-band theorem](https://github.com/eliottcassidy2000/math/commit/92cf495a2599e8e69522e9c91bf9a4938d90e092).
+
+The same driver multiset gives an exponential multiplicity gap by reversing isolated three-driver block choices. On an eightfold scale ladder, (2,3,2) gives six inverse branches for each incoming small positive height and (3,2,2) gives four. The normalized top-connected zero band is a singleton in both words. An interval certificate should be used for connected entrances; arbitrary finite banks require the branches the certificate omits. This is a prescribed-driver result, independent of occurrence in prime gaps.
