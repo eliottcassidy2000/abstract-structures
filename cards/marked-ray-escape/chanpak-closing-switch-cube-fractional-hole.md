@@ -1,0 +1,7 @@
+# Fractional closure versus integral rotation packets
+
+Source: [closing cut budgets](https://github.com/eliottcassidy2000/abstract-structures/blob/6a29374a27a43cfac5999dd28d0ffb084cce2ebf/cards/marked-ray-escape/chanpak-endpoint-cycle-budget-subsets.md); [minimum-order fixture and proof](https://github.com/eliottcassidy2000/math/blob/3fdc1b273c0e8fc3e448471e1d9f8e39316a2c50/research/chanpak_closing_rotation_fractional_hole_order_six_20261214.md).
+
+To lift a closing endpoint matrix, separate three levels: balanced degree and cut loads; fractional Hamilton-cycle mixtures; integral packets of rotation-related paths. An oriented support on six vertices is enough to separate the last two. Its degree-two board has three two-row switches. Supported Hamilton cycles are exactly the odd switch words 100,010,001,111; all proper projections are full. The degree-two board is half the sum of the four cycles, but any two integral packets would have complementary words, impossible. Scaling by k forces each of the four weights to k/2, giving an exact parity obstruction. A forced directed link can lengthen the gadget without changing the switch cube.
+
+Use when overlapping witnesses or margins agree in every smaller projection but must be realized on one discrete global object. This rejects a designated closing matrix, not an unmarked path total. The comparison with a cubic Pascal gate is structural, not arithmetic.
