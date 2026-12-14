@@ -1,0 +1,5 @@
+# Balance a reply tree only after both children can finish
+
+[Exact replay](https://github.com/eliottcassidy2000/math/blob/5f1f16b8c3f3e43eca69ae608d954a940086eb63/research/ramanujan_fermat_phase_twenty_adaptive_reads_20261214.md). On the 31-slot Fermat phase bank, keeping the minimum worst immediate sphere weight is a search order, not the proof decision. Verify both replies at their remaining depth before committing. This gives twenty adaptive reads with one wrong reply on the original inventory (first slot 211838 at prime 274177). The unrestricted lower bound stays nineteen. A fixed-prime fiber also shows why near equality in the global volume bound is not enough: 315 candidates and 12 queries leave only one unused transcript globally, but no first split has the two necessary integer child volumes.
+
+This separates adaptive read cost, fixed inventory size, and number of possible phases. It is analogous to the [noisy tournament shuffle](https://github.com/eliottcassidy2000/math/commit/09a8528fadd4bde007f727341559dfc9695433fa), not a primality test.
