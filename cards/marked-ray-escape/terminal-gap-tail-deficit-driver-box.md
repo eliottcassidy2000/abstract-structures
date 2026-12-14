@@ -1,0 +1,5 @@
+# Sparse next-gap certificates from three driver colors
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/05a103cc2d0e66914e856a845046bf63a6c59682/research/gilbreath_terminal_gap_exact_signed_tail_deficit_20261214.md). Halve the even right-edge drivers. At or beyond their summed mass, the exact arrival envelope is the maximum of the exterior affine ray and the deepest positive suffix deficit. The maximal height-one plateau occurs exactly when all deficits are at most one. The exact endpoint envelope extends to independently uncertain driver heights by a two-bound recursion.
+
+With zero, positive-odd and positive-even colors plus a historical magnitude cap M, read an exact positive height only if its allowed upper bound exceeds the suffix budget. Each successful read adds at least one; at most M−1 exact reads can be needed. Replayed successfully on the first 12,000 exact prime updates with maximum 34 magnitude reads. Coarse colors are supplied; no all-depth bound on the actual next gap is proved.
