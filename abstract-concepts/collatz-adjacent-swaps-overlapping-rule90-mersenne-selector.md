@@ -1,0 +1,7 @@
+# Adjacent Collatz swaps are overlapping Rule 90 sources
+
+Swapping EO/OE at indices j,j+1 toggles two adjacent source bits. The binary wall difference is the sum of their Pascal triangles, equivalently binom(t+1,j+1) mod 2. At depth 2^s−1 it vanishes. The odd-modulus Collatz numerator instead changes by ±2^j3^a, where a counts the later odd branches. Three such branches erase the swap modulo 27 but cannot erase it modulo 127. Disjoint paired swaps are exactly additive, unlike individually flipped gates in a signed difference board.
+
+**Individual realization matters.** At a Mersenne prime 2^r−1 with r≥3, r Boolean translation weights reach every residue only if their signed classes form a single doubling orbit. For p=127 the nine orbits are keyed by a mod 9 and their seven slots by j+floor(a/9) mod 7, since 3^9=−2. On the first 128 Collatz branch bits of 27, the candidate swaps have all seven slots on three rails, but the positions conflict on every rail. Eight disjoint swaps work. On the tape of 127, seven already work. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/cb534b90d418491e2168f6a55caf8e9e2ffb856e/research/collatz_27_127_adjacent_swaps_rule90_mersenne_selector_20261214.md).
+
+**Scope.** These are CRT-realized finite Collatz itineraries, not consecutive-prime gap tapes. The exact cancellation statement is binary and does not clear integer Gilbreath heights. In a signed fold each extreme still has one path and its coefficient is ±1 on a single board, regardless of the response lattice.
