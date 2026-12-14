@@ -1,0 +1,3 @@
+# Align the phase once for every terminal Lucas pulse
+
+[Proof and all-phase audit](https://github.com/eliottcassidy2000/math/blob/a50c2c86c347541460e4722a2c0d1a52570f0c69/research/weil_gilbreath_single_borrow_lucas_rank_terminal_bound_20261214.md). At endpoint n=B·V+t, start the dyadic-width prime-label rectangle at t and omit its last r columns. All shifts e from 1 through r+1 now borrow once at every retained column. Each moving Lucas column separates into a row factor and a column factor, so the retained rank is at most r+H+1. At the 2048-wide witness the 2017 kept columns have full rank for every phase when r=31, forcing toll 1985 at every n≥2048². This is a permanent terminal-band lower bound, not a statement about the moving middle.
