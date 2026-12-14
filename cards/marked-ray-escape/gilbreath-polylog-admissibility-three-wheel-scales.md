@@ -1,0 +1,5 @@
+# Common-phase box sieve: deterministic supply, concentration, one-hit tail
+
+For a fixed named box, split primes below its slot count K at y of order sqrt(K). Iwaniec supplies initial survivors even at the worst small phase. For the middle primes use bounded differences across independent CRT residues; for primes above K each strikes at most one slot, so the occupied indicators are negatively associated. A union bound over marked boxes selects one translation, with no assertion of independence between boxes. K=O(log² n (log log n)^6) slots suffice; arbitrary box starts can force at least logarithmic width. [Proof](https://github.com/eliottcassidy2000/math/blob/377fbb8a5508402b05201dc988cd9a014e3ac3b7/research/gilbreath_mixed_strip_polylogarithmic_boxes_three_wheel_sieve_20261214.md).
+
+This improves the fixed-even-moment subpower budget for mixed-strip admissibility. It retains both tapes and every marked comparison, and still needs Dickson for consecutive prime realization. The actual wall bound is not proved.
