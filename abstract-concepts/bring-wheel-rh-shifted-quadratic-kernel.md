@@ -6,7 +6,7 @@ Extend [Hadamard's explicit Bring RH sign test](https://github.com/eliottcassidy
 
 Only a linear logarithm is required. The change is to put the pole just left of the critical line: the Mellin transform is D(s)/(s−31/32)^2, where D(s)=sum a_p log(p)/p^s.
 
-Under RH shift from Re(s)>3/2 to a fixed line strictly between 31/32 and 1, for instance 31/32. No pole of the kernel is crossed. The prime-power explicit formula has residues −X^rho/(rho−31/32)^2 and an error o(X) by the logarithmic derivative bound on the fixed line and the quadratic denominator. The prime-square term contributes −X/(2(1−31/32)^2)+o(X): convolve its cumulative −t/2+o(t) from the linked proof with the new kernel, whose transform at 1 is (1−31/32)^−2. Higher powers and finitely many omitted primes remain o(X) after smoothing: their raw cumulative absolute weights are O(X^(5/6) log^2 X), and the kernel exponent is 31/32<1.
+Under RH shift from Re(s)>3/2 to a fixed line strictly between 31/32 and 1, for instance 63/64. No pole of the kernel is crossed. The prime-power explicit formula has residues −X^rho/(rho−31/32)^2 and an error o(X) by the logarithmic derivative bound on the fixed line and the quadratic denominator. The prime-square term contributes −X/(2(1−31/32)^2)+o(X): convolve its cumulative −t/2+o(t) from the linked proof with the new kernel, whose transform at 1 is (1−31/32)^−2. Higher powers and finitely many omitted primes remain o(X) after smoothing: their raw cumulative absolute weights are O(X^(5/6) log^2 X), and the kernel exponent is 31/32<1.
 
 The linked proof gives |Im rho|>1/4 and sum |rho|^−2<11, under RH. With g=1/32, gamma=Im rho, and |rho|²=1+gamma², bound
 
