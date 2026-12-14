@@ -1,0 +1,5 @@
+# Charge a terminal band by counting zero runs
+
+**Carrier:** a backward path through the newest half-gap origins. **Mark:** the right endpoint, held fixed between right deletions. **Move:** an uninterrupted block of left deletions reads successive depths on one sibling antidiagonal. **Defect:** q zeros there force a q-cell zero row, not just a sparse parity read.
+
+**Composition:** count the inverse-fold words producing that zero row, and sieve the full tuple of required prime positions. The leading entropy cost of the seed gaps cancels the sieve on those seed positions. On a density-one set of actual endpoints, all nearby shallow antidiagonals avoid long zero runs, so even the cheapest path into a growing terminal band must pay a growing integer toll. This trades universal fixed-band coverage for density one and does not control large seeds or older moving origins. [Proof](https://github.com/eliottcassidy2000/math/blob/c4f3fc143e4734d5db7ddb02baf1880fb5701872/research/gilbreath_almost_all_terminal_shallow_toll_growing_band_20261214.md).
