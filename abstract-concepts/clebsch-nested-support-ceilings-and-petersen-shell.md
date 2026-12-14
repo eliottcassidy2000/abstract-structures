@@ -1,0 +1,5 @@
+# One Clebsch deletion chain attains seven different support ceilings
+
+[Proof and exact replay](https://github.com/eliottcassidy2000/math/blob/5f7a76ef3237ef93130ed161672a9f80fc47324c/research/erdos151_support_density_10_to_16_and_clebsch_shell_20261214.md). For triangle-free K₂,₃-free support widths 10–16, the maximum edge counts are 17,20,24,27,31,35,40. Deleting six specified vertices of Clebsch one at a time attains all seven. At equality on sixteen sites, fixing a root gives five neighbors and ten second-shell sites canonically labeled by pairs of those neighbors. Adjacency in the second shell is pair disjointness: precisely Petersen, not a numerical analogy.
+
+The two-step slack matrix detects more than the total available codegree. If the total defect is one or two and there are at least eight sites, commuting it with adjacency rules out the required near-saturated shape. This supplies three of the upper bounds using rigidity rather than enumeration. The ceilings concern simple support graphs in the #151 ledger; lower witnesses do not by themselves realize a contraindicating host.
