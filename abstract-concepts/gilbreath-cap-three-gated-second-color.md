@@ -1,0 +1,3 @@
+# Cap three: propagate the second color through a parity gate
+
+The intermediate-ancestor flag excludes the top color but does not identify the next one. With two flagged parents, the exact 2-bit propagates by XOR only at an even-even gate; with just one flagged parent the exposed boundary forces value 1 or 2 and parity chooses. This is an affine binary update given the side channels and works on every finite cone in an infinite tape. In power-of-two cyclic period P, a second parity clock gives sharp lifetime 2P−2. [Proof and replays](https://github.com/eliottcassidy2000/math/blob/4a02ec6e9b3fc6cb3601582201db7362fad76c30/research/gilbreath_cap_three_gated_second_color_and_sharp_dyadic_lifetime_20261214.md). No frontier for the prime-gap array is assumed.
