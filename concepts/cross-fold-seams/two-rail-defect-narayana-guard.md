@@ -1,0 +1,3 @@
+# The shared middle defect buys a two-row guard
+
+In the [two-rail growth bound](https://github.com/eliottcassidy2000/math/blob/9381f7160d0f429528237bdf3a6873a1ff95a083/research/weil_gilbreath_two_rail_defect_growth_narayana_and_period_seven_20261214.md), a rail-zero grandchild must have equal extreme grandparent rails. Opposite middle rail makes its inward-defect contribution cancel exactly between the two additive parents; equal middle rail leaves only a reverse-triangle inequality. Either way the zero-rail defect is controlled two rows back. The resulting Narayana envelope slows the worst-case guard, but a verified seven-site periodic return still has an exponential defect direction. This bounds the marked perturbation model, not the prime-gap frontier.
