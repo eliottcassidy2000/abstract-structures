@@ -25,3 +25,4 @@ A coarse circuit read may not fix a cross-phase address; read the seam directly.
 - [Near-full parity chain criterion](near-full-parity-chain-criterion.md): zero-lap rank, nonzero-lap finite-state test, and six-block padding.
 
 - [Dyadic four-corner inverse](dyadic-four-corner-periodic-inverse.md): exact coordinate marks distinguish a base sheet from a missing relative phase.
+- [Exact one-edge branch capacity and actual prime octet](https://github.com/eliottcassidy2000/math/blob/eb3b315175ef400aebec21f0b19b17ae55582e69/research/gilbreath_one_edge_exact_branch_capacity_actual_prime_octet_20261214.md): integer seeds need a whole tie address between strict words. The sharp fixed-total count is min(2^d, floor(S/2)+1), and the full bank requires each driver to exceed the remaining total by at least two. The prime fixture shares the right tape and residues, not its left-edge signs.
