@@ -1,0 +1,7 @@
+# Marked ancestry: count the whole packet, then sieve
+
+- **What to carry:** the seed address, direction word, whole toll bill, and full consecutive packet. A skipped sibling fixes a finite inverse menu at one newly exposed endpoint, even after a turn.
+- **How to use it:** count descriptions before relaxing consecutiveness. Then charge all distinct offsets together with a uniform prime-tuple sieve; split abnormally large seeds by telescoping total gap length. This improves near-natural bill rarity from a typical-origin bound to a quadratic exponential in the log scale gap.
+- **Transportable interface:** a next operation is cheap only relative to a marked state; check how many new inputs its inverse imposes before paying a new sieve factor. Packet size, rank, and number of marked inputs are separate. This is the version that can move to upper triangular automata, rooted tournament grafts, or mixed lattice comparisons without assuming independent projections.
+- **Boundary of claim:** it does not eliminate a single exceptional packet glued to a fixed-origin prefix. Pair with [the height-five two-phase backtrack](gilbreath-height-five-unique-two-phase-route.md) and [the boundary residue budget](gilbreath-boundary-residue-rise-budget.md).
+- [Theorem and proof on math/main](https://github.com/eliottcassidy2000/math/blob/1aa1cf3baa0f7b34641500104d3e4b48deb97f5b/research/gilbreath_rare_affordable_origin_quadratic_loglog_20261214.md).
