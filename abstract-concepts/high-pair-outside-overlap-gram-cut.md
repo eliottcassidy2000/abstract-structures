@@ -1,0 +1,3 @@
+# Outside-neighbor overlap cuts phantom high-degree profiles
+
+Two vertices' external neighbor sets must overlap at least their combined size minus the outside carrier size. Comparing this with the common-neighbor cap gives one degree-sum inequality for every pair and a stronger one for high edges. Keeping both cuts when bounding cubic edge products rules out 651 cap-one edges at order 62, proving F1(62)≤648. [Proof and integer replay](https://github.com/eliottcassidy2000/math/blob/4084f79084cbef82b1b98d4a2830c94988861cd5/research/erdos600_order62_strict_comparison_high_pair_gram_exclusion.md). This matches an existing cap-two lower bound, not a strict comparison.
