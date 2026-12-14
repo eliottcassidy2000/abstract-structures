@@ -1,0 +1,5 @@
+# Designate one page before transporting a graph
+
+**Carrier:** a graph with between one and b triangle pages per edge and a target host with forbidden pair fraction η. **Mark:** choose one triangle for each edge, with repetitions allowed. After a random relabeling, retain the union of permitted marked triangles. An edge survives if its own mark survives, so the expected loss is at most 3η times the number of edges, independent of b. Charging all damaged pages instead introduces an avoidable factor b. Conditional expectation provides a deterministic placement.
+
+**Application:** in the norm tensor product, within-part zero-page pairs have exponentially small forbidden density. Cross-part candidates are governed by a binomial tail; charging their support at the cap extends the asymptotically full insertion reservoir to exponentially growing b. For fixed q≥3 the explicit range includes all b≤(q+1)^(k/4). [Proof](https://github.com/eliottcassidy2000/math/blob/2dfdcc824625d438f6beb450ab93bf893c5406ee/research/erdos600_norm_product_uniform_growing_cap_designated_pages_20261214.md). These tensor hosts are not claimed to be extremal in #600.
