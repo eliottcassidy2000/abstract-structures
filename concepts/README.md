@@ -62,3 +62,5 @@ One canonical directory per mathematical mechanism; add related experiments and 
 - [Arbitrarily short rational elliptic RH windows](../abstract-concepts/elliptic-local-rational-sign-arbitrarily-short-window.md)
 - [Product Ferrers profiles and countable prime banks](../abstract-concepts/erdos25-product-ferrers-profile-brackets.md)
 - [Quantitative divisor covers for bounded marked overlaps](../abstract-concepts/erdos25-marked-overlaps-quantitative-divisor-covers.md)
+- [Exact subset loss profiles in Catalan decoders](../abstract-concepts/catalan-minimum-loss-subset-profiles.md)
+- [Sharp likelihood transfer for overlapping rational prime tapes](../abstract-concepts/erdos25-overlapping-anchor-sharp-likelihood.md)
