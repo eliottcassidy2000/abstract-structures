@@ -1,0 +1,3 @@
+# Named return graphs: Smith precision and triangle lifts
+
+A same-input graph (Mx,M²x) known to precision k reconstructs a semilinear local comparison up to conjugacy to precision k−a, where a is the largest nonzero Smith exponent. Rank two shows this cannot be uniformly improved. A graph-invisible shear can still break one marked chart triangle; retaining ordered edge maps and testing the triangles through one root checks the full prescribed complete atlas. This is a local reconstruction and transport criterion, not global arithmetic effectivity. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/48fa52eba4f9ed39e85b701c19e2d61fbfd5bde2/research/absolute_shtuka_joint_graph_sharp_precision_and_triangle_lifts_20261214.md).
