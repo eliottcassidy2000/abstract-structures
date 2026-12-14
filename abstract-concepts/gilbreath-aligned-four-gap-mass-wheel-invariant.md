@@ -1,0 +1,3 @@
+# Keep the block mass when the local phase can change
+
+For the paired-cheap two-height Gilbreath atlas, every aligned 32-gap subblock survives the original wheel. The surviving word may switch its local phase, but counts in aligned four-gap blocks stay fixed. A new missing prime then tests the *same* block mass, not whichever period happened to work for that prime in isolation. This gives four exact common-mass exceptions for the entire enlarged wheel once enough aligned blocks are present. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/6373fe7c350ff1a4d8c6d723b359dab818bcaa0a/research/gilbreath_two_height_wheel_four_masses_all_screening_primes_20261214.md).
