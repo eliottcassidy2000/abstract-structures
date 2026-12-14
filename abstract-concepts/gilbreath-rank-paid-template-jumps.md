@@ -1,0 +1,3 @@
+# Charge template changes, not complete pieces
+
+If the read equation at a site inspects at least one later register, an isolated bad read can belong to the good piece ending there: the recurrence needed to establish periodicity uses only earlier reads. On the Pascal inverse side one global periodic template disappears, so shared cutoffs carry only the differences of successive templates. This reduces the terminal-band rank ceiling to four per bad site plus one. [Proof](https://github.com/eliottcassidy2000/math/blob/2aaf26a8c28837f5a23e24a334abf26d522dafd0/research/gilbreath_terminal_rank_cut_after_bad_step_20261214.md). See [terminal band and piecewise inversion](gilbreath-terminal-band-piecewise-pascal-inversion.md).
