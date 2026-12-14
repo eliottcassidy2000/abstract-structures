@@ -1,0 +1,3 @@
+# Sparse fold alphabets and periodic words are different
+
+Adjacent same-parity heights stay at distance two until the driver equals their midpoint. For a selectable alphabet, subtracting each driver modulo its maximum can be implemented with one or two folds. So a step-two interval resets exactly when the alphabet gcd divides all original adjacent midpoints. A prescribed repeated word is different: the block map is 1-Lipschitz, and any cycle is a fixed point or reflection pair. Such a cycle traps the midpoint if its internal steps avoid zero; even the coprime block (1,C), odd C≥3, has a trap. [Proof and exact checks](https://github.com/eliottcassidy2000/math/blob/7ec2a727e7d09d5a7e1225b5d7867c872f7b1d03/research/gilbreath-sparse-driver-gcd-synchronization.md).
