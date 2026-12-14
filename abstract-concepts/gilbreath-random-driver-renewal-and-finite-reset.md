@@ -1,0 +1,7 @@
+# Random-driver fold resets split into renewal travel and finite absorption
+
+With iid bounded nonnegative drivers of gcd-one support, an initial parity interval above twice the maximum driver maintains a normalized bottom; its ceiling simply subtracts the next driver. The entrance time to the bounded box is a renewal crossing. In the box the interval endpoints are a finite Markov chain; selectable synchronization plus positive letter probabilities gives exponential absorption. These are two distinct mechanisms. [Proof](https://github.com/eliottcassidy2000/math/blob/e14f73c59b9aa0efcd9a18f4188e48e79f78e870/research/gilbreath_random_driver_renewal_reset_clock.md).
+
+**Exact output.** If the driver mean is μ and variance σ², then the reset time has Gaussian fluctuations on the square-root-of-height scale with variance σ²/μ³. Its expected time is d/μ plus a constant obtained by weighting the finite chain's entrance means by arithmetic renewal overshoot. For fair draws from {1,3}, the mean is d/2+21/8 up to exponentially small error. The same alphabet in one fixed periodic order can keep an odd pair apart forever, as in [periodic traps](gilbreath-sparse-fold-alphabet-and-periodic-traps.md).
+
+**Scope and transfer.** This is a benchmark for a specified probability law, not mixing or iid behavior of primes. A next test for a non-iid model is a uniform conditional chance of a bounded reset word once inside the box, plus a renewal or concentration estimate for reaching it.
