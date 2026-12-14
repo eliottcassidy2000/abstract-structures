@@ -1,0 +1,5 @@
+# Cap twelve: move the binary ancestor test to row three
+
+For half-gaps 1 through 6, an exact height-five apex forces only 1 and 6 in the top word. Both step by 1 mod 5, so above prime 5 this rules out height five at depth three. Height four then has a binary depth-three ancestor row. Carry a three-gap suffix and its residue address, mark an emitting edge, and use Pascal parity on the surviving bit sequence.
+
+**Outcome:** no height four from depth 28 at gap cap twelve. Depth 27 has five locally admissible words up to reversal. The six prime screens 3, 5, 7, 11, 13, 17 are individually necessary at this cutoff in the wheel model; each omission has a literal depth-28 witness. Actual starts through 10^15 give no sharp word (bounded CRT and Fermat rejection, not a general nonexistence result). [Proof and replay](https://github.com/eliottcassidy2000/math/blob/2fcf8f71038b173797f27d716fb4c05ab43fedb3/research/gilbreath_cap_twelve_height_four_exact_depth_20261214.md). Compare [the cap-ten collar](cap-ten-depth-thirty-maximal-collar.md): the marked ancestor row and terminal word family are different.
