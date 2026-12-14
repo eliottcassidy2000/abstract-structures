@@ -1,0 +1,7 @@
+# Shared rank locks: take the gcd before lifting the gaps
+
+Two shifted reads of the same consecutive-prime label tape are not two independent residue tests. With shifts h<k and L common matched labels, at L≥k−gcd(h,k), Fine–Wilf applies to the residue **labels**, one site sooner than to the differentiated word. The shared cap at the modulus then lifts that period to actual integer gaps. The period stride is a multiple of the modulus; the first wheel prime not dividing it forces a charged bound on the *whole* corridor.
+
+Below the gcd threshold, intersect both locks on the same finite wheel tape. At modulus and gap cap 8, rank shifts 2 and 4 cannot share even one match although each shift is individually possible. The common middle prime matters. This reinstates the phase information forfeited by separate scalar maxima, as in the [Ostrowski three-face arithmetic chart](https://github.com/eliottcassidy2000/math/blob/f94b778eae56e8e0cbb8fa6a6e1ddb25bf179990/07-reflections/the-change-of-base-has-three-faces-arithmetic-tournament-ostrowski-klein-S269.md).
+
+[Proof, exact wheel for both shifts through 10, and prime replay through 10 million](https://github.com/eliottcassidy2000/math/blob/6a170547e202dfef92ca5d46e405196be283b388/research/gilbreath_shared_prime_corridor_two_rank_locks_exact_wheel_20261214.md). The proof has no conclusion for rank displacement zero or for Gilbreath's integer wall.
