@@ -1,0 +1,9 @@
+# Fair residue signs versus folded integer moments
+
+An aligned XOR edit score sees only residue signs; the Gilbreath wall needs integer magnitudes. Three reusable transfers:
+
+1. **Local-law impersonation.** An Euler tour on the 256 eight-bit columns, loops included, gives every adjacent ordered pair exactly once per period. Twice round yields exactly 35,840 units of cyclic direct charge. Yet columns a period apart are identical. It is an exact finite null for one-edge diagnostics, not for the optimized whole-chain loss. Use de Bruijn order r for arbitrary fixed r-column windows.
+2. **Odd dilation and a pinned-prefix barrier.** The half-gap tapes built from {1,2} and its odd dilation have identical entire Rule 90 parities and opposite eventual wall behavior for fair bits. Even with an arbitrary finite pinned prefix of length a, a suffix of positive odd-modulus multiples with prescribed fair bits forces late failures: the wall parity pattern 0^a1 would force a 1 on the first suffix column if the boundary values were binary.
+3. **Growing-scale moment-to-certificate.** Use positive-part moments over starts for consecutive parity outputs, and separately for odd divisibility on disjoint absolute-difference cones. Endpoint folds take consecutive integer arguments to consecutive outputs, so independent full-gap laws bound the second test via 2-separated sets; sign independence alone cannot. Below an integer count of one, the moments exclude both obstructions in the Chase–Hunter–Tao deterministic criterion.
+
+[Proof, scales, and exact status](https://github.com/eliottcassidy2000/math/blob/7c6d5c1e631e431f38e0731d53ef53bc6057b98f/research/gilbreath_fair_eight_copy_control_and_folded_endpoint_moments_20261214.md). [Earlier adjacent-charge control](gilbreath-copy-direct-frustration-fair-control.md). [Primary paper](https://arxiv.org/html/2607.08712v1).
