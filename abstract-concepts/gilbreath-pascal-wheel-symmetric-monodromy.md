@@ -36,3 +36,7 @@ The Galois closure has genus
 g = 1 + (r!/2)(1/2 − 1/r − 1/(r−1)).
 ```
 This is 0 for r=3 and 4 and jumps to 4 at r=5. The simple reason the quartic admits an exact branch-only count is genus zero. At degree five the analogous point count already has a Frobenius trace from a genus-four curve; branch contributions alone no longer supply that count. The nonsolvable S5/A5 threshold is literally present here as monodromy, but it is not a claim about Alexander's embedding, prime occurrence, or ordinary Gilbreath.
+
+## Prime-power moments at p | r
+
+For x^(r−1)(x+1), a prime p dividing r gives one marked singular sheet, the residue x=0, and only simple sheets elsewhere. The marked sheet reaches exactly the target valuation shells divisible by r−1, with an (r−1)-st power unit condition. [The full moment formula](https://github.com/eliottcassidy2000/math/blob/54470e6e538721d7307c7307c975eee7e35b34d7/research/gilbreath_pascal_wheel_tame_prime_power_moments_20261214.md) pays for each shell by multiplying its target count by the corresponding power of its input multiplicity. At 2 the quartic marks only 1/7 of the even targets, although the odd simple sheet fills every even target. After normalization the two-point collision correction grows exponentially for degree at least four in this tame case, unlike the cubic's linear correction.
