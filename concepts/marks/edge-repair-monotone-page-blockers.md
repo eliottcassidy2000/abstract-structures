@@ -1,0 +1,5 @@
+# A deletion-budget certificate from monotone page blockers
+
+[Order-62 example and replay](https://github.com/eliottcassidy2000/math/blob/1edbf714362ecff96e0924098b5ccb6ab9613bda/research/weil_erdos600_648_witness_no_gain_under_three_deletions_20261214.md). Fix an upper triangle-page cap. If a proposed new edge already violates the cap after old edges are removed, adding other new edges cannot repair it. For each original nonedge generate its minimal old-edge deletion certificates. Branch on three surviving common neighbors or a saturated spoke, keeping the actual old pages as marks. For any deletion set, OR the edge identifiers from every certificate it contains; counting certificates with multiplicity would overestimate the distinct candidate bank.
+
+If that union never exceeds the number of deletions, the host has no edge-count gain within the budget, even if one gives up the positive-page floor. For the explicit 648-edge order-62 host this rules out through three deletions and uses no requirement that proposed edges project to old pages. It is a local certificate, not an extremal bound at that order.
