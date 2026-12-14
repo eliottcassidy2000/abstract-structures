@@ -1,0 +1,7 @@
+# Bounded successor folds keep linearly many progression intervals
+
+[Exact algorithm and finite Cramér-scale check](https://github.com/eliottcassidy2000/math/blob/57cdd40581a820e4640c7ac2c1f39e640397af77/research/gilbreath_bounded_last_gap_residue_intervals_and_cramer_scale_scan_20261214.md). This refines the [unbounded last-prime chart fiber](gilbreath-last-prime-situated-chart-fiber.md).
+
+A whole unconditioned interval can be tracked by two endpoints through a scalar absolute-value fold. With input modulus L and a situated chart modulo H dividing L, use disjoint progression intervals of step L, one list for each residue. At most L/H residues survive any filter. The next driver splits at most one interval of each residue, so the number of components grows linearly in depth, even though sign branches grow exponentially. A simple backwards membership replay recovers a feasible gap, or proves that no gap under a proposed cap has the target height.
+
+Transfer test: if the input has to be the immediate next prime, interval feasibility is only an upper approximation. Excluding a candidate height for all integer gaps is stronger than excluding it for primes; finding a feasible gap does not make its endpoint prime or consecutive. At depth 13 the log-squared cap leaves wrong integer trial heights at terminals 55 and 57, both composite; this is exactly where the arithmetic filter matters.
