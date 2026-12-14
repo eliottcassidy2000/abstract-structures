@@ -1,0 +1,3 @@
+# Local rectangle budgets force three deletion matchings to align
+
+On three four-vertex fibers with one or two pages per retained edge, a 36-edge optimum is unique: delete a common diagonal in every pair block, retaining exactly two pages everywhere. The proof first prices each vertex's opposite rectangle, then eliminates a putative 4+2 degree split by the uncovered crossblock it forces. Gluing these masks over a unique-page base yields 12 times its edge count at four times its order. [Proof](https://github.com/eliottcassidy2000/math/blob/422b14b35bff1732fb857782b1f8b9ba5a1c1f0d/research/erdos600_four_fiber_unique_two_page_mask_36_20261214.md). This is a local template theorem, not an unrestricted extremal result.
