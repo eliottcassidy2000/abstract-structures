@@ -1,0 +1,7 @@
+# Clipped Lucas windows are horizontal Pascal factors
+
+For an arbitrary width L, the set of possible sign-transport columns to a contiguous wall window is exactly the set of horizontal length-L factors of zero-extended binary Pascal rows. Choose the next power of two as a block size. The low bits choose the word inside a block up to reversal; the high bits decide which of the at most two intersected blocks are allowed. That gives the same two boundary clips and cyclic words for both systems.
+
+The classical [Allouche count](https://algo.inria.fr/seminars/sem94-95/allouche.pdf#page=3) gives L²−L+2 types including zero. The physical realization is sharp: at power-of-two width M≥4, the first common window ceiling supporting every type is 3M−3. The missing word one step earlier is three ones followed by zeros in ascending time coordinates. The recursion comes from inserting alternating zero slots or doubling neighboring marks, with the boundary phase retained.
+
+**Failure of a stronger transfer:** this counts transport columns; any supplied lower chart may activate only a subset. It neither counts the physical sensors in that chart nor determines integer wall heights. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/c213eb56925a2367d80d071adaf2fa3066357210/research/gilbreath_wall_profiles_pascal_language_exact_dictionary_and_dyadic_horizon_20261214.md). Adjacent: [curried Pascal horizon](curried-pascal-zero-defect-horizon.md), [period versus cokernel](../concepts/period-vs-cokernel/README.md).
