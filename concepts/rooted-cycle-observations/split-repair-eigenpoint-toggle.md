@@ -1,0 +1,5 @@
+# Forgetting a mark is not deleting its point
+
+At the sharp split quadratic repair size and repair degree at least four, add the missing intrinsic eigenpoint to a minimal unmarked bank and mark the ordered pair. This preserves the obstruction and gives a bijection with the minimal two-mark family. Keeping both points while forgetting the marks instead makes the reflection legal and immediately repairs the bank. Deleting either endpoint returns the obstructed smaller family.
+
+Every repairing chart carries one long Frobenius orbit and has only its retained eigenpoints as rational members. [Pinned census and chart inventory](https://github.com/eliottcassidy2000/math/blob/3c3853310d3036b4c50fe136ef2d9d793ca817a6/research/projective_split_minimal_repairs_marked_census_and_chart_inventory.md). This is the finite split lane, not a nonsplit or global gluing result.
