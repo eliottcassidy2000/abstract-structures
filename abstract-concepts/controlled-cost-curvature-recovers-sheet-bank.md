@@ -1,0 +1,5 @@
+# Controlled cost curvature recovers the sheet bank
+
+In a controlled singleton-star family the exact cost as a function of its integer center is a sum of clipped loads. Its second differences give a multiplicity census of positive loads, which are subset sums after deleting their maxima. Order the primes and subtract all subsets of the recovered primes with the appropriate later-choice multiplicities. The first unaccounted load is the next prime. The zero-center cost determines the last prime. No noncollision assumption is needed. [Proof](https://github.com/eliottcassidy2000/math/blob/c031c4fdc3facebec77063e714bfa7f506daf492/research/mixed_prime_odd_bank_second_prime_center_witness_20261214.md).
+
+Distinguish this controlled exact curve from the full discrepancy spectrum or a finite noisy measurement. The same clipping mechanism explains why the first amplitude of full dyadic denominator need not optimize the physical cost. [Related inverse through a budget cutoff](https://github.com/eliottcassidy2000/abstract-structures/blob/93b82775eef11552842753c363161bbe2c0cdfae/abstract-concepts/mixed-prime-sheet-bank-inverse-spectrum-cutoff.md).
