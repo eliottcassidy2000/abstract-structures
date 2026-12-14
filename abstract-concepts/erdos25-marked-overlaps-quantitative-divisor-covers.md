@@ -26,3 +26,18 @@ S A_(D−1) η^(-(2^(D−1)−1))
 Empty assignments cost nothing. This proves the claimed explicit, not necessarily sharp, bound. It gives one bank covering the actual cylinders, rather than merely a finite subunion that works in logarithmic or natural average.
 
 For natural density, any such summable bank can be approximated by finitely many activated guards with uniform activated tail cost at most the sum of omitted reciprocals; its natural density is its Haar mass. Original hits are covered since each guard period divides its parent modulus. Finite original subunions furnish the lower bound. The new statement is the near-Haar guard certificate and its price, not a claim of a new unrestricted density theorem.
+
+
+## Better base case: incompatible overlaps cost only a logarithm
+
+For D=1, distinct rows sharing a prime are incompatible, because only the self mark is listed. Order any finite list of rows. For a row e, split the preceding rows into those whose prime supports are disjoint from e and the rest. The avoidance of the first group is independent of e; the second group is automatically avoided whenever e hits. Hence, conditional on all preceding rows being avoided (when the conditioning event is nonnull), e hits with probability at least 1/m_e. Multiplying the avoidance bounds gives
+```
+1−μ ≥ 0,     1−μ ≤ product_e(1−1/m_e) ≤ exp(−sum_e 1/m_e).
+```
+The infinite case follows by exhaustion. Thus for μ<1 the entire row bank costs at most −log(1−μ). This is sharp in order on many very small independent single-prime events. If μ≥1−ε we buy period 1 as before; otherwise the coarse exact bank costs O(log(2/ε)).
+
+Plug this into the same recurrence for D≥2. The exponent of ε^−1 starts at 0 instead of 1, and the single log factor remains logarithmic after η=ε²/D². Consequently the full cost bound can be improved to
+```
+O_D( ε^(-(2^(D−1)−1)) · log(2/ε) )   for every D≥1.
+```
+This refinement needs no negative-association claim for overlapping compatible rows: it is only used at the final mutually incompatible leaf.
