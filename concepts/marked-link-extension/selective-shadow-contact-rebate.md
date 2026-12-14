@@ -1,0 +1,3 @@
+# Selective shadows carry both an outsider cost and contact credit
+
+Removing the union Z of the shadows of retained isolated link sites deletes outsiders, but also removes their contacts to the active parents. Subtract those incidences from the contact supply for the same Z, together with ambient degree deficits and surplus link edges. The exact ledger uses the new supply. A conservative closure cut credits at most three core contacts per discarded outsider, keeping all capacities nonnegative. [Proof and examples](https://github.com/eliottcassidy2000/math/blob/8a1f83d6225be3ac79bbbb68b1d2ec98643c3310/research/erdos151_selective_shadow_contact_credit_20261214.md). This extends the selective shadow test for Erdős #151, not the full conjecture.
