@@ -1,0 +1,7 @@
+# Direct sign cofactors keep the block twist
+
+For Q dividing 1+S^D, its cofactor C transfers a constant-output defect to a genuine prime-sign shift defect. Do not multiply by 1+S to erase the constant: keep epsilon=c C(1) as the known complement on alternating D-blocks. Each aligned sign block lies within |supp C|E substitutions of the first (possibly complemented), since its phase histories are disjoint. Therefore partial character sums cost the anchor norm PLUS the substitution count, rather than a product induced by changing gap-sign phases.
+
+The unconditional spectral test then gives near-log counts of both bits if D fits below the band endpoint by a power and |supp C| fits below its square root by a power. For ordinary Rule 90 rows this holds at density one through any sublinear-power depth by the binary-weight law for D−h−1, with a power-saving exceptional set. The gap cofactor gives a complementary criterion on sparse special rows. Neither test supplies control on the maximum separation between witnesses or the odd integer-height carry.
+
+[Proof and finite replay](https://github.com/eliottcassidy2000/math/blob/a2b23c9a5df83ef2fd441a1a8937f77ff03fc35d/research/gilbreath_direct_sign_cofactor_density_one_rows_20261214.md).
