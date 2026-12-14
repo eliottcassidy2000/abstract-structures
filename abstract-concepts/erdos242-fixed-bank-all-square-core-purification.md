@@ -1,0 +1,3 @@
+# Defect-selective sieve: keep the smaller stabilizer only when needed
+
+[Proof](https://github.com/eliottcassidy2000/math/commit/6cf655f920a3f0ba61eca39b5b2d1992ec249697). A failed Type II port has an odd-order divisor stabilizer. In an all-square box its factors already obey the square screen, with no exceptions. In a mixed failed box mark the actual stabilizer: it is a proper square subgroup and almost every factor lies in it, by aperiodic growth in the quotient. Thus mixed survivors cost at least a further third sieve dimension per marked bank; safe ports cost (1/2-1/(q-1)). Splitting before sieving absorbs the finite exceptional-factor log-log cost and isolates the all-square core. This is a fixed-denominator estimate, not global or pointwise.
