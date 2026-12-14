@@ -5,3 +5,5 @@
 On the odd wheel through 23 the thresholds in physical units are 46, 58, 66 for one, two, or three arbitrary added primes ≥29. The last case slightly exceeds the bare lemma's domain, so an old dominant interval of span 29 must be ruled out separately. The wheel proof controls marked tapes, not prime realization.
 
 See [joint deletions with named primes](gilbreath-wheel-two-prime-bridge-update.md) for what does not stabilize below the maximum.
+
+**First label-dependent thresholds: four and five extra primes.** [Exact physical gap table and CRT replay](https://github.com/eliottcassidy2000/math/commit/d7fb8ab1f29cf7f801d371f6e5d1543252eb3876): for four new primes the maximum is 74 if both 29 and 31 are present, otherwise 72. For five it is 90 when 31 is present, otherwise 78; if 31 is absent, 29 adds 480 largest-gap occurrences without changing the threshold. The distinguishing obstruction is a repeated residue class across two old interior sites, with overlapped deletions charged by their union. This does not address prime realizability.
