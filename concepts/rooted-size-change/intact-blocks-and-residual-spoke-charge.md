@@ -1,0 +1,7 @@
+# Triangle stripping leaves a marked deficit
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/dd99813e99cce51251f14dfc8712f5f0a414cede/research/erdos600_sharp_leading_constant_maximal_four_vertex_packing_20261214.md). For a maximal induced P₄/2K₂ packing of size L in a cap-one host, e≤12L²+9L for L≥1. When the residual graph contains a triangle, the exact bound is 12L²+3L+3 and is attained at every L. Triangle-stripping preserves intact block constraints and charges every damaged block against one deleted edge; leftover triangle spokes must use a single corner. This sharpens the finite elementary correction, not the stronger asymptotic discrepancy correction or the open fixed-order gap.
+
+A graph edit pays twice if you forget which local certificates survived it. Instead apply a structural upper bound to the intact fibers and charge destroyed certificates by an injective witness ledger.
+
+[Gcd-fiber compression](https://github.com/eliottcassidy2000/math/blob/1da4abafb8694d63ce39d7596211ecd7bd3b18fb/05-knowledge/results/session120_major_frontier_interfaces_20261030/lrc/LRC.md) · [Ferrers stability](https://github.com/eliottcassidy2000/math/blob/bd8d2f237d366d5ba1c156d0607363efeedac5d4/05-knowledge/results/chanpak_ferrers_seams_20261115/README.md) · [two-axis saturated arrays](https://github.com/eliottcassidy2000/math/blob/27b0b0e62bf7ca34bcc732427276f61422f776fd/05-knowledge/results/riemann_two_saturated_axes_cycle_census_20261210.md).
