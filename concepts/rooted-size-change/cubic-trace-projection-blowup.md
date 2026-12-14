@@ -1,0 +1,5 @@
+# A negative projected cube pays a positive blowup bonus
+
+Preserve a named triangle witness by allowing only positive vertex multiplicities, then choose a conservative fluctuation to raise the edge score. The global cubic trace is small in a cap-one graph, but projecting away the constant direction subtracts the cube of the mean degree, with an error controlled by degree variance. An entrywise square of a positive semidefinite matrix reads that negative mode as a positive-eigenvalue obstruction. A large-submatrix discrepancy theorem turns the mode into a bounded coordinate read; conservation is imposed at the end by centering and paying its error from the linear degree term.
+
+[Proof and shrinking-window consequence](https://github.com/eliottcassidy2000/math/blob/b9012696af41c7fa512c166c2cddc73701a7f0fc/research/erdos600_cap_one_cubic_trace_three_halves_blowup_bonus_20261214.md). The bonus refers to real, cap-two partial blowups of cap-one parents. It rules out dense runs of exceptional orders only in the specified infinitely many intervals, not all exceptional orders.
