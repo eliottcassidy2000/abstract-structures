@@ -1,0 +1,7 @@
+# At the physical endpoint, removed slots pack on critical cycles
+
+Read [the exact proof and replay](https://github.com/eliottcassidy2000/math/blob/5e8a5952f4f53e0a2a94cacc4b368a20da69acf2/research/fermat_phase_physical_ceiling_critical_cycle_packing_erdos_20261214.md) after the nested cut staircase. The minimum distance with both physical banks is 136802 for the quotient and 1211 for the full phase. The large prime alone has a smaller quotient bottleneck at a different CRT residue; even a short small-prime bank can remove it.
+
+At the exact joint quotient ceiling of 68,400 wrong replies, the tight large-bank graph has edges {j,j+28}, four 16-cycles. The distance reserve is one on each edge, so deleting slots is precisely disjoint packing of their cut supports on these critical cycles. Every nonconstant support has at least 20 edges. Exhaustion modulo rotation rules out a triple. Both 257 and 95373 may be deleted, as can the constant 0 slot. Raw small-prime slots 0 through 224 suffice in addition to that punctured large bank; retain any mandatory old slots outside this segment as well.
+
+Reusable distinction: a selected puncture consumes only the supports of its chosen columns; arbitrary erasures are governed by distance minus the count of erasures. For a lower target, the packing becomes capacitated rather than disjoint. Weight-only capacity is a quick upper bound, not a general packing certificate.
