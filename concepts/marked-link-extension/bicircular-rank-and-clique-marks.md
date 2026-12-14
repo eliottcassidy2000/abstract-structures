@@ -1,0 +1,7 @@
+# Bicircular rank and clique marks
+
+[Proof and order-43 application](https://github.com/eliottcassidy2000/math/blob/e2a0f517d1cd55bcefbc90a59eb1cacae97d8b66/research/fermat_erdos151_bicircular_support_and_clique_conflicts_20261214.md). A one- or two-contact outsider is a marked loop or edge on the parent set. A bicycle in that multigraph is exactly a minimal surplus in the support ledger. It becomes a safe replacement only if cliques of the chosen outsiders have a shared parent that can extend them in the host.
+
+Keep two missing marks: adjacency between disjoint supports, and an outside triangle over the three sides of a parent triangle. The second is the smallest case where all pairwise overlaps hold and the joint overlap fails. If a family has rank r, a counterexample cannot hit those marks by deleting fewer than |F|−r representatives. A weak coloring also partitions into Hall-independent classes; ceil(|F|/r) colors are required. Order 43 with an untouched degree-nine center and four through six mates needs cover number ≥22 and chromatic number ≥4.
+
+Related: [exact wedge-score transport](joint-wedge-score-transport.md) tracks the separate degree budgets after a local wedge chart is fixed. This new test detects missing global exchanges rather than selecting wedge blockers. For a two-body-only failure example, double one side of a triangle and keep the other sides once; the four outsider supports pairwise overlap, but an exterior lift of the triangle can be an ambient maximal clique.
