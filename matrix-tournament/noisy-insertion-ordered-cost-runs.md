@@ -1,0 +1,3 @@
+# Ordered runs rather than a lie histogram
+
+For one marked newcomer joining a known chain, arc queries are threshold reads on the insertion rank. Walk from any feasible rank to the two surviving extremes. Each answer that is wrong at the starting rank can fund a cost decrease on only one walk. This bounds total variation by twice the lie budget and leaves at most 2s+1 ordered constant-cost runs, sharply. Keep their order: the same numbers of spent and untouched ranks can give different exact query budgets. This is a fresh-lie model, not persistent endpoint corruption. [Proof and exact one-lie replay](https://github.com/eliottcassidy2000/math/blob/a8354139b24c34a350961cd756e331dbec9ef4b7/research/tournament-noisy-insertion-ordered-run-state.md).
