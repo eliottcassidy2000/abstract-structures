@@ -17,3 +17,7 @@ In a categorical graph product, pair the vertices of two triangles in two ways a
 ### Reverse the live-slot ledger
 
 For matched-triangle packet cloning, fix the donor packets first. A retained receiver packet occupies at most two distinct copied donor endpoints, giving a weighted matching rather than a zero-cross min-cut. [Exact reverse matching](https://github.com/eliottcassidy2000/math/blob/e0fd6b907640a40f69a58554ed16b7ccc2c5a016/research/erdos600_reverse_packet_matching_and_cut_separation_20261214.md) proves an unbounded separation from the cut subfamily: one shared marked receiver can be retired while every isolated cross to the other receiver packets is kept.
+
+### Local peeling and full parity rank are different
+
+With one erased vertex in a marked triangle, its two known partners supply a local read. Larger deletions can block every local read without creating a joint kernel. In the [polar cap-one certificate](https://github.com/eliottcassidy2000/math/blob/2392439c7009d61cef262ba625091b10c2badd54/research/erdos600_polar_triangle_peeling_exact_50_and_six_seeds_20261214.md), the first stall erases 50 vertices; its complement is a quadratic sphere plus center. Six well-chosen seeds recover all 81 locally, whereas five never suffice. This separates the order of local information, the adversarial placement of seeds, and global rank, as in the older Hamming replay.
