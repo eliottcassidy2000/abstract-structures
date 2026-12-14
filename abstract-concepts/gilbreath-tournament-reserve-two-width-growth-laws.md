@@ -1,0 +1,5 @@
+# Reusing a frozen tournament boundary can change exponential reserve to factorial
+
+[Proof on math/main](https://github.com/eliottcassidy2000/math/blob/83257e8a65593aa56409d21d10cedb4ed939d5f3/research/ramanujan_gilbreath_rectangular_tournament_reserve_two_growth_laws_20261214.md) · [Exact online boundary inequalities](https://github.com/eliottcassidy2000/math/commit/96c290a407ab19979fc8821c734f1e8e3082c97c).
+
+Fix the number t of future appends and grow the number of old vertices. For one chosen old chart the minimum register follows a rational ordinary generating function with pole 1−2^(−1/t), hence exponential old-width cost. If one and the same boundary vector must first admit *every* old sign chart, add the sharp binomial constraint from the all-minus tested row over all-plus lower rows. That constraint eventually dominates and the resulting exponential generating function has pole log 2, hence factorial old-width cost. The old raw row is reconstructed per sign chart and only then frozen. These are exact marked sign-selector objectives, not A000568 counts, Chan–Pak path counts, or prime occurrence.
