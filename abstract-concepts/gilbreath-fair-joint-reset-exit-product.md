@@ -1,0 +1,5 @@
+# The fair two-rail reset law splits into independent exit times in distribution
+
+[Proof](https://github.com/eliottcassidy2000/math/commit/f66e711fc6eaa1d5b9d47f8f2aba102e0ed8e5ba) · [Common-driver range clock](./gilbreath-random-driver-renewal-and-finite-reset.md)
+
+Under the common adjacent-driver unfolding, the last surviving midpoint appears or disappears according to the parity of the lower extreme when the range first hits an odd threshold. Sign reversal makes that choice fair conditional on the threshold time. The extra range increment has a history-independent law. The joint reset has the same distribution as the sum of two independent centered-start interval exits, of widths 2C−3 and 2C−1. Underlying midpoint paths are not independent. Direct exact counting matched 432 cap/horizon cases. The Brownian range law is a limit of this prescribed fair-driver model, not a prime-side transfer.
