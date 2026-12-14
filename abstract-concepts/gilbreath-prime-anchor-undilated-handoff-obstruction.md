@@ -1,0 +1,3 @@
+# One marked color boundary is an exact Pascal witness
+
+For widths n,n+d, the depth-r shift mismatch is the sum of their two mirror defects after aligning indices. If the true prime-3 gap parity contains L zero bits followed by one, test a delayed window ending at that one. Its Pascal endpoint coefficient is 1, while the undelayed window is zero whenever r+d≤L. Hence r+d≥L+1 for a common handoff: no dyadic rounding required. Multiple marked early runs charge distinct unordered mirror defects across the two rows. Shiu's runs give unconditional growing spacing in actual prime widths; the statement is about handoff symmetry, not the left apex. [Proof and example](https://github.com/eliottcassidy2000/math/commit/963ba1bc18642f1ddeb48831c7ff707ae1efe092).
