@@ -1,0 +1,7 @@
+# Centered lift moment: decode a trace without branch marks
+
+For the quintic Pascal map, the pair moment at every prime-power precision is determined by the local power-map branches and the rational pair chart; it misses the Bring-quotient elliptic trace. At precision p² the third moment has a new correction linear in the number K of simple roots at the critical value. The coefficient becomes 3(p−2) after subtracting known local terms. The unknown signed trace lies in a Hasse interval narrower than that spacing, so centering a single congruence decodes it.
+
+**Worked test.** At p=7 the raw third collision moment is 1099. Subtract the specified local terms to get U=13; −13 mod 15 centers to +2, the signed elliptic trace. This is a computation in Z/49Z, not F_49. [Formula, proof, and 93 checks](https://github.com/eliottcassidy2000/math/blob/28a42ad0aa71beb68dfb0d27e7bfdc60d597bf66/research/gilbreath-quintic-p-square-third-collision-decodes-elliptic-trace.md).
+
+**Transfer.** If an aggregate equals a bounded signed signal plus a coarser integral offset, look for a lift which increases the stride of the offset while leaving the residue coefficient of the signal invertible. Here a critical residue root puts p preimages on a single lift, while every simple root spreads one preimage across each lift. This is a local zeta readout, not a global Frobenius comparison or a claim about prime occurrence.
