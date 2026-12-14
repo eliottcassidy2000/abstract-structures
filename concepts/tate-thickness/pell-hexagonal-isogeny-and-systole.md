@@ -1,0 +1,5 @@
+# A Pell slope fixes the packing limit, not the shortest isogeny vector
+
+For coprime Pell blocks t+s√3=(1+√3)(2+√3)^k, n=st, the two CRT slopes have identical paired Tate towers and agree after the same linked edge shift. Their shortest squared tropical lengths are 2 and 2s²−1, the latter approaching the sharp hexagonal constant 2/√3 in units of n. Yet the least isogeny is attained by (1,f), not in general by the shortest Euclidean vector. Here f=(n+n_previous)/4 and the minimum degree is exactly f².
+
+**Structural dictionary.** The geometric problem uses a positive quadratic norm. The integral map problem uses a product |ab| under one modular constraint. The threshold below half the modulus narrows the latter to continued-fraction convergents; Pell makes the word palindromic, so products are paired previous/next continuants and the exact minimizer can be read from their opposite log curvatures. [Proof](https://github.com/eliottcassidy2000/math/blob/054c2009bc57d2ca529a6ec140cd7e3a915813dd/research/tate_pell_hexagonal_exact_minimum_isogeny.md).
