@@ -1,0 +1,5 @@
+# Convert a repeated time guard into a bounded spatial relation
+
+A late Pascal test with the same defect phase repeats by a factor (1+z^Q)^h. On any fixed finite horizon, unitriangular change of basis turns that exact set of tests into spatial translations z^(Qh), preserving the availability of the final check. The resulting local linear relation composes under elimination of the middle block; every allowed endpoint pair has a uniform number of interior completions. A single extra accumulator carries the apex mark through the binary submask word without expanding the number of blocks.
+
+For eventually dyadic-periodic defects the periodic part dies after one dyadic time interval. Removing that first time block adds a factor 1+z^Q to the surviving finite-defect generator and requires one more spatial block of memory. This is a finite-horizon read of clean cones, not a claim that prime-gap tapes eventually have that defect pattern. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/087eb8aec15013529c532f06412d8ae4432f635b/research/gilbreath_finite_defect_block_relation_exact_binary_horizon_20261214.md).
