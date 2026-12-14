@@ -1,0 +1,5 @@
+# Preserve the payment threshold rather than every bit
+
+A bad transcript is a low-weight bucket word, not every incorrect message. For at least two paid cells on the 35-bucket chart, the low-weight alternatives force one miss per report, yet a coordinate report can aim that miss at any single competitor. This gives exact nested water-filling. At three and four payments, uniform mixtures of small subsets upper-bound the rate of every arbitrary parity check; repeating short blocks attains the rates. The three-payment design uses a total bit that the four-payment design does not need.
+
+[Proof and fixture replay](https://github.com/eliottcassidy2000/math/blob/52526b5aa70cbde9587dcff55d16c188d569173c/research/gilbreath_pascal_report_two_paid_exact_three_paid_asymptotic_20261214.md). Adjacent: [exact three-payment prefix](pascal-report-distance-three-paid-exact-prefix-frontier.md) and [raw lane protection](odd-bucket-rank-discount-fixed-erasure-insurance.md). Already-computed reports only, not missing prime inputs.
