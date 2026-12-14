@@ -1,0 +1,5 @@
+# Cyclotomic clocks in nested tournament pairs
+
+A reciprocal ternary factor with sparse enough support multiplies the contact polynomial by adding separated copies of the same word (complemented at its negative sites). The first copy stays untouched, so the old tournament remains induced. A factor nonzero at 1 leaves the first spectral difference unchanged. Suitable powers inside Φ₂, Φ₄, Φ₃ and Φ₁₂ independently raise the 3-, 5-, 7- and 13-valuations of the Hamiltonian path gap. Dyadic padding gives the 2-valuation, and a pair of neutral anti-reciprocal factors gives the spectral clock.
+
+The tuning blocks with path counts 11 and 37 are units at all five controlled primes, so they still program an arbitrary shared odd-start Collatz prefix and split. [Exact theorem and replay](https://github.com/eliottcassidy2000/math/commit/cbaa3c7ac80deed0751cafe8443674d054338e64). Compare [the two-clock tower](nested-spectral-collatz-parity-clocks.md) and [the archive's coprime clocks](../abstract-concepts/coprime-clock-positive-semigroup.md). The result concerns valuations of a gap, not prescribed prime counts or any all-input Collatz claim.
