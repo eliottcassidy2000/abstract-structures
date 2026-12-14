@@ -1,0 +1,7 @@
+# Projective line restrictions for the ten-port mod-five search
+
+Use [the three-relation extension theorem](https://github.com/eliottcassidy2000/math/commit/d0e658d46d3e5d0fc6d367e81ba02ca58a468320). Work under that theorem's hypotheses: the physical prices are (0,8,11,14,12), and the certificate is cheapest with minimum support. In the three-dimensional move space, each movable port is a nonzero linear form, read as a point of PG(2,5). At ten ports, the cited theorem shows their projective points are distinct.
+
+A line in the plane is the set of forms vanishing on one nonzero move. Thus the short-circuit bound constrains the **complement** of each line: neither two nor three ports can be moved by a nonzero scalar direction at a sparsest optimum. At ten distinct points this is automatic since a projective line has six points. A full six-secant, though, leaves exactly four moved ports. Their current labels must all be one, and their four evaluations on the corresponding move must be distinct and nonzero, by [the four-circuit classification](catalan-mod5-four-circuit-unique-obstruction.md). Any shorter secant leaves a longer circuit and requires a different cost test.
+
+This distinguishes line incidence from coordinate kernels. The ten-port restriction on distinct projective points comes from the *two-dimensional* kernel of a form. A secant instead fixes a single move and zeros every form on that line. One cannot infer a minimum of four points per secant from the prohibition on two- and three-port moves. Ten and eleven ports are still open here.
