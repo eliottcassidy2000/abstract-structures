@@ -1,0 +1,5 @@
+# A high–high edge spends a low marked vertex
+
+Start with the [finite page bound](../../abstract-concepts/direct-product-page-budget-thinned-fiber-repair.md). Marginal degree squares constrain the supply of low-degree vertices. The neighbor–triangle inequality independently constrains their demand at each high-degree vertex. When a triangle cannot contain three highs or two highs and a neutral, the unique page of every high–high edge is charged to a low vertex. Keeping that location makes it possible to reconcile the two budgets, which a variance-only argument cannot do.
+
+The [finite comparison through order 60](https://github.com/eliottcassidy2000/math/blob/18e35e138778354f863adc5781b27f2d77923d54/research/erdos600_same_order_gain_through_sixty_marked_neighbor_budget_20261214.md) is one exact application. The complementary construction enlarges selected fibers forming a complete bipartite subgraph, so the gains from the selected pairs do not incur the triangle-packet correction. This extends the [coherence-versus-cost](README.md) pattern to an extremal bound without claiming the asymptotic graph gap.
