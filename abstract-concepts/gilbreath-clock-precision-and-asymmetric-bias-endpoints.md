@@ -1,0 +1,7 @@
+# Exact phase rank and usable precision are different measurements
+
+Begin at the [single-delay spectrum](gilbreath-one-marked-delay-full-hankel-rank.md) and compare the [unshifted forecast table](https://github.com/eliottcassidy2000/abstract-structures/commit/14edd8bd8a30ac213109aa0c9386c66e83d38db4). Dividing out the all-even gate turns the single-delay rank matrix into a Fourier-diagonal circulant after one column permutation. The unique smallest Pascal mask contributes one copy of the bias c to every nonconstant mode; the other masks cost at most |c|((1+|c|)^(r+1)−1). This prices the smallest singular value at at least |c|/2 throughout the weak-bias window 0<|c|≤1/(3(r+1)), including algebraic units there.
+
+At c→+1 all singular values shrink linearly together and the rescaled matrix stays invertible; at c→−1 exactly half minus one disappear. These are different degeneracies despite equal |c|. Restoring the gate still makes the actual conditional-probability precision exponentially small in lag, in agreement with [phase-distance bounds](https://github.com/eliottcassidy2000/abstract-structures/blob/07262100c90bdc5762406d4df3cb3219e43cb439/abstract-concepts/gilbreath-hidden-dyadic-clock-exact-rank-and-noise.md). Neither model transfers to prime gaps.
+
+[Proof, explicit perturbation radius, and 1,022 numerical checks](https://github.com/eliottcassidy2000/math/blob/b0aa4c98f3660e81005b0bbc57b77b1074809fce/research/gilbreath_single_delay_hankel_precision_endpoints.md).
