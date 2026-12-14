@@ -1,0 +1,5 @@
+# Truncated CRT hit product with the prime-zero guard
+
+If independent local hit events have intensity S, upper and lower Bonferroni sums of depth O(S+1) suffice to resolve the small miss probability. Keep only the named CRT intersections up to that depth. This trades the full product modulus for a maximum intersection modulus and a total class count. In a prime-input problem, add residue zero at every small prime. At a row-prime, the combined integer miss factor is exactly (1−1/q) times the desired unit miss factor; this is why a truncated integer sieve can upper-bound missed prime inputs without replacing their unit measure by the integer measure.
+
+The short Type II prime-row application transfers the exact miss product relatively for log K=O((log log X)^(1/3)) and gives exp(−c log²K) upper bounds for log K up to a small constant times (log X)^(1/3). [Proof and scope](https://github.com/eliottcassidy2000/math/blob/d60860c1542fc7c6eef0c15d2a70fc43ca7bd4b2/research/erdos_straus_first_hit_subbank_truncated_crt_prime_sieve_20261214.md). Related: [weighted unit first moments](short-type-ii-weighted-unit-means.md) use only single moduli, not intersections.
