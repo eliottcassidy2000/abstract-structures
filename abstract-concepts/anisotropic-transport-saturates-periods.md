@@ -1,0 +1,5 @@
+# Anisotropic transport saturates periods
+
+Pulling a global period backwards through an injective affine branch preserves it when the pulled vector is integral. Clearing denominators therefore makes the rational span of the period module invariant under every marked matrix. One contracting branch takes any integral vector in that span into the original period lattice; backward cancellation then saturates the lattice. Same-image translations place every named intercept into that rational span. Thus a single contraction, even with unequal Smith slopes, can remove all residual chart ambiguity when the transported intercepts span. Finite precision uses the largest Smith exponent at each cancellation, not the determinant by itself.
+
+[Full proof](https://github.com/eliottcassidy2000/math/commit/6dc103f574e3327ffc941afa7c3377cdbbbab66e) · [Transition-map survival](./defect-survival-under-bonding-maps.md) · [Marked common image](../cards/marked-ray-escape/pascal-seam-two-stage-transition-rigidity.md). Local rigidity, not an absolute-shtuka or descent theorem.
