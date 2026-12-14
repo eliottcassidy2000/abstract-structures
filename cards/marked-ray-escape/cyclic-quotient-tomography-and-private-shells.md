@@ -1,0 +1,5 @@
+# Cyclic quotient digits glue by exact-order differences
+
+On a finite abelian p-clock, subtract the lower cyclic quotient contribution from the upper one before recombining characters. On a group of size p^t, quotient size p^j needs b+t−j zero digits to force b zero digits globally. The augmentation is the zero-conductor term. The whole identity is integral and tracks coset names.
+
+A normalized primitive character shell at a maximal cyclic subgroup is invisible on **all** other cyclic quotients. Weakening just that quotient by one digit loses a global digit even if the other quotients are known exactly. The shell has an explicit nonlinear false-lift depth, including the sharp lower witnesses on the Klein and cube clock. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/a12439e4fa4afa61fd620e1092c5ac03e2cf5d24/research/rule90_integral_cyclic_projection_tomography_and_private_shells_20261214.md). This gives a concrete gluing requirement for a finite integral comparison, not a global arithmetic construction.
