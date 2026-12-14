@@ -1,0 +1,7 @@
+# Odd-digit cone lifts require the signed diamond
+
+**Map.** In a full absolute-difference cone lift mod M to pM, compare the two candidates ±a. Exactly one sign bit is needed for a gate iff M divides 2a but pM does not. A p-adic stack asks at most once. This generalizes the [binary midpoint card](https://github.com/eliottcassidy2000/math/blob/d936ef8de55c3214aae85d41459f21c69ac88317/research/gilbreath_full_cone_midpoint_binary_lift_actual_primes_20261214.md).
+
+**Obstruction.** For two low-identical cones the normalized errors obey a signed difference rule with source (σ−τ)b/M. In odd characteristic, the ratio of the products along two paths in a diamond is the product of its two intermediate signs, unchanged under vertex sign relabeling. Opposite signs give cancellation, so a uniformly unsigned Pascal observer cannot be substituted. This is a literal two-path sign obstruction, analogous to the loop marks in the signed transport atlas, not an identification with a tournament or Collatz orbit.
+
+**Actual witness.** Two consecutive-prime blocks agree labelwise mod 18 and in all half-gap rows mod 3, yet one interior source changes the final mod-9 read (heights 6 and 0). [Proof and replay](https://github.com/eliottcassidy2000/math/blob/3c85c859392225695ff402c0935f742cf0e6069b/research/hardy_gilbreath_odd_prime_digit_lift_signed_diamond_interference_20261214.md). No assertion about run probabilities or the prime-2 boundary.
