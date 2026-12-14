@@ -1,0 +1,3 @@
+# Read the linked dyadic stabilizer from Frobenius support
+
+In the [two-anchor dyadic calculation](https://github.com/eliottcassidy2000/abstract-structures/commit/d5c88e8d8ed3c04eb34b4099f6a8f69583d27a92), write reduced matrices as linearized polynomials over the anchor field. The gcd of the rank with the nonzero Frobenius exponents gives the commuting subfield degree, hence the residual top-bit dimension. Symmetric examples use a Frobenius power plus its trace adjoint; when the two powers coincide use just one. This supplies the possible fiber sizes and a direct mechanism for selecting the optimal extra binary entry read. [Proof](https://github.com/eliottcassidy2000/math/commit/b27d420d818efcd0f9f9560ed22a450f575e3e5f).
