@@ -1,0 +1,5 @@
+# One stencil contact: phase first, then noisy binary search
+
+[Exact recovery bounds](https://github.com/eliottcassidy2000/math/blob/8370f4f98fcb1dccf9916b5292efb35eefa1f399/research/gilbreath_one_contact_sharp_noisy_search_20261214.md). A complete terminal period of the inverse response gives the unknown contact's phase. Within that phase, asking one raw bit is an ordered threshold question, so optimal binary search with s lies takes log₂ n+s log₂ log₂ n+O(1) comparisons. Visible erasures are retried, adding only their count. The information-theoretic lie-volume bound proves that unrestricted binary questions cannot improve those coefficients.
+
+When the inverse motif is a singleton, a fixed bank instead costs (2s+e+1)n/2+O(1). Match different phases and pin the final periods to distinguish the remaining cases. The task is recovering the contact location; testing its existence alone can scan the last period. This is a binary causal model, not a claim that prime contacts are sparse.
