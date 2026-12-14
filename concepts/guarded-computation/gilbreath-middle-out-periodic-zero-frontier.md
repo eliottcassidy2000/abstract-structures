@@ -97,3 +97,7 @@ The same proof gives true translated prime blocks where replacing the last half-
 - [Cap-free inverse deficit budget](https://github.com/eliottcassidy2000/math/commit/571d5101790663dcd0c23d347306c06f1529b069): at deficit ≤2k, positive tolls above the tip can occur only on the two edges; independent one-register passes and an O(k)-branch tip give exact feasibility. A pass does not certify actual prime height.
 - [Six-prime support of cap-seven seam promotions](https://github.com/eliottcassidy2000/math/commit/2b2d4cf5e9efc9c033ce87bbe917dbff4c407c01): 53 globally admissible five-gap words account for the leading sieve scale, with O(X/log⁷X) remainder. A positive main term still needs prime-tuple input.
 - [Two-set-bit widths and width-nine seven-contact rails](https://github.com/eliottcassidy2000/math/commit/57eb9fb6c1c96d8f1b4e3bc09c212b77c51e68a7): half density is sharp through detection five at all two-set-bit widths and through detection seven at width nine. This is a sparse contact theorem.
+
+## Exact low-budget comparison density for general stencils
+
+[The two-/three-contact theorem](https://github.com/eliottcassidy2000/math/commit/08d2e491bcc57f3a86841ab5cc11308f26a85010) expresses the optimal noiseless pair-read density as half the minimum raw pin density. A finite acceptance automaton computes the raw density via a cycle mean. For (1+z+z²)^3 the respective densities are 1/10 and 1/6. This is a guarded binary tape result, not a theorem about actual prime contacts.
