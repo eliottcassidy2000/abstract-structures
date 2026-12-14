@@ -4,5 +4,7 @@
 
 Those exponents are sharp even for increasing events: require all tapes of some selected prime's colliding cluster to have positive depth, or require a local exact group to reach an arbitrarily deep common level. For a reciprocal-summable set of collision primes with abscissa one, absolute continuity holds but *no* positive power bound does, even though every such collision can end after the first digit.
 
-[Proof and two-tape calibration](https://github.com/eliottcassidy2000/math/blob/659d0493dd8a7e019881e99a654eab688058cf15/research/gauss_erdos25_profinite_likelihood_moment_collision_spectrum_20261214.md). This prices the overlap transfer in a Ferrers bracket; no conclusion about arbitrary activated boards without that bracket.
+[Proof and two-tape calibration](https://github.com/eliottcassidy2000/math/blob/bd58e2e92d61bda6074896ac9004a460104b325d/research/gauss_erdos25_profinite_likelihood_moment_collision_spectrum_20261214.md). This prices the overlap transfer in a Ferrers bracket; no conclusion about arbitrary activated boards without that bracket.
 **Decreasing events are different.** The best order is linear whenever the collision reciprocal sum converges. If it diverges, the all-zero event on finitely many collision primes gives unbounded linear distortion. This adds an exact threshold for the opposite monotone cone; general Ferrers strips need not be decreasing.
+
+At p≥2j with j active anchors, the exact decreasing-event factor uses only the first-digit partition: accept no flags from nonsingleton classes and at most one singleton flag. With s singleton classes, c nonsingleton classes and u=1−1/p, the factor is (1−c/p)/(u^j+(s/p)u^(j−1)). The large-prime factors multiply; deeper local agreement does not affect them.
