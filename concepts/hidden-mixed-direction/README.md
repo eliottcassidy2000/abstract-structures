@@ -17,3 +17,10 @@ All proper faces can agree. One marked joint equation reads the missing directio
 ### Signed mass before prefix padding
 
 For a two-sheet cycle trade the largest-prime high slice sums to zero in the other direction. Price its *positive* mass in multiples of the largest prime before restricting its support. This removes the separated-prime hypothesis in the exact first fractional cost and retains the unique oriented witness. The sitewise maximizing direction is another genuine mark: [three sheets can have quarter cost](https://github.com/eliottcassidy2000/math/blob/e1642a6dd7aba3a68e06b068203989611121a0fd/research/mixed_prime_quarter_cost_three_axis_trade_20261214.md) even when the maximum of direction totals has only a half. [All-pairs proof](https://github.com/eliottcassidy2000/math/blob/965d37bb734f2472487d073f35611043c7065b37/research/mixed_prime_two_sheet_first_fraction_all_pairs_20261214.md). Next test: first quarter-degree lower bound, not an inference from the two-axis theorem.
+
+### Integral local lattices versus a common marked pair
+
+[Sharp 144-point example](https://github.com/eliottcassidy2000/math/blob/4ebc3fda818ebfdfdf8fbcc23b2f7eb3773a9878/research/artin_integral_all_prime_permutation_gluing_sharp_144_20261214.md): on C₂² × C₃² all integral prime lattices and all proper-subgroup actions can agree while the global mark differs by six. Use a pair generating both primary factors, or retain coordinatewise multiplication to mark the basis. Distinguish compatible underlying module data from preserving the set being compared.
+
+- [Fixed-point cyclotomic reduction for all finite p-groups](https://github.com/eliottcassidy2000/math/blob/7c611b7f5018ef1285d497714d8c344cbfc7b7cb/research/grassmann_radical_fixed_points_all_p_groups_and_orbit_ambiguity_20261214.md)
+- [Sharp probe budget from the minimum nonfixed orbit rank](https://github.com/eliottcassidy2000/math/blob/ebf66cd0b3ff55398006606375700ba507c3322e/research/grassmann_rank_probe_sharp_budget_by_minimum_orbit_rank_20261214.md)
