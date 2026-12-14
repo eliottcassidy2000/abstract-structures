@@ -1,0 +1,5 @@
+# A tournament can encode marked torsion in logarithmically many vertices
+
+Use triangles with two legs of the same color to double one shared-mark increment. Route a second chain through the binary digits of n+1 and compare its endpoint to the original unit-color shortcut: this forces a mark of order n. Give other chords private colors. The first two edges kill its square, and cross-factor chords kill mixed products. The full group occurs in a square-zero ideal while the tournament is transitive and has one Hamiltonian path.
+
+For the linear relation module the logarithmic cost is necessary up to constants: eliminate each color by one representative edge, then each row equates two vertex differences and has norm at most sqrt(6). Hadamard and Smith bound torsion order by 6^((N−1)/2). This lower bound is not for arbitrary torsion in higher-degree relations of other models. [Proof](https://github.com/eliottcassidy2000/math/blob/9e92025a9f1df38a986bb48dd17c47da6082d830/research/transitive_tournament_logarithmic_colored_gluing_torsion_20261214.md).
