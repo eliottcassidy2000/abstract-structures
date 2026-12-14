@@ -1,0 +1,5 @@
+# Fixed modulus packs endpoints; moving normalization allows ramps
+
+A nontrivial all-sign square lock of a sliding positive window has one unusually low 2-adic valuation at an outer endpoint. At a fixed absolute modulus this reduces to packing the ends of sufficiently long empty intervals in one binary low-index tape. The sharp density is 2/r for r-entry windows, and no three consecutive starts lock. With normalized precision fixed instead, the low threshold moves; consecutive certifying windows form an increasing ramp at left endpoints followed by a decreasing ramp at right endpoints, with sharp length controlled by the valuation range. This bounds certificates of invariance, not the actual fold's residence in one residue.
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/commit/b3a587b704e179bcaa1a4935072794eabad65a8f) · [Mixed-phase footprint](./phase-footprint-versus-edit-weight.md).
