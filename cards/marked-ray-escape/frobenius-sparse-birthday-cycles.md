@@ -1,0 +1,3 @@
+# Sparse Frobenius classes see birthday effects in each cycle length
+
+Condition independent cycle counts on the total size to model a uniform permutation with all cycle lengths dividing the extension degree. Finite supplies of corresponding projective Frobenius cycles convert their unrestricted counts into falling factorials. At size q^(d/2), every divisor length contributes its own collision term, and only even lengths also lose a leading supply from the index-two subfield. [General formula and proof](https://github.com/eliottcassidy2000/math/blob/bf9f5c51c5c58b35ef30f946af82e4e1c1d568e8/research/projective_frobenius_all_degrees_sparse_birthday_scale_20261214.md). This is distinct from the [macroscopic entropy law](frobenius-macroscopic-subset-entropy.md).
