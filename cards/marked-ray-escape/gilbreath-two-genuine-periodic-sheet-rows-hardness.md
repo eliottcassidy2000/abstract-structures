@@ -1,0 +1,3 @@
+# Two genuine comparison walls
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/32e450ddbc8011bfbcf3029e2a525cf59f84cfd2/research/gilbreath_two_genuine_marked_fold_rows_clique_hardness_20261214.md). Two rows of a negative periodic fold sheet differ by a sign flip on one contiguous arc when both starts have the required mark. Put edge bits on that arc and vertex bits off it. The two rotated count inequalities jointly force a clique, and positivity connectors enforce edge endpoint selection. Bounded positive drivers realize the signed sheet itself. The hardness concerns simultaneous nonpositivity of two old marked margins under their affine continuation, not two literal post-crossing fold outputs or consecutive-prime realization.
