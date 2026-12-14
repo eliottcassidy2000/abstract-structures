@@ -1,0 +1,11 @@
+# At 2 the square constraint buys two extra low-depth digits
+
+Extend the [odd-prime wild precision card](https://github.com/eliottcassidy2000/math/commit/df64b813315251610721f8329d6ec0700780f055) over Q_2. Write q=2^m(-1)^epsilon 5^b, m>0, epsilon∈Z/2, b∈Z_2. Retain the cyclotomic line as a distinguished subgroup, not pointwise labeled, in the full level-2^j base Galois module, j≥1. Also retain the Weil pairing into fixed roots of unity. The line is part of the data here; no assertion that every finite module determines it intrinsically.
+
+The Kummer coordinates are (m mod 2^j, epsilon, b mod 2^j), since Q_2^× is the product of the valuation factor, its sign, and the principal units 1+4 Z_2 with generator 5. Pairing-preserving transport fixing the line acts by a common unit square, and every such Kummer orbit equivalence gives such a transport. This follows by choosing Tate bases: the change of basis has diagonal entries a and a^−1, and its off-diagonal entry realizes the coboundary. In particular the sign is already read at level 2; every unit multiplier is odd.
+
+Assume the unmarked polarized tame family is known and let v=v_2(m). It leaves m up to multiplication by 4^Z. At any wild depth j>v the valuation of the first Kummer coordinate fixes m exactly; lower depths fail uniformly because m and 4m can have the same b and epsilon and their first coordinates both vanish. Thereafter the unit-square stabilizer of m modulo 2^j is exactly the image of 1+2^s Z_2 with s=max(3,j−v). Indeed the square units in Z_2 are exactly 1+8 Z_2, and the valuation coordinate imposes the additional congruence 1 mod 2^(j−v). Thus the principal coordinate is read exactly modulo
+
+    2^min(j, max(3,j−v)+v_2(b)).
+
+Every member of the stated congruence class occurs: for a nonzero b of valuation below j, divide the congruence by b to get an admissible unit square, and if b is zero modulo 2^j its orbit is the singleton. For unpaired line-preserving comparison, replace max(3,j−v) by j−v. Hence the pairing can buy up to two digits precisely when the residual stabilizer would otherwise allow units different from 1 modulo 8. Example: m=8, j=4, b odd; paired data distinguish b mod 8, whereas unpaired data distinguish it only mod 2 once m is held fixed. This is a local precision result, not an absolute shtuka or a height estimate.
