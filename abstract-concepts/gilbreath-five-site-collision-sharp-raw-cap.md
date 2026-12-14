@@ -1,0 +1,7 @@
+# Exact raw-height price of a five-site fold collision
+
+[Proof and actual-prime scan](https://github.com/eliottcassidy2000/math/blob/aeba7654654f5b2566338888957ebcd2ad0d5cc3/research/gilbreath_five_site_collision_sharp_raw_height_cap_20261214.md) · [Erdős's dyadic witnesses](https://github.com/eliottcassidy2000/math/commit/cc6f2d40b91ca8ea712f38999a6c9f443da96836) · [Exact residue-key filter](https://github.com/eliottcassidy2000/abstract-structures/commit/3156d9e3ca5127c1ec1f72478fafb529c03ec389).
+
+For five candidate prime sites matching modulo 2Q, with 4|Q and Q≥8, require both penultimate half-gap rows in {0,2}² but opposite apices. The minimum largest raw half-gap of a *locally admissible* pair is Q+2 if Q≡1 mod 3, Q+1 otherwise. At the smaller cap only 1 can change to Q+1. Constant parity cannot change the capped read. In the alternating case changing both odd positions complements all first differences and leaves the next row intact. Then the two possible single edit positions are tested against mod 3. A universal five-case table attains the bound.
+
+Local admissibility does not give actual consecutive primes. The independent all-shape scan through 100 million found no mod-128 collision with the strict cap at lengths 5–9. Euclid independently reports a longer negative scan for length five and conditional templates placing the indispensable comparison at prescribed deeper positions.
