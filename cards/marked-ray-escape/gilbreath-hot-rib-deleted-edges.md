@@ -11,3 +11,8 @@ Let the top cap be U, choose an integer H with 2H<U, and set h=U−H. Call heigh
 Proof: all entries lie in [0,U]. Two parents below h have difference less than h. Two parents at least h have difference at most U−h=H<h. In the sole remaining case the comparison is a subtraction from the high parent, with the stated exact survival condition. The deleted-edge statement follows immediately from a skipped parent >H and the bound U on the other parent. Telescope b on any ancestral path to obtain the budget.
 
 For the prime wall this is a necessary condition at high thresholds; it neither proves that a wall spine meets an actual hot rib nor bounds the wall using a fixed global cap. A positional result would have to place the forbidden backward edges relative to the *same* candidate wall spine, not just count hot cells at independent scales.
+
+
+## The same staircase can couple different run guards
+
+[Joint exit order cut](https://github.com/eliottcassidy2000/math/blob/2c4f86b067ab3c5c672f8a2073e4907fddee347c/research/gilbreath_joint_rib_exit_cut_overlapping_prime_runs_20261214.md) gives an apex upper bound from certified rib charges. A step entering several boxes pays their maximum, not their sum. For a fixed origin, the order of left vs right endpoint removals is a monotone binary matrix; minimizing all constant exit charges over this matrix is one weighted closure cut. On an actual seven-gap prime window the separately cheapest directions cost 4 but make a four-comparison cycle, so the joint lower toll is 5. Variable rib prices can be used on the interval DAG directly. No supply of guards covering all putative wall origins is assumed.
