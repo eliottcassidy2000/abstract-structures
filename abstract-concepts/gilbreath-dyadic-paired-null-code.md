@@ -1,0 +1,7 @@
+# Dyadic paired-null-code read for guard pulse budgets
+
+**Carrier:** time slots, with two slots at distance M paired, where M is the largest dyadic block at most the number of seed columns. The slot pairing is part of the geometry.
+
+**Operation:** factor the pulse null polynomial at the dyadic seam. Its halves must coincide; the repeated half is a shorter Pascal null word on the complete allowed pairs. A pair saves exactly one worst-case pulse if and only if it can flip in some null relation. Uniform null-word averaging gives the upper bound, and setting unequal bits on every flippable pair gives the matching worst seed. Thus the whole radius is slot count minus active pairs, even for arbitrary punctures, with the bound restricted to resettable seeds when rank is lost.
+
+**Read versus loss:** consecutive slots turn activity into gaps between binary submasks. For erasures restricted to one slot per pair, controllability instead uses the minimum support of the lower Pascal row span. These are different quantities. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/209cc86c8e724119d1d63720e50cad367fbb0c2f/research/gilbreath-all-horizon-guard-pulses-and-punctured-control.md) · [Curried Pascal boundaries](curried-pascal-zero-defect-horizon.md) · [Marked matrix halves](../concepts/marked-binary-matrix-halves/README.md). Nothing here supplies the guard on an actual prime tape.
