@@ -1,0 +1,3 @@
+# A tight regular-simplex block translates the exact distance table
+
+At 18 marked states, distance 18 and length 34 saturate both pair and column bounds, so all 18 states are equidistant and sign Gram is 36I−2J. Concatenating this same frame block preserves optimality because the universal lower bound shifts by exactly 34 when distance shifts by 18. Distances 5 through 22 supply the starting residues, giving exact optimal lengths at every distance with two named Rule 90 cells per returned frame. This assumes faults on returned copies, not persistent raw taps. [Proof and frame bank](https://github.com/eliottcassidy2000/math/blob/be2d3073a7c413323f23a966311431e9f49327d9/research/gilbreath_homogeneous_59_exact_two_tap_all_returned_distances_20261214.md).
