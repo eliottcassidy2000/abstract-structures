@@ -1,0 +1,5 @@
+# Register pilots and independent noise pools
+
+[Exact two-target laws](https://github.com/eliottcassidy2000/math/blob/80da04f5624dd2edb6d9c2a067ed17025b4a6d98/research/boolean_error_ball_register_and_product_degree_20261214.md). For one shared budget of corrupted registers, choose one distinguishing pilot bit per differing register. For a lower bound restrict each register to its two center values: its raw bits become affine functions of a single selector. This matches the Hamming-ball Pascal degree, irrespective of register widths.
+
+For independent blocks the observation sets really are Cartesian products. Their separator degree equals the cheapest local degree. If no factor separates at degree k, use an intersection point of the two degree-k evaluation affine hulls in each factor. The corresponding signed field weights agree on all local moments through k; tensoring matches all global moments through k, including mixed ones. This supplies a portable obstruction for tournament and folded-tape charts only where the product premise is proved.
