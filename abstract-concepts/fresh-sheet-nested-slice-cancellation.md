@@ -1,0 +1,7 @@
+# Nested slice cancellation under fresh prime insertion
+
+**Carrier.** Finite cycle discrepancies, represented by signed arrays with zero line sums and divisibility by the product of high primes at each site. The physical cost is the sum of sitewise maximum prefix burdens. Keep the prime-free block label.
+
+**Move.** Below 2r, adding fresh r turns the old independent unit block at length r into a rigid high r-slice. If that slice had a high level in any old p-direction, its whole sub-slice would cost pr/2 in absolute mass and would require the same mass outside to cancel. Thus it is binary in every old direction. The first slice of the old b=1 block carries the remaining budget. If p is its smallest available sheet, the first new price is r+p+1/2, with exactly two oriented trades. If r is the smallest sheet, the bank is unchanged below 2r. This is an exact finite zero-line norm theorem rather than a claim about an absolute shtuka.
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/eb82d441fb4e6a7b4d4177a3ce9af4cfc4f1d432/research/mixed_prime_even_slice_mass_removes_separation_and_extends_insertion_20261214.md) · [Earlier fresh-sheet insertion](https://github.com/eliottcassidy2000/math/blob/dd550e1a240bd6adcc95c94b70977b881a98d327/research/mixed_prime_fresh_sheet_invariance_and_separated_first_fraction_20261214.md) · [Marked lattice register](../concepts/marked-integral-lattice/README.md).
