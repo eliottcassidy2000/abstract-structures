@@ -37,3 +37,7 @@ With top length 2^k−1, extend by one zero but reflect at the actual terminal c
 ## Sparse inverse marks and a shared physical span
 
 To price scattered low cells at a shallow row, mark their distinct right endpoints. At each mark, invert its depth-many absolute folds; all unmarked positive gaps instead spend one joint span budget. A uniform prime tuple sieve and overlapping-window double count show that at any fixed nominated depth below (1/log 2)·log log X by a fixed factor, almost every actual prime start has height above one. This bulk result is compatible with finite full-row certificates and leaves the anchored wall open. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/6ed4e65c485ee2fdf37c62597e22691071fb941a/research/gilbreath_typical_orange_shallow_rows_span_budget_large_sieve_20261214.md).
+
+## Singleton wheel holes and the signed seam spectrum
+
+For every dyadic centered unit spike, the critical wheel gives one missing interior slot per prime. Two far exterior folds leave the difference class; off that class a large seam can come only from two explicit reflected pairs, and a critical prime can kill one branch before imposing any test on the seam. Width 15 with modulus 105 exhibits that branch loss. Count the two branch sieves by inclusion-exclusion, not as independent events. [Exact spectrum and replay](https://github.com/eliottcassidy2000/math/blob/eb7f35044fde34bde26490766d6b797c2a427779/research/gilbreath_dyadic_centered_unit_spike_seam_spectrum_all_wheels_20261214.md).
