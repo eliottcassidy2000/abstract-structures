@@ -1,0 +1,5 @@
+# A forced collision can raise the full-count floor
+
+The [single minus-phase rule](full-row-counts-on-the-minus-phase.md) allows every positive count using a private factor. At the forced companion r=2d+1 on the hard progression with d a prime congruent to 131 mod 420, the mandatory factors 2,3,d produce three distinct reciprocal divisor pairs, unconditionally. Center the exponents, clear signed 2/3 denominators, and test a bounded relation before applying independent private factors. There are five allowable triples of the central coordinates u,v,z, not the generic one. The lower bound three is attained at d=131, r=263, and each member of the displayed exact count family has infinitely many witnesses if Dickson holds. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/87c40a9ac52cb21741a256e1d8d4765be710cd39/research/hardy_erdos242_sharp_forced_companion_collision_20261214.md).
+
+[Ramanujan's separate 11→23 case](https://github.com/eliottcassidy2000/math/commit/04edb03cbae05e4ba88de0a349183ecb9b4f0b2b) applies a small-modulus congruence and simultaneously controls two rows; neither result subsumes the other.
