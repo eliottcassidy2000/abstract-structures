@@ -1,0 +1,3 @@
+# Pointwise-ordered cost curves give a single list-confusion witness
+
+Fix the sum of a prime pair and vary its smaller member, then append a common suffix with separated subset sums. Exact hinge comparison gives a bounded nonnegative bump; suffix shifts never overlap. The entire family of curves is pointwise ordered, so its two extremes determine both its diameter and a single optimal midpoint transcript. Thus one noise model can hide an entire list, not just make each pair separately ambiguous. [Exact metric, list radius, and six-bank example](https://github.com/eliottcassidy2000/math/blob/b753e5498790f52ed837aa7749e673becc703fb8/research/mixed_prime_star_exact_noisy_list_ambiguity_equal_sum_pairs_20261214.md).
