@@ -1,0 +1,5 @@
+# Time XOR before cyclic pulse packing
+
+A borrowed Pascal pulse retains one phase gate at each of at most two cyclically adjacent high slots. Across time its activation may change, including at the wrap, but it uses the same phase vector at a fixed slot. Average the prices of all XORs of time reads at that slot and round up there. Only then pack nonadjacent slots, so one pulse never pays twice.
+
+[Exact proof and replay](https://github.com/eliottcassidy2000/math/blob/928f408ed44b97196e85b46843d680690db11e4d/research/fermat_gilbreath_borrow_cycle_multiblock_toll_20261214.md). Two time blocks force 1,152 odd sibling tolls for the newest 128 gaps at cone length at least 196,863. A fixed cap C on the price means no cycle bound can charge more than CM; with P>r, the architecture therefore needs a prefix of order r²/C to certify any positive toll. To reach a growing collar, preserve e and j monotonicity in the right-deletion synthesis, use an uncapped phase price, or input integer divisibility. This is a limitation of the read system, not a limitation of the conjecture.
