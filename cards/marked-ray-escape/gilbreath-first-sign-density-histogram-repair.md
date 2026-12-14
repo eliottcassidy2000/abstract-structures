@@ -1,0 +1,5 @@
+# The actual rises and falls are both dense, and their exact census still does not select a clock
+
+In an actual prime-dense interval, both strict first comparison signs have positive density. Cut into monotone runs and telescope their central variation; the depth-one small-height sieve makes a shortage of runs impossible. The true signs therefore give two abundant physical pools. Use sparse t-flip subsets of one pool and assign an equal-size fixed helper set from the opposite pool. Every scalar target at almost every power-close clock is obtainable while preserving the full integer sign histogram, even at the shared prime, at cost N^(1−α)exp(O(sqrt(log N))). Repaired comparisons remain symbolic.
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/90c03c8413e4adf0190ffec7975148a108c6a26a/research/gilbreath_actual_first_sign_density_histogram_preserving_scalar_repairs_20261214.md) · [Shared-prime slab](gilbreath-joint-repair-shared-prime-slab.md) · [Spatial curvature](gilbreath-positive-density-two-row-curvature.md).
