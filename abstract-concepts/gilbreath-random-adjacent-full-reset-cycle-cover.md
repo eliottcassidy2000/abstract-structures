@@ -1,0 +1,3 @@
+# Joint random reset is one cycle cover
+
+In the [adjacent midpoint path](gilbreath-random-adjacent-driver-midpoint-path.md), extend the two fold letters to alternating matching involutions by retaining the absorbing node only for bookkeeping. Their product is cyclic. The successive inverse images of zero visit the starting midpoints as they die, through one alternating-direction lazy walk on that cycle. Range growth gives mean N/p+N(N−1)/(2p(1−p)) for both parity rails of heights 0 through N+1; fair letters give 2N². No independent-midpoint approximation, and no iid claim for primes. [Proof](https://github.com/eliottcassidy2000/math/commit/d8e03216f867a430e7f516b98cbdcf130a0c830b).
