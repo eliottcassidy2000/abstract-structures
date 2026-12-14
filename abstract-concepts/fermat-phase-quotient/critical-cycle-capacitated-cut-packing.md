@@ -11,3 +11,5 @@ At Fermat port 274177 the checked critical graph is two 32-cycles. One below the
 With one permanent erasure at the same wrong-reply budget, edge capacity is two. Neményi's named XOR obstruction and a six-nonzero-cut witness give exactly 274158 additions. [Exact result and replay](https://github.com/eliottcassidy2000/math/blob/f57e06d16f25e1a8ff4fe1489a9c1abf592921cf/research/fermat_phase_one_erasure_exact_six_nonzero_20261214.md).
 
 The capacity-two exchange cycle contains all optimal banks of exclusively weight 18. An anchored exact search rules out exactly three, four or five such cuts; any other optimal component needs four or more heavier cuts. [Replay](https://github.com/eliottcassidy2000/math/blob/794480351b7ff5cf932af5ae4090ad5adf2ceee0/research/fermat_phase_capacity_two_heavy_separation_gap_20261214.md).
+
+**Full census now available:** Fermat's [ten-anchor search](https://github.com/eliottcassidy2000/math/blob/14ae7505dd18f281738f9b15e453d5418a9865e5/research/fermat_phase_capacity_two_all_optimal_64_banks_20261214.md) rules out every heavier component. All 64 optimal banks are the sliding windows on the one exchange cycle.
