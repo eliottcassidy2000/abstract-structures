@@ -1,0 +1,5 @@
+# Two-colour Newton wheel plateau
+
+**Exact transfer.** Restrict the source labels of a Newton code to two fixed residues in F_p. A whole top-digit fiber of degree ≤p−2 has sum zero and must use just one of its two colours. Thus no high-digit variation is possible at any leading digit below p−1. At leading digit p−1 each nonzero top coefficient selects one multiplicity of the second colour, giving a binomial lift count.
+
+**Prefix.** At degree (p−2)q+b, completing b+1 of the top-digit fibers kills the upper band; stopping with only b completed fibers is sharp. On a partial fiber the missing digit exposes a subset sum of the nonzero residues, giving an exact closed weight for zero or nonzero upper coefficient. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/e0125cfe8894c61478adece45850652a40a34810/research/ramanujan_gilbreath_two_colour_newton_wheel_sharp_cutoff_20261214.md). This algebraic choice of colours is stricter than mere rootlessness, and does not decide which selection the prime sieve realizes.
