@@ -1,0 +1,7 @@
+# Charging a marked entry by complement orthants
+
+**Move.** Split all sites by the coordinates differing from a marked entry in a zero-line array. Each of the resulting orthants has signed sum equal to that entry up to parity, so normalized absolute mass charges at least the full entry. This is a quantitative version of the forced cancellation underlying zero marginals.
+
+**Transfer.** In a mixed-prime sheet lattice, two high exponents at the same cell cost their prime product; two high directions anywhere in one block cost at least their prime sum. The latter follows by fixing the largest high slice as binary below twice that prime, then charging the first slice separately. [All-bank first-half law](https://github.com/eliottcassidy2000/math/blob/9589bda3043ffd8e71d0659b2ca391b277ccd4c0/research/mixed_prime_first_fraction_all_banks_atom_bound_20261214.md). This reduces the first two quarter levels to two prime triples, one of which is ruled out by an exhaustive 79-case prefix replay. [All-bank quarter census](https://github.com/eliottcassidy2000/math/blob/2570b4b3345a9c42bf78a0a516c66721d8fe1282/research/mixed_prime_first_quarter_235_exact_certificate_20261214.md).
+
+**Failure.** The single-site assertion alone fails for an array with only global cancellation. Even with zero line sums, the sum of sitewise maxima of several axis budgets cannot be replaced by the largest aggregate axis budget. The location of each extra crossing matters.
