@@ -38,3 +38,7 @@ Code to replay the pair orders and ordinary traces:
 const data = function test(p,l){const n=[[1,0],[0,1],[1,1],[1,l]],N=p-1;let inv=a=>{let b=1;for(let i=0;i<p-2;i++)b=b*a%p;return b};let d=(i,j)=>(p+n[i][0]*n[j][1]-n[i][1]*n[j][0])%p;let s=(i,j)=>i===j?[]:[0,1,2,3].filter(k=>k!==i&&k!==j).map(k=>d(i,k)*inv(d(j,k))%p);let M=[0,0,0,0,0];for(let k=3;k<=4;k++){let rec=(path,a)=>{if(path.length===k){M[k]+=s(path.at(-1),path[0]).filter(x=>x*a%p===1).length;return;}for(let j=0;j<4;j++)for(let x of s(path.at(-1),j))rec([...path,j],a*x%p)};for(let i=0;i<4;i++)rec([i],1);}let counts=[];for(let i=0;i<4;i++)for(let j=i+1;j<4;j++){let [a,b]=s(i,j);let c=a*inv(b)%p,n=1,z=c;while(z!==1){n++;z=z*c%p;}counts.push(n)}return{M,counts}};
 for (const lambda of [3,25]) console.log(data(59,lambda));
 ```
+
+## Even the glued hit matrix can hide the additive chart
+
+[Sharp colored comparison criterion and one-successor repair](https://github.com/eliottcassidy2000/math/blob/ade35272f569b6987522aef37194e32f8c8b6b08/research/grassmann_coherent_ray_hit_law_power_alias_and_additive_repair_20261214.md): coherently glue all hit equations, not just two-site probabilities. The resulting chart detects the labeled multiplicative gain group but admits a common power relabeling. Over F₄₇ this identifies the full hit laws of projectively inequivalent cross-ratios 6 and 14. Mark successor on just one ray, including zero; the gain loops then supply translates by their prime-field span and force a field automorphism on the generated subfield.
