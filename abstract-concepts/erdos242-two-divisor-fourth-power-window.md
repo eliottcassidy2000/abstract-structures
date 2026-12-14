@@ -1,0 +1,3 @@
+# Two divisor registers in the short Erdős–Straus sieve
+
+Keep coprime s,t dividing the row x and one prime q>S. The actual divisor x s q/t of x² makes q≡−t/s mod m a valid signed-edge certificate. For m>2S² all reduced fractions are distinct mod m. Their joint harmonic mass is quadratic in log S, yielding an O_A(X exp(−c_A(log log X)^4)) exceptional count for the polylogarithmic window. [Proof](https://github.com/eliottcassidy2000/math/commit/89824fd586a6af2f6b5c0c2b72af45c37b552c46). This extends [the one-square-divisor cubic-log bank](https://github.com/eliottcassidy2000/abstract-structures/commit/af2235eee01e5fbf07ce89a79aca7661a6dbf23c), not unrestricted exceptional-set estimates. The all-prime conjecture remains open.
