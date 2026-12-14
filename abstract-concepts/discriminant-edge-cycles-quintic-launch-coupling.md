@@ -1,0 +1,5 @@
+# Discriminant edge cycles: all pair reads can pass while the joint sieve changes
+
+Make each edge of a marked graph a quintic cover, with odd critical values at its two endpoints. The alternating monodromy factors are independent, but the sign fields share the marked vertex squareclasses. The finite-prime sign law is edge sign = χ_p(5) times the product of the two vertex signs. Expanding the derangement density therefore keeps exactly the even-degree subsets of edges. A triangle is already invisible to pair reads and visible to the joint read.
+
+[Proof and explicit prime-packet upper bounds](https://github.com/eliottcassidy2000/math/blob/bbeb6ba4871f2ee34035809901e1b6fe78f206bb/research/fermat_quintic_prime_packets_discriminant_cycle_sieve_20261214.md). For the three concrete quintics the leading launch probability is (1331+χ_p(5))/27000, while all three pair probabilities are (11/30)². The larger sieve uses the harmonic, not arithmetic, average over prime phases. The sign part is an exact finite monodromy carrier; it does not turn into a Chan–Pak selection theorem or an absolute shtuka.
