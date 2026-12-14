@@ -1,0 +1,7 @@
+# Shared-lie handoff: switch table and single-path multicover
+
+[Exact switch table](https://github.com/eliottcassidy2000/math/commit/25c3c8b977391c3ce77f3880d8934303730a337e) and [address-406 obstruction](https://github.com/eliottcassidy2000/math/commit/941aec71a0fda375d815206aef13fa7630914dc8). The first bank can hand off only when every shared residue keeps at most one live local label. Each of four residues is absent, clean or spent, yielding 81 switch states. On the original large bank without repeats, every feasible state with a clean class takes eight reads; two clean classes are incompatible. Clean and spent labels may coexist only across the class edges 0–1 or 1–3.
+
+When the residue is supplied, small-first costs exactly 18: finish the small side in ten reads on truthful branches and fourteen if the lie was spent, then finish the large side in eight or four respectively. When the residue is not supplied, small address 406 (class 2) must disagree twice with every rival at handoff. Its 362 minimal difference masks need twelve queries even allowing repeats, whereas a 19-read one-switch strategy could spend only eleven before the required eight-read finish. Thus both one-switch directions fail at 19 on the original no-reread bank. Interleaved depth 19 is still open; this is phase recovery only.
+
+Transfer: once the first coordinate is fixed, every adaptive truthful prefix is one multiset. The full reply-tree obstruction then reduces to a local covering certificate, provided the second bank's marked compatibility geometry is retained.
