@@ -1,0 +1,7 @@
+# Peeling a cutoff, then pricing the whole Pascal profile
+
+Split reverse Newton driver order into high quotient and low lane. Local prime panels along one alignment read a Pascal sum on the high quotient. Taking the d-th difference lowers the high binomial index by d, deleting every earlier order exactly. At a dyadic d this difference is only a pair of panels. Retain a word of peeled values: one paid driver can only produce one [clipped Pascal profile](pascal-factor-language-physical-wall-window.md); two can only produce an XOR of two. Absence from those dictionaries forces multiple paid drivers on the same lane. Lanes add without double counting; overlapping windows on one lane take their maximum, not sum.
+
+**Exact prime benchmark:** the first 405,504 odd-prime labels certify at least 12,285 paid drivers of order at least 262,144 on every later genuine edge. Another panel bank certifies 3,070 after order 524,288. These are fixed cutoff certificates, not support in a moving near-wall zone. Subset-dictionary membership is necessary, not sufficient for a shared absolute phase.
+
+[Proof and packed replay](https://github.com/eliottcassidy2000/math/blob/df211e6c498b37dbfa529a2c5d43e946822c8599/research/gilbreath_permanent_deep_driver_budget_via_pascal_profile_sparsity_20261214.md). Extends [permanent aligned panel variation](gilbreath-reverse-pascal-permanent-tail-budget-from-finite-prime-panels.md) and reuses [curried responses](curried-pascal-zero-defect-horizon.md).
