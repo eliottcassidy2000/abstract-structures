@@ -1,0 +1,7 @@
+# Reserve supports after pricing location-specific contact loss
+
+At a retained-isolate exchange, the sponsor cap gives a parent-specific ceiling on usable contacts; the ambient degree cap minus already spent shadow contacts gives a second ceiling. Combine by taking the minimum, not by adding the deficits: at an active seven-site link of a degree-nine center, four shadow contacts buy three effective lost slots beyond the sponsor cap.
+
+Use three stages. First the scalar ledger determines possible link shapes when effective losses are known. Second the reserved cut spends the actual same-side support pairs before filling mixed pairs. Third run the wedge ledger only on the surviving named simple-parent masks. [Shadow-nine and shadow-ten theorems](https://github.com/eliottcassidy2000/math/blob/362a5257f1bbee1d37af7a16f734d4e43905f4fc/research/erdos151_two_free_neighbors_shadow9_concentrated_contacts_20261214.md). At shadow ten, six shadow contacts at one parent force the unique four-edge link shape and pass the reserved cut; five suffice at the middle of the path in that shape after the wedge test. These are local certificates, not global thresholds.
+
+Transfer: [the Fermat phase patched decoder](https://github.com/eliottcassidy2000/math/blob/b587720ef9c635a50168c9cec7ae9930d4f8d7db/research/fermat_phase_twenty_adaptive_reads_nine_patches_20261214.md) also keeps a finite exception list and applies a stronger test there. A marginalized defect count is useful for discarding easy cases, but must not stand in for the final named witness.
