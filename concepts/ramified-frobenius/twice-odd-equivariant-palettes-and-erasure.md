@@ -1,0 +1,3 @@
+# Trace fibers price equivariant marks
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/fd0ccc08e1193d2383c414d51cdf3f7376010935/research/hardy_frobenius_two_bank_exact_twice_odd_palette_and_erasure_20261214.md). In degree twice odd, the middle self-fixed orbit gives a lower bound of two distinct labels per nonzero quadratic trace. Two conjugate subfield lines and the fixed unit attain it while meeting every proper subfield test. Erasure is a different descent constraint: deleting one mark forbids its whole orbit, and the fixed digits 0 and 1 force every nonzero F₄ label. In a full palette these are the only protected labels. This is finite comparison data, not a physical automorphism of a tournament or a global shtuka.
