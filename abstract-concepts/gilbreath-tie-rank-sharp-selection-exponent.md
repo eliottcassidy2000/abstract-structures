@@ -1,0 +1,7 @@
+# Exact tie rank of a guarded selection
+
+**Proof operation.** Keep the signed branch of each absolute difference. Prescribed ties become homogeneous integral equations; all remaining signs and source-order constraints are strict inequalities. If those equations have rank k, keep only the m−k nonpivot source ranks. The other ranks are determined, so at most binom(P,m−k) selections from a P-point pool can match.
+
+**Converse.** On the consecutive integer pool [P], every realizable mask attains order P^(m−k) via a rational lattice box inside the relatively open sign chamber. Hence P^(−k) is the sharp fraction exponent. Magnitude, angle, and cone volume affect the constant, not the exponent. Multiple tied cells can be the same constraint: an all-tie triangle has only m−2 independent ties and its inputs are arithmetic progressions.
+
+**Next links.** [Guarded subset and one-spare obstruction](gilbreath-prime-tags-and-all-subset-obstruction.md), [one-tie density test](gilbreath-prescribed-winner-mask-density-and-tie-sparsity.md), and [full proof and replay](https://github.com/eliottcassidy2000/math/blob/403d84aae9eca8f890b1cf68371ad8b48d1e40a3/research/gauss_gilbreath_deletion_span_and_tie_rank_20261214.md). This is a finite selection-density theorem, not a consecutive-prime occurrence theorem or an estimate at the Gilbreath wall.
