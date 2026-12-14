@@ -1,0 +1,5 @@
+# Price signed Pascal curvature by pairing dual defects
+
+The cheapest correction after changing vertex signs pairs the odd diamonds in the planar dual, including the exterior face when needed. Give an edge the number of paths through it for a selected source-to-wall query; twice the optimal cost bounds the departure from ordinary Pascal in a suitable gauge. The exact correction uses causal sources of minus twice the old coefficient times the transported value on repaired edges. This is a fixed-cone transport claim, not a prime-wall estimate.
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/commit/326d04fb743a7db48b5db3d469b1720123983a0a) · [Signed diamonds](https://github.com/eliottcassidy2000/math/commit/dacede5493ca5f1d342cbc0c5b9e8e464fa8e373) · [Defect survival](./defect-survival-under-bonding-maps.md).
