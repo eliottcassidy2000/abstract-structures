@@ -1,0 +1,5 @@
+# Folding the shared parity image by translation order
+
+For a cyclic translation of odd length n, a single slot bank induces a shared bit mark on named phase vertices. Every distance parity is the cut of that mark. The physical column image, with occupancy parities retained, is a module over F₂[x]/(x^n−1). Folding from n to d by XOR within residue classes retains exactly the factors of orders dividing d. Subtract codimensions by divisor inclusion–exclusion to locate the periods of all hidden constraints; the occupancy coordinates appear at order one only.
+
+[The 169-slot Fermat example](https://github.com/eliottcassidy2000/math/blob/673dc0623fd35bf91533ec50d493c243770e5550/research/fermat_mixed_endpoint_169_all_named_parities_20261214.md) has translation length 105. Its 20 nontrivial constraints are supported on exact orders 3, 7, and 21. A four-flip phase mark lies in the full affine image and meets the named parity budgets in every rectangle. This separates compatibility of the XOR projection from physical realization with prescribed binary counts. To go past the obstruction, retain integer phase profiles, not merely another parity average.
