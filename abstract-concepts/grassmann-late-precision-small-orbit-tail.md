@@ -1,0 +1,5 @@
+# Switch from large to small orbits at the precision tail
+
+When the total orbit counts agree, write b_j for the signed orbit count at size q^j. If L_u is the log-image comparison at precision u normalized by the field's residue-degree step, L_(m−k)=L_m+Σ_(j<k)(k−j)b_j. The last precision comparisons use the *smallest* orbits, even though the first comparisons use the largest. For each fixed field and fixed k, b_(k−1) dominates the plateau and every smaller-index correction as circuit length grows. [Proof and examples](https://github.com/eliottcassidy2000/math/blob/a0e51406df617f9e4e4bd824572060649f70a4a3/research/hardy_grassmann_odd_circuit_unbounded_late_precision_reversals_20261214.md). This proves unboundedly many reversals even in odd characteristic, where the [binary all-precision law](binary-grassmann-precision-reversals-binomial-dominance.md) fails.
+
+Transfer: if two filtered spectra have equal mass, re-express a truncated weighted sum in terms of its complementary tail before estimating. The identity is exact and the dominance step is specific to this circuit.
