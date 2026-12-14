@@ -1,0 +1,5 @@
+# Odd unary marks separate senders from receivers
+
+In the mod-16 signed-wall ledger, a quadratic gate interaction needs an odd source-to-gate prefix at its first gate and a nonzero mod-2 suffix at its last. A gate with both is already forced by its odd unary mark, regardless of surrounding signs. After all nonzero derivatives are charged at the actual board, only sender-to-receiver edges remain, even across all layers of the cone. A minimum matching/cover calculation prices the exact additional coordinate-sign certificate. A weighted cut works if signs have different costs.
+
+[Proof and actual prime board fixtures](https://github.com/eliottcassidy2000/math/blob/5864f422dd87594ba444493f8c0333998ea3a49a/research/ramanujan_gilbreath_mod16_all_layer_bipartite_certificates.md). Contrast [adaptive parity probes](gilbreath-mod16-top-bit-quadratic-query-rank.md), which see a different binary polar rank after carry. This is a finite coordinate-read certificate, not an anchored prime-wall exclusion.
