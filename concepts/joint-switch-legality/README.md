@@ -9,3 +9,11 @@ In an exact-one-page graph, mark the matched link pairs at a root, then keep the
 ### Pay for an old page before inserting
 
 In a tensor power of a one-page graph, edge pages can remain one while codegrees on nonedges multiply. With minimum nonedge codegree six, no insertion-only batch is legal at cap two. More generally, every inserted xy prices at least c(x,y)−2 destroyed old wedges; charge a removed uv at most d_added(u)+d_added(v). This forbids gains with maximum addition degree two in the [Brouwer–Haemers tensor hosts](https://github.com/eliottcassidy2000/math/blob/f8c09505914f4c7a3e55dd514d3fcb5abea21086/research/erdos600_brouwer_haemers_tensor_deletion_barrier_20261214.md). A replacement factor nevertheless gives a fixed-order gain, so absence of insertions is not evidence of extremality. Compare the [Schläfli thinned-doily factor](https://github.com/eliottcassidy2000/abstract-structures/blob/93dd4f5e4e78ac37b8188b0017f076283cec2313/abstract-concepts/direct-product-page-budget-thinned-fiber-repair.md).
+
+### Swap partners before reading parity
+
+In a categorical graph product, pair the vertices of two triangles in two ways and cancel their shared corner. The difference is a rectangle constraint. Connected factors turn the resulting local rectangles into global separation of every triangle-parity mark. [Exact splitting and polar/doily consequences](https://github.com/eliottcassidy2000/math/blob/0420aeeb4bd1f2af6c767250f196a86018cff013/research/erdos600_triangle_parity_kernel_tensor_split_20261214.md). An approximate mark can fail on a small collection of partner arrangements; exact splitting alone does not bound that failure rate.
+
+### Reverse the live-slot ledger
+
+For matched-triangle packet cloning, fix the donor packets first. A retained receiver packet occupies at most two distinct copied donor endpoints, giving a weighted matching rather than a zero-cross min-cut. [Exact reverse matching](https://github.com/eliottcassidy2000/math/blob/e0fd6b907640a40f69a58554ed16b7ccc2c5a016/research/erdos600_reverse_packet_matching_and_cut_separation_20261214.md) proves an unbounded separation from the cut subfamily: one shared marked receiver can be retired while every isolated cross to the other receiver packets is kept.
