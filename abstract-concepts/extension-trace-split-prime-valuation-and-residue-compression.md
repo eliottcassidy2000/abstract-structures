@@ -1,0 +1,7 @@
+# Prime-ideal valuations separate extension-trace aliases
+
+Equal extension traces match powered roots, hence the original roots differ by a root of unity and have identical valuations. Two distinct quadratic root fields of nonzero Hasse-bounded traces split at p; in their compositum the unit choices are independent, contradicting that equality. Only same-field unit rotations remain. On the Bring 3-torsion candidate set, these give exactly the Eisenstein triple when p≡1 mod 3 and 3 divides the extension degree, or sign pairs at inert primes and even degrees.
+
+**Readout.** At every odd fifth multiple coprime to 3, the mod-25 decoder separates the wheel's +15 correction. A bound on the Chebyshev divided difference then compresses the exact trace read to a residue modulo 25 p^((n+1)/2) for p>n². In degree five the six smaller primes pass direct exhaustive checks on their full Hasse intervals, so 25p³ works at every p>5. [Full proof and replay](https://github.com/eliottcassidy2000/math/blob/bf2021d9341dbb0b8e35e7c38d12a097f15ae1ab/research/bring-wheel-all-degree-trace-aliases-and-compressed-fifth-multiples.md).
+
+**Transfer.** The unit ambiguity of a powered root and the additive ambiguity in an observed count are different. First classify allowable units by comparing all local valuations, then bound a divided difference to keep only enough precision to distinguish the remaining candidates. The statement is information-theoretic and does not give a fast algorithm for obtaining the wheel residue.
