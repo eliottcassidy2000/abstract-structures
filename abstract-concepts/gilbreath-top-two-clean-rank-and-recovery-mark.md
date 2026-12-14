@@ -1,0 +1,5 @@
+# The top-two palette has a linear clean guard, but no permanent poison
+
+Separate a rail bit and a unit-defect bit on the four boundary colors. A clean cone follows two Pascal arrays. Wherever two adjacent predicted defect bits are 1, impose a zero XOR on their predicted rails. The rank of those named rows gives the exact count of clean rail words, and adjoining the apex row tests whether a clean top-two apex is possible. On an infinite one-sided tape a defect away from site 0 produces infinitely many independent checks, even with finite defect support, so fair rails almost surely leave the palette.
+
+**Lost mark:** an unclean cone can later reach M−1. The shortest witness is (M−1,1,M,0,0), valid at every M≥4. The middle occurrence M−2 does not permanently poison the near-maximum band. Do not substitute the clean guard for an apex oracle. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/db80fb892fba32f1efed2171878fc51f98715ac9/research/gilbreath_top_two_clean_pascal_rank_and_sharp_healing_20261214.md) · [Cap-two disjoint merger](gilbreath-cap-two-disjoint-cone-forced-even-runs.md). No prime-gap cap is assumed.
