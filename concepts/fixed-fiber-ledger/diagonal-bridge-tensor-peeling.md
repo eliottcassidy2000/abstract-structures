@@ -1,0 +1,3 @@
+# A planted bridge can become a full fiber
+
+In [polar tensor peeling](https://github.com/eliottcassidy2000/math/blob/f05d2e23360f0354e5e804998888b58846e62cb0/research/weil_polar_tensor_exact_peeling_seed_number_additive_welding_20261214.md), first duplicate one coordinate of the known seed system to obtain a full diagonal interface. A bridge label has a common diagonal neighbor. Alternating its triangle marks transports one planted point along all even walks of the other factors, turning it into a full fiber. The two-factor certificate then lifts without loops. This proves the exact 5k+1 seed count and a 7k−1 synchronous upper bound; it does not identify the optimal parallel depth.
