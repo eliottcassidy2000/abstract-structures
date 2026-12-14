@@ -1,0 +1,7 @@
+# A collision can force more than its two displayed witnesses
+
+[Exact proof and replay](https://github.com/eliottcassidy2000/math/blob/a015341bbbe8df32dfeb2ba47ca5c867034bceef/research/erdos242_collision_11_23_sharp_six_floor_20261214.md) for the 11→23 companion collision on the hard progression. Besides the marked relation 11→23, retain the forced 2,3,11 factors of the row center and one aggregate cofactor coordinate. Discarding that coordinate loses four of the six guaranteed representations in the smallest box. A prime outside the marked support makes the coordinate recoverable even when the cofactor is composite. When no such prime exists, a finite monotone smooth-case check replaces the lift.
+
+**Move:** center divisor exponents; impose the signed cyclic residue condition; quotient by simultaneous exponent negation. **Observable:** sharp six full-row lower bound, attained unconditionally, and a valuation-dependent box lower bound attained infinitely often conditionally on Dickson. **Not transferred:** arbitrary simultaneous exact row counts or a full proof of Erdős–Straus.
+
+See also [divisor-phase programming](full-row-counts-on-the-minus-phase.md) and the [collision ledger](../abstract-concepts/erdos242-pplus1-companion-overlap.md). Read those first when deciding which bank factors are forced. Next test: joint count support after marking the shared 3-adic valuations at both endpoints.
