@@ -1,0 +1,7 @@
+# Stopped-channel randomized synthesis by a relative second moment
+
+For fair raw parity, stratify the future by the first 1. Conditional on exactly j preceding even readings, the decoded j-bit channel is the BSC(q) product translated by a history-dependent offset. Approximate each stratum separately using a bank of shared latent binary words, split across two equal-noise channels. A relative second moment is exactly B^j with B=(2−3q*)/(1−q*) and q*=min(q,1−q). Independent banks and a union bound turn pointwise success into uniform old-word accuracy without an exponential surcharge.
+
+Geometric gate weights allow error proportional to 2^j at a fixed global error budget. Balancing the exact and sampled banks gives exponent 2/(3−log₂ B) up to logarithms, about 0.884 at q=1/4. At that bias it improves the earlier stopped-channel bound 0.961, with the [common-information converse](https://github.com/eliottcassidy2000/abstract-structures/commit/9d72767ac4f1e277aa6efe233c0f579c2bca356a) still about 0.610. The [explicit copy-mark bank](https://github.com/eliottcassidy2000/math/commit/80db04e08a3f5bc036109584bf121e0443ac5eab) can be stronger very near fairness. Compare a shared bank at a known cut, not a streaming updater, joint process approximation or prime-gap model.
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/commit/8207e5f01514726c37110fec3e305f70927fe310) · [Concurrent stratum-based construction](https://github.com/eliottcassidy2000/abstract-structures/commit/5fbbf618d1ce168a99f526ef1bf1bb365557ee41).
