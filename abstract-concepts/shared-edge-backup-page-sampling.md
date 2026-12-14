@@ -1,0 +1,3 @@
+# Backup pages share a direct failure, then sample without replacement
+
+Condition on a particular old edge mapping to an allowed pair. Its page vertices are distinct uniform samples without replacement; all fail precisely when those samples fall in the union of the endpoints' forbidden neighborhoods. The edge's own failure is paid once, while s backup pages contribute a higher-order term given by a falling-factorial ratio. No independence assumption is needed. [Exact norm-product formula](https://github.com/eliottcassidy2000/math/blob/f37909eabc6e9bd033f0ca3ee39d234d09d92bac/research/erdos600_tensor_norm_reservoir_two_page_redundancy_20261214.md). This prices expected retained edges in a test host, not a universal extremal graph gain.
