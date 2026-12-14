@@ -1,0 +1,3 @@
+# Exclusive roles force a six-cell contradiction
+
+In a complete s-by-t simple support chart, every row demands t−1 representatives with a right-side blocker and every column s−1 with a left-side blocker. A representative cannot have both marks: the two blocker mates are joined by a forced free edge. Hence a necessary condition is st≤s+t. The K_(2,3) instance closes the unfiltered degree-nine no-touch contact ledger. The lemma is local and does not itself require a degree cap or even the no-touch hypothesis; those are used to force its support chart. [Proof](https://github.com/eliottcassidy2000/math/blob/a6a61e61ebff60381fecf95a7b7e45f2dd28b7a7/research/erdos151_degree_nine_no_touch_uncapped_20261214.md).
