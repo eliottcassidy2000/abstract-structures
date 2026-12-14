@@ -1,0 +1,7 @@
+# Shortest parity padding also fixes the odd guard count
+
+[Exact lengths, guard counts and replay](https://github.com/eliottcassidy2000/math/commit/c52e4f5140a6e7fb37feccb9e1fab88f44266e98) · [Longest palindromic suffix criterion](https://github.com/eliottcassidy2000/abstract-structures/commit/9efc5714bea0d06f9c358b56825a6bbd5bea7c4a).
+
+Inverting the binary Pascal chart turns matched-edge driver parity into reflection of the raw row. The shortest palindromic continuation is unique, hence its *driver* parity is fixed as well. For a single odd driver close to the end, the raw row is initially zero, followed by a tiny Lucas suffix; the exact shortest continuation has its nonzero sites in one, two, or three central positions. The odd guard count then counts supermasks of a marked binary address. This is not determined by the length of the added tail alone.
+
+For the interlaced order of k base-eight blocks, d=3k−2. At even k the shortest extension appends exactly 3k−2 positions; at odd k≥3 it appends 3k−3. In the descending order d=3k−3 the formula depends on d mod 4; in particular when d=12·2^j, adding positions at the shortest length forces 2^(j+1)−1 odd guards. For the third order, odd driver last, d=3k−1: the raw prefix is zeros then a single one, so the shortest parity completion has length 2d+1, and the same single-column supermask rule gives 2^(bitlength(d)−popcount(d))−1 odd additions. None of these statements lifts the specified integer driver values, supplies a prime packet, or preserves the original inverse bank through padding.
