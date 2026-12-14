@@ -1,0 +1,5 @@
+# Higher boundary bits thicken the Pascal support by borrow count
+
+**Carrier:** one dyadic apex of the integer absolute-difference triangle. **Mark:** the signed-to-absolute correction at each comparison. **Read:** an old correction is weighted by a signed Pascal coefficient and a factor of two. Its usable precision is the output precision minus one and minus the coefficient's binary borrow count.
+
+**Composition:** a two-state binary subtractor generates the eligible address set. The mod-4 support has size 3^k at time 2^k; each fixed extra precision enlarges it only by a polynomial in k. This counts terms in the modular formula, not the optimal number of adaptive queries to comparison signs. [Exact transfer, closed counts, and replay](https://github.com/eliottcassidy2000/math/blob/ba64d643b8ee605fda96821810a4e35543d0acd5/research/gilbreath_dyadic_apex_fold_bits_by_kummer_borrows_20261214.md). Compare [the rib next-bit mark](../cards/marked-ray-escape/gilbreath-dyadic-rib-next-fold-bit.md) and [the sevenfold seam](rule90-sevenfold-marked-count-frobenius-seam.md) for two different integer marks missing from parity.
