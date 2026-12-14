@@ -1,0 +1,5 @@
+# Exact local Fourier loss reaches the log-log endpoint
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/e4b05335c08b4dfb784158bb68bdca36952d5c59/research/erdos242_fourier_bank_endpoint_via_character_order_20261214.md) reaches (log x)^β/(log log x)^C, β=4/9−√3/(3π), unconditionally on a density-one set in every fixed compatible prime progression. It extends [Gauss’s exact one-copy loss](https://github.com/eliottcassidy2000/math/commit/e420f3f8124bd02d2828c265c591c140658c3a2f) and the [quadratic envelope](quadratic-fourier-envelope-row-bank.md).
+
+Keep two marks: character order m and power k. For m>L, uncontrolled real powers lie only on m|2k, so their absolutely summable Fourier tail costs O(1). For m≤L, the CRT count of character orders gives an exponentially thinner family, even with L growing. That permits different prime windows without putting the fixed truncation loss back on the large family. The logarithmic power is the endpoint of this particular direct first-moment argument; the log-log denominator is not claimed optimal. The proof still discards exceptional primes and does not settle #242.
