@@ -1,0 +1,5 @@
+# Matching elimination exposes a modulus without torsion
+
+For a forest, the matched principal adjacency block is unimodular. Eliminating it leaves a free quotient on unmatched roots. The marked constant target is read there through an integer vector: its content g, rather than any cokernel torsion, controls exactly which reductions pass. Each coordinate is an alternating tree of matched pairs, with one branching budget at the root and another after each pair.
+
+**Design rule.** In maximum degree Δ≥3, the least order for a prescribed nontrivial gate g is 2g+4⌈(g−1)/(Δ−2)⌉−1. Branching makes these gates possible; disjoint paths cannot give one. For tests at several moduli the joint test only sees their least common multiple. This is a transferable way to separate the integral obstruction from its modular shadows in other marked comparison problems. [Proof and examples](https://github.com/eliottcassidy2000/math/blob/f2f3daa0d7d2dbdafc9837e71ef0d98b2afa903c/research/erdos600_forest_endpoint_modulus_gate_sharp_order_20261214.md).
