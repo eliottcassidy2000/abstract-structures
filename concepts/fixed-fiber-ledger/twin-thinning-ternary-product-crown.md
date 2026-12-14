@@ -1,0 +1,5 @@
+# Thin the spare page, not both copies of its address
+
+A product of two three-label crowns has a single common address per edge. Duplicating each address gives exactly two pages; removing at most one twin at any address preserves the lower page cap. With 18→16 sites on each shore, the edge score is 336 plus the induced edges on the six removed sites. Two separate conflict coordinates give the exact ceiling 345 for this parent.
+
+Marks on untouched six-site packets then allow matching deletions that buy four single-page edges per deleted edge. [345/66, 337/98 and 333/114 constructions](https://github.com/eliottcassidy2000/math/blob/21795640ae5bd110d20c41f793994075268398d0/research/erdos600_sixteen_fiber_two_ternary_crowns_thinning_345_edges.md). This beats the 4-by-4 separable frontier without claiming a global cap-two optimum.
