@@ -1,0 +1,5 @@
+# Glue three bipyramids without creating a mixed page
+
+[Proof and seven-fiber construction](https://github.com/eliottcassidy2000/math/blob/b8a7900722a6894606a375e6eb24a86fae6573e1/research/weil_erdos600_seven_fiber_two_page_bipyramid_90_20261214.md). Choose three bipartite cyclic rims, one on each pair of rim classes. A difference-bank sum test rules out triangles using only rim sites. Add two poles in the opposite fiber for each rim. Every edge now sees exactly two triangular pages. The complex is not one surface: each rim vertex has two link components, and splitting these recovers three spheres. The original Euler characteristic records the vertex identifications, not the genus of a component.
+
+This bridges the cap-two page budget with an actual link normalization operation. When r=4 and all three rims are connected cycles, triangle avoidance would force complementary neighborhoods along a full alternating cycle and violate the third pair's degree budget. For r≥5 the shift sets {0,1}, {0,1}, {3,4} realize the gluing. This is sharp for connected rims, not an extremal theorem for all cap-two graphs.
