@@ -1,0 +1,7 @@
+# A common exterior shift preserves the seam
+
+Two exterior gaps L,R around a fixed admissible interior pay fixed integer sums D_L,D_R if neither rib reflects. Set R−L=D_R−D_L+S, then raising L and R together preserves the target seam S and can make both rims arbitrarily hot. This is an affine degree of freedom before the seam, not two independent exterior choices.
+
+Prime constraints spend this freedom one residue at a time. Each exterior primality condition forbids one common-shift residue; requiring both gaps to leave the marked phase adds at most two. An odd prime factor ≥5 gives enough room. For powers of 3 above 3, the first base-3 digit handles primality and the second handles the two exclusions. Thus every finite admissible same-phase interior admits every seam height at odd modulus m>3, locally, with a prescribed reduced interior phase. Consecutive realizability still assumes Dickson.
+
+This explains why the two forbidden classes in the modulus-three width-seven specimen do not persist, even if one adds only a second ternary digit rather than a new prime. The actual mod-18 gap packet (15,9,15) already gives two unreflected hot rims (6,6) and a zero seam. [Proof and witness](https://github.com/eliottcassidy2000/math/blob/f2f0f355b1b6c51ebccaf0edfadb9e19778208d5/research/gilbreath_admissible_interior_full_seam_spectrum_20261214.md). No location relative to the anchored wall is obtained.
