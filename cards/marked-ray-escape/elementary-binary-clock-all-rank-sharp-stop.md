@@ -1,0 +1,5 @@
+# Sharp filtered precision on all elementary binary clocks
+
+On C2^t with zero augmentation mod 2, comparison precision 2(b−1)+max(t,2t−3)+1 is necessary and sufficient for b zero output digits. Normalize a primitive residue and separate the Walsh eigenvalue valuation into three regimes. If the normalized squared Walsh array were unexpectedly integral after inversion, its zero augmentation would force every evaluation to be even, contradicting a unit coordinate. A one-sign flip on a dual affine hyperplane gives the sharp false branch. At t≥4 its longest-surviving seed has one nonzero constant digit on the whole cube. [Proof](https://github.com/eliottcassidy2000/math/blob/0d37c6c993bae995f6d3900aaa3aba2870668954/research/rule90_elementary_binary_all_rank_sharp_filtered_stop_20261214.md).
+
+This generalizes the earlier exact Klein, eight-cube and sixteen-cube checks without exponential layer enumeration. It is distinct from the complex autocorrelation norm tiers and from exact abelian lifts over an infinite modulus.
