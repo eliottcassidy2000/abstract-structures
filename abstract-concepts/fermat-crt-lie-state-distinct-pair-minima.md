@@ -1,0 +1,3 @@
+# Factor a noisy CRT state without losing pair identity
+
+Split the transcript by local probe and keep costs by the common residue. The global cost counts are local convolutions inside that residue. For unread-distance pruning, a distinct global pair must differ in at least one factor: minimize once with the first factor distinct, and once with the second factor distinct. Using just the ordinary local minimum can select the same global phase on both sides and give a false rejection. This is exact state compression for the 31-slot Fermat bank, not a new adaptive depth or a primality test. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/294f8a399d9fd25a4ad7f4dff8a51a83a017f1cf/research/fermat_phase_factorized_lie_ledger_and_pair_pruning.md).
