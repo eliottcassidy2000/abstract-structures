@@ -1,0 +1,3 @@
+# A triple supplies the growth that pairing misses
+
+At a safe-prime port m=2r+1, r>3 automatically has r≡2 mod 3. At deficit b=(r+1)/3, where only 2b−1 active factor copies remain, the opposite-free classification is still all squares or a primitive chart with total absolute log ≤r−1. A triple of distinct inverse directions supplies two units of growth; in the tied case a double-step direction is the sole obstruction to the triple. This extends the pair-only bound by one deficit. It classifies a fixed divisor box, not every Erdős–Straus input. [Proof](https://github.com/eliottcassidy2000/math/blob/114d7d76a09ae94d455c4c81d06f604acb206750/research/erdos242_safe_prime_multi_short_direction_budget.md).
