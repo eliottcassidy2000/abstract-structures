@@ -1,0 +1,3 @@
+# Open more square-sum ports by changing a later leaf’s root
+
+[Proof and exact test](https://github.com/eliottcassidy2000/math/blob/b5edcf9fb5b3b16ad2c076fc455d64b4f17732a5/research/square_sum_subdivided_star_odd_gap_crt_20261214.md). Fix a star center at 2, ports t²−2 for odd t, and private leaves 2qt+q²+2 with q=1 or 3. The only possible stray contact solves q(2t+q)=g(2v+g) with g odd. Introducing a low port v would collide with the plain q=1 leaf at t=3v+4. Changing that high leaf to q=3 resolves it, provided four small congruence guards exclude the remaining allowed odd gaps. This gives height below (7.239+o(1))r² for a subdivided r-ray star. It is not a general bipartite height constant or an arbitrary frozen-label insertion.
