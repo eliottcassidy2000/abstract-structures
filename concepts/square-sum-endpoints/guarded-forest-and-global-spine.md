@@ -31,3 +31,7 @@ for(let i=0;i<4;i++)for(let j=i+1;j<4;j++)
 const r=P.map(a=>P.filter(b=>b<a).length);
 if(r.join()!=="1,2,0,3")throw Error("rank");
 ```
+
+## Growing guard banks without completing the CRT period
+
+The center-two subdivided-star bank has a sharp port packing. Prime gaps can be certified to cover almost all of it, at rate O(1/log log M), by estimating one- and two-gap avoidance directly on the physical interval. Below the CRT-period scale, truncated Bonferroni and a uniform prime bank recover the needed first and second moments; arbitrary high joint moments are not required. Both the global noncontact certificates and the separate mod-16 leaf classes are needed for induced gluing. [Quantitative sharp construction](https://github.com/eliottcassidy2000/math/blob/15533ad139e1c8efeb0f210af6d5aeac7586221c/research/square_sum_center_two_quantitative_sharp_star_20261214.md) · [Finite constant-gap contrast](https://github.com/eliottcassidy2000/math/blob/3c8273d8d962a48ed0448f7273088c88572b94c0/research/square_sum_subdivided_star_prime_only_seven_bands_4815_20261214.md).
