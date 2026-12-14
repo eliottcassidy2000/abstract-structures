@@ -1,0 +1,5 @@
+# Joint dyadic gate chains erase odd torsion of the single-gate bank
+
+For the flat signed reference, a mixed gate difference is zero off chains; along a chain it is a power of two times the product of the conditioned Pascal segment counts. At the minimal dyadic layer bank, choose each segment fully right or fully left. These unit segments reach every final gate and yield a power-of-two multiple of each lattice axis. Full mod-two image of the one-gate bank then gives exact integral saturation of the joint response span. Two-gate terms already repair the witnessed N−3 coordinate, while mod 3 at depth 127 needs third order for full span. This is integer span of frozen boards, not an individual prime or simultaneous-sign selector.
+
+[Proof and recurrence](https://github.com/eliottcassidy2000/math/blob/41e3b09cd2e18a6e099e16e5329e9fcd5d33ff88/research/gilbreath_dyadic_coexisting_gate_interactions_erase_integral_defect_20261214.md) · [Single-gate Smith lattice](gilbreath-wall-single-gate-integral-lattice.md).
