@@ -1,0 +1,5 @@
+# Slow a shared edge mark without increasing either toll
+
+Repeat each entry of a step-two palindrome h times, h a power of two. The first difference is a binary boundary tape scaled by two; the h-input Pascal mask sees one boundary per window, so the single shared extra toll now occurs at depth h. Its magnitude does not change. All gap parities still match.
+
+Sieve admissibility does change: each within-block offset adds a correlated discriminant test on one common starting phase. For h=2 this specific family fails at 3,5,7 but works at 11. For any fixed h all sufficiently large screening primes admit a phase. This is fixed-wheel admissibility, not actual consecutive primes. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/3a047647043e71069c605cc5fb979fdd0f6788f8/research/gilbreath_stretched_palindromic_parity_toll_20261214.md).
