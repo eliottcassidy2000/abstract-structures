@@ -1,0 +1,3 @@
+# A missing primary slot absorbs the determinant mark
+
+The determinant of a normal-basis change is the product of its primary residue-field norms. An absent primary slot lets its point stabilizer realize every determinant, so no gcd stratum with an absent slot splits. Full-support strata split by the determinant up to Frobenius sign. In mixed degree, even these refined strata do not recover a fixed nonzero trace or create a new single Frobenius cycle; pure characteristic-power degree reduces to trace normalization. [Proof](https://github.com/eliottcassidy2000/math/blob/a4e0b2fa33f9898a0163d4bf7a67ae10645e8bbf/research/frobenius_determinant_mark_vs_trace_normal_basis_gcd_atoms.md).
