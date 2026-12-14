@@ -1,0 +1,3 @@
+# Odd quadratic chart obstructions distinguish the two eigenpoint actions
+
+The dominant square-order-two returns have four-cycles away from their eigenpair. A split lift fixes the two eigenpoints individually; a nonsplit one swaps them. This gives different asymptotic coefficients in the size residues mod 4, and size 3 mod 4 is impossible. An independent selection argument on whole cycles shows a typical invariant bank retains exactly the forced projective involution and cannot descend. [Proof](https://github.com/eliottcassidy2000/math/blob/52bbf59ab7510360bf53ae268048e077636e2d18/research/pgl2_odd_field_frobenius_descent_obstruction_sharp_dense_census_20261214.md).
