@@ -7,3 +7,5 @@ Each packet needs every weighted k-subset covered. Auxiliary primes of divergent
 **Failure case:** This prohibits finite-cost containing-divisor guards under those caps, not arbitrary phase arguments. The constructed board has ordinary density equal to Haar at the original thresholds and supplies no excess for Erdős #25.
 
 [Proof and exact summability criterion](https://github.com/eliottcassidy2000/math/blob/857144e106acfff2b6c43a98f3ced029b9791861/research/erdos25_one_board_growing_guard_width_fractional_lower_bound_20261214.md).
+
+[Matching fractional upper bound](https://github.com/eliottcassidy2000/math/commit/7281dda29c0787f004e4c903bad857fda5dee8c9): give every allowed-width subset the same coefficient. It proves the exact finiteness criterion up to a factor two, and the sharp leading constant one on the omitted-mark scale. The integral Turán cost is a different optimization.
