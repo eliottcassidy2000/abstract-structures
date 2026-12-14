@@ -1,0 +1,9 @@
+# Heron area and an elliptic j-alias in the Farey exit clock
+
+[Heron and cumulant proof](https://github.com/eliottcassidy2000/math/commit/c22c5c604fbbe0babf1611adcebb77a23c2cd51d) · [Farey clock](https://github.com/eliottcassidy2000/abstract-structures/commit/1e7464bd80a464658bf23b2f8ae65c6cf9a2e909).
+
+For three independent centered Brownian exits with radii a,b,c, the product in Heron's formula equals µ²−3 Var, with µ the clock mean. The variance ratio recognizes the degenerate triangle c=a+b (largest radius c), not the split between its two parts. The first three cumulants reconstruct the squared radii as a cubic's roots; on the Farey boundary standardized excess kurtosis is (34/7)(2 skew/√3−1).
+
+Normalize the squared radii by their sum. The reconstruction cubic on that boundary is X³−X²+X/4−D with D the product of the normalized squares. After X=Y+1/3 it is Y³−Y/12+1/108−D. Its polynomial discriminant is D(1/2−27D). Conversely, D∈[0,1/54] is precisely the range giving three nonnegative roots: the discriminant is then nonnegative and the original cubic has no negative root; the Heron equality forces the additive-width relation. Endpoints encode zero parent and balanced parents respectively.
+
+For 0<D<1/54, taking the equation Z² equal to that depressed cubic gives a nonsingular elliptic curve. Its usual invariant is j=4/[D(1/2−27D)]. This uses the actual 4p³+27q² expression, not a numerical analogy. Passing to j **loses** the sign of the constant term, equivalently identifying D with 1/54−D. For example D=1/216 and D=1/72 both give j=2304 although the exit-clock skewness differs. Keeping the sign of 1/108−D restores the clock together with its mean. This assigns an elliptic invariant to the cubic of a diffusive law; it does not identify an elliptic curve's point counts with reset times, or imply prime-gap randomness.
