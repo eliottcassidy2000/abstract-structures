@@ -1,0 +1,5 @@
+# Positive triangles buy two pins; free triangles buy reachability
+
+[Uniform transcript certificate](https://github.com/eliottcassidy2000/math/blob/de9f4f75aa3d7eb0f02acfa30e54e005099be1ae/research/tournament_anchored_triangle_every_transcript_certificate_erdos_20261214.md): a positive anchored triangle pins two sides of a hidden cut. Zero flags propagate the pins. The number of forced vertices minus the size of a maximum positive matching is the exact pin cost. Among the remaining free vertices the only bill is the minimum reachability-preserving arc subgraph. The matching can be chosen to hit the first forced-one SCC and the last forced-zero SCC without losing an edge.
+
+On the constant-parity stratum n=4k, the free core inherits constant parity, because every free vertex points to every pinned one and receives every pinned zero. Hence the exact worst **nonzero** transcript costs n+k−4, two less than the all-zero extremum. An actual certificate prices the observed transcript, not the search for it. Compare the [parallel all-pattern matching proof](https://github.com/eliottcassidy2000/abstract-structures/commit/7381c1adb8d49574abbdf1baaac4deb5b25e2fb0).
