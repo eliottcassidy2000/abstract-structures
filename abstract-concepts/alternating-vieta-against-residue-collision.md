@@ -1,0 +1,7 @@
+# Alternating Vieta descent for a modular collision
+
+**Carrier:** Divisors x,z of Y² that agree mod D=mY−1. Strip h=gcd(x,z) and retain the whole lcm quotient A=Y²/(uv), with u=x/h,v=z/h. This makes v−u=kD. The [exact descent](https://github.com/eliottcassidy2000/math/blob/4f1b7a0b1f10f56a889b238fda0afef2a331f3d4/research/erdos_straus_all_raw_divisor_collisions_vieta_classification_20261214.md) toggles a sign in Y²=A u(u+kmY±k), decreases Y, and preserves u mod k. Its seed has u=k; returning to the original pair with gcd(u,v)=1 therefore forces k=1.
+
+**What transfers:** The [triangular-pair base-jump card](./vieta-base-jump-adjacent-triangular-pair.md) keeps the slack multipliers fixed while changing the base. In this collision model the extra retained bit is the sign of the offset. Freezing it would abandon legitimate descendant states. The increasing inverse orbit from each A enumerates all raw collisions. Its first nonshortcut row is Am(Am²+1)(Am²+2), and at fixed m the unfiltered count grows on the scale X^(1/3) log X.
+
+**Guardrail:** [The terminal residue-width calculation](https://github.com/eliottcassidy2000/math/blob/c9c8327df8b1542a99493fe5bc7ccd95e2b54574/research/erdos_straus_terminal_residue_width_divisor_involution_and_pell_collisions.md) must still filter by the frozen prefix and, for its prime-lane formula, primality. The recurrence makes raw arithmetic collisions explicit; it does not supply a prime-value theorem.
