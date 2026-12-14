@@ -1,0 +1,3 @@
+# Closing cuts and positive parity are not sufficient
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/820bef21a0c4fac111a83cebd7594ff8a9ee27a2/research/chanpak_closing_packets_positive_parity_cut_counterexample_sharp_nine_20261214.md). The least simple oriented counterexample is order seven when no supported Hamilton cycle is required. If a Hamilton cycle is already present, order nine is sharp: shifts +1 and +3 modulo nine pass all directed cuts and have matching signs, but their single alternating bipartite component forces the three-triangle packet. This concerns decomposition of marked closing matrices, not unmarked Chan–Pak totals.
