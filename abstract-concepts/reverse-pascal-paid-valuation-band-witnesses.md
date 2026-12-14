@@ -1,0 +1,7 @@
+# Two borrow-safe pairs force a paid valuation band
+
+In an inverse binary Pascal register, a coefficient at address k is read at i when k is a submask of N−i. To force a nonzero read address with valuation in [s,R), take two disjoint old spans in the first 2^R positions. Each span must contain both colors in separate constant blocks of length 2^s. A single high-bit borrow cut can split at most one span. Choose opposite colors in the other span at the residue of N modulo 2^s. Any distinguishing coefficient then has its low s bits zero and some one below R, since the high bits agree.
+
+The mechanism differs from a total-weight estimate: recursive choice of disjoint bands forces occupancy in arbitrarily many different v₂ classes at every sufficiently late genuine prime edge, by Shiu. The same witnesses give an explicit finite threshold once their old prime strings are located. This does not control the moving next-gap cap or guarantee mass near the terminal fold.
+
+[Proof and prime replay](https://github.com/eliottcassidy2000/math/blob/9508e01cbc1fe4a23ef4254cc71c2de34168eb73/research/gilbreath_true_suffix_splice_and_binary_mass_valuation_bands_20261214.md). Adjacent: [residue-tree precision](../concepts/residue-tree-precision/README.md), [zero-hit synchronization](even-fold-critical-centers-zero-hit-synchronization.md). The separate splice control in the proof shows that six consecutive final links alone do not repair skipped history.
