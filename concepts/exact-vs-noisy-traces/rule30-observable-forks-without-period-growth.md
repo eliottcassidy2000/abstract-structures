@@ -1,0 +1,5 @@
+# A support fork need not lengthen the clock
+
+The [Rule 30 forecast extension](https://github.com/eliottcassidy2000/math/commit/440f5d123737a1612ed2c37b14e3cdef1ae7e895) keeps full recurrent prefixes until their finite flip words are read. Two recurrent forks appear at widths 53,209 and 58,288, while the maximum period stays 16. The long-window support slopes are successively 32, 64 and 96; the first visible increase is only to 48, at forecast horizon 26,605. Multiple branches can carry the same observed word temporarily, even when every phase has positive probability. The period-32 wall is a separate state-bank event at width 87,868.
+
+**Reusable move.** Split first-one location from active phases. Compute the state bank before projecting; use equality of observed prefixes and monotonicity only once a true support ceiling has saturated. Compare the [Pascal sparse noise audit](sparse-pascal-adaptive-lies-and-erasures.md): counting a support and pricing a noisy read are separate questions. This is the fair-input moving Rule 30 characteristic, not the isolated seed or a physical-prime transfer.
