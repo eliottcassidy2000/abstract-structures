@@ -1,0 +1,5 @@
+# A Grassmann rank register becomes BCH redundancy
+
+A projective column condition is a parity-check minimum-distance condition. The extra gate at e=k is a full-weight MDS question; [Alderson's classification](https://arxiv.org/abs/1910.05634) rules out a short register for higher charts except binary odd single-parity length. For binary four-planes and m=2^r−1, [the exact e=2r proof](https://github.com/eliottcassidy2000/math/blob/51002fb88ce3fa798667cdbd5abce66e6c960557/research/hardy_grassmann_binary_four_plane_primitive_bch_register_20261214.md) uses the cubic graph (x,x³) for the upper bound. For the lower bound, pair collisions exclude overlapping triples; at the last possibly feasible degree those triples must saturate. The unused pair sums then form a tiling complement, character averages turn it into a subgroup, and Walsh inversion rules out the bent output dimension. This is a reusable route from a packing bound's final slack to a subgroup obstruction.
+
+Scope: same marked circuit on complementary charts, exact fixed-count identity. It neither bounds mere distinction by mixed returns nor constructs an absolute shtuka.
