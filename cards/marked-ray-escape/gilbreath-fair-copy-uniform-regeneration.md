@@ -1,0 +1,15 @@
+# Two small edges erase the past uniformly in the copy count
+
+Refine the [fair-copy Gaussian repair calculation](https://github.com/eliottcassidy2000/math/blob/0e896aab0af742a1397ee9e3d2b6534a52196419/research/gilbreath_fair_copy_optimized_edit_gaussian_limit_20261214.md). For fixed a,b>0, its normalized iid excess per column converges to the same Gaussian limit with error O_(a,b)(m^(−1/6)(log m)^(5/3)). This replaces a polynomial-size block approximation by an exact regeneration argument on a logarithmic window. It is a fair-bit control, not a claim of random prime signs.
+
+Use normalized fields H_i and edge couplings J_i (physical sums divided by sqrt(m)). A message updates by
+```
+D_(i+1)=a H_(i+1)+sgn(J_i) clip(D_i,−b|J_i|,b|J_i|).
+```
+The event |J_i|≤1, aH_(i+1)>2b, |J_(i+1)|≤1 makes the update at i+2 independent of D_i: after the first update all messages exceed b, and the second clipping then gives the same endpoint. In the iid model each such test uses three adjacent physical columns. Disjoint triples have independent tests. The three observables J_i,H_(i+1),J_(i+1) are row sums of three distinct sign monomials, so their joint normal limit has covariance I. The event therefore has probability bounded below by a positive constant for all sufficiently large m. In the independent Gaussian chain the same is immediate. No conditioning on a previous optimizer or assumption of independent overlapping edges is needed.
+
+Truncate the history of the message at ℓ columns with the ordinary free-end initialization. Couple it to the longer history on the same inputs. The chance they differ at the readout is O(exp(−cℓ)), by three-column trials. Each final message is bounded by |aH|+b|J|, and the increments max(|D|,b|J_next|) are uniformly bounded in second moment. By Cauchy–Schwarz the expected error in that increment is O(exp(−c'ℓ)). This also constructs the stationary expected increment as a limit if desired.
+
+An increment in the center of the two boundary maxima is the difference of the centers for two successive finite prefixes. Each center is the mean of two finite maxima with the final spin pinned to +1 or −1. For any one such maximum on at most ℓ+1 sites, use the soft maximum and row-by-row Lindeberg replacement from the cited calculation. The unnormalized-in-ℓ discrepancy is O(ℓ/β+β²ℓ³/sqrt(m)); pinning one sign only shrinks the set of states and does not change the bound. Therefore the same estimate, up to a constant, applies to the expected center increment by subtracting the two expectations. Take ℓ a sufficiently large multiple of log m and β=m^(1/6)ℓ^(−2/3); both errors have the announced size. The separate sign and gap floors converge by the binomial formula in the cited note.
+
+The useful transfer is a finite marked reset: on this three-column event the entire incoming optimization state may be forgotten. It is stronger than observing a small edge alone. The proof does not transfer to the actual prime tape without a joint supply theorem for these aligned column events, and it does not control integer wall heights.
