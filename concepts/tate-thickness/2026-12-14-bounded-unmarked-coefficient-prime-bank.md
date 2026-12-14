@@ -1,0 +1,7 @@
+# A finite bank for unmarked tame Tate thickness
+
+**Carrier:** a split Tate parameter, full Galois action at the queried levels, fixed Weil-pairing target, and an unpointed cyclotomic line. The thickness bound H is external. The all-level target is the tame equivalence class, not the raw exponent or principal unit.
+
+**Sharp bank.** Every coefficient prime ≤√H (except the residue prime) is mandatory: compare thickness 1 and its square. Primes dividing the residue-field size minus one are mandatory for the corresponding residue-unit parts. For large H these primes already suffice, by Pollack's bound for small quadratic nonresidue primes. For arbitrary H≥4, after these probes there is at most one large prime factor; CRT auxiliary probes encode its identity and the residue-prime valuation parity. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/4a168d2ea117c99dd826d730afa8013ef77bbefa/research/fermat_tate_finite_unmarked_coefficient_prime_bank_20261214.md).
+
+**What the ghost loses.** The eñe product multiplies return power traces, but all those characteristic polynomials factor through the two diagonal characters of the Tate extension. Kummer square data is an added observation, not recoverable by ghost multiplication. Pointwise root marks and wild units are different observations again; see [the oriented reader](2026-12-14-tame-oriented-pairing-recovers-m.md). This is a finite local test, not an absolute-shtuka comparison or a global height bound.
