@@ -1,0 +1,5 @@
+# Inactive trace slots reshape the Smith comparison
+
+**Exact transfer.** Compare the signed count of ranks in two triangular trace slices, then turn each orbit stabilizer into a single Smith entry. The active-column transfer multiplies by one geometric factor. Inactive slots commute past the active slots with an index shift and give a positive convolution factor. They can remove precision reversals without changing the first separating arity.
+
+**Benchmarks.** Fully active binary arity five has three reversals; a sixth inactive slot leaves only one for the full six-generator norm. This is distinct from a new set of probes or a different coefficient characteristic. [Proof and exact replay](https://github.com/eliottcassidy2000/math/blob/f5007dfc1ce2a387785bc0157257b3010010dc04/research/artin_triangular_class_two_norm_three_precision_reversals_20261214.md). Compare the [mixed-norm card](../hidden-mixed-direction/mixed-return-norm-code-matroid.md) when the mark changed is the chosen subgroup instead of an integral precision.
