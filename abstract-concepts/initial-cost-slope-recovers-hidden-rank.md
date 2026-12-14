@@ -1,0 +1,3 @@
+# Recover hidden rank before the first geometric breakpoint
+
+The early normalized slope of the controlled star is determined by the empty set and the singleton subsets alone. There are t+1 zero residuals out of 2^t, so the first increment is −1+(t+1)/2^(t−1). It strictly identifies rank, before the address of any particular prime appears. A known rank ceiling permits exact lattice rounding of the whole curve under a uniform noise threshold. [Proof on math main](https://github.com/eliottcassidy2000/math/blob/78986dbaacea8d56479eb94f3dffbbadd59bab16/research/mixed_prime_rank_blind_star_curve_inverse_20261214.md). See also [controlled cost curvature](controlled-cost-curvature-recovers-sheet-bank.md), which uses the later breakpoints to recover the sheet values.
