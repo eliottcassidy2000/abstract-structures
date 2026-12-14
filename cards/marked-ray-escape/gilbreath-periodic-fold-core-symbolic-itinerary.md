@@ -1,0 +1,3 @@
+# Symbolic itinerary for a fixed interval
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/a036217d8aaea7944a5548ff03f1b1608b014328/research/gilbreath_periodic_fold_core_strongly_polynomial_parametric_search_20261214.md). For G=F² a nonexpansive return, h=G−id is nonincreasing. To find either endpoint of its zero interval, symbolically follow just the comparisons along that unknown input. Comparing it to a driver breakpoint reduces to the sign of h there, with different strictness for the two endpoints. At most 2r probes per endpoint, each costing 2r folds. This supplies the radial fixed center without touching the branches away from it. The resulting O(r²) bound does not bound the complete transient chart or apply to nonperiodic prime edges by itself.
