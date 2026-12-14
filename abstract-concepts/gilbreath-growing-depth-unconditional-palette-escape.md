@@ -1,0 +1,5 @@
+# Turn a noisy block count into a local palette escape
+
+[Proof on math/main](https://github.com/eliottcassidy2000/math/blob/a3ea07247f1ec31326603b92bcae587321436f24/research/gilbreath_growing_depth_unconditional_local_palette_escape_20261214.md). The [noisy-alphabet sieve](../cards/marked-ray-escape/gilbreath-growing-depth-noisy-alphabet-sieve.md) upper-bounds the number of individual blocks that fit even separately optimized catalogs. In a dense prime interval, charge each off-catalog height to at most k overlapping k-blocks. This gives a uniform positive escape fraction, even for a catalog chosen after reading the entire row slice.
+
+[Guth–Maynard's short-interval prime counts](https://arxiv.org/html/2405.20552v2#S1) turn this into an unconditional window-by-window statement at physical length X^(17/30+epsilon), and an almost-all window statement at X^(2/15+epsilon), for depths and catalog sizes through 0.1 log log X. At tolerance log(X)^(1/4) the fraction is at least 1/12−o(1). The shorter conditional Cramér-cap cutoff is separate; this does not bound arbitrary mod-three runs or force a moving wall route into the accessible depth range.
