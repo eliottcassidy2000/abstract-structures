@@ -1,0 +1,5 @@
+# Modulus-budget rearrangement
+
+A reusable template for multiplicative CRT objectives with a signed correction. Swap inverted exponents between primes: moving depth to the smaller prime lowers the modulus, increases the sum of local weights, and increases their product by a monotone-ratio argument. A twice-weighted product gains at least twice as much as the subtracted once-weighted product. This preserves the sign of the total gain without needing independence beyond the source factorization.
+
+[Euler's fixed-block source](prime-power-forced-block.md) → [Hardy's proof and replay](https://github.com/eliottcassidy2000/math/blob/70c0eed7e3c63a3b34d0d99e2c5e182f0d7d8927/research/hardy_erdos242_forced_block_modulus_budget_20261214.md). For budget 210, the best offset-certificate exponent uses modulus 180 rather than the squarefree 210. A prefix lcm asymptotically attains the budget envelope through its second term. That optimization fixes one progression, not a choice among phases after observing an input. In particular it does not replace separate growing or adaptive bank estimates.
