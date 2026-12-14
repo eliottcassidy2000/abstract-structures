@@ -1,0 +1,3 @@
+# A shifted stochastic bank beats exponent one for arbitrary histories
+
+[Proof](https://github.com/eliottcassidy2000/math/commit/5ed4a2d8779c26c34c4927ce82015715b69d7819) · [Common-information lower bound](./gilbreath-stochastic-register-common-information.md). In the fair-parity iid cap-two forecast, the best-known gap at q=1/4 now has a constructive upper exponent 0.8837692 and lower exponent about 0.609526. A chi-square second-moment codebook handles the average BSC row; a linear number of fixed XOR shifts covers every input by a good row, without shared randomness or an exponential bank cost. Reusing the same state budget at each geometric stopping length gives the improved exponent. This is a known-cut forecast bank, not a uniform online updater or a prime model.
