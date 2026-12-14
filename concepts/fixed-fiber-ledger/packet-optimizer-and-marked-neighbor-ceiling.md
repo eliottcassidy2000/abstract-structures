@@ -1,0 +1,5 @@
+# Exact packet ceiling versus a marked-neighbor bound
+
+**Construction side.** A triangle packet over an edge-unique-page base can be optimized independently. For the 27-line carrier and fiber sizes two or three the resulting ledger is 540+10t+2e(S)−3T(S). The exact maxima at orders 59,60,61 are 602,618,632. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/f442ab4949ae4ac9d0e7f14089ad20f0e890a328/research/erdos600_schlafli_packet_optimum_orders_59_61_20261214.md). Maximal packets do not make a local insertion possible.
+
+**Obstruction side.** A marginal degree-square bound does not count which low-degree neighbors high vertices spend. The [marked-neighbor refinement](https://github.com/eliottcassidy2000/math/blob/18e35e138778354f863adc5781b27f2d77923d54/research/erdos600_same_order_gain_through_sixty_marked_neighbor_budget_20261214.md) closes the first two comparisons without modifying the packet construction. The remaining comparison at 61 requires more than the stated bound and template. This separates optimizing a witness from sharpening the bound it needs to beat.
