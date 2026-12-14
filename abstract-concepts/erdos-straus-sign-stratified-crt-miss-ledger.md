@@ -1,0 +1,5 @@
+# Keep the sign layers in a CRT miss ledger
+
+The [forced-valuation bank](https://github.com/eliottcassidy2000/math/commit/8ab38a1b81e2cb41573d06074172fef9656e3209) certifies 93.4111%. Split each row's remaining residues into square-input/known-square-seed and forced-mixed before taking products conditional on the shared phase. Only 1.323302% of the hard progression is in the common all-square-permitted core; every other residual phase forces a mixed row and can use a sharper stabilizer sieve. Under a growing but finite auxiliary bank, the phase core is asymptotic to a positive constant times (log Y)^(-5/2), taking prime density first.
+
+The exact formal row replay uses a single aggregate residue x/F for the remaining divisor after the marked product F. Every true refinement retains the signed ratios of this collapsed box. This is the attainable formal information boundary, not an existence theorem for actual prime refinements. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/c5a4d938a0a1bdd7eff0e2351aa6820fa627f95c/research/ramanujan_erdos_straus_five_port_sign_strata_and_single_complement_20261214.md).
