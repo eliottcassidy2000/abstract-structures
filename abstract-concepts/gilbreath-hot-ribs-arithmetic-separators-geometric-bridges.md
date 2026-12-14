@@ -1,0 +1,5 @@
+# Arithmetic separation need not seal a geometric cut
+
+A same-class prime run gives two hot ribs whose ancestor intervals first meet at half the run length rounded up. This forces one disjoint-cover cone before the ribs themselves meet, even if the later seam is cold. A singleton outsider between two such runs may be the opposite of a geometric separator: the difference of its adjacent half-gaps is congruent up to sign to outsider minus class. Excluding both ordinary and doubled small offsets makes the bridge hot, so the two forced pieces merge.
+
+The same move tests any projected tiling with shared witnesses: distinguish labels that break runs from labels that actually separate their ancestral support. [Proof, prime patch, and conditional bridge criterion](https://github.com/eliottcassidy2000/math/blob/663a3cd20b6750878d43a660eb40b83e6a1e245e/research/gilbreath_hot_ribs_forced_cone_spans_and_singleton_bridges_20261214.md).
