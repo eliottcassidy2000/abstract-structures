@@ -32,3 +32,10 @@ For a target y with y≡F(c) mod p, put D=(y−F(c))/u. The number of lifts x co
 - 0 otherwise.
 
 The first case is divisibility of w by p^ceil(e/2); the second divides out p^(2s) and uses the two simple unit square roots at precision e−2s, with s free digits. Relative to all targets congruent to F(c), the limiting fraction supported by this named sheet is 1/(2(p+1)): the unconditional measure is the sum over s≥1 of (1−1/p)p^(−2s)/2, then divide by 1/p. Yet every one of these target lifts has a preimage on the simple sheet. This gives an exact quantitative instance of information preserved by a marked chart and erased by the unmarked wheel.
+
+
+## The two dyadic critical sheets
+
+Modulo 2 the critical points merge, but modulo 4 they are distinct. The even inputs split into the two charts x=c+h for c=0 or −2/3 and h∈4Z_2. Again D=(F(x)−F(c))/u=h²(1+h/u), u=3c+1=±1. For h=2^s t with s≥2 and t odd, D has valuation 2s and its unit part is 1+2^s modulo 8. This is 5 for the first shell s=2 and 1 from the next shell onward. Conversely every unit in that class occurs. On either input class t=1 or 3 mod 4, the map t↦t²(1+2^s t/u) is a bijection onto the class 1+2^s mod 8: its derivative has valuation exactly 1, and a change 2^r b at r≥2 changes the output mod 2^(r+2) by precisely 2^(r+1)b. Thus each supported noncritical 2-adic output in a chart has exactly two roots there, one in each class of t; the chart's critical value has the singleton h=0.
+
+Each chart has image measure Σ_(s≥2) 2^(−2s−3)=1/96 in Z_2, and the two images are disjoint, since they are congruent respectively to 0 and 4/27 modulo 16. Therefore the exact fraction of even targets supplied by the even-input sheets together is 1/24. The odd-input sheet still fills all even targets by the simple-root argument. The leading dyadic shell is not obtained by naively replacing odd-prime squares with dyadic squares: it is the unit class 5, not 1.
