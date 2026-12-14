@@ -1,0 +1,5 @@
+# Separate new heights from repairs of old holes
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/commit/a0e5a4f1981750badc32543b72e88777d25f7114). In Hofstadter Q every slow run contains at most five unit rises. The obstruction is a forbidden triple of unit rises at the marked parent addresses, with both parent rails needed. Count distinct visited values rather than time spent on plateaus. For a legal prefix with running maximum M, holes E, cumulative downward variation R and count G of negative steps, the exact inequality is M≤7E+6R+12G+7.
+
+For permanence, stop just before the first maximum above X/(1−η), where η eventually bounds R/M. Once that maximum is crossed, no later value can be ≤X. The overshoot does not get mistaken for visited values. Thus if the original Q is global and ρ=limsup R/M<1/25, its omitted lower density is at least (1−25ρ)/(7(1−ρ)); for ρ=0 the bound is 1/7. The variation hypothesis is not known. This extends the [stopped parent drift](gauss-stopped-parent-drift-sparse-jump-cost.md) perspective to a distinct-value repair count, not to a period or slope limit.
