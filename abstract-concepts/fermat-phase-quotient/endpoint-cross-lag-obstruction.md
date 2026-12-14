@@ -1,0 +1,5 @@
+# Endpoint punctures: disjoint at one lag, forced to collide at another
+
+[Exact census and replay](https://github.com/eliottcassidy2000/math/blob/eb8b55ed13813a1c77e77e6f95f7d968287bee89/research/fermat_mixed_quotient_endpoint_all_768_maximum_punctures_erdos_20261214.md) classifies all maximum large-bank punctures for the mixed Fermat quotient at 68,400 wrong replies. Slot 0 is free. Two other slots can go exactly when their lag-28 masks are disjoint. There are 768 unordered pairs, twelve simultaneous rotation orbits. Every one overlaps on lag 14 in both parity components, forcing 81 small-prime cuts on both opposite-residue rectangles. This gives a universal 162-small-slot lower bound when maximizing large omissions. The known 210-slot upper bank works for all twelve orbit types.
+
+Transfer rule: lag 28 is a two-edge walk in lag 14. Its cut is the XOR of consecutive lag-14 cuts. If two named slots are already disjoint at lag 14, simultaneous disjointness is equivalent to absence of adjacent different nonblank colors on a lag-14 cycle. Balance at a single scale therefore neither implies nor replaces local compatibility at the doubled scale.
