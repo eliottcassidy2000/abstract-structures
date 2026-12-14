@@ -1,0 +1,7 @@
+# Read the toll time first, then locate the rightmost strip
+
+[Floor rises](../cards/marked-ray-escape/gilbreath-boundary-residue-rise-budget.md) remember the order for one residue channel. The full sibling transport is unimodular: at every stage g_t=gcd(g_(t+1),v_t) with row gcds g and the named sibling v. Last nonmultiple toll times are therefore route-independent.
+
+At the first even wall failure h, the last earlier odd wall depth s anchors the exact integer row segment (1,...,1,1+h). The route is rightmost from row s onward. For raw height five, this pins the entire row-two interval [d−s,d−2] to multiples of three. It suffices to find a single nonmultiple anywhere in this rightmost strip. This extends overlap-only screens. The matching unanchored construction can delay its last toll arbitrarily while preserving every prime-wheel test, so the strip must be tied to the actual wall.
+
+[Forced tolls](https://github.com/eliottcassidy2000/math/commit/1fa790f1cf27346364f8b7eb8986648dcce4313d) · [Rightmost strip](https://github.com/eliottcassidy2000/math/commit/e66742deb5df4c5bc4284faa04eada42e350e3d8) · [Admissible delayed toll](https://github.com/eliottcassidy2000/math/commit/2ceb35786477caa168cecb8f2f9c70238e7fd0c8).
