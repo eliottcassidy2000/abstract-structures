@@ -1,0 +1,7 @@
+# Factorial plateaus close the integral guard threshold to one mark
+
+[Kantor's variable-width packets](erdos25-variable-width-fractional-guard-obstruction.md) and the [weighted Turán price](https://github.com/eliottcassidy2000/math/commit/c418f7c0ed505ec89dafb364b9f6776544fe42ea) separate two resources: a fractional certificate and a purchased integral bank. [The new calculation](https://github.com/eliottcassidy2000/math/blob/0c8aa5f753d0fefa5022befc3786af8f3751cc4d/research/erdos25_integral_guard_factorial_threshold_one_mark_gap.md) combines the near-diagonal Turán theorem with exact factorial plateaus on that same activated board.
+
+Set B_D=2^D D! and let D(j) be the largest D with B_D≤log j. The total base mass over one D plateau is of order 1/B_D. Leaving D−s packet marks unbought costs order B_(D−s)/B_D, or D^(−s), in fractional units per plateau. Thus eventual omission D−2 is paid and D−1 is impossible fractionally. Integral Turán templates add a factor O(D log D), so D−3 is paid and D−1 remains impossible; integral D−2 is the only intermediate test left. These are eventual pointwise comparisons, not a classification for mixed omission sequences.
+
+**Transfer principle:** normalize the cost on the plateaus where the discrete complexity parameter is constant. An asymptotic approximation of the omission curve alone loses the last few marks. The board has the same ordinary density and the same original moduli; neither price is a resolution of unrestricted Erdős #25.
