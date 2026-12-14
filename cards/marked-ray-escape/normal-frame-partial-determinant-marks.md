@@ -1,0 +1,17 @@
+# Which linear combinations of determinant marks survive a point read?
+
+The [global determinant mark](https://github.com/eliottcassidy2000/math/blob/a4e0b2fa33f9898a0163d4bf7a67ae10645e8bbf/research/frobenius_determinant_mark_vs_trace_normal_basis_gcd_atoms.md) disappears as soon as one primary factor is inactive. That is one row of a general linear observer. The following is exact for any collection of possibly overlapping determinant marks, not necessarily individual factors or disjoint packets.
+
+Write m=q−1, U=R* for the normal-coordinate unit group, and G=(Z/m)^r for the r local residue norm values in exponent coordinates (choose a generator of F_q*). The map ν:U→G is onto by CRT and residue norm surjectivity. Let M be any linear map G→C=(Z/m)^a and retain the values Mν of a frame: allowed basis changes lie in ker(Mν). To make a Frobenius-invariant bank, adjoin the action of z. Put γ=ν(z). If a gcd stratum has active indices S (its annihilator quotient has a positive exponent there), then the number of refined atoms is exactly
+
+    | im M / ( M(G_(S^c)) + <Mγ> ) |,
+
+with all atoms equal in size. Here G_(S^c) is the coordinate subspace of inactive slots, and angle brackets indicate a cyclic subgroup. To prove it, the point stabilizer maps under ν exactly onto G_(S^c): active factors force the local unit to be congruent to one; inactive ones allow all units. Orbits of a transitive abelian group after restricting to another subgroup are precisely cosets modulo that subgroup and the point stabilizer. Taking this quotient after applying M gives the formula. Smith normal form on the indicated homomorphism and modulus relations computes the exact index even for composite m.
+
+Equivalently the surviving scalar characters are the linear combinations of saved rows whose coefficients on every inactive slot cancel and whose value on γ is zero. This explains why an individual determinant mark can disappear while a difference of two marks survives.
+
+## Two coupled marks can reconstruct trace, although neither alone can
+
+Let the linear trace factor be index 0, and pick a distinct primary factor j. Record the two norm marks ν_0+ν_j and ν_j. The difference equals ν_0; moreover γ_0=0 since z evaluates to one at the trace factor. Thus every bank rule allowed by these combined marks can distinguish a named nonzero trace fiber, and the full nonzero trace classes survive. Neither mark by itself gives that distinction: ν_j does not constrain the trace factor at all, and ν_0+ν_j allows any chosen trace scaling compensated by the other factor. This applies even to points supported solely on the trace factor; each separate read forgets the scalar there, but the combined read separates all m choices.
+
+More generally a named nonzero trace fiber is preserved by this observer iff coordinate character e_0 belongs to the row span of M over Z/m. If the character is in the row span, every allowed basis change fixes trace and Frobenius does as well. If not, finite abelian duality supplies an exponent vector in ker M with nonzero coordinate 0 (the annihilator of ker M is exactly the row span). Lifting by norm surjectivity gives a permitted basis change moving every nonzero trace fiber. This is a preservation statement, not a claim that the mark isolates a single Frobenius cycle. The computation is an exact version of the [common-seam question](README.md): combining observations first can retain a coordinate that would vanish from each separately quotiented view.
