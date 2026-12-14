@@ -1,0 +1,3 @@
+# Radius phases and wheel-class census
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/ef1fe07a2dbf9885ef6878dd0be0316ad97143f4/research/gilbreath_wheel_flow_radius_phase_compression_and_class_census_20261214.md). In a modulus-W block of possible radii, the top phase succeeds iff any phase does. Run the magnitude-free inverse only there, then refine the first successful block over the sorted edge-residue breakpoints. There are at most 2r+1. Count retained prefix classes prime by prime via inclusion-exclusion on the missed residues: for missed set J, component v has p−|J−A_v| choices. This eliminates radius-phase enumeration, not all prefix-residue search or prime realizability.
