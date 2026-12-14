@@ -1,0 +1,3 @@
+# Uniform driver order gives a quadratic midpoint clock
+
+For the adjacent alphabet {C−1,C}, order live midpoint states by 0,C−1,1,C−2,2,… . The two fold letters are alternating edge matchings of a path with absorption at 0 and an endpoint loop. For fair independent letters, position j has mean j(2C−1−j), with worst mean C(C−1) versus selectable distance C−1. Biased means follow from alternating edge conductances, and the fair exponential survival rate is cos(π/(2C−1)). This is a supplied random-driver model, not a prime ergodicity assumption. [Proof](https://github.com/eliottcassidy2000/math/commit/ebdf5de61e9a119e14ee3d3337b05e2db376ea3d).
