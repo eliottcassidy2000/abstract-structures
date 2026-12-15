@@ -1,0 +1,3 @@
+# Alternating clock addresses
+
+**Carrier:** labelled two-component state (j,k) with joint coverage to j+k. **Move:** advance one marked coordinate to at most j+k+1. **Preserves:** already certified interval and possible future moves under componentwise domination. **Loses:** a bare sum cannot determine which side can advance. The optimum is a shortest path on the nondominated states; absent holes the shifted coordinates grow by the Fibonacci recurrence. [Cap-six derivation, adversarial inverse and verified prime fixtures](https://github.com/eliottcassidy2000/math/blob/e29a91611135d997566ffb7dbc76ab07301ffda9/research/heraclitus_gilbreath_joint_odd_separator_fibonacci_certificate_20261215.md). A direct parity-XOR mark isn't one raw prime coordinate.
