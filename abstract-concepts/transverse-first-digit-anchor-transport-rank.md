@@ -1,0 +1,3 @@
+# Transverse first-digit reads have separate anchor and transport ranks
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/cbfbf41a54dc56f843d4a2e6667a3d0833f052ca/research/project11-transversal-first-departure-needs-two-scalar-banks.md). An unknown transverse anchor and an unknown departure give a derivative matrix [L | TL] for pointwise scalar reads at marked slices. Testing a first-digit departure requires rank gain d after quotiening anchor motions, so at least 2d scalars; two complete coordinate reads attain it. Different polynomials, arbitrary decoding and adaptively chosen pointwise samples do not remove the first-digit kernel. An anchored observer costs only d. This is a local model, not a source-selected pivot.
