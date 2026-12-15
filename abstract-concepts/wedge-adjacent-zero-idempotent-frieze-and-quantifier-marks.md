@@ -1,0 +1,5 @@
+# Adjacent wedge zeros are idempotent frieze diamonds
+
+In the odd multiplication wedge retain the mark b=a+1. A zero is exactly a complementary idempotent pair e,1−e (up to exchange), hence a split into full prime powers. The same mark is a determinant-one diamond with both diagonals 1. A sentinel prime where e is pinned to zero restores the ordered lift, allowing each chosen CRT block to represent one quantifier move. Standard bounded-factor certificates and freely programmed alternating games are different tasks. Across the local CRT charts the marks use only 0 and 1, but a nontrivial exact marked integral diamond cannot lift; even a common congruence lift can need height almost N/2.
+
+[Proof, exact witnesses and proof-reading comparison](https://github.com/eliottcassidy2000/math/blob/c4bbbd72e809f05e291d84c068032f65912dacc2/research/wedge_idempotent_frieze_factoring_and_alternation.md). Do not infer polynomial-time factoring, a collapse or separation of PH, a common arithmetic lattice, or the meaning of MC3 from this card.
