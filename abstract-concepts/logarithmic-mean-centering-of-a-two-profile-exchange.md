@@ -1,0 +1,3 @@
+# Logarithmic centering of a two-profile exchange
+
+Carrier: two orthogonal profile directions with an equal and opposite redistribution against dμ/μ on (a,b). Preserve their sum, but transfer a constant rather than μ/(ka). Projection chooses the log-weighted mean (b−a)/(ka log(b/a)). Every other constant adds exactly 2 log(b/a) times its squared displacement from this center. The original discrete mark can remain fixed and still receive an exact sharper error. [Source and proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/2b4a35b135c883e750d5bc74e0a9e4544f008ce1/sources/heraclitus-project11-exact-normalized-exchange-and-logarithmic-mean.md).
