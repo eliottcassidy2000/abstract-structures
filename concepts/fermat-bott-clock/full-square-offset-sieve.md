@@ -1,0 +1,5 @@
+# The complete square read versus the neighbor signs
+
+In the Fermat offset equation b²=2Mh−h²+1 with M²+1=F_n, mark which neighbor contributes a prime power. The h−1 and h+1 lanes ask for square roots of 2 and −2 respectively, while the h lane chooses the signed lift of b²=1. A Jacobi sign over a composite modulus does not retain these separate marks.
+
+The [full square sieve](https://github.com/eliottcassidy2000/math/blob/58b01f230b58b6873700d5e35544bcbbb8dfda99/research/fermat-offset-full-square-larger-sieve-and-collatz-addresses.md) adds tests at primes not dividing any of the three neighbors. The translated equation x²+b²=F_n allows at most (p+3)/2 classes of x at a good prime, giving O(√H) candidate offsets in any interval of length H. The old doubling clock supplies an exact ingredient: every prime dividing F_n is at least 2^(n+2)+1, so their total weighted omission is bounded uniformly in the rung. Inserting the offset itself as the argument of the aligned inverse Collatz tables leaves only h≡−1 mod 24; other permitted odd classes need different addresses. Neither sieve constructs a second orientation.
