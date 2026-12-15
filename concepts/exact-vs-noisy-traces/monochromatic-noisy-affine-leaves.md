@@ -1,0 +1,5 @@
+# A noisy transcript covers an affine cell, not one input
+
+For an adaptive binary XOR tree, one fixed transcript freezes the query matrix. In a quadratic observable, a leaf can accept many input cosets but each must be constant: its direction is isotropic and eligible truthful replies form an affine subspace. Project the transcript's Hamming ball onto an injective pivot set of that subspace. This bounds leaf capacity even when the task is merely to output the bit, not to reconstruct the input. The adaptive counterpart encodes only one shore of a bilinear observable, then protects a final linear read. For fixed lie count t and polar rank 2r the optimum is r+t log₂ r+O_t(1). Do not transfer to a bank constrained to intervals without proving that it realizes the required forms.
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/fcd712973ac9f7d0f289eb26b3cf5969571634a9/research/quadratic_apex_adaptive_lies_leaf_capacity_and_balanced_syndromes_20261215.md) · [Marked Witt and tournament seam translation](https://github.com/eliottcassidy2000/translations/blob/9e5b12fd05de016e8c07dce9d81e52909b84c909/project11/binary-witt-carry-noisy-phase-budgets.md).
