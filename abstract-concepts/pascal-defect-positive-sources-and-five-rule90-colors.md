@@ -1,0 +1,3 @@
+# Keep positive sources through the full Pascal cone
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/b2c6bc1cbafab8067625f03e6c3e7ab985c5db0f/research/gilbreath_pascal_first_column_defect_sharp_five_colors_20261215.md). Inverse minuses add nonnegative defects; higher sources disappear modulo four but cannot cancel first-column binomial weight. This gives the exact two-color range r<k and the five colors at the first threshold r=k for odd k>=5.
