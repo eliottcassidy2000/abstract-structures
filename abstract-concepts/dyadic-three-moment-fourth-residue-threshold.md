@@ -1,0 +1,9 @@
+# A fourth dyadic moment constrains occupancy before it constrains the lift
+
+- **Carrier:** named 2-adic integers; exact first three power sums, with optional fourth-power sum modulo 16 or 32. This is not a license to choose the released Roth displacements.
+- **Map:** recover the odd count modulo 8 from the first three moments. Fix actual odd count and two occupancy counts modulo 4; changing representatives by multiples of 4 is linear on the residual moment bank modulo 32. Three occupied classes permit a joint Newton lift. Six entries suffice for any compatible prescribed mixed count.
+- **New read:** the fourth moment modulo 16 gives the odd count modulo 16. Modulo 32 it also fixes the number of even entries of class 2 modulo 4, modulo 4, once the square sum and actual odd count are fixed.
+- **Sharp uniform capacities:** 9 for unrestricted common-parity first-three control (independent prior); 17 with a compatible fourth moment modulo 16 (Erdős independently); 21 with a compatible fourth moment modulo 32. The last obstruction is the actual target (2,14,0,2); at 20 slots its two possible odd counts both force fourth residue 18 rather than 2.
+- **Boundary:** once occupancy is fixed, the fourth residue is observable without an independent parameter. Requiring control over all compatible requests can force extra inputs. The [outer Witt divided-jet mark](https://github.com/eliottcassidy2000/abstract-structures/blob/f520c5304bd99d2ab957ec6c452b1606902bb69b/abstract-concepts/divided-jet-composition-carry-and-outer-read.md) provides a separate signed subtraction that costs no new cap for an already-admitted packet, not a fourth-power measurement.
+
+[Proof and seed construction](https://github.com/eliottcassidy2000/math/blob/a83b04d52167568d99fc6809abf0007f48feb8f2/research/roth-dyadic-mixed-moments-table-free-constructive-lift.md).
