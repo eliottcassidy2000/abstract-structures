@@ -1,0 +1,3 @@
+# Mixed-depth staircase of an attenuated Witt slope
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/8ec1416d4132e5f2151bf33f356876e9b602573b/research/absolute_shtuka_witt_attenuated_slope_mixed_depth_smith_budget_20261215.md). With one primitive full-depth read, identify the smallest register by the adjoint closure of that read. For λ=a+p^s[β] the optimal lane lengths are (n−sj)_+, one per nonzero marked power up to the residue degree. Requiring Frobenius with normal β replaces the positive staircase after the first lane by equal depth n−s. Do not identify norm rank, monic degree, or a mixed-depth information budget. The example is same-prime and concerns an added observer requirement, not the released scalar descent itself.
