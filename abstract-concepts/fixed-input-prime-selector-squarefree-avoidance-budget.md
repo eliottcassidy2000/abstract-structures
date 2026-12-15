@@ -1,0 +1,5 @@
+# Fixed-input prime selector / squarefree avoidance budget
+
+Carrier: primes with the exact terminal Witt vanishing predicate for one admissible marked input, and a log-height cap on a separate forbidden integer. The universal avoidance clause is equivalent to having total candidate log-prime mass greater than the cap. Multiple forbidden integers reduce to their squarefree union. Moving only the stage thresholds can be synchronized by their pointwise maximum before the prime is chosen.
+
+Does not preserve: an upper bound for the selected prime, or a common prime after changing the marked point or relation system. A selector proof reused by two statements does not make the witnesses identical. [Original proof and transfer](https://github.com/eliottcassidy2000/absolute-shtuka/blob/ff94d4843d598f83019132a4fe605f38d7ee8b4d/sources/heraclitus-project11-shared-selector-log-prime-mass-20261215.md).
