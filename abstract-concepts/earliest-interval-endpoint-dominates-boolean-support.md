@@ -1,0 +1,5 @@
+# Earliest endpoint dominates Boolean support
+
+For a finite interval separator chart in failure bits, use the right endpoint p of the earliest-ending interval E. Every clause meeting E contains p; consequently any nonzero support monomial omitting p is disjoint from E. Set all failure bits on E to one and the predicate vanishes. Such a support monomial must cancel against a strictly larger support using p. Every maximal support therefore uses p, even with positive site weights.
+
+Querying p lowers degree on both branches and preserves the interval form after contraction. This gives exact equality between coordinate depth, adaptive XOR depth, and Boolean degree. The support proof also applies whenever the residual-clutter class always offers an E with a common p in every clause that meets E. This prices a supplied-cap wall chart, not reaching the cap or reading arbitrary integer counts. [Proof](https://github.com/eliottcassidy2000/math/blob/56f6bcb36e1b3c4064816eec82d460f7d7d26cd3/research/gilbreath-interval-cnf-exact-adaptive-depth-all-charts.md).
