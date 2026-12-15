@@ -1,0 +1,5 @@
+# A hidden block clock factors through Pascal transport
+
+Editing the first slot of each (3,1,4,2) block keeps raw parity and all downstream centered masks, while putting each switch at one marked phase of a 0/2 seed. Split the fold depth mod 4. The active phases are shifted copies of one lower-rate Pascal row, so they share information rather than multiplying it. The exact combined rank is K−s at relative clock quotient s, even at truncation edges. [Proof and all-state replay](https://github.com/eliottcassidy2000/math/blob/167488e7056c89dca974d8bea985cba2865dfb37/research/gilbreath_cap_two_period_four_full_rank_phase_alias.md).
+
+The [dyadic wall impulse](gilbreath-shiu-dyadic-wall-impulses.md) also separates phase and Pascal transport, but it uses actual prime colors and proves a different phenomenon. This construction is an explicit same-screen ambiguity on tapes; matching all these tapes on actual primes uses Dickson after scaling, and even that is not a theory of the prime-2 wall.
