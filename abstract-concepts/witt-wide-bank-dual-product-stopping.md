@@ -1,0 +1,5 @@
+# Wide scalar banks: a dual product is the stopping certificate
+
+With more than half the scalar coordinates already tested, a marked unit survivor normalizes a graph comparison to kill the initial bank. For every enlarged bank V, its return kernel is the trace annihilator of VA, with A the image of the normalized comparison's trace adjoint. Hence a new scalar v is redundant exactly when vA⊆VA. The product need not be saturated. At residue level the survivor bound is sharp and equality is controlled by the stabilizer field of the original test space. A degree-eight tower gives an actual plateau followed by a drop.
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/f1049404799ee91958a4dab8ea44843698d4eaaf/research/project11-witt-wide-mark-banks-dual-product-stopping.md) · [Replay](https://github.com/eliottcassidy2000/math/blob/db880de8234894d0c76450acb2838d35b3152891/research/project11-witt-wide-mark-banks-replay.cjs). Compare [marked trace returns](marked-witt-unit-versus-double-return.md): generator invariance is stronger than equality at a single enlargement. Nothing here chooses a mark uniformly across primes.
