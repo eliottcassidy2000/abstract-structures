@@ -1,0 +1,3 @@
+# A frozen actual-prime flank does not bound its boundary height
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/155a43b734c371984ac81e05607bc528464e60c8/research/gilbreath_unbounded_fixed_depth_with_frozen_actual_prime_flank.md). Fix an admissible cluster of sufficiently many shifts before choosing the length of the exterior composite interval. CRT keeps the shifts admissible; Maynard supplies a bounded actual consecutive-prime flank. A finite pigeonhole freezes its gap word along unbounded leading gaps. The fold at fixed depth transports the leading gap with coefficient one minus a fixed debit. This does not address adaptive depth or the wall anchored at 2.
