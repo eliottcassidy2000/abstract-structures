@@ -1,0 +1,9 @@
+# A tetrahedral parent chart: from three children to five addresses
+
+The three child columns in the Berggren recursion have three signed two-by-two minors, which are exactly the three sides of the parent's primitive Pythagorean triangle. The two odd edges have the same binary shadow; the third, even edge measures projective separation of the two Boolean-identical children. The marked parent completes the six Plücker edges. [Arithmetic identity](https://github.com/eliottcassidy2000/math/blob/931df60c4fe7270cfada0154cbf5215ae621cab9/research/berggren-tetrahedron-child-minors-recover-parent-pythagorean-triangle.md).
+
+Petersen has five local tetrahedral charts: choose its outside label, then read vertices as four tetrahedron sites and six edge sites. The rooted parent sees the three edges of its opposite face. The fifteen Petersen edges partition into five sets of three opposite-edge comparisons. The disjoint-set family has degree k+1, diameter k and odd girth 2k+1, but later graphs have a six-cycle and are not Moore. [Graph reconstruction and exact cutoff](https://github.com/eliottcassidy2000/math/blob/df98aab1f6a3de15b39a1ec52af3d384a18daeb6/research/petersen-five-tetrahedral-charts-odd-graph-three-five.md).
+
+For a weighted dyadic stencil, 3/5 switches vanish in the Boolean chart but can all be recovered at the next digit by their distinct extremal powers before wrap. [Digit-preserving comparison](https://github.com/eliottcassidy2000/math/blob/71fea24870e3bd28406f259dc15ec1cc409e9598/research/rule90-three-five-dyadic-center-digit-isometry-before-wrap.md).
+
+The shared parent/child incidence is exact. The Euclidean-to-spherical regular tiling cutoff and Fermat-polygon constructibility are separate filters; neither follows by matching their counts to labels in the tetrahedral chart.
