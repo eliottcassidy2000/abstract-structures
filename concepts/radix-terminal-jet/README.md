@@ -1,0 +1,3 @@
+# Marked radix terminal jet
+
+A triangular derivation with p-power iterates equal to the coordinate derivatives on nested rings has a transparent terminal linear observable. Group monomials by exponent residues, then rank the marked blocks in base p. The top residue selects a coefficient and fixes the exact weighted derivative charge. Perturbations below the selected address are invisible; at that address the coefficient is read faithfully up to a unit. Incomparable leading addresses across independent blocks have separate reads. [Actual Witt application and limits](https://github.com/eliottcassidy2000/math/blob/20f21c8f7ab4291335c4eaf87aa7fdd415b9de52/research/project11-witt-elimination-radix-leading-witness.md).
