@@ -1,0 +1,3 @@
+# Released Witt gate: preserve marked coefficient order, not ordinary derivatives
+
+In the rational abc project, an explicit nonvanishing call imports the bottom-lift weighted-degree bound. The equal-characteristic Witt depth system perfects the additive Witt carrier, graded by giving each birth digit weight one. Its ordinary derivations and discrete valuations vanish; its weighted coefficient operators survive by rescaling their ordinary index at each depth. Keep the finite-depth or integral comparison separately from the perfect metric carrier. [Source map and proof](https://github.com/eliottcassidy2000/math/blob/71246194408eb701a066e0b456fa7b6a75fcfa0e/05-knowledge/results/shannon_released_witt_perfected_gate_and_missing_integral_mark_20261215.md).
