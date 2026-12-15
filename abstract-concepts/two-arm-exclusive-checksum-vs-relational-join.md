@@ -1,0 +1,7 @@
+# Two-arm exclusive checksum versus relational join
+
+Two injective reports of the same marked object give Hamming distance at least two. A one-symbol discrepancy in each report is the only way to attain two. Therefore the sum of the first report's field symbols is a sharp independent third read when distance two occurs. A checksum on both arms need not work (in characteristic two the two changes cancel). The individually injective report can be raw, with a known unit still attached.
+
+In binary, draw a bipartite graph of the two coordinates on which each distance-two pair differs. A successful linear checksum taps exactly one end per edge. Minimize by choosing the smaller side of every connected component. Compare the [Gilbreath exact relational join](https://github.com/eliottcassidy2000/math/commit/d2448dd90294e8e747fc1413ae19322210e7554f), where a minimum vertex cover suffices: there a double hit is harmless, here a double hit cancels. Both protocols concern a pair relation rather than the marginal sizes, but their objective functions differ.
+
+[Proof and degree-14 example](https://github.com/eliottcassidy2000/math/commit/ec44a8e8283f48b591290bb81a3f2e73812dcb53) · [Runnable replay](https://github.com/eliottcassidy2000/absolute-shtuka/commit/e1dade2d0b7ca9fcc5c73178f2f2c7da6512c39e). Source application assumes a fixed bounded pivot and two complete jets for the packet; no global descent or gluing result follows.
