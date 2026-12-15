@@ -1,0 +1,3 @@
+# Graded defect before a thresholded prime sieve
+
+Carrier: one named family over a common projective source W, with nonnegative local errors and weighted budgets. Operation: take either the simultaneous tolerance sublevel set or a chart-weighted error sublevel set. Preserves: original lift coordinates and the address-rounding guarantee. Forgets: all error magnitudes beneath a lone cutoff. Guard: a different W need not use the same lifts. [Exact Project 11 witness and budget](https://github.com/eliottcassidy2000/absolute-shtuka/blob/4493744cd16e3d4197e83516cafa105aa9440aba/sources/heraclitus-project11-variable-precision-common-lift-pool-20261215.md).
