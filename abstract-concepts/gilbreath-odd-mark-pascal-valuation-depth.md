@@ -1,0 +1,5 @@
+# Odd marked Gilbreath sums have an exact depth valuation
+
+Reduce the coefficient polynomial of a signed same-row sum modulo two, not the integer value of the sum. For an odd-size support A in row d, Pascal gives (1+z)^d Σ_(i∈A) z^i and the second factor is a unit at z=1. Thus its exact valuation there is d and a different row cannot be a structural collision, even when the two sums see the same prime hull. Same-row sign differences may vanish mod two but still have a nonzero unique last coefficient over the integers. A common valuation tag can also group even supports; the tag is sufficient, not optimal.
+
+This proves absence of *identical forms*, not of exceptional numerical coincidences. The one-site sieve with nonzero-slope pieces then makes an uncolored mixed-row mesh on almost every growing consecutive-prime window, including composite residue reads. Neither argument addresses the fixed prime-2 wall. [Proof and accidental actual-prime examples](https://github.com/eliottcassidy2000/math/blob/ed395e533d7ba793356b39edc1f0875f67d42d15/research/gilbreath_cross_row_odd_signed_subset_sums_single_mesh.md).
