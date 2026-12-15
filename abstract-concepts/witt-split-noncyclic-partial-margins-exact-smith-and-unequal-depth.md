@@ -1,0 +1,24 @@
+# Partial affine-plane norm margins on a split torsor: exact Smith obstruction
+
+[Heraclitus's cyclic theorem](https://github.com/eliottcassidy2000/math/blob/90e52d8e5c9121c385f7969db0a84add37fa9751/research/heraclitus_witt_joint_norm_divisor_marginals_exact_fibers_20261215.md) allows arbitrary subfield selections and unequal precisions. [Lagrange's regular split obstruction](https://github.com/eliottcassidy2000/absolute-shtuka/blob/4d49bae27d707b1e85da954c830c7668a2d92ce6/sources/witt-regular-noncyclic-trace-margins-affine-plane-obstruction.md) handles all directions in the first noncyclic group. This extends it to an arbitrary subset and gives an unequal-precision formula when p is a uniformizer. It is a direct sum of split components, not a noncyclic unramified field extension.
+
+Choose r distinct directions, 1≤r≤p+1, of the affine plane F_p². Choose representative linear forms ℓ_i and record the p sums for ℓ_i(z)=b. Over an integer array, the pairwise common datum is the total, and the target lattice C of equal-total margins has rank c=1+r(p−1). The image has index p^δ with **δ=(r−1)(r−2)/2**, and its Smith factors into C are c−δ ones and δ copies of p.
+
+**Exponent bound.** For a compatible target y with common total T, the array g(z)=Σ_i y_i(ℓ_i(z)) has i-th line sums p y_i+(r−1)T. If r≤p, subtract the constant (r−1)T times the indicator of a line in any omitted direction. Its margins in selected directions are all one. If r=p+1 subtract T times the all-ones array, whose margins are p. In either case p y becomes attainable integrally.
+
+**Exact equations on the one obstructed layer.** For d=0,…,p−1, compute M_i(d)=Σ_b b^d y_i(b), using 0^0=1. For d>0 the vector M_i(d) must be the evaluation of some homogeneous polynomial of degree d on the selected coefficient pairs of ℓ_i. For d=0 this is just the common total. Indeed a tape x gives M_i(d)=Σ_z ℓ_i(z)^d x(z); the underlying monomial functions of total degree ≤p−1 are independent, so their linear moments can be set independently on an arbitrary array over F_p. Each degree has rank min(r,d+1), by Vandermonde (including the point at infinity), and the p moment changes on each individual margin are invertible. The resulting rank equals r(p−1)+1−δ; together with the exponent bound this gives the Smith profile and sufficiency of the displayed moment tests.
+
+Over a DVR of mixed characteristic with residue q and e=vπ(p), at common precision k impose the total equality modulo π^k and those moment tests modulo π^min(k,e). The polynomial evaluations and test coefficients are valid over this characteristic-p quotient by base extension. Each attainable target has q^[(p²−c)k+δ min(k,e)] preimages.
+
+**Unequal precisions when e=1.** Each budget k_i≥1, maximum K. Require totals equal modulo the smaller respective precision and impose the moment tests just on the common first digit. These suffice: choose compatible integral lifts of the targets by adjusting one bin of each direction so all totals equal an integral lift of the deepest total. The first digit remains fixed, so the Smith criterion gives an integral tape. The common total contributes K q-digits and the remaining bins contribute (p−1)Σ_i k_i; impose δ independent residue constraints. Therefore each attainable target has
+```
+q^[p² K − K − (p−1)Σ_i k_i + δ]
+```
+arrays modulo π^K. On principal-unit log balls the same arguments describe coset product norms. No log is needed for the linear statement; shallow products or arbitrary unequal ramified budgets are not asserted.
+
+Example: take three directions in F_5², so c=13 and δ=1: only a single additional first-moment condition is needed. At budgets (1,2,3) one gets q^49 preimages modulo p³ when those targets are compatible. Any two directions have δ=0; three is the first obstruction.
+
+Three archive bridges:
+- [Antipodal Radon cospan](https://github.com/eliottcassidy2000/math/blob/e86ae1fc1f93c75440de4cf586ab3021705ad39a/01-canon/theorems/THM-2509-antipodal-radon-cospan-and-lossless-septimal-chart.md): the joint chart retains information deliberately absent from two projections; this calculation prices the exact information lost from affine line margins.
+- [Tournament independence roots](https://github.com/eliottcassidy2000/math/blob/3e8cdb4042cc2a2fbccace8e4293298cd6144361/01-canon/theorems/THM-020-real-roots.md): the first possible obstruction needs three disjoint odd cycles in a claw; here likewise all pairs pass and the first extra obstruction is genuinely triple, by a different mechanism.
+- [Initial Pascal ladder](https://github.com/eliottcassidy2000/math/blob/3d443dbd454837461fbf2d6ebdf3c96cd12fe120/01-canon/theorems/THM-2875-all-order-initial-pascal-ladder-and-support-square-range.md): support matters before promoting an observed bound to all degrees. Here homogeneous degrees grow in rank only up to the selected number of directions, and Vandermonde proves the entire range.
