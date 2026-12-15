@@ -1,0 +1,5 @@
+# Exact clock overlaps can hide an arbitrarily late commutator
+
+Two incomparable cyclic coefficient subgroups have disjoint images modulo their overlap. Work over its fixed ring and conjugate exactly one clock by a shear. The overlap stays exactly unchanged. The commutator is the product of two distinct difference operators acting on the shear parameter: the four residue Frobenius monomials cannot all cancel. This is a second-order marked difference test, not a prime-wall differencing bound.
+
+[General obstruction and exact finite-group repair](https://github.com/eliottcassidy2000/absolute-shtuka/blob/229d7ace346d0fc9f78839e750e77bc8796f79d9/sources/witt-exact-overlap-arbitrarily-deep-commutator-obstruction.md). Joint finiteness forces sufficiently small linear discrepancies to disappear. Separate finite clock orders do not, even at exact overlap. An independent [coprime-orders fixture](https://github.com/eliottcassidy2000/absolute-shtuka/blob/f5c225ea4d713031ba95d713e0cdffb5ad9a3ee5/sources/hardy-witt-exact-separate-clocks-delayed-commutator.md) exhibits the trivial-overlap case. Neither is a reconstructed absolute shtuka.
