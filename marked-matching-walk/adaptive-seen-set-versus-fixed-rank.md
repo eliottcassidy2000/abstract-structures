@@ -1,0 +1,10 @@
+# Occupancy marks can steer a later read
+
+**Move:** reveal an initial segment exactly, then choose a coarse read aligned with the named labels already seen. The entropy of one later report does not record the value of the past that chose its partition.
+
+- [Fixed projection overlap](https://github.com/eliottcassidy2000/math/blob/8ece98298f0d85028c2db2236fb9668a82c6e5f4/research/reconnection-rotating-pools-projector-overlap.md): a pair contributes the overlap of its two centered bin subspaces.
+- [Exact small adaptive example](https://github.com/eliottcassidy2000/abstract-structures/blob/e5d99b1bc27dd67232c43d59f6c7b80baf8ea271/marked-matching-walk/reconnection-rotating-and-adaptive-port-pooling.md): with two prior exact labels a single seen bit reads all remaining collisions on one draw.
+- [Critical-length score law](https://github.com/eliottcassidy2000/math/blob/9f0dadbd472319de937453a8236ce5d2fe983a52/research/reconnection-adaptive-seen-set-score-budget_20261215.md): for q uniform labels and k=q−2 draws, reveal an α fraction exactly, then ask membership in the prefix seen set on every remaining draw. Retained reinforcement score variance fraction is α²+2(1−α)α²/(exp(α)−1). At half it is 63.54%, versus 25% for any fixed binary tail. Binary-only from the start, however, retains at most 1/(q−1), even adaptively.
+- [Higher-order failure of pair visibility](https://github.com/eliottcassidy2000/math/blob/a3f86c5b54e5fcc719b5e3ac84372fa840a7b65e/research/reconnection-rotating-binary-circuit-exact-tv.md): zero pair-score overlap is not zero finite-concentration TV. An XOR circuit preserves a higher-order signal.
+
+**What must be marked:** the exact prefix labels, the selected bin address, and the baseline label law. **What is lost:** most within-bin identity and potentially higher-order information. **Next gate:** prove a likelihood limit for the adaptive critical experiment rather than inferring TV from score variance.
