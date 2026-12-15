@@ -1,0 +1,3 @@
+# Six-phase prism duality
+
+[Exact weighted laws](https://github.com/eliottcassidy2000/math/blob/cd4f24a01caa9ccaf56a20f8bb65af8a2957aff1/research/project11-degree-six-prism-dual-and-priced-replication.md). The six phases form a CRT 2×3 tableau. Rank-two dependent pairs are precisely the prism edges: parity triangles plus the three mod-3 rungs. Trace-dual rank four has lightest-edge distance, losing one at total 3 mod 6 by a half-integral forced triangle. Rank three is a shore-and-rung demand system; with unequal prices use each cheapest rung, then if all cheaper slots lie on one shore, transfer one full rung to supply the other. No unnecessary copies. Model evaluation constraints only.
