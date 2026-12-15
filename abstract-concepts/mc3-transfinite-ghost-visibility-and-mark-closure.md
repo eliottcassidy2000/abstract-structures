@@ -1,0 +1,5 @@
+# Ghost visibility in signed MC3 has a transfinite closure
+
+An unobserved index is forced only when infinitely many prime rays hit the set of exact marks, or when a different budget actually supplies the integer. On each watched ray the first visible ghost supplies an index-specific residue; unwatched rays retain adjacent congruences. Add forced integer values, check their edges, and take actual unions of values at limits. At a stable set every remaining index can be filled by finite CRT, in numerical order. Composite return banks realize every countable successor stage as the first failure. Even all finite rounds passing need not give integral descent.
+
+The source analogy is a typed audit: distinguish an explicit integer target, a field-chosen coefficient and a lift that preserves its name. This model does not identify them. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/ca4edc0e6671e1b6a12447c5b1a0bd5482a3cb17/research/mc3_witt_ghost_visibility_closure_beyond_finite_rounds.md).
