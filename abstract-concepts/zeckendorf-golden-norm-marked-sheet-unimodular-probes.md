@@ -32,3 +32,18 @@ Transport each integral test class separately to the pinned surface along paths 
 Write L_+ for the transported all-plus test and L_i for the single-minus tests. The integral classes D_i=L_+−L_i pair by δ_ij with C_j⁺ and by zero with h. The class D_h=L_+−Σ_i D_i pairs by one with h and by zero with all C_j⁺. Thus pairing defines an explicit integral retraction onto the coordinate lattice ⟨h,C₀⁺,C₁⁺,C₂⁺⟩ in integral cohomology modulo torsion; in particular that lattice is primitive. This also handles all six sections since Cᵢ⁺+Cᵢ⁻=h. Restrictions to the three positive curves of the three single-minus rows alone have determinant 2; adding the all-plus row removes the last factor of two. For the old diagonal candidate S/3, any single-minus row already reads S as 2.
 
 The probes are not asserted to vanish on exceptional curves. They prove primitivity of the *pure coordinate lattice*, not a separate computation of mixed coordinate-and-node glues. The cited full quotient for the joint lattice is (Z/2)^3. Nothing here produces the fourfold residue correspondence.
+
+## 3. The carry itself is a geometric pairing
+
+Keep the notation for the [explicit mixed halves](https://github.com/eliottcassidy2000/math/blob/fabbcd7eb6ee6051a18cceae0ed389619f895489/research/eight-plane-determinant-cover-explicit-132-node-glues.md):
+(u_i=(C_0^++C_i^+ + sum_{g_i=1} E_g)/2), i=1,2, where the exceptional sum runs over all nodes with that sign bit and (m) is half the sum of all mixed exceptions. In the conic construction, select a move independently for each of the twelve zeros, always staying inside its own free orbit. Unmoved means relative sign 00. A move of type j means the involution stabilizing the j-th coordinate endpoint. In coordinates normalized by x₀ the three nonidentity relative signs are (g_0=(1,1),g_1=(1,0),g_2=(0,1)). Let (a_j) count type-j moves, so (sum a_jle12).
+
+The full norm along the line is still unchanged: each factor separately has product one over the orbit. With the lift normalized to be all plus when nothing moves, the three endpoint signs are ((-1)^{a_j}). In addition the lift meets exactly twelve mixed exceptions, one for each prescribed orbit, and no self exceptions. To see the multiplicity, the equal restriction gives one simple zero on each of the transverse branches at that node. The line therefore meets the blowup exceptional divisor at a tangent direction distinct from either branch, and does so transversely. The double cover is unramified there, so the lifted section meets the single exceptional curve once. At precisely (a_0+a_i) of these twelve nodes the relative sign has (g_i=1). The same generic extension as above ensures transversality and the marked family conditions for any such choice.
+
+Combining the named node count with the endpoint parities therefore gives
+[
+ Lcdot m=6,qquad
+ Lcdot u_i=1+leftlfloorrac{a_0}{2}ightfloor+
+             leftlfloorrac{a_i}{2}ightfloor,quad i=1,2.
+]
+In particular a single move of each type gives the whole endpoint cube but every read of the two mixed halves stays at (1,1). Moving **two** zeros of type 1 returns to the same all-plus sheet pattern, preserves the restricted norm and the total exceptional count, yet changes the mixed readings from (1,1) to (2,1). Two type-2 moves give (1,2). Thus the extra information is literal carry quotients, not more endpoint signs. This is an exact parity-and-quotient analogy with the old Ferrers kernel/phase distinction; it is not a claim that the base-2 divisions geometry uses are Zeckendorf normalization. It also distinguishes agreement of the restricted norms within each deformation from equality of norm equations across all deformations (the X restriction can be held fixed throughout).
