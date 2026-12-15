@@ -1,0 +1,3 @@
+# A cold collar can hide common-mode memory
+
+[Exact witness](https://github.com/eliottcassidy2000/math/blob/25f6c71f958c24d6e45e27c217822dac848838b0/research/gilbreath_31_cold_cells_shared_source_reset_counterexample.md): one raw gap shifts both hot ends together, leaves their contrast and 31 interior heights unchanged, but crosses a downstream threshold. Indexing the same physical donor distinguishes an unknown shared amplitude from two unrelated boundary variables. Keep its threshold bit if the regime has already been reduced to an exact one-parameter family. This is a countermodel to discarding the shared source on a frozen tape, not a counterexample to Gilbreath on actual primes.
