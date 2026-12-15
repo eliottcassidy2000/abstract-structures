@@ -1,0 +1,3 @@
+# Residue types separate feasibility from fiber measure
+
+In the free-branch, strictly dominant terminal-tie model, many marked signed choices have the same residue contribution. Compress equal contributions to one bounded integer multiplicity. Feasibility uses the projected lattice; exact counting or conditional sampling must restore the binomial size of each multiplicity fiber. A uniform measure on projected points is not the pushforward of a uniform measure on endpoints. [Proof and the two Hexagon source methods](https://github.com/eliottcassidy2000/math/blob/e2e54050e0346067e9fcd392eb946c3d7bfda270/research/heraclitus_hexagon_grouped_terminal_ties_rank_and_chowla_sampling.md).
