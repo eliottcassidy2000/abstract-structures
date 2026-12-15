@@ -1,0 +1,3 @@
+# Two different sparse reads do not require a full degree bank
+
+A fixed first read removes the linear part of a later power sum on a unit coset. Dividing out an exact valuation exposes a quadratic residue law and a two-mark lift, although the later power may be arbitrarily high. At p=3 a cubic can remain in the expression but contributes only a common derivative offset. [Sharp width and exception](https://github.com/eliottcassidy2000/math/blob/bb1af12c8def4a241906ed653b20ed81220d6fe1/research/heraclitus_roth_sparse_first_and_mth_unit_coset_exact_cutoff_20261215.md). This is not the independent realization of all intermediate powers, and not an identification with fixed-axis Roth multipliers.
