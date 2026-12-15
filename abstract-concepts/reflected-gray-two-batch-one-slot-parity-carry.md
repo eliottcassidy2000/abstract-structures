@@ -1,0 +1,3 @@
+# Spend one conditional bit on the reflected Gray carry
+
+A panel constrained to physical cube edges cannot equipartition the fault cycle using solely opposite-parity chords. The correct substitute is a pair of marked halves: reflect one threshold ladder into the other, accept one-slot boundary displacement, and buy back only the extra slot in the second batch. For two matched reflected Gray cycles of length L=2^(2s), s≥2, the exact two-repair-batch overhead is √L+2. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/30a4353d5d849576bbcb5da412f04239e35c7176/research/gilbreath-reflected-gray-two-repair-batches-sharp-even-depth.md). This does not price other first panels or estimate integer prime gaps.
