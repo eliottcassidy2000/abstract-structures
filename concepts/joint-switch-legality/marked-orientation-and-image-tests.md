@@ -1,0 +1,9 @@
+# Recovering a marked orientation and testing a marked image
+
+**Operation.** Before undoing a quotient, identify which original labels the read can still distinguish. If the ambiguity is finite, compare two named maps on the same input. If it is an image condition, certify the support and address lattice before writing an inverse.
+
+- **Finite test:** an odd-modulus eighth wedge forgets reflection and order. A unit shear a and its inverse −a distinguish every ordered address up to common sign. For a collision left by a, a further shear b preserves it at additive order d exactly when b is 0 or a modulo the whole d. A different excuse at each CRT component need not glue. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/6a171d4d8f50a4ee9f331c19e69eb652eaee34c3/research/frieze-eighth-wedge-opposite-shears-exact-compatibility.md).
+- **Source test:** the named Witt transfer has an exact image test by bottom-coordinate support and exponent divisibility, with no coefficient-root extraction. The downstream depth descent instead manufactures an auxiliary polynomial and verifies its support and p-divisible exponents before taking a preimage. [Original/reading-edition trace](https://github.com/eliottcassidy2000/absolute-shtuka/blob/f79ce5488d72990d10c93f27991c26c0de468138/notes/project11-transfer-image-inverse-and-oriented-wedge-test.md).
+- **Limits:** cycle counts in the MC3 dictionary are conjugacy invariants, so they cannot retain the oriented address. The CRT example is not arithmetic Frobenius descent. A paired gate read recovers one finite Gilbreath comparison when the representative magnitude is known, but actual primes need not furnish such reads.
+
+Suggested use: in a future session, first ask whether you need the original marked object, a quantity constant across its fiber, or merely a test that some point lies in the image. The right certificate depends on that choice.
