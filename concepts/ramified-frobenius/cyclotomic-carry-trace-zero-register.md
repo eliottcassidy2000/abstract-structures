@@ -1,0 +1,5 @@
+# A norm-one logarithm compresses a cyclotomic carry
+
+On an odd cyclotomic board away from its ramified primes, strip the Teichmüller root from 1+z and take its divided logarithm. Inversion symmetry and norm one put the result in the trace-zero part of the real ring, one lost coordinate per primitive conductor. Frobenius difference p−σ exactly changes this logarithm to the divided log of the original Frobenius quotient, and has an integral Neumann inverse. Keep the head residue and recover the full Witt packet. Conductors 3,5,7 give a zero-, one-, and two-coordinate register, respectively.
+
+This is a constraint on a specialized unit, not an arbitrary trace retraction that preserves multiplication. A nonzero carry value can also have a zero first transverse derivative at fixed head sum (for example conductor 7, p=29). [Proof, heptagonal basis, and replay](https://github.com/eliottcassidy2000/math/blob/c12b4d27a75082d0e21571e0cf90f8bbd163aa02/research/project11_cyclotomic_witt_carry_trace_zero_compression_20261215.md).
