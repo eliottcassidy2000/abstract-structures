@@ -1,0 +1,5 @@
+# Signed Collatz rail → offset progression; prime roots → marked table wall
+
+The center of the odd table of modulus 8h±1 contains the output n=6h±1 after two signed halvings. When an output stays on the same table family, the parameter maps h→3h/4. Thus j forward and k backward reads amount exactly to the progression 4^j3^k | h; the full-square larger sieve transports to that shorter progression. This is a conditional address test, not a Collatz orbit statement for a surviving Fermat offset.
+
+At the square-equation neighbors, keep the sign of a lifted root and the valuation of its reflected factor separately. The mod-eight characters identify which signs are available but not how many digits the selected root keeps. Local sign quotients discard the global sign required by the signed wedge: mod 21, both local walls are present for {2,−2}, but no single sign works globally. The Clifford period is a separate stable algebra operation. [Exact valuation, cutoff and replay](https://github.com/eliottcassidy2000/math/blob/4eddda5375d4a48eedb312faa3fa6fa26fc236c4/research/heraclitus_fermat_offset_bott_wedge_two_sided_collatz_rail_20261215.md).
