@@ -1,0 +1,14 @@
+# Exponent registers: how many versus how large?
+
+**Lookup:** 35 lanes, 78557, Selfridge, Fermat primes, odd Moore cycles, Zeckendorf–Ferrers, S-units, absolute shtuka.
+
+**Common mechanism.** A local observation often reads an exponent only modulo a return period. Keep three different objectives: satisfying all congruences with one lift, covering all readouts with several registers, and minimizing the gauge-invariant height of a lift. Finite existence does not solve the last problem.
+
+- **Same-frame lift.** Edge exponents are differences of vertex registers; a cycle has exact sum zero. Inverting 2 repairs the (+,+,−) triangle at 3,5,7 at minimum exponent span 2. The same triangle at 3^a,5^b,7^c has sharp span 2·3^(a−1)·5^(b−1) when 3·7^(c−1) is at least that large. A squarefree Fermat-labeled graph instead reduces to binary digit equalities and a sign equation, with span at most 31 whenever soluble.
+- **Multiple registers.** Opposite residue requests conflict when their difference fails the gcd test. Minimum registers are the chromatic number of this conflict graph, by generalized CRT. Selfridge's seven rows require five registers (clique 7,13,19,37,73), at minimum cyclic span 8 in the period-36 window.
+- **Covering phases, a third question.** The five known Fermat primes can hit at most 31/32 phases, with equality only for translated nested binary paths. The least odd multiplier >1 attaining this is 4294967297, not a proof that it is a Sierpiński number by this bank.
+- **35 lanes are not 35 persistent clocks.** Anchoring the width-36 phase polygon gives a dimension-35 augmentation space; cyclic Rule 90 splits it into 3 transient + 32 persistent dimensions. The 35-lane Pascal certificate is a different raw-input experiment. The tetrahedral binomial slice names 35 coordinates but no nontrivial within-slice incidence transform.
+
+**Ferrers transfer:** the width of the sorted exponent diagram is the normalized height, and changing lifts alters it without altering the observed residues. Compare the archived Zeckendorf carry that forgets its normalization path. No identification of that golden phase with the binary or congruence chart is claimed.
+
+**Absolute direction:** carry determinant feasibility, auxiliary-prime cost, and the common real norm as separate observables of the *same* chosen lift. Here the second can grow with unchanged graph topology and signs. This does not prove a global comparison. [Proof, exact examples, and replay](https://github.com/eliottcassidy2000/math/blob/962e18f1bafdad67aff4ae876be6557521ecd65c/research/fermat_localized_determinant_height_selfridge_five_phase_20261215.md).
