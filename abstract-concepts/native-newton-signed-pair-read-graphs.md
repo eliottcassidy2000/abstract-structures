@@ -9,3 +9,7 @@
 ## Odd distance closed at peak two
 
 [Full frontier](https://github.com/eliottcassidy2000/math/blob/0d5579d898e1acd7f5c40fa8ef6914582b0598e2/research/project04-native-odd-fault-peak-two-global-address-frontier.md) and [global constructions](https://github.com/eliottcassidy2000/math/blob/f021b83f4fa21e29e18649f8cbc0cde4cfaa2c95/research/project04-native-odd-fault-optimal-addresses-dense-orders.md). A counted family of overlapping cliques replaces the demand for disjoint odd cycles at dense orders. Complete and odd-cycle layers then fill the high-fault regime. All g≥6 attain ceil(hg/2) addresses at rank hgd for odd h≥5. The five-name extra address at h≡3 mod4 is forced by incompatible pair-degree demands from balanced sign comparisons, not by a missing graph template.
+
+## All distances closed at peak two
+
+[Complete frontier](https://github.com/eliottcassidy2000/math/blob/85420f89533420c3506c37e82cf53f8851ecb536/research/project04-native-peak-two-complete-address-frontier.md). Even distance ≥4 reduces to concatenating degree-four and degree-six graph codes, whose signed cut and monochromatic conditions are both certified. The g-address degree-two cycle bank always fails one erasure, so h=2 costs g+1. All address minima retain exactly hgd total rank. Scope stays at peak 2d over the original DVR with numbered reports allowed to repeat a graph edge.
