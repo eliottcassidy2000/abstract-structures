@@ -1,0 +1,7 @@
+# Cool a genuine prefix, then restart the quotient only where its error is bounded
+
+**Carrier.** A genuine finite prime-gap prefix with an appended arithmetic ramp, together with a terminal moment-null gap edit. **Mark.** The rightmost nonzero entry in the second difference row is the last actual prefix gap d. The cells to its right are zero in the baseline.
+
+**Mechanism.** The marked d persists. Induct left: the right neighbor eventually stays in [0,d] and is positive infinitely often. Thus a more distant cell above d repeatedly pays a nonnegative charge of unbounded cumulative size until it enters [0,d]. The terminal edit reaches the finite strip only at the end. At the last unaffected row erase the cooled strip in the coarse quotient; the rest is still exact. The difference norm can expand by 2 per row, but only across a bounded terminal window. Rule 90 then detects a signed moment-null update at the far endpoint in the restarted quotient.
+
+This keeps any finite consecutive-prime prefix and a fixed unit wheel on the suffix. If the prefix ends with a twin pair, the small odd apex is exactly 1. It does not certify consecutiveness of the appended labels, nor overall admissibility if the genuine prefix itself fills a prime residue field. Compare [the short collar plus prime-valued tail](polynomial-collar-sieve-tail-blind-spot.md). [Proof and finite prefix replay](https://github.com/eliottcassidy2000/each-problem/commit/716f5b1cb57a656a7d80127c988206bf68db252b).
