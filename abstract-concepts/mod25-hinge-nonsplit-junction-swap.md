@@ -1,0 +1,3 @@
+# The junction-swap quotient can be nonsplit
+
+[Actual mod-25 hinge normal form](https://github.com/eliottcassidy2000/math/blob/0588c55a6f05d6d678fc72bdea750d18a5d5e0e0/research/project11_frobenius_hinge_nonsplit_affine_symmetry.md). Normalize the unique missing direction and the two triple points. The two pencils are ±1 and ±2, so all four residue separations have unnamed affine symmetry C4. Both swaps of the junctions square to a reflection transverse to the hinge. This explains why on-hinge reads miss the comparison square. This local symmetry neither preserves all phase labels nor lifts the source's order-five Frobenius.
