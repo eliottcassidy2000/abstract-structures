@@ -1,0 +1,3 @@
+# A shared rank-two block can hold arbitrary pairwise repair radii
+
+Give clock i a degree-prime coefficient subfield. A term supported on the product of subfields i and j is isolated by applying both clock differences. Its p-adic coefficient is therefore exactly the pair's independent repair radius. This realizes arbitrary non-metric weighted relation tables with determinant-one clocks and one common marked column, without a separate matrix block per pair. [Proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/7c07cacd1cd0b1f5cb01e37ee043c3d7c61ba1f4/sources/witt-clock-arbitrary-weighted-pair-radii-rank-two.md).
