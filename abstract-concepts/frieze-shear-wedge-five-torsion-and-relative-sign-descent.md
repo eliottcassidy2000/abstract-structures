@@ -1,0 +1,3 @@
+# Stabilizers versus useful second observations on the modular wedge
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/aa24d0f6f4d10f1f924cddc6bef2cbbd0360e297/research/modular_wedge_five_torsion_frieze_shear_factoring_certificates_20261215.md). The reflected Hadamard sum/difference transport only rotates the quotient. A single elementary shear has exactly a five-torsion ambiguity; its double is uniform at every odd modulus. Local invertibility still leaves one relative-sign bit per edge of a CRT spanning tree. Threshold factoring and ordered PH fibers are separate consequences with separate certificate directions.
