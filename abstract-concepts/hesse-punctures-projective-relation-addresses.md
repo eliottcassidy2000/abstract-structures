@@ -1,0 +1,7 @@
+# Punctures use projective relation addresses, not just missing-test counts
+
+A full first-digit incidence bank may have a small relation space. Each test names an evaluation functional on that space. Erasing a set S leaves precisely the relations vanishing at the omitted addresses, so the rank loss is |S| minus the rank of these evaluations. This is a dual deletion test, not the rank of the omitted original tests.
+
+In the nine-point Hesse unital over F4, the two-dimensional relation space has four address classes of three labels, exactly the secants disjoint on the core. Deleting two labels in different classes is information-free; two from the same class release one genuine deformation. The first-digit dimensions determine every Witt digit here: the redundant equations are exact class product identities, and all other retained rows are independent. In a different chart, a dependency may exist only after reducing mod p and cannot supply this conclusion.
+
+[Full ranks, all-digit counting, exact fault budget, and replay](https://github.com/eliottcassidy2000/math/blob/3f287f9ec30d98061659ff8b979e37db86a9697d/research/project11_hesse_symmetric_puncture_matroid_and_all_digit_budget_20261215.md). Compare [Frobenius phase and Fano line loads](frobenius-phase-loads-versus-fano-line-loads.md) and [four independently liftable faces](four-frobenius-faces-and-mixed-closure.md). These transfer the question and the named sidecar, not an absolute-shtuka construction.
