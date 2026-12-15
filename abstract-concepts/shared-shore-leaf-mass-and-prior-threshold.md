@@ -1,0 +1,5 @@
+# The affine leaf's mass decides whether to read the shared shore first
+
+For several bilinear digits with one common input x, an affine leaf whose x projection misses zero buys nothing over reading x first. On a leaf whose projection contains zero, the fraction with x=0 is 2^(-d), with d its projected dimension; simultaneously fixing all output digits costs at least r+(m−1)d. This directly proves the exact uniform mean r+m(1−2^(-r)) for m≥2. For a scalar shared bit and a strongly biased prior the order flips at odds 2^(m+1)−3, because the sole possible mixed leaf reserves the all-zero output-side word. [Proof and weighted replay](https://github.com/eliottcassidy2000/math/blob/079e38aad6fc6a815473b4104b348f0640479b96/research/joint_bilinear_shared_shore_exact_average_and_scalar_prior_threshold.md).
+
+Compare [exact seam placement](seam-precision-worst-versus-uniform-average.md): the prior is explicit in both problems, and neither theorem changes the underlying algebraic or prime realization problem.
