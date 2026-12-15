@@ -1,0 +1,5 @@
+# A second Roth carry mark is priced by its first odd jet
+
+[Proof and binomial checks](https://github.com/eliottcassidy2000/math/blob/a56e6d88c7e80f3097574e3b32efda5ff5554166/research/roth_first_carry_tame_normal_form_and_two_mark_conductor_20261215.md). At a quadratic first-carry contact, formally straighten the carry to w² while leaving the powered base k[[w^p]] unchanged. A second mark improves the suborder exactly when its odd part starts at some j<p. Then the new order is k[[w²,w^j]], missing only odd exponents below j. Changes of integral coefficient lift lie in the powered base and have no effect.
+
+**Control.** Two distinct binomial constant terms at a common unit nonroot slope give distinct cubic-to-quadratic ratios. Canceling their quadratic parts gives j=3: the conductor shrinks from w^(p−1) to w² and only the linear lane remains missing. This uses two distinct forms, not two lifts of the same form. The published Roth proof does not furnish this second mark or show it can be admitted at the terminal weight cap.
