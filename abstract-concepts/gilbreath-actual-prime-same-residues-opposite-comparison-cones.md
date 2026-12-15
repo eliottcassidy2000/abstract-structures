@@ -1,0 +1,25 @@
+# Actual prime cones with identical residues, opposite comparisons, and marked valuations
+
+The small deletion budgets in the [finite prime-prefix replay](https://github.com/eliottcassidy2000/math/blob/055f1fab719cec759a03f17c2e6c1531d7bbae71/research/gilbreath_prime_deletions_farthest_constant_lag_frontier_20261215.md) do not grow into a uniform deletion lower bound. More strongly, even on *actual consecutive primes*, any fixed modular bank can miss the sign of **every** integer comparison in a local Gilbreath cone simultaneously.
+
+Fix a width m≥2 of half-gaps, any modulus M≥2, any sizable integer height threshold H, and any finite list S of primes at which to observe valuations. There are infinitely many blocks of m+1 actual consecutive primes of either of two types:
+- all prime labels are 1 mod 2M, so their half-gap rows and all absolute-difference descendants are identically 0 mod M;
+- every cell in the half-gap triangle is greater than H;
+- in the rising type every adjacent comparison at every nonterminal row is strictly increasing, whereas in the falling type every one is strictly decreasing;
+- for p∈S, the valuation of each cell is the valuation of the half-gap at the left endpoint of its input interval in the rising type, and at the right endpoint in the falling type.
+
+One can take the same finite upper bound on prime span for both types. Their parity words need zero deletions whenever used for the compatible constant-parity target, in particular the all-zero output.
+
+## Construction
+
+Use [Banks–Freiberg–Turnage-Butterbaugh, Theorem 1 and the constructions for Corollaries 1 and 3](https://arxiv.org/pdf/1311.7003#page=2). Choose a sufficiently large tuple size k=k(m), then choose an integer B>2^(m+2) divisible by every prime in S and large enough that M(B²−B)>2H. Let D=2M. The candidate offsets are 1+D B^i (rising) or 1−D B^i (falling), i=1,...,k. For each prime dividing DB all offsets reduce to one value; for any other prime none reduce to 1. Thus both tuples of shifts are admissible, and every offset is coprime to D. Apply their theorem with common slope D. A fixed selected subtuple yields infinitely many blocks of m+1 consecutive primes for each orientation (a translation by a multiple of D handles negative offsets if needed). All spans are bounded by D B^k.
+
+In the rising case the half-gaps are h_j=M(B^(i_(j+1))−B^(i_j)) with strictly increasing exponents i_j. The ratio h_(j+1)/h_j is >B−1: the numerator is ≥(B−1)B^(i_(j+1)) and the denominator is <B^(i_(j+1)). In every signed row Δ^r h the last input has coefficient one; the absolute sum of the remaining terms is at most (2^r−1)/(B−1) times that last height. So every such entry is > half the last input, hence >H. In particular Δ^(r+1)h>0 wherever defined; this gives *all* comparison signs and shows that absolute rows coincide with signed rows. In the falling case reverse the analysis: the absolute-difference map commutes with reversal on finite rows. At p∈S, v_p(h_j)=v_p(M)+i_j v_p(B) since B^(i_(j+1)−i_j)−1 is a unit. The minimal valuation in each cone is unique at the left endpoint, whose signed Pascal coefficient is ±1, so no cancellation raises it. Reversal gives the other endpoint.
+
+The difference from a synthetic sparse wheel splice is that these are **genuine consecutive-prime blocks**. The difference from earlier existence of nonzero shallow rows at a chosen modulus is that any prescribed modulus is now completely blind, down to the apex, while the integer triangles have opposite comparison marks. This is local and does not select the special Gilbreath wall emanating from prime 2, give a uniform gap cap independent of width and height, or bound where these blocks begin. It rules out trying to exclude all cold parity windows as a step toward proving the conjecture; an arithmetic restriction must tie the obstruction to its location or integer lift.
+
+## Archive transfers
+
+- [Staircase odd-cycle formulas](https://github.com/eliottcassidy2000/math/blob/d9e9dd45db72df7816b07b4b7162d78878afbff6/01-canon/theorems/THM-322-staircase-cycle-count-formula.md): separating low-order counts from the oriented witness motivates retaining the endpoint of the maximum term. The archived all-size cycle formula is labeled conjectural.
+- [Mod-19 antipodal spread](https://github.com/eliottcassidy2000/math/blob/8b0e75355fb7a87731860d350684f8d08c83237d/07-reflections/the-mod19-spread-lemma-proved-and-the-kernel-is-cross-modulus-not-intra-q38-boxeph-S126.md): a finite residue alphabet gives an exact necessary test in its own model but does not exclude configurations invisible at that modulus. Here CRT defeats even a fixed collection of modulus views.
+- [Collatz changing-word content](https://github.com/eliottcassidy2000/math/blob/b51ef5cd739375e6475ceafd42e36e86858c70ca/05-knowledge/results/anchor_content_flat_quotients_20261030/COLLATZ.md): knowing the denominator does not determine the next cancellation; our endpoint valuation is computable only after marking the input word and its unique minimal term.
