@@ -1,0 +1,11 @@
+# Exact ties consume their Smith precision before reduction
+
+For an integer equality matrix A, a residue vector u modulo M lifts to an exact integer solution A h=0 iff it annihilates the saturated row lattice (rowspace over Q intersected with the integer row vectors). Reducing the displayed rows can lose nonunit factors. A strict sign chamber in that kernel is a separate open-cone question: once it is nonempty, a large multiple of an interior integer vector moves any kernel representative in the given residue class into the chamber. [Actual consecutive-prime chambers with 2- and 3-torsion, and the conditional CRT realization](https://github.com/eliottcassidy2000/math/blob/416d306837b54d5668725212a6eed26c4bf77840/research/gilbreath_signed_chambers_saturated_wheel_and_conditional_prime_lift.md). An ordinary unit wheel does not repair a hidden tie.
+
+There is an exact precision price even if only the unsaturated rows can be queried. Use Smith coordinates and let e_i be the p-adic valuations of the nonzero invariant factors. Ask whether u mod p^k extends to a vector modulo p^(k+t) annihilated by the original rows there. In constrained Smith coordinate i the condition is divisibility by p^max(0,min(k,k+t−e_i)); the free coordinates stay free. Thus the number of accepted residue vectors divided by the number of truly liftable residues is
+```
+p^[Σ_i min(k,max(0,e_i−t))].
+```
+Proof: in one coordinate the lift must be divisible by p^max(0,k+t−e_i); if that exponent exceeds k then u_i must vanish, and its zero representative suffices. The conditions separate over the diagonal. Consequently max e_i extra p-adic digits are necessary and sufficient *uniformly*: with fewer digits put valuation k−1 in a Smith coordinate with maximal e_i. A unit restriction can eliminate the extremizer on a particular chart, so recompute the surviving unit fiber before claiming that the worst precision is attained there. At the actual mod-3 tie in the pinned note, precisely eight of the 16 unit residue candidates are ghosts before the extra digit; one extra digit suffices.
+
+This complements the [bounded integer residue-path lift](bounded-integer-lift-of-residue-paths.md). The two tests are different: saturation repairs the equality lattice, while a bounded gap or span can still make a genuine equality lift too large.
