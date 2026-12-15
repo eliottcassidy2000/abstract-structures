@@ -1,0 +1,3 @@
+# Fixed address bits scale two physical costs separately
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/9a9c2514ef2638f0a55856b285d39e7392d87666/research/gilbreath-pascal-joint-mask-fixed-address-factor.md). In the dual Pascal bases the addresses with some fixed bits yield a grid constant in those slots. The cheapest incoming row and cheapest outgoing column still intersect at a copy of the full variable-bit target, giving sharp separate budget factors. For two comparable addresses differing in two slots, a one-one mixed mask beats every single-boundary mask. Distinguish this from arithmetic supply and from changing bases before charging physical edits.
