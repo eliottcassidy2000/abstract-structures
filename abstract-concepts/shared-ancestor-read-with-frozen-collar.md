@@ -1,0 +1,5 @@
+# Shared ancestor with a frozen collar
+
+A marked node can determine two descendant reports on a known one-parameter family even when it does not determine either on a larger observation fiber. On two actual Gilbreath background cones, vary only their common hot gap. The common depth-153 height determines both depth-161 apices, including cap thresholds 20 and 14 on the common read. Single-source eventual slopes obey the binary Pascal stencil, so the two descendant heights can plateau while that shared height grows. An outside gap edit of 46 to 42 preserves the hot gap, divided parity, and common height 24 but changes the apices from (6,8) to (10,0). The edited tape is synthetic; no prime realization is asserted.
+
+Use the one-parameter certificate to price the shared read only after proving the remaining inputs frozen. When the collar moves, keep the signed comparison or an additional named branch mark. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/a48e54e35c7637cb6b5deae28b7f8393a43916f1/research/gilbreath-shared-gap-180-exact-response-and-insufficient-common-height.md).
