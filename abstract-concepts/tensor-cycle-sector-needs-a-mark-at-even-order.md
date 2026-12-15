@@ -1,0 +1,5 @@
+# Tensor cycle sector needs a mark at even order
+
+[Proof and source trace](https://github.com/eliottcassidy2000/absolute-shtuka/blob/39b943f8b7782700df8e6228fe4a749b371a40ca/notes/canonical-label-tournament-tensor-parity-20261215.md). Over F₂ a tournament's edge edits form a tensor coordinate space. Averaging vertex switches keeps exactly the even-degree edge characters. At odd order the cut and cycle sectors split equivariantly under every relabeling. At even order no such linear splitting exists; retain a root and its exact change-of-root maps, or use an odd-order relabeling subgroup. Full-symmetry obstruction is not a statement about nonlinear sections or projective translation lifts.
+
+The same test distinguishes a canonical chart read from a read on transported lifts. The actual released local pairing factors through the original finite chart; to equip it with composition, distinguish the largest ring quotient it detects from the larger ring lift a transported representative would require. Compare the [marked-lines card](../concepts/ramified-frobenius/marked-lines-versus-frobenius-rank.md) and [atlas](../gauss-atlas.md).
