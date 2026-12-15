@@ -1,0 +1,3 @@
+# Passing active projective determinant tests can be glued
+
+A local projective special-linear frame can fail because of a torsion norm. But once each active bank passes, no second failure comes from matching frames across unequal digit levels. The fixed projective stabilizer lifts in the special-linear image because fixed units that are nth powers upstairs modulo a digit lift to actual fixed nth powers upstairs. At 2 the sole special unit digit is the Artin–Schreier trace. [Proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/3e4ffedd102df9d3a6b657f7356c81c504960067/sources/witt-projective-special-linear-unequal-budgets-no-extra-loss.md).
