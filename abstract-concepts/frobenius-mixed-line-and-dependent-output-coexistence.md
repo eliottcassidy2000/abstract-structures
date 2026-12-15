@@ -1,0 +1,5 @@
+# A mixed affine circuit can coexist with dependent sparse outputs
+
+Start with two fields whose marked phase coordinates admit the same nontrivial affine ratio. Add a third coprime field as a common shift in the two coordinates. The new third coordinate cancels under subtraction, yielding a third distinct two-copy direction and a three-term relation. On phases fixing the third field, the old affine circuit is merely translated. The whole packet keeps the product phase period.
+
+[Explicit characteristic-five degree-60 model](https://github.com/eliottcassidy2000/absolute-shtuka/blob/2d08a8162693c55682c7b7c22a4746fa202cccba/sources/fermat-project11-dependent-strides-with-a-mixed-affine-line.md). Compare [private-block direction configurations](frobenius-many-stride-private-blocks-and-matroid.md) and [marked CRT shores](https://github.com/eliottcassidy2000/translations/commit/276e7cb5f6f2be036fbd480b93fba9befd046861). In the source this still requires a supplied admissible container and cap slack, not just a grid or a field-degree coincidence.
