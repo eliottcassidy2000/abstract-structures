@@ -1,0 +1,3 @@
+# A common CRT sign has an exact reveal deadline
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/26d9f106b3a4c1cf5240417e9f66030893e19ac3/research/ramanujan_gilbreath_common_sign_read_deadline.md). Use paired suffix spans before the reveal and the one selected suffix span after it. The reveal is a coordinate projection on saturated integral lattices. On the marked Gilbreath cut, reveal no later than the third prime read to retain width 45; the fourth or later forces 55 even with order choice. Prescribing an early subset can force higher width. This protocol is distinct from allowing local reflections only on unread axes, keeping separate sign sectors, and imposing a common sign on the integer offset rail.
