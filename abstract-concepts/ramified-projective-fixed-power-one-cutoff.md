@@ -1,0 +1,3 @@
+# Ramification charges a finite transition toll
+
+An nth-power determinant fixed modulo π^k can be corrected to a fixed actual nth power at k≥floor(e/(p−1))+1+vπ(n). Correct the named root via the logarithm and an integral trace-zero difference equation, retaining the determinant through k. A ramified shallow fixed mark can fail below that boundary; high unequal-budget projective frame transitions do not create further failures. [Proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/cb589baae0d275aa02c99e2b364a225f42443e13/sources/witt-ramified-fixed-power-stabilizer-universal-lift-cutoff.md).
