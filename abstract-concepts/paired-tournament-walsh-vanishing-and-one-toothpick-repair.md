@@ -1,0 +1,37 @@
+# Paired tournaments: exact matching contrasts and the one-seed repair
+
+Start from the [four-count Rule 90 gluing atlas](four-tournament-gluing-rule90-and-cyclic-sign-descent.md), the [Petersen prime-copy transport](nine-clock-petersen-prime-copy-joint-transport.md), and the [nine-clock excursion law](https://github.com/eliottcassidy2000/math/blob/f03d960be8f102ba4824e4b5216936c41bc34be7/research/paley-nine-mixed-excursion-exact-partner-return.md). The actionable parallel is not between state spaces: a coarse observable can lose an entire marked mode while a small change in what is retained gives it back.
+
+## Exact Walsh law for a matching of marked arcs
+
+Let H count directed Hamilton paths, and M be k>=1 disjoint labeled edges. For each mark take the difference H(mark forward) minus H(mark backward), using a fixed vertex order; write D_M for the iterated difference on all k marks. Write s_uv=+1 for u→v and −1 for v→u, so s_vu=−s_uv. Treat the unmarked signs as independent binary variables. The Walsh monomial indexed by a set U of unmarked edges appears in D_M exactly when the spanning graph (V,M union U) is a forest of paths, **every component having odd order**. If t is the number of components and b the number of nonsingleton components, the coefficient's absolute value is exactly
+
+    2^(k+b−(|V|−1)) t!.
+
+Its sign comes from multiplying the traversal signs of the edges in each path component relative to the fixed label order. Each component may be traversed in either direction without changing that product.
+
+Proof: write each arc indicator along an ordered vertex list as (1+s_uv)/2 and expand. A term surviving the marked difference uses every marked sign and receives the factor 2^k. Its selected edges split the list into contiguous path components. If a component has even order, reversing that component changes the sign and preserves every selected edge; use the component containing the smallest label belonging to an even component for a fixed-point-free cancellation. Otherwise there are t! component orders and two orientations for each nonsingleton, all with the same sign. No other edge sets contribute to the same square-free Walsh monomial. This is a direct, marked signed-path expansion, related to the odd-component methodology in [Grinberg–Stanley](https://arxiv.org/abs/2307.05569).
+
+Consequences:
+* On 2k vertices with a perfect matching of marks the full contrast vanishes **identically**, since a surviving component would be a union of whole pairs, hence even. This is a true absence of the top interaction, not just an average.
+* On 2k+1 vertices every odd component must contain the unique unmatched vertex, so every surviving term is one spanning path. There are (k+1)! 2^(k−1) distinct Walsh monomials of degree k, each with coefficient ±2^(1−k). Count by ordering the k pairs and singleton as blocks, orienting pairs, and dividing by reversal. Distinct undirected paths give distinct monomials since the marked matching is fixed. With independent fair unmarked signs, E D_M=0 and E D_M²=2^(1−k)(k+1)!. Hence **one extra vertex is enough at every k** for some fixed frame, and zero extra vertices never suffice. This does not assert every frame repairs.
+* With s>0 unmatched vertices, each surviving component contains an odd number of unmatched vertices. The possible degrees of unmarked Walsh monomials are k+s−t, where 1<=t<=s and t≡s mod 2. This is a literal rule for reading the pair interaction, not a spectral analogy.
+
+## Four classes on four vertices, and a physical mark that repairs the contrast
+
+Use vertices 0,1,2,3 and toggle 01,23. At (0,0) all arcs point downward in label order except 0→2; toggling puts that pair upward. In settings 00,10,01,11 the sorted outdegrees and path counts are
+
+    00   1113   3
+    10   0123   1
+    01   1122   5
+    11   0222   3
+
+So all four classes are reached, but D_M=3−1−5+3=0. In particular the four-class selector and the second-order readout are not the same achievement. Toggling two arcs that share a vertex never reaches four classes: both the ordered and reversed pair of choices having equal outdegree at the shared vertex may or may not coincide, but a direct exhaustive check of all 192 adjacent-arc faces gives at most three classes. All 48 disjoint faces have zero contrast and 24 are four-class selectors. (The four score sequences above classify all 64 labeled boards.)
+
+Append vertex 4, beating 1 and 2 and losing to 0 and 3. The same four switches now give H=(5,1,13,5), hence D_M=−4. Exact replay: for each setting, initialize dp[1<<v,v]=1 and extend each dp[S,v] to dp[S union {w},w] for every w not in S with v→w; sum over final endpoints. Ordered-join this five-vertex block with two fixed copies of the four-vertex H=5 board. The H table becomes (125,25,325,125), hence D_M=−100; invert the reference direction of one mark to get +100. These are actual tournament counts; ±100 is the mixed difference, not a claim about all single-arc increments, prime realization, or a Chan–Pak proof. As a calibrated read of the nine-clock named-pair bit, 100 times its excess probability over 1/3 gives ±100·2^(1−ell)/3 at fixed duration (positive for ell odd), and +25/3 after duration is hidden. This readout does not identify the two transition chains.
+
+## Toothpicks and Ramanujan: carry the marked role, not just the number
+
+The archived [toothpick reflection proof](https://github.com/eliottcassidy2000/math/blob/af9644e07a980408b07f17424d4e72b55ebaa7ed/05-knowledge/results/tournament_joint_parity_20261102/toothpick.md) shows that the half-turn fixes just the seed, pairing every other stick at every nonempty stage. So each stage supplies a real matching, not just an odd cardinality. Delete the seed and the top marked contrast is forced to zero for **all** arc assignments. Keep it and the one-singleton theorem gives a nonzero family at every nontrivial stage. This is a family on physical paired ports; no claim is made that the growing toothpick geometry itself decides the unmarked arc orientations, or that the frames are compatible across stages. The underlying growth rule and its different dyadic count recurrence are in [Applegate–Pol–Sloane](https://arxiv.org/html/1004.3036v2).
+
+The [archived Heegner horizon](https://github.com/eliottcassidy2000/math/blob/af9644e07a980408b07f17424d4e72b55ebaa7ed/07-reflections/heegner-prime-horizon-tournament-s650.md) identifies D=19 and 163 with p=5 and 41 in D=4p−1. Its tournament records 3 and 39 cyclic-triangle witnesses at one named long edge, not those integers as Hamilton counts. A second exact comparison is the cancellation at a common expansion point. For E=exp(pi sqrt(D)), q=−1/E and j=q^(−1)+744+196884q+O(q²). Using singular values −96³ and −640320³ for the two discriminants, E−(744+c³)=−196884/E+O(E^(−2)); the minus sign has a source, namely q<0. See [Ramanujan's modular-equation paper](https://ramanujan.sirinudi.org/Volumes/published/ram06.html) and [Chen–Glebov–Goenka on the precursor series and singular values](https://arxiv.org/abs/1909.07350). The signed matching response likewise has a source (rook eigenvalue −1/2), but its averaged +1/12 is a convergent geometric expectation. The arithmetic −1/12 is the constant term of e^(−t)/(1−e^(−t))²−1/t² as t tends to zero. The two constants are not identified by either model. The suitable next comparison is the preservation of named marks under projection, not equality of constants.
