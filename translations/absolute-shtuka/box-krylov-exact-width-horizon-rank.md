@@ -1,0 +1,3 @@
+# Width and finite horizon in a marked Krylov bank
+
+[Proof and source boundary](https://github.com/eliottcassidy2000/math/blob/dc9e8c4fce40d420eaa06c01b2280c20e0e143d6/research/absolute_shtuka_box_krylov_exact_width_horizon_rank_20261215.md). The maximum rank with b selectable lanes and h steps is the smaller of bh and the sum of the b largest invariant-factor degrees. A two-lane basis move balances the chains over any residue field, so one bank attains all horizons. The two-sided shifted pencil can truncate its moment bank accordingly. The actual arithmetic layout must still justify availability of mixed named marks and cross-moments.
