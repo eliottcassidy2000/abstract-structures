@@ -1,0 +1,3 @@
+# Separate Galois characters before taking the real angle
+
+Distinct squarefree rank-one twists give independent rotation angles even when their quadratic fields have multiplicative relations. Character projectors recover the separate nontorsion generators. Joint shell frequencies factor, but averaging out all other coordinates proves that bounded discrepancy cannot hide failure in an individual twist. [Proof](https://github.com/eliottcassidy2000/math/blob/364a232d10585b5cead3b6616528958cebad8e21/research/gauss-berggren-twist-shell-joint-independence.md). This compares the same shell integer, not a common height or a common tree path.
