@@ -1,0 +1,7 @@
+# Paired arcs: a complete local choice can still have a lossy scalar
+
+- **Carrier:** two switch bits on a four-vertex tournament. All four unmarked tournament types occur iff both switches form a matching and the frozen cross-matrix has odd parity. A shared-endpoint switch cannot change every score parity, so fails.
+- **Growth operation:** concatenate four-vertex gates as a serial sum. The ordered SCC list recovers every block without vertex labels: a four-child toothpick tree at four-vertex increments, not the full one-vertex metagraph.
+- **What is lost:** exact Hamilton path count already merges source/sink corners on one cell (1,3,3,5). At depth m it has only binomial(m+2,2) outputs on 4^m inputs. Compare the ±100 arithmetic mirror, where a full difference cone still loses its anchor.
+- **Separate dynamic carrier:** the nine-clock return sign is fair while named partners retain a rate −1/2 in mixed time. Duration-only random filtering gives exact uniformity at optimal acceptance 3/4; deterministic duration-only admission cannot cancel the leading signed mass. This is not a statement about the K4 toggle dynamics.
+- **Proof:** [classification, replay, and scope](https://github.com/eliottcassidy2000/math/blob/29081bc878c71754dc7c246bb106e66e042b1b95/research/paired-arc-k4-four-type-toothpick-and-exact-excursion-debias.md). The CM first-coefficient cancellation is analogous; no equivalence with zeta regularization is claimed.
