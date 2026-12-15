@@ -1,0 +1,5 @@
+# Sampling a feedback norm target is not sampling its inverse fiber
+
+Weight attainable degree-n targets by F^s, where F is the number of shortest laws. Distinct split factors contribute a Gaussian count with mean and variance asymptotic to 2^(s−1) log n. Repeated split factors leave a finite independent correction to log₂ F: the whole repeat profile converges in total variation to independent local multiplicities weighted by (m+1)^s·2^(−dm), retaining only m≥2. Uniform targets are s=0 and uniform shortest laws are s=1. The logarithmic tail has the Poisson-shaped rate x log(x/α)−x+α, α=2^(s−1), at speed log n.
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/5e9f6be5c7a74a8caeff808b2db5e3bb3d504a90/research/gilbreath-feedback-fibers-repeat-profile-and-large-deviations.md). Compare [Golay fibers](../concepts/golay-affine-centroids/archive-notes.md) and [Grassmann norm orbits](grassmann-joint-norm-rank-free-return-orbits.md): one can expose size bias or the structure of a fiber without saying anything about which targets prime gaps actually supply.
