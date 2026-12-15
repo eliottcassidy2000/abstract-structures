@@ -1,0 +1,3 @@
+# Frobenius phase erasure and trace ambiguity
+
+Keep a fixed coefficient span rather than just two rank totals. Its trace annihilator labels different ambient extensions of the same named functional. Omitting one completed conjugate phase is possible exactly when the erased amplitude can be canceled by these extensions. Over the hidden field this is the span of the ambiguity, modulo the old trace-annihilator kernel. Same saturated rank blocks every phase erasure; deficient rank can allow unequal numbers of retained directions. [Exact proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/e9f3228c570887fcfc66c37ddfbca9be9b018243/notes/heraclitus-project11-all-but-one-frobenius-phase-sharp-interval.md).
