@@ -1,0 +1,7 @@
+# Two-transitive subset moments and denominator height
+
+**Carrier:** equivariant weights on a two-transitive Galois root set. **Mark:** one proper nonempty subset, with its conjugate subsets kept distinct from arbitrary modular choices.
+
+The incidence Gram of one subset orbit is (m−l)I+lJ with m>l. Hence annihilating the sum on one marked subset in characteristic zero annihilates each root weight. Reduction can nevertheless produce a zero; its rational norm product gives an arithmetic cost. For bounded-degree primitive denominators of coefficient height B, the product over N conjugate subsets is O(B^N), so an accidental zero modulo p forces B to be at least a constant times p^(1/N). For the symmetric Galois set N=binom(r,k), with k the number of rational roots at the partial prime.
+
+**Do not identify:** a denominator admissible at all primes, an adaptive menu of integral candidates, and an arbitrary residue-field denominator. Bounded adaptive choices still face the height obstruction for partial Padé root gates. An arbitrary residue-field polynomial can cancel the top coefficient without poles for at least two rational roots. A single fixed arithmetic point, looking at two raw Euler-axis responses instead, has a [primitive Bézout normalization](pointwise-primitive-covector-versus-uniform-torus-gate.md). The [root-gate Fourier atlas](root-gate-fourier-moments-and-binomial-rigidity.md) explains why this is a report on all slopes, not a new cost at the selected point.
