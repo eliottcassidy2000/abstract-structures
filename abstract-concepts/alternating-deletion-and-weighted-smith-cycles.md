@@ -1,0 +1,3 @@
+# Alternating deletion on a weighted Smith cycle
+
+Carrier: a single bipartite support cycle with labeled rows and columns and edge weights equal to a common value plus column minus row. A proper minor has no determinant cancellation. Its optimum endpoint weight is attainable exactly when the deleted extreme vertices alternate in color, leaving even paths. The full determinant depth and the top Smith loss can stay fixed under a label shift while lower losses change. [Proof and fixture](https://github.com/eliottcassidy2000/math/blob/0f59610351eee594268f8d3e12a98b876ec8e6ec/research/heraclitus_roth_axis_monomial_shifts_smith_cycle_interleaving_20261215.md).
