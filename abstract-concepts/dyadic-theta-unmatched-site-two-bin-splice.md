@@ -1,0 +1,3 @@
+# One physical chord repairs two depth bins
+
+When two matched arm charts differ at one site, the site and the missing port boundary need not each receive a new read. Place them in different bins of the common depth tests, with a legal chord joining them; one interval then splits both bins. A separate short-side flag handles overlap between the two arms. An additional swapped-tail motif handles the other asymmetric arm. The literal dyadic theta consequently hits the unrestricted fixed-size parallel benchmark at both binary parities with only fresh reads. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/609de95c551554acfefd74984d23c70268eb05d1/research/gilbreath-even-depth-tripod-exact-fresh-parallel-repair.md).
