@@ -1,0 +1,7 @@
+# Atomic switches with a moving defect: two paths, not always a cycle
+
+**Carrier.** The Boolean cube of old/new choices at k changed coordinates, fixing every other choice. **Mark.** The two endpoint holes and every site's old/new owner sets. **Test.** A site is uncovered at switch S exactly when all old owners are in S and all new owners are outside S. Two uncovered sites at every proper mixture certify that this named move cannot split using the endpoint choices.
+
+The singleton and co-singleton layers force at least k+2 sites when the hole moves and k≥3. At equality both endpoint holes are present and acquire/lose one owner. All k remaining sites are unique-owner transfers, hence directed arrows. If the endpoint owners coincide, the arrows must form one spanning cycle. Otherwise they must form two internally disjoint directed paths from the new owner of the old hole to the old owner of the new hole, covering all coordinates. This second shape explains atomicity without a strongly connected owner graph. For a fixed hole the corresponding minimum is k+1 (the fixed hole and a cycle).
+
+This is a local endpoint-mixture certificate, not global reachability: a route through different residues can evade it. Compare [atomic guard reconfiguration](guard-reconfiguration-paired-atomic-moves.md) and [marked switch legality](../concepts/joint-switch-legality/README.md). [All-k proof and finite provenance](https://github.com/eliottcassidy2000/each-problem/commit/c785ae5e9e37fb5e18f6089459dbf22dcd8297a2).
