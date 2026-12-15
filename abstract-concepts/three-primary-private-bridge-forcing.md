@@ -1,0 +1,5 @@
+# A bridge in one support forces an edge in another
+
+In the [specified-pair comparison problem](https://github.com/eliottcassidy2000/absolute-shtuka/blob/98370cbafdbf6e833658f711f0b621544256f811/sources/witt-unit-cost-three-primary-comparison-hardness.md), three squarefree primary supports suffice for unit-cost NP-completeness. A private length-three chain has forced edges in two auxiliary supports while passing the intended connection through a third. The allowed graph can be bipartite. Bank verification is connectivity.
+
+The [complete pair menu](https://github.com/eliottcassidy2000/math/blob/cfdd97ffa3bde737de94fc33a6dd83e8a1a80618/research/weil-witt-complete-pair-three-primary-optimum.md) behaves differently: for n active charts and c support-intersection components the optimum is n−c, plus one only if all three intersections are pairwise nonempty but the triple intersection is empty. A tree median exposes the obstruction; a three-chart triangle pays exactly one cycle. This applies only to the three squarefree support model, not arbitrary precision profiles.
