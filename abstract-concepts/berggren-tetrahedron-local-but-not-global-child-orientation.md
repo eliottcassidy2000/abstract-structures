@@ -1,0 +1,3 @@
+# The Berggren tetrahedron can orient locally but not globally
+
+The middle and either outside child can have a common local orientation on the −3 twist. Over the rationals the product of their two square reads folds through s=3(t−1/t)/2 to the rank-zero quartic v²=s⁴+2s²+81. Its four points are all at s=0 or ∞. Thus the proper two-child and full orientation curves have respectively 16 and 32 rational points, all on the four marked boundary slopes. The boundary-deleted charts are locally nonempty but globally empty; the single −3 orientation twist itself is pointed and rank one. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/cdcb579262e3585a9ee162ec7d7a748b7938b491/research/berggren-no-simultaneous-middle-and-outside-rational-orientation.md).
