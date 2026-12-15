@@ -1,0 +1,7 @@
+# Partial affine margins → shallow power-class tests
+
+[Proof, unequal ramified budget formula, and rank check](https://github.com/eliottcassidy2000/math/blob/6bf23f41f4cb9df0ec6c9740d1ea8ae1ec53005c/research/witt-split-affine-partial-norm-smith-and-unequal-budgets.md).
+
+**Exact translation:** coset-product requests on a regular split affine-plane coefficient array are incidence margins with values in the multiplicative unit group. Equal totals remove duplicate scalar constraints; integral Smith operations give invertible monomial changes even when log is unavailable. For s directions over F_p the remaining obstruction consists of binomial(s−1,2) independent pth-power tests. On the additive ramified side each digit at valuation below v_π(p) pays the same triangular surcharge for the directions still active at that digit; afterward none does. Example at p=3, v_π(p)=2 and budgets (1,2,2,3): the successive active counts are (4,3,1) and the extra condition counts are (3,1,0). There are q^12 preimages of each live target on inputs mod π³.
+
+**Use it when:** pairwise norm compatibility has passed but the geometry is a split noncyclic action; turn a proposed trace-rank loss into an actual shallow counterexample by choosing one bad power class. The fully split affine bank is not a model of a single unramified residue extension. Compare the marked nonfree quadratic seam and the integral projective line bank in the proof's archive links; neither imports a positive population threshold here.
