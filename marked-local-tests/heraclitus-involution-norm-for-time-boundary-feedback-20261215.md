@@ -1,0 +1,3 @@
+# An involution norm prices a boundary with memory
+
+Write two boundary traces in one truncated polynomial ring, then require one to be a convolution of the other. Decompose into invariant-coordinate parts (1,t); the determinant is one plus the involution norm of the convolution. This preserves the number and feasibility of possible boundary traces. Equal trace ranks can still hide different mode losses. [Exact finite proof](https://github.com/eliottcassidy2000/math/blob/7ea8d49ba3e717c6a1b0a34e6bc887bec4dd32db/research/heraclitus_gilbreath_boundary_feedback_norm_and_rank_20261215.md). The chart hypothesizes binary carries rather than proving the physical tape realizes them.
