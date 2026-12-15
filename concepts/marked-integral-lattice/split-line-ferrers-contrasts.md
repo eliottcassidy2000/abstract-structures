@@ -1,0 +1,7 @@
+# Named contrasts on the determinant-cover split-line bank
+
+**Reusable move:** hold the unsigned orbit totals fixed while permuting the marked inputs within individual fibers. Keep the endpoint contrasts, then take the integer row lattice rather than comparing unsigned counts.
+
+[Zeckendorf's colored Ferrers stripes](https://github.com/eliottcassidy2000/math/blob/fc31296a47a20996242893a3025868349d79e29d/05-knowledge/results/ferrers_zeckendorf_stripe_lanes_20261203/README.md) separate a marked address from its unsigned length. In the [89-row Zeckendorf seam](https://github.com/eliottcassidy2000/math/blob/955987a661986bbd8e79ed3463b7346e9bee1986/05-knowledge/results/shannon_zeckendorf_89_prefix_tournament_smith_and_runner_intervals_20261212.md) the sum-and-difference bank makes the cost of keeping the named swap exact.
+
+[The geometric instance](https://github.com/eliottcassidy2000/math/blob/ae4e2ec9af10d3b81e886074413d53d1af2cfe88/research/eight-plane-marked-splitting-line-ferrers-smith-bank.md) moves one zero within each of twelve free four-point orbits. It preserves the two norms along the line, while each nonidentity move toggles exactly its named sheet sign. Keeping four mixed-node totals and three positive endpoint indicators gives Smith factors 1,1,1,1,2,2,12. The surviving binary ambiguity consists of the projections of the pure mixed even set and two torus characters. This tests the seven named coordinates, not the individual nodes, the fourfold residue, or an absolute-shtuka comparison.
