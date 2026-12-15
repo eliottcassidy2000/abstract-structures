@@ -1,0 +1,5 @@
+# A matched clean layer turns parity repair into threshold search
+
+The [aligned prism](https://github.com/eliottcassidy2000/math/blob/6bb71ab5f419f67f16418031c312e53f8f522fba/research/gilbreath-dyadic-comparison-prism-one-error.md) protects each cut in a fixed bank. For adaptive reads, begin instead with two matched Gray cycles. A failed cycle parity locates the faulty layer and spends the lie. Anchor the relative sign once; cross comparisons against corresponding clean vertices give literal threshold queries for the remaining false edge.
+
+[Proof and exhaustive replay](https://github.com/eliottcassidy2000/math/blob/6dae5f7d41d0ec7bcc442372cb1dad243c16756d/research/gilbreath-aligned-cube-adaptive-one-lie-tight.md): on N=2^m aligned positions, exact N+m for m>=3 without repeats, versus seven for the four-position aligned square (six with the extra carry-crossing edge). A single cube Hamiltonian cycle cannot attain this bound after its first batch, because its first chord cannot split the even fault set exactly in half. The two-cycle panel is the missing alternative. For Gilbreath these are actual parity cells, not a claim that prime gaps must produce a mismatch.
