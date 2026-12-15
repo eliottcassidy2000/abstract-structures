@@ -1,0 +1,5 @@
+# Moving Ferrers normals: power fibers decide which marks can disappear
+
+When the normal coordinates vary with bounded polynomial degree, the residual rows are moving hyperplanes, whole zero rows, or empty rows. A power-mark graph separates the polynomial coefficient blocks. Over a field containing enough roots of unity, large power fibers simultaneously hit the graph and leave room for whole rows. In characteristic two squaring is bijective, so a whole zero row costs marked agreement; at the maximal odd block, hitting all but one mark forces an empty row. The obstruction is a real marked-site constraint, not a Smith denominator.
+
+[Proof and fields replay](https://github.com/eliottcassidy2000/math/blob/a2d5e77d42ea34bf4ca565d09901d2bc7246cf13/research/project11-moving-normal-ferrers-power-marks.md). Compare the [raw derivative precision profile](raw-derivative-collision-and-usable-digits.md) for a distinct loss mechanism and [the marked Pascal fault rectangle](pascal-mixed-basis-boundary-masking-rectangle.md) for the need to preserve the physical grouping of reads. A supplied chart is not an arithmetic frame.
