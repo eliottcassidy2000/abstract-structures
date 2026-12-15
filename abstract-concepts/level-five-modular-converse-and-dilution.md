@@ -1,0 +1,5 @@
+# Level five has a modular trace and a separate density threshold
+
+[Equivariant character calculation](https://github.com/eliottcassidy2000/math/blob/745b7d8ab1ada8029fbfec40a3aa8be9668d49cd/research/level-five-modular-euler-character-tournament-converse.md): on the same A5 action, the 15 involutions in ordinary five-letter coordinates have modular Euler character 2 and reversal-fixed tournament count 64. The combined supertrace is 32. Also the full-board self-converse share strictly falls from order five onward; five maximizes among orders with nontrivial converse pairs.
+
+[Partial-board threshold](https://github.com/eliottcassidy2000/math/blob/8d4cb7de42597f28980c928e3aca12ebe175319c/research/five-vertex-converse-edge-fugacity-threshold.md): under unlabelled occupied-pair weight x, the size-five self-converse share beats size four only for x>8.629089…; it beats size six for every x>0. Insisting on the literal MRB scalar as the activity cannot reach the peak. Gaussian-ball, simplex-projection, and orbit-count factorials are distinct operations. These comparisons do not evaluate MRB or classify infinite models.
