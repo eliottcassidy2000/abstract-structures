@@ -1,0 +1,3 @@
+# With pairwise compatibility, mark which junction the third phase meets
+
+[Actual mod-25 chart and proof](https://github.com/eliottcassidy2000/math/blob/92a9780bda2a72179e78c91cb38b08f09d419dee/research/project11_frobenius_five_line_hinge_two_named_reads.md). Quotienting by the common two-dimensional hidden kernel reduces the five Frobenius phases to pairwise-intersecting lines in an affine plane. Two triple points sit at distinct positions on one common line. Their relative scalar detects the affine obstruction; a bank of two fixed raw-digit covectors suffices across the four named separations and one cannot do so. Keeping all original words, completing one orbit needs two genuinely new words. This detects a failure of this particular finite chart, not general descent.
