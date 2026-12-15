@@ -1,0 +1,3 @@
+# Term evaluator, zero predicate, and a modular alias
+
+Carrier: integer recurrences. Named parameters: proved cutoff B and period P of the zero predicate. Operation: scan one representative of each early singleton and late residue. B+P+1 is sharp for a term oracle, even with one known characteristic. Reduction mod m forgets actual zero existence: a minimal two-mode example only has a negative-index zero, and another recurrence has no integer zero at either end. [Proof and source ledger](https://github.com/eliottcassidy2000/absolute-shtuka/blob/dbde6c6b85137792e058d4619f34c1e0cad85a31/sources/heraclitus-project03-skolem-assembly-local-zero-aliases-20261215.md). This is a scope gate on a source reduction, not a decision algorithm.
