@@ -1,0 +1,5 @@
+# Thickened cosets: retaining the character while restoring its read
+
+For the finite logarithm kernel on marked multiplicative cosets, use the character decomposition over the powered-head local rings, not only over the reduced centers. Each character then sees a small two-variable Taylor coefficient table. With reduced columns, one added jet kills coefficient directions on overlapping centers, and the second added jet gives a Cauchy test on the remaining directions. As many row cosets as column cosets therefore suffice at thickening order three. Order two can fail; on quadratic cosets it already suffices.
+
+[Proof, exact depth-two test and replay](https://github.com/eliottcassidy2000/absolute-shtuka/blob/d35a860f32c248e746300f53feeca49eb6c080ca/notes/first-roth-carry-thickened-coset-jets.md) · [Cauchy scaling detail](https://github.com/eliottcassidy2000/absolute-shtuka/blob/37b542e469789ad44b78a3d6482ec675a07a280c/notes/first-roth-carry-thickened-coset-jets-normalization-addendum.md). This does not authorize a head jet in the released bounded Witt recursion and does not restore thickened **column** directions by merely proving rank of the reduced columns.
