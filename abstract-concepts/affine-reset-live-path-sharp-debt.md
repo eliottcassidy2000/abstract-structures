@@ -1,0 +1,7 @@
+# Keep the reset state attached to the live read
+
+**Carrier:** a weighted finite graph of compressed states, with one coordinate represented by an affine high stratum. **Mark:** state and half-block phase. **Moves:** a bounded reset, a path of translations, and one live read. **Invariant:** an upper envelope of the physical debt minus elapsed time at each state, including the whole high stratum. **Projection that fails:** keeping just three separate scalar maxima for reset, translation gain and read, which can combine incompatible states.
+
+A reset envelope seeds the actual outlet states. Close it under translation edges by max-plus relaxation until no state increases. Then apply a read on that same state family. Give a high-to-low edge the inlet forced by its outlet; give a high-to-high edge the smallest legal inlet if every relevant normalized cost is constant or nonincreasing. For binary edge eight, preserving the live term y−A on the unreflected branch closes the graph at exactly +7, matching a pumped literal witness. [Proof and replay](https://github.com/eliottcassidy2000/each-problem/commit/b5c9824ca10fd654ab7e43fd22d6b9a2f6e2f669). 
+
+This is distinct from [affine fixed-point anchors](affine-cycle-fixed-point-anchor.md): no global fixed point of an individual transport is asserted. Compare [dyadic two-spike rigidity](dyadic-two-spike-rigidity-and-prime-wheel-decoding.md); allowing multiple spikes, larger edge distance, or actual nonbinary prime gaps changes the state system.
