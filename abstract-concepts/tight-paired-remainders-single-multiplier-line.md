@@ -1,0 +1,3 @@
+# Tight paired remainders and the unique multiplier line
+
+When two donor reads share a modulus and exhaust the degree cap, their compatibility is one scalar multiple of the modulus, rather than free congruences. A sparse Hasse test eliminates scalar zero; after normalizing it, the low part of one remainder is fixed and a single named class survives. Caution: the localized rational problem forgets this thickening. [Proof and fixture](https://github.com/eliottcassidy2000/math/blob/d52f2c88521a0f629659c093d92ad85b7527761c/research/heraclitus_roth_zero_price_tie_unique_named_multiplier_20261215.md).
