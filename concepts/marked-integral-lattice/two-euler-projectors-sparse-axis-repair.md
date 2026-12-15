@@ -1,0 +1,5 @@
+# Two Euler projectors give a sparse fixed-axis repair
+
+For a polynomial support E shifted to start at zero, evaluate the Euler operator D on monomials as their exponent. The projector polynomials Q_a and Q_b annihilate every exponent in E but their respective labels. Expand both through Leibniz and cross-subtract so the unknown logarithmic slope cancels. The correction multipliers then live on E and one translate E+(b−a), require at most |E|−1 jets, and pay the maximum common degree, not the sum. A barycentric contact fixture shows the jet order is sharp for each support. A predeclared bank of pairs contains a working member at any original good squarefree reduction of degree at least three; it is not one pair guaranteed to survive every prime. This is a local normalized slope read and source-cap test, not a global height or witness theorem.
+
+[Proof, source boundary, and replay](https://github.com/eliottcassidy2000/absolute-shtuka/blob/79b8e3818642c11a5097f372b80d59f2df286b45/sources/project11-two-euler-projectors-sparse-fixed-axis-repair.md).
