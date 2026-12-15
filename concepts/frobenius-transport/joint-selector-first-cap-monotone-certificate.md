@@ -1,0 +1,3 @@
+# A joint selector can have one decisive cap
+
+**Carrier:** serialized Witt charts with common-depth transport and exact source normalization. **Operation:** rescale weights and stage thresholds together; minimize the common cap against coordinate and avoidance constraints; test the uniform envelope once. **What it separates:** increasing k helps stage slack but grows the envelope more than linearly. **Test:** the original abc/Roth layouts use 8+3r coordinates in four stages; the abc scale floor stays fixed but Roth’s scale compresses to actual log heights. [Proof and source anchors](https://github.com/eliottcassidy2000/absolute-shtuka/blob/a0a8d7a0834a76aafeb0fdc7b35134e4eb1cf787/sources/heraclitus-project11-abc-roth-exact-smallest-selector-budget-20261215.md).
