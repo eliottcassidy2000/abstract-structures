@@ -1,0 +1,3 @@
+# One generator prices the marked Witt clock repair
+
+A lift of the cyclic coefficient generator gives a power relation and a single comparison per clock. Their shallowest failure is the exact precision at which an invariant-frame family can still be fitted. Lift a descended frame at that precision, choosing prescribed independent columns literally. This separates two tasks: proving exact agreement of the given clocks versus constructing an exact family within their common approximation. [Proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/e8e9488ad511608a02c8610dd41e6871c274bd14/sources/witt-clock-exact-repair-radius-single-generator.md).
