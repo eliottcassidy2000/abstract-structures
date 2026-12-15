@@ -1,0 +1,5 @@
+# Compulsory stars constrain an opening batch
+
+In tree edge-cut location, every edge incident to v is mandatory on the transcript identifying v. A cost equal to the maximum degree D therefore forces the common opening batch into the intersection of the incident-edge stars at all degree-D vertices. Two adjacent centers leave only their bridge. If a side of that bridge has D+1 vertices, the remaining batch cannot finish at cost D-1.
+
+[Proof and order-nine census](https://github.com/eliottcassidy2000/math/blob/d209dea6165250a03130a1884ee653c6d85f9093/research/bott-two-batch-degree-half-order-sharp-and-order-nine.md): detaching the nonsingleton branches of a maximum-degree center always costs at most max(D,n-D) including the finish. Thus D is exact for n<=2D, and the two-star obstruction is tight already at n=2D+1. Compare the [external-endpoint arc](external-endpoint-on-a-known-gray-arc.md), where physical chords let a query bypass the restriction of being the unique edge separating adjacent candidates.
