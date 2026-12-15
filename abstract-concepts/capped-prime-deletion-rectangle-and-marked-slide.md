@@ -1,0 +1,5 @@
+# Count labels once when a capped window slides
+
+Paired ordered paths with one cap per arm have a rectangular predecessor set at each layer. Two-dimensional prefix sums count all paths without replacing exact endpoint constraints by a farthest frontier. In an anchored parity tape, sliding one source place preserves the absolute deletion set if the next left label was kept, the outgoing and incoming signs agree, and the new final gap fits the cap. A one-step injection and equal observed counts give a bijection, stronger than equal census totals.
+
+[Exact prime-window example and replay](https://github.com/eliottcassidy2000/math/blob/ad0016a8bdfdbdee6ee868641b98827c85536a96/research/gilbreath_capped_deletion_box_decoder_and_slide_20261215.md). Compare [graceful and square-sum exchanges](https://github.com/eliottcassidy2000/math/blob/main/05-knowledge/results/graceful_square_exchange_20261019.md) for explicit surgery with marked ends. Do not promote the equality of deletion sets into pointwise Gilbreath or an assertion that the repaired primes are consecutive.
