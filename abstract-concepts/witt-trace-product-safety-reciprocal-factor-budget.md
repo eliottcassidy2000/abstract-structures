@@ -1,0 +1,3 @@
+# Product safety of a scalar Witt trace
+
+[Proof and crosswalk](https://github.com/eliottcassidy2000/absolute-shtuka/blob/fab469eb06ace7a1b86f256376889a18f1df0787/notes/witt_trace_two_input_isotropic_and_frobenius_stable_budget_20261215.md). With trace-one weight λ, a trace retraction agrees with scalar multiplication on all pairs from a marked extra subspace exactly when the extra directions form a totally isotropic subspace of the weighted trace pairing. Ordinary rank comes from its discriminant; Frobenius-stable rank in the tame setting comes only from reciprocal pairs of distinct irreducible factors. The two budgets can differ even when a normalized trace exists. This asks about two-input readout, not arbitrary products or an algebra section.
