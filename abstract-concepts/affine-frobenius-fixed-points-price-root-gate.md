@@ -1,0 +1,3 @@
+# Affine Frobenius fixed points price a root gate
+
+A binomial's rational unit roots form a single coset of size g=gcd(d,p−1), whenever present. Their constant derivative weights make the minimum whole-torus slope degree exactly p−1−g. In the maximal Kummer case, affine Frobenius fixes g roots in exactly one gth of the translations in its linear congruence lane. The variance of the root count is the number of two-point displacement gcd classes minus one. [Proof and full degree spectrum](https://github.com/eliottcassidy2000/math/blob/4df4e7512a9a0b4e99ad0ff107c6123928eda9ac/research/roth_binomial_root_gate_full_frobenius_degree_spectrum_20261215.md). Neither density nor degree changes the marked nonroot source budget.
