@@ -1,0 +1,3 @@
+# Genus matching and the extra inert checks
+
+[Genus prime budgets](https://github.com/eliottcassidy2000/math/blob/e0fc56d37f5295ddd09f07e7ea074966e14683c9/research/project11-full-genus-exact-prime-check-budgets.md). In the principal genus every rational prime p occurs as the only divisor of a norm p², including inert primes. Thus all p≤√B are compulsory in addition to represented prime norms ≤B, exactly. For a nonprincipal genus a, remove compulsory prime norms then pair other nonzero genera by x↔x+a. With g genera the second-order premium is (1/2−1/g)Li(√B); for g=4 this reduces to one exact two-list product cutoff at every B. This prices local unit contracts, not a common-index witness or absolute height.
