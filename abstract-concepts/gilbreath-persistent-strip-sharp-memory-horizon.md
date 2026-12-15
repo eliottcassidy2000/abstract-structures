@@ -1,0 +1,19 @@
+# Exact horizon of a fixed-width persistent Gilbreath strip
+
+[Persistent pairs](https://github.com/eliottcassidy2000/math/blob/6ac3856b06920322353256a3f14d4bd7456760c4/research/heraclitus_gilbreath_persistent_pair_transfer_matrix_20261215.md) are exact for the isolated seeded depth-two cone and can overestimate at depth three. The **same gap is sharp at every width**. This is an obstruction on general finite screened tapes, not a claim that the constructed masks are centered screens from consecutive primes.
+
+## Sharp width theorem
+
+Seed an isolated cone by independent height sets, and allow a unary mask at each cell. Keep relations on consecutive strips of length at most w, updating a width-w relation by joining its two predecessor width-w relations on **all** w−1 common heights before folding. On a smaller row keep the whole row. If the apex is at depth d≤w from the seed, its support is exact: after the first fold the whole row of length d is representable. Its relation is the exact image of the seed-product cone with the first-fold masks. Thereafter one carries the entire folded row and checks every mask exactly.
+
+For **every w≥1**, there is failure at d=w+1, even on alphabet {0,1}. Let d=w+1; the seed has d+1 input bits. Fix the two extreme input bits to 0, leave every other seed bit free, and let a_0,...,a_(d−1) be the first difference row. Since difference is XOR, the possible full rows are precisely the even-weight words, by telescoping the endpoint xor and then reconstructing the seed from the first endpoint. At the first-fold masks set a_j=0 whenever j is not a submask of d−1. The exact apex is then zero: its Pascal support includes exactly the still-eligible bits, so it is their total parity.
+
+But both extreme positions of the length-d first-fold row belong to the Pascal support. The fake row a=e_0, of odd weight, agrees on **each** width-w window with a genuine full first-fold row passing all the masks. For the window omitting the last position use e_0+e_(d−1); for the one omitting the first use the zero row. Thus even the *exact projections of the global first-fold relation* onto all w-windows contain the fake row locally. The width-w overlap operation glues its two restrictions, and thereafter the fake output remains consistent through all unconstrained later folds. Its apex is 1, a false possibility. If d is a power of two the first-fold masks are unnecessary.
+
+This shows that increasing strip width by one buys exactly one additional level of uniform exactness in this local model. The obstruction is one endpoint parity linking positions just outside the same retained window. Buying more arithmetic within a fixed window does not repair it.
+
+## Exact three folds via two shared marks
+
+For the immediate next footprint, three folds have seed x,y,z,w. Freeze the ordered central pair (y,z), so b=|y−z|. Each arm then independently supplies a penultimate value l=abs(abs(x−y)−b) or r=abs(abs(w−z)−b), after checking all masks on that arm. A [packed difference convolution](https://github.com/eliottcassidy2000/math/blob/228ed1ccb2e89e3ebc61d3616809fb7564a729a9/research/gilbreath_shared_middle_exact_count_by_one_packed_convolution.md) with middle address k=(H+1)y+z, not merely b, joins the two penultimate sets. Its central band gives exact local difference support in quasi-cubic bit time in H, versus enumerating all (H+1)^4 seeds. Use per-address integer multiplicities instead of Boolean membership to count actual local seed quadruples exactly.
+
+The smaller shared address b alone loses information: set x=w=0, y,z∈{1,2}, and pin b=0. Then y=z, and l=r always. If the arms are pooled by b, both have penultimate set {1,2}, falsely allowing apex 1. This is the two-mark version of the [matrix shared-middle dictionary](gilbreath-shared-middle-extrema-and-matrix-product.md); it is not a claim of global prime consistency.
