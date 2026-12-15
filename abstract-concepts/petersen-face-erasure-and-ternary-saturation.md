@@ -1,0 +1,3 @@
+# The second ternary digit changes what can be erased
+
+Petersen's ten hemi-icosahedral face sums have distance 3 at powers of two, 5 modulo 3 on the observable quotient, and 4 at higher ternary powers or odd primes beyond 3. Saturate by dividing the common-offset column by 3 first: exactly five extra star-shaped failure patterns then appear compared with primes at least 5. [Proof, named erasure shapes and replay](https://github.com/eliottcassidy2000/math/blob/1e27e81d21b2f655d99ae5340c82456744294faa/research/gauss-petersen-hemi-icosahedral-erasure-arithmetic.md). This is an exact finite lattice model, not a global absolute shtuka.
