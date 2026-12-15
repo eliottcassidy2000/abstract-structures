@@ -1,0 +1,3 @@
+# Coupled two-lane chart parity
+
+[Exact proof and replay](https://github.com/eliottcassidy2000/absolute-shtuka/blob/c7ce7012b3011870899540566a881b69fbfea234/notes/coupled-two-lane-matroid-parity-20261215.md). If two available covectors use the same chart parameter, do not split them into matroid slots. Price them as a pair: minimum witness count is residual dimension minus the maximum independent number of whole pairs. The wedge is quadratic in the parameter, so actual charts supported on at most two parameter directions span the wedges of the full affine family. In characteristic two no formal division by a factorial is needed. This applies once two output lanes and the true affine residual chart are established; it does not reconstruct the global arithmetic base.
