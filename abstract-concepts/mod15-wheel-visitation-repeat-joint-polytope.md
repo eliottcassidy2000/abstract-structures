@@ -1,0 +1,3 @@
+# Mod-15 wheel: visitation and adjacent repeats share one budget
+
+[Exact facets, open endpoint potentials, and cycle witnesses](https://github.com/eliottcassidy2000/math/blob/30e0c935da427ef4ea0b9e4c2cc1c979553c455b/research/ramanujan_gilbreath_mod15_joint_three_read_polytope.md). Normalize three readouts by winding: ±7 visit count, mod-3 repeats, mod-5 repeats. Eight nontrivial inequalities and nonnegativity describe their complete stationary polytope. Every facet has a finite endpoint correction. A nearly saturated ±7 count forces a complementary mixture of the repeat counts. This is a modular walk constraint, not a consecutive-prime estimate.
