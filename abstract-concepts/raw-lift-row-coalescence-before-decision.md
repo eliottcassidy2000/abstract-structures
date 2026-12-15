@@ -1,0 +1,7 @@
+# Before asking for exact data, fold the raw lift set
+
+**Shared test.** For a raw residue chart, list strict ordered lifts between outer anchors. For an observable that evolves deterministically, quotient lifts by equality of the entire read at each stage, not just by equality of maxima. If all classes but a known reference are already below the decision threshold, then checking the guard needs no class selector. Recovering the exact reference can still require one. Restrict conclusions to cells whose input windows lie inside the chart.
+
+**Exact example.** [The size-250 Gilbreath donor](https://github.com/eliottcassidy2000/math/blob/99e5f7ce286f14b0cf275e9801e7ca3ebdd49ee9/research/gilbreath_250_guard_two_outer_anchors_mod52.md) has 792 mod-52 lifts; the last row merger is at depth 159. The remaining cold and actual classes certify all optimal local cap-four guards at depths 229 and 230. The normalized gap residue mod 5 separates the two rows, but the guard ignores it. Compare the distinct mod-64 [282-gap two-anchor certificate](https://github.com/eliottcassidy2000/math/blob/9cf097b58dd6950a391ea19310e0d682e0ab29fd/research/gilbreath_282_guard_two_anchor_arithmetic_fiber_20261215.md).
+
+**Transfer question.** On a lifted finite Frobenius packet, apply the actual elimination or transfer first, then follow whole-state equivalence classes. A scalar summary can still confuse two distinct classes and is not evidence of descent. This is a test suggestion, not a shtuka construction.
