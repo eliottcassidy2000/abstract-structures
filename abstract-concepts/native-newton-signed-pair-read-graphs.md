@@ -25,3 +25,7 @@
 ## Optimal nonlinear reports as tournament reflections
 
 [Exact dictionary](https://github.com/eliottcassidy2000/math/blob/ef319f9cd231885be46eb758e229ccc6a8a58e00/research/project04-optimal-pair-compressors-tournament-reflections-and-nonabelian-midpoints.md): every report of a minimal odd-alphabet compressor defines a point-fixing involution reversing a common regular tournament. Odd-group midpoints are optimal; a non-medial example comes from C₇⋊C₃. Collision components can orient independently.
+
+## Visible tournament vs. marked midpoint table
+
+[Frobenius semidirect products](https://github.com/eliottcassidy2000/math/blob/a6c9bdd7a4e6a141a8a0ae433f420c1b9dbe3097/research/project04-frobenius-midpoint-lexicographic-tournaments-and-automorphisms.md): one half-action coordinate change simultaneously straightens all compatible tournaments to abelian Cayley lexicographic products. The cross-layer midpoint scaling survives and forces a smaller, explicitly computed marked automorphism group. Cayley in the original labels, isomorphic to Cayley, and preserving the displayed compressor are different statements.
