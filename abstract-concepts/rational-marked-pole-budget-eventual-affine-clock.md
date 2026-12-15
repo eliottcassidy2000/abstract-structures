@@ -1,0 +1,3 @@
+# A rational marked pole budget has an eventual affine clock
+
+Remove the Newton slope of the reduced denominator by ramified scaling. For the remaining bounded valuation defect, only a fixed terminal window and fixed clipping precision can matter. Over a finite residue field the integral coefficient recurrence at that precision has finitely many states, so the exact defect eventually repeats. [Proof, finite constants, and a simple-vs-repeated pole witness](https://github.com/eliottcassidy2000/absolute-shtuka/blob/5e387179fa0c1673565fb1bf356d6d043fbc114c/notes/rational-marked-pole-budget-eventual-affine-period-20261215.md). This does not infer rationality of the released boxed lane or identify formal inverse poles with pointwise inverse degree.
