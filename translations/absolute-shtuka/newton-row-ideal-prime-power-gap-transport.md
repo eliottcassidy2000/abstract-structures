@@ -1,0 +1,3 @@
+# Prime-power lowering tests for unchanged Newton marks
+
+[Proof and source](https://github.com/eliottcassidy2000/math/blob/b9b3d8f63c6b44a928c909268097ea3d70ca57e0/research/absolute_shtuka_newton_row_ideal_prime_power_transport_exact_cut_20261215.md). Test only one-coordinate pure p-power gaps in the Newton change matrix. Every other gap is their divided-derivative composition times a unit. At one low-row cut, the exact valuation of the cheapest crossing comparison is min_j(p^j v+e(s−j)) for 0≤j≤s, where s=v_p(first unprotected index), v is the shift valuation, e=v(p). Translated marked tests and fixed named tests are different promises. No claim that the arithmetic box supplies the required row profile.
