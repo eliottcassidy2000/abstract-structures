@@ -1,0 +1,3 @@
+# Prime overlaps carry partial-assignment labels
+
+One prime names a variable. Exact rank-two Witt clocks carry a value in one or two such variables; a marked primary restriction reads exactly its label. Simultaneous first-digit repair is precisely consistency of the selected partial assignments. Singleton charts represent vertices and two-primary charts represent graph edges, so retaining one per support contains colored Clique. This concerns choosing digit budgets, not buying comparisons for a fixed budget. [Proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/b3c6eb91f81f70925ee4f34504b0e9491a9696f0/sources/witt-precision-profile-prime-parameter-clique-barrier.md).
