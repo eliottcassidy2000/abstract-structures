@@ -1,0 +1,5 @@
+# Whole-table offset sieve and signed dyadic phases
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/39a7c750296f4a9d90939ec322e7b05169c389f9/research/fermat-offset-whole-square-larger-sieve-and-dyadic-phases.md). The flanking rows remove only a few residues; testing the full offset quadratic removes about half the table at every good prime. The bad primes divide the Fermat number, and its doubling clock bounds their total reciprocal logarithmic cost uniformly. Testing up to C√H leaves O(√H) candidates in an offset interval of length H. This is a local candidate bound and never supplies another orientation.
+
+The odd 2-adic sector retains two signed classes at each allowed odd valuation k≥3, beyond its initial marked exception. This gives exactly 1/12 density within odd offsets, not the analytic signed Bernoulli constant. The old signed Collatz predecessor coordinates require the table order to be ±1 modulo 24, not merely modulo 8, for division by six to be integral; those coordinates give the exact two-halving branch. The sign at the odd center neighbor lifts through all precisions, preserving the valuation of differences.
