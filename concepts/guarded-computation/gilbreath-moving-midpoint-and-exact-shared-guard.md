@@ -1,0 +1,7 @@
+# Moving midpoint and exact shared-source guard
+
+**Moving gate.** With heights restricted to 0, 2, 4, a common 2 absorbs a 0/4 mismatch. A non-midpoint append moves a shared midpoint one index deeper while preserving equality beyond it; a midpoint append removes the earlier disagreement entirely. On the anchored finite 248-gap collar, twelve unrestricted continuation states reduce to two cap states for any cold word. The actual seven-site prefix gives one *literal full edge* across all allowed assignments of the new cold sites. If cap six replaces cap four, four words leave a different edge despite giving the same apex. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/a1d9f32b467dee360eaa76cc75fc32b5b60c754d/research/gilbreath_248_gap_cold_extension_reset_exact_20261215.md).
+
+**Exact shared source.** To propagate a comparison of parents with shared variables, restrict both by the same next variable before subtracting, not by an independent Cartesian product of ranges. The 143-cell guard uses just the +98 bit for safety, but its exact height word has sharp prices of eight XORs and nine named reads. [Diagram certificate and exact height laws](https://github.com/eliottcassidy2000/math/blob/0d764e05fcc60b4c915c57dd96f2e7b8abf1b035/research/gilbreath_248_gap_entire_staggered_guard_one_exact_mark.md).
+
+**Failure to transfer.** A finite reset gives no cap for future prime labels, and the guard proof requires the supplied non-0/4 heights. A safe current verdict, exact apex, and exact continuation edge are three different observables.
