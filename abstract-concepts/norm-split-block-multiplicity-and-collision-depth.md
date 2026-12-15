@@ -1,0 +1,3 @@
+# Split norm blocks pay multiplicity; collisions pay separately
+
+[Source-linked proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/93acd8d7714ec24fec019c98f18e6a35e83f0918/notes/project11_nonscalar_norm_block_precision_20261215.md). The full characteristic polynomial of an arbitrary monic block repeated m times loses exactly v_p(m) positive digits. For named blocks whose reductions are pairwise coprime, distinct blocks cannot cancel at the first visible digit; factorwise precision is exact. Within a merged residue block root collisions introduce a separate term, detected already by a symmetric pair. The released layout remains fixed over compatible lifts, but neither a split factorization nor the entire characteristic report follows from that quantifier.
