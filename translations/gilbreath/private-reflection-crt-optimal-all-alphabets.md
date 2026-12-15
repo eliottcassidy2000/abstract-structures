@@ -1,0 +1,3 @@
+# Private CRT marks and full doubling permutations
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/d6dff8724978276daed051cd41b3e740961c6cc7/research/gilbreath_private_reflection_crt_optimal_all_residue_alphabets_20261215.md). For b disjoint marked divisor supports per possible neighbor of every core, N named blocks require exactly bN distinct marking primes >3, even over arbitrary reduced residue alphabets. Each prime covers at most N−1 ordered pairs unless it is a full doubling permutation. The scarce exception must divide 2^N−1. This prices disjoint identities, not a composite-only cover or the actual prime wall.
