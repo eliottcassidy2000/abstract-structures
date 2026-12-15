@@ -1,0 +1,3 @@
+# Pair totals erase the intermediate prime
+
+When the minimum pair step is zero mod 3, an entire run is forced to share one order. Each other wheel prime cuts an exact interval out of the allowable runs. CRT combines the local caps for the same chosen order, without making the numbers prime. [Proof and application to the actual three-loss route](https://github.com/eliottcassidy2000/math/blob/86a9f430b82000dcc5b75a7c8ef642abdfed5f0c/research/gilbreath-three-loss-ordered-prime-pair-synchronization.md).
