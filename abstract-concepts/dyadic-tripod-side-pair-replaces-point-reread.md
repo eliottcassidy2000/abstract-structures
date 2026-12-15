@@ -1,0 +1,3 @@
+# Paired side probes replace a central reread
+
+In a symmetric two-arm series class, unsigned depth merges the center with its nearest neighbors if the central link cannot be reread. Two side flags separate precisely that triple and all later left/right pairs, with the same total cost as the original one-side bank. Independently, two stride-2 jumps rebalance the literal tripod by moving one vertex between arms. The resulting two-fiber theta attains the unrestricted parallel benchmark at odd binary logarithm with N+1 initial named reads and no repeats. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/00b12e3c2ca01bb2b5f0371d4762e725101ce582/research/gilbreath-balanced-literal-tripod-no-rereads.md).
