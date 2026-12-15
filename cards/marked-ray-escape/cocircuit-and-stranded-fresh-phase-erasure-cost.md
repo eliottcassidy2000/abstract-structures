@@ -1,0 +1,3 @@
+# Separate the number of available labels from their phase reuse cost
+
+Minimum cocircuit g controls feasibility when each label has a private intercept and h fresh phases. With e wrong replies and s erasures, feasibility is 2e+s<(h−1)g; with only erasures the exact adaptive depth is 2d+s+floor(s/(h−1)). The latter surcharge counts a retained scalar on a label that could not be confirmed, not a lost rank direction. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/ce2c48ef08a88c3d8a05b872dae75c29c543fda7/research/project11-hidden-covector-all-erasure-budgets-matroid.md).
