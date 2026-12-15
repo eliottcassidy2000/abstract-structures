@@ -1,0 +1,3 @@
+# A finite tent-map quotient fixes an output stream
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/39b054cae37061931977a4934576cedab30e449a/research/heraclitus_gilbreath_nonperiodic_fold_driver_spatial_period_20261215.md). Carrier is a bounded register on a finite interval. Folds act by precomposition, then emit a suffix. Once the composition reaches minimal rank, the mod-2g tent quotient retains g+1 bits; their fixed phase makes later spatial emission independent of temporal driving. A repeated endpoint is a universal test of whether the quotient has been reached. Explicit scope: arbitrary registers and bounded future centers in the same alphabet.
