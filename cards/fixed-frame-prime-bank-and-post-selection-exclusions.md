@@ -1,0 +1,5 @@
+# Fixed frame, many terminal lifts
+
+A good-set proof can be stronger than an existential selector with a blacklist. In [the original Project 11 audit](https://github.com/eliottcassidy2000/absolute-shtuka/blob/f4d2d5aae7b0bae937355a265eb9f68e17ba36f3/sources/heraclitus-project11-fixed-frame-terminal-prime-density-20261215.md), fix the first clearing prime and frame. The per-read exception sets share that prime, so remove it once and union their remaining exceptions. Outside the union, the same frame admits a prime-dependent lift. A new terminal-only blacklist deletes members without rebuilding the frame.
+
+Preserves: a common finite index pool, guarantees per index and an explicit deletion budget. Loses: any comparison of witnesses at different indices, the ability to change the first clearing prime after the frame is fixed, and global height or gluing. This shares the erasure viewpoint of [the conic Gram edge banks](https://github.com/eliottcassidy2000/absolute-shtuka/blob/4a0f21ce608b9cab8bc509996de7cd8ebbd1425c/notes/scalar-conic-gram-fourth-fifth-edge-erasure-weights.md), not their Veronese rank computation.
