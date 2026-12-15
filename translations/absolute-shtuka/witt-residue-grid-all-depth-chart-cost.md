@@ -1,0 +1,3 @@
+# The digit-sum staircase of a straightened Witt residue grid
+
+[Proof and source links](https://github.com/eliottcassidy2000/math/blob/30c93b5ec03bf1d3fd5f5aaa4fda65a72cf4fa35/research/absolute_shtuka_witt_grid_exact_all_jet_chart_cost_20261215.md). Over the full F_p head grid, the unique minimum-degree triangular straightener at head precision r≥2 has degree pq+p−s_p(q), with q the largest exponent below r carrying a nonzero base-p digit sum at most p−1. The simultaneous center lift is x+ΣG^(p^i), G=x^p−x, truncated modulo G^r. Separate result: first-order Witt rank at weight D is D+1 below p, then p+min(p,D−p+2), filled already at 2p−2. Distinguish visibility, rank, and the cost of an address-preserving chart. This is not a cross-prime transition.
