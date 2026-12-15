@@ -1,0 +1,5 @@
+# Erasure needs a chosen section, not just a dropped coordinate
+
+**Carrier:** a marked relation value over the prime-field Witt ring. **Move:** either replace an input by its least integer representative at one lower depth, or zero its top Witt coordinate. **Retained mark:** the penultimate digit a for a value divisible by p^(n−2). **Correction:** the two section choices differ by p^(n−1)(a^p−a)/p. Thus, for a no-wrap relation generating a threshold, one lower digit supplies the discrepancy between an ordinary threshold read and the genuine Witt erasure.
+
+In the allowed p=7 fixture, the reads respectively give XOR and the constant 1 on four faces. The intact evaluation is zero in both comparisons. Among one-relation no-wrap ordinary reads, the smallest polynomial degree is exactly polynomial threshold degree, so parity needs all input degrees. This is a protocol-level classification only. [Source and proof](https://github.com/eliottcassidy2000/absolute-shtuka/commit/e3b85dba84bd55ead5c3caff901e2d364f4e04b2). Compare [named output versus modulus lattice](marked-output-graph-index-and-triple-lift.md).
