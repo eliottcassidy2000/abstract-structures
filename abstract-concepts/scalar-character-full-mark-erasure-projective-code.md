@@ -1,0 +1,3 @@
+# Projective code for actual first character digits
+
+[Proof](https://github.com/eliottcassidy2000/absolute-shtuka/commit/83a4f81ce18a834fd1fc1b68011e0d3b6b57b643). The image of the first divided digit of rational characters on full projective marks is the degree p−1 homogeneous evaluation code. It is strictly stronger than the hyperplane-incidence necessary test in higher rank. The exact first-digit failure threshold is 2p^(n−2); extremal supports are two projective hyperplanes minus their intersection, or a hyperplane complement at p=2. Lift with a difference of integral orbit characters so no spare support is required. Do not transfer the threshold to higher digits or the projective Lean endpoint without a separate argument.
