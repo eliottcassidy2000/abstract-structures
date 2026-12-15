@@ -1,0 +1,7 @@
+# Keep the paired ports before taking the quotient
+
+[Proofs and explicit hosts](https://github.com/eliottcassidy2000/math/blob/a8797252c8b3749a851297b0900c357843463d1b/research/two-arc-hamilton-selector-and-signed-nine-clock.md).
+
+* Two disjoint switch arcs on four vertices select all four tournament types precisely when the fixed crossing 2×2 table has odd parity. Joint reversal can be invisible to every cut XOR. The two converse types with count 3 are invisible to all uniform host insertions by the full ordered-path-cover vector, not merely by H.
+* Ordered host words are the boundary ledger: glue their repeated marked slots to ordered paths. The affine gain 25 turns the two-bit extreme difference 4 into 100 in an eight-vertex witness (prime counts 97 and 197). Gains 19 and 163 are also realized. These are integer gains, not CM invariants. When assembling toothpick-style strings of tiles, Q_r (r labeled paths, empty allowed) multiplies, then inclusion-exclusion restores the nonempty ports. This gives an all-length strong tournament family in a fixed outer host.
+* In the F=U+S matching chart, the permutation's marked incidence minus its flat mean lies in the doubly centered mixed-cell component. Changing the mixed move rule preserves the shore chain but varies the hidden eigenvalue between −1/2 and +1/4. A single named pair detects the whole conditional TV; duration averaging needs the signed mode, not its absolute value. Actual switch-walk TV 1/12 is a convergent resolvent, not ζ(−1).
