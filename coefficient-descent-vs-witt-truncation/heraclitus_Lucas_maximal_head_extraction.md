@@ -1,0 +1,3 @@
+# Lucas maximality versus ordinary remainder maximality
+
+Carrier: a polynomial in named heads, viewed as a free module over the powered heads. A single low Hasse read leaves the powered-head module exactly when one of its nonzero residue sectors is strictly above the read in the digitwise order. Picking a maximal Lucas sector can leave more homogeneous degree than choosing an ordinary maximal exponent. Source use is after higher variables are eliminated. [Exact cost and fixture](https://github.com/eliottcassidy2000/absolute-shtuka/blob/a726caa34fa60c929d9e66ae6454bf64ce3626d7/sources/heraclitus-project11-homogeneous-head-lift-Lucas-precision-sharp-20261215.md).
