@@ -47,3 +47,43 @@ if(a*((a-b)**2n+b*b)<=BigInt(r-1)*b**3n)hits.push(r);
 ```
 
 **Archive lens.** The [weighted guard observation problem](observed-guard-repair-weighted-transversal-moore-seven.md) has a different zero transcript: there are no moved sites on the all-unchanged branch, so the marked two-set gain is absent there. The [Ferrers carry comparisons](zeckendorf-golden-norm-marked-sheet-unimodular-probes.md) similarly distinguish a joint constraint on named carriers from two standalone counts. None of these finite arguments gives a prime-gap or Hodge residue assertion.
+
+## Follow-up: projecting first and rounding second lowers the cap to 775
+
+This combines the two marked indicators with the [integer spectrum method](https://github.com/eliottcassidy2000/math/blob/31bd3385a05057da984b178da1e2d7c545c69ade/research/ramanujan_moore_57_integer_spectrum_observation_bounds.md). Write h=400−m, β=r/h, and let z=B y+β B x. Since B²=15B, its exact squared norm is
+
+    ||z||² = 15r(a − (8r/h−8)).
+
+On movers, z vanishes. For any other vertex v, write c=|N(v)∩M| and w=((A+8I)y)_v. Then z_v=w−β(8−c). Here w is an integer at least 6 on the deleted neighbors of movers, because each of 51 moved stars removes at most one of a deleted neighbor's 57 neighbors. On survivors c=0 and w≥14. Thus each such vertex pays the squared distance from β(8−c) to its permitted integer ray, not merely a fractional-mean penalty.
+
+For m=51, let e_c be h² times that squared distance (for c=0 use the survivor ray). If n_c counts deleted neighbors with multiplicity c≥1, then the scaled squared norm is at least
+
+    r e_0 + 51·57 e_1 + Σ_(c≥2) n_c (e_c − c e_1).
+
+Fix any largest block t (reserve one copy), and relax the numbers of the remaining blocks to nonnegative reals. Their weights (c−1)n_c have fixed total D−(t−1) and fixed first moment 2550−t(t−1), since all mover pairs have unique common neighbors. The minimum of the linear objective can therefore be found on at most two sizes. The exact rational replay below excludes even this relaxed possibility at r=776 and r=777. It also excludes r=775 for t≥10. The possible order band is now **673–775**; all old lower endpoints stay unchanged.
+
+```js
+const h=349n,m=51n;
+const abs=x=>x<0n?-x:x;
+const max=(a,b)=>a>b?a:b;
+function screen(r,t){
+ const D=r-292n,K=2550n,d=D-(t-1n),k=K-t*(t-1n);
+ if(d<=0n)return false;
+ function err(c,l){const x=r*(8n-c);const j=max(l,x/h);return [abs(j*h-x),abs((j+1n)*h-x)].sort((a,b)=>a<b?-1:a>b?1:0)[0]**2n;}
+ const e1=err(1n,6n), base=r*err(0n,14n)+m*57n*e1+err(t,6n)-t*e1;
+ const w=c=>err(c,6n)-c*e1;
+ let bestN=null,bestQ=1n;
+ for(let i=2n;i<=t;i++) for(let j=i;j<=t;j++){
+  if(i*d>k||j*d<k)continue;
+  const q=i===j?i-1n:(j-i)*(i-1n)*(j-1n);
+  const n=i===j?base*q+d*w(i):base*q+(j*d-k)*w(i)*(j-1n)+(k-i*d)*w(j)*(i-1n);
+  if(bestN===null||n*bestQ<bestN*q){bestN=n;bestQ=q;}
+ }
+ if(bestN===null)return false;
+ const den=15n*r*h*h*bestQ,a=(8n*r-8n*h)*(den/h)+bestN;
+ return a*((a-den)**2n+den*den)<=(r-1n)*den**3n;
+}
+let tab=[];for(const [t,lo,hi] of [[6,717,777],[7,676,777],[8,673,777],[9,678,777],[10,711,777],[11,742,777],[12,771,777]]){
+const r=[];for(let n=lo;n<=hi;n++)if(screen(BigInt(n),BigInt(t)))r.push(n);
+tab.push([t,r[0],r.at(-1),r.length]);}console.log(tab);
+```
