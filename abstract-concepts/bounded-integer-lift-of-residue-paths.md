@@ -7,3 +7,7 @@ Use when a modular recurrence displays persistent cycles but the input lies in a
 ## Inverting a difference row inside the height band
 
 [Proof and finite checks](https://github.com/eliottcassidy2000/math/blob/4056d7b8dad1b73ddb36ce1ed5682a20fe691be8/research/gilbreath_inverse_path_spectral_harmonic_saving_20261214.md). For a positive prescribed increment a, the subgraph on [0,H] splits into the residue paths mod a. Its exact norm is 2 cos(π/(floor(H/a)+2)); for a>H/2 a named height has at most one continuation. Each tall final cell forces a tall ancestor in every earlier row; limited overlap gives a harmonic saving in the inverse menu. Combined with a product-truncated CRT square this bounds actual starts of marked shallow rows, not the full wall. The saving can vanish when a/H tends to zero.
+
+## Remote divisors in a narrow phase window
+
+If the lifted unknown is x_j=−jK_j, the window bounds the integer second difference, not just the height. Lift Δ²x_j=±M through ordinary phases 1,…,W. Each j≤W dividing M then also divides the exceptional value X, because x_j≡X+jv mod M and j divides x_j. A few short-phase divisibilities plus one remote prime power can contradict a seam that is otherwise locally sharp. [Mixed-periodic Gilbreath application](https://github.com/eliottcassidy2000/math/blob/d3b70b38b65d0977fe266b5b6ad59c8d4ddf1b8f/research/gilbreath_remote_phase_divisibility_stride_five_fourths_20261215.md). This constraint uses real integer labels across the window; fixed local stencils need not see the prime-power divisor.
