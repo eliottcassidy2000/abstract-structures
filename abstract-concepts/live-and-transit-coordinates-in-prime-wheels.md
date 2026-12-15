@@ -1,0 +1,5 @@
+# Live and transit coordinates in a prime wheel
+
+Carrier: cumulative nonnegative excess of ordered gap pairs, with a fixed starting residue. A synchronized wheel sends cumulative excess s to x₀−4s. This retains the boundary state and forgets physical pair index. A repair may depart at any unit coordinate. A cost-one pair additionally requires its forced signed neighbor (the intermediate prime) to be a unit. These are two different capacities: on W=15015, 5760 transit classes, 2970 live classes. The actual run cap comes from an unsynchronized prime, not the live set alone.
+
+Operation: count transit departures once and live occupancy up to the run cap. [Proof, exact enclosure and scope](https://github.com/eliottcassidy2000/math/blob/11b9555814705344daa95007816f772f83fc2a6e/research/heraclitus_gilbreath_three_loss_live_repair_coordinates_20261215.md). Related but distinct method: [compressed terminal phase multiplicity](https://github.com/eliottcassidy2000/each-problem/blob/1e0a4aebd2d1361ffaffbcf8d6221134ea69d64c/gilbreath/terminal-wheel-phase-multiplicity-deletion-bound.md), which indexes a periodic prime-label word rather than monotone excess.
