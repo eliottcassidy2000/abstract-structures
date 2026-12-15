@@ -1,0 +1,7 @@
+# A union of supports can cost much less than its equation count
+
+**Carrier.** A shallow absolutely folded array. Every observed comparison has a terminal index and depends on a contiguous interval of at most D+2 input coordinates. Long physical hulls are the exceptional comparisons.
+
+**Move.** Partition indices into fixed-length blocks and charge the union of the two blocks supporting all bad-ended comparisons. The price is the number of coordinates that must be frozen, not the number of equations they support. On short hulls additionally remove small margins, not just exact ties: the doubling bound on perturbations then permits independent integer moves on every unfrozen coordinate. This proves a large same-sign, same-residue integer cube around the actual prime tape.
+
+**Boundary.** This does not imply integer points that are themselves prime-labelled. It also fails as a full-depth claim, where later ties can recover earlier labels. Compare the [terminal interval read](https://github.com/eliottcassidy2000/math/blob/4d3395b63d70791c9ffc10fd0e2638c7bab3b788/research/ramanujan_gilbreath_signfree_terminal_single_progression_20261215.md), which tells exactly what the chosen full residue diagonal retains rather than how many simultaneous edits a shallow chart leaves. [Proof and prime-sieve scope](https://github.com/eliottcassidy2000/math/blob/8e99c8b8b84555afefb2821aa4d12b3820d89403/research/ramanujan_gilbreath_shallow_prime_sign_chart_integer_cube_20261215.md).
