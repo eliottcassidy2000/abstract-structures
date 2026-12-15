@@ -1,0 +1,3 @@
+# Signed Pascal carry in the Gilbreath triangle
+
+[Exact derivation and prime replay](https://github.com/eliottcassidy2000/math/blob/66cdbb65ba6d65c9cb50c4e15c07cb0ad4df5953/research/gilbreath_dyadic_mod12_signed_pascal_carry_20261215.md). Linearize one absolute-difference step over the integers by adding twice the negative part. Unroll it along the Rule 90 cone: modulo four only a sparse Pascal stencil of negative odd differences remains. At dyadic depth the linear part depends on two endpoints and one center, but the orientation carry is genuinely independent of those marks even on observed consecutive primes. Combine with the collar-loss residue test to obtain a mod-twelve gate without pretending it certifies exact zero.
