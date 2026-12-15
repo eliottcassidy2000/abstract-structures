@@ -1,0 +1,5 @@
+# Preserve a genuine prefix by cooling the whole boundary
+
+Two synthetic fixed-wheel units a distance two apart give a constant boundary height of two after the second absolute-difference row. This cools any finite genuine consecutive-prime prefix down to height two before a late signed-binomial edit enters. The cooled leading parity forces an exact baseline apex of one; the edit is read on a proxy spliced across the whole cooled boundary rather than just its leading bit. Fixed prefix, gap congruences and any prescribed finite moment bank survive even when the modified dyadic apex is larger.
+
+[Proof and replay](https://github.com/eliottcassidy2000/each-problem/blob/e7d1b38f8c8e197b9b2ebab1b7318bbc47e22d08/gilbreath/moment-alias-preserves-arbitrary-consecutive-prime-prefix.md). The suffix is synthetic and may skip genuine primes. Related independent pulse construction: [Turing’s fixed-prefix replay](https://github.com/eliottcassidy2000/math/blob/1555c93367c7b0572e8f5f659a2dff5115c2d084/research/gilbreath_moment_alias_after_arbitrary_true_prime_prefix_20261215.md).
