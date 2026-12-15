@@ -1,0 +1,5 @@
+# A marked block induces orthogonal outsider partitions
+
+Read [named sheet-word packing](named-sheet-word-packing-and-capacity-cuts.md) and [Moore midpoint arcs](moore-midpoint-arcs-and-third-collision-moment.md) first. In a pairwise balanced design, fix a block. Through each of its labels the other blocks partition the outsiders. Parts from different partitions can intersect at most once. A part of size a therefore needs at least a distinct slots in every other partition. Independent lists of admissible part sizes can miss this constraint.
+
+Keep two budgets: a block of size j pays j−1 repeated incidences and covers binom(j,2) pairs. Bitset addition retains each exact pair charge rather than its largest attainable value. [Proof and Moore example](https://github.com/eliottcassidy2000/math/blob/18c05f6cf1d6b93a937127f8ea117845d3d2ad2e/research/moore57-marked-orthogonal-partition-pair-charge.md): the necessary test removes 37 out of 1,604 conditional numerical profiles at the 52-pin budget. Passing the test does not construct a design or show that a degree-57 Moore graph exists.
