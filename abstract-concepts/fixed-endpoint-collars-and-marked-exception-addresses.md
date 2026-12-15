@@ -1,0 +1,9 @@
+# Fixed endpoints preserve total flux, not internal decisions
+
+A fixed-endpoint collar is the move (u,v) → (u+t,v−t), equivalently changing only one internal prefix height. Label the internal address before applying the move. The sum is invariant and reducing t modulo a chosen precision can hide the entire move. None of that implies that a nonlinear output on the collar is invariant.
+
+- **Gilbreath.** In the collar (46,180), keep endpoints and mod-four entry labels. There are 56 collar states. Only four addresses break either of the two specified caps; all but the original address fail actual primality. [Exact table and replay](https://github.com/eliottcassidy2000/math/blob/4dfde2391a762fab3189b319b2cf4f1ea213e8a0/research/ramanujan_gilbreath_joint_fixed_endpoint_collar_20261215.md).
+- **Interval probes.** The same operation on two adjacent bits changes exactly one prefix sum; an interval read only sees it if it touches that cut. Independent invisible moves can pair cuts, so endpoint counts alone need not give the exact probe cost. [Eight-million matching obstruction](https://github.com/eliottcassidy2000/math/blob/2d2a541afba5017d20c8f6988d9a79b331213d98/research/gilbreath-eight-million-24-fixed-counts-sharp.md).
+- **Witt seams.** A scalar/phase quotient can keep a residue relation while dividing a residual reveals directions that no residue read sees. Here the marked datum is a transverse vector rather than a prefix cut. [Private secant obstruction](https://github.com/eliottcassidy2000/math/blob/54dae85de694f8c62c0e1c2aa0a867bcf3882f92/research/ramanujan_project11_shared_arc_completion_private_witt_secant_obstruction_20261215.md).
+
+Search by: fixed-endpoint flux, two-gap collar, adjacent swap, prefix register, sparse veto, divided residual. Transfer the observer distinction, not the individual algebraic claims.
