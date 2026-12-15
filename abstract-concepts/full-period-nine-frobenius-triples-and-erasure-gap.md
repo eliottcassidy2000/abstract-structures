@@ -1,0 +1,7 @@
+# Distinct degree-nine phases need not be independent
+
+**Carrier:** three Frobenius read rows of a rank-three coefficient packet of full projective period nine. The [line–shift dichotomy](https://github.com/eliottcassidy2000/absolute-shtuka/blob/102f198af478b6524bf0a43ce4d8184245d6ea9f/notes/project11-frobenius-lines-sidon-or-subfield-exact-banks.md) says a collinear set is either a subgroup coset or has no repeated nonzero ordered differences, so no such line has four points.
+
+**Exact budget:** in characteristic 2 or 3 over the prime field, the only universally independent triples are unit-step progressions. Every other translation class has an explicit full-period witness. No four labels have all triples of the good kind. Thus six, not five, distinct reads are necessary to survive two erasures. The statement extends to base fields of degrees coprime to nine in those characteristics by linear disjointness and relabeling the Frobenius stride. [Proof and witness tables](https://github.com/eliottcassidy2000/math/blob/6f177521d0fcb44f7e585afcefaf04da014dca0f/research/project11_binary_degree9_full_period_exact_frobenius_bank.md).
+
+Compare the [same-row complement argument](https://github.com/eliottcassidy2000/math/blob/53c105af1e6711ebbe9f86c79d167f1fcbd9df91/research/gilbreath_pascal_exact_complement_duality_20261215.md): placing named reads can matter more than their count. This finite model does not classify all base characteristics or find a common pivot across primes.
