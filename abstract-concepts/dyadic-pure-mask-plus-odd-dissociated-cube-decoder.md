@@ -1,0 +1,3 @@
+# Pure dyadic mask plus an odd dissociated cube
+
+The binary powers bank places its whole polynomial budget into the (1+T) factor. Any distinct-sum odd bank supplies complementary factors without exceeding the intrinsic s-fold (1+T) valuation. The address window becomes (13/6)·2^s−s+O(1), with the same s initial pins. To grow the odd bank, append a step just below the total span because low bounded-coefficient sums 3 and 4 are forbidden. The forbidden bounded sum becomes a missing upper difference. [Proof and exact finite spans](https://github.com/eliottcassidy2000/absolute-shtuka/blob/a092a304d241334c835bcd16747b747e12c4f9b6/notes/chowla-distinct-cube-dyadic-odd-window-20261215.md).
