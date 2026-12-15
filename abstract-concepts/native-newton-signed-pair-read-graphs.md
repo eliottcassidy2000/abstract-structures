@@ -17,3 +17,7 @@
 ## Distinct normalized reports
 
 [Complete distinct-report frontier](https://github.com/eliottcassidy2000/math/blob/51bf4363a4471880eaa473d51776ae4b41f860ee/research/project04-native-distinct-reports-complete-frontier.md): below g=h there are too few distinct incident report functions; at g=h the complete graph plus all singletons is forced. For g>h≥4 the incidence lower bound is attained without repetition. At distance three the repeated-address exceptions still attain the same counts with distinct reports, but five and eight names need replacement graphs. In the latter, a two-exit proper support is detected by the triangle retained within it. This is another reason to carry the internal signing in addition to cut size.
+
+## Returned alphabet versus actual fibers
+
+[Scalar and cleanup theorems](https://github.com/eliottcassidy2000/math/blob/c807739dfa7facc1881682584e0efb847237afa2/research/project04-native-pair-modular-sums-and-cleanup-pairing.md): a common additive encoding with no nonzero order-two differences preserves the entire worst-case Hamming distance when each pair histogram is reduced to one sum. Unsafe order-two differences reduce distance exactly to the support cut plus singleton minimum. Full histograms are still finer after fixed erasures: with no unread isolated names, combining different ambiguous two-depth types pairs off their flips and yields the exact cleanup count max(ceil(B/2), largest type count).
