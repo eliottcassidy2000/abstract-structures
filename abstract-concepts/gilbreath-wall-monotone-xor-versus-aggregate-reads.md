@@ -1,0 +1,7 @@
+# Monotone decisions, XOR ranks, and signed interval sums
+
+[Proof and eight-million-prime fixture](https://github.com/eliottcassidy2000/math/blob/28b3b0ea37816fbf58d56ed13c8a356254654670/research/gilbreath_cap_six_wall_xor_equals_coordinate_and_eight_million_20261215.md). On a supplied cap-six/parity row, orient each independent remaining bit toward satisfying safety. This turns the late wall into forced prefix bits and an interval CNF on separators.
+
+A universal fixed XOR sketch cannot compress the relevant coordinates of any monotone Boolean decision: every kernel vector is a translation period, and monotonicity forces all variables in its support to be irrelevant. For one already safe reference, restrict the interval family to its actual separators. Disjoint intervals in that list force independent dual witnesses and match the greedy coordinate-stabbing upper bound. An integer interval sum instead tests the number of separators without observing their positions. These three prices address different quantifiers and do not establish a common prime cap.
+
+See [the first-row screen](gilbreath-five-tilings-and-prime-first-row-screen.md) for an analogous distinction between local movement and hidden heights.
