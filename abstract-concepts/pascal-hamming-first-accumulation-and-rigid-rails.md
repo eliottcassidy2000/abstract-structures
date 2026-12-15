@@ -1,0 +1,3 @@
+# A recursive spectrum with an unattained limit
+
+[Exact low spectrum](https://github.com/eliottcassidy2000/math/blob/1bae42445e2d444a6aa2412a9c7c9a88d5127170/research/gilbreath-hamming-spectrum-first-accumulation-and-next-gap.md): below 43/27 the normalized Hamming-work values are 3/2−1/(2·3^j), j≥0. The limit 3/2 is not attained. Below the next threshold the four-rail recursion allows at most one genuinely noncanonical rail, yielding a contiguous odd run or an adjacent pair with third point a dyadic step away. Two minimum noncanonical rails cannot coexist with two canonical ones: the same removed endpoint would have to complete two different precision patterns shifted by one. This is Hamming work, not the static vertex-cover budget or a cap theorem.
