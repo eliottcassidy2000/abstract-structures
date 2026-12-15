@@ -1,0 +1,3 @@
+# A boundary tariff for Poisson occupancy reports
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/f6f8ce465620d19083fddfff1440f775d2cc4e16/research/ramanujan_poisson_singleton_alphabet_sharp_large_mean_cutoff.md). Every omitted adjacency in a scalar interval can be charged to farther endpoints, except for one straddling pair paid jointly. For unimodal adjacent merge costs this turns the singleton-prefix comparison into a local tail increment test. When mean grows the sharp threshold in the first pooled count is 3λ−2+1/λ+O(λ⁻²). Monotonicity in mean proves global no re-entry for large alphabet sizes. This describes population loss, not exact report alphabet of a random finite pilot or actual-prime information.
