@@ -1,0 +1,3 @@
+# A quadratic character gates the shared translation
+
+The common translation controls all the binomial root reports on a lane. A nonmaximal positive-radicand Kummer extension can force its parity, doubling or killing even-divisor activation while leaving odd-divisor activation unchanged. The quotient of the product of root labels by diagonal translation counts mixed moments; zero covariance need not imply independence. [Proof](https://github.com/eliottcassidy2000/math/blob/b01b2d2b5b32618f9c018e6b734ef87b8f7a6132/research/heraclitus_roth_joint_binomial_gates_quadratic_entanglement_20261215.md).
