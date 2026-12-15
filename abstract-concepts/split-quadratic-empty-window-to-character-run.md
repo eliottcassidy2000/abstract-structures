@@ -1,0 +1,5 @@
+# Split quadratic empty window → linear character run
+
+Carrier: an integer interval of block indices, tested by a quadratic-character value on a split quadratic. Keep both root locations, especially their difference D as a small integer, not just the root count in a residue field. An interval where the value is −1 enforces opposite signs a distance D apart. Iterate along that progression and take its even-indexed terms; a unit dilation gives an ordinary constant-character run. Exact cost: at most D(2B−1) block positions when B is the maximal ordinary sign run.
+
+[Example and proof](https://github.com/eliottcassidy2000/math/blob/d38efbb63a0005164e1b7c6c32f1afd6599ea59f/research/heraclitus_gilbreath_one_defect_split_root_burgess_20261215.md): the one-defect prime-residue model gets a shorter bound for close split roots. Irreducible polynomials have no such pair of translated linear factors. The existence of two roots alone is also insufficient when their integer separation is large. This is about a signed local window, not a globalization of the prime wall.
