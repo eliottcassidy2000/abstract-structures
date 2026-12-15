@@ -1,0 +1,3 @@
+# Fifth torsion as a marked rectangle module
+
+[Proof and pairing](https://github.com/eliottcassidy2000/math/blob/4f1a31d480cc2ee538b06592b98ffd998b127c47/research/ramanujan_nine_clock_fifth_torsion_irreducible_symmetry_pairing.md). On the nine-clock the 5-primary group is the unsigned incidence kernel on duads modulo its constant vector. Four-label alternating differences prove absolute irreducibility under S₆, the ordinary dot product gives its split critical pairing, and a 5-cycle has blocks of length 5 and 3. This explains why a cuspidal C₅ is a useful scalar rail control but not an equivariant graph direction. It differs from the six-point ternary register, the Petersen binary pairing transfer, and the CRT sign lattice.
