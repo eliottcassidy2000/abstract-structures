@@ -1,0 +1,3 @@
+# Witt split-carry staircase
+
+Carrier: two Witt addition charts differing in the partition of a common head. Preserve the divided power-sum difference at the first active digit and the marked common linear term at each later digit. The first distinguishing homogeneous piece moves one digit per p−1 degrees; after taking a ghost difference only the immediate lower digit can contribute to that leading piece. Forgetting the initial split loses this leading information. The statement has a cancellation condition when the required product vanishes. [Proof and Project 11 source](https://github.com/eliottcassidy2000/absolute-shtuka/blob/7f1c97303c79fa15e6bb647e6aa798a87cfc43c4/sources/heraclitus-project11-witt-head-split-carry-exact-delay-at-every-digit.md).
