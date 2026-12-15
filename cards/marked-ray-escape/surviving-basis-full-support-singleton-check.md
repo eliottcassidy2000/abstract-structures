@@ -1,0 +1,3 @@
+# Choose full-support checks in the basis that survived
+
+An erasure damages a named label, not an abstract dimension. Build an actually surviving basis first, then distinguish a singleton syndrome and its one-coordinate alternatives by two fresh, projectively distinct checks. With one lie and modest erasure budgets, this attains the Singleton-style adaptive bound beyond any fixed MDS bank; the ternary rank-three case has an exact first surcharge at three erasures. [Proof and small game](https://github.com/eliottcassidy2000/math/blob/4b35fb1a24e818ce4af62d6039491641bab3766a/research/project11-minimal-phase-mixed-one-lie-beyond-MDS.md).
