@@ -1,0 +1,5 @@
+# Folded route counts and likelihood-ratio bins
+
+Reflection of a cyclic half-arc wheel preserves the tariff. Convexity therefore makes antipodal averaging exact for the minimum over histograms with fixed folded counts. On the mod-15 route four group proportions yield two concrete deterministic bounds with endpoint potentials.
+
+For a distinct model comparison, the likelihood-ratio levels of the least-favorable stationary histogram determine the minimal alphabet that keeps all of the uniform-reference KL gap. There is a four-to-three-symbol phase transition as the quotient cap rises. Compare [cyclic interval read recovery](cyclic-interval-counts-and-cumulative-rounding.md) and [optimal Poisson pilot bins](../marked-matching-walk/poisson-pilot-three-or-more-bins-singleton-theorem.md). [Proof and finite checks](https://github.com/eliottcassidy2000/math/blob/9312edcc71de942aee3865d34cd895ee2b1e127e/research/weil-gilbreath-mod15-folded-counts-entropy-phase.md). Not a prime distribution estimate.
