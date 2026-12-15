@@ -1,0 +1,3 @@
+# Flat probes cannot recover the last hidden cyclotomic digit below full rank
+
+[Proof and optimal partial probes](https://github.com/eliottcassidy2000/absolute-shtuka/blob/5db14472d42f4cf8df0aad5b0726d06bdf9d2ebb/sources/project11-cyclotomic-flat-probe-rank-barrier.md). In a supplied cyclic model of order p^a, the last direction of the hidden Fourier row survives only if the substituted root minus one has maximal nilpotence length modulo p. A probe whose free rank is lower cannot see it, regardless of how many such probes are combined. The first visible Hasse coefficients instead have optimal smaller probes at explicit cyclotomic ranks. Divided linear reads evade the bound because they need not be ring maps.
