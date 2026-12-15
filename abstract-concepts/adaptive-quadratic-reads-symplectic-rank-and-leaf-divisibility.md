@@ -1,0 +1,5 @@
+# Adaptive quadratic reads: polar rank and leaf divisibility
+
+A fixed linear observer must quotient by the translations preserving a quadratic. An adaptive observer can instead read one side of its bilinear form, then a linear form selected by those answers. The exact adaptive price for positive polar rank 2r is r+1. The balanced radical case is forced by the geometry of monochromatic flats; the unbalanced case is forced by divisibility of the counts of inputs over those flats, even when their directions vary. [Proof and cap-three prime-screen example](https://github.com/eliottcassidy2000/math/blob/7d65084ca294730fbe42973f61490049c4b88bba/research/gilbreath_quadratic_apex_exact_adaptive_xor_price.md).
+
+This is different from [dropping the fiber label in an apex union](apex-union-quotient-deletes-arm-conflicts.md): here there is one fixed output function and changing read directions, not changing the set of outputs to be preserved. The candidate seed is capped and its parity is supplied; a prime cone can occupy only a small part of the screened affine domain.
