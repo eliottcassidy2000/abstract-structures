@@ -1,0 +1,3 @@
+# Two lines, one marked quotient, and paid CRT height
+
+[Proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/0fc6a42769260e74d3933d87ab2755ecadcca2f1/sources/heraclitus-zero-guard-common-row-hexagonal-height-20261215.md). In a saturated rank-two comparison with a fixed evaluation row, project along that row and retain a primitive direction (u,v). The pair of marked comparisons u and u−v force separate modulus products. Exact cost in max(|u|,|v|,|u−v|) is their maximum. A rank count and even zero local guard forget this size; arbitrary scaling cannot improve a primitive direction. Keep chart-building height distinct from the size of a witness in a built chart.
