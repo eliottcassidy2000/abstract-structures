@@ -1,0 +1,7 @@
+# A comparison can share an exponent digit without sharing a residue ring
+
+Start from the abc torus normalization's split into Teichmüller and principal units. The actual proof stays at one arithmetic prime. In a finite model where gauges are powers of one marked base, a tame clock at one prime and a principal clock at another can both see the same exponent digit. Run the usual maximum-forest path test in the **prime of that digit**, not in the arithmetic prime of the chart. At base 2 a triangle using a principal read mod 9 and tame reads at 7 and 13 is inconsistent even though each proper edge bank passes.
+
+Two adjacent uses of the dictionary: the [Sierpiński order-cover problem](https://github.com/eliottcassidy2000/each-problem/blob/main/sierpinski-78557/relative-order-cover-packing.md) imposes local congruences on an exponent line; the [cyclic torsion common-frame problem](https://github.com/eliottcassidy2000/each-problem/blob/main/absolute-shtuka/cyclic-torsion-common-frame.md) asks which named charts can share a frame. The mixed-clock model imposes the order congruences on differences of vertex labels. The exact principal depth is delayed by the base's lifting-the-exponent defect; the 1093 example exposes why treating every prime as first-digit regular can miss a comparison.
+
+[Proof, source boundary and triangle](https://github.com/eliottcassidy2000/absolute-shtuka/blob/9a45c6afba70dfc9cc2e1f1732d976b996a7981d/notes/marked-base-cross-prime-tame-principal-clock-triangle.md).
