@@ -1,0 +1,7 @@
+# Recover the correct carrier before compressing
+
+**Pascal interior:** Fold a common-height binary interior separately from two arbitrary endpoint registers. The binary boundary times trigger single-register reflections. Cold outer heights need only one parity, but hot heights need counts until they enter the reflection interval. [Exact clock proof and replay](https://github.com/eliottcassidy2000/math/blob/62da31dafd615c5702e562d2158dd6e65ad6e565/research/gilbreath-three-pulse-two-endpoint-clock-rule90.md).
+
+**Degree-60 phase grid:** Named Frobenius phase splits into a fourth-root multiplier, degree-five translation, and cubic phase. It yields three base-line orbits and a transverse ambient triple orbit. Preserve the field over which collinearity is tested. All 60 mixed quartets fail modulo 25 in the specified degree-60 unramified ring; Hadamard's one model transfers by Frobenius. Individual faces and coordinate lines still lift. [Exact classification](https://github.com/eliottcassidy2000/absolute-shtuka/blob/f080228703ee25658e738f1330022d5d76877012/sources/fermat-project11-degree60-complete-line-orbits-and-lift-spectrum.md). Independent base extension is a different question.
+
+These are distinct carriers. The common practice is not to confuse a sufficient observation after an invariant restriction with a repair in all charts.
