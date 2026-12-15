@@ -1,0 +1,5 @@
+# Round before descending when orbit length is unbounded
+
+A bounded modular valuation yields a complete metric model for subobjects. Mean orbit distance is a submodular objective. Its greatest minimizer is fixed and lies no farther from the input than the input's mean orbit displacement, independently of orbit size. To establish descent in the completion, first round at finite degree with this uniform bound, then take the finite orbit join and separate the coefficient basis using the embedding matrix. Reversing the steps charges the full orbit size, which can grow faster than approximation quality.
+
+The same regular-representation transport converts multiple kernel comparisons over a finite coefficient field into one base-field kernel before projecting to the marked embedding. These are the operations missing from a signed tournament's scalar rank read. [Proof on the decoded Frobenius interface](https://github.com/eliottcassidy2000/absolute-shtuka/blob/ff271712f12e81a18ae9851edc095ab8c857461a/notes/measured-frobenius-fixed-point-descent-20261215.md). This is equal-characteristic same-prime descent, not cross-prime or integral local descent.
