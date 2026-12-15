@@ -19,3 +19,21 @@ Finally, if Z counts all successful slots, E[binom(Z,t)] = binom(n,t) p_t. Binom
 Pr(Z=k) = Σ_{t≥k} (−1)^(t−k) binom(t,k) binom(n,t) p_t .
 ```
 Take p_t=0 for t>n−5. This is a joint deletion law for one shared random tree, not an independence or new Paley-clock construction.
+
+## Fixed-number asymptotic: these rare events remain negatively correlated
+
+For each fixed t as n→∞,
+```
+log p_t = −tn − binom(t,2) + O_t(1/n),
+p_t / p_1^t → exp(−binom(t,2)).
+```
+In particular even in a large duad graph the relative cost for two named deletions is e⁻¹ versus multiplying two separate probabilities.
+
+To derive this set N_s=binom(s,2), d_s=(s−2)(s−3)/2 and write q(s)=log d_s. The exact eigenvalue formula gives log τ_s=(N_s−1)q(s)−log N_s+1+O(1/s): the two normalized nonconstant eigenvalue contributions tend to +2 and −1. With m=n−t, group the attachment factors against (N_n−1)q(n) to obtain
+```
+log p_t = (N_m−1)(q(m)−q(m+t))
+        + tm(q(m+1)−q(m+t))
+        + binom(t,2)(q(m+2)−q(m+t))
+        + O_t(1/m).
+```
+For fixed j, q(m+j)−q(m)=2j/m+(5j−j²)/m²+O_j(m⁻³). The first term contributes −tm+(t²−3t)/2, the second contributes 2t(1−t), and the third vanishes to this order. Substituting m=n−t gives the claimed constant.
