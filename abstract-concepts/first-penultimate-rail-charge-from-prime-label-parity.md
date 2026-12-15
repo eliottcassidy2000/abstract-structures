@@ -1,0 +1,3 @@
+# The first penultimate-rail charge can be screened from three colors
+
+In the nonnegative pinned-wall three-rail band, with c=1, the first positive penultimate move spends at least 2(k−2) of the B-parent's half-defect beyond its leaf charges. Thus E<2k−4+b+d rules it out before replaying the cone. Equality is attainable by a single column-3 charge. The flags are read from Rule 90 parity in the known strip; at depth 2^m−1 they require only two odd-prime label phases each. [Proof and finite checks](https://github.com/eliottcassidy2000/math/blob/097c93e4b9bf3cddb8136f12e594defca1148e8c/research/gilbreath_penultimate_rail_sharp_first_charge_and_prime_label_screen.md). This excludes a named move, not all prime overflows or an unproved wall cell.
