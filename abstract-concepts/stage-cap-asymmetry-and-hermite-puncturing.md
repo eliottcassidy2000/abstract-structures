@@ -1,0 +1,3 @@
+# Stage-cap asymmetry and Hermite puncturing
+
+A common proof threshold may hide a cheaper allocation: deletions use a selected prime, the final univariate read uses number of marked roots times multiplicity. Keeping the caps separate lowers the grid radius without lowering the required prime. Puncturing arbitrary grids can erase rank; only the appropriately weighted final polynomial keeps an injective report. [Proof and counterexample](https://github.com/eliottcassidy2000/math/blob/ca5526d00e14b56b7cf0acf8ee31a06adf720fb8/research/heraclitus_project11_fixed_prime_grid_budget_and_head_rank_20261215.md).
