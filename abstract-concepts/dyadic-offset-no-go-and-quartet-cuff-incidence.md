@@ -1,0 +1,7 @@
+# Local root gluing and quartet cuff incidences keep different marks
+
+Start with [marked square-table root forests](marked-square-table-root-forests-and-collatz-lengths.md). In the Fermat offset equation the h−1 and h+1 signs glue to the actual hybrid target 2h modulo h²−1. At h=8 this is 16 modulo 63, even though no *single* sign for ±2 works there. For h=2^t every positive dyadic offset still fails globally: odd t split across 3t=s+3, with the small side trapped between adjacent squares and the large side forcing an oversized 2-adic divisor of b±1. Equality is excluded because s is a power of two.
+
+For a phase-cancelled quartet the free binary shadows are indexed by cross-matchings of the mod-four sign cut. A sign cut and one of the three tetrahedral cuff matchings are compatible exactly off the diagonal. The incidence J−I has Smith list (1,1,2); independent pairs have a nine-coordinate tensor of rank four modulo two, with Smith list (1,1,1,1,2,2,2,2,4). This is a precise 9/4 rank ratio, not a matrix multiplication exponent. The size-four unrooted tiling fibers 1,1,1,5 lose a different mark: five strong tilings are not the six balanced sign supports. 
+
+[Proof, replay, and the bound for consecutive square tests on a two-sided rail](https://github.com/eliottcassidy2000/math/blob/ed724e4af617976f5430033ebc2c024f46a40d97/research/fermat-dyadic-offset-no-go-and-quartet-gluing-incidence.md).
