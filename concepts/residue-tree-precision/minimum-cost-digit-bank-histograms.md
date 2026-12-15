@@ -1,0 +1,3 @@
+# Minimum costs, not path multiplicities, count shared read addresses
+
+[Proof and exact replay](https://github.com/eliottcassidy2000/math/blob/0ed26c99ad473da83754d5afdf1b82760a12c461/research/heraclitus_gilbreath_arbitrary_width_carry_histogram_digit_dp_20261215.md). Each visible digit prefix permits a vector of minimal costs over the hidden carry states. Keep that whole vector and merge equal vectors by adding counts of *visible* prefixes. The terminal zero-carry entry gives the activation threshold of one address. Counting hidden paths treats one physical address as several reads. The construction covers arbitrary interval widths and regular marked starts in the dyadic Gilbreath carry bank; it forgets prime signs and does not optimize starts.
