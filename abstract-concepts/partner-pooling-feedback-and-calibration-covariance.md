@@ -1,0 +1,5 @@
+# Feedback in pooled partner readouts
+
+[Proof and exact three-label example](https://github.com/eliottcassidy2000/math/blob/f4850cdc0ccc8f8491914bb64b79443bf593e8d6/research/ramanujan_adaptive_port_pooling_reinforcement_tariff.md). A channel chosen from previous **reports** gives a martingale of accumulated posterior label vectors. At constant bin budget, adaptivity cannot increase pure pair-score variance; optimal binary schemes can change banks when that martingale returns to zero. A pilot with exact labels changes the budget and permits a useful tail read. A sender with the raw past is different again and may preserve the full urn likelihood by reporting occupancies.
+
+Fixed channel calibration and pair terms are orthogonal. Feedback can couple them: the exact mixed score rises from 19/3 to 191/30 with two binary reports on three unequal labels, despite pure partner variance falling to 1/5. Do not infer a TV gain or a prime estimate. A zero first-order pair signal can also conceal a higher-order XOR circuit; that is a different failure from feedback covariance.
