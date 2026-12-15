@@ -1,0 +1,3 @@
+# One mark per residue for the Frobenius moment
+
+For odd p the first p−1 power sums change by p on fixed residue classes, while the pth changes by p². The normalized derivative gives the full Vandermonde on the p residue classes. A correction of p copies in one nonzero class adjusts only the last seed read; p²+1 is sharp for universally available full marked charts. At p=3, missing residue directions also show the unrestricted width is exactly ten. [Proof](https://github.com/eliottcassidy2000/math/blob/ba7b65bf5ea30c0939d62e6f6aa254b853bc3f13/research/roth_odd_prime_power_sum_full_residue_marked_chart_20261215.md). The uniform recipe is not a common integral lattice and does not alter the released Roth slip rules.
