@@ -1,0 +1,3 @@
+# Optimal graph trims: socle upstairs, full kernel downstairs
+
+An arbitrary kernel K has the same disjoint trims as its socle. After splitting off the socle-supported chains B, all optimum trims are graphs P→B. Each distinct image in U/K has exactly |Hom(P,K)| optimal lifts, independently of skewness of K. Marked lower-vector survival is an exact sum of disjoint evaluation probabilities across its upper representatives. [Proof](https://github.com/eliottcassidy2000/math/blob/57cb92766f0d12cfa1a90eb4b965b9c3ea9f520e/research/absolute_shtuka_arbitrary_kernel_optimal_trim_graph_orbits_20261215.md).
