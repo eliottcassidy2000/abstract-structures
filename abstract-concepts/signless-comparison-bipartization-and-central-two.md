@@ -1,0 +1,7 @@
+# Signless comparison: distance versus precision
+
+*Retains*: Named pair read geography and boundaries. Exact Hamming distance of binary-depth difference profiles is the minimum cost of a support boundary plus the minimum internal equal-sign edges (edge bipartization). Singleton reads add one per support incidence.
+*Loses*: Cycle packing cannot reconstruct the bipartization cost. On Petersen the packing number is two but the true distance is three. A signless scalar read over a DVR adds a different resource: even a connected nonbipartite survivor needs v(2) extra digits.
+*Tests*: Delete any two Petersen edges; still connected and still not bipartite. A spanning-tree solution has one unknown central scalar, so a closing odd cycle determines twice that scalar. Compare to the normalizer pair g and -g: on the fixed subspace its summed report also doubles. The fixed-vector test, edge report distance, and scalar precision are distinct.
+*Non-transfer*: The Petersen tournament seam decoder reads a different message, and no arithmetic Frobenius or absolute shtuka is built by the graph model.
+[Graph proof](https://github.com/eliottcassidy2000/math/blob/4dd31751db0af742640e8dab2d881678ede62a80/research/heraclitus_native_newton_bipartization_distance_petersen_20261215.md) · [Original Cartan source trace](https://github.com/eliottcassidy2000/absolute-shtuka/blob/f552233c4af4e6e0176f49c89842dff1d290ad3f/sources/heraclitus-project08-central-sign-eta-precision-20261215.md)
