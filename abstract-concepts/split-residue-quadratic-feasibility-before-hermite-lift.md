@@ -1,0 +1,5 @@
+# Quadratic feasibility before a confluent residue lift
+
+One missing residue direction can be replaced by a derivative at an occupied class, provided that class can supply two distinct second digits. With two slots, prescribing the sum and square sum demands a nonzero square discriminant. With three, the sum-zero plane is an Eisenstein form: its nonconstant zeros exist at primes 1 modulo 3. Four slots always suffice. At the named prime-43 target, two slots already work at 193 of 820 pairs of doubled classes.
+
+This prices the residue seed, not a prime-independent lattice. A copied value on the same Witt shell is not a confluent derivative; splitting the occupied class is a genuine change in available support. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/7d361402e7e8a89133235e5e68a5e2e2f180f65d/research/roth_odd_prime_split_seed_sharp_four_or_three.md) · [Refine an unsplit residue](refine-an-unsplit-residue-before-lifting.md) · [Leading Witt shells](filtered-witt-value-lift-and-projective-shell.md).
