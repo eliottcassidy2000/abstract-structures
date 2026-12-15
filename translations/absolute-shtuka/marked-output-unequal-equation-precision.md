@@ -1,0 +1,5 @@
+# Unequal equation precision and a forced output minor
+
+**Move:** Scale each equation row separately by its inverse p-adic precision; adjoin the unit rows to retain the integral domain. The differences of compatible lifts form the dual lattice. To test a fixed output digit, append the scaled output row and ask if the determinant ideal changes. The least valuation of a minor forced through the unscaled output minus the unforced minimum is the exact recovered depth.
+
+**Source check:** for the fixed-m normalized Project 11 chart, approximating U+mV=1 to depth a and reading U to depth b leaves max(0,min(a,b)−v_p(m)) digits of V. For output modulo actual kernel images plus target precision, test a basis of the dual of that output lattice: saturation would remove information. This is a fixed-presentation certificate, not a global monomial choice or Frobenius map. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/9db8f29f0731640e6ae0cb6a36300882b8850148/research/project11-observable-unequal-precision-marked-minors.md).
