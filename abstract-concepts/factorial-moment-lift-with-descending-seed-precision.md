@@ -1,0 +1,7 @@
+# Factorial moment lift with descending seed precision
+
+**Use this when:** a vector of p-adic moment targets is encoded by an integer-valued binomial basis, while the local derivative is easiest in an antiderivative basis. Seed in the binomial coordinates at uneven precision, then lift all marked variables together. A normalized polynomial map modulo p need not equal its derivative, but a triangular row change can prove both are invertible.
+
+**Exact dyadic example:** For k moments, seed the l-th binomial sum modulo 2^(ceil(log₂ k)+k−l). The antiderivative basis reads those bounds using the coefficients of T/log(1+T). Shifts of k marked consecutive residues have an invertible Pascal derivative; the quadratic term modulo 2 is an earlier row only. Descending seed precision makes the total count fit the sharp bound. With no deeper tape, the first k power sums of actual odd normalized 2-adic slips cancel at exactly the positive multiples of 2^(k+v₂(k!)). The sixth-order minimum 1,024 cannot come from the naive symmetric pairing.
+
+[Proof and sixth-order seed](https://github.com/eliottcassidy2000/math/blob/e56c1725347b1f571b495233d895b88dabeb487f/research/ramanujan_roth_all_order_odd_shallow_zero_moments_factorial_chart_20261215.md). The mechanism is about simultaneous local arithmetic control. It gives neither a global height bound nor new allowed multiplicities in the released Roth proof.
