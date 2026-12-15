@@ -1,0 +1,5 @@
+# Fixed-section valuation ledger
+
+A field-corrected arm of ramified scalar class j shifts the common fixed-space lattice filtration by j, whereas multiplication by the base uniformizer shifts by the ramification index e. With multiple marked classes the graded multiplicities are therefore constant on classes modulo their joint gcd g with e. An adapted fixed basis gives a componentwise Smith floor via an actual submodule of the descent cokernel; the companion carrier attains it.
+
+Tame inertia separates levels in the residue field, so the adapted valuation list is the entire tame Smith profile and every allowed profile occurs. Wild descent may incur more even with trivial scalar seams. The different bounds each exponent from above (trace duality), attained by the regular semilinear carrier. [Proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/7001a2debe9ef6f7d7ee09b44cb9b90fe043f568/notes/ramified-seams-universal-fixed-section-smith-floor.md). This classifies local fixed-section data, not the released overlap or global height.
