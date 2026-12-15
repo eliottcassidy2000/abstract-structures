@@ -1,0 +1,3 @@
+# Price the first warm leakage at a midpoint
+
+Binary cold inputs transport a hidden block by an invertible XOR while advancing its midpoint; a sentinel erases it. A warm input need not erase the full edge, but no information reaches the shared suffix unless it exceeds 4s+4, where s is the number of 4s in the edge of the cold prelude. The first leaking even input is 4s+6 and, at that threshold, only the zero pattern among the transported hidden bits matters. Exact binomial count across binary prefixes. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/9afbee3979eaecc63de2075a3283811a1868feb0/research/gilbreath-midpoint-first-hot-probe-binomial-shield.md).
