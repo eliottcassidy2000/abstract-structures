@@ -1,0 +1,5 @@
+# One underlying Pascal row, several physical rails
+
+Paired hidden source marks every eight slots carry the factor z³(1+z)X(z⁸). After t folds, split t+1 into quotient q and remainder r mod 8. The quotient controls the surviving dimension k−q; submasks of the remainder choose physical replicas of the same coarse Pascal row. Endpoint cropping can remove some replicas without removing a dimension. A fault requirement must count copies of the *least* repeated bit, not just visible phases or matrix rank. [Exact rank and replication table](https://github.com/eliottcassidy2000/math/blob/aa9fef75407d6fa905c0fda11d95151d4e57753d/research/gilbreath-paired-hidden-tape-exact-eight-rail-rank-and-faults.md).
+
+The period-four construction can hide more independent bits yet provide no full-row erasure protection. Related ideas: [the two-shore seam puncture rule](rectangle-seam-punctures-and-nonoverlap.md) and [the mod-wheel shared-sign rule](gilbreath-top-hull-common-sign-before-crt.md). The Pascal family is supplied-tape mathematics; its full consecutive-prime realization remains conditional.
