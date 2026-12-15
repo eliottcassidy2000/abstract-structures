@@ -1,0 +1,3 @@
+# An arithmetic parity gluing invisible to all lower-degree moments
+
+Proper subcollections of the chosen coprime binomial root reports are independent. The only relation is the quadratic character of the shared translation at the even port. At each odd port this character is orthogonal to constants and the root count, but not its square. The first total moment degree that detects the relation is 2k+1. [Proof and sharp witnesses](https://github.com/eliottcassidy2000/math/blob/9a073d26b3f967a52ef39b4ecc57da05b4f79e78/research/roth_binomial_joint_quadratic_entanglement_sharp_moment_order_20261215.md).
