@@ -12,6 +12,8 @@ C = [ 0 -1 -1 -1
       1 -1  1  0 ].
 Cᵀ C = 3I, C² = −3I, det C=9.
 ```
+In the basis (1,i,j,k) this is also left multiplication by i+j+k in the quaternion algebra H ≅ Cl(0,2). Pairwise anticommutation gives C²=−3I; it is a finite Clifford carrier, not a period-eight assertion.
+
 As a tournament this is one of the singleton-tiling classes, not the five-tiling strongly connected class. The last coordinate can keep the five-tiling label when C is used as a *marked* map between copies of the entire palette. The 64 labelled four-tournaments contain exactly 16 skew conference matrices of norm 3: the two triangle-plus-source/sink classes (eight labellings each). Indeed their Pfaffians are ±3; each of the three products in the Pfaffian uses its own two bits, and all three signed products agree in 16 boards. This locates the mixer without mistaking it for the class on which the count is 5.
 
 ### 1. Doubled free gluing with an explicit map
