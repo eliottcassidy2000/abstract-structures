@@ -1,0 +1,3 @@
+# Marked staircase test: close the prefix, then intersect
+
+Occurrences of the same node encode successive Hasse orders. A finite downset of occurrences pairs triangularly with falling-factorial columns. Under a finite downset cap the rank is the intersection size, and deleting a maximal row costs precisely its visible slot. The [proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/bfc7ad1f38045594ec91cdf5cd5a847f7bcc51e4/sources/heraclitus-project11-ferrers-confluent-rank-and-diagonal-charts-20261215.md) characterizes equal-weight diagonals and asymmetric legal shears. It does not identify integral Smith losses, for which collisions and coefficients matter.
