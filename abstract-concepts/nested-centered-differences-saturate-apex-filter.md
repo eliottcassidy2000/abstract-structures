@@ -1,0 +1,7 @@
+# Nested centered masks saturate cross-differences
+
+**Carrier:** a raw interval I inside J, their difference gcds and spans, and a common list of arm heights. **Aliases:** centered zero-fiber saturation; nested modulus and diameter.
+
+If the large centered mask contains zero, the absolute difference of any two entries of the smaller mask belongs to it. The large gcd divides the small, and the large span bounds the small. Thus an actual final centered screen supplies no further conflict pruning on a zero-middle diagonal arm relation. The exact deterministic equality-tag cost for a height cap H is coverage by intervals of diameter H; greedy covering and the separated-start lower bound coincide. Shared equality can instead return a zero apex without a tag.
+
+What this forgets: branch identity when only the union matters, and which of the centered heights occurred on the prime tape. Independent extra arc masks need not be nested; a final arbitrary mask can genuinely improve the palette. [Proof and actual-zero 13-key fixture](https://github.com/eliottcassidy2000/math/blob/ce0da5e9d6e9697cf899839fa2034560413a8ab1/research/heraclitus_gilbreath_true_zero_middle_centered_saturation_20261215.md).
