@@ -1,0 +1,3 @@
+# A fresh check can free the coordinate it was supposed to diagnose
+
+[Exact hinge lower bound and replay](https://github.com/eliottcassidy2000/math/blob/bbe5631c20988bb9aec9c8c0d31cf272f45a5cc2/research/project11_hinge_fresh_one_lie_requires_six.md). Tight first-four verification forces all four noncentral reads to share one transverse complement. On the hard singleton branch, a new read outside that complement can be matched by varying the free shared coordinate, while the only fresh internal read is the compatible center. Thus six fresh reads rather than five are necessary when calibration is absent. This is a finite obstruction under the stated read menu, not a global descent claim.
