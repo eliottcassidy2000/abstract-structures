@@ -1,0 +1,5 @@
+# Nested odd-cycle fault banks on fixed ports
+
+For sums across graph edges in odd characteristic, a connected component has trivial report kernel exactly when it is nonbipartite. A spanning path joining two odd cycles preserves that property component by component after one edge deletion: a broken bridge separates two odd cycles, and a broken cycle leaves the other intact. One clean sub-bank is obtained by deleting one non-port edge of a triangle in advance.
+
+[The named ternary pencil](https://github.com/eliottcassidy2000/math/blob/c4e4ccb8f541ac135a6e301fbba91d69ca590f73/research/project11_ternary_nested_clean_erasure_error_banks_same_right_links.md) attains the optimal fixed counts 192 clean, 193 for one erasure, and 288 for one wrong reply with literal nesting and the same 27 external links. The cyclic port topology stays fixed; the small sub-bank cuts the cycle inside one marked block and uses that block's two odd cycles as terminal checks. At the 288 optimum every left block must have positive even external degree, so 27 right links are necessary. This is a finite report graph, not a cross-prime realization or a reconstruction of the Lean-selected pivot.
