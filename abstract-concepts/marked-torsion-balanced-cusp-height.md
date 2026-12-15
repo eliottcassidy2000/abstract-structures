@@ -5,3 +5,7 @@
 ## All four prescribed cusps
 
 [Fixed-prime comparison](https://github.com/eliottcassidy2000/math/blob/3d2faffb83591f3efce10a36f475e811dbb5d6b2/research/marked-eight-torsion-balanced-four-cusp-subspace-theorem.md): keep the first and second directions of the same CRT lattice. The first may waste all depth on a cusp; the second buys a joint residue-and-real lift. The p-adic Subspace Theorem controls the first direction away from the cusp lines, giving the sharp balanced exponent; Gauss reduction separately gives an effective exact parameter search. Do not transfer the fixed-prime exponent to growing prime supports.
+
+## Marked cusp orientation and finite fields
+
+[Two intrinsic cusp bits](https://github.com/eliottcassidy2000/math/blob/fb054bc6020c421d4b5911bdce366b5ec055ac17/research/marked-eight-torsion-cusp-two-bit-read-and-dihedral-stabilizers.md) distinguish the two opposite pairs and their members. The deck group has order eight, but its retained-mark stabilizer depends on the mark. [Finite-field monodromy](https://github.com/eliottcassidy2000/math/blob/04a05d26eaf035bd57639c7e9f004ddd58457ee7/research/marked-eight-torsion-j-cover-monodromy-finite-field-fibres.md) identifies the distinct 192-element geometric closure group; the determinant changes fibre size distributions. Knowing the marking, the deck transformations, and the arithmetic monodromy are separate tests.
