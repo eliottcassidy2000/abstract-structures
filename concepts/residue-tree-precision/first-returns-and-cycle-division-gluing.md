@@ -1,0 +1,7 @@
+# Named first returns do not guarantee a common cycle quotient
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/377e5b47f1f7c1d14f67510720a3822412823054/research/mc3-succinct-cycle-division-two-coprime-anchors-hardness.md). Multiplying two cycles and selecting a section gives the gcd/zero-wedge read. The first-return operator (\Pi_a) on cycle sums is iteration by a, so it preserves addition and multiplication. Each named divisor length makes its own projection carry a fixed point; in that chart, fixed-point ghost division determines the projected quotient uniquely.
+
+The joint lift is not automatic. Two coprime named returns can each lift and agree after projection to the common return, while a joint lift encodes Subset Sum. For binary cycle lists, division by one cycle is in P and division by two coprime cycles is NP-complete even when one is length two. For a prime second cycle the channels are bounded knapsacks, so the explicit-vertex model is polynomial for this subfamily; prime-power first anchors are binary-easy because the weights form a divisibility chain. This does not settle the MC3 group's general explicit-size problem.
+
+**Transfer boundary:** jointly compatible ghost values mark the data to be glued, not the existence or height of a common integral witness. Compare a common integral frieze frame, where a bracket ideal can be tested only after the named carrier is known to be shared.
