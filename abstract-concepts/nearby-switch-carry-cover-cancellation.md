@@ -1,0 +1,3 @@
+# Pair the rows before counting nearby switch pulses
+
+[Exact cover and replay](https://github.com/eliottcassidy2000/math/blob/d79a6b34537653971654acbbe2e10678a662dd76/research/gilbreath-nearby-switch-exact-cancellation-and-carry-budget.md). Same-parity switch pulses at even layers give isolated edges; at the following odd layer each turns into a pair. Counting those two layers together converts vertex cover into a stencil Hamming weight. Inclusion and exclusion of overlapping submasks can then use actual digit carries instead of independent weights. Adjacent switches are one shifted derivative (one extra cover vertex), spacing two costs two extra, and spacing three has a different exact formula. No global prime height cap follows.
