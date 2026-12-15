@@ -1,0 +1,7 @@
+# An integer anchor closes the free slots before chronological tie pivots
+
+**Carrier:** an adjacent absolute-difference sign chart on an ordered label tape. **Operation:** on each right edge, retain the strict signs before its first tie and that tie. With all earlier labels known the tie is a linear equation of coefficient ±1 on the new label. Unlike an unmarked comparison multiset, the tape has causal pivot addresses.
+
+**Sharp qualification:** a tie-free entry has no such equation. On the actual prime chart through index 20,000 the two early exceptions end at 5 and 11. With starting labels 2 and 3 and a single prime-valued mod-11 zero at the fifth entry, three early comparisons cut the other exception to a one-integer interval. Without the certified primality, the finite sign-and-residue alias 11 → 11+M still works on the prefix ending there. Compare [joint zero pins](../../abstract-concepts/ternary-fold-joint-zero-pin-closure.md): a zero mod 3 is not an exact tie, and cannot replace the unit equation. The [old metric sign-sidecar](https://github.com/eliottcassidy2000/math/blob/04523985285c3dc5f4eadba05695633940a05fa3/05-knowledge/results/forest_20260926_gilbreath.md) pays for full label magnitudes; exact chronological ties can sometimes replace that payment.
+
+[Proof and finite replay](https://github.com/eliottcassidy2000/math/blob/2184d3b8289de4d04f832feddb4820f6b6f84904/research/gilbreath_joint_terminal_tie_anchor_rigidity_20261215.md). This reconstructs a known chart, not its unobserved future wall.
