@@ -5,3 +5,7 @@
 **Dictionary.** At rank peak twice the native block, a paired Newton histogram is a graph edge on the named blocks and a singleton is one uncompensated vertex read. A labelled candidate difference at a fixed depth has signs in {−1,0,1}. Read distance equals the support boundary plus monochromatic edges inside that support plus singleton counts. Connectivity alone is not enough for full supports; odd cycles keep the sign information. Under distance three a cubic port can be expanded into a triangle while preserving this signed-distance condition, which propagates small seeds to larger orders.
 
 **Scope.** Whole-read erasures and lies, integral histogram comparison over the original DVR. Not coefficient corruption, and no arithmetic descent or global height claim.
+
+## Odd distance closed at peak two
+
+[Full frontier](https://github.com/eliottcassidy2000/math/blob/0d5579d898e1acd7f5c40fa8ef6914582b0598e2/research/project04-native-odd-fault-peak-two-global-address-frontier.md) and [global constructions](https://github.com/eliottcassidy2000/math/blob/f021b83f4fa21e29e18649f8cbc0cde4cfaa2c95/research/project04-native-odd-fault-optimal-addresses-dense-orders.md). A counted family of overlapping cliques replaces the demand for disjoint odd cycles at dense orders. Complete and odd-cycle layers then fill the high-fault regime. All g≥6 attain ceil(hg/2) addresses at rank hgd for odd h≥5. The five-name extra address at h≡3 mod4 is forced by incompatible pair-degree demands from balanced sign comparisons, not by a missing graph template.
