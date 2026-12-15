@@ -1,0 +1,5 @@
+# Strip the affine relabeling before pricing the read bank
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/da4e1832897dfde57e7d1452d80f79ecca5cd18e/research/project11-degree60-affine-donor-quotient-two-exact-ratio-reads.md). In the degree-60 named Frobenius line, fixing the chord ratio is equivalent, at all precisions, to fixing the donor modulo base scaling and translation. Normalize the constant and first coefficients. Euler's Hensel correction then leaves two genuine scalar directions, and the constant and quadratic coefficient of the ratio displacement read exactly those directions. A finite replay at two digits gives 625 distinct pairs; Hensel gives every precision. The determinant still enforces the shared line and the quotient does not pick a source witness across primes.
+
+Compare the [norm-one circuit voltage](norm-one-circuit-voltage-and-fermat-coprimality.md) for separating quotient freedoms from a lift invariant and the [rooted seam carry](tournament-rooted-integral-seams-carry-and-precision.md) for recovering nonlinear information with two marked precisions.
