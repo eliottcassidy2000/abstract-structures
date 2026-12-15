@@ -1,3 +1,7 @@
 # Marked torsion versus balanced cusp height
 
 [Main proof](https://github.com/eliottcassidy2000/math/blob/1edc04e4ac608be485fa492ce1ebd534a46dcccb/research/marked-eight-torsion-balanced-cusp-height.md). Together with the Dujella two-rail fixture, this gives two independent reads of the same torsion mark: finite halving depth at good primes, and the index of its image in a bad-prime component lattice. Holding the first read fixed does not bound the second. In the explicit family the true global height price is a balanced unitary-divisor optimization; the two sides are the t=0 and t=∞ charts paired by t↦1/t. CRT and a real interval can be imposed at constant extra height with the data sets fixed. The index stores thickness, not just the support of degeneration. This is a comparison stress test, not a construction of an absolute shtuka.
+
+## All four prescribed cusps
+
+[Fixed-prime comparison](https://github.com/eliottcassidy2000/math/blob/3d2faffb83591f3efce10a36f475e811dbb5d6b2/research/marked-eight-torsion-balanced-four-cusp-subspace-theorem.md): keep the first and second directions of the same CRT lattice. The first may waste all depth on a cusp; the second buys a joint residue-and-real lift. The p-adic Subspace Theorem controls the first direction away from the cusp lines, giving the sharp balanced exponent; Gauss reduction separately gives an effective exact parameter search. Do not transfer the fixed-prime exponent to growing prime supports.
