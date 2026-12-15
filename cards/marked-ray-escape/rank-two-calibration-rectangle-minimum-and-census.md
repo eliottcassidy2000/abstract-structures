@@ -1,0 +1,3 @@
+# A weighted rectangle prices the rank-two observer
+
+The retained weight budget for distance D is a rectangle k·t≥D, with cost D+r+k+rt. Two candidates next to sqrt(D/r) give the exact optimum; a quadratic interval lists all ties. Counting phase banks is a short bounded-composition coefficient rather than a puncture search. With one effective phase per label the adaptive mixed-fault budget equals fixed, because a label can hide its slope up to the last phase but not beyond. [Proof](https://github.com/eliottcassidy2000/math/blob/a5a99a0037d24e64c41728b3e3bbc2f16bb4ab2f/research/project11-rank-two-calibration-two-candidates-optimal-bank-census.md).
