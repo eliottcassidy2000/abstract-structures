@@ -1,0 +1,5 @@
+# Shared branch choice versus faithful labels
+
+Carrier: named data on a many-to-one map to sampled branches. Pull the representative from the same existential choice for both the primary and added data. The descended primary function is constant on each fibre, so adding within its chosen branch can commute with a split rule even when auxiliary labels cannot all be recovered.
+
+[Source example](https://github.com/eliottcassidy2000/absolute-shtuka/blob/ff978a1f237646e8a5b15569578ec1b694ccc4c7/sources/heraclitus-project-zeros-three-node-shared-representatives-small-primes-20261215.md): labels 0,2,3 are distinct modulo primes ≥5. At 2 and 3 a choice-based interpolation can still use a supplied endpoint rule on the quotient, but cannot extend arbitrary values on all original labels. Choosing different representatives for the two summands can break the equality with just two collided labels. This is a local interface, not a construction of the arithmetic model at those primes.
