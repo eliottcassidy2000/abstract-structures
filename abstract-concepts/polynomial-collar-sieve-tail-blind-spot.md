@@ -1,0 +1,7 @@
+# A polynomial collar can hide a moment defect inside a dense admissible tape
+
+**Carrier:** two increasing odd integer offset sequences and their half-gap tapes. **Mark:** named prefix sites, endpoint parity and common excluded classes. **Move:** swap Thue–Morse-signed quadratic values at named sites of one collar, then append an identical prime-valued tail to both. **What survives:** all prescribed lower indexed moments and pointwise residues mod a fixed odd wheel. **What fails:** the dyadic Rule 90 read sees the changed first gap and the fixed last gap, so it distinguishes parity.
+
+To keep the tail dense, take a short quadratic collar whose small-prime values are nonzero, then choose its translation by averaging the reciprocal weight of the exceptional prime divisors. A missing quadratic-image class is named at each such prime. Interval Brun–Titchmarsh shows that avoiding those classes costs only o(1) of the tail, not a growing CRT modulus or a primorial scaling of all gaps. This yields a jointly admissible union with diameter O(n log n) and max gap O(n^(7/12+ε)). It is not a prime-2 anchor, a consecutive prime occurrence, or an integer apex classification.
+
+[Proof and finite exact replay](https://github.com/eliottcassidy2000/each-problem/commit/daebc31e1db174839fdf2f7afbfe4026637696ba) · [Pascal wheel](gilbreath-pascal-wheel-symmetric-monodromy.md) · [CRT guards and conditional actual occurrence](dickson-consecutive-prime-packet-crt-guards.md).
