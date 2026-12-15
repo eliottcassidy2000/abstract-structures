@@ -1,0 +1,3 @@
+# A parity color can leave an exact reflected excess spectrum
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/d5f2a6c1f9cd05b895320c3d6ebf739bd03b6907/research/gilbreath_double_inner_color_edge_excess_reflection_20261215.md). Double-inner first-column zeros can satisfy the Pascal budget and parity while failing the precise higher-fold budget. The remaining excess follows an identity-or-reflection recursion with density 5/8; missing values cannot be repaired by changing internal signs in the proved narrow band.
