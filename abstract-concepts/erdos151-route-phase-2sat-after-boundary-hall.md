@@ -1,0 +1,5 @@
+# Match what must be paid, then share one phase per route component
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/5e5b67a6e95f4e2bdbe9c8c3d2d1063ba7a9b159/research/erdos151_forest_port_2sat_beyond_boundary_hall_20261215.md). In a three-page K4-free triangle incidence strip, Hall matches all live rows with three free edges, even if the whole boundary is Hall deficient. Assign one outgoing comparison at each representative. With only even directed cycles, colors along these comparisons are determined by one phase per sink or cycle. Every unmatched two-free-edge row is a two-literal clause on those phases. All such clauses can be tested together, and a valid coloring always induces some selector. The remaining problem is how to choose the selector, not whether separate boundary clauses have solutions.
+
+The single prescribed edge of K(3,3,3) is an exact example: 27 live rows versus 26 free edges, but an odd route to the prescribed seam certifies the unmatched row.
