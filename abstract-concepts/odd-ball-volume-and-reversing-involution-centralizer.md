@@ -1,0 +1,5 @@
+# Odd ball volumes count mirrored label pairs
+
+Read the [balanced modular order sixty card](divisor-balanced-psl2-order-sixty-and-local-cutoffs.md). For odd n=2m+1, the normalized ball volume V_n/(2π)^m is |C_{S_n}(τ)|/|A_n| for the involution with m pairs and one fixed label. The half-integer Gamma product is literally the split of n! into paired flips and the odd double factorial. At n=5 this gives 8/60, with the A₅ level-five quotient acting on labels. The coincidence with the self-converse count fails at seven: 88 versus 48.
+
+[A proof and replay](https://github.com/eliottcassidy2000/math/blob/80e8c5c552e1ee65afd5b27468dbe305c4f82692/research/level-five-converse-gaussian-mrb-quotients.md) also distinguishes the two lifts of 12 coarse types: 18 orientation-preserving pentomino classes and 24 even-relabeling tournament classes. Matching the coarse orbit count is not a lift. In the linked decidable first-order Vaught counterexample, agreement of finite induced profiles including multiplicities is a theorem-level example of a coarse invariant failing to classify.
