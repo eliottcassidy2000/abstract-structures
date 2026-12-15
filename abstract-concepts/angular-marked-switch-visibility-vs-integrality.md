@@ -1,0 +1,7 @@
+# A seam can be invisible at low depth without being cheap to lift
+
+Carrier: reciprocal weighted incidence maps X,Y on cyclic subgroup marks, with XY a scalar. Operation: change a named diagonal port, then transfer the change by conjugation. Do not confuse this with changing the output at two ports of X alone.
+
+In a homocyclic group of rank r and depth b, equal-order marks of depth d with shared projective prefix ℓ exchange opposite signs invisibly until at least one read bank reaches b−d+ℓ+1. Even then the worst denominator stays p^((r−1)b), the same as for changing either one on its own. The independent left/right tests are essential: a shallow read on one side supplies a unit, and a deeper read on the other separates the marks. [Proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/34618ed00516d6cf9ad1f8c54a58f60a50167b22/notes/scalar-angular-marked-switch-depth-and-integral-cost.md).
+
+Contrast: Ramanujan's [two output changes](https://github.com/eliottcassidy2000/math/blob/bd463b2eda3eab16b26d05c9daa215afc73a2bd3/research/ramanujan_angular_row_weighted_exact_two_mark_seam.md) actually save ℓ digits in the row-weighted image. On the same order-27 marks (1,0) and (1,9), these are different questions; neither dominates the other. In [marked binary matrix halves](../concepts/marked-binary-matrix-halves/README.md), look for the same difference between losing a port in a restricted test and changing it integrally in the composition.
