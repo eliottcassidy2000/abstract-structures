@@ -1,0 +1,3 @@
+# Nondistributive CRT hides higher transport constraints
+
+In a shared-representative bank, the actual image of the diagonal is contained in the pairwise-compatible quotient tuples. They coincide for all prefixes iff summing with the next ideal commutes with intersecting the preceding ideals. Primewise min/max makes this automatic in a Dedekind order. Square-zero radicals mod p of nonmaximal number-field orders realize any linear check bank as ideal quotients. A single relation involving all d+1 marks can survive perfect uniformity of every proper subtuple. [Proof and character quotient](https://github.com/eliottcassidy2000/absolute-shtuka/blob/fdbbe48fe62c33149e8f198a5fee886bef016469/notes/transported-marks-nonmaximal-order-higher-compatibility-20261215.md).
