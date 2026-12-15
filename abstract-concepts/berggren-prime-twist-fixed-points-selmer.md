@@ -1,0 +1,3 @@
+# A fixed-point test recovers the missed elliptic rank
+
+The locally permitted prime Berggren twists are soluble over the rationals exactly at rank one. The Selmer cap proves one direction. For the other, if a twist were soluble at rank zero, its hyperelliptic involution composed with one of the four rational two-torsion translations would fix a rational point. Its marked projective equations forbid all four fixed-point tests. This is an exact use of marked tetrahedral symmetries, not a Fermat-primality statement. [Proof](https://github.com/eliottcassidy2000/math/blob/4f76817e1fe18510d57488005b3ae19ac086e488/research/gauss-berggren-prime-twist-rank-one-equivalence.md).
