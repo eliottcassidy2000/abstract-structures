@@ -1,0 +1,5 @@
+# An inverse fold appends a reflected suffix
+
+**Carrier:** a bit word indexed by deficit below the current accepted maximum B. **Move:** undo a nonnegative absolute-difference fold of weight a. The old word remains unchanged, followed by the reversed length-min(a,B) slice just before its last bit, then any necessary zero padding. The last bit is excluded because the zero preimage is shared by both signs.
+
+This gives a compressed, ordered observer: rank and select each reduce to one query on the previous word. The frozen positions prove that later inverse folds cannot repair an old hole *in deficit coordinates*, while the new reflected part can generate other holes. Choosing another origin could make the holes look as though they moved. Related: [the named color seam](critical-color-polytope-versus-named-seam.md). [Exact Gilbreath replay](https://github.com/eliottcassidy2000/each-problem/commit/d59c779b4644f8d06170f8dac7574bc83f14fb7c). This computes legal gaps for an input edge; it does not show the next prime gap lies among them.
