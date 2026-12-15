@@ -1,0 +1,3 @@
+# Count fresh label choices by the secants of the candidate zeros
+
+When a tight transcript forces rank-three departures to vanish on pairs drawn from a small marked set, do not reconstruct the departing vector. Avoid the union of the corresponding secants and the already queried arc. The quadrangle and five-arc counts give exact finite space for new comparison labels; the few smallest fields can have no adequate global tree even if every fresh label is offered. [Proof and exact minimax](https://github.com/eliottcassidy2000/math/blob/6c6766a10c1eb82abc85b799bf80ca50e9e342ac/research/project11-rank-three-quadrangle-second-third-RS-boundaries.md).
