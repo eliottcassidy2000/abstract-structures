@@ -1,0 +1,5 @@
+# Tournament tetrahedra are two Rule 90 tracks plus winding
+
+Reversal bits relative to a fixed oriented reference add by XOR. Four face sums on a tetrahedron have one relation and are not directed-cycle counts. On overlapping four-vertex windows, a shared face leaves exactly two independent face tracks. Vertex switching accounts for the entire residual kernel on an interval; on a ring there is also one global XOR of the nearest-neighbor edge bits. Rule 90 advances the two tracks and kills the winding bit. The finite ring loss is given by the multiplicity of 1+z in z^N−1, not by the number of local faces.
+
+[Pinned theorem and exhaustive replay](https://github.com/eliottcassidy2000/math/blob/d5bfcc3216110ff746eb487f37d64cb34b6ee0f9/research/four-vertex-tournament-rule90-strip-winding.md) · [Physical 64-chamber versus labeled-address dictionary](gilbreath-64-chamber-octahedral-tournament-address-dictionary.md) · [Collatz 27 and depth 127 overlaps](collatz-27-rule-90-overlap-depth-127-extreme-marks.md)
