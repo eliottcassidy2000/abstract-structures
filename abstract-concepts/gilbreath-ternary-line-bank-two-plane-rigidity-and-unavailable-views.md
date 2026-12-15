@@ -34,3 +34,22 @@ complete                     0    0     0     0      0      0  20412     0   486
 To get the middle row, insert subsets of each ten-cap into a set, retaining the fixed pair. To count optimal completion multiplicity for the bad seven-caps, insert each seven-subset of each eight-cap in a counter, again retaining the pair, and ignore the keys in the middle row. All 13,608 remaining keys have counter five. The all-space counts multiply by binom(40,2)/binom(size,2). The fixed-pair completion histogram for six-caps is 4,860 with one and 14,580 with two.
 
 One explicit bad unavailable seven-cap comprises the four coordinate points and 1101, 1011, 0111 in homogeneous ternary coordinates. It extends to the complete eight-cap obtained by adding 1110, but to no ten-cap. For this case one must actually pay for 32 distinct directions rather than just check that the seven marks are in general linear position. If repeats are allowed, the same forbidden seven-cap has four avoidant planes and hence **ten** 26-report banks. In fact the fixed-pair census finds that each bad seven-cap has four avoidant planes, while each good seven-cap has three. This is a named-availability distinction, not a prime-gap estimate.
+
+
+## Fresh repair of a fixed optimal bank: a graph on the omitted quadric
+
+This is a different optimization from choosing the bank before reads. Start from the complement of an elliptic quadric O in PG(3,3). Let F be the old reports lost, and allow only fresh queries in O. Keep all other old reports. If F contains a collinear triple, repair is impossible. Otherwise:
+1. Force every point of O collinear with two points of F into the repair.
+2. On the remaining points of O, take a minimum vertex cover of the graph whose edges are pairs collinear with one of the lost reports. An edge already met by a forced point need not be covered again.
+
+Indeed the final unqueried complement is F together with the unchosen points of O. Any collinear triple in it must contain at least one point of F, since O is a cap. The three possible distributions of the triple between F and O are exactly the impossibility test, the forced points, and the edges. This works with arbitrary positive fresh-read prices by weighted vertex cover, and agrees with the [one- and two-loss calculation](https://github.com/eliottcassidy2000/math/blob/6d23b40b2597c4aee1a583a95b7094f903606625/research/gilbreath-elliptic-quadric-fresh-pair-repair.md).
+
+With O given by x₀x₁=x₂²+x₃², exhausting all loss sets of the displayed sizes and all subsets of the ten-point O gives:
+```
+losses                     3        4        5         6        7       8       9   impossible
+1                         30        0        0         0        0       0       0          0
+2                          0      390        0        45        0       0       0          0
+3                          0      720     1800      1230       90       0       0        220
+4                          0      180      900     14190     6120     180      30       5805
+```
+Columns specify the exact count of new queries. The worst feasible triple loses 1100,1200,0010 and needs seven new reads; adding 0001 gives a worst feasible four-loss set needing nine. These examples retain the old bank instead of redesigning it. The classification of optimal completely redesigned banks in the previous section is not contradicted by the larger fresh-query charge.
