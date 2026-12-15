@@ -1,0 +1,3 @@
+# One allowed edge repair restores the first gap of selected blocks
+
+[Exact width spectrum and parity census](https://github.com/eliottcassidy2000/math/blob/c48b97f1d8e0490c9e4b2621dc4bb32beb2c0d6f/research/gilbreath_wide_band_restored_color_width_spectrum_and_prime_screen_20261215.md). The shifted right-edge spectrum can restore only the first absent point of a block indexed by an odd integer, and the other parent's budget makes the two exterior flags turn on at different widths. The single-flag widths have asymptotic density 1/16; this is model parameter density, not prime-window frequency.
