@@ -1,0 +1,3 @@
+# Two local quotient witnesses need not be one
+
+In Project 11 M42316 the two certificates require the same residual F−hQ to vanish along Y and X+Y separately. A common Q would make the residual divisible by the product of the two powers. When that product has degree too high, the residual must vanish, requiring h|F. The released lemmas do not demand that shared witness. In a free auxiliary interpolation model, joint jets force a sharp binomial leading-coefficient height even though each jet has small entries. [Full source comparison, example and replay](https://github.com/eliottcassidy2000/math/blob/7d19fc5e5fe37f72e5a0bcd5873d0c77287694fe/research/project11_two_axis_jet_interpolation_sharp_leading_height_20261215.md).
