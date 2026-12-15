@@ -1,0 +1,3 @@
+# Cyclic contact faults are exact cut costs
+
+Two-arc product readings recover vertex signs up to their common reversal. Distance on any weighted query bank is its minimum cut. Edge-disjoint path majorities correct every error/erasure pattern below that distance. On the five-label Petersen boundary, one erasure costs 11 contacts freely, 12 with C3 symmetry and 15 with C5 symmetry. Repeated reads give complete formulas for every distance target. This is not the four-arc switching seam code. [Proof](https://github.com/eliottcassidy2000/math/blob/49f29cb07d5f149072c9b72b319537240d5356bf/research/heraclitus_petersen_contact_exact_fault_budgets_cyclic_banks.md).
