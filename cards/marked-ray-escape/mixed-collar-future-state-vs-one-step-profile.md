@@ -1,0 +1,3 @@
+# Use future distinguishability to minimize a marked register
+
+An exact current output or even every one-letter output need not be closed under gluing. Carry a boundary edge and merge states only if every admissible continued test agrees; a distinguishing word refutes an illegal merger. One mixed Gilbreath collar has twelve minimal states, nine one-letter exact response profiles, and a shortest length-two separator for a pair tied by every length-one read. Four adaptive cap experiments identify the state; computing it from the original bits costs five raw XORs. [Proof and exact replay](https://github.com/eliottcassidy2000/math/blob/0e2f151f8820f4027de54d3046d38041213e48f4/research/gilbreath-mixed-collar-minimal-continuation-state.md).
