@@ -1,0 +1,3 @@
+# A single slack unit can turn many raw lifts into a two-site exclusion
+
+[288-gap certificate and exact replay](https://github.com/eliottcassidy2000/math/blob/ca1a4265a31628080a648e65857e6e64c394c73f/research/gilbreath_288_mod192_one_checksum_exact_hot_support.md). Two anchors and mod 192 place one spare unit on any of 545 raw gaps. Only two placements create new hot support; one checksum on those two gap lengths keeps every safe lift. The two bad placements move disjoint label intervals, explaining why a single exact-label or local wheel test cannot replace that paired checksum. The result is for one finite fixture and supported fold band.
