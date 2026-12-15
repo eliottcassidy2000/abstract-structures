@@ -1,0 +1,5 @@
+# Shared commutator, square phases and the comparison fiber
+
+For binary cube translations, preserving a common commutator is not the same as preserving every square phase or the signed return maps. A scalar bank with common nonzero commutator needs d−1 charts; a tensor product of two identical projective actions loses the marked commutator since the central signs multiply. See [exact chart covers and tensor obstruction](https://github.com/eliottcassidy2000/math/blob/c8487f3327563ace11beaf8ee5fe2b4d80443f67/research/tournament_cube_common_commutator_cover_and_tensor_loss_20261215.md).
+
+A common real symmetric comparison fiber is a different resource. For a commutator of rank 2s, the minimal rank after choosing the square signs is 2^s(d−2s+1); fixing the signs may double this. The exact test is an affine character span on the radical involutions. See [the marked rank table](https://github.com/eliottcassidy2000/math/blob/c6f7351cc81649e0072a4e93f9079a1340aeffae/research/tournament_symmetric_projective_fiber_exact_rank_20261215.md). Neither statement implies Chowla cancellation or identifies an arithmetic descent map.
