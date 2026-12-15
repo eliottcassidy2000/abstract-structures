@@ -1,0 +1,5 @@
+# Signed critical-group reports from labeled deletions
+
+The [proof](https://github.com/eliottcassidy2000/math/blob/1a66224798a77d404a03aa6f2dd6b0f27d4240f3/research/gauss-nine-clock-petersen-torsion-deletion-code.md) uses the kernel of the Laplacian modulo p, then removes the free constant before applying the Bockstein. The critical p-torsion of KG(p+1,2) becomes symmetric zero-sum star data. A deletion report is its named row modulo constants, transported to KG(p,2). The common offset is selected by the triangle-cocycle rule. The smallest nonzero ambiguity fills a tetrahedron by its three opposite edge pairs. At p=5 two Petersen reports are independent, three recover all eight directions, and one genuine triangle compatibility relation distinguishes actual gluing from pairwise checks. The scalar sign is retained even though deleting zero support or projectivizing cannot read it.
+
+Related: [integral reflection vs graph torsion](./gilbreath-width45-petersen-edge-integral-gluing-and-nine-quarter-torsion.md), [endpoint signed transport](./open-cyclic-cut-endpoint-sign-tariff.md).
