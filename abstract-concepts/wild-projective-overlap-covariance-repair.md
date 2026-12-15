@@ -1,0 +1,5 @@
+# Covariance repairs the whole projective multiplication table
+
+Give the marked overlap an exact scalar 2-cocycle and compatible semilinear eigencharacters. Trace-project the arms into their exact eigenspaces before correcting multiplication. The twisted translate c(g,h)D(gh)D(h)^−1 stays in the same marked eigenspace. Averaging it across h makes the next defect a covariance of small errors, so the digit depth doubles after subtracting twice the group-order valuation. The resulting exact table keeps its projective commutator signs and powers; independent single-arm corrections do not. The group-order cost itself is sharp in a cyclic rank-one example at large precision, though the sufficient threshold is not asserted sharp.
+
+[Proof and replay](https://github.com/eliottcassidy2000/absolute-shtuka/blob/90eaac32161b3b44addae54c087bfdf5ebd6330c/notes/wild-projective-table-ramified-repair-20261215.md). The exact marked table is an input; it is not supplied by a mere adjoint action or a scalar rank read.
