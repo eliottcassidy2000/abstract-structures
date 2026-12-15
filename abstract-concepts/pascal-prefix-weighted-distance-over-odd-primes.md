@@ -1,0 +1,3 @@
+# Pascal prefix codes: digit groups as small Reed–Solomon cosets
+
+The binary pair rule generalizes to p sites. Complete low Pascal blocks give independent lower polynomials per group. A nonzero leading digit forces degree q, so the weighted support minimum is the sum of the p−q cheapest weights; put the q roots at the costliest sites. This gives an exact recursion for uneven distance and a min-sum decoder for fixed p. Complement widths are dual on the same labels by digitwise orthogonality. Only the binary specialization automatically represents signed Gilbreath tie equations. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/98227f0aa42c78438a33a6464a868dc3f3ad2300/research/pascal_prefix_codes_odd_prime_weighted_distance_and_min_sum_20261215.md).
