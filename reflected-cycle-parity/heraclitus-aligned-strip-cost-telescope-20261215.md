@@ -1,0 +1,3 @@
+# Aligned strips, endpoint potentials, and sharp long-run costs
+
+[Exact example](https://github.com/eliottcassidy2000/math/blob/6f7379e43016fc6a0324541271c9109ec6a8806a/research/heraclitus_gilbreath_restricted_alphabet_sharp_hole_rate_20261215.md). Local folding preserves isometry on each g-strip. Sum an oriented traversal at each emission: reversal affects only one endpoint potential, which cancels along a path. Reachability from the standard strip is reversible by the same alphabet, so every strip mean is attained. The result forgets the order of future centers after a reset, not the aligned coordinates.
