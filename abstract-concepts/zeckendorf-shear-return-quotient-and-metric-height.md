@@ -1,0 +1,9 @@
+# Zeckendorf shear return: quotient versus marked height
+
+The [third-unit calculation](https://github.com/eliottcassidy2000/absolute-shtuka/blob/42a979e9efb9ef47a4ee6e0972d25767f07dbf2c/notes/zeckendorf-third-unit-orbit-and-height-slope-topology.md) gives one marked shear z=[φ²⁴] in the old image T of 13 and β=2φ⁸−1, not three independent axes.
+
+At precisions t≥3 and s≥1 the order of z is 2^max(t−4,0) · 3^max(s−2,0). The first valuations follow from φ⁶=1+4(2φ+1) and φ⁸=13+21φ; repeated squaring or cubing raises each valuation one at a time.
+
+For t≥6 the dyadic part of T/⟨z⟩ is C₈ × C_(2^(t−3)); for s≥2 its ternary part is C₃ × C_(3^(s−1)). Indeed, put d=2^(t−2). Adjoin the relation (a,b) representing φ²⁴ to the old columns (d,0) and (d/2,d). The ratio of φ²⁴ to its conjugate is φ⁴⁸, giving valuation five after subtracting one. The corresponding β ratio gives one for odd b and v₂(b)+2 for even b, so v₂(b)=3. Also φ²⁴≡βᵇ≡17 mod 32; thus 8 divides a. The entry gcd is eight, and the order of the quotient is 2ᵗ by the return period. At 3 the two old axes identify z with 3 times a primitive vector at the old precision, as its first nonzero digit is exactly at valuation two (lift a level when s=2).
+
+The quotient and period do not give the height: the exact remaining question is the covering by short integer moves along this particular marked orbit, thickened by the old two-generator height ball. Comparable failures of quotient-only data occur in the [circulant tournament symbol](https://github.com/eliottcassidy2000/math/blob/0b075953d7ac3ad71e5782c0891de7294caa66b9/01-canon/theorems/THM-125-constant-symbol-matrix.md) and in [odd-scaled linking forms](https://github.com/eliottcassidy2000/math/blob/00090ed4fb54bfa322bb67c18a5d941c3d458beb/05-knowledge/results/session39_signed_phases_and_prime_cylinders_20261023/linking/README.md). This does not check the infinite prime tape or construct an absolute shtuka.
