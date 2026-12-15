@@ -1,0 +1,3 @@
+# Graded row thresholds already in the released abc box
+
+[Proof and original Lean lines](https://github.com/eliottcassidy2000/math/blob/e9363f613e7c1ac14dd23089eb7b1388f5e75c1a/research/absolute_shtuka_abc_actual_box_nested_derivative_profile_integrated_budget_20261215.md). P.M71548 gives each row weight s its own ideal J_(c+s); no new reads are needed. The determinant preserves their product, and the prime-target derivative argument adds 2δ−s per selected row. Over the released cutoff this strictly improves the single common order δρ. The norm degree stays fixed. The one-step paper argument has not been propagated through final parameter choices or built in Lean.
