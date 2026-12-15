@@ -1,0 +1,7 @@
+# Joint Petersen guards → overlap-component surcharge
+
+[Source-side local diagnostic](https://github.com/eliottcassidy2000/absolute-shtuka/blob/main/sources/riemann-two-restricted-supports-petersen-overlap-charge.md) · [Nine-clock calculation](https://github.com/eliottcassidy2000/math/blob/94ecbf37081fc05051883b0a649203d2ada1726d/research/paley-nine-joint-seams-and-six-comparison-guard-budgets.md) · [p²qr divisor chart](https://github.com/eliottcassidy2000/math/blob/eedf3fb133353d33e16d871f661422a03a7b42a3/research/petersen-p2qr-divisor-complement-exact-edge-defect.md).
+
+In a connected allowed-pair graph, two overlapping connected supports cost one comparison beyond a global tree for each extra component of their *allowed* overlap. The intersection of two Petersen guards in the nine-clock is three matching edges, so the shared bank costs 16 rather than 14. For six guards the exact cumulative budgets are 14,16,18,20,23,27; the four-guard case additionally needs separately counted bridges. In a uniform single tree the two guard events are mutually exclusive, even though each event has positive marginal probability.
+
+On the arithmetic side, the 10 proper divisors of p²qr permit a marked chart on Petersen with q/r exchange acting genuinely, but divisor complement forces four extra adjacency edges. F=U+S is a disjoint union only after tagging the repeated prime contribution. Use this entry when equal counts, nonempty intersections, or locally passing guards look like permission to glue. The finite comparisons do not assert a global shtuka.
