@@ -1,0 +1,5 @@
+# Zero total is not the same as invisible
+
+[Proof and exact cofactor replay](https://github.com/eliottcassidy2000/math/blob/04b98ac1cbeb5057fc46922abc6570a5e70c3dac/research/ramanujan_blind_rotation_coboundaries_and_petersen_divisor_marks.md). A q-periodic zero-total filter kills complete rational grids. An irrational rotation sufficiently close to an infinite chain of such grids supports uncountably many nontrivial interval lengths giving bounded spatial mean-square discrepancy for every zero-total filter. This explains why the blind convergent hypothesis cannot be discarded by a general rotation argument. Named rank-one Berggren angles still require arithmetic.
+
+The dual finite test is the Petersen deletion in the nine-clock. Under connected retention its signed variance on ten pairs is (1/2)I−HᵀH/36 on zero-sum weights, with two positive rates 5/12 and 1/2. The archived F=S+U divisor decoder picks out an actual three-edge star in the underlying K5, not the triangle of three Petersen neighbors. The two landings have distinct distributions despite equal cardinality and mean. Keep support constraints, first moments, and injectivity of signed readouts separate.
