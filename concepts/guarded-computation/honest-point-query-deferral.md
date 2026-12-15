@@ -1,0 +1,9 @@
+# Honest point-query deferral
+
+A certificate has already spent the error budget. A cheap query asks for equality to one named candidate and a second family of honest binary tests separates every pair of candidates. Then equality queries do not improve optimal worst-case read cost, even with a fixed batch limit.
+
+Defer the named candidates in each batch into the surviving broad-test signature class. They can be tested in parallel with the next batch; only the negative-point branch needs its old continuation. At the last batch, keep the broad tests and split unresolved classes by more broad tests. Each split increases the number of distinguishable classes by at least one, so the number of named tests paid for by the old strategy covers all replacements.
+
+For two omitted trees the broad tests are edge cuts. The full product gives an exact sum of two independent bounded-batch searches; sparse cross-edge masks retain point elimination but lose that sum, and the final panel can already be NP-hard to optimize. For a path of a vertices the R-batch optimum is min(sum(s_i−1): product(s_i)≥a). Compare Gilbreath's cyclic audits: intervals can give two signature changes per test, whereas the forest path thresholds add one interval each.
+
+[Batch-deferral proof](https://github.com/eliottcassidy2000/math/blob/6ff257167764ccb5dfc20964410b0c076edf78c7/research/bott-mixing-tree-product-point-rereads-never-help.md) · [Same-batch replacement proof](https://github.com/eliottcassidy2000/math/blob/575554aaec6d375b4c74300d12a777f57c6db9a9/research/bott-bounded-feedback-point-reread-elimination-and-product-law.md) · [Sparse final-bank hardness](https://github.com/eliottcassidy2000/math/blob/2953edce21c7d07c6194dfbdc81e9a6104367329/research/bott-sparse-mixing-final-bank-cut-only-and-np-complete.md).
