@@ -1,0 +1,7 @@
+# A single dense wheel excludes extreme CRT translations
+
+**Carrier:** nonempty allowed residue sets at pairwise coprime prime wheels with product P. **Readout:** the least positive CRT representative M. **Local invariant:** at one wheel q, c residues are allowed. Fix any permitted residue tuple at the other wheels. Its least positive representative is ≤P/q, and its next q−c increments of size P/q cannot all miss the q-wheel: every residue is visited once. Thus M≤(q−c+1)P/q. The bound for given q and c alone is sharp: all other wheels can require zero and the q mask can reject the first q−c positions in that progression.
+
+This gives an exact filter for upper tails in a scale law. If a scale makes a wheel inactive (grouping its scale and translation factors by forced divisibility), that wheel no longer qualifies as dense. One must filter on actual active wheels, not only on mask sizes at unit scale. In the [mod-eleven tent](https://github.com/eliottcassidy2000/each-problem/commit/a7043232334209116dcd52a1bd08535f71f2b075), any active q≥11 caps the translation at 8P/11, so the largest two distinct values live on a 105-residue slice. This method does not infer consecutive-prime occurrence; the [finite prime census](https://github.com/eliottcassidy2000/each-problem/commit/617f5af82605d4a740a2bd0d355a18af5b621d58) is separate.
+
+Related: [shape dictionaries](wheel-scale-lower-envelope-shape-basis.md), [CRT guards](dickson-consecutive-prime-packet-crt-guards.md).
