@@ -1,0 +1,3 @@
+# Rank stagnation need not mean modular stagnation
+
+[Original Project 11 example](https://github.com/eliottcassidy2000/absolute-shtuka/blob/fe852edeb881559df269dc8700b24ade6b302bde/sources/heraclitus-project11-depth-one-all-stage-rank-certificate-20261215.md). Carrier: ascending linear output spaces of a recursive witness system. Keep rising stages, and verify each removed no-change step by comparing dimensions of nested projected kernels on a single prime set. The rank quotient is exact under reduction away from its four determinant witnesses. This bounds the presentation, not an integral solution vector.
