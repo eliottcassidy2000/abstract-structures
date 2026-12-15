@@ -29,3 +29,7 @@ console.log({short,extended});
 ```
 
 Thus the literal chart gives two quite different decoders: binary endpoint syndromes on K5 and ternary perfect decoding after a one-slot extension of the common-offset quotient. The perfect code is not obtained by simply reducing the binary syndrome matrix modulo three.
+
+## Protecting all six original labels
+
+Set the extra symbol a equal to the sixth label x₆ and transmit (Bᵀx+a v,a). The pair (Bᵀx,a) contains all six labels, because the first component loses exactly the common offset and the second supplies it. Thus the extended decoder corrects any two corrupted slots and then recovers all six labels, not just the offset quotient. It necessarily changes some old reports: preserving all ten old slots and appending the bare anchor gives distance one between messages differing only by a common offset. In any linear scheme with this anchor and only one extra slot, the offset-only direction must affect at least four old reports to reach distance five. The explicit vector v changes exactly four, so its support size is optimal.
