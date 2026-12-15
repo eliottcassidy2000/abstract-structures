@@ -36,3 +36,25 @@ At p=7 the B scalar is −1 and the A scalar is 4, an order-three element modulo
 For example the A,A,B word has forward marked guard 4³|d, so the minimal parameter after the 5 and 7 wheel is d=2240. The four center functions, as multiples of an integer k≥1, are 13440k,30240k,68040k,51030k. The eight linear flank functions are locally admissible at every prime: 2,3,5,7 are cleared by those centers, and any prime ≥11 rules out at most eight residues. Admissibility is not an infinitude statement or a Fermat square witness.
 
 Finally, the factorization arithmetic here retains ordered guards and physical source labels. A matrix-multiplication tensor contraction retains shared indices in a different model; equal endpoint scalar and equal local odds are not license to replace those indices or to infer an exponent.
+
+## An actual prime witness detects the word order lost by the product
+
+Set k=195286, so d=437440640. Using the same initial parameter and the same multiset of blocks, all three words have the same endpoint. Their twin-sandwich centers are:
+
+| Word | successive centers | exact flank verdict at differing centers |
+|---|---|---|
+| AAB | 2624643840, 5905448640, 13287259440, 9965444580 | **all eight flanks prime** |
+| ABA | 2624643840, 5905448640, 4429086480, 9965444580 | the differing flanks have factors 263 and 229 |
+| BAA | 2624643840, 1968482880, 4429086480, 9965444580 | first differing flanks have factors 11 and 71; next have factors 263 and 229 |
+
+This is an actual-prime separation of the marked word orders, not just an admissible local example. The finite replay uses exact trial division after a prime sieve, which finds this as the first AAB hit in the family d=2240k.
+
+```js
+const cap=195286,coeff=[13440,30240,68040,51030],ps=[];
+for(let p=2;p<1500;p++){if(ps.some(q=>q*q<=p&&p%q===0))continue;ps.push(p);}
+function pow(a,b,p){let r=1n;for(;b;b>>=1n){if(b&1n)r=r*a%p;a=a*a%p;}return r;}
+const dead=new Uint8Array(cap+1);
+for(let p of ps)for(let c of coeff)if(c%p){let a=Number(pow(BigInt(c%p),BigInt(p-2),BigInt(p)));for(let k=a;k<=cap;k+=p)dead[k]=1;for(let k=p-a;k<=cap;k+=p)dead[k]=1;}
+function prime(n){if(n<=1n)return false;let t=n-1n,s=0;while((t&1n)===0n){t>>=1n;s++;}for(let a of [2n,3n,5n,7n,11n,13n,17n]){let x=pow(a,t,n);if(x===1n||x===n-1n)continue;let yes=false;for(let j=1;j<s;j++){x=x*x%n;if(x===n-1n){yes=true;break;}}if(!yes)return false;}return true;}
+let seen=0,ans=null;for(let k=1;k<=cap;k++)if(!dead[k]){seen++;const x=coeff.flatMap(c=>[c*k-1,c*k+1]);if(x.every(y=>{for(let d=2;d*d<=y;d=(d===2?3:d+2))if(y%d===0)return false;return true;})){ans={k,x};break;}} console.log({seen,ans});
+```
