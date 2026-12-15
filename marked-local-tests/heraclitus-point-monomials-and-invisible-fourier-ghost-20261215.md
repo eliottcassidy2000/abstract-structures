@@ -1,0 +1,3 @@
+# A marked point can be faithfully read while a whole row is invisible
+
+[Source point](https://github.com/eliottcassidy2000/absolute-shtuka/blob/c24e41659fb1ede9c17906b368f9bb63c840f5fd/sources/heraclitus-project11-exact-marked-precision-converse-20261215.md): inverse via translates of powers of one digit. [Cyclic row](https://github.com/eliottcassidy2000/math/blob/66f66039a245dc563c106281c8c4c63327582de8/research/heraclitus_cyclotomic_integer_point_observability_and_ghost_20261215.md): Newton factors and a finite list of observable scalar evaluations. Even all such evaluations kill the hidden ideal. Identifying the two carriers would falsely infer a joint marked seam from coordinate precision.
