@@ -1,0 +1,5 @@
+# Antipodal feedback → last-claimed-pair rule
+
+A shallow report names the pair. Each deep phase also names the pair and some phase splits each named pair. Choose the next phase to split the last claimed pair, without trusting the claim. For two states in the same pair, every common-correct symbol after the first must be preceded by a symbol wrong for both. The resulting error ledger gives the exact total and deep budgets 2f+q+2 and 2f+q+1. The digit-seven p=17 antipodal fiber realizes the hypotheses. This controls the retained inverse-quotient states, not the permanent inversion ambiguity or a latency deadline.
+
+[Proof and minimax check](https://github.com/eliottcassidy2000/math/blob/5e02455e32f41a561b3ee209adf71499b8d2545e/research/ramanujan_fermat_antipodal_adaptive_one_shallow_exact_total.md) · [original fixed and adaptive depth analysis](https://github.com/eliottcassidy2000/math/blob/ccf3de6fa18dfee09db55f251481472bf1631f29/research/fermat-equal-present-two-lag-sharp-antipodal-transition.md).
