@@ -1,0 +1,3 @@
+# Optimizing omissions is not the same as exhausting a label
+
+Omitted phase capacity forms a linear anticode. A projective line yields one extra effective omission at a first threshold, but a full-label nuisance bonus can make the previous packing better. The exact first band is a maximum over those two constructions. For unit capacity, spread-separated simplex blocks reach the antiGriesmer bound without repeated physical labels. [Proof and formulas](https://github.com/eliottcassidy2000/math/blob/98ab3fd4d0bcf94f471ffe173adbee51521a9a4d/research/project11-polynomial-calibration-anti-griesmer-first-beyond-q.md).
