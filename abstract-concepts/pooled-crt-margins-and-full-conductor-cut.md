@@ -1,0 +1,7 @@
+# All proper CRT marginals can miss a marked cut
+
+- **Carrier:** histograms on a product of local unit sets, with one marked joint subset A. A report can give the entire histogram after dropping any nonempty set of axes.
+- **Exact hidden space:** tensor of the zero-sum spaces on every axis. For squarefree prime modulus this is the subspace of character conductor equal to the whole modulus. In paired local coordinates, a full Boolean checkerboard unwinds to zero on every proper margin.
+- **Failure at an actual target:** on Gilbreath’s synchronized 255,255 wheel there are two integer histograms with agreeing proper margins but opposite answers to the exact cutoff, differing by one in the marked count. This is a synthetic readout counterexample, not consecutive-prime realization.
+- **Transfer:** adjacent to [paired tournament gates](paired-arc-four-type-gates-and-hidden-return-clock.md) and the [rotating XOR masked experiments](https://github.com/eliottcassidy2000/math/blob/a3f86c5b54e5fcc719b5e3ac84372fa840a7b65e/research/reconnection-rotating-binary-circuit-exact-tv.md). The higher-order obstruction transfers as a kernel test; their urn probability law does not transfer to primes.
+- **Needed mark:** direct count in the joint subset or a full-conductor bound. [Proof and exact replay](https://github.com/eliottcassidy2000/math/blob/4dd774611c0b89c342007abcd00ab46bfb6f84ab/research/gilbreath-full-conductor-blind-spot-in-proper-wheel-margins.md).
