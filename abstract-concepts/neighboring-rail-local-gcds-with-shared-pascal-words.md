@@ -1,0 +1,3 @@
+# Share Pascal computation, not the window gcd
+
+Keep an integer XOR word at each Pascal address. Bit v₂(g) of that word is the normalized parity for its own window gcd g. The neighboring endpoint needs only the cumulative XOR identity X_(E+1)(h+1)=X_(E+1)(h) XOR X_E(h); keep separate suffix gcds and range caps. This is an exact sharing rule for per-window parity screens, not reconstruction of numerical heights or the prime-2 wall. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/0fb0a5a3bd2a3bb26adff093d4d72504557caa17/research/gilbreath_neighboring_rail_gcd_parities_one_word_pascal_transform_20261215.md).
