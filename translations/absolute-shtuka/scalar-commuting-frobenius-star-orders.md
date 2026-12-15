@@ -1,0 +1,7 @@
+# A shared center supports different commuting Frobenius collapses
+
+The [single-map obstruction](scalar-three-node-frobenius-gluing-test.md) is not the λ-ring condition. The finite scalar comparison of the marks 0,2,3 supports ψ₂ and ψ₃ separately: collapse the 2- or 3-satellite onto the common center. They commute, and the largest integral order supporting the fixed rational actions is precisely the order with the two marked congruences. Only evaluation at the center commutes with all actions.
+
+**Transfer:** for a star with congruences x_i≡x_0 mod m_i, use the collapse of satellites whose m_i are divisible by the operating prime. This defines a torsion-free λ-structure. The maximal order for those rational operations has radical m_i at each satellite. In a different direction, the [face-order construction](https://github.com/eliottcassidy2000/math/blob/6f44e94172e436d2b1dfec45404438d9cf50f1a8/research/project-zeros-scalar-commuting-frobenius-face-orders.md) generalizes the distinct deletion operations to simplicial complexes. These facts separate the adapter quotient, faithful integral order, and evaluation naturality; they do not lift the projective endpoint or construct an absolute shtuka.
+
+[Proof, explicit λ-series, and maximality](https://github.com/eliottcassidy2000/math/blob/06ba76ad8943796779b7dd1378102f807b82f155/research/project-zeros-three-node-commuting-frobenius-lambda-structure.md).
