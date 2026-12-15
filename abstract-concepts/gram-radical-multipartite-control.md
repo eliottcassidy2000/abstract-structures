@@ -1,0 +1,3 @@
+# Multipartite Gram control via radical supports
+
+[Proof](https://github.com/eliottcassidy2000/absolute-shtuka/commit/beeb6b8a0734d8ce3c1d36ff54d8bf950a1a4f88). Cross-part edges span the residual symmetric block exactly if no nonzero radical vector is supported in one part. The dual-block argument preserves the actual marks, and the Schur map lifts a selected control basis digit by digit. In the rank-three conic family the minimum radical support is four, so each part contains at most three vertices: K3,3 is the last bipartite full-control bank and a K5 gives a minimal unrestricted bank at seven vertices. This is a scalar chart criterion, not Kuratowski's theorem or a global shtuka construction.
