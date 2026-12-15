@@ -1,0 +1,3 @@
+# Cyclic derivative closure and the requested column
+
+Carrier: a labeled polynomial coefficient lattice over k[[u]], with preceding derivative T and T^p=∂_x. Operation: complete the integral span under all iterates, split lower residues by explicit projectors, keep the target coordinate as an augmented column. The quotient over k[[u^p]] gives multiples-of-p Smith orders, but the individual scalar cost needs the extra column. This is a two-coordinate model and does not preserve a bounded source budget automatically. [Proof and counterexamples](https://github.com/eliottcassidy2000/absolute-shtuka/blob/3a5e3d90891fdba6087481b2b5fd8fb91b306edc/sources/heraclitus-project11-preceding-derivative-integral-closure-Cartier-20261215.md).
