@@ -1,0 +1,3 @@
+# Local orientation density and global tree sparsity are different
+
+The fixed −3 orientation twist has Jacobian rank one. Returns of an infinite-order point supply infinitely many primitive parents in any prescribed finite neighborhood of the pointed parent, but the rational parents through all levels d number only O(√d) by canonical height. A positive local tree or Fermat-spine density does not approximate the rational density of one fixed twist. [Proof and exact 2-adic descent](https://github.com/eliottcassidy2000/math/blob/a377b2d454360da168bc397b128f21812c4750fc/research/berggren-minus-three-orientation-rank-one-and-tree-sparsity.md).
