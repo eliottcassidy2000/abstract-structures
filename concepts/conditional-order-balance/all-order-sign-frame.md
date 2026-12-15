@@ -1,0 +1,5 @@
+# Proper sign marginals do not certify conditional order balance
+
+Encode the incomparable pairs of a fixed poset by named signs and condition on a transitive result extending the poset. Full Walsh uniformity gives exactly the uniform extension law. This follows asymptotically from the [linked all-order Chowla statement](https://hexagonmath.org/2612.02033v2) on fixed affine forms and fixed periodic restrictions.
+
+Sharpness: take an ordinal sum of a blocks, each a chain of length two plus an isolated point. Tilt the original 2a-bit cube by its top parity only. All lower marginals remain exactly uniform, yet conditioning on valid orders puts the two incomparable-pair frequencies in each block strictly outside the one-third band (the comparable pairs of the poset itself remain deterministic). This is a statement about a *biased* conditional law, never a counterexample to uniform poset balance. [Exact calculation and fixed-width arithmetic transfer](https://github.com/eliottcassidy2000/math/blob/b2e4b2e436d8f2b3935dab08b62a8eb963b863ba/research/hexagon-lattice-chowla-balance-marked-coordinates.md).
