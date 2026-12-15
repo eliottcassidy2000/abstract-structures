@@ -1,0 +1,5 @@
+# A geometric binary form needs only two fixed-axis carry jets
+
+[Explicit identity, outer-window proof, and 12,985 coefficient checks](https://github.com/eliottcassidy2000/math/blob/d3dbf5e66509a1591cce9857846e06d52bbb05de/research/roth_geometric_binary_forms_two_jet_fixed_axis_repair_20261215.md). For f=1+t+⋯+t^d, use the difference of two logarithmic derivatives coming from (t^(d+1)−1)/(t−1). A degree-2d+2 polynomial combination of DL and D²L collapses to ((d+1)²−1)t f². It gives a repair uniform across all rational unit slopes and every prime p>d+2, with no extra form-dependent blocker. A single positive-order bank through order one cannot do this; any fixed scalar combination fails, even with more orders.
+
+The combined mark and its nonzero derivative fit the original outer window in the degree ≥3 source case. The value-constant still need not agree across primes: at t=1 the second multiplier has factor t^(d+1)−1 and the first Euler jet vanishes, so the repaired value is still −(d+1)q_p(d+1), whereas its derivative has one rational formula.
