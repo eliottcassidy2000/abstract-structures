@@ -1,0 +1,3 @@
+# Preserve an entire incidence pattern, then spend the tail selectively
+
+A projective reflection fixes the external axis pointwise and maps one off-axis mark to a second with exactly the same safe joins. For adaptive comparison after an arc prefix, many nonzero replies determine paired lines, while few nonzero replies bound the zero-marker set; choose a finishing arc avoiding its secants and pair collisions. These two thresholds complement rather than replace one another. [Proof and exact small cases](https://github.com/eliottcassidy2000/math/blob/a4519813e77f629e6545035a6530b978fb226e58/research/project11-rank-three-fourth-fixed-and-general-fresh-finisher.md).
