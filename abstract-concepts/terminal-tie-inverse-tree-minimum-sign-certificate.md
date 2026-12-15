@@ -1,0 +1,3 @@
+# A terminal tie has a finite inverse tree; sparse signs hit its competitors
+
+[Proof and exact prime-prefix census](https://github.com/eliottcassidy2000/math/blob/0d79b35d0f6c7bef3b0eba25203eb476a0bdd737/research/gilbreath_terminal_tie_minimum_sign_certificate_20261215.md). Filter the inverse branches by an exact forward reachable half-line, then keep only signs that distinguish every competing initial gap. This reduces the conditional certificate to a finite hitting set. It does not produce the original tie or settle the Gilbreath wall.
