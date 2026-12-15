@@ -1,0 +1,5 @@
+# The first nonzero Roth carry jet can be fixed before the prime
+
+[Proof, source-line audit, and 2,038 exact checks](https://github.com/eliottcassidy2000/math/blob/6a9336d912b96da9889413cc431091cc9599a015/research/roth_terminal_nonzero_carry_jet_fixed_before_prime_20261215.md). For fixed integral F,x,y set h(T)=F((1+T)x,y), N=h(0), and B=N(1+T)h'−h'(0)h. If F is nonmonomial, B has first nonzero coefficient b at order r≥1. Excluding the primes dividing xyNb fixes the first positive carry-jet order r+1 and its scalar −b/((r+1)N) over every remaining sufficiently large prime. Both numerator and denominator are nonzero there. The extra exclusion fits the released selector's blocker-height bound.
+
+**Membership:** place the carry in the outer multiplier of the unit powered-head witness, then use the exact Witt flow. The original terminal allowances admit the coefficient through d+1; this is one value across primes at a fixed point, not a common Witt row or lattice. Multiplying F by a named axis monomial changes the raw scalar by its value, but not its jet index or normalized scalar, even though the boundary Smith profile can change.
