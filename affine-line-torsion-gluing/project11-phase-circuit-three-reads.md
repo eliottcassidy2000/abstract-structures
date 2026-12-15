@@ -1,0 +1,7 @@
+# Phase circuits detect what pairwise intersections lose
+
+[Actual mod-25 chart, proof and replay](https://github.com/eliottcassidy2000/math/blob/1083926c141a13bbb23cdaae61accefe9722a725/research/project11_actual_frobenius_offset_three_named_reads_20261215.md). After pulling the five phase equations back to one lift coordinate, all pairs agree on the same affine normal, and after removing invisible directions one sees five lines with distinct slopes. The only three-way intersections are the two opposite triples on the central line. This differs from the [line-code torsion ledger](README.md), where a consistent set of binary comparison relations is the data one obtains directly.
+
+A named three-phase contradiction is a relation of covectors with nonzero sum of offsets; shifting all origins together cannot remove it. For one lost reply, read each of the four noncentral phases in a common transverse complement. Every surviving triple is incompatible, and including the center creates a compatible triple after a deletion. The [relative junction observer](https://github.com/eliottcassidy2000/math/blob/92a9780bda2a72179e78c91cb38b08f09d419dee/research/project11_frobenius_five_line_hinge_two_named_reads.md) uses a different interface: its inputs are the already-computed triple junctions rather than answers at declared phases.
+
+**Scope:** actual finite fourth-defect chart; neither a Lean pivot nor an arithmetic descent.
