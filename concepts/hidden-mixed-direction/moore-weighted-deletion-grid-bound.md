@@ -1,0 +1,7 @@
+# Preserve the weighted charge on named integer grids
+
+A projection may preserve more than one linear moment even when it loses the original integer coordinates. Split its residual into the actual affine grids by the physical multiplicity j. Then add linear terms known to vanish globally before taking the minimum cost on each grid. A polynomial minorant in j restores a common certificate from the available moments, without independently choosing an incompatible lift on each layer.
+
+[Exact degree-57 conditional example](https://github.com/eliottcassidy2000/math/blob/f895edcab2b0bf602dd021268d4dd5a5a88beb9a/research/moore57-projected-integer-grids-weighted-charge-774.md): the residual eigenvector vanishes on the independent mover set. Each mover forces a zero neighbor sum, so weighting the deleted residual by the number j of movers hitting it gives zero. The three multiplicity moments and a quadratic minorant bound the entire integer square loss, ruling out residual order 775 at the first imposed budget. This refines [the original two-layer rounding](https://github.com/eliottcassidy2000/abstract-structures/blob/5da11ad4c0b659cdee1e4625d69414f719b18617/abstract-concepts/moore57-integer-residual-after-mover-projection.md).
+
+Failure test: if the same zero charge is not valid for the *actual held comparison*, adding it is not legitimate. This is a finite certificate and does not construct the Moore graph or an absolute shtuka.
