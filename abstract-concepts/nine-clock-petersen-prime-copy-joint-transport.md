@@ -42,3 +42,9 @@ So their number has law Bern(4/5)+Bin(2,1/2)+Bin(2,9/10). A **complete** one-to-
 [-1 -1 0 -1  0  3]
 ```
 with determinant 392, out of 2000 Petersen trees. The two events cannot co-occur since their union is a cycle. The formulas concern this named chart and this conditional sample; they do not make a claim about prime values, Collatz or the quotient of unmarked spheres.
+
+## The compulsory cyclic mismatch has an exact ternary cost
+
+Compare any complete allowed transfer with the arithmetic marking by putting the two triples in the same prime order. The only complete transfers are the two 3-cycles C and C². If one reports the **difference** between the transported and original values, then the natural zero-sum lattice A₂ has basis e₁−e₂,e₂−e₃ and I−C has columns (1,−1),(1,2). Its Smith pair is (1,3). Moreover I−C²=(I+C)(I−C), and I+C=−C² on A₂, unimodular. So the two allowed transfers have exactly the same index-three integral image. Reading both still has the same kernel modulo 3; reading the sum is useless on this already zero-sum lattice. One named label coordinate removes the residual ternary ambiguity. Over F₂ and F₅ this difference model is invertible on A₂.
+
+This independent ternary obstruction comes from forcing transport away from the missing identity matching. It is not obtained by changing a weight in the face-code Gram matrix, though the earlier face-report lattice has its own index-three obstruction. In both models the choice to keep a named raw coordinate rather than an aggregate is what allows a repair.
