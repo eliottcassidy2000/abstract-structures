@@ -1,0 +1,5 @@
+# Rank-two read count and digit depth are different tree costs
+
+[All-precision menu](https://github.com/eliottcassidy2000/math/blob/23c00bac2f3aeeb3abe955cec63fe9bd6ce929cc/research/project04_rank_two_all_precision_exact_menu_antichain_20261215.md): take the minimal requirement cylinders. Count their disjoint leaves, with one extra numerical read if all leaves have the same residue direction. A rank-one univariate leading tail eventually asks for an exact projective kernel point; no distinct lift replaces it.
+
+[Fixed-family precision and order](https://github.com/eliottcassidy2000/math/blob/0f5944bef58d6a3bd23c4b6d0246aed058a6fe03/research/project04_disjoint_cylinder_precision_trie_optimal_order_20261215.md): for finite disjoint cylinder words, count the edges of their trie to get the smallest possible final precision. A fixed order pays each edge once for each block of its descendants, so restarting a subtree costs a digit even if the menu size does not change. Both identities are local module-generator results; they do not choose a pivot in the original Lean proof.
