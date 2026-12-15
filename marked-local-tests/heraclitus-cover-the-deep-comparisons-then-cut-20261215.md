@@ -1,0 +1,3 @@
+# Cover the deep comparisons, then cut
+
+A read bank can be robust against faults by many overlapping witnesses, not just disjoint odd cycles. Exact distance is the cheapest joint masking pattern. Mark a vertex cover of the costly sign constraints; conditioned on its labels, all remaining fine signs collapse to unary costs while the coarse support is optimized by a minimum cut. [Proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/1bf92c7688a88fe184f741cb0c14c69f511632cf/sources/heraclitus-signless-graph-surplus-read-distance-cut-frustration-20261215.md). This separates choosing one shared repair from minimizing each branch independently.
