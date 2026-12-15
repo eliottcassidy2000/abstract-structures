@@ -1,0 +1,3 @@
+# An extra phase can substitute for a fresh covector direction
+
+With private nuisance degree below r, clean confirmation consumes r+1 phase samples per label. One bad reply has three exact adaptive phase regimes: at r+1 phases two new directions are needed; at r+2 phases one can retest the suspect label once; at r+3 or more a second extra phase may replace the new direction entirely. In the shortest regime the fixed optimum is governed by the Hamming redundancy with distinct generator labels, not just by the query rank. [Proof and phase budgets](https://github.com/eliottcassidy2000/math/blob/d26a4b320f5e673459b46e5022ecd93082d59a09/research/project11-hidden-polynomial-calibration-one-lie-all-phases.md).
