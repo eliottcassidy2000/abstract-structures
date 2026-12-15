@@ -1,0 +1,3 @@
+# Keep an equal-rate two-exit comparison until its threshold
+
+A fixed cold corridor need not erase a hot donor. For two equal-rate exits, one cold ray is 1-Lipschitz while the other is already linear after its toll; all above-cap behavior is therefore monotone in the donor. One short threshold, not the two separate heights, is exact. Three correlated exits can give a middle pass band instead. Dyadic dilation intertwines the nonlinear absolute-difference rule exactly on separated pulses, so those synthetic three-exit obstructions survive arbitrary cold spacing. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/d12b0d73b5b2d8850ce7ea5afb0713ceebfdcfda/research/gilbreath-shared-donor-monotone-two-exit-cap-threshold.md).
