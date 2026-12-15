@@ -1,0 +1,5 @@
+# When precision and signed comparison recover the missing register
+
+For scalar Smith profiles in a matching cycle, the last collision hiding parity is a maximal excess-one subset difference after discarding a globally maximal valuation. Equal-rank vectors recover cycle count as the saturated precision slope. An unread book needs one extra query per arm outside its largest hull-signature class. [Proof](https://github.com/eliottcassidy2000/math/blob/87d61529139c9f74c7d731f4393365c5b2d46b6c/research/project11-weighted-cycle-last-precision-collision.md).
+
+For a first transverse digit with unknown anchor, only the span of named signed seams crossing distinct residue phases reduces cost. If that span has dimension s the exact cost is 2d−s; same-phase combinations just change the pointwise covector. [Proof](https://github.com/eliottcassidy2000/math/blob/ab361a8a41b9dc7b003a409764fe47270a7271d9/research/project11-transverse-signed-seam-exact-first-digit-budget.md).
