@@ -24,3 +24,7 @@ Let S be an unordered multiset of r nonzero complex scalars. With a declared ban
 ## Hall cubic: the bad-place splitting field gives an exact conductor
 
 [Relative cubic conductors, class fields and weight-one levels](https://github.com/eliottcassidy2000/math/blob/d721bd6fce0fd6f390997fcf19c3a90e0a1895e6/research/hall_cubic_global_conductor_weight_one_and_class_fields_20261214.md): the same pure cubic gives tame inertia at 2 and a wild lower break at 3. Over the quadratic resolvent the cubic conductor has exponent one at inert 2 exactly for a 2-adic unit parameter, and exponent two at ramified 3 exactly for valuation −1. Elsewhere it is unramified. Even integer parameters supply explicit unramified cubic class-field quotients; infinitely many distinct resolvents occur in each conductor pattern.
+
+## Two copies across different strides: a projective degree screen
+
+For coefficient rank at least three, compare two distinct retained hyperplanes using one nonzero member of their intersection as denominator. The lcm of their ratio-field degrees is the packet’s full projective degree D. Each proper hyperplane loses a different top prime-power factor of D, so spaced pairs recover at most ω(D) distinct directions in total. Pairwise success need not glue across three strides. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/c236b80e1b5f75a68e413dc93ce90bcf17387e85/research/project11_two_copy_projective_degree_direction_cap.md). This is a fixed-prime witness test, not common arithmetic transport.
