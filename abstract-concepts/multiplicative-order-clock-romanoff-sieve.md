@@ -1,0 +1,5 @@
+# A shared exponential clock is not an independent wheel
+
+For scales b^e, every unit wheel reads the same exponent modulo ord_q(b). Joint events live modulo the least common multiple of these orders. For example, 19|1+3^e forces 7|1+3^e, although the marginal densities are 1/18 and 1/6. This differs from independent prime-root residues in a polynomial scale clock.
+
+A Romanoff bound controls divisor weights without independence: combine low orders by the primes dividing ∏_(j≤u)(b^j−1), then use Mertens to bound their total squarefree divisor weight by a power of log u. Large-order classes appear at most once in the exponent range. The resulting uniform moments turn a geometric count of short shape parameters into an [actual consecutive-prime upper bound](https://github.com/eliottcassidy2000/math/blob/cd264b583ec88b35e6137bfd69b73987dde520b4/research/gilbreath_geometric_scale_romanoff_sieve.md) via the [rank sieve](prime-packet-rank-sieve.md). For bounded translations the count is O(X log log X/log^k X) on a fixed geometric ray with k labels. No lower bound or proof of occurrence is supplied; the original prime-wall question is separate.
