@@ -1,0 +1,3 @@
+# Singular volume clock: retain the next two logarithmic coefficients
+
+At the linear–quadratic tie, two named delays recover the inverse pair even when each alone loses a different collision. At odd primes at least 11 the concrete hyperbolic volume family always has a usable quadratic/cubic pair when its first slope is nonunit. [Proof and explicit ambiguity](https://github.com/eliottcassidy2000/math/blob/84a3bf5fa67beaa6598cc29bd1e24dc89b8acc67/research/gauss-fermat-symmetric-volume-nonunit-slope-two-three-return.md). This recovers the quotient, not the lost inversion sign or a global witness.
