@@ -1,0 +1,7 @@
+# Marked local compatibility is not pooled cancellation
+
+[Fermat offsets and signed rails](https://github.com/eliottcassidy2000/math/blob/ddbe6ff847a7759e4ad52f57871724ca031de1df/research/fermat-signed-idempotent-squareclass-and-rail-packet-sieve.md): the odd CRT element h with h²=1 keeps the two neighbor signs, so the matching square class is 2h. A rail makes the squareclass alternate by 3, and testing t actual conic offsets on it gives a larger-sieve exponent 2^(-t). The resonance digit at 17 starts with an eight-rung return but then grows by 17-adic lifting; this is not a topological Bott period.
+
+[Doubled four-tile gluing](https://github.com/eliottcassidy2000/math/blob/e2e25cbc0977f98c6fdb0fc7259af8c0cc259cfc/research/four-tile-double-gluing-exact-local-coupling-types.md): the labels (1,1,1,5) have trivial phase but rank-one free part when alone. Two copies admit 3,840 free gluings. Across the two named blocks the binary shadow forces either two or four mixed generators. Replacing each block with (1,1,1,1) preserves global phase and shadow counts, but a local odd spill adds two order-two factors to the cross-block quotient in the partially local case.
+
+The reusable question is whether the compatibility reads come from the same marked source. A Jacobi sign, a total phase, and an equality of two numerical ratios (e.g. 9/4) do not restore a lost CRT address, binary shadow or operator interface.
