@@ -1,0 +1,3 @@
+# For one reference, advance only on agreement
+
+[Proof and five-phase instance](https://github.com/eliottcassidy2000/math/blob/a166a85e6313ddb08b0be01e3f8be810d7ebf3e3/research/project11_hinge_adaptive_faults_and_universal_phase_budget.md). With repeated queries allowed, a distance-(e+1) fixed bank plus e+s extra attempts exactly solves one-reference verification with e lies and s erasures. The lower bound follows the reference until one competitor still fits with e lies, then switches to that competitor for e replies. This gives five instead of seven reads for one lie on the named hinge. It does not transfer to distinguishing every pair of coherent inputs or to fresh-only menus.
