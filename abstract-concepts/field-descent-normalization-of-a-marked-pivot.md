@@ -1,0 +1,5 @@
+# Field-descent normalization of a marked pivot
+
+**Carrier:** the chosen binary pivot over an algebraic closure of the selected field. **Mark:** the first surviving coefficient on a named axis, not just nonzero support. In the released proof the low-layer derivative selects a maximal residue class of head exponents modulo a prime power, retaining its coefficients. A coefficientwise linear functional then descends the form to the base field.
+
+To preserve prescribed vanishing orders, annihilate the span of all earlier coefficients. The remaining marked scalars can be assigned exactly when their proposed values satisfy their linear relations in that quotient. One leader can always be normalized; two independent leaders can both be set to 1; proportional leaders retain their ratio. This is a local normalization, not a common rational or integral packet across primes. [Source audit and exact test](https://github.com/eliottcassidy2000/absolute-shtuka/blob/9e6d1737e7d64428587927afbd9b4759e90c1864/sources/project11-auxiliary-pivot-source-coefficient-and-descent-freedom.md).
