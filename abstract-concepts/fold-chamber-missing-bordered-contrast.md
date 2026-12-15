@@ -1,0 +1,3 @@
+# A complete fold chart can lose the cap verdict
+
+**Carrier.** An ordered gap tape and its absolute-difference triangle. **Operation.** Record every sign, the gap bag, a modular chart and the maximum address. **Preserves.** The linear formula for the apex in that chamber. **Forgets.** Its value when the surviving functional sees an oriented border. **Test.** The shortest real-prime example uses four gaps, two tapes with span 62, and heights 2 and 14. The wheel-30 four-gap minimum is 206 on integer lifts only. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/420e45730e64c5edabdb5a80d64f74c84555fddf/research/heraclitus_gilbreath_shortest_complete_sign_wheel_twins_20261215.md).
