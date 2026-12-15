@@ -1,0 +1,7 @@
+# When every marked triangle lifts but their union does not
+
+**Input**: a named phase packet and a shared residue line. **Independent checks**: for each three-point face, lift an operator with one free donor and a rank-one residual kernel. **Joint check**: project both corrections to the same degree-five frame before eliminating the two chord ratios.
+
+[Exact worked example](https://github.com/eliottcassidy2000/absolute-shtuka/blob/80cebbd490f732cb9bcacb404a2a49802a96d4be/notes/project11-degree60-four-faces-no-common-witt-line.md): phases 0, 21, 27, 18 have four all-order individual lifts, but no common lift modulo 25. The missing coefficient is visible after applying the mixed difference relation delta-cubed times Frobenius to the donor. Its left side cannot have a quadratic term, but its right side has coefficient 3 on y squared. The obstruction survives allowing both corrections in the full ambient field.
+
+**Transfer test**: In a tournament chart with four marked views, regard a triangle check as an equation in the shared unknowns, not a pass/fail flag. Before treating the four triangles as one tetrahedral certificate, eliminate repeated unknowns in one frame and preserve the resulting mixed equation. A sign or orbit count attached to each triangle separately cannot substitute for that equation. This example establishes the phenomenon in one explicit local chart, not a source-wide arithmetic descent theorem.
