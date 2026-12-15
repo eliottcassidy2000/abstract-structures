@@ -1,0 +1,3 @@
+# A Witt shear has an exact blind jet depth
+
+[Source trace and proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/ad158605c268680e9d840e8f2c6a46a10b878878/notes/rational_abc_witt_shear_exact_jet_depth_and_prime_target_20261215.md). Matrix changes that first differ at Witt level s have identical formal Taylor probes below weight p^s at one common target point. At that weight an addressed Teichmüller line reads each matrix digit exactly, with an optimal observation count. An invariant first derivative or its iterate is not the Hasse coefficient that reads this digit. The same source audit identifies the target in one-coordinate elimination as a prime ideal above the derivative ideal: use the radical component law, not the nilpotent period, at this call.
