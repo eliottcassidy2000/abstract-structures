@@ -1,0 +1,5 @@
+# A cyclic norm bank splits into divisor pieces
+
+In an integral normal basis, trace to the degree-d intermediate field sums coefficients by index modulo d. Split the prime-power prefix maps and tensor by CRT. There is then a piece of rank phi(c) for each divisor c, and a report at degree d sees precisely the pieces with c dividing d. Pairwise norms down to the intersection fields capture all shared coordinates, including unequal digit budgets. A deep power ball converts multiplicative norm checks to these additive traces without an extra quotient-order loss.
+
+[Exact compatibility and fiber count](https://github.com/eliottcassidy2000/absolute-shtuka/blob/5898061c9f0adf604fa9f3c030e0baf60b841d79/sources/witt-multiple-intermediate-norms-exact-unequal-fibers.md). In degree 30, subfield degrees 6,10,15 fix 22 coordinates per digit and leave eight free. Compare [nested clock radius paths](nested-primary-clock-radius-path-closure.md): both exploit a hierarchy of subgroups, but norms here are linear marginal maps after logarithm, not semilinear actions.
