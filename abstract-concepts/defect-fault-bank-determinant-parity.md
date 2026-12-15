@@ -1,0 +1,5 @@
+# Determinant parity removes the rank-two terminal fault penalty
+
+An unrestricted fixed bank must put the full target distance on each last projective direction because a deepest prefix can be confused with its immediate parent at the same baseline. A trusted parity bit for the determinant valuation rules out exactly that type of pair. The optimal cheaper bank then needs only sibling pair constraints at the final split, even with Smith lengths still variable. With an arbitrary determinant promise, the bank jumps to the expensive regime iff any one allowed baseline has both maximal direction depth and its predecessor. Binary depth four with one wrong reply: 36 fixed reads with trusted even parity, 72 unrestricted.
+
+[Exact proof and replay counts](https://github.com/eliottcassidy2000/absolute-shtuka/blob/903464728190b6b70e7165c1755b12763e343805/notes/defect-fault-bank-determinant-parity-and-critical-parent.md). This is a finite oracle; the released selector does not supply the cheap parity bit.
