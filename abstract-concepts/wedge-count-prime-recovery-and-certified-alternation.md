@@ -1,0 +1,7 @@
+# Unmarked wedge counts versus certified quantifier depth
+
+**Carrier:** the multiplication table over Z/N modulo independent axis sign flips and swap. **Read:** only the number of positive-wedge zero cells, not their labels or coordinates. **Recovery:** apply the boundary-corrected Burnside formula at even powers N^e. The square-root seam size is then known and the normalized unfurled count is the polynomial product of factors 1+e a(1−1/p). Interpolation and rational polynomial factorization recover the hidden prime factors, after trial stripping small primes. Thus unmarking loses location but does not lose factoring information across scales.
+
+**Contrast:** adjacent multiplication diamonds have determinant 0, additive diamonds are unimodular. Independent signs respect the multiplicative zero set but not additive zeros. The first p² lift separates the clean product law from the additive carry. A geometric or categorical quotient must specify which law it preserves and which extra mark pays for the other.
+
+**Complexity:** factorization is search; a threshold for the count admits the same complete factorization certificate on both sides. Certified calls under an alternating game can be absorbed in its final block of either polarity. This identifies an exact arithmetic compression without turning a finite frieze into a noncollapse proof or a finite Witt identity into a global shtuka.
