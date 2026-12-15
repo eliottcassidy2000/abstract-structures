@@ -1,0 +1,3 @@
+# A short Witt logarithm gives a Hermite jet rank
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/bd4dbbf40a9323392b7af804315ce789a1ec0221/research/project11_short_shear_logarithmic_pade_rank_and_scale_jet_20261215.md). Turn the logarithm into a coordinate and the head into an exponential. Contiguous exponent caps then give confluent interpolation with an explicit maximal cancellation order. Separately, weight homogeneity removes a known scale factor and turns finite slack into a short polynomial packet.
