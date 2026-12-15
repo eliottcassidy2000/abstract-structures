@@ -1,0 +1,3 @@
+# Finite radial marks and polar cancellation
+
+Carrier: two points and one marked ray in a metric cone with a homogeneous polar pairing. The squared-distance sum, after subtracting the known quadratic term, is an affine function. A pair of marked radii preserves intercept (energy) and slope (signed defect); a single mark mixes them. The ordinary unsquared sum instead has a sharp positive curvature contribution even when the signed defect is zero. Witness: two equal transverse vectors in the Euclidean plane. [Source and proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/789bdedd48fa3ba1dc2e8afa82a6e499551bb8c1/sources/heraclitus-project11-busemann-two-finite-reads-sharp-pair-defect-20261215.md).
