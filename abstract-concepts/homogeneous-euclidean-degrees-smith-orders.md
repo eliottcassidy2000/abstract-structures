@@ -1,0 +1,3 @@
+# Homogeneous Euclidean degrees determine the shifted Smith cost
+
+[Proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/5822a37990e9402063b4ea01e9ca910bf3433976/notes/roth-axis-shifted-smith-from-homogeneous-euclidean-degrees.md). For multiplication by one homogeneous monic polynomial modulo another, run ordinary Euclid after setting the axis parameter to 1. A degree drop from nᵢ to nᵢ₊₁ contributes that many equal Smith orders, of size n₀+n₁−nᵢ−nᵢ₊₁. The gcd degree counts free directions. The key move is to homogenize each remainder and keep its discarded axis power. This computes the shifted binomial Roth examples without searching matchings and does not transport the witness through the terminal filtration.
