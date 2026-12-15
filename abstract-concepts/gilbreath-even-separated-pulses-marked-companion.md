@@ -22,6 +22,6 @@ Its fourth row is (||u−h|−h|,0,|h−v|), and the final two steps prove the f
 
 ## Exact local occurrence
 
-At the first additional hot mark in the forward prime chart, the last depth-161 face is (2,0,8,0,0,0,14), with D=4. The depth-167 apex is 4. Substituting 4 or 0 for the central 8, with all other data fixed, gives 8 or 12. In fact for this exact cold background, the cap-four condition for all h≥0 is **8≤h≤20**, with no hidden second interval: h<2 gives apex ≥12, and h≥2 reduces to the separation threshold |h−14|≤6. The two-sided threshold is the transferable feature; the edited seeds are synthetic.
+At the first additional hot mark in the forward prime chart, the last depth-161 face is (2,0,8,0,0,0,14), with D=4. The depth-167 apex is 4. Substituting 4 or 0 for the central 8, with all other data fixed, gives 8 or 12. In fact for this exact cold background, the cap-four condition for all h≥0 is **8≤h≤20**, with no hidden second interval: h<2 gives apex >10, and h≥2 reduces to the separation threshold |h−14|≤6. The two-sided threshold is the transferable feature; the edited seeds are synthetic.
 
 A direct replay agreed at all 32,955 points with even 4≤D≤32 and integer w,h,v in [0,12].
