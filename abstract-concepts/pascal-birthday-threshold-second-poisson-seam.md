@@ -1,0 +1,3 @@
+# A moving dyadic seam changes the erasure limit
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/bb46080aea461904fe92f7bbb5792b1d9fbf0fdb/research/gilbreath-erasure-threshold-moving-deficit-seam.md). Loss inside a residue group and simultaneous loss across two repeated groups are asymptotically independent; the latter passes uncertainty to a shorter Pascal constraint. Bounded excess over the half-deficit seam leaves a finite random rank calculation. Growing excess eliminates that second ambiguity at the same birthday scale. Count hidden dimensions, not only the weight-two words of the full code.
