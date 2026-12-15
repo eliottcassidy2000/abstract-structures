@@ -1,0 +1,9 @@
+# First Witt carry: rational positive jets, arithmetic constant
+
+**Carrier.** Fix an integral binary form F and rational unit head pair (a,b). Write f=F(a,b), with f nonzero for the nonroot case. At any good prime, the named first carry is C_p=(F(X^p,Y^p)−F(X,Y)^p)/p mod p.
+
+**Cross-prime read.** After removing the constant, every fixed jet order below p is the reduction of one rational truncated logarithm. The constant is a fixed linear combination of Fermat quotients of a,b,f, equivalently one scaled Fermat quotient of a single rational S-unit. At an exact root omit the f term. This is coefficient compatibility at fixed heads, not a common cross-prime selector or a bound on simultaneous integral lifts.
+
+**Exact transfer.** At (1,1) for F=X³+Y³, C_p=−2q_p(2). The [archived Collatz-phase reciprocal-binomial energy](https://github.com/eliottcassidy2000/math/blob/a7714e9cf5e3f938716d09729420cd029253e1ae/05-knowledge/results/collatz_phase_energy_left_prime_power_fermat_quotient_20261210.md) has p^(h−1)E_(p^h−k)=B_k q_p(2) mod p for h≥2 and 2≤k≤p−1, where B_k=A(−k)(k−1)2^(k−1). So 2 p^(h−1)E_(p^h−k)+B_k C_p=0 mod p. For p not dividing B_k, the same base-two Wieferich condition makes both vanish, while the first nonzero low-order Roth jet remains the rational coefficient −9/4 in the x-flow for p>3. This relates a specific finite phase-energy statistic, not Collatz orbit convergence, to one named carry component.
+
+**Boundary.** The logarithm is truncated strictly below total order p; the [divided-jet carry](https://github.com/eliottcassidy2000/abstract-structures/blob/f520c5304bd99d2ab957ec6c452b1606902bb69b/abstract-concepts/divided-jet-composition-carry-and-outer-read.md) marks a separate new digit at that threshold. [Proof and exact replay](https://github.com/eliottcassidy2000/math/blob/9afc6933e044cb47eb84acd40986f03adb662d3d/research/roth_first_carry_cross_prime_rational_jet_and_fermat_constant.md).
