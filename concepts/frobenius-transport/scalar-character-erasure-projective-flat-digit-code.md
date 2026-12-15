@@ -1,0 +1,3 @@
+# Each character digit has its own flat incidence code
+
+**Carrier:** elementary abelian rational-character values with fixed identity. **Operation:** divide a difference by the selected p-power, sum Fourier divisibilities over hyperplanes through a flat, reduce mod p. **Preserves:** a necessary leading-digit code and an exact sharp support size. **Does not preserve:** a lift for an arbitrary full codeword. **Witness:** difference of adjacent flat indicators lifts integrally on its original support. [Threshold, classification, and replay](https://github.com/eliottcassidy2000/math/blob/b596b5e0feb25645503f370737a39faf31a136ab/research/heraclitus_scalar_character_erasure_every_prime_digit_rank_20261215.md).
