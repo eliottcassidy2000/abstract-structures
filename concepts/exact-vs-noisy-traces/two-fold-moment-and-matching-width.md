@@ -1,0 +1,3 @@
+# Two folded moments and the rank-three matching
+
+[Proof and exact tests](https://github.com/eliottcassidy2000/math/blob/fee67e58c92297b0ff6b1ab0680f596a6cb3ef91/research/two-folded-smith-packets-first-and-second-moment-sharp-width.md). Keeping the first and second integer moments makes the signed exponent polynomial have a triple zero at 1. For three entries, however, residue matching in the larger fold gives three nonzero signed multiples of its period; zero total makes one move at least twice that period. At larger ranks the degree and multiplicity of the common polynomial instead determine the onset, after checking the first overlapping shifted word. The model does not supply the actual Project 11 rank or width.
