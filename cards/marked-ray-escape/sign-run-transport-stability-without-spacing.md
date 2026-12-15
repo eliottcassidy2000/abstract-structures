@@ -1,0 +1,3 @@
+# A transport trip is charged only to its own sign run
+
+Absolute CDF variation recovers W₁, but a trip cannot cross a sign change of the flow. Localizing each contribution yields sharp higher Wasserstein constants. At p=2 the K factor disappears: W₂²≤2R‖F−G‖∞ on bounded support, with no spacing hypothesis, and sharp with two atoms even at a prescribed interior mean. [Proof](https://github.com/eliottcassidy2000/math/blob/40f37a70696512cc43404dd9e2acfad753c2cf17/research/project11-sparse-rank-sharp-wasserstein-all-p.md).
