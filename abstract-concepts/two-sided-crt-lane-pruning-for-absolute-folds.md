@@ -1,0 +1,3 @@
+# Two-sided CRT lane pruning
+
+Carrier: a finite absolute-fold chain with an initial residue and terminal zero. At a cut, forward signed drivers collapse modulo the prefix gcd of doubled drivers; the backwards zero similarly collapses the suffix. Intersect the two gates by CRT before carrying a weighted interval count. This drops entire progression classes but keeps exact multiplicity on the remaining lanes. Two guards can stay narrow when one guard alone becomes as wide as the modulus. A single exceptional driver leaves at most two classes per cut, even for binary-sized moduli. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/a9cd754a12d4a84ab21b769870b25c1fa32d7450/research/heraclitus_gilbreath_fixed_modulus_exact_terminal_tie_count_20261215.md).
