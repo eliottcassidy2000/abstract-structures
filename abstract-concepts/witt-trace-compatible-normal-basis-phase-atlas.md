@@ -1,0 +1,5 @@
+# A coherent phase atlas is linear, not multiplicative
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/d924fdd2b61cb652c7169aa795a0df1e6711b3ad/research/project11-witt-coherent-normal-read-isometry-to-phase-functions.md). In an unramified degree-p tower a trace-one weight is automatically a normal basis vector at each level, because the top Frobenius difference is the trace. When weights compose under trace, the phase reads carry inclusion to pullback and trace to fibre summation. This yields an equivariant module isometry to continuous functions on the p-adic phase space. But evaluating a general product at a single phase has a perfect bilinear form and needs all phase coordinates in the worst case. Thus base expressions already named by an observer are retained without turning the observer into a ring map.
+
+Compare [two scalar reads in the restricted donor chart](witt-affine-donor-gauge-and-two-scalar-ratio-reads.md): full recovery on a restricted packet and full recovery on the ambient extension have different prices.
