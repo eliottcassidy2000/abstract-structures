@@ -1,0 +1,5 @@
+# Berggren’s parent and three children form a literal arithmetic tetrahedron
+
+In the Veronese lattice the oriented volume determinant factors as −8mn²(m−n)²(m+n). Modulo any odd prime, the four bad projective directions split into two rank-one and two rank-two cases, with exact local Smith exponents. At 3 all directions collapse. At 5 the only two good directions are exactly the roots of −1, the directions of hypotenuse-zero triples. Larger Fermat primes have additional good directions. The constant Boolean read is therefore unable to detect the arithmetic geometry. This is independent of the actual Platonic flat-grid construction and makes no claim about the number of Fermat primes.
+
+[Pinned proof and replay](https://github.com/eliottcassidy2000/math/blob/81f7f5adf310099c64a1a3e921c0f26f93d138a4/research/berggren-tetrahedron-local-smith-three-five.md) · [Platonic tilings and the Petersen quotient](flat-tiling-patches-platonic-defects-petersen.md) · [Fermat CRT sheets](fermat-pythagorean-orientations-primitive-crt-sheets.md)
