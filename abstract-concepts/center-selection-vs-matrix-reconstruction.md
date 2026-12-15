@@ -1,0 +1,7 @@
+# Selecting a valid center is not reconstructing a matrix
+
+The input is an unknown last-lift cross-map X. A read bank returns a valid nearby marked center C, not all of X. A transcript can stop as soon as its candidate set lies inside one rank-metric ball. For 2×2 inputs, minimum banks of size 3, 5 and 7 over F₂, F₃ and F₄ need [three adaptive or four fixed scalar reads](https://github.com/eliottcassidy2000/absolute-shtuka/blob/6be74aeb032e70991ae7e4a82dc7cf81a5801215/sources/fermat-last-lift-rank-cover-adaptive-center-selection.md). The adaptive query first learns the bottom-row direction, then asks for a top-row projection perpendicular to it.
+
+For every optimal binary bank and one incorrect reply, the exact costs are [six fresh adaptive or seven fixed](https://github.com/eliottcassidy2000/absolute-shtuka/blob/b75eed780586c7089ae1100651e944e25a4e8065/sources/fermat-last-lift-binary-rank-cover-one-lie.md). A fixed linear collision is translation-invariant; for every nonzero matrix difference there is some translated pair with no common valid center. This forces fixed queries to decode the full matrix, even if the report only asks for a center. The adaptive tree avoids that implication because only the current fiber needs a shared center.
+
+**Transfer guard:** first distinguish a marked center bank, a fixed measurement chart, and the full set of actual lifts. The finite disjointness test does not identify the coordinate reads with a source-level operator or deconstruct the original Lean chart.
