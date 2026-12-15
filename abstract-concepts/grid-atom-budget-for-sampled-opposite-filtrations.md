@@ -1,0 +1,5 @@
+# Grid-atom budget of sampled opposite filtrations
+
+Carrier: opposite real filtrations, a finite window and p-power sampling. Retains: the half-open/closed convention, exact cut mark, and the mass of atoms on all grids, not just the first. A thin error slab contains precisely its boundary atoms in the limit; on the full tower the exact diagonal-model bill is mass on Z[1/p].
+
+Countertests: a line at 1/p survives the first integer-valued cut test yet creates overlap under the next magnification; an irrational spectral atom is invisible to all used cut boundaries. [Pinned Project 11 trace](https://github.com/eliottcassidy2000/absolute-shtuka/blob/a180da99140416841a88673ca0ff4de3ac3be7b3/sources/heraclitus-project11-frame-window-grid-atom-budget-20261215.md). This identifies a weaker sampled-axis condition at proof level; it is not a Lean rebuild or an unconditional frame construction.
