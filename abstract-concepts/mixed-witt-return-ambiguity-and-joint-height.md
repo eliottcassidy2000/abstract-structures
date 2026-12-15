@@ -1,0 +1,7 @@
+# Composite returns ↔ singleton deficits ↔ joint height
+
+Given a bank of signed necklace returns and an invisible ghost index s, mark the prime deficits of each anchor relative to s. A prime contributes to the exact single-ghost modulus only when some anchor's deficit is a singleton. If earlier ghosts stay fixed, take the LCM of that modulus and s. Hitting sets of deficits give signed cancellation moves achieving the exact lattice.
+
+**Failure of coordinatewise witnesses:** for all returns at products pq of distinct primes, each hidden ghost separately has bounded witnesses for every finite bank. Jointly there is no integer lift: the ghosts at q are individually pinned by the pq reports, and their congruences at 1 conflict. This is an actual instance of the missing-ray issue in the signed cycle model. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/c7307f5ec9a910ed8c786d6995fc3a70d8eb9814/research/witt-composite-returns-exact-named-ghost-ambiguity.md).
+
+**Use in the source audit:** the powered-head chart names a coefficient via an injective dilation of monomial exponents. This is separate from proving a uniformly bounded *compatible* integral coefficient list. See [marked frieze strategies](multiplication-wedge-frieze-certificates-and-alternating-blocks.md) for a different setting where individually legal reports cannot be substituted for a common assignment.
