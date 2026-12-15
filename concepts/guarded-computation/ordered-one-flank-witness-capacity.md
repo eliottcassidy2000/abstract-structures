@@ -1,0 +1,7 @@
+# One directed witness is cheaper than a two-sided certificate
+
+- **Object:** ordered blocks with labeled guards, distinct subsets of a finite bank, and individual occupancy caps.
+- **Move:** from a rich block, inspect the nearest occupied block on either side. A neighbor's mark outside the core label is a directed certificate. An inclusion order guarantees the rightward test whenever a right neighbor exists.
+- **Exact obstruction:** if no usable rich block exists then either every block is below the rich threshold, or only the final occupied block is rich and its immediate occupied predecessor’s label is contained in its own. The bad capacity is the maximum of the all-thin sum and a last-full-block-plus-thin-prefix sum.
+- **Repair:** charge fewer bins to blocks with long compatible prefixes. A prefix DP computes the exact constrained capacity cost. This can reduce the mark count even if bidirectional marking would require a larger antichain.
+- **Application and boundary:** [four marking primes for actual Gilbreath collar exits](https://github.com/eliottcassidy2000/math/blob/58a0b27aeb500cc0591cc2d18de5a7d13053f6f6/research/gilbreath_one_actual_reflection_four_primes_ordered_weighted_sieve_20261215.md) uses this capacity inside a partitioned sieve plus CRT window protection. It gives one composite forced completion on infinitely many actual fixed-parameter cores, not two completions, prevalence, or the original prime-2 wall.
