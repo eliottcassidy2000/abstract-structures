@@ -1,0 +1,9 @@
+# Pinned-end seams: project before pooling
+
+**Carrier and mark.** In a four-site absolute-difference cone, pin the two outer heights and retain the middle distance. A stronger mark is its orientation, so the two unknown interior heights lie on a named affine line.
+
+**Move.** On that line the arms are two translates of the same 1-Lipschitz W-shaped profile. Subtract the profiles before aggregating. The sharp apex cap is the absolute translation offset, and before other screens all heights of the right parity up to the cap occur. With unary residue and interval screens, pull back their constraints along each affine piece and intersect by CRT. [Proof, actual prime windows and replay](https://github.com/eliottcassidy2000/math/blob/a211780c54487fb7974b62d19d9aea51a065e030/research/nemenyi_gilbreath_pinned_end_apex_guard_and_exact_screen_projection_20261215.md).
+
+**Defect and read.** Rectangular pooling can require many labels to preserve compatible pairs, or even the apex on a restricted screen. That is not a lower bound for an arithmetic projection. Equality of both outer and both inner heights forces apex zero without labeling either arm, but does not recover the arm pair for an adjacent cone. See [shared-label conflict graphs](https://github.com/eliottcassidy2000/each-problem/blob/ef688f0fa52a29ee4c9efd9957a1fa907a8c9222/gilbreath/shared-mark-conflict-graph-and-multibit-prime-windows.md).
+
+**Composition and scope.** Preserve the named line or its feasible parameter progressions if a later cone reads the same coordinate. A list of projected apex heights has forgotten that coordinate. Compare the [common ratio lost by separate normalization](../concepts/exact-vs-noisy-traces/binary-pulse-scale-from-ties.md): there too a lower-dimensional joint relation can be cheaper to impose than to recover after pooling. This is a local comparison, not an absolute-shtuka descent or an infinite Gilbreath result.
