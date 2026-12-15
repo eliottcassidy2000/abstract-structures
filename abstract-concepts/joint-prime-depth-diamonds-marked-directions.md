@@ -1,0 +1,3 @@
+# Joint prime-depth diamonds
+
+Require one integer vector to pass all prime-place tests before normalizing by the square root of the joint lattice index. Then every connected component of exceptionally short depths is exactly a weighted L1 diamond with one primitive direction. Adjacent incompatible directions are excluded by the common determinant divisor. Separate bad-place tests do not imply this test, or vice versa. [Proof and explicit models](https://github.com/eliottcassidy2000/math/blob/83b2ec90057b0ddbdfc2278d80f753857d012e0f/research/absolute_shtuka_joint_prime_depth_diamonds_20261215.md).
