@@ -1,0 +1,3 @@
+# Adjacent displacements test whether a state is carried
+
+A one-step displacement can have exactly the same residue law for a genuine transition and for fresh draws. For a repeated Collatz branch, the last displacement fixes all earlier 2-adic displacements, and the first fixes all later 3-adic displacements. At precision 2^k and 3^k the genuine joint law has 6^k states, while refresh gives 6^(kn) for n increments. The proof compares two concrete Lean proof operations: iterating on the same integer versus telescoping a change of selector on a sample. [Source trace, finite test and limits](https://github.com/eliottcassidy2000/absolute-shtuka/blob/b50eddf7153c7fcf253c81b78a15f92a7047407b/notes/collatz-density-shared-transport-vs-released-selector-20261215.md).
