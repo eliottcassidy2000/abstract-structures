@@ -1,0 +1,3 @@
+# Prove the guard on a two-row quotient before buying exact reconstruction
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/0a0957acc89a1947d9fa666b6c6c245aac910f0b/research/gilbreath_248_guard_mod48_two_rows_same_guard.md). At the 248-gap fixture the mod-48 wheel-and-span fiber has 120,960 increasing lifts but only two depth-172 rows. Both obey all seven ceilings and the entire 143-cell stepped guard, even though the three exact pins differ. Independent outside resets factor the computation; a central two-slot shift selects the sole alternate row. A raw gap bit, or one named divisibility test, can remove that ambiguity when the task demands exact heights.
