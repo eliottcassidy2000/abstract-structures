@@ -1,0 +1,7 @@
+# Determinant, first Smith layer, and uniform lifting
+
+**Input:** a marked finite rank-two torsion subgroup and a determinant fiber. **First read:** a common bit-depth, the first Smith exponent. **Second read:** normalized determinant. On the primitive singular stratum, a single odd partial derivative gives an exact geometric continuation law. Test the singular residue loci before extrapolating either point counts or digit probabilities.
+
+[Exact dyadic law and actual curve test](https://github.com/eliottcassidy2000/math/blob/54ccafc1194568f1fc2834ecd474c67d45d2d104/research/marked-two-adic-frobenius-exact-smith-law.md): equal point counts at 89 and 97 hide different 2-primary groups on one curve. In the maximal marked fiber, a trace-zero primitive residue forces deletion of one zero triple before normalization; the surviving singular mass is 3/7. Trace one has singular mass 3/4. Application to prime density needs the actual Galois image. No global shtuka or height control follows.
+
+[Threefold Smith ties on a Gilbreath chamber](https://github.com/eliottcassidy2000/math/blob/788f56ebfc50d185fc03c2d2838ca555e4e5fc19/research/gilbreath-third-fold-sharp-prime-power-torsion-width.md) use the same distinction between total index and named factors. Lifting in the two systems is different: odd partial derivatives here, alternating matching paths there.
