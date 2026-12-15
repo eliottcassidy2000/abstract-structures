@@ -1,0 +1,3 @@
+# Near-edge exclusion for turning Gilbreath routes
+
+[Mathematical proof](https://github.com/eliottcassidy2000/math/blob/43aa9a2757f27bd0ed98de3bdc26a44f2e0898ac/research/gilbreath-bent-rail-common-borrow-free-window_20261215.md). Use Littlewood's moving Newton basis, but remove the common low-residue prefix that contains all borrows. For initial age e, near-edge distance w, m odd siblings and parent parity η, the actual-anchor condition gives min(P−e,P−w−1)≤m+2(w+1)+η. At depth ≥134,482,470 with P=8192, total loss three forces a raw origin ≥2,729 columns from either edge, and the separate turn bound remains applicable. This excludes outer strips with turns allowed. It does not supply an arithmetic contradiction for interior origins.
