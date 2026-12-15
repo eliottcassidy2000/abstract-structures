@@ -1,0 +1,5 @@
+# Integrating a cylinder's shortest-vector cost
+
+For a p-adic congruence lattice conditioned on earlier digits, count primitive lines using the actual shortest length λ of the earlier marked lattice. The normalized reciprocal Z=p^(a/2)/λ has a uniform O(u^−2) tail, so the geometry-of-numbers error integrates to exponential decorrelation for fixed observation blocks. A lower cutoff on λ is unnecessary.
+
+The fixed-slope Haar benchmark has linear variance and the same empirical run frequencies as its ensemble, a longest-run limit (2+o(1)) log_p N, and maximal normalized height N^(1/2+o(1)). For second-order estimates, overlapped windows are one longer run; an inherited direction of valuation below the conditioning depth also joins both runs. Newly arriving directions are counted by the conditional layer sum. [Proof and lower envelope](https://github.com/eliottcassidy2000/absolute-shtuka/blob/8638b63c3e63e21b178de3c2c94a10169fe19bb0/notes/haar-height-strong-law-and-longest-bad-runs-20261215.md). This is not a typicality assertion for a fixed S-unit logarithmic slope.
