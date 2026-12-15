@@ -1,0 +1,3 @@
+# Moving Newton rank charges turns on the odd plateau
+
+A turning run with even marked height contributes no interval of ones in the moving Newton expansion, irrespective of how often it turns. In the odd three-unit first-failure scenario, the two preterminal units isolate one constant odd-height plateau. The width-8192 actual prime rank then forces at least 4,092 direction changes using two strictly internal zero-toll steps. This localizes the required geometry without asserting the integer plateau is impossible. [Proof](https://github.com/eliottcassidy2000/math/blob/3406b024e99d5f1888c147a2b004d3e1a48d5871/research/gilbreath-moving-newton-rank-localizes-turns-to-zero-toll-odd-plateau.md).
