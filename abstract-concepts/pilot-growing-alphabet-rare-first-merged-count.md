@@ -1,0 +1,3 @@
+# A growing pilot alphabet has a random first-merge cost
+
+[Multinomial-pilot proof](https://github.com/eliottcassidy2000/math/blob/488854179b01470ee24fa8a51ccc4f92b5c773de/research/reconnection-finite-pilot-extreme-alphabet-poisson-loss.md). With q labels, b symbols and λ the limiting mean occupancy, tune the exact pilot mean so q P(Poisson(λ_q)=b)→θ. The optimal empirical loss multiplied by q tends to Poisson(θ), and loss is exactly zero with probability tending to e^(−θ). Every lower occupancy level is abundant, b is rare, and higher counts disappear. The optimal merge is b−1 with b if the latter occurs. This is an empirical finite-pilot quantization law, not a new rescaled total-variation limit.
