@@ -1,0 +1,3 @@
+# Rigid punctured plane under nonlinear compression
+
+**Carrier:** a grid obtained by deleting an affine line, and an injective point map preserving collinear triples. Two axes force a containing plane; all full parallel lines of the source must then fill parallel target lines. This reduces an arbitrary nonlinear address map to a finite geometry problem on supports, not a recovery theorem for the labels. In three F5 slices the [geometric census](https://github.com/eliottcassidy2000/math/blob/2b6ea6c68419dcd95e16963536e0c3c148aa7f82/research/heraclitus_project11_degree60_nonlinear_compression_rigid_slices_20261215.md) counts at least 280 false triples; the same minimum occurs with parallel planes or with three planes through their common missing line.
