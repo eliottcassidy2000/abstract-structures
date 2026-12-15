@@ -1,0 +1,5 @@
+# Roth's common head matrix is blind at the released cuts
+
+Group an ordinary head-only polynomial by homogeneous graph grade (X,Y grade one, Z grade d). In each grade pull out the smallest common power of F after Z=F. When the marked X,Y factors are transverse to F, all their multiplicity is paid by the leftover binary degree, not by a cheap head value of Z. The first source budget lies below K times the smaller input weight, so the Y^K stage dies on the graph. The second needs both X^(3h) and Y^(3h), hence at least 6h times that same weight; the released cutoff is at most 5h times it. No balancing of the X and Y weights is needed. This kills the common ordinary-generator subfiltration, not the full Witt recursion.
+
+[Proof and source crosswalk](https://github.com/eliottcassidy2000/absolute-shtuka/blob/5492204f9fa6ea4d77a49ff33eb178a6d5250eb6/notes/roth-common-head-sector-is-blind-at-source-budgets.md). Compare the [height blocker card](common-prime-height-blocker-and-weighted-neighbor-cuts.md): better height cannot rescue an evaluation row that is already zero.
