@@ -1,0 +1,5 @@
+# The regular Witt carry clock
+
+[Proof and source map](https://github.com/eliottcassidy2000/math/blob/ce77340a8bc09899e4b9a8f3777e01da60a1beb3/research/absolute_shtuka_abc_head_derivative_regular_witt_clock_20261215.md). ABC elimination uses that p applications of the head derivative advance one Witt digit. Cyclic coefficient orbits give the transition. One head operator at depth n gives a regular module over B[T]/(T^(p^n)), where B is the Frobenius subring (over a perfect field). The last derivative extracts the top residue exponent and induces a perfect B-pairing, distinct from the ordinary trace. Omit top digit s and the sharp last-nonzero-iterate price is 1-p^(-s); for several independent missing tops the prices add. The retained mark must encode the carry action, not just its current output.
+
+Use with the Petersen fiber-stitch, Zeckendorf shear, and hexagonal determinant-budget entries. This unpacks the downstream head-derivative gate of the released elimination, not its upstream ideal-power estimate or cross-prime descent.
