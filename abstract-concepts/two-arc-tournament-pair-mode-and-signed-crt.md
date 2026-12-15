@@ -1,0 +1,5 @@
+# Two-arc selector, pair mode, and signed CRT deck
+
+[Proof, replay, and source trail](https://github.com/eliottcassidy2000/math/blob/42653818c971a6f2153b334f9b1671c5d5115599/research/ramanujan_two_arc_hidden_partner_clock_tournament_and_cm_signs.md). Four tournament classes appear on a two-arc face exactly when the editable arcs are disjoint and their cross rectangle has odd orientation parity. Hamilton count is affine on the face and its squared centered count reads the hidden parity. The unique translation-invariant kernel with slopes +1/6 on individual arcs and −1/2 on parity uses one double-edit ticket per 24. A free branching endpoint model preserves the signed total in expectation on binary tips; four children hit the linear second-moment threshold. This is not the classical toothpick recurrence.
+
+Two distinct arithmetic lenses: directed join gives an actual Hamilton count swing of 100, whereas multiplication by +100 at 19 and 163 preserves both Paley signs. The sign of 7 is mixed, and together 100, −1, 7 generate the CRT unit deck. Distinguish multiplication of addresses from Chan–Pak count multiplication, and the signed geometric-stop bias from ζ(−1).
