@@ -1,0 +1,3 @@
+# Freeze a statistically balanced nuisance bit before pricing adaptive coverage
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/646f4bd04724e8521f6abbe11a7668f4bc563ad6/research/gilbreath_248_binary_only_exact_adaptive_coverage.md). The two slices of c parity have identical contaminated cells and a constant weight ratio. Freezing them bounds any adaptive strategy by the reduced five-dimensional optimum, even when the next probe depends on c. For four binary reads, adaptation certifies 567 projected tuples rather than the fixed optimum 441. Full parity coverage needs five reads even adaptively: the saturated Boolean rule has degree five.
