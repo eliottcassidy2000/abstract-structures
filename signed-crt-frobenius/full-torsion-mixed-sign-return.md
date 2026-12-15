@@ -1,0 +1,13 @@
+# The signed Baer wall has an exact full-torsion return time
+
+The [Baer CRT wall](https://github.com/eliottcassidy2000/math/blob/ee1a6fd333995aaef8549d557e786a814d116545/research/petersen45-signed-crt-baer-height-and-oriented-read.md) reads Frobenius as the mixed scalar −1 at 3 and +1 at 7 on a cyclic order-21 chart. A single Frobenius does not extend that identification to the full torsion. But the **first iterate** which realizes the requested mixed scalar on the whole E[3^s 7^t], for any s,t≥1, is exactly
+```
+j_min = 3^max(1,s−1) · 7^(t−1).
+```
+This is in the same curve over F4 with seven rational points. It is a scalar return on the actual two-coordinate torsion module, not a choice of independent signs on a notional clock.
+
+**Split the rotation from the dilation.** Frobenius π satisfies π²+2π+4=0. On odd-primary torsion put ζ=π/2, so ζ²+ζ+1=0 and ζ³=1. A nonmultiple of three cannot give a scalar on the full mod-3 module. Indeed ζ mod 3 has repeated eigenvalue 1, but is not scalar: 2(ζ−1)=π−2=(π+1)−3, and N=π+1 of determinant 3 has Smith valuations (0,1). Its nonzero nilpotent mod 3 remains present in ζ^j whenever 3 does not divide j. A fortiori such j cannot work at any s≥1. For a multiple of three the whole action is exactly the scalar 2^j on all odd torsion, so the same iterate is applied at both primes.
+
+**Exact signed budget.** A mixed-sign return then needs 2^j≡−1 mod 3^s (so j is odd) and 2^j≡1 mod 7^t. For odd j, the elementary lifting-the-exponent identity gives v_3(2^j+1)=1+v_3(j). For j divisible by 3, applying the same identity to 8^(j/3)−1 gives v_7(2^j−1)=1+v_7(j). These follow by factoring off odd powers prime to the given prime and expanding one prime-power step by the binomial theorem. Consequently all valid j are precisely the odd multiples of the stated j_min. At (s,t)=(1,1) the first is 3, with π³=8; at (2,1) it is still 3, then at (3,1) it is 9. At (1,2) it is 21. The initial ternary plateau thus reflects the mandatory return through the three-cycle, not a second accidental root.
+
+For comparison, a common minus sign is impossible even on the full E[21]: at a scalar iterate 2^j is in the order-three subgroup modulo 7, which does not contain −1. This is a second exact obstruction alongside the [two-local-reflection comparison](https://github.com/eliottcassidy2000/math/blob/09b088b3b6203475972a13b04b4a0bfdc5f3d077/research/petersen45-two-reflection-sector-classification.md), which can match the joint sign without preserving the two independent ones. The return-time formula does not prove that actual prime offsets follow either signed rail.
