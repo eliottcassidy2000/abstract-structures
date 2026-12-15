@@ -1,0 +1,7 @@
+# Private sites control defect-preserving reconfiguration
+
+A feasible family of covers and its reconfiguration graph are different objects. Two optimal covers may differ in only a few residues and still have no path through optimal covers when moves change one residue at a time. The budget along paths is a separate invariant, as is the minimum length to reach a desired defect location rather than a particular assignment.
+
+For congruence guards, changing one prime's chosen residue loses all labels previously covered by that guard alone, since different residue classes of one prime are disjoint. The move gains exactly the old holes that its new class covers. Thus the new hole count is the old count plus private sites lost minus old holes filled. This identity gives a local exact search rule without enumerating all full covers.
+
+In the [span-498 CRT blocker component](https://github.com/eliottcassidy2000/math/blob/c2cd918a68debabba53573a02c86dc9c5a4ebf5b/research/gilbreath-span-498-ceiling-149-one-hole-component.md), at ceiling 149 nine distinct hole locations are connected by one-hole paths. Offset 212 is reachable in four moves despite a different radius-three witness requiring a temporary extra hole; offset 302 is outside the entire component despite having a radius-five witness. The proof enumerates all 1,160 reachable assignments. Compare [overlapping seam faults](overlapping-seam-defect-budget.md): the shared interface must keep named positions, not just a count. This is a combinatorial statement about blocker assignments, not prime occurrence.
