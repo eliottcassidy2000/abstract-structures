@@ -1,0 +1,16 @@
+# Noisy port reads have an exact fourth-power information loss
+
+The [deterministic pooling law](https://github.com/eliottcassidy2000/math/blob/982ae1b5889ef2093ab8d4546ae90ef083f68809/research/reconnection-pooling-exact-information-budget.md) preserves one unit of pair-score variance per retained nonconstant bin direction. Here is an exact finite counterpart for arbitrary *randomized* reads. No Gaussian limit for arbitrary channels is assumed.
+
+Under the independent reference law, X_1,...,X_k are iid with component probabilities p_i>0. Each observation Y_t is independently generated from the same channel W(y|X_t). Write ν for its output marginal, and let C take a centered function f of X to E[f(X)|Y]. Use the L²(p), L²(ν) norms, and let σ_j be the singular values of C on centered spaces. The optimal least-squares predictor from all Y's of each marked score retains these exact variances:
+```
+single-label calibration:  k ||C f||²,       f(i)=1/p_i−q;
+repeated-partner score:    binom(k,2) ∑_j σ_j^4.
+```
+These predictions are orthogonal. In particular the pair-information fraction is ∑σ_j^4/(q−1). Deterministic r-bin pooling has r−1 singular values 1 and the remaining ones zero, recovering (r−1)/(q−1) exactly rather than only its large-size limit.
+
+**Proof.** The centered distinct-position partner kernel K(x,x')=1_{x=x'}/p_x−1 is the identity kernel on centered L²(p), so K=∑ e_j⊗e_j for any orthonormal basis of that space. Conditioning on the two independently read labels gives K_Y=∑Ce_j⊗Ce_j. Its squared norm is tr((C* C)^2)=∑σ_j^4. It is centered given either endpoint, so two distinct position-pair terms have zero covariance even if they share one endpoint; they are also orthogonal to every single-position term. Both conditional expectations over the full word are the indicated sums because the latent draws are independent given the outputs. This is also the exact Fisher-information price for observing the two infinitesimal scores whenever their zero-noise/reference derivatives are the corresponding linear and pair sums: differentiating the finite pushforward makes the new score its conditional expectation.
+
+**Two ways of losing the same fraction of label reads.** With erasures marked and probability d of retaining the label, the pair-information fraction is d²: each centered singular value is √d. With unmarked replacement, keep the true label with probability d and otherwise draw a fresh one from p, independently. The output marginal is again p and C=dI on centered functions, so the pair-information fraction is d⁴. For the single-label score the corresponding fractions are d and d² when its variance is nonzero. Thus a mark saying which reads are erasures can make a larger difference to the pair budget than to the marginal budget. At d=1/2 the pair fractions are 1/4 versus 1/16.
+
+This generalizes the [four-tag observer comparison](https://github.com/eliottcassidy2000/abstract-structures/blob/d30fd81cfaefe3dd61a9719728cd44195dcae9b2/marked-matching-walk/four-tag-parity-and-survival-read-budget.md) from named probes to arbitrary independent noise in a linearized regime. It distinguishes infinitesimal information from full TV and does not assume any randomized channel for prime gaps.
