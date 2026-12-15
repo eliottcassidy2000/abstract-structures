@@ -1,0 +1,5 @@
+# Equal-guard apex union: mark only the unsupplied tail
+
+A same-side progression of distances m,m+Δ,…,M supplies all of its own zero-fiber cross distances up to max(M/2,M−3m), with the second term available only if Δ divides 2m. The cutoff is exact restricted to that ray. Crosses between opposite rays are already produced by genuinely swapping the two arms at a positive central difference; they do not need distinct tags. Consequently a sparse nondefault bit need only mark one extreme tail. If other genuine branches supply more values, use connected components of the actual bipartite conflict graph for the weighted assignment.
+
+[Proof and first actual equal-nonzero-guard example](https://github.com/eliottcassidy2000/math/blob/ae8226d9c1664fb15409045e62e0cd7a7e3b62/research/gilbreath-equal-guard-apex-union-ray-sharp-cutoff.md). Contrast the [whole pair-preserving contract](gilbreath-middle-distance-star-tags.md): that contract cannot omit a false pair merely because its output was already in the union. Neither is a statement about the infinite prime wall.
