@@ -1,0 +1,7 @@
+# Packed witnesses and exact code length
+
+**Carrier and read.** A fixed positive reference must satisfy every local witness requirement. A coordinate separator hits an interval; an arbitrary XOR read may combine witnesses across intervals.
+
+**Move.** Keep a minimum stabbing set for the upper bound and encode its bits jointly. For the lower bound, choose an equally large packing of disjoint actual witness sets. Toggle all actual witnesses in one packed set at a time. Any nonzero bundle of these toggles creates a negative instance, so a proposed linear bank restricted to this toggle span must be a code of the claimed distance. Toggling must not create fresh witnesses in a selected violated set.
+
+**Scope.** Equality of packing and stabbing sizes is the point at which the two code bounds agree; intervals have it after restricting to actual separators. The [cap-six Gilbreath proof and prime-prefix replays](https://github.com/eliottcassidy2000/math/blob/fadb096163e5af5f01b56cbce0e051a5cc6f4a45/research/nemenyi_gilbreath_cap_six_wall_xor_certificate_exact_code_length.md) give nine one-error reads at k=5 and seven at k=4. By contrast the [quadratic apex calculation](https://github.com/eliottcassidy2000/math/blob/e93cf4a3403dfbfcf08fed84921ff1d4b56bbfe0/research/nemenyi_quadratic_apex_one_lie_arbitrary_rank_parity_first_20261215.md) extracts an essential linear space from polar directions, not packed intervals. A fixed reference certificate does not compute a Boolean outcome on all valid inputs, nor does it imply an adaptive lower bound.
