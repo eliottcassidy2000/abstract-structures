@@ -1,0 +1,5 @@
+# A few toric secants force the whole marked frame
+
+Three named independent side lines normalize the points to unit ratios. Mixed incidence then imposes multiplicative equations. For a cyclic net of r unit ratios on each side, with r invertible, 3r−2 mixed equations optimally fix the chart after diagonal gauge. For Hesse r=3, exactly 27 of the 36 seven-query banks work, namely omissions meeting at a marked point. The other banks permit actual principal-unit deformations. Thus the unital exterior mod-four obstruction cannot be removed by moving its core or extending the unramified degree.
+
+At first digit, the three residual class sums agree. Minimal nonzero supports are a pair in one class or a transversal of all classes. With independent repeat reads and required distance D≥2, that yields the exact fixed cost 3 ceil(3D/2); clean D=1 costs seven. Distinguish preserving an incidence from recovering the residual chart amid faulty readouts. [Proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/ca510cf2c1798ecb8bfb82e1664cfc02f2cfd4db/sources/fermat-project11-hesse-rigidity-seven-mixed-secants.md).
