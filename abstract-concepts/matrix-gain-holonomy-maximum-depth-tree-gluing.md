@@ -1,0 +1,3 @@
+# Maximum-depth tree gluing for matrix gains
+
+[Proof and decoder](https://github.com/eliottcassidy2000/absolute-shtuka/blob/8e6c05e6bbef1c1c5484ec9ca75c818aac888568/sources/project11-matrix-holonomy-depth-tree-affine-gluing.md). Gauge the maximum-depth tree to identity. Each chord can subtract all of its tree path at the full chord precision; it becomes an anchored affine lattice constraint. A child then sends its feasible coset enlarged by the uncertainty of the connecting edge. This supplies exact consistency, marked root ambiguity and finite witness counts for noncommuting gains. It does not supply the arithmetic marks themselves or a global section theorem.
