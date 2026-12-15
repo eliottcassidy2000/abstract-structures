@@ -1,0 +1,3 @@
+# Product contexts on an attenuated Witt order
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/0f5f8a9f6fc7ea0d7aa64f3e878bedfea601713a/research/absolute_shtuka_attenuated_order_trace_product_context_smith_budget_20261215.md). On A=R+p^sO, one trace-one mark preserves all future product readouts with a depth-n scalar lane and hidden lanes of depth max(0,n−2s). This is an ideal quotient, not a retraction preserving all ring elements. The extra cost of multiple marks is the Smith profile of their differences restricted to the first trace kernel; a normal residue weight's full orbit removes all the compression. Context cost, inverse degree, and operator register rank are separate. Only same-prime.
