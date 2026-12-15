@@ -1,0 +1,3 @@
+# Bounded steering forces a periodic min-plus defect profile
+
+[Proof](https://github.com/eliottcassidy2000/math/commit/ccee3dd018c099388f5c2b25eafb0ecf2c0cb9ae). Two sign phases generate the full gap/label endpoint state over any odd wheel: their endpoint vectors have unit determinant, and repeats let each coefficient range over all residues. The resulting fixed-length reset bounds the spread of the full price vector. Normalize by its minimum, retain the phase, and a finite deterministic state must repeat. Reflection and pinned boundary conditions can change the bounded correction without changing the asymptotic slope. This is a fixed finite-state wheel statement, not a primality theorem or an efficient growing-wheel bound.
