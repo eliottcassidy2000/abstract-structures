@@ -1,0 +1,5 @@
+# Unscaled rank and the zero-width obstruction
+
+The same scale readings can support very different inverse targets. For clipped distances, F(h)=E[min(h,d)] is a Lipschitz concave primitive and admits adaptive quadratic approximation in the number of widths. Dividing by h gives the actual disagreement rank G(h), amplifying small-width uncertainty. [Sharp example](https://github.com/eliottcassidy2000/math/blob/c781f36a7a4105d423d08b8654f8b0e34091f489/research/project11_shifted_rank_unscaled_minimax_and_geometric_widths.md): even strictly positive finite distance laws compatible with a finite adaptive transcript can have uniform G-distance almost one. Knowing the first moment does not fix the location of that small-distance mass.
+
+With a positive width cutoff α and fixed reads, the correct mesh is geometric. The exact error is one half of tanh(log(1/α)/(4(m+1))) given m interior reads and endpoints. The tent kernel maximizes at the geometric, not arithmetic, midpoint after division by h. This is a statement about the numerical rank curve, not about the common cell labels or their algebraic lift.
