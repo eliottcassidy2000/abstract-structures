@@ -1,0 +1,5 @@
+# Roth donor-linear graph discount versus axis clearance
+
+**Carrier:** the clean length-two binomial graph, with both donors marked. **Operation:** divide out the maximal common visible power F^k from the two donor coefficients. On a split branch of F, set the output G to zero on the full remaining donor fiber. The primitive part has normal order zero or one, because its derivative has a donor-independent nonzero term on a surviving branch.
+
+**Exact test:** the best discount is k output units, plus one if and only if the primitive part belongs to (F,G). This upper bound allows arbitrary nonlinear output presentations. A named lane can clear a particular axis product yet still earn just one discount. The [axis-annihilator card](https://github.com/eliottcassidy2000/absolute-shtuka/blob/100a70427d80eb1135af55ad086dc058d6da1909/notes/roth-binomial-donor-linear-torsion-axis-annihilator.md) computes which product clears it; that does not price every possible presentation. [Proof and terminal-scope boundary](https://github.com/eliottcassidy2000/absolute-shtuka/blob/29e04f3ffb7fdb28d4e565f82bb08e59bdc006e6/notes/roth-binomial-donor-linear-exact-discount-ceiling.md).
