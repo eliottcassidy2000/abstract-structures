@@ -1,0 +1,5 @@
+# First cap break versus late wall reads
+
+The useful state for a supplied-cap method is a pair: the first prime prefix whose row breaks the height cap, and the separate read price of certifying the wall once a capped row and its parity are known. Reusing a later read bank cannot repair the earlier cap promise. On actual primes, depth 141 first exceeds six at prime count 1,094,422 (height 12), and depth 161 first exceeds six at 5,418,143 (height 8). Through eight million primes, depth 171 first reaches cap six (four high-bit reads with parity), then depth 172 reaches cap four with first off-wall entry 2. At cap four its parity establishes that height, leaving no extra high-bit reads. The finite replay and the parity model are separate from any infinite assertion.
+
+Use the first-failure index as the handoff-development bottleneck, not the number of extra witnesses on a previously capped prefix. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/aa0658523d0cab5ccf483a7c4583e9875e23c787/research/gilbreath-eight-million-prime-cap-handoff-and-first-failure.md).
