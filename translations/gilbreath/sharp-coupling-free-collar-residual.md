@@ -1,0 +1,7 @@
+# Two cuts replace arbitrary dependence in a folded collar
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/979938e5a5a9ac8c55b9d004da26f36f123d5eb1/research/gilbreath_weighted_collar_sharp_coupling_free_bounds_20261215.md).
+
+Keep each pushed marginal with multiplicities but withhold the coupling. The exact minimum residual mass at most c is attained by a Hall deficiency whose two sides are intervals: left [L,R], right [R-c,L+c]. The maximum comes from order-preserving greedy close-pair matching. A quotient coupling lifts through input fibers by disintegration, not arbitrary choice of representatives. At the 7,793 core, hypothetical widening permits zero exact meetings but forces three of seven width-one meetings. No statement about random consecutive primes.
+
+Cross-references: [guarded Fibonacci shear quotient](https://github.com/eliottcassidy2000/abstract-structures/commit/2b195b4f8261c550ab0801deea6d2b74135a5237), [capacity-two cut packing](https://github.com/eliottcassidy2000/abstract-structures/commit/cd74aedc2e5f1eac41139d93243bb3aaaa5f1826), [Petersen fiber stitches](https://github.com/eliottcassidy2000/abstract-structures/commit/a76fc5e839edc6e93c1a23615d0cb77dc2f86693). Read out only both extrema when compatibility is a distance window. Retain additional marks if the original admissibility graph is narrower; the same supports don't specify a comparison of arithmetic charts.
