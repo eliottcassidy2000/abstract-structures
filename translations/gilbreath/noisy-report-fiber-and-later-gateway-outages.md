@@ -1,0 +1,5 @@
+# Noisy report fibers and later action outages
+
+**Move:** Intersect feasible actions across the whole noisy report fiber *before* counting how many can be lost. At most t arbitrary outages leave an action exactly when this common set has at least t+1 members. Pointwise robustness and pairwise fiber checks are not enough.
+
+With one wrong answer a fixed bank can cap repetition at three. Triples can be decoded by majority. If doubled coordinates agree, enumerate a radius-one star among singleton coordinates; if one double splits, intersect the two possible clean fibers with all other addresses pinned. Keep all feasible actions in each case. [Span-498 proof and exact replay](https://github.com/eliottcassidy2000/math/blob/c334443deaec740bfb1163ad0d2a8de043e3cd0f/research/gilbreath-span-498-joint-one-lie-and-gateway-outages.md): 27 common options cost ten marked or fifteen unmarked reads at the six-round deadline. This is a decision on an exact finite graph, not a claim about prime occurrences.
