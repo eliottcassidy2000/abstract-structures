@@ -1,0 +1,3 @@
+# Dyadic support collisions and multiplexed thresholds
+
+Carrier: named distance forms on strict absolute-difference chambers. Preserve outer support and mod-2 form; reduction forgets the signs. Identical magnitudes in different rows are possible only at dyadic gaps and common endpoints. Color by gap exponent modulo the logarithmic depth budget. A four-way collision at depth seven requires four independent sweeps in the partition model. This does not provide genericity of an arithmetic input. [Proof](https://github.com/eliottcassidy2000/math/blob/6714f25dd84ffcaa281298ae9e56649fda033923/research/heraclitus_gilbreath_threshold_collision_dyadic_color_sweeps_20261215.md).
