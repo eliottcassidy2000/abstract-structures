@@ -1,0 +1,5 @@
+# Odd interval paths as surviving Boolean monomials
+
+[Proof and prime fixtures](https://github.com/eliottcassidy2000/math/blob/ac50d76de309d3270c82750c98dfb12ade5f3d61/research/gilbreath_wall_adaptive_xor_degree_by_odd_interval_paths_20261215.md). Expand a monotone interval CNF in the Boolean ring over F2. Subfamilies with the same union cancel in pairs. A connected union survives iff its increasing interval-chain count is odd. Weighted interval scheduling of surviving components computes the exact Boolean degree and a worst-case adaptive XOR lower bound. On eight million primes this nearly reaches the fixed XOR price, while the certificate of the known row is cheap.
+
+Compare [the different prices of coordinates and integer aggregates](gilbreath-wall-monotone-xor-versus-aggregate-reads.md). The Boolean-degree argument does not apply to full integer counts or certify a supplied height cap.
