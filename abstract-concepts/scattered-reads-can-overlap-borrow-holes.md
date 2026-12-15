@@ -1,0 +1,3 @@
+# Scattered reads can overlap the holes
+
+At a near-terminal Pascal borrow layer, the missing offsets are odd supermasks of a row's middle address. Spacing two output starts by two rather than one aligns those holes. Counting each common submask across adjacent addresses gives the growing term 3^(k−2). At depth 256 this saves 111 carry addresses, but the earlier bit layers more than spend the saving. [Exact formula and proof](https://github.com/eliottcassidy2000/math/blob/3f5a2d48e40797df5a46269c712d52edc1b35f2b/research/gilbreath_narrow_scattered_address_layer_counterexample_20261215.md). Distinguish address count, cumulative bit budget, and the distribution of signs supplied by primes.
