@@ -1,0 +1,3 @@
+# Top-layer trace marks for unramified products
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/c814d9661da7340ab29f1a490b174008cb351605/research/absolute_shtuka_witt_order_minimum_trace_marks_arbitrary_etale_socle_20261215.md). For full product-context separation count the maximum component dimension of the last surviving layer over the head algebra. Trace-one marks attain the count except in the binary even split, when a sole needed mark becomes two. No monomial order or trace ladder is required. The finite étale premise does not automatically apply to the nilpotent T=0 fiber of the released norm box.
