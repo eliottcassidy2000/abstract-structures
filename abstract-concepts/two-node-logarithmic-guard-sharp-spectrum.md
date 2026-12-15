@@ -1,0 +1,5 @@
+# A local border denominator can change the actual Smith spectrum
+
+The logarithmic guard for the raw two-node consecutive Hasse rectangle is uniformly sharp with size parameter r+max(s,n)−2. The last upper arm cancels. For two jets at the shorter node, the first loss is (r−1)a+min(a,v(r)); the two-minor valuation is 2ra, independently of extra consecutive columns. The leading-corner formula genuinely fails below v(r), not just its preferred elimination. Prime-power r saturates the uniform bound.
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/466c888d3c2717b2e37830f40c5df793bb700361/research/project11-sharp-uniform-two-node-logarithmic-smith-guard.md). Compare [prime-tape calibration](prime-tape-calibration-common-integer-frame.md) and [Pascal masking](pascal-mixed-basis-boundary-masking-rectangle.md): a named operational constraint is not automatically an invariant obstruction; here the minimum over all minors proves it is. This does not select an arithmetic chart in the formal source.
