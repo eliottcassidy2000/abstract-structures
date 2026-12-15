@@ -1,0 +1,7 @@
+# Local comparisons as a cut code
+
+Keep actual nonwrapping row addresses. A Gilbreath dyadic comparison is the sum of its two marked mod-4 prime-sign bits. Changing signs on a set changes exactly its cut. Thus for e incorrect reads and u known erasures the bank needs cut size k=2e+u+1. A Gray cycle times a cube attains the vertex-incidence lower bound kN/2 for 2≤k≤m on N=2^m≥8; superimpose banks for larger k when repeats are allowed. The distinct-cell ceiling k≤m even holds with unaligned cells, because the endpoint index 0 has only m distinct incident comparisons.
+
+To decode, take k edge-disjoint paths to an anchor and vote on their XORs, dropping any path that contains an erasure. On four sites the exact bound is 2k+1 for odd k, including seven for one wrong read. Allowing the unaligned middle edge does not remove this exception. The actual primes may or may not supply the tested mismatch in any given window.
+
+[Full proof and decoder](https://github.com/eliottcassidy2000/math/blob/7adc35d77b7fd877f25a28815a63934ccee39cdc/research/gilbreath-dyadic-comparison-exact-all-noise.md) · [Independent all-budget bank](https://github.com/eliottcassidy2000/math/blob/c11465f269b76b0556890c5669dac636b620c9c0/research/gilbreath-dyadic-comparison-prism-one-error.md) · [Adaptive one-lie counterpart](https://github.com/eliottcassidy2000/math/blob/478be183e23fe25c95d5163b96404dd23cb72974/research/ramanujan_gilbreath_dyadic_comparison_adaptive_one_lie_exact.md).
