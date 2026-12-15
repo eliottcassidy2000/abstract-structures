@@ -1,0 +1,5 @@
+# Baire bursts and quadratic quiet stages
+
+A finite cross-prime jet can be prolonged by one small integer CRT representative. Extremely long such continuations are open dense and produce a common primitive short line at all places. Alternatively a single quadratic norm extends the same jet and bounds normalized height across all refinements. On diagonal depth the log-length slopes of a primitive line are a subset sum of log p minus half the full sum. Squarefreeness excludes zero slopes, so a uniform normalized lower bound also bounds the bad-run length.
+
+Intersect the two dense families: a residual Hausdorff-dimension-zero set has maximal relative bursts and also subsequences quieter than any prescribed countable scale, despite Haar having logarithmic simultaneous runs. [Exact proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/b638e90778b0dc2c82e08c7a16a329d755fc4bce/notes/baire-haar-joint-height-opposite-genericity-20261215.md). Neither notion of genericity classifies the fixed unit shear.
