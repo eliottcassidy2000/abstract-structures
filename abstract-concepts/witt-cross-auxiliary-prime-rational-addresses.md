@@ -1,0 +1,5 @@
+# Recover a rational Witt address across two auxiliary primes
+
+Local representative independence fixes only a residue at the final prime. Across two auxiliary-prime denominator grids v and u, a marked address in the radius-A box is exactly recoverable once the product M of final-prime moduli exceeds 2Auv−u−v (integer A≥1, coprime u,v≥2, M coprime to uv). This is the last good modulus admitting a collision, not a monotone description below the bound. At a specified smaller M, one modular inverse and one interval test decide the mixed collision, without scanning both grids. Sharp example: 7/8 and −8/9 agree mod 127. If a shear coordinate was never recorded, recovering this address does not recover that coordinate.
+
+[Proof, source, and comparison](https://github.com/eliottcassidy2000/absolute-shtuka/blob/4ba987e9b75a177f24a0d277b27cdc3ad4b249a9/notes/witt-cross-auxiliary-prime-rational-address-bound.md). Read alongside [the Euclidean frame card](euclidean-sl2-frame-hidden-shear.md) and [the marked Witt batching card](witt-batching-by-marked-coordinate-packing.md).
