@@ -2,7 +2,7 @@
 
 **Carrier:** the 1,024 signed shapes of a width-thirteen tent, each with a positive integral scale and translation. **Observable:** the minimum wheel-admissible span at each scale. **Projection:** keep only a dictionary of whole shapes, with their original wheel masks and translation costs. **Invariant:** the entire all-scale optimum, not just the asymptotic slopes.
 
-Exactly nine shapes are necessary and sufficient. Every smallest dictionary takes the six mandatory words 87, 155, 171, 211, 812, 936 and one member of each pair {808,940}, {83,215}, {170,683}. The pairs are reflections and share the exact cost at all scales. Thus there are eight smallest labeled dictionaries and one after quotienting by reflection. The three pairs have disjoint demands, so agreeing on their costs does not let one pair replace another.
+Exactly nine shapes are necessary and sufficient. Every smallest dictionary takes the six mandatory words 87, 155, 171, 211, 812, 936 and one member of each pair {808,940}, {83,215}, {170,683}. The pairs are reflections and share the exact cost at all scales. Thus there are eight smallest labeled dictionaries and one if each shape is replaced by its reflection class (four orbits if reflection is applied simultaneously to the whole labeled dictionary). The three pairs have disjoint demands, so agreeing on their costs does not let one pair replace another.
 
 | Scale witnessing the demand | Complete set of optimal words |
 |---|---|
