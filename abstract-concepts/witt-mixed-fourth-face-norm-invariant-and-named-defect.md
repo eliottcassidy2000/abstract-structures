@@ -1,0 +1,5 @@
+# Nonzero norm can detect failure without naming it
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/42801a59d78f2c0887bf2db32ad2012841cf5980/research/project11-degree60-fourth-face-residual-norm-one-quadratic.md). Fit the marked face 012 in the degree-60 chart, then form the projected residual at the fourth point. It is a shifted quadratic, depending on only the quartic donor digit, and all five values have the same norm one. The named quadratic coefficient of the chord ratio distinguishes them. The whole chord matrix has a unit first invariant factor and second invariant factor 5, independent of the choice of ambient lift.
+
+Compare the [two-read affine donor quotient](witt-affine-donor-gauge-and-two-scalar-ratio-reads.md) and the [norm-one circuit voltage](norm-one-circuit-voltage-and-fermat-coprimality.md): a common scalar invariant need not identify the relative position of a marked repair.
