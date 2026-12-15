@@ -1,0 +1,3 @@
+# Large paired inputs can cancel while their shared source still moves the companion
+
+The right depth-161 Gilbreath cap-breaker has two inner magnitudes equal as functions of the same varied source, not merely equal at the observed prime window. On a sharp rational parameter chamber both cancel; an earlier companion is the exact output and carries all the local slope changes. Freezing the collar is part of the hypothesis. Respecting modular admissibility is a separate restriction. [Exact chamber and replay](https://github.com/eliottcassidy2000/math/blob/dce067c902d0c1e9506a96d7736e756f583584f3/research/gilbreath_shared_gap_exact_companion_chamber_20261215.md) · [Staircase address vs survival](./gilbreath-staircase-address-survival.md).
