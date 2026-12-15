@@ -1,0 +1,5 @@
+# Keep the physical span of a monochromatic prime panel
+
+[Parameter check](https://github.com/eliottcassidy2000/math/blob/98d15b27c13eb74873c28076caa3366be9531650/research/gilbreath_sublogarithmic_monochromatic_prime_panel_span_20261215.md) through Maynard's consecutive-prime sieve. A packet modulo Q≤(log X)^λ can have at least c_λ loglog X consecutive labels in one reduced class and diameter at most O_λ(Q^(4/5)(log X)^(1/5)(loglog X)^(2/5)), with X^(1−o(1)) disjoint packets at each scale. Use the construction's interval prefactor and enough surviving candidate offsets for the binomial bound; the proof does not require a separate CRT wall for those interior primes.
+
+For even Q, dividing half-gaps by Q/2 produces an integer panel with total size at most O_λ(((log X)/Q)^(1/5)(loglog X)^(2/5)). Reinflate and all depths supported inside the panel are divisible by Q/2. This is a short physical *core*, not a bound on the distance to an exit. Compare [fixed-depth first-exit fences](gilbreath-fixed-depth-prime-residue-break-fences.md) for the distinct question of locating a nondivisible witness.
