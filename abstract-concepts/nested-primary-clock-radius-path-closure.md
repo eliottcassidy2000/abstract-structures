@@ -1,0 +1,5 @@
+# Nested coefficient clocks satisfy a path closure at each digit
+
+An agreeing path forces agreement of its endpoints only through a subgroup present at every intermediate vertex. At one prime, restrict the graph to orders at least the smaller endpoint order. Endpoint compatibility is then forced by connectivity, and these are all the constraints over a sufficiently large fixed residue field. Put one component label per digit in each graded piece of the fixed-ring flag, and use an exact determinant-one shear with a shared fixed first column. Equal orders recover ultrametric similarity; strict nesting need not.
+
+[Inverse realizability proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/4d07d58c477ef7a327ab063f57287af71e6377f2/sources/witt-clock-nested-primary-radius-exact-graph-realizability.md). Compare the primary-anchor graph for verifying a given bank and the arbitrary-radius construction for coprime orders. The distinction is between a legal table of observations and the existence of the actual global comparison frame.
