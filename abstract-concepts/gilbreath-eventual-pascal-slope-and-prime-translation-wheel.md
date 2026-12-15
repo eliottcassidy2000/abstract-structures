@@ -1,0 +1,5 @@
+# Eventual slopes and admissible translations
+
+[Proof and exact fixture](https://github.com/eliottcassidy2000/math/blob/3bdb4e26171017b45d65e4bec8f2cb6b1220171f/research/gilbreath_shared_depth161_gap_exact_saturation_and_prime_wheel_20261215.md). An isolated variable in an absolute-difference cone has piecewise affine output. Its eventual slope follows Rule 90, but the saturation threshold and constant value need comparisons in the integer cone. Freezing all other raw gaps translates a suffix of prime labels when the variable changes. A suffix that covers all nonzero residues forces the translation to be zero at that modulus. In the two marked depth-161 cones, two such moduli already push all positive nontrivial translations into the saturated regime. This transfers the wheel as an arithmetic guard on the input comparison, not as a predictor of the fold or a claim that another translated prime block exists.
+
+Related: [joint wheel spacing for independent cones](gilbreath-last-two-hot-triangles-crt-spacing.md), where a common lift controls relative placement rather than a one-gap perturbation.
