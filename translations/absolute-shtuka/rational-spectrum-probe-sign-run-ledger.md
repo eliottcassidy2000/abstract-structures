@@ -1,0 +1,5 @@
+# Exact spectrum probes: mass plus sign runs
+
+**Move:** Cancel the common multiset, then factor the processor for the exact rational read. Matching the first h−1 nontrivial moments leaves a quotient vanishing to order h at 1. Newton identities charge its positive and negative masses; Descartes charges sign changes. The two budgets add rather than replacing one another.
+
+**Transfer:** a common multiplication determinant gives one known moment before any read. For a/b reduced, this raises the sharp abstract collision rank from max(a,b)+min(a,b) to twice the maximum plus the minimum. With h known moments counting rank, the lower bound is h max(a,b)+min(a,b), sharp through h=5. To use this bookend in a source trace, separately certify the local rank, available exact parameter, and the moment identities. It decodes an unmarked spectral multiset, not an integral order. [Proof and examples](https://github.com/eliottcassidy2000/math/blob/e4e767a75d9b201edd42c4eee2410cb07b49ef9b/research/marked-smith-rational-probe-with-known-moments-sharp-rank.md).
