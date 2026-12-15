@@ -1,0 +1,3 @@
+# A single terminal block distinguishes cover from work
+
+[Exact low-Hamming family cover formulas](https://github.com/eliottcassidy2000/math/blob/4271a6d73a32d4651be6228da2d1d3f9822492d0/research/gilbreath-low-hamming-normal-forms-exact-static-cover.md). In the classification below Hamming coefficient 43/27, the undilated clusters 1+X+X^(2^s+1) have cover coefficient exactly 3/2 for every s; all other undilated low-work forms have their Hamming coefficient as their cover coefficient. The discrepancy comes from the two terminal residues, when shifted blocks touch or spill. Expanding one more parity rail removes that discrepancy through the dilation transfer. Does not classify the whole cover spectrum or give a prime height cap.
