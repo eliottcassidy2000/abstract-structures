@@ -1,0 +1,16 @@
+# One leaf count separates the two chronology samplers exponentially
+
+In the [returned switch-tree model](https://github.com/eliottcassidy2000/math/blob/a22621432f03f800611596f8169d441c52ae38ae/research/returned-tree-chronology-fuss-catalan-and-leaf-bias.md) fix a terminal r-cycle. Consider the compatible named tree drawn in either of two ways: H chooses a uniform physical switch history conditional on that cycle, while R chooses a uniform named tree compatible with it. Let W be the number of leaves.
+
+A single bit, 1_{W≥2r/5}, distinguishes H from R with both errors exponentially small. More quantitatively, with binary relative entropy D(t||b)=t log(t/b)+(1−t)log((1−t)/(1−b)),
+```
+Pr_H(W≥2r/5) ≤ O(√r) exp(−r D(2/5||1/e)),
+Pr_R(W<2r/5) ≤ O(√r) exp(−r D(2/5||4/9)).
+```
+Thus TV between the two sampling laws is 1−O(√r exp(−0.00219r)), even with just the leaf threshold as readout. In particular the invisibility of disjoint interleavings has an observable consequence even after one fixes the output permutation.
+
+**Proof.** For an invariant statistic such as W, conditioning on the terminal cycle does not change its law under either sampling regime. Indeed relabeling preserves W, acts transitively on the cycles, and preserves each relevant joint sampling law (uniform history or uniform tree/cycle report). Under H the vector of Prüfer counts has its multinomial law, equivalently r independent Poisson(1) variables conditioned on their total being r−2. Before conditioning, W is binomial with parameter 1/e. Under R the counts have law proportional to the product of (a_i+1), subject to sum a_i=r−2. They are equivalently independent negative-binomial counts, with probabilities (4/9)(j+1)3^(−j), conditioned on their total being r−2. Before conditioning, W is now binomial with parameter 4/9. In both cases the conditioning event has probability Θ(r^(−1/2)): the total is Poisson(r) or negative-binomial with shape 2r and parameter 2/3, respectively; the explicit masses at r−2 give this by Stirling. Conditional failure is bounded by the corresponding unconditional binomial tail divided by that probability. The Chernoff bound for both tails proves the display (and rounding changes only bounded factors).
+
+**Distinct fluctuation laws.** The same two representations give conditional CLTs for (W−rb)/√r. In H its limiting variance is e^(−1)−2e^(−2); in R it is 28/243. Indeed the generic conditional-CLT variance is Var(Y)−Cov(X,Y)²/Var(X), for the count X and the zero flag Y=1_{X=0}; here Cov=−b, and Var(X)=1 or 3/2. Apply [Janson's conditional limit theorem](https://www2.math.uu.se/~svantejs/papers/sj132.pdf) with r independent copies and sum r−2; the counts are span one, have exponential tails, and Y is bounded and not an affine function of X. This adds variance, not merely a difference in first moments.
+
+The transfer to the previous [K4 partner test](https://github.com/eliottcassidy2000/math/blob/60a4baf1cd8234fa3922fc2cdbcb6739932686a3/research/nine-clock-k4-exact-return-and-hundred-interaction.md) is about choosing the statistic for a specified question: one bit can detect the wrong probability model without reconstructing the missing chronology. This does not establish a statistical law for prime gaps.
