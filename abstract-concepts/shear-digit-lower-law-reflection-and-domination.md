@@ -1,0 +1,5 @@
+# Check downward closure before taking the shear carry
+
+If the raw middle-and-donor digits have coordinatewise nonincreasing point masses, fix all other raw digits and compare the increasing positive-wrap event against uniform on its rectangle. The conditional wrap probabilities are bounded by their uniform values. For a positive unit shear with donor modulus no larger than the middle modulus, those are below half; the derived carry law inherits the zeroing inequality. Reflection across the wrap line gives a direct unit-shear injection. The stochastic bound composes with the Newton lower-set test for faulty observations. Negative shear needs the reflected middle-digit order; keeping the old order admits a downset where a parity pool hides better than a named read.
+
+[Proof, source, and scope](https://github.com/eliottcassidy2000/math/blob/a6faf2332f5ac3862f02395341efb374436464f3/research/witt_shear_digits_downward_coupling_pushes_to_monotone_carries_20261215.md). Read alongside [marked lattice](../concepts/marked-integral-lattice/README.md): this keeps a named input and its allowed domain, not just its rank.
