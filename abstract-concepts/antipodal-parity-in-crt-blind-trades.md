@@ -1,0 +1,3 @@
+# Antipodal parity in CRT blind trades
+
+[Proof and exact wheel examples](https://github.com/eliottcassidy2000/math/blob/da48207a054bc9ea9148b85c75d5f1fd932d7166/research/ramanujan_gilbreath_full_wheel_antipodal_parity_blindness.md). A zero-proper-margin array needs at least two active slices on each coordinate. An antipodal sign different from (−1) to the number of axes forces some stage of slicing to have four rather than two slices, doubling its minimum support. The six-prime Gilbreath wheel has sharp even/odd minima 64 and 128; both can change the marked count by one. This is a finite histogram ambiguity, not a prime construction; the different necessary mod-15 cut remains available.
