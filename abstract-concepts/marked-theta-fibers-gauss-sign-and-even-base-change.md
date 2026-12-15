@@ -1,0 +1,5 @@
+# Marked theta fibers, Gauss sums, and even-degree sign loss
+
+Prescribing a quadratic refinement's values on an isotropic r-plane leaves q^(2g-r) choices over F_q. If the restriction is zero, the split-minus-nonsplit imbalance is q^g: quotienting by the named singular plane gives the smaller symplectic form. If the restriction is nonzero, the Gauss sign is balanced by varying one dual coordinate, without changing the mark. Even-degree field extension forgets the fixed-field Arf sign, because absolute trace multiplies by the degree.
+
+[Exact counts and Gauss-sum proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/788c28dc3803152f7e2c78ab9a3a01839e24777a/sources/witt-theta-refinement-fiber-count-with-marks.md). At rank four over F2 the split/nonsplit counts are (10,6) unmarked, (6,2) fixing one singular mark, (4,4) for one nonsingular mark, and (4,0) with a singular Lagrangian. These are counts of refinements for a fixed residue action, not the [clock repair fiber](witt-clock-anchored-repair-fiber-count.md) or a global comparison object.
