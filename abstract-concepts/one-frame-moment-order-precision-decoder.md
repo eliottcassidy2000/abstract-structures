@@ -1,0 +1,5 @@
+# One-frame moment decoding trades order against precision
+
+The supercritical Haar coefficient is a primitive marked-line Dirichlet sum. A fixed positive form with rationally independent cubic coefficients separates unoriented integer lines. Taking one sufficiently high moment makes the shortest eligible line dominate, recovering the old CRT jet with a factor-two margin. A norm separation from the algebraic norm gives order O(J^6 log J); a rational frame chosen for modulus J reduces it to O(J²). Alternately choose one generic real shear: distinct fourth-moment curves are analytic and cross at only countably many shears over all depths, so exact one-moment recovery works at every J. Its smallest relative margin is at most O(log J/J).
+
+These are costs of the idealized leading-coefficient observer, not sample complexity or a claim about any fixed arithmetic slope. [Proof and tradeoffs](https://github.com/eliottcassidy2000/absolute-shtuka/blob/025076837bcf0b8837701a1463c8de41900adcc2/notes/one-marked-elliptic-moment-recovers-common-jet.md).
