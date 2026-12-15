@@ -1,0 +1,5 @@
+# Projective avoidance bounds a fractional Witt digit loss
+
+Only the projective character directions actually present in the rational representation can force additional denominators in the fixed projector. A subgroup of dimension d sees every such direction exactly when its annihilator misses the character support. Then d normalized projectors suffice, giving loss at most a+dr. Extremal loss a+br forces all projective directions and hence a concrete minimal rank when the cyclotomic orbit has full size.
+
+[Proof and minimal rank-eight example](https://github.com/eliottcassidy2000/absolute-shtuka/blob/c254142440fe0c5c744f346bb28bbbaa584408f5/sources/witt-fractional-kernel-character-support-rank-bound.md). This is dual in viewpoint to the [universal hidden-line report bank](gilbreath-line-kernel-exact-all-loss-budget.md): there the goal is to hit every candidate hidden kernel, here to find one annihilator avoiding a prescribed support. The finite geometric language is shared; the prime-wall inference is not.
