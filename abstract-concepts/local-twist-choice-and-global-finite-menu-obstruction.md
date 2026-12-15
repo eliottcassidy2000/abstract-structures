@@ -1,0 +1,5 @@
+# Local twist choice versus a fixed global menu
+
+Carrier: the paired Smith systems F−I and F+I in one marked dyadic frame. Select a local nonsquare twist anew at each prime, not the specialization of one globally fixed twist. The minimum order has a squared geometric tail in Haar and a determinant bound for actual-prime log moments. A finite global menu still coincides with the original curve on a positive-density splitting locus with a full principal-congruence coset.
+
+Diagnostic: [Connell–Dujella](https://github.com/eliottcassidy2000/math/blob/bf29bf3e3da5ae130eb0c497b96e5513fbe44570/research/heraclitus_connell_dujella_local_twist_selected_dyadic_moments_20261215.md) gives actual mean log₂ order 17/6 with local choice. Limiting mean order 10 alone does not imply actual convergence, and every fixed finite global menu has divergent actual mean order.
