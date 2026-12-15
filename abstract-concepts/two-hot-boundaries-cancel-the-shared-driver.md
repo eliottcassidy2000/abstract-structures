@@ -1,0 +1,3 @@
+# Two hot boundaries cancel the shared driver
+
+A large endpoint on a cold adjacent-difference cone pays the sum of its successive boundary drivers while it stays larger. With two large endpoints, the top driver of the inner cone appears in both sums and cancels exactly at their first merger. The residual error is at most (k−1)B for k inner leaves of cap B, and this is sharp. A large height on both sides does not settle their comparison. Actual consecutive prime blocks exhibiting this regime follow from Pintz; fixed-depth right rows are unbounded. [Proof and scope](https://github.com/eliottcassidy2000/math/blob/382204e53c0ba4ddc1037e1b6ef744ff79fc7099/research/gilbreath_actual_prime_nonuniform_cooling_and_two_hot_edge_collision_20261215.md).
