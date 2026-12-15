@@ -1,0 +1,7 @@
+# Agreement at residue depth does not preserve the next read budget
+
+**Test.** Compare two observer banks that agree on the residue data by directly subtracting their first lifted rows. Apply the difference to marked interpolation indicators to obtain an exact support mask before asking for a compressed bank.
+
+In the [Artin–Schreier reciprocal fixture](https://github.com/eliottcassidy2000/math/blob/21ed12e20c777b34ed049333753d21159d84eb3c/research/project11_artin_schreier_phase_reciprocal_finite_log_support.md), evaluation at a named base anchor needs just two such evaluation addresses away from the denominator pole, at every precision. But a genuine Frobenius phase read is a translate of a *single fixed weight*. At the second digit the phase mask has two full-precision sites; among the other sites only zeros of a rescaled finite logarithm can be skipped. The mask relabels multiplicatively when the pole address changes. Agreement at residue depth does not make changing the base anchor and moving the Frobenius phase interchangeable.
+
+This is a test for a supplied simple reciprocal. Before applying it to an actual quotient or projective ratio, identify its numerator and denominator in the same marked frame.
