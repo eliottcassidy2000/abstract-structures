@@ -1,0 +1,3 @@
+# A unit norm can erase a scalar that a torsion norm remembers
+
+For determinant-one projective Witt clocks the scalar return must lie in the norm of the nth-root group, not the norm of all units. The two tests differ at finite precision: over the unramified quadratic at 2, a rank 2^a exact projective clock with return −1 passes determinant-one descent through digit a+1 and fails at digit a+2. The obstruction is the negative sign of the deep dyadic torsion norm. At odd p the principal-unit contribution is onto. [Proof and sharp witnesses](https://github.com/eliottcassidy2000/absolute-shtuka/blob/571e44685d917d3e22cd49e35762c71389365194/sources/witt-special-linear-projective-clock-exact-dyadic-delay.md).
