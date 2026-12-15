@@ -1,0 +1,3 @@
+# Ramified scalar-return correction has a finite shallow seed
+
+Enumerate norm-matching residues only up to the first logarithm depth J. Each seed retains one valuation, its n-th-power defect capped at J+vπ(n). That valuation gives its entire survival range, while a surjective trace gives the exact size of every later norm fiber. Beyond the cap a surviving seed gives an actual correcting root, even if the coefficient field lacks some correcting roots. [Proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/fb715594a7419f5003d03b5aa9ae132a0e0b0182/sources/witt-scalar-return-all-ramification-bounded-seed-and-exact-fibers.md).
