@@ -1,0 +1,10 @@
+# Terminal verdicts can hide the band that produced them
+
+- **Carrier:** ordered raw-label thresholds on an alternating list of verdicts. The same phenomenon applies to ordered classifier bands, not merely prime labels.
+- **Mark:** at a fixed received transcript, retain the disagreement count of each surviving band. A verdict alone forgets both the band and its remaining lie allowance.
+- **Move:** passing through a threshold cut adds or removes one disagreement. Between two same-verdict survivors there is an excluded opposite-verdict band, so the disagreement profile must make an excursion above the lie ceiling.
+- **Read:** a fixed cleanup bank needs exactly the sum of the neighboring allowances plus one separation per gap and a copy per gap for each remaining erasure. The gap menus are disjoint. In contrast, an adaptive cleanup spends at least one unit of surviving capacity whichever reply is received.
+- **Defect:** a precomputed check of a verdict is not an address decoder. Nor does a pooled XOR report necessarily replace the physical raw labels it reads: errors in the labels can propagate to many reports.
+- **Composition:** retain the per-band residual allowances before moving from the decision phase to any next round. Never substitute the initial fault budget at every surviving address.
+
+[Exact cleanup formula and extremal transcripts](https://github.com/eliottcassidy2000/math/blob/a372e800400ab292bc2c285276981205c875ced7/research/nemenyi_gilbreath_alternating_guard_exact_fixed_cleanup.md); [five-band physical model](https://github.com/eliottcassidy2000/math/commit/8dfd9aedf4f5763fe1b0799274857bf81f4626f3). Compare the [interval fault frontier](https://github.com/eliottcassidy2000/abstract-structures/commit/7efb9cd1e7bd2fbdcb0767dc6df661697e1ea2a8), where the named spending unit is also an interval, and [Exact versus noisy trace](../concepts/exact-vs-noisy-traces/README.md), which keeps the observer's physical and reported errors separate.
