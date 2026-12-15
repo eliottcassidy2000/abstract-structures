@@ -1,0 +1,3 @@
+# Scalar-return order and cyclotomic root distance
+
+In the first ramification band containing primitive p^b-th roots but with the next roots at valuation below one, all closest correcting torsion roots lie in the base. Multiply the distances to each root to recover the exact truncation level; then apply the norm to the torsion quotient and the residue trace on the remaining principal units. For rank p^a, primitive p^b return, and unramified coefficient degree divisible by p, the last good digit is (a−b+1)e+e/(p−1), not ae+e/(p−1) unless b=1. [Proof and all finite scalar fiber counts](https://github.com/eliottcassidy2000/absolute-shtuka/blob/c523397e5f5517722088cacf52a7afad6d697133/sources/witt-higher-order-scalar-return-cyclotomic-resolution.md).
