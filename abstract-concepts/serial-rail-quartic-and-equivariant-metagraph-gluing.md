@@ -1,0 +1,7 @@
+# Retain the residual, then ask whether it transports
+
+[Two-step Fermat rail and four-fiber symmetry proof](https://github.com/eliottcassidy2000/math/blob/2ae2d2299969c46826c6ffc4498c4ed80b06cf23/research/fermat-rail-divisor-fence-and-four-fiber-symmetry.md).
+
+- **Arithmetic:** two serial 3/4 steps multiply the offset by 9/16, unlike the 9/4 tensor multiplier. Balance two square roots by 4 and 3 before subtracting. Keep the integral difference D; the conjugate product and the return to ±1 force a moving offset 16u to satisfy u | (D²−1)(D²−49). The exceptional small D give exact nondayadic scales. This is a height-sensitive constraint, stronger than a progression filter, only for a rail with both endpoints already passing.
+- **Finite gluing:** doubling the four marked fibers (1,1,1,5) cancels the free-rank obstruction in the unmarked problem. Requiring diagonal C3 symmetry gives 48 free lifts. Requiring the full S3 fixes the scalar commutant and forbids every full-rank lift. The equal labels are abstract chart symmetries, not automatic symmetries of the unmarked metagraph.
+- **Reusable move:** take the signed difference before the norm, and the commutant before the lift. Compare [marked chart exchange](https://github.com/eliottcassidy2000/abstract-structures/commit/37e8ac881a6c96e96cc2484b77a7872d4ced9a9e) and the [integral sandwich shift](https://github.com/eliottcassidy2000/math/commit/cf1192efc9a4eb245af1cd11d4e676eea7797bde). This does not identify either obstruction with the actual Hodge surface or settle the Fermat count.
