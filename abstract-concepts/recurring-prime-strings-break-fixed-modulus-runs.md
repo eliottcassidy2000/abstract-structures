@@ -1,0 +1,5 @@
+# Recurring prime strings break fixed-modulus runs
+
+Maynard's fixed-parameter short-interval cluster theorem, with CRT exclusion of the intervening non-tuple integers, gives two actual monochromatic consecutive-prime strings inside every sufficiently large short interval. One injects a zero into the requested fold row. A zero run would propagate that zero backward across its full hull, forcing all its supporting primes into one residue class, which the second string contradicts. This uses neither a sign distribution nor a residue entropy assumption.
+
+At fixed depth the run bound is of order P^(7/12+ε)/log P in the first supporting prime P; it is uniform even up to a small multiple of log log P / log log log P moduli. It does not relocate the wall to 2 or prove a Cramér-scale gap cap. [Proof](https://github.com/eliottcassidy2000/math/blob/041044276aec95f4acd6f0afaf185c86b5943b9c/research/gilbreath_fixed_modulus_uniform_run_bound_via_short_prime_strings.md) · [Arbitrarily long runs when location is unrestricted](real-separation-with-arbitrarily-long-modular-runs.md).
