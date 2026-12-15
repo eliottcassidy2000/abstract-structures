@@ -1,0 +1,7 @@
+# Maximal Roth donor torsion as a marked twisted-circle census
+
+**Use this when:** a finite-field rank bound becomes an equality exactly when Frobenius acts as one projective map on a root set. Uniqueness on three roots descends the map to the prime field. Instead of enumerating polynomials, enumerate Frobenius orbit unions on the p+1-point twisted circle Frob(t)=M(t). Delete named rational axis points before choosing the orbits.
+
+**Exact Roth instance.** In the first donor-graded graph, maximal torsion makes all nonlinear irreducible factors have the same degree s, dividing p−1 or p+1 according to the type of M. An irreducible extremum of degree d≥3 exists exactly when d divides p−1 or p+1, for d<p. The marked cycle index distinguishes the number of available fixed roots from the number of nontrivial cycles.
+
+Read [proof and exhaustive replay](https://github.com/eliottcassidy2000/math/blob/d3ae89f6183d40588c4eb6d0ed7a17ed9de82509/research/ramanujan_roth_maximal_donor_torsion_frobenius_cycle_index_20261215.md), [original donor annihilator](https://github.com/eliottcassidy2000/absolute-shtuka/blob/a418e16ad159559bafcc5ff7062c9fa5ee832e4c/notes/roth-donor-linear-torsion-exact-jacobian-annihilator.md), and [earlier projective cycle-index method](https://github.com/eliottcassidy2000/math/commit/212d2e180f64adec27d0056e935c08eea88468c9). Equality of cycle inventories is not a statement about named Smith slots, bounded terminal membership, or the existence of an absolute shtuka.
