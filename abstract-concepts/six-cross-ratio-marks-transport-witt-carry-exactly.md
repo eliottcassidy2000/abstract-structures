@@ -1,0 +1,3 @@
+# Six cross-ratio marks transport Witt carry exactly
+
+For a perfect field of odd characteristic, let E(z)=1+[z]−[1+z]. The two generators z→−1−z and z→1/z send E to itself and to [z]^−1 E, respectively. Therefore all six marked addresses have the same first nonzero positive digit index, though they can have different multiplicative order. This is an exact all-depth symmetry of the Teichmüller slice, not a normalization of the source pivot or a claim that an entire odd board is blank. [First nontriangular case and replay](https://github.com/eliottcassidy2000/absolute-shtuka/blob/25bb369ecc0b8300f7cd7d20a2ea14d9221f746a/sources/odd-return-first-nontriangular-witt-carry-p13-order183.md).
