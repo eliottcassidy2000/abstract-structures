@@ -1,0 +1,3 @@
+# Clean cycle-return buckets keep independent arithmetic repair lattices
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/3a3cc99cb21cda1ca9fba4235f4799a1328d485e/research/mc3_clean_anchor_buckets_exact_cancellation_budget_20261215.md). Pure-power outside returns contribute prime congruences. Outside composite anchors with two distinct factors contribute no new congruence in these clean buckets, because a Bézout kernel element has first coefficient one. Multiplying the explicit kernel factors realizes every permitted clean correction simultaneously.
