@@ -1,0 +1,7 @@
+# When deletion maps are actual group powers
+
+The [commuting Frobenius star](scalar-commuting-frobenius-star-orders.md) extends to a face-order comparison. For prime-power labels, give each same-prime face pattern its own independent axis in the corresponding elementary abelian block. Restrict rational characters of their product to the named cyclic subgroups. The virtual characters p·1−Reg pulled back along chosen axis functionals, multiplied across different primes, realize the radical-weight face basis of the maximal scalar order. This is an exact character quotient.
+
+**What the choice of marks changes.** For distinct primes the host can be cyclic; two distinct vertices with the same prime need two distinct order-p subgroups, so a cyclic host fails. Choosing independent axes avoids the extra projective incidence congruences of [marking all lines](https://github.com/eliottcassidy2000/math/blob/635a13c1c47c54093766d160040e2a459844a8c5/research/scalar-repeated-prime-character-projective-mark-index.md). A vertex deleted by distinct p and q is a different obstruction: its marked cyclic subgroup would have order dividing both p and q and would coincide with the empty mark. The scalar λ-order can still exist. Neither test identifies the projective endpoint or constructs a global absolute shtuka.
+
+[Construction and exact scope](https://github.com/eliottcassidy2000/math/blob/9347fb1a4330f1effaaecf7e550f20889ad05a22/research/scalar-deletion-face-orders-as-rational-character-quotients.md).
