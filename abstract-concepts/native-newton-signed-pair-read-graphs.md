@@ -21,3 +21,7 @@
 ## Returned alphabet versus actual fibers
 
 [Scalar and cleanup theorems](https://github.com/eliottcassidy2000/math/blob/c807739dfa7facc1881682584e0efb847237afa2/research/project04-native-pair-modular-sums-and-cleanup-pairing.md): a common additive encoding with no nonzero order-two differences preserves the entire worst-case Hamming distance when each pair histogram is reduced to one sum. Unsafe order-two differences reduce distance exactly to the support cut plus singleton minimum. Full histograms are still finer after fixed erasures: with no unread isolated names, combining different ambiguous two-depth types pairs off their flips and yields the exact cleanup count max(ceil(B/2), largest type count).
+
+## Optimal nonlinear reports as tournament reflections
+
+[Exact dictionary](https://github.com/eliottcassidy2000/math/blob/ef319f9cd231885be46eb758e229ccc6a8a58e00/research/project04-optimal-pair-compressors-tournament-reflections-and-nonabelian-midpoints.md): every report of a minimal odd-alphabet compressor defines a point-fixing involution reversing a common regular tournament. Odd-group midpoints are optimal; a non-medial example comes from C₇⋊C₃. Collision components can orient independently.
