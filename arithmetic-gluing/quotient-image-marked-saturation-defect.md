@@ -1,0 +1,3 @@
+# Marked saturation defect
+
+Carrier: an interval of modules B⊆A, a marked intermediate C, scalar matrix t, visible image in (A/B)^n. Operation: lift a named kernel vector and keep its image mod tB. The resulting cancellation submodule determines the missing part of the unsaturated image. Scalar length forgets the Smith partition, as the [two-direction fixture and source crosswalk](https://github.com/eliottcassidy2000/absolute-shtuka/blob/1401301dfa13171dc48dc118a42e86e8e397d2d8/sources/heraclitus-project11-quotient-interval-exact-saturation-defect-20261215.md) show. Bottom endpoint is an exact no-defect case, not a generic covariance rule.
