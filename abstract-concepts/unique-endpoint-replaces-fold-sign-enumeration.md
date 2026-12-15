@@ -1,0 +1,9 @@
+# A unique endpoint replaces fold-sign enumeration
+
+**Carrier:** an absolute-difference cone on a named one-dimensional interval; keep its rightmost site while freezing the rest. Only one child of each fold sees the endpoint. The exact dependence is a composition of one-variable absolute-value maps, with at most two pieces per layer and no flat slope.
+
+**What the mark buys:** any nonzero same-row comparison has a unique rightmost surviving cone after terms cancel. Fixing the other sites counts all its chambers at once, replacing the quadratic log-count of sign words with a linear piece count. For odd modular sweeps, sum the piece lengths first. On actual consecutive primes this gives a rowwise depth of order log log X / log log log X at polyloglog width, using the existing uniform tuple sieve. Within a row no dyadic split is needed.
+
+**Where it breaks:** different depths can have the same endpoint and produce a flat comparison piece. This is not a full cross-row sweep or a fixed-modulus run bound; it does not control the wall starting at 2.
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/c704894aa7be9ce1c8c72a8c82caf81d29852b36/research/gilbreath_same_row_endpoint_sieve_depth_loglog_over_thirdlog.md) · [Modular stencil bank](https://github.com/eliottcassidy2000/math/commit/46634bdaf0b57a087d81adb8db68bb1676a2583e) · [Local support refinement](https://github.com/eliottcassidy2000/math/commit/ac013bd99cf2b97662774d13c62e032e1d0b62cb) · [Boundary escape comparison](https://github.com/eliottcassidy2000/abstract-structures/blob/192c3c35917dc31298538a6a7f98f53ed84cb656/abstract-concepts/boundary-escape-forces-phase-bits.md): one extreme site prevents cancellation here; the Rule 30 boundary prevents eventual period stabilization there. No equivalence of automata is asserted.
