@@ -1,0 +1,3 @@
+# A zero bridge compares its two intact named ends
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/28430963a3ecd2bf81e369d5f00fa64ff5982d59/research/gilbreath_sharp_cap_binary_alias_classification_prime_prefix_20261215.md). At the minimum delayed-alias cap, every altered run has one type and every stationary run has one height; a bridge between two altered runs also forces a common direction. Thus the original binary construction exhausts the boundary. A shared true prime gap of four already breaks it.
