@@ -1,0 +1,3 @@
+# A marked shared offset halves the sieve exponent at each rung
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/56dc8a168281b653162be385f3f26073e98426a4/research/fermat-shared-offset-multi-rung-power-sieve.md). The same h tested across r consecutive Fermat rungs survives in p/2^r+O_r(√p) local classes at a good prime. Distinct quadratic root sets give this by Weil bounds on all subproducts. The remaining primes, including those from shared roots, have uniformly bounded reciprocal-log cost by the dyadic order clock. Gallagher's larger sieve leaves O_r(H^(1/2^r)) simultaneous local candidates with tests through C_r H^(1/2^r). This is an arithmetic transport on shared labels, not a relation on independently chosen offsets or a proof of a later Fermat factor.
