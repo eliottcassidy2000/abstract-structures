@@ -1,0 +1,3 @@
+# A midpoint synchronizes a bounded edge queue
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/9427866f9a227588bd6e0fe72d814f7cb885ba86/research/gilbreath-248-mixed-collar-bounded-continuations-one-bit.md). For a common suffix beginning at height 2 and two uncertain prefixes in {0,4}, appending 0 or 4 moves the midpoint one depth deeper and preserves prefix ambiguity. The first 2 makes the running fold exactly 2 through that prefix, synchronizing the full edges. Subsequent arbitrarily hot **common** appends cannot undo exact equality. Before sync any bounded continuation still preserves the common cap report. This separates a conditional finite interface from proving the next cap band is cold.
