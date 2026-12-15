@@ -1,0 +1,5 @@
+# A joint pair-wheel potential beyond repair frequency
+
+An ordered gap pair has two different intermediate prime labels even when its total is fixed. A prime dividing the minimum drift may record an orientation, while a prime not dividing it bounds the maximum uninterrupted run. The first prime can constrain the order and cost of repairs as well. A single CRT residue graph keeps these observations on the same path, and a potential adds the charges with one endpoint correction, rather than restarting at every repair. High-cost edges need not be enumerated once their scaled weight dominates the verified potential oscillation.
+
+[Actual-prime three-loss application](https://github.com/eliottcassidy2000/math/blob/018e3012d01f9e52e8ae884140a22c7440bb1659/research/weil-gilbreath-three-loss-joint-pair-wheel-potential-fence.md); it uses inherited route constraints, not a periodicity assumption or a general Gilbreath exclusion. Compare the [common-address screen](berggren-shared-twist-and-gilbreath-common-address.md).
