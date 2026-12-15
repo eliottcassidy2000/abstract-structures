@@ -1,0 +1,5 @@
+# Pure-run dropout: prefix components and fault cuts
+
+Interval XORs are edges between prefix boundaries. Their invisible changes are component indicators, so a clean bank prices how many such indicators can partition the sites inside the Pascal kernel. For a pure run at t folds, write v=t+1 and take a full window of the next dyadic size. If v is not dyadic, every permitted component must occupy that window an even positive number of times. Periodic residue classes achieve the bound. For faults the singleton boundary shifts are unsafe, so simple cycle and three-edge-connected banks meet the degree lower bounds. [Exact formulas and replay](https://github.com/eliottcassidy2000/math/blob/34ca514bdfe8bc20c9eefa98b958aefa31128583/research/gilbreath_pure_run_contiguous_xor_dropout_exact_all_depths.md).
+
+This separates the exact clean price of a known pure run from a mixed run with unknown separators. It also separates sensing the dropout from certifying purity or the starting cap on primes. The graph is on prefix boundaries, not on original prime positions.
