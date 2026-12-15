@@ -1,0 +1,3 @@
+# Binary carry cylinders and wheel-independent widths
+
+The restored-width index n gives the odd value 16n+13−2 popcount(n). An exact finite gap pattern fixes a union of low binary cylinders; it says nothing about the free high bits. The additive digit read on those high bits is equidistributed modulo every fixed modulus because each two successive digit weights detect every nontrivial congruence character. Thus every attainable gap pattern persists in every compatible wheel class, with a power saving in index intervals. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/cd9c3af806e45bacd9aa57bf9f1c39831a46f6b2/research/heraclitus_gilbreath_restored_widths_modular_independence_of_gap_patterns.md). This is a model invariant, not a prime overflow frequency.
