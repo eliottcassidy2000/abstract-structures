@@ -1,0 +1,3 @@
+# The matched Gray-cycle panel has a sharp parallel repair surcharge
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/b7fe2a731ab9315fcd12d4ebbb78d9f28cbeb828/research/gilbreath-matched-gray-cycles-exact-parallel-repair.md). After both length-N/2 Gray cycles are read, one further parallel batch needs exactly N/4+1 aligned cells in the worst case for N≥16; at N=8 it needs four. Adjacent fault positions can differ at just their common vertex, so every faulty-layer vertex must be touched, and the relative layer sign needs a crossing read. Two matching anchors, the interior top-bit chords, and one seam chord attain the bound without rereads. This comparison prices that particular first panel, not every two-batch strategy, and learns parity only.
