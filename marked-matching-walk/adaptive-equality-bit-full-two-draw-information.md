@@ -13,3 +13,14 @@ Here the refinement is protocol-sensitive: the analyst already knows X_1 when se
 sum_t E[S_(t−1)^T P_t S_(t−1)].
 ```
 For prechosen channels this reduces to the sum of pairwise trace overlaps. For the adaptive equality read after an exact first label x, the function e(x)^T e(y)=1_(x=y)/p_x−1 is exactly a centered function of the one-bit report. Thus P_2 S_1=S_1 for each realized history, even though P_2 has rank one. This is exact feedback gain, not random rotation, and the sufficiency statement for two draws does not assume longer protocols can track latent labels from those same bits.
+
+## Adaptive choices can couple calibration and reinforcement
+
+For fixed channels the two score directions are orthogonal for every p. In the adaptive model the covariance is instead the sum of E[<f,P_t S_(t−1)>], where f(x)=q−1/p_x. This follows by the same martingale calculation: the calibration increment is f^T m_t in the common orthonormal basis. It need not vanish even with just two draws and one adaptive binary read.
+
+Take p=(1/2,1/3,1/6), observe the first label exactly, and at the second draw isolate label 0 if the first label was 0; otherwise isolate label 1. The centered calibration function is (1,0,−3). The fixed label-1 singleton bank kills calibration since its two conditional means of f are both zero. At the history X_1=0 the label-0 singleton bank keeps the pair score and its inner product with f is 1. Hence the cross information is exactly 1/2. The full finite information matrix, in the order calibration, reinforcement, is
+```
+[ 5/2   1/2 ]
+[ 1/2   5/4 ].
+```
+The first diagonal comprises 2 at the first draw and 1/2 at the second. The second diagonal is 1/2+2/3+1/12 by the three possible first labels. Eliminating a locally unknown calibration parameter leaves efficient reinforcement information 23/20 rather than 5/4. By contrast, always asking equality retains the whole pair score and gives zero cross term: the conditional pairing with f is then f(X_1), whose expectation is zero. Thus adaptive readability alone neither preserves nor destroys calibration orthogonality; the policy matters.
