@@ -13,3 +13,7 @@
 ## All distances closed at peak two
 
 [Complete frontier](https://github.com/eliottcassidy2000/math/blob/85420f89533420c3506c37e82cf53f8851ecb536/research/project04-native-peak-two-complete-address-frontier.md). Even distance ≥4 reduces to concatenating degree-four and degree-six graph codes, whose signed cut and monochromatic conditions are both certified. The g-address degree-two cycle bank always fails one erasure, so h=2 costs g+1. All address minima retain exactly hgd total rank. Scope stays at peak 2d over the original DVR with numbered reports allowed to repeat a graph edge.
+
+## Distinct normalized reports
+
+[Complete distinct-report frontier](https://github.com/eliottcassidy2000/math/blob/51bf4363a4471880eaa473d51776ae4b41f860ee/research/project04-native-distinct-reports-complete-frontier.md): below g=h there are too few distinct incident report functions; at g=h the complete graph plus all singletons is forced. For g>h≥4 the incidence lower bound is attained without repetition. At distance three the repeated-address exceptions still attain the same counts with distinct reports, but five and eight names need replacement graphs. In the latter, a two-exit proper support is detected by the triangle retained within it. This is another reason to carry the internal signing in addition to cut size.
