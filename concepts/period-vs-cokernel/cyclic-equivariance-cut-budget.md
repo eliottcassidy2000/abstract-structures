@@ -1,0 +1,7 @@
+# Cut the equivariance constraint, not the incidence
+
+**Test.** Hold the marked residue points and their required incidences fixed, but replace a single global orbit seed by one seed per retained path of the phase cycle. Ask how few cycle links must be released. On the original field one missing link may change nothing, because going around the cycle acts as the identity. After field extension, that same missing link may release a real constraint.
+
+**Exact example.** A [marked Witt quartet](https://github.com/eliottcassidy2000/math/blob/1383e7b19022a00119e51cd6aef2588a2973dfa6/research/project11_quartet_exact_frobenius_cut_budget.md) needs two cuts in different marked gaps over the original ring, modulo the first Witt digit. A balanced split into two pairs works at every precision on a prescribed line. Over the minimal longer-clock field a single cut suffices at the first digit, but zero forces descent. This tests whether affine incidence itself is impossible or only the common equivariant seed is impossible.
+
+**Contrast.** The [quinary same-core incidence fixture](https://github.com/eliottcassidy2000/absolute-shtuka/blob/3a55792883c053865ce0a403427c5790cfaa44dd/notes/project11-same-core-graphs-exact-witt-incidence-q3-q5.md) supplies a plain linear inconsistency even with independent graph corrections. Merely adding more seeds is not a general substitute for scalar-linear consistency.
