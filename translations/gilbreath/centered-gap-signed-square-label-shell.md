@@ -1,0 +1,5 @@
+# Pin the gap lift, then count labels in its signed-square shell
+
+A gap residue can have a unique integer flip-weight lift when the centered first-coordinate support is barely wider than one residue bank. In that fiber the label is an affine function of a signed-square total with fixed absolute-weight budget. A large part forces the total into a short band; if no large part is present, convex concentration forces the total below the band. The resulting empty intervals survive a count of distinct labels even when counting paths would overestimate coverage.
+
+**Use:** after separate collar viability, keep the joint first coordinate and compare the size of its label fiber with the viable exit labels. At wheel 101 a centered 21-step block reaches all gap residues in the unrestricted projection but only 59 labels at gap 90; label 3 is backward viable and missing. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/46d2b0ac71d432da8fd39cbe01695823e5e3156b/research/gilbreath-clean-wheel-signed-square-label-shell.md). This is not a CRT transfer or a prime-occurrence claim.
