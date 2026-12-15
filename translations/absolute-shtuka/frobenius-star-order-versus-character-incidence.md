@@ -1,0 +1,9 @@
+# Frobenius star order versus projective character incidence
+
+**Objects.** The marked rational character values of an elementary abelian group ((C_p)^r) lie on the identity and the projective lines of (mathbb F_p^r). A larger scalar comparison order remembers just the congruence of every line value to the identity value mod (p).
+
+**Same observed operations.** At (p) every line collapses to the identity; all other prime-indexed Adams maps fix the marks. These maps are Frobenius lifts on *both* orders. Their coordinate formulas therefore cannot tell the two integral orders apart. The star order is actually maximal for these fixed rational lifts.
+
+**Extra incidence.** The character order is smaller: after dividing the center-to-line differences by (p), take the sum across all lines and subtract (p) times the sum on each hyperplane. Each such difference must be divisible by (p^{r-1}). One omitted line then has a coset of (p^rmathbb Z) as its completion fiber instead of the star's (pmathbb Z). At (C_3^2), this is exactly the contrast between a first ternary digit and the relation that determines the second.
+
+**Scope.** [Pinned character calculation](https://github.com/eliottcassidy2000/math/blob/6f107c2db8a953e3b65039e28505a11b70874f96/research/ramanujan_project_zeros_elementary_abelian_character_mark_gluing.md) · [three-node scalar character comparison](https://github.com/eliottcassidy2000/math/blob/14c68c1ad334bf58711758770d42a6391ad5f2fb/research/project-zeros-scalar-character-lambda-ring-commuting-frobenius.md) · [first-digit versus hidden Smith torsion](https://github.com/eliottcassidy2000/abstract-structures/blob/b09a7b6a614eec63cf4bc581e8439a1ac2455f66/abstract-concepts/first-digit-arrangements-and-hidden-smith-torsion.md). This is a diagnostic for reconstructing a marked integral order from local power operations. It doesn't assert that either scalar order is the Lean project's integral order or an absolute shtuka.
