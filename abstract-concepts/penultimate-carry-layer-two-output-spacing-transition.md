@@ -1,0 +1,3 @@
+# One missing Pascal layer changes the two-output optimum
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/af6e659830dbb246027c48bf6452b297fa9b7b14/research/gilbreath_two_output_penultimate_carry_layer_exact_optimizer_20261215.md). At depth 2^k, the penultimate borrow layer omits only one kind of full-borrow chain. Its missing offsets are odd, and their spacing-two overlap is an ordinary submask overlap one scale down. Counting the paired losses and edge credits gives the exact optimizer: distance one through k=7 and distance two from k=8. This concerns physical address count at one layer, not the sum of the bit budgets or the values on a prime tape.
