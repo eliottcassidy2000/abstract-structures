@@ -1,0 +1,5 @@
+# Terminal distance without reconstructing its pair
+
+With zero guards, order the two interior values, keeping their difference d and smaller value u. The two arms become |u−d| and u, so the final distance is min-branch piecewise affine: d above u=d, and |2u−d| below. Pull each affine piece back against the congruence/range screens. The terminal scalar support is at most four finite progressions and one singleton for fixed d. In contrast, the cost of representing the **same fixed d** by an equality join can be unbounded even if only the scalar is queried; four conflicting pairs occur in an actual positive prime fiber. The right distinction is reconstruction cost versus direct computation, as with a set of outcomes versus the original frieze or matrix witness. Do not export this elimination through another fold if it will read the two arms separately.
+
+[Proof, prime witness, conditional unboundedness and replay](https://github.com/eliottcassidy2000/math/blob/ca7714000f68d155ecd1f43a3bfe1fbb187e487f/research/gilbreath_zero_ends_apex_elimination_and_positive_fiber_lower_bound_20261215.md).
