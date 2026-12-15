@@ -1,0 +1,5 @@
+# Two named partner clocks retain a dyadic boundary
+
+Two copies of the three-label nonreturn clock started at distinct labels have (2·4^k+1)/3 unequal terminal histories, exactly the classical dyadic toothpick count. The unique unmarked four-class K4 selector keeps two direction bits; ordered strong delimiters preserve the full histories as different ordinary classes and give a Hamilton-weight enumerator. [Proof](https://github.com/eliottcassidy2000/math/blob/70ba6377fb4b5ce2d6f8b3032a020db0d459f6b2/research/gauss-toothpick-partner-clocks-four-vertex-hamilton-family.md).
+
+At four tags even keeping one partner plus parity loses part of the signal; [exact averaging and spectrum](https://github.com/eliottcassidy2000/math/blob/bd5a0a6b7d6777e060d190608bdfca2579e4864d/research/gauss-four-tag-excursion-exact-optimal-partner-observer.md). At fixed duration, the one-partner observation loses [a first-order 2ℓ/m share](https://github.com/eliottcassidy2000/math/blob/cff83ef77e5e440c2954145586d487a522002605/research/gauss-marked-partner-short-excursion-large-shore-asymptotic.md). No scalar Chan–Pak coverage follows from the constructed family.
