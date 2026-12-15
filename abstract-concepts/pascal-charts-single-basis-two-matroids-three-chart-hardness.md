@@ -1,0 +1,3 @@
+# One set of reads may be easy on each chart and hard to choose jointly
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/f635d0f87ff6b43e6b1107040b942a5164eb4017/research/pascal_prime_power_all_rank_polynomial_three_chart_selection_boundary_20261215.md). The full prime-base rank enumerator tracks free lower digits and a residual top code. A minimum common acquisition set for two charts is weighted matroid intersection on omitted reads. With three simple residue-occupancy charts, CRT instead encodes three-dimensional matching. This is about supplied charts, not an algorithm or hardness theorem for producing prime ties.
