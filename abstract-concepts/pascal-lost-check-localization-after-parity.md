@@ -1,0 +1,15 @@
+# When a lost check can be localized to the last arms
+
+[Minimal-span screen basis](pascal-syndrome-minimal-span-width-and-streaming.md) · [sharp strip horizon](gilbreath-persistent-strip-sharp-memory-horizon.md). A supplied cap-two, fixed-parity chart gives an affine binary syndrome on its possibly unknown **0/2 selectors** in the wholly even regions, as in the [exact even-run reduction](https://github.com/eliottcassidy2000/each-problem/blob/8b120796ae8445e89db7f5a5f2224889a3741239/gilbreath/cap-two-fixed-parity-global-pascal-screen.md). Use the following localization test in its selected coordinate chart. It concerns linear queries on those 0/2 selectors, not their already known ordinary parity.
+
+Let W be the space of exact checks and K⊆W the space of checks retained by the strip. Let F^U be the linear forms supported entirely on the available arm coordinates U. A lost check w can be restored by such forms together with the existing checks iff w∈K+(W∩F^U). In particular the exact maximum number of independently restorable lost checks is
+`dim(W∩F^U)−dim(K∩F^U)`.
+Proof: a local form representing the missing coset w+K already belongs to W since both w and K do. Thus the restorable cosets are exactly the image of W∩F^U under quotient by K. Conversely any basis of that image supplies matching localized reads. This is an exact dimension test for arbitrary U, including a union of arms; use ordinary elimination to shorten onto U.
+
+If K comes from keeping exact interval projections of width w and U is an interval, the common minimal-span basis makes the result particularly explicit: the restorable lost basis checks are exactly the **longer-than-w spans contained in U**. No alternative linear combination moves any remaining long check into U. Distinct first and last positions prevent the cancelling of endpoints that would be necessary.
+
+## Fixed-parity counterexample of arbitrary extent
+
+Take 2^m+1 cap-two seed letters, even everywhere, with its two endpoint *heights* pinned to zero and all interior heights independently 0 or 2. In units of two, its 2^m first-fold heights form precisely the even-parity code. Each proper interval projection is unrestricted. The unique lost check is XOR of all 2^m first-fold selectors, and its support cannot be moved into any proper subset U, even a disconnected set, since K=0. If U is the last two coordinate positions, or any fixed-size group of positions near the last arms' endpoints, the all-zero word and a word with a lone 2 outside U agree on all those observations; one is valid and the other is not. At the next 2^m−1 folds their apexes differ by 2 because all Pascal coefficients are odd. All ordinary height parities in both computations are zero. Thus fixing parity does **not** make the shortest missing integer-layer syndrome local.
+
+An arm that retains its entire exact linear dependence is a different read, and may already cover the whole support. The obstruction concerns forgetting interior positions and then trying to recover with localized coordinate tests. The constructed even tape is not a prime-gap realization, and no cap or wall is proved for the infinite prime array.
