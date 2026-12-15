@@ -1,0 +1,7 @@
+# Weight-lowered orbit, finite transport, midpoint parity witness
+
+**Mechanism.** A nilpotent operator that lowers a bounded filtration gives a bounded-degree orbit read. If a group comparison is used only to propagate one low-degree relation on one orbit, ask for the finite directional jets of that relation rather than rebuilding the entire group action. A reflection can then certify nonzero output by forcing one term to vanish to odd order while another vanishes to even order.
+
+**Worked example.** [Hepp Appendix B](https://hexagonmath.org/pdf/2612.01992v1#page=17) uses a conditional arithmetic comparison for two graph periods. [The finite reduction](https://github.com/eliottcassidy2000/math/blob/4107f4f9b380c1c7465451a1db378b393f96df16/research/hepp_appendix_b_finite_unipotent_jet_certificate_20261215.md) lowers weight by two at each application of the orbit generator and reduces the needed transfer to the cleared relation through order 226. The midpoint is the marked read; its two lowest orders have opposite parity. The Tate entry is part of the relation before transport.
+
+**Transfer limits.** The [retained Witt slot](https://github.com/eliottcassidy2000/abstract-structures/blob/2397ed1324682021caeaa21ec99dd73b2de12201/abstract-concepts/frame-contraction-before-capped-membership.md) and this orbit certificate both distinguish finite readout from existence of a common integral source. First-order tangent agreement alone never supplies a high jet. Neither analogy gives an absolute shtuka or proves the conditional graph comparison.
