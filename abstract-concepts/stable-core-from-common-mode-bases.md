@@ -1,0 +1,7 @@
+# From a visible-rank oracle to a stable core
+
+**Transfer move.** In the supplied Singer chart, a visible minor is detected by a common independent set of Frobenius modes. Append a rational test row: the same covariance argument says the row lies in the physical span exactly when it belongs to every retained-direction subspace associated to a maximum common mode basis. The intersection is rational by cyclic symmetry.
+
+**Constructive certificate.** Quotient by a candidate line and run two-matroid intersection again. A maximum basis in the quotient exposes a subspace excluding the proposed line. Repeat with the smaller intersection. This is a basis-selection oracle used to compute an intersection, not a search for one privileged common basis. [Verified proof and binary replay](https://github.com/eliottcassidy2000/math/blob/fd9c9d0019354f98406c5ebd99edf111891087f2/research/project11_singer_projected_stable_core_by_common_mode_bases.md).
+
+**Where it breaks.** Distinct exponents and full Singer covariance are doing the work. A reducible or repeated-primary cyclic chart need not provide these. The [two-copy projective-order-drop calculation](https://github.com/eliottcassidy2000/absolute-shtuka/blob/e8ff58e4f79db7441368023a0b3d4da1e2b5d12c/notes/project11-cyclic-two-copy-descent-projective-order-drop.md) handles genuine unprojected directions in that other chart. Test the rank-four repeated-linear-factor example under rational compression before transferring this oracle. Neither chart constructs the released common integral pivot.
