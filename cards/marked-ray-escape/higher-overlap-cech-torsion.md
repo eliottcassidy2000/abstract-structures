@@ -49,3 +49,7 @@ Measured exactness corridor: [joint incidence descent with no field-degree charg
 ## Mixed radix: extend only the mark that moves on the same lift
 
 [Minimal common ring lift and exact bias](https://github.com/eliottcassidy2000/absolute-shtuka/blob/2f1df9a438781420bd75c60c9141fba457c03118/notes/minimal-ring-lift-for-the-paired-middle-digit.md). For a chart of period q=mMv, transport across qh moves the active digit by Mv h. Keeping the chart and that digit modulo I forces precisely q(I:Mv). Uniform averaging over the added register is uniform within cosets of (MvR+I)/I, and all full-bank bias is exactly the canonical digit bias modulo I+MvR. Addition and multiplication use the same carried register. Compare periodic re-reading against true transport before paying for extra levels.
+
+## Signed cube return: keep its square and its commutator
+
+[Sharp tournament cube support and exact chart coverage](https://github.com/eliottcassidy2000/absolute-shtuka/blob/82d72437eaad67e37e54053b954cfeb587f7c241/notes/coherent-cube-translations-force-quaternionic-tournament-charts.md). For coherent signed translation lifts on a binary address cube, an edge direction is permitted exactly where the square character is 1. This quadratic restriction forces K4 as the largest fully oriented cube, gives sharp support 3/4 of all directions, and requires exactly ceiling(d/2) charts to cover all nonzero directions, even allowing higher-rank quadratic charts. Detect the obstruction from the quartet before trying to glue larger cubes.
