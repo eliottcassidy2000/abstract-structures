@@ -1,0 +1,3 @@
+# Anisotropic norm tests marked equality without recovering the addresses
+
+**Carrier:** two labelled differences in a supplied chart, target equality mod π^m. **Read:** one norm in an unramified quadratic extension. **Preserves:** equality, and for odd residue fields a failed comparison via leading square class. **Forgets:** positive valuations beyond the threshold and the actual address values. **Obstruction:** any one regular scalar has a primitive kernel edit when fewer than 2m−1 output digits are read. [Proof and minimal residue-degree exception](https://github.com/eliottcassidy2000/math/blob/248dc4ffb15c77f3d17c346a4e93e6558b50dc2c/research/heraclitus_project11_marked_transversal_sharp_norm_read_precision_20261215.md).
