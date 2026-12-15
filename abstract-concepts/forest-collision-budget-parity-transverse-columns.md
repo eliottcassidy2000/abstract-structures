@@ -1,0 +1,3 @@
+# Forest collision budget forces transverse column spaces
+
+If two marked affine column banks share a nonzero direction, every collision propagates along that direction. Repeating a collision in two rows at one column produces an illegal rectangle in the forest. This caps each pairwise overlap at one signature per column. The global packing can hit that cap only with triple collisions; then every column has an odd number of pairwise incidences, but each triple collision contributes two of them. [Proof](https://github.com/eliottcassidy2000/math/blob/bf39ca76f6516319da705cc47ab2e1fc0fd647dd/research/selfridge_raw_fault_nine_bits_force_transverse_columns_20261215.md). Raw-cell signatures, not returned-frame faults or a prime-gap theorem.
