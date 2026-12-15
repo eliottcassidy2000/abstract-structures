@@ -1,0 +1,10 @@
+# Verdict quotients of a monotone slope register
+
+- **Carrier:** an ordered hidden placement, raw labels that each jump once by −M at their named cuts, and a binary verdict with k changes.
+- **Mark:** the cuts themselves. Adjacent placements at a verdict change differ in exactly one raw input, so every correct observation must retain that label somewhere.
+- **Move:** translate copies of raw slopes, then publish the determinant slope sum modulo n rather than the whole polygon. Every needed translation-only slope step goes downward, so the full polygon distinguishes the verdict bands.
+- **Exact budget:** put m=n/gcd(n,M). If m=1 the remainder sees nothing. Otherwise, to publish exactly one residue per verdict, successive changed cuts must have copy counts congruent to u,−u,u,−u,… modulo m, with u nonzero. Each pair costs m copies; an odd last cut can cost one. The exact rank in unit-label blocks is floor(k/2)m+(k mod 2). Labels strictly inside a band cannot improve this cost because crossing just one of them must leave the residue unchanged.
+- **Alternative:** on a bounded two-level promise, reflect every second normalized bit before combining. The untagged binary polygon then has exactly two shapes, with one copy per changing cut. This permits a local inversion, not just a positive translation.
+- **Scope:** exact verdict-only output on the promised fiber. This is not a cryptographic guarantee, a fault-tolerant physical observer, or a theorem about the infinite prime wall.
+
+[Four-cut mod-192 example and replay](https://github.com/eliottcassidy2000/math/blob/5c0d955ed9d43d5465cd03d1f32d973f8f46e2ed/research/nemenyi_gilbreath_mod192_verdict_only_newton_reads.md). Compare [terminal guard capacity](terminal-guard-residual-cut-capacity.md): the full localization costs answer a different question, namely recovering which passing interval produced the verdict. For the counterposed task of preserving names in a Newton read, see [separate integral copy tags](https://github.com/eliottcassidy2000/absolute-shtuka/blob/60c82a88d4b48f6aecfceee37b66c42bbb474acf/notes/project04-named-newton-separately-shifted-triangle-copies-linear-rank.md).
