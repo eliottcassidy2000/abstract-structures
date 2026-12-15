@@ -1,0 +1,3 @@
+# Determinant as a stopping sidecar
+
+[Exact probe bounds](https://github.com/eliottcassidy2000/math/blob/cd13a94a8468d933ee0d62301e1e9381fba21f17/research/absolute_shtuka_rank_two_defect_probe_fixed_determinant_sharp_budget_20261215.md). At rank two and truncation k, a trusted volume T fixes the marked length once two root probes determine the baseline. Worst marked depth D=min(T,2k−T) gives q+(D−1)(q−1) adaptive probes for D>0. Known aggregate does not specify a named direction. Compare the marked exponent staircase and fixed-layout quantifier; this is a finite recovery statement, not a comparison of primes.
