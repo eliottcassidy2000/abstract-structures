@@ -1,0 +1,5 @@
+# Four parity reports without a helper cell
+
+In a binary Pascal / Rule-90 chart the read at (a,d) is X^a(1+X)^d. Every triple circuit is a translated, dyadically dilated elementary triangle. Of the six four-circuit families, five split into two such triangles with one shared helper. The exceptional support is 1, X³, (1+X)³, X(1+X). Every pair sum has the factor X²+X+1, so none is a chart cell, although the full XOR is zero. Four triangle checks with hidden cells are necessary and sufficient. [Classification and proof](https://github.com/eliottcassidy2000/math/blob/e17f0b328347449808df5617aa653c4f7e855e3c/research/ramanujan-gilbreath-parity-three-four-circuit-classification.md).
+
+Compare [column splicing](cylinder-splicing-prices-descent-oscillation.md): preserving all smaller views does not certify their common gluing. In the parity chart this is literal linear dependence, not a claim about tournament isomorphism or actual prime statistics. The irreducible quadratic factor provides a portable certificate of why one proposed intermediate read cannot exist.
