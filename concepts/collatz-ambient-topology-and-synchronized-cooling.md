@@ -1,0 +1,10 @@
+# Ambient topology versus marked synchronization
+
+Start from the [ordered-gluing horned sphere comparison](https://github.com/eliottcassidy2000/abstract-structures/commit/4faead6b7fac62badc11c74121b4bee281406267): keep the intrinsic carrier, then test which data in the way it sits in a larger object are indispensable. Do not identify wild embeddings with exotic smooth structures.
+
+- **Carrier:** Collatz parity cylinders are binary tiles whose directed transition graph is de Bruijn. Every finite depth is strongly connected, and in the inverse limit concatenating a finite prefix with an arbitrary tail proves that every continuous nonincreasing scalar is constant. An exotic smooth atlas cannot change this without introducing data beyond this topology.
+- **Ambient end:** Compactifying positive integer labels together with their parity addresses separates finite integers from an entire Cantor boundary. A continuous strict height off the known cycle and below its boundary value is equivalent to Collatz; the decisive extra property is compact sublevels avoiding the end, not merely an aesthetically different embedding.
+- **Marked seam:** Two positive seeds a,b prefixed by one prescribed parity word with s odd steps and then by separate cooling lengths have relative lag determined by 2^lag=b/a modulo 3^s if both seeds are units. Ordered words change absolute phases, not this relative clock. Merging at a marked vertex at equal time adds the condition that the lag equal the difference of the actual arm lengths modulo the period. Hence fabricating independent local paths does not fabricate a synchronized join.
+- **Fixtures:** (3,4) blocks one arm at the first ternary digit. (10,11) synchronizes through exactly one digit. (31,32) lifts both arms, but cannot synchronize even at one digit. The latter two share one digit of the raw clock but differ in their actual time costs.
+
+[Proof and replay in math](https://github.com/eliottcassidy2000/math/blob/main/research/collatz-parity-tilings-cooling-lag-and-smoothing-obstruction.md).
