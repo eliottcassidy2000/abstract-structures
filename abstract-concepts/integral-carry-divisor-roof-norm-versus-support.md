@@ -1,0 +1,5 @@
+# The divisor roof of a weighted carry row
+
+Carries in a weighted monomial evaluation stay within a degree cap and multiply the evaluation coefficient by an integer. The common fully carried monomial therefore has coefficient divisible by all the terms that flow into it. After normalization, the row at one exponent consists of divisors of its maximum M. The [sharp integral lift](https://github.com/eliottcassidy2000/absolute-shtuka/blob/145577a4eed5f6da8c395d88c1b487f3b052f58d/sources/ramanujan_bombieri_lang_carry_quarter_height_sharp.md) bounds the coefficient norm by ceil(M/4), attained by actual rows (2,b,2b) for odd b.
+
+The [Ferrers erasure-support law](https://github.com/eliottcassidy2000/absolute-shtuka/blob/03d94859d0ad4f32e9f67a1078bb10d6a328f0c8/sources/ferrers-marked-integral-carry-exact-erasure-support.md) prices a different invariant: how many named monomials or prime owners must remain. A small support is not a small coefficient norm. The extremal norm row here needs only two terms, and the proof does not replace the full Lean size filter.
