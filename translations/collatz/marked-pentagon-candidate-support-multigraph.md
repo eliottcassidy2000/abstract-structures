@@ -1,0 +1,7 @@
+# Marked pentagon: candidate-support multigraph
+
+Keep physical reports as edges, but put *candidate pairs* at the vertices. A physical report that is 1 on exactly two of the allowed alternatives becomes an edge between those candidates. Retain parallel edges only if they are distinct fault units. Constant reads disappear.
+
+For two adjacent marked sites on an induced pentagon, the perimeter gives the pentagram in candidate space and the outward spokes supply the complementary cycle with multiplicity. The two cycles give K5 for Petersen; one simple cycle and one tripled cycle give the icosahedral link. The [proof on main](https://github.com/eliottcassidy2000/math/blob/c1e6de903266f956e381aa2bad5d4ed20f3c56e9/research/marked-pentagon-petersen-icosahedron-adjacent-pair-fault-budgets.md) finds exact fixed and adaptive budgets, extending the [paired-read model](https://github.com/eliottcassidy2000/abstract-structures/blob/06dffc135a199a30993a0d33faeebeaa27affddb/concepts/curvature-and-duality/moore-platonic-pair-read-exact-fault-budget.md).
+
+**Transfer test:** normalize a raw report against null, keep named ordered candidates and group the resulting rows by physical fault owner. Repeating support is useful only if physical owners differ. An XOR manufactured from two raw cells can share both owners and cannot be budgeted as a fresh independent report. Grouped CRT-center stock and raw-cell fault ownership are different labels; retain both before optimizing. No descent or density follows from this dictionary.
