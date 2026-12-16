@@ -1,0 +1,5 @@
+# Dyadic midpoint slice barrier and quarter-depth repair
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/898ba30e49bc1568208ef9bde3ed2c8a12df3789/research/gilbreath-midpoint-rule90-sharp-quarter-depth.md). In a frozen signed Pascal triangle with one negative midpoint gate, shallow movement across the midpoint can touch just the endpoint of the high block. Its other Hamming slices are then separate parity checks. At the first quarter-height, power-of-two masks form a connected pair graph on all but two named sites; two four-site masks attach those. This derives an exact geometric depth from a dual parity obstruction and a sparse spanning certificate. It does not derive the number of queries or constrain the size of prime gaps.
+
+Mechanism links: [orbit join](../marked-tournament-projection/orbit-concatenation-hamiltonian-bound.md), [physical cost versus phase](../divisor-phase-collisions/doubling-closure-physical-cost.md), [marked fourth-sector overlap](../tensor-gluing/binary-fourth-return-witness.md).
