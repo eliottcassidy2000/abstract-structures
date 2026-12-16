@@ -1,0 +1,3 @@
+# Conjugate a factor, not the whole norm witness
+
+For an odd inert kernel index q, the marked shifted-norm equation has a cyclic obstruction T_q/μ3 after spend of the ramified sign, or T_q/μ6 when the sign is automatic. Each split factor contributes a geometric series in its orientation class; their convolution counts marked associates. At index 5, a nonsquare split prime reverses the sign by itself even if global conjugation preserves it. [Proof and witness at norm 5356](https://github.com/eliottcassidy2000/absolute-shtuka/blob/a000f80a001263115abbb874eacc8d8eb4b0ce1d/sources/eisenstein-inert-kernel-norm-shell-orientation-character.md). This keeps determinant N; index rectification with determinant qN is a different operation.
