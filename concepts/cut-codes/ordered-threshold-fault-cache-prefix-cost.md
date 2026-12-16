@@ -1,0 +1,13 @@
+# A threshold answer can be cached before its local majority
+
+In the [literal three-copy threshold crop](https://github.com/eliottcassidy2000/math/blob/1a8e901fd655b2e12a32cbbb1c161fad009aeb3f/research/collatz-consecutive-rail-exact-one-lie-threshold-budgets.md#exactly-three-physical-copies-per-cut-suffice) each physical reply is a bit for the same hidden order, and later repeats can be simulated once the answer is forced. Local majority is sufficient, not necessary. Here is an exact branch-level caching test for a general budget of ℓ unknown wrong replies and e located erasures.
+
+At threshold k record z_k zero replies and o_k one replies, ignoring erased cells. Normalize a one to mean x<k for hidden order x. The number of lies needed for any particular order is exactly
+```
+c(x) = sum_{k <= x} o_k + sum_{k > x} z_k.
+```
+Thus the adjacent costs differ only by o_k−z_k when crossing k. A prefix sweep computes all relevant costs; do not enumerate unqueried order addresses inside a region with no threshold boundary. At a new cut t, if one side has minimum cost exceeding ℓ, feed the decoder the forced truthful answer without consuming a physical cell. This is the strongest universally safe inference from the current transcript: if both side minima are at most ℓ then there are two concrete hidden orders consistent with the same reports and opposite truths at t. This holds on an adaptive transcript because reproducing every earlier reply also reproduces its chosen queries.
+
+**Exact cache exhaustion.** A cut can require all (2ℓ+e+1) physical copies: place the hidden orders directly on either side of it, use e erasures at that cut, and use ℓ zeros and ℓ ones over the next (2ℓ) copies. These orders agree at every other threshold, so interleaving any other query does not force the cut. The same count suffices: after (2ℓ+e+1) physical copies there are (2ℓ+1) nonerased reports, so a strict majority is truthful and further requests may use the cache. For an alternating binary classification along the order, every adjacent pair straddles a class boundary, and hence this same obstruction applies to every single cut.
+
+For one lie, two *different* cuts can force a cached answer after just one local observation: if at some (a<b) the transcript says (x<a) and (xge b), those two replies already spend the lone lie on either allowed extreme. Then a truthful reply on any further fresh threshold may make both older cuts definite without rereading them. The prefix criterion specifies which ones are definite and when. These statements concern fault accounting on a supplied literal threshold stock; they do not extend its arithmetic occurrence set.
