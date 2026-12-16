@@ -73,3 +73,18 @@ if(max!==4)throw Error("prefix bound");
 console.log(p);
 
 ```
+
+## The exact starting label and all small K
+
+The same bound is attained already at **K=9**, and there are only five smaller cases with any possible quadruple. For K=4,…,9 the exact totals are **1, 5, 13, 27, 48, 80**; equivalently their baseline excesses are 0,1,2,3,3,4. The respective reflected interior witnesses are:
+
+```
+0,1,3
+0,1,5,11
+0,1,3,11,23
+0,1,5,11,37,75
+0,1,5,11,37,75,151
+0,1,5,11,37,75,190,381
+```
+
+For the upper bounds it suffices to truncate the early-pivot proof: at most two consecutive pivot slots ending at 3 contribute at most 2; allowing pivot 4 adds the independent choice of 2 and 4, but gains of size 3 at pivot 4 already pay one loss at pivot 3; allowing pivot 5 cannot raise the ceiling of 3, because three or four gains there pay the three losses at pivot 4. Pivot 6 reaches 4 as shown. Doubling the last displayed row with the +1 tail extension keeps the excess four at every larger K. Thus the exact equality B(K)+4 holds for all **K≥9**.
