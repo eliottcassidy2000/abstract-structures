@@ -1,0 +1,7 @@
+# Cyclic wheel span is not private-hole coverage
+
+The [shared-prefix Pascal wheel](https://github.com/eliottcassidy2000/math/blob/7f0848feab8b1b2c9a92fafc86517174d1282395/research/gilbreath-full-continuation-binary-rank-fermat-lanes.md) and [quadratic Pascal pulse rank](pascal-quadratic-pulse-rank.md) both linearize a marked incidence geometry, but under different shift groups. Here full continuations are multiplicative translates of {1,...,8}. After taking discrete logs, their binary incidence matrix is circulant: a gcd with X^(p−1)−1 computes its kernel, and a prefix clips the kernel by zero extension. If the gcd is (X+1)^d for d a power of two, the blind vectors are exactly combinations of the exponent lanes wholly untouched by the prefix. A row from a different mask can remove a lane if it meets it oddly.
+
+The [private-hole identity-minor criterion](https://github.com/eliottcassidy2000/math/blob/7351dded0b59e6d9ee52d66cb04edce43663c31c/research/gilbreath-private-hole-identity-minors-and-arity-bounds.md) uses the same matrix but a different quantifier: each selected row must have a named private column, and no column may be zero. Neither bitwise span nor full row rank alone preserves that condition. Keep the column labels and operation (OR or XOR) as sidecars.
+
+Test: at 65,537 a fault involving 16,384 named residues can be invisible to every full row, but no smaller nonempty fault can. For every affected prefix one alternating row exposes the whole hidden lane. This is a synthetic diagnostic, not prime realization or an OR-cover obstruction.
