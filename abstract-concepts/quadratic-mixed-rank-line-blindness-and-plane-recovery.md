@@ -1,0 +1,3 @@
+# A mixed rank can be cheap per query and expensive to reconstruct
+
+For complementary dimensions r,s over F_q with one summand given, line queries on the missing mixed rank ask whether a named column combination has a named value. Exact reconstruction costs s(q^r−1) probes, even adaptively. In the quadratic Frobenius conjugate-graph family every smaller-field line has the same overlap, yet two-plane queries separate the unordered pairs. The distinction is query evaluation versus operator recovery, and query dimension versus count. [Proof and concrete true Frobenius family](https://github.com/eliottcassidy2000/absolute-shtuka/blob/b84e3ffd70a755bdff5304752d0c64db22740dd6/notes/frobenius-mixed-rank-line-query-exact-reconstruction-budget.md).
