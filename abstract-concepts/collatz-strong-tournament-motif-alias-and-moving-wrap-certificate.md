@@ -4,7 +4,7 @@ The [size-indexed descent packets](https://github.com/eliottcassidy2000/math/blo
 
 ## A matched pentagon deck with opposite descent verdicts
 
-Use the shortcut T(n)=n/2 or (3n+1)/2. For a parity word take one three-vertex atom per bit, transitive for 0 and a directed triangle for 1. Join atoms forward in chronological order as an ordinal sum A, then close strongly with two marked-port vertices b,z and A→b→z→A. The graph is strong because every atom reaches b and is reached from z. The word is recoverable from the full unmarked graph: b is its only vertex of outdegree one, z is its outneighbor, and the ordered SCCs of their deletion are the atoms.
+Use the shortcut T(n)=n/2 or (3n+1)/2. For a parity word take one three-vertex atom per bit, transitive for 0 and a directed triangle for 1. Join atoms forward in chronological order as an ordinal sum A, then close strongly with two marked-port vertices b,z and A→b→z→A. The graph is strong because every atom reaches b and is reached from z. The word is recoverable from the full unmarked graph: b is the unique outdegree-one vertex whose outneighbor has outdegree 36: any outdegree-one vertex in A points only to b, whereas b points to z, which beats all 36 vertices of A. Deleting b and z leaves the atoms as ordered strong components, grouping each three consecutive transitive singletons into a 0 block using the known three-vertex framing. Equivalently, record the position of each nontrivial three-vertex component; the other positions are forced by the total of 36 vertices.
 
 The two 12-bit words
 ```
