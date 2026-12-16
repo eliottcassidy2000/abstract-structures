@@ -1,0 +1,5 @@
+# Two count coordinates keep the sparse-loss Fibonacci ballot sharp
+
+For a finite or infinite nonrepeating Collatz segment with a uniform local broken-gap budget δ, parse each word into 1, 00, 01 with endpoint remainders. The 01 tiles are actual marked losses. A tilted three-value walk pays one survival factor at each end; the middle must hit both exact terminal counts and pays a trinomial factor of order 1/k. The same-orbit recursion then gives uniform translated occupancy O(L^Θ/(log L)^2), with Θ≈0.692438425 at δ=0.01. This does not force sparse losses on a general escaping orbit.
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/fe70fa9a891ccc6de8e385cf9fb6883284b3c037/research/weil-collatz-sparse-broken-seam-two-ended-ballot-occupancy.md) · [Nearer-end barrier](collatz-two-ended-logarithmic-barrier-and-critical-weighted-sum.md) · [Mod-5/mod-9 reset ledger and endpoint limits](https://github.com/eliottcassidy2000/math/blob/5ecc4643d230ac68dee77d6c6d7cd592aab05752/research/weil-collatz-joint-mod-five-nine-reset-ledger-and-endpoint-alias.md)
