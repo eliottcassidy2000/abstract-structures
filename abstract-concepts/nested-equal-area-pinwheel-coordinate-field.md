@@ -1,0 +1,5 @@
+# Nested equal-area pinwheels separate field expansion from integer recovery
+
+A concentric four-rectangle ring peels four equal-area tiles from a square. At N=4k+1 its fixed axis profiles reveal square roots of all integers 1 mod 4 through N. The field rank counts the 1-mod-4 primes and 3-mod-4 primes q>3 with 3q≤N. Each coordinate is quadratic, although a common primitive field can have very large degree. This does not obstruct supplied-seam integer recovery, which uses approximation and exact rounding verification. The construction is real and has congruent pieces, so it does not solve the perfect Mondrian problem.
+
+[Exact rank proof and replay](https://github.com/eliottcassidy2000/math/blob/46a0883877343b17a391e379d34fce7f44284adf/research/ramanujan-mondrian-nested-pinwheels-exact-coordinate-field.md). Compare the [cycle-squareclass card](https://github.com/eliottcassidy2000/abstract-structures/blob/340cfcb6519d1c8a16427e762b6fcbdfcadd3b63/abstract-concepts/fibonacci-cycle-witt-residue-versus-binary-intertwiner.md): structural squareclass data and discrete realizability are different tests.
