@@ -1,0 +1,5 @@
+# Residue extension and ramification repair different octavic digits
+
+For W=√2 and t=X+1 the integral chart is t⁴−2t²+4t−2=0. At ramification four an eighth-power read modulo 8 depends only on the first principal-unit coefficient. A primitive cubic residue can appear after an unramified extension, and that can repair the leading coefficient, but both lifts miss the next coordinate: their image is 5+4t² rather than 5+4t³ for the relevant rational ratio. Thus no unramified enlargement repairs the equality. Adjoining √X instead doubles ramification and gives a genuine projective realization for exponent eight. [Exact proof and replay](https://github.com/eliottcassidy2000/math/blob/04d5528108ffe740bb2a68d5053491a0048cf398/research/octavic-sqrt-two-eighth-power-obstruction-all-residue-degrees.md).
+
+This is a named two-digit test on one explicit balanced chart, not a prediction for arbitrary ramified coefficients or a reconstruction of the absolute shtuka. Compare [signed Ferrers addresses](../../abstract-concepts/ferrers-signed-address-smith-loss.md): a leading shadow may agree while a later positional digit obstructs the lift.
