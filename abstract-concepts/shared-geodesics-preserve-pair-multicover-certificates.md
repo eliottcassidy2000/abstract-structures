@@ -1,0 +1,7 @@
+# Shared geodesics preserve pair multicover certificates
+
+A world is a labeled binary report word plus a set of killed outputs. When every minimal full kill cover is a pair, fixed robust selection is a multicover of named symmetric differences. With t lies and e located erasures the demand is 2t+e+1. This is a condition on kill masks, not a Helly property of Hamming balls.
+
+A partial transcript on a shared Hamming geodesic for a weighted family of conflicts spends exactly one combined lie per differing bit and none on equal bits. The fixed weighted certificate therefore remains valid under feedback until some endpoint is excluded. This distinguishes the number of underlying contact slots from the number of grouped report types, as in the [physical/folded carrier distinction](normalized-hole-alignments-versus-cyclotomic-physical-orbits.md). It also distinguishes a two-world minimal kill obstruction from the higher-order exchange signatures in [the fault-interaction atlas](mobius-fault-interactions-intervals-versus-matroid-beta.md).
+
+[Proof, sharp flag-bank examples and replay](https://github.com/eliottcassidy2000/math/blob/4fbdc54010cfd5d54cbc0020cd5a6da79d51c522/research/ramanujan-gilbreath-geodesic-adversary-and-erasure-multicover.md). Next test: find whether a multicover dual can be chosen with a simultaneous geodesic before designing an adaptive bank. In general pairs can require opposite bits on an agreed coordinate, so no such common report is guaranteed.
