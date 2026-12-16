@@ -1,0 +1,5 @@
+# A one-hole syndrome space forces a repeat, not an extra syndrome
+
+In F2^m, if just one nonzero syndrome u is omitted, one-lie zero detection takes m+1 adaptive reads with a separately faultable copy, and m+2 with once-only linear queries (m≥3). The late one-hot branch forces a repeat on an even-parity prefix. Two fresh forms which are both one on u can sum to that repeat, a noiseless substitute after the lie has been spent. Fixed once-only reads have a growing Hamming-bound gap: exactly the least n with 2^(m−1)(n+1)≤2^n for m≥4. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/eb3fd0484fe6e3f6a8c18813359ddaf9a99408b2/research/ramanujan-one-hole-binary-face-pool-sharp-feedback-and-fixed.md).
+
+The [Petersen projective-face comparison](petersen-hemi-dodecahedron-seven-face-pools.md) is the m=5 case; it retains all even weight-two and weight-four syndromes, not the all-six syndrome or antipodal seam. The [cycle bank](../concepts/cut-codes/hamming-two-hole-cycle-closure.md) instead draws its fresh alternate cut from a bipartite repair graph. Preserve the input set, available linear forms and copy semantics before transferring an adaptive result.
