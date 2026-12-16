@@ -1,0 +1,5 @@
+# Separated slabs can trade first moment for quadratic leverage
+
+Preserve each slab quota and the combined first moment, but allow an opposite first-moment transfer +s and −s between the two slabs. Matched displacement switches cancel their local quadratic terms; the translated coordinates preserve the exact cross term Ds. A complete set of disjoint pair distances supplies a coarse bank. A compact in-slab grade-two bank preserves both local first moments and fills the residue pitch D when its cubic capacity is sufficient. Near the formal fractional endpoints, discrete holes prove that fractional feasibility alone does not certify the transfer.
+
+[Exact two-slab proof](https://github.com/eliottcassidy2000/math/blob/9e2dad381f967ae969566844ec2ff62d37c0705f/research/gilbreath-two-slab-lever-exact-quadratic-moment-bank.md) gives fractional diameter Dk² on half-filled length-2k slabs, a matching-order distinct bank, and contiguous transfer with a local guard. It does not yet keep the third moment fixed.
