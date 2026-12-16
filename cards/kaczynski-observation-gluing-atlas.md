@@ -68,3 +68,8 @@ A card is a transferable operation with a scope limit, not a conjecture renamed 
 - For the polynomial hierarchy: type the quantifiers, input representation, oracle, and time cost. A model-specific lower bound must stay model-specific.
 - For numerology: put literal coincidences in the sibling archive; promote them here only when a map identifies an actual operation or invariant.
 - Keep a public, proof-level pointer for each borrowed move. Preserve a failed analogy with its smallest counterexample rather than dropping it or rebranding it as a theorem.
+
+### Exact rung fibers and joint shadow surplus
+
+- **Exact marked orbit gluing.** A dyadic Pell clock is a bijection onto (64\mathbf Z_2) on each parity after scaling by its exact valuation shift. The two fibers are reflections. Keep the rung and the marked ternary exponent when linking prime tests; a local yes is not a genuine join. [Collatz rung law](https://github.com/eliottcassidy2000/math/blob/002fabd78610fec5e7a7e48458506d28a7e81891/research/collatz-winning-pair-exact-dyadic-rung-fibers.md).
+- **Joint shadow surplus.** A weight excess belongs to a single physical source row, so it contributes on every pair of named positions in a prescribed incidence split. Sum the required surplus over all pairs before dropping the marks, rather than checking one overcrowded cell in isolation. [Thirteen-wheel capacity bound](https://github.com/eliottcassidy2000/math/blob/23701cc2fe947ab11f8b168e3f2cea5a05d07edb/research/gilbreath-thirteen-wheel-capacity-196-joint-shadow-surplus.md). Synthetic compiler bound only.
