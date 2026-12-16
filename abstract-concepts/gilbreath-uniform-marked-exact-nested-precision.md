@@ -1,0 +1,3 @@
+# A uniform sign menu needs three nested connectivity levels
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/a32eda3d7afe3bddfe01039f990779e71c64b0e6/research/gilbreath-uniform-marked-exact-mixed-precision-budget.md). With comparisons known but arbitrary, use full connectivity in each low digit, separate connectivity on even and odd prefix labels at the penultimate digit, and a matching of Lucas charges at the final digit. The matching can be chosen within the parity classes, so all three lower bounds are simultaneously sharp. At depth 64 the uniform mod-eight digit cost is 131. This does not constrain prime wall heights.
