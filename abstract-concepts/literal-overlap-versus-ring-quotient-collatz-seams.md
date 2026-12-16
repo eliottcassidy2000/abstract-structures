@@ -1,0 +1,9 @@
+# Literal overlap is not an arithmetic quotient
+
+Two integer-valued arrays can agree over a growing common corner and have no nontrivial common quotient that respects their operations. This separates **gluing a visible patch** from **identifying a state on which the next operation is defined**.
+
+The archived [paired-prime rows](https://github.com/eliottcassidy2000/math/blob/ff21109996514960bedab4199ce69fdfea3a2408/05-knowledge/results/paired_prime_collatz_20261003.md) supply central marks. In the [signed Collatz table graph](https://github.com/eliottcassidy2000/math/blob/c6c07a2f47c4d30c73248c000913a622543ff721/research/collatz-two-table-rails-coprime-arrow-seams.md), order m=4n+ε is the state label. Its central two-by-two block recovers both n and 3n+ε with their positions. Each consecutive pair of orders is coprime: the source and target obey m=2m′−ε or m′=3m+2ε. Yet the unmarked literal corner shared by the two arrays grows like the square root of the smaller order. One can glue that patch while keeping the two side labels, but not replace the labels by a common nonzero ring.
+
+**Hostile example.** Orders 15 and 31 lie on the minus rail (4→2 actually joins 15 to 7; 31 is over 8), and share a literal corner despite having trivial common quotient. The same occurs along the actual 15→7 edge: its shared corner is three cells on a side. Any fixed crop eventually loses all parity information. An odd congruence report, even if named, also loses it: all finite parity words occur independently of that report.
+
+**What transfers.** In a table atlas, specify (i) literal intersection, (ii) its induced operations, and (iii) the marks needed to transport a next-step map. The Collatz carrier gives a strict separation between (i) and (ii), and between an odd residue report and (iii). It gives no descent bound.
