@@ -1,0 +1,5 @@
+# A product square forgets the marked Kummer cover
+
+Three distinct affine forms evaluated on one variable give a genus-one product curve. Requiring every factor separately square narrows it to an exact marked coset of doubling, potentially empty over Q. In the fixed (32,32) Collatz search the third Kummer coordinate keeps square class 6 for every tape, while the first two depend on the slope data and not the offset. The curve still depends on the offset. Its two-adic j valuation is always 6, so that invariant cannot distinguish tapes. The marked cover can carry sharper local tests, but does not alone close the open landings.
+
+[Proof and explicit cover](https://github.com/eliottcassidy2000/math/blob/32c47d510ec13603a4909d653b1c90d50de6e55c/research/gauss-collatz-three-square-joins-fixed-two-descent-class.md). Related: [inheriting a direction in a residue tree](residue-trie-top-direction-degree-budget.md) and [keeping one overlap for crown shadow budgets](crown-shared-high-low-shadow-budget.md).
