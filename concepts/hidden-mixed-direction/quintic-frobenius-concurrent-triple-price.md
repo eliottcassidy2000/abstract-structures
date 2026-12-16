@@ -1,0 +1,5 @@
+# A concurrent triple hidden from a five-chart rank ledger
+
+Read [the coordinate parity classification](../../abstract-concepts/frobenius-proper-rank-parity-trade-and-catalan-price.md) and [the noncoordinate quintic counterexample](https://github.com/eliottcassidy2000/absolute-shtuka/blob/69e4b6ac8591b06a15022ec1ce298a812e4e37e0/notes/frobenius-quintic-full-meet-join-alias-different-median-price.md) together. In odd coordinate-split orbits the parity trade cannot change the median price. In noncoordinate orbits, put whole plane fixtures into the parity masks. Swap one general-position fixture for one with a concurrent triple in the odd bank and reverse the swap in the even bank. Every proper mixed read cancels; the full pure ranks also cancel. The nearest-fixed distances are 149 and 150.
+
+The distinguishing mark is the mixed read: intersect the triple meet with the *sum* of the two remaining planes. The remaining planes miss the line separately but cover it together. This is an exact same-prime rank test, not a construction over different primes.
