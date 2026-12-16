@@ -1,0 +1,3 @@
+# Tilt a shared-gap likelihood rather than average it away
+
+A uniformly selected marked pair (gap,start) weights its gap by the number of available starts. CRT composes local likelihoods for a fixed named gap. In the alternating wheel the limiting log moment is t log 2−log(1+t); tilting to a named threshold gives the exact two error exponents, rather than an affinity upper bound. In particular the equal-prior exponent is log 2−1−log(log 2). [Proof and threshold tradeoff](https://github.com/eliottcassidy2000/math/blob/b8e52910f1eae159bdf3112fbe99152b74e0456c/research/gilbreath-alternating-wheel-exact-testing-error-exponent.md). This is a theorem on wheel phases, not a frequency claim for actual consecutive primes.
