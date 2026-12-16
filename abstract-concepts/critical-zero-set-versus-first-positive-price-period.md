@@ -1,0 +1,5 @@
+# Critical zero set versus the first positive price period
+
+Carrier: scalar winding target on a graph with two critical components and a positive bridge. Forget the positive correction and remember only slope attainment; this loses a whole critical period. The witness and its recovery use the first nonzero level, not the whole cost function.
+
+Two equally fast label rings have winding periods d and L with d dividing L. A slower unit ring can only be used locally at the L side without paying a bridge. Zero-excess targets retain period d, but the exact excess-one level retains period L. This loss can be arbitrarily large; the full price can be recovered from the two residue reads and one connector charge. [Proof and replay](https://github.com/eliottcassidy2000/absolute-shtuka/blob/dc816f873877bdbb2d328157de23d22cb5ad7c9b/notes/heraclitus_winding_zero_price_period_can_hide_arbitrarily_long_phase.md). Finite comparison graph only.
