@@ -1,0 +1,9 @@
+# Marked wheel suffix partitions and colored-pair clearance
+
+**Carrier and retained marks.** A finite endpoint-protected CRT wheel with a fixed live-site set. A site's signature lists its legal deleting residue or a protected symbol at each remaining active prime. Retain multiplicity of each signature, not every address.
+
+**Exact move.** A prime deletes the matching signature classes; drop its coordinate and sum equal suffix multiplicities. Separately, when all legal groups have size at most two, the full clearance decision is a disjoint distinct-prime pair packing followed by a singleton-to-unused-prime matching. Neither step assumes independent live sites.
+
+**Witness and failure test.** On the leading 39-site cap-83 shift-30 row, leaving prime 97 last reduces the penultimate address palette to 31; ascending order keeps 38 at that stage. The first complete clearance cap is 223 for that row, not for arbitrary rows. The first active prime gives nonreal roots for the count polynomial, so the clean fixed-count Poisson-binomial law cannot be run there. See [proof and replay](https://github.com/eliottcassidy2000/math/blob/689ad9418c0895dc45389413b6c16811f6d75d6e/research/gilbreath-shift-thirty-cap83-marked-clearance-223.md) and [Littlewood's equality census](https://github.com/eliottcassidy2000/math/blob/af0f7788220a3efc0ae00a9a93974681c7684eae/research/littlewood-gilbreath-cap83-first-clearance-matching.md).
+
+**Cross-links:** [far-prime occupancy](far-prime-joint-wheel-gap-occupancy.md), [shared-switch incidence](erased-switch-joint-prime-wheel-moments.md), [unweighted guard boundary](erdos25-summable-prime-collisions-unweighted-turan-boundary.md). Next test: order active primes to minimize the number of *reachable* quotient states, not just the last-layer signature count. No prime endpoint certificate follows.
