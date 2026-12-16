@@ -1,0 +1,3 @@
+# Sparse branching with shared prime omissions
+
+Ordinary branchwise admissibility allows different holes in each prime wheel. The [fixed-limit tree proof](https://github.com/eliottcassidy2000/math/blob/0dcbcc7c1bf254395a9c90eb839364b59093dddb/research/heraclitus_gilbreath_fixed_limit_shared_prime_omission_tree.md) instead protects one hole for the entire union, allowing both block masks and two marks of each type at sparse forks. The number of distinct addresses grows polynomially, so a prime can select its omitted residue when it first enters the cutoff; the one-step sieve then protects that residue on every child. This does not transfer to unrestricted dense branching, a single global integer origin, or consecutive-prime realization.
