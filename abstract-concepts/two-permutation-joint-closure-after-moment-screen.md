@@ -1,0 +1,3 @@
+# Close both permutations on the same set
+
+[The 3617 wheel proof and replay](https://github.com/eliottcassidy2000/math/blob/dd7d9f96c619f7ce3b4c0612954acf9423c8f1d4/research/gilbreath-3617-clean-lane-joint-closure-excludes-22-through-28.md). Simultaneous shift-sum tests select a few color histograms but do not certify a pair of permutation actions. Rule out proper common components, anchor a normalized point, and propagate both forward images and both predecessors on one active set. This excludes 22 through 28 replacements in the equal-ratio minimum; it does not rule out larger covers.
