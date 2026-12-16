@@ -27,6 +27,10 @@ Because 0≤S_j≤Σ_(t=0)^(H−1) binom(t,j)=binom(H,j+1)<q, recover S_0 modulo
 
 For example ℓ=3 gives q=481 and M=231361. For two banks of five chunks, switches at positions {1,4} or {2,5} both give 2 S_0=4 breaks but S_1=5 or 3. For the + rail the centered starting receipt corresponds to x=132207 modulo M; the two ending height residues are 209047 and 155175 respectively. This example can use a two-chunk macro followed by a three-chunk macro.
 
+## The same lift works for the literal five-hop 0/2/4 alphabet
+
+[Von Neumann’s unequal-macro construction](https://github.com/eliottcassidy2000/math/blob/05a092e77c645b19b5119076e127cc750797f2b4/research/collatz-ternary-break-counter-common-modulus-unequal-macros.md) supplies three five-hop cores with numerator carries 601, 1741, 2881 at common slope 243/2048. They can be used without replacing the three-way core by two binary switches. Set q=(2048^ℓ−243^ℓ)/1805, with ℓ coprime to 95 and q>2H^(d+1). Since 1805=5·19², reducing the geometric quotient modulo 5 and 19 shows q is prime to both (it is also prime to 2 and 3). Fix the start at the neutral fixed point 601s/1805 modulo q^(d+1). At the last core position of the first chunk of each macro insert one of the three choices; fill all other positions with the neutral core. The centered chunk map is G z+(1140s/2048)ε for ε=0,1,2, where G=1−q·1805/2048^ℓ. The switch coefficient and the slope defect divided by q are units because q is prime to 2,3,5,19. The same decoding therefore gives all moments of the literal three-way break counts, at backward chunk positions, regardless of the unreported completed macro lengths. The moments intentionally record physical elapsed chunks, not ordinal position in a list with unknown lengths.
+
 ## Prouhet explains the remaining order aliases exactly
 
 Let the possible distances from the endpoint be 0,…,2^(d+1)−1. Split them by even or odd binary digit sum, and put the switches on one side or the other. These are permitted banks, for example with macros of exactly two chunks, placing switches freely in the two slots. The difference of their generating polynomials is
