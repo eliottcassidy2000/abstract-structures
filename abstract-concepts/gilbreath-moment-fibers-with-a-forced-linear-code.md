@@ -1,0 +1,5 @@
+# A family of small fibers can force a larger linear code
+
+[Exact cap-30 calculation and replay](https://github.com/eliottcassidy2000/math/blob/13d1ce01252709073138b860a5faf994fc31d9f7/research/gilbreath-cap30-moment-fiber-six-bit-subspace-and-noisy-read-budgets.md). The two trusted moments split the assignments into fibers of size at most 30. A common linear bank must separate the union of all within-fiber differences. If that difference set contains a complete punctured six-space, restriction forces an ordinary six-dimensional linear code, even without a fiber of size 64. A six-coordinate projection realizes the matching upper bound for every error-and-erasure regime by encoding those six bits.
+
+Raw taps are constrained by the physical positions: at most two copies per swap, one from each swapped site. An adaptive bank can exploit the already named fiber rather than code the union: one lie costs nine adaptive raw taps versus eleven fixed raw or ten fixed parity replies. See [the inverse Pascal source and wheel registers](gilbreath-reset-collar-golden-mean-inverse-and-wheel-filter.md). This is a finite synthetic collar, not a prime-wall theorem.
