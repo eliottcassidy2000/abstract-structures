@@ -1,0 +1,5 @@
+# Two path orders from one multiplicative exchange
+
+The reversible two-tile exchange yields a family of paired moves along a dilation orbit. For each lane keep the signed relative starts of the two removed and two inserted copies. At 3617 these starts give an exact global intersection formula. A 150-site interval turns it into 3k plus twice the run count along the ordinary path plus the run count in a second Hamilton path (the 72-step cycle modulo 151 with one vertex deleted). The weighted live-frontier calculation needs thirteen named bits, not an entire tournament or any prefix SAT clause. This distinguishes paired replacements from cover repairs which add a surplus of tiles.
+
+[Proof and every cardinality](https://github.com/eliottcassidy2000/math/blob/9f85185c83a102fac427db121c2ef154cab4d662/research/gauss-gilbreath-3617-paired-exchange-two-path-tariff.md) · [anchors and the reversible color condition](./two-tile-anchors-and-reversible-color-gate.md) · [marked syndrome recovery](./marked-restoration-and-sparse-syndrome.md). This is a finite synthetic-wheel model.
