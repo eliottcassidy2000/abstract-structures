@@ -1,0 +1,5 @@
+# A node that retains its degree inherits the top direction
+
+For a vector polynomial bank on a rational DVR tube, the residue row space is spanned by the normalized coefficient vectors. A bad child spends at most its common-root multiplicity in effective degree. If it spends the whole amount under a line-valued parent, its top coefficient repeats the parent's direction: it is not a new marked direction. Combining this repeat credit with the bad-child degree budget gives a transversal of size at most 1+qD. The exact first obstruction to s witness combinations is degree 1+q+...+q^(s−1), realized by the pencil of projective lines through a common direction.
+
+[Proof and binary replay](https://github.com/eliottcassidy2000/absolute-shtuka/blob/a3664718219cc77ae30e5827e69d065f7caaa1fd/sources/project04-polynomial-degree-sharp-projective-witness-obstruction.md). This is local to polynomial banks, not an all-place theorem or global height estimate. Compare [shared crown budgets](crown-shared-high-low-shadow-budget.md) and [vector seam marks](../translations/absolute-shtuka/project04-vector-divided-difference-exact-tubes-scalarization.md).
