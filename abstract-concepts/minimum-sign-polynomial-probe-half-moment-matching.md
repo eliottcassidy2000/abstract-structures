@@ -1,0 +1,5 @@
+# Match half-moment banks to find exact polynomial cancellation
+
+[Width-64 result](https://github.com/eliottcassidy2000/math/blob/1793b2fc195dd62c8dd213522e2b7332718c6f0b/research/gilbreath-minimum-sign-width64-exact-polynomial-ceilings.md). At the minimum sign price for a fixed single-edit rank, adjacent blocks have fourteen allowed local states. Dividing out the two known vanishing orders, match opposite Taylor coefficient vectors across the halves, adding their ranks. This counts witnesses and obstructions without scanning the Cartesian product. At width 64 some mixed ranks cancel quintics, others already fail at quartics, and the only full-rank maximum-order rows are the signed Prouhet pair. These are frozen-model results at the named width, not prime sign realizations.
+
+Mechanism links: [exact continuations](frozen-prefix-mask-zeta-continuation-and-cohort-crossover.md), [geometric depth](dyadic-midpoint-slice-barrier-and-quarter-depth.md), and [integer named-source blindness](marked-source-integer-annihilation-all-mixed-orders.md).
