@@ -1,0 +1,3 @@
+# Signed boundary flux for double-32 Moore charts
+
+In the conditional six-six double-32 chart, keeping the named mod-four signs rejects both next exceptional-star endpoints. At λ=−1 one sign gives a cut of one or two, whose fiber occupancies force size divisible by four although the star count is 4a−q. At λ=+1 the boundary sign is constant, so cubic signed degree demands cut size divisible by three, incompatible with two or four. This gives the unconditional-in-that-chart caps 8 and 16; it is not a disproof of Moore-57. [Proof](https://github.com/eliottcassidy2000/math/blob/0a6cbae2c9648bd31f4db275e519051b592a0ddd/research/heraclitus_moore57_signed_cut_flux_excludes_next_exceptional_star_endpoints.md).
