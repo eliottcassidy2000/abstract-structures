@@ -12,6 +12,12 @@ For the two profiles (35,38),(36,37), the fixed rectangle has size 378 or 380, a
 
 Count the gained edges between degree 28 and degree 30, writing N_i for the number of cells of degree i. At (35,38), 26N_30≤2N_28; at (36,37), 24N_30≤4N_28. Consequently at most 1/14 or 1/7 of the changed cells can have degree 30 (at most 95 or 190 cells on those labeled rectangles). These bounds do not require changes to fill the active rectangle.
 
+## Combine with static neighbor-pair packing
+
+[Jeong's independent pair-count proof](https://github.com/eliottcassidy2000/math/blob/main/research/moore57-grid-trade-seventy-three-static-neighbor-pairs.md) counts ordered pairs of fixed-rectangle cells in different rows and columns. Such a pair has at most one common neighbor in the entire grid, so the weighted form is
+`132N_28+156N_29+182N_30 ≤ U V (U−1)(V−1)`.
+Here each changed cell spends at least (s−16)(s−17) pairs. The preceding degree-flow inequalities yield **N_30≤67** at (35,38) and **N_30≤133** at (36,37), by dividing 128520 by 1898 and 129960 by 974, respectively. The same packing inequality bounds the total number of changed cells by 973 or 984.
+
 ## Transfer test
 
 An unchanged site pays once locally, then costs capacity again to its *owner* at the next site. Feed that ownership constraint back before passing to global counts. This is a sharper invariant than raw coverage, of the same kind as retaining true endpoints in the [marked plaquette pairing](https://github.com/eliottcassidy2000/math/blob/7c48bd8f4fa659cd0bff8ee3ef19a3af75861f15/research/moore57-edge-grid-discriminant-pairing-plaquette-recovery.md). This compares different valid completions; neither profile is shown realizable.
