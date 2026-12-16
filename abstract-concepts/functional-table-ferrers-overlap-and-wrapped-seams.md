@@ -1,0 +1,5 @@
+# Functional table diagrams: preserve common cells without inventing a join
+
+Two physical least-residue multiplication tables agree on just those common cells whose integer product modulo the lcm falls below the smaller modulus. A bound on the actual product can leave a single Ferrers diagram even if the tables share a nontrivial common quotient. Along the signed raw Collatz graph this holds at consecutive arcs and across the two incoming arcs. Across parallel fast-pair ascents in the half-offset splice, a mod-19 quotient can instead create ten literal coincidence layers without adding even one common orbit vertex.
+
+[Proof and cell replay](https://github.com/eliottcassidy2000/math/blob/d902da1e06afb9dd35bc995545dce4525fb8925d/research/collatz-table-overlap-along-arcs-and-the-mod19-seam.md). Compare [the centered splice](centered-splice-with-ferrers-table-overlap.md). The quotient mark, shared-cell chart, and actual time of the first integer meeting are three separate pieces of information.
