@@ -1,0 +1,7 @@
+# Reflect a marked shell spectrum instead of bounding it
+
+For a diameter-two Moore graph with an induced diameter-two Moore seed, the seed's named fibers can make incidence transport one adjacency operator to another. Around a Petersen seed in a hypothetical degree-57 graph, write F for first-shell adjacency, D for outer adjacency and B for shell-by-outer incidence. The exact contrast identity is DB^T = −B^T(I+F) on vectors summing to zero in each of the ten fibers. There is no kernel there: BB^T = 56I−F−F² is bounded below by 14I. Thus reflection of the shell spectrum, not just the support of the outer coupled packet, retains the marked fifth moment.
+
+**Readout:** the two layers contain exactly 21,702,168 pentagons in total. A local outer pentagon count is 40,176 plus an induced shell edge count on the 60 secondary neighbors of the ten named contacts. The adjacent-label matching rule further bounds the shell count, improving the previous residual interval. [Proof](https://github.com/eliottcassidy2000/math/blob/eda3d291d2f9948f25c83082c5a2675477f0dc5c/research/moore57-petersen-shell-outer-pentagon-conservation.md).
+
+**What not to infer:** global spectrum by itself does not identify the local moment; the seed and actual transport are essential. The result does not ensure a Petersen seed, prove degree-57 existence, or identify a shell cycle with a Platonic edge fold. Compare the [physical Petersen atlas](petersen-pentagon-pollock-smooth-lifts-and-rule90.md).
