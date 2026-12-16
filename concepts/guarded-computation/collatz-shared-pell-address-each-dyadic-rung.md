@@ -4,4 +4,4 @@ Two raw square marks on the same Collatz seed must be glued before root extracti
 
 Compare the archive's affine terminal Hall cycles (eliminate a common variable before cataloguing), marked ternary Witt evaluation (retain the named value, not just its normal form), and fifteen-clock determinant atlas (a quotient-compatible edge is not yet a physical one).
 
-[Proof, sharp cutoff, and affine path and Pell replay](undefined).
+[Proof, sharp cutoff, and affine path and Pell replay](https://github.com/eliottcassidy2000/math/blob/10416c2369b1f8702a57be569c882704119a9df2/research/collatz-shared-square-joins-sharp-31-32-pell-witness.md).
