@@ -1,0 +1,5 @@
+# A first-hit clock has a closing label
+
+[Exact Collatz proof and replay](https://github.com/eliottcassidy2000/math/blob/fe8aa4256cce06f1d2f1131036376e795b276d1d/research/heraclitus_collatz_first_drop_beatty_support_two_closing_tokens.md). For α=log₃2, the coefficient race in both signed shortcut charts has two distinct Beatty windows for even endings 0 and 10. On their support each exit class has order ρ^m/m^(3/2); outside the union only the first 111 can terminate the coefficient race. The supported exit counts transfer to actual seeds in Euler’s growing-depth regime. No bound after the first 111 follows.
+
+[Hardy's aliquot fan](https://github.com/eliottcassidy2000/math/blob/c032c98061511a9022c69fd70b85c0594231fe40/research/aliquot-first-balanced-fans-and-three-first-drop-clocks.md) separates the join from a seed-relative first-hit deadline, even for two rising parents. That is an analogy about marks, not an equality of exit laws.
