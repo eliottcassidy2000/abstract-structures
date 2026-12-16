@@ -1,0 +1,5 @@
+# Two-ended logarithmic barriers for Collatz occupancy
+
+A crossing is charged by its time, not by a presumed distinct target. A barrier logarithmic in distance to the nearer endpoint makes the recursive image charges summable. The remaining words pay a moving-wall survival factor at each end and one binomial point mass in the middle, giving uniform translated occupancy O(L^θ/(log L)^(3/2)). A half-time cut gives a direct moving-wall proof: bound the remaining wall displacement by a constant, then iterate the killed first moment. Also sum reciprocal multiplier mass at power θ with a square-root logarithmic weight divided by (log log)^p for p>1. These are upper constraints conditional on a nonrepeating orbit, not a descent proof.
+
+[Half-time argument and borderline weighted consequence](https://github.com/eliottcassidy2000/math/blob/ea1b25bddabff528283700de2ed262c334409a43/research/weil-collatz-two-ended-barrier-removes-loglog-occupancy-loss.md) · [Hardy's independent moving-wall proof](https://github.com/eliottcassidy2000/math/blob/dcc1e65c739970a873ffd22e5fca01d2646d9899/research/collatz-two-ended-return-barriers-sharp-logarithmic-occupancy.md)
