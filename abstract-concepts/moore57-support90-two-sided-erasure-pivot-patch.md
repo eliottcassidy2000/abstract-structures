@@ -1,0 +1,17 @@
+# An exact pivot patch repairs two-sided coverage erasures
+
+Conditional on the marked 90-site Moore-57 equality model. Let M,N be the two 45-by-90 labeled support incidence matrices and X the 90-by-90 cross-packet transport. The margins are R=XNᵀ and L=MX. Suppose the entire coverage rows R[E,:] and columns L[:,F] were erased, where E and F select a and b named packets on their respective sides. The other margin coordinates remain known. Let M_E and N_F be the corresponding incidence column submatrices, each assumed independent. [The block-intersection argument](https://github.com/eliottcassidy2000/math/blob/7923db5424b832e0ef4f8fbb82daed7de76d0379/research/moore57-named-cross-packet-margins-nine-erased-packets.md) guarantees this for any a,b≤9.
+
+By [the grid compression identity](https://github.com/eliottcassidy2000/math/blob/d30883fce6a95cd924e81210dd31d4e77a91cbee/research/moore57-support90-cross-packet-and-grid-compression.md), the count of grid edges from an anchor row to an anchor column, less 32, is the corresponding entry of P=MXNᵀ. Select a anchor rows A on which M_E is invertible and b anchor columns B on which N_F is invertible, by elimination on the two named incidence submatrices. **Only the a-by-b patch P[A,B] is needed to repair both banks**. In particular any nine masks can be erased on *each* side with 81 selected grid counts. It is not necessary to query all anchor rows or columns crossing the patch.
+
+## Exact linear argument
+
+Compare any two compatible margin pairs. Their difference on the common pooled matrix can be written in both ways,
+```
+δP = M_E δR[E,:] = δL[:,F] N_Fᵀ.
+```
+Its columns lie in the space spanned by M_E, and its rows in the space spanned by N_F. Taking left inverses on those spaces gives a unique coefficient matrix Z∈R^(a×b) with δP=M_E Z N_Fᵀ. The measured patch is M_E[A,:] Z N_F[B,:]ᵀ. If it vanishes, Z=0, then both margins agree by column independence. Solving the inhomogeneous linear equations recovers the missing margins from consistent data, after which [the nonnegative decoder](https://github.com/eliottcassidy2000/math/blob/381cdd5113d9e5b2263ea058cc75dfc84a0fdaef/research/moore57-support90-grid-margins-linear-program-unique.md) recovers the whole cross-packet graph. The choice of anchor patch depends on the named incidence blocks, not on unobserved edges.
+
+The a·b count is **optimal among linear scalar side reads for recovering both margins of arbitrary real X**. Vary X only on E×F. Then all supplied margins are unchanged, and the missing pooled block moves in the a·b-dimensional space above. Fewer linear scalar side reads must miss a nonzero direction in this space. This lower bound need not apply to feasible Moore binary graphs or nonlinear reads. If a family is dependent, a full pooled grid alone can miss some margin differences; that is the separate ten-block transversal obstruction, not included in the claim.
+
+Compare [the alternative one-sided erased-margin proof and the mod-eight Gilbreath carry check](https://github.com/eliottcassidy2000/abstract-structures/blob/d027f6984b7578d9125f4092cf724ad248c51f71/abstract-concepts/moore57-support90-nine-erased-margins-and-gilbreath-mod-eight.md). There the earlier read loses one specific syndrome after raising precision. Here the missing information is exactly the tensor product of the two erased incidence spaces, so the pivot choices on both banks can be made separately and used together.
