@@ -1,0 +1,7 @@
+# Distinct narrow-strip products are rational squares in disguise
+
+With a common quadratic root M(t) and physical cells whose two coordinates are arbitrary rational affine functions, a desired product theta*M(t)+delta can factor only if its discriminant is a rational square. As the integral offset varies in one narrow strip, these discriminants form a nonconstant arithmetic progression. Clearing all denominators transports the selected squares to an integer progression; this is the obstruction even when the factors are unequal. [Exact aperture and quadratic-family barrier](https://github.com/eliottcassidy2000/math/blob/5877d2cfae1aa9faf593e51af0b8d52a012f48ae/research/collatz-widened-spare-read-aperture-and-rational-square-barrier.md).
+
+Keep three costs separate: a dual certificate counts rows, mask stock bounds distinct products, and factorization bounds physical crop radius. [Three exact even stock regimes](https://github.com/eliottcassidy2000/math/blob/a56025ff960f877b0277012f772603b523ddca60/research/collatz-moving-root-stock-three-regimes-and-exact-even-banks.md) are not a square-root lift; the widened limiting aperture is not a fixed-stock calculation.
+
+Neighbors: [empty contrast can carry raw information](empty-flip-support-raw-class-votes.md), [contraction meets fault budget](../concepts/exact-vs-noisy-traces/petersen-cycle-contraction-hidden-scales.md), and [coherence versus cost](../concepts/coherence-vs-cost/README.md).
