@@ -1,0 +1,5 @@
+# A square read can gain precision without growing its exponent clock
+
+In the fixed-pair Collatz search a residue-field zero can hide valuation one. The second target digit is available without a larger exponent read when either the Pell unit already has the same lifted order or the affine slope is divisible by the reader prime. The former rejects the last length-67 word modulo 49, the latter the last length-70 word modulo 961. An independent one-prime read at 11 rejects the displayed length-73 word. [Math proof and replay](https://github.com/eliottcassidy2000/math/blob/fa9d1e019fa32a98724235ca877f1223413a9b98/research/collatz-three-tapes-first-lift-smaller-vetoes.md). These are word vetoes, not a full layer or a Collatz proof.
+
+Related exact mechanisms are the [first failed jet](../concepts/residue-tree-precision/analytic-base-change-first-failed-jet.md), the [factored newton read](../concepts/residue-tree-precision/mixed-digit-newton-inverse-erasure.md), and the [minimum and one gap bit](project04-exact-tube-trie-one-gap-linear-height.md). The shared move is to increase only the precision of the quantity that decides feasibility.
