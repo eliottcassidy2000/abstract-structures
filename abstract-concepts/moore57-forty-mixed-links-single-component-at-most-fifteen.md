@@ -1,0 +1,17 @@
+# Forty mixed links: one exceptional component, at most 15 vertices
+
+**Conditional** on a degree-57 Moore graph, with all 57 branches affected by exactly 40 mixed matchings in a balanced marking. The mixed support must consist of isolated pairs and one connected exceptional component C. This component has at most 15 vertices, at most 19 edges, at most three leaves, and cyclomatic number at least five. It has a vertex whose neighborhood contains all its degree excess except possibly one unit (not counting the vertex's own degree). These are necessary conditions.
+
+Let C be a component realizing the spectral radius λ of the ordinary mixed support, write n,e for its vertex and edge counts, and put c=e−n+1. The [projector bound](https://github.com/eliottcassidy2000/abstract-structures/blob/27db48a2a55bdca2c6135384b4ba4e3516e2dbce/abstract-concepts/moore57-all-affected-projector-floor-forty.md) yields λ²≥200/9. The two-step row-sum bound on C gives λ²≤2e−n+1; the latter is an integer, so 2e−n≥22. Total degree excess over one is 23. Outside C at most one excess unit remains, so there are only isolated edges there, with at most one 3-vertex path. Connectivity implies n≤e+1; also n≥2e−23, so e≤24 and n≤25. This leaves at least 29 isolated-pair vertices. The large two-step row itself must have sum ≥23, leaving at most one degree excess unit among its nonneighbors other than the row's vertex.
+
+The [isolated-pair comparison argument](https://github.com/eliottcassidy2000/math/blob/23c6cebd16d14183d83abd6ed00be857cb45299b/research/moore57-36-all-affected-forces-odd-unicyclic-component.md#a-common-parent-cannot-host-two-mixed-leaves) excludes sibling leaves whenever there are more than 28 isolated-pair vertices: the two leaf leakage columns would be proportional by the named route bank, hence two clean comparison columns over that many isolated-pair vertices would agree up to sign, contrary to the 56-route cancellation. The proof uses only this count, not the old 36-edge assumption. This removes the possible 3-vertex path and applies also inside C.
+
+Let l be the leaf count of C and let K be the induced graph after deleting all leaves of C. In a positive Perron eigenvector of C, each leaf's entry is 1/λ times that of its parent. Since no parent serves two leaves, the eigenvector restricted to K satisfies (A_K+D/λ)x=λx with D a diagonal 0–1 matrix. Thus the spectral radius of K is at least λ−1/λ. K is connected and has e−l edges and n−l vertices. It has at least two vertices: an isolated edge cannot give λ²≥200/9, and a larger star would have siblings. The two-step row-sum bound on K now gives
+```
+20.267… = 200/9 − 2 + 9/200 ≤ (λ−1/λ)² ≤ 2e−n+1−l ≤ 24−l.
+```
+So l≤3.
+
+Finally every nonleaf has degree at least two, and the total degree excess over two is 2c−2. Therefore any vertex has degree d≤2c+l. For the two-step row from such a vertex, the other n−1−d nonneighbors each have degree at least two except possibly the l leaves. Subtracting their combined degree and d from 2e gives row sum at most 2c+d+l≤4c+2l. One row must be at least 23, forcing c≥5. Since c≤24−e, this gives e≤19, and n=e+1−c≤15.
+
+Next test: keep the central neighborhood named, and enumerate or bound the spectrum of a cone with at most three attached leaves and at most one remaining nonleaf outside the central neighborhood. The degree-57 existence question and the 40-link case are still open.
