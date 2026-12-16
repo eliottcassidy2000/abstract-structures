@@ -1,0 +1,3 @@
+# Split a first-hit word at its unique minimum
+
+[Proof and exact tail](https://github.com/eliottcassidy2000/math/blob/c2aa68031a65e4cbaeb227b985c63bcadc6c6ce3/research/collatz-first-hit-coefficient-race-polynomial-tail-and-phase.md). Track both elapsed bits and the count driving the height coefficient. Splitting at the unique minimum factors unrestricted words into negative and positive meanders. Logarithm projects to positive budgets before the second marker is erased. The local limit then leaves a geometric overshoot indexed by an irrational rounding phase. The phase survives convolution and prevents a constant prefactor. This counts fixed-horizon dyadic cylinders, not all-seed descent.
