@@ -1,0 +1,7 @@
+# One layer can recover all parity lost one layer earlier
+
+**Carrier.** A frozen signed absolute-difference triangle at dyadic width P. Keep the reference sign and the named gate; a shape-only Pascal description cannot tell which mod-four-invisible gates are live at the next digit.
+
+**Transfer.** With one negative gate anywhere at layer 3P/4 (P≥16), even-index lifts reproduce half-width transport while the odd-index lift retains positive Hamming slices. The two possible bands indexed by the P/4 bit give complementary activation for each odd low word. The P/2 bit can then adjust its weight without affecting activation. This attaches every odd weight slice; two endpoint repairs complete the even interior. [Proof and full single-sign census through 128](https://github.com/eliottcassidy2000/math/blob/880f347ec11cda51b78dba9a8b792f13f71c4dfc/research/gilbreath-one-negative-three-quarter-row-and-single-sign-census.md).
+
+**Failure.** At the immediately preceding boundary gate, 3P/4−1, both middle sources are invisible for an entirely different reason: [cancellation of the available one-carry gates](https://github.com/eliottcassidy2000/math/blob/7c83de45c03e67a538e5d9ba5825f9c79bd7a9f5/research/gilbreath-single-boundary-sign-central-blind-spot.md). Do not infer monotone controllability from increasing the layer or from testing only two-source moves. Compare [partial sign transport versus prime-residue inputs](prime-residue-or-pascal-pulse.md). These are statements about the frozen model; prime occurrence is separate.
