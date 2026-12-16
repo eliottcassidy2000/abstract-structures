@@ -1,0 +1,5 @@
+# Gilbreath guard recovery as a midpoint fault code
+
+[Exact guard budgets](https://github.com/eliottcassidy2000/math/blob/5c8e145331d36d8174cd747f1a56e54dfd173ae4/research/ramanujan_gilbreath_marked_guard_exact_fault_budget.md). Unscaled integer guards need 2(e+2f+1) for e erased and f wrong differences per fold; fractional placement needs e+2f+1. These are full recovery results on supplied tapes.
+
+**Transfer:** Two hidden values can agree only at sensors on their midpoint. With integer folding, parity partitions sensors into two groups that cannot coalesce across classes, while each group can coalesce internally over time. Hence the fault distance is governed by the minority parity, not the number of distinct starting marks. Tripling the tape lets every guard live outside the midpoint's residue class. Compare [staggered overlap inversion](gilbreath-staggered-overlaps-and-oriented-wall.md) and [marked Hodge fault reads](hodge-split-line-ferrers-marked-read-faults-and-odd-index.md), where naming a read matters for different geometric reasons.
