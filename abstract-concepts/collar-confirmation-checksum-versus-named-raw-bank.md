@@ -1,0 +1,3 @@
+# A finite hidden word can cost one checksum, three fixed raw reads, or one adaptive raw read
+
+The wall and histogram fibers of the 5·7·11·13 wheel contain at most two candidates. Difference supports form the exact fixed-bank hitting problem. A global ternary moment separates the pairs, while a known candidate pair permits one adaptive raw read. The first-gap mark changes which difference supports are live. [Exact census and certificate](https://github.com/eliottcassidy2000/math/blob/8cfa3e7d241e24f241c2f49f64181907e62e2031/research/gilbreath-six-twelve-wheel-ternary-checksum-and-sharp-probes.md). Transfer: use the report fiber before buying probes, and distinguish a global checksum from physical access. This does not determine the prime-2 wall.
