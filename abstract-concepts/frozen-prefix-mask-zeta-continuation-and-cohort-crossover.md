@@ -1,0 +1,7 @@
+# Frozen-prefix masks and late cohort crossover
+
+[Proof and exact census](https://github.com/eliottcassidy2000/math/blob/770dfd5be56dc50d313d6c9b4a18bd6dc9ce7dba/research/gilbreath-frozen-twelve-mark-exact-continuation-and-prefix-crossover.md). Mark only the sites whose status varies across legal prefixes. Collapse early prefixes with the same marked mask by adding multiplicities, not by adding probabilities. For a future bank of independent residue choices the set of live sites still has named forbidden contacts. The signed subset zeta transform converts their joint no-hit counts to exact complete-cover counts for every suffix mask. This record preserves continuations under each cutoff; a scalar count at the freezing point may not.
+
+In the leading cap-83 example, exact frozen classes through 223 leave only four varying half-offsets and eleven realized masks. Three-hit prefixes are the only possible finishers at 263, but the two-hit class is large enough to overtake by 313. This is a cohort-weight crossover, not a reversal of containment of individual masks or a primality result.
+
+Three mechanism links: [two diagonal folds](../tensor-gluing/binary-fourth-return-witness.md) hide a named placement even at fixed size; [norm equality](../finite-geometry/anisotropic-norm-marked-transversal-read.md) motivates forgetting everything except the continuation test; [reduced divisor weighting](../divisor-phase-collisions/reduced-pair-weighting.md) motivates weighting after reduction, not before.
