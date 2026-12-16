@@ -1,0 +1,3 @@
+# Four named wing balls can veto the whole Moore core
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/f4c512004e18874f07c4a5699031954a9d2483bb/research/gauss-moore57-core27-two-hole-four-wing-ball-veto.md). Fix the four outside vertices and their nearest-neighbor banks. The number of permitted two-step destinations that can be omitted is an **exact** difference of named slots and neighboring degrees. Mark missing destinations only when necessary and keep their compatibility: a later route may not reach a skipped slot. All six 27-cell layouts fail without completing the interior. Compare [the intrinsic chart gap](./moore57-intrinsic-edge-grid-two-chart-gap.md). This applies to the conditional 397-coclique route, not to arbitrary Moore completion.
