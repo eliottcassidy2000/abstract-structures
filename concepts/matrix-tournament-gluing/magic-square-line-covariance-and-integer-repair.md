@@ -1,0 +1,8 @@
+# Magic-square Gaussian scale versus integer seam rank
+
+[Preprint](https://hexagonmath.org/pdf/2612.02747v1) · [Derivation and replay](https://github.com/eliottcassidy2000/math/blob/e8a544e1b7127c93a8f66ccd8160f9b193d2bf36/research/magic-square-six-five-and-tournament-transversal-exchange.md) · [Original matrix-to-tournament seam atlas](https://github.com/eliottcassidy2000/abstract-structures/commit/b2d88d737ae784cc79e4ebc3e33e2be14a5cfcd8)
+
+1. Two transversals are two marked perfect matchings. A single partner exchange is the same 2×2 alternating cycle as in the tournament matrix dictionary.
+2. With all row and column sums fixed, the covariance operator of a uniform normal semimagic square is exactly a scalar times the projector to zero margins. For two line marks the centered Gram is governed by their overlap c; its determinant is (n−c)(n+c−2). A single exchange keeps both integer directions but changes one standard deviation from order n^(5/2) to n².
+3. The complementary bipartite graph measures *integral* repair. Prescribed marked entries extend in the signed zero-margin lattice iff each unmarked component receives balance zero; spanning-tree routing suffices. This is an exact test, not a normal-magic completion theorem.
+4. Therefore a thin Gaussian direction is neither a lost equation nor an integer index obstruction. The numerical 6/π comes from variance 1/12 and Gaussian 2π; the 5 in the scaling is 1+2·2, distinct from the 5 of the uniform fourth moment. The [Beal ledger](https://github.com/eliottcassidy2000/numerology/blob/4b549f71230fd4ae51077a0256a7e3fc62889bd8/papers/beal-2026-12-14-equation-number-ledger.md) supplies a negative control: six flags there come from two cubic phase triangles, a different mechanism.
