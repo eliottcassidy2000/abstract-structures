@@ -17,6 +17,8 @@ All those minima are strictly negative. The first constants, at \(n=2,3,4,5,6\),
 
 ## Exact boundary
 
+The horizontal-level criterion also appears in the [parallel all-degree calculation](https://github.com/eliottcassidy2000/math/blob/f7294105b7101d6fd5784d08f4a26fa304efd9c1/research/gilbreath-normalized-clean-tail-exact-root-repair-boundary.md); the new result here is the fixed-degree Hermite asymptotic as the start of the clean tail itself tends to infinity.
+
 By the [strict infinite-tail root criterion](https://github.com/eliottcassidy2000/math/blob/67748395b215192d6ef593e922083770059e6d71/research/gilbreath-clean-tail-repeated-root-boundary-exact.md), \(P_X\) itself has \(n\) distinct negative roots (its starting count is deterministic). The mixture's \(n\) intersections with the horizontal level \(-(1-b)/b\) are simple and real exactly when that level is strictly above every local minimum. Every local maximum lies above zero, so it places no further constraint. If \(d_X\) is the shallowest depth among the negative minima, then \(b_*(X)=1/(1+d_X)\). Equality yields a repeated limit root and no finite repair.
 
 ## Hermite rescaling, with the cancellation kept
