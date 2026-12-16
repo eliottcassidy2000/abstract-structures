@@ -1,0 +1,3 @@
+# The shared octavic order locates the missing integral directions
+
+[Proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/abcb23d5817ea6770a98281a1617053be575e9eb/sources/octavic-shared-order-integral-smith-and-conductor-including-two.md). In the shared lattice carrying both multiplication operators, the scalar-height order has two overlap slots β and 2β(β−3), over the full integer base. The conductor is β(2(β−3),s+β−3). The maximal dyadic conductor is scalar for even nonzero β and has distinct unramified and ramified factors for odd β≠3. This is one finite chart's exact arithmetic gluing. It does not identify a global comparison across primes.
