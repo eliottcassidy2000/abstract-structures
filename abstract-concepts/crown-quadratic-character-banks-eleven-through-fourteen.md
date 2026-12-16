@@ -1,0 +1,3 @@
+# Quadratic-character crown banks
+
+[Exact budgets](https://github.com/eliottcassidy2000/math/blob/9b325a1c1ed93975bedae233ff72de6eefb983b4/research/gilbreath-crown-eleven-through-fourteen-sharp-prime-budgets.md). In the disjoint-tile compiler, 11 and 12 rows have the 11d/3 ceiling with a repeating parity surcharge only at 12; 13 and 14 rows have the 26d/7 ceiling. On F_q plus infinity for q≡1 mod 4, translate the complement of the squares and the nonsquares augmented by infinity. Their character overlaps cancel, attaining the balanced counting bound with 2q columns.
