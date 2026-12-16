@@ -1,0 +1,5 @@
+# Pairwise carry moves need connected local unit graphs
+
+[Proof and pentagon check](https://github.com/eliottcassidy2000/absolute-shtuka/blob/42240c06dad25887a2a71b418da57defa59b5c05/sources/weil-ferrers-exchange-graph-exact-smith-carry.md). A marked Ferrers bank covers pairwise coprime labels n_i. In the graph of allowed pairwise zero-response exchanges, retain only the vertices whose marked monomials omit n_i. If this induced graph has c_i components, the exchange lattice leaves exactly c_i−1 cyclic factors of order n_i, even when the whole graph is connected and has full rational exchange rank. A path through nonunit vertices can carry n_i times a difference but cannot supply the unit difference.
+
+For a pair bank with h edges, m labels and b support components, the minimum saturated exchange stock is 2h−m+b−1. The pentagon needs all five links: dropping one leaves one exact cyclic obstruction, regardless of a shortcut through nonunits. This is an integral-connectivity test, separate from support, coefficient norms, report errors, or the construction of an absolute shtuka.
