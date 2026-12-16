@@ -1,0 +1,5 @@
+# Common-start height is a circular covering span
+
+In the fixed named four-phase Gilbreath chart, local phases for amplitudes d share the same reciprocal gap u. A common starting residue exists exactly when shifts 0 and 1/2+d u fit in a translated complement interval, with the singular valuation chart handled separately. Minimizing circular span gives δ; the exponent for the least joint center is 1/(3−4δ), when the singular offsets do not already fill a small prime. For {1,4,16}, it is 8/19, larger than the maximum 2/5 over its pairwise comparisons. [Exact cutoffs and CRT upper bound](https://github.com/eliottcassidy2000/math/blob/6e264a5a403605a1ed18aea0723d7162b973da7b/research/gilbreath-four-phase-common-start-amplitude-circle-exponent.md).
+
+Use after the [four-phase autocorrelation](https://github.com/eliottcassidy2000/abstract-structures/commit/8dfb598f163a0bc7ea0d056f2d02a7b66f4c626e) and the [shared Witt phase versus physical color](https://github.com/eliottcassidy2000/abstract-structures/commit/6b22c659c3cb4c7f18040fafeead271b25084bb0). The joint admissibility of offsets is not a result about actual consecutive primes.
