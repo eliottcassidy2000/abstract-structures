@@ -1,0 +1,7 @@
+# Fixed residue and exact amplitude are different wheel constraints
+
+The full residue wheel chooses one initial unit and keeps the **previous physical half-gap**, not just its residue. A directed cycle of (point residue, previous gap) is an actual positive return in the integer lift. Acyclicity supplies a finite run bound, and on the super-language any interval longer than that bound has to spend a nonminimal difference. Thus the cost of fixing a whole amplitude cannot be inferred from a shared residue or from repairing a single prescribed word.
+
+Through prime 17, residue 1 allows indefinite runs at cap 13, but amplitude exactly 1 first allows them at cap 49. At cap 13 one larger difference is necessary in every block of 65 differences. For residue 2 the corresponding thresholds are 14 and 98, and one larger difference is necessary in every block of 37 at cap 14. These are exact wheel-tape statements, not primality or general Gilbreath bounds.
+
+[Proof and two graph checks](https://github.com/eliottcassidy2000/math/blob/d8c5c5f049c645f225c4e3c94630d001cce4a596/research/ramanujan-gilbreath-exact-step-wheel-cap-and-defect-density.md) · [Nonlocal wheel alphabets](https://github.com/eliottcassidy2000/abstract-structures/commit/8199c75a1cc729fe7303c92e1f8f9f7893076017) · [Why cooling is a separate observable](https://github.com/eliottcassidy2000/abstract-structures/commit/3082658b6ca0fb41a8f17cbaf81e75c97b18b482).
