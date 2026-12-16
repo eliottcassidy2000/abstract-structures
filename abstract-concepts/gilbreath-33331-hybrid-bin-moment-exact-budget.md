@@ -116,3 +116,130 @@ if(JSON.stringify(res.pareto)!=="[[6,7]]"||
    JSON.stringify(res.bestMixed.map(x=>[x.d,x.bins]))!=="[[5,[11]],[6,[10]]]")throw Error(JSON.stringify(res));
 console.log(res);
 ```
+
+
+## All six first timings visible from cap 359
+
+The same hybrid instrument needs **35 reads total** to certify all six timings simultaneously. There are now **two** optimal read-count allocations across the four cohorts: \((8,10,9,8)\) and \((9,10,9,7)\). Thus mixing instruments changes the possible allocation, but not the total relative to either the pure-prefix-moment or pure-bin optimum. A genuinely mixed menu at the first allocation reads moments 1–6 and bins 10,11 for cohort 0, and uses pure moment menus for the other cohorts. At the second allocation there is a witness using only bins 3–11 on cohort 0 and bins 0–6 on cohort 3, with pure moments on cohorts 1 and 2.
+
+The proof is a compatibility census that uses **one common summary per cohort**. The six cutoffs are 33331, 1231, 547, 499, 373 and 359 in pair order. For each candidate menu compute its lower and upper objective on the three relevant cutoffs. Discard it if it fails even against one other true histogram. Then test retained menus pairwise with their correct cutoff-specific objectives, trying allocations in increasing total cost. For the integer lower bound use rounded feasible histograms instead of fractional extrema. This can only allow additional menus in the necessary comparison: a certified order still requires the two competing integer witnesses to be in that order. The count and the two minimal allocations agree for the fractional and integer runs. The explicit winning menus satisfy the original rational envelopes, so they work even against arbitrary real histograms of the same moments and named bins.
+
+Replay using the same \(W,P\) preamble as above, followed by the following code. Run the block with integer=false for sufficiency and integer=true for the integer necessary test.
+
+```js
+function run(integer){
+
+const trials=[[[0,1],33331],[[0,2],1231],[[0,3],547],[[1,2],499],[[1,3],373],[[2,3],359]];
+const F=[], f=Array(12).fill(0n);f[0]=1n;
+for(const p of [359,...P.filter(p=>p>359&&p<=33331)]){
+ if(p>359)for(let j=11;j>=0;j--)f[j]=BigInt(p-12-j)*f[j]+(j?BigInt(j)*f[j-1]:0n);
+ const k=trials.findIndex(r=>r[1]===p);if(k>=0)F[k]=f.slice();
+}
+const val=(H,den,p)=>[H.reduce((s,[j,z])=>s+z*p[j],0n),den];
+const gt=([a,b],[c,d])=>a*d>b*c;
+const all=[];
+for(let g=0;g<4;g++){
+ const M=11-g,n=M+1,max=(1<<n)-1;
+ const rs=Array.from({length:max+1},(_,m)=>Array.from({length:n},(_,i)=>i).filter(i=>m>>i&1));
+ const by=Array.from({length:n},()=>[]), trialsG=trials.map(([p],k)=>p.includes(g)?[k,p[0]===g,p[0]===g?p[1]:p[0]]:null).filter(Boolean);
+ const actual=trialsG.map(([k,l,h])=>val(W[h].map((x,j)=>[j,x]),1n,F[k]));
+ const cache=new Map();
+ function get(R){
+  if(cache.has(R))return cache.get(R);
+  const A=rs[R];
+  let nb=0,pb=0;
+  for(let i=0;i<n;i++){
+   const p=A.reduce((s,j)=>s*(i-j),1);
+   if(p<0)nb|=1<<i;if(p>0)pb|=1<<i;
+  }
+  let den=1n,parts=[];
+  for(const i of A){
+   const b=A.filter(j=>j!==i);
+   let delta=b.reduce((p,j)=>p*BigInt(i-j),1n),sgn=delta<0n?-1n:1n;
+   delta*=sgn;den*=delta;
+   parts.push([i,delta,Array.from({length:n},(_,k)=>sgn*b.reduce((p,j)=>p*BigInt(k-j),1n))]);
+  }
+  const v={den,nb,pb,parts};cache.set(R,v);return v;
+ }
+ function env(H,d,lower){
+  const nonneg=lower===(d%2===1), h=rs[H].length;
+  if(d>=h-1)return [W[g].map((v,j)=>[j,v]),1n,0];
+  for(let R=H;R;R=(R-1)&H)if(rs[R].length===d+1){
+   const {den,nb,pb,parts}=get(R);
+   if(H&(nonneg?nb:pb))continue;
+   const nums=[];
+   for(const [i,delta,V] of parts){
+    const b=rs[H].reduce((a,j)=>a+W[g][j]*V[j],0n);
+    if(b<0n)break;nums.push([i,b*(den/delta)]);
+   }
+   if(nums.length===d+1)return [[...nums,...rs[max^H].map(j=>[j,W[g][j]*den])],den,R];
+  }
+  throw Error("no facet");
+ }
+
+ function integerWitness(H,d,lower){
+  const [hist,den,R]=env(H,d,lower);
+  if(!R)return [hist,den];
+  const A=rs[R], non=rs[H^R], s=10n**20n;
+  const det=A.reduce((z,i,k)=>z*A.slice(0,k).reduce((v,j)=>v*BigInt(i-j),1n),1n);
+  const floor=(a,b)=>a>=0n?a/b:-((-a+b-1n)/b);
+  const V=W[g].slice(0,n);
+  for(const j of non)V[j]=W[g][j]+det*floor((1n-s)*W[g][j],s*det);
+  for(const [i,delta,L] of get(R).parts){
+   const D=non.reduce((z,j)=>z+(W[g][j]-V[j])*L[j],0n);
+   if(D%delta)throw Error("not an integer");
+   V[i]=W[g][i]+D/delta;
+  }
+  if(V.some(x=>x<0n))throw Error("negative");
+  for(let r=0;r<=d;r++)if(V.reduce((z,x,j)=>z+(x-W[g][j])*BigInt(j)**BigInt(r),0n))throw Error("wrong moment");
+  return [V.map((v,j)=>[j,v]),1n];
+ }
+ for(let H=1;H<=max;H++)for(let d=0,h=rs[H].length;d<h;d++){
+  const cost=n-h+d;
+  if(cost===n-1&&(H!==max||d!==n-1))continue;
+  const make=integer?integerWitness:env;
+  const low=make(H,d,true),high=make(H,d,false);
+  const v=Array(6).fill(null);let ok=true;
+  for(let l=0;l<trialsG.length;l++){
+   const [k,w]=trialsG[l];v[k]=val(...(w?low:high).slice(0,2),F[k]);
+   if(w?!gt(v[k],actual[l]):!gt(actual[l],v[k])){ok=false;break;}
+  }
+  if(ok)by[cost].push({d,bins:rs[max^H],v});
+ }
+ all.push(by);
+}
+const sizes=all.map(a=>a.map(x=>x.length));
+let sol=null;
+function compatible(g,menu,A){
+ for(let k=0;k<6;k++){
+  const [i,j]=trials[k][0];
+  if(i===g&&A[j]&&!gt(menu.v[k],A[j].v[k]))return false;
+  if(j===g&&A[i]&&!gt(A[i].v[k],menu.v[k]))return false;
+ }
+ return true;
+}
+function find(c){
+ const order=[0,1,2,3].sort((i,j)=>all[i][c[i]].length-all[j][c[j]].length), A=[];
+ function go(t){
+  if(t===4)return true;
+  const i=order[t];for(const m of all[i][c[i]])if(compatible(i,m,A)){A[i]=m;if(go(t+1))return true;A[i]=null;}
+  return false;
+ }
+ return go(0)?A.map(({d,bins})=>({d,bins})):null;
+}
+const wins=[];
+for(let b=0;b<=38&&!wins.length;b++)
+ for(let a=0;a<=11;a++)for(let c=0;c<=10;c++)for(let d=0;d<=9;d++){
+  const e=b-a-c-d;if(e<0||e>8)continue;
+  const v=[a,c,d,e], w=find(v);if(w)wins.push({v,w});
+ }
+const res={sizes,wins};
+
+return res;
+}
+for(const i of [false,true]) {
+ const r=run(i);
+ if(JSON.stringify(r.wins.map(x=>x.v))!=="[[8,10,9,8],[9,10,9,7]]")throw Error(JSON.stringify(r));
+ console.log(i,r.wins);
+}
+```
