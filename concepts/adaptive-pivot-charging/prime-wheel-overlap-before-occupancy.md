@@ -1,0 +1,3 @@
+# Spend overlap before using a matching
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/6d3afb018a9d431a3b158e0e41c285f26933f949/research/gilbreath-prime-clause-span-log-square-bounded-differences.md). Keep every candidate that survives the first linear sieve. At intermediate wheels, changing one hole deletes only O(Y/ℓ) names, so a bounded-differences estimate preserves a large bank simultaneously across all named residues. Only at the largest wheels use exact matching occupancy and negative dependence. Not thinning the intermediate banks improves the uniform two-endpoint wheel span from p log^(4+ε) p to p log^(2+ε) p. This is an admissible-offset construction, not an actual prime-run bound.
