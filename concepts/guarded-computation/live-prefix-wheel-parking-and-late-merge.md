@@ -1,0 +1,3 @@
+# Live prefixes, fresh parked primes, and the shared rejoin clock
+
+The [rejoin proof](https://github.com/eliottcassidy2000/math/blob/78b37e7b0e5ad9fa0247e3ce4950955b0804b07e/research/heraclitus_gilbreath_live_prefix_rejoin_clock_dynamic_prime_parking.md) replaces the total prescribed word count at the start with the live prefix count at each depth. A newly parked prime gets a common safe end residue before its transition becomes stationary; old holes are never changed. Integer seams remain distinct until alignment under one shared CRT rail. The construction controls binary mask-code diameter with a uniform additive time allowance; it does not claim optimal branch capacity or simultaneous consecutive-prime realizations.
