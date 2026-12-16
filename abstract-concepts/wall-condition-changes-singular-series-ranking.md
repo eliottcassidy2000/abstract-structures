@@ -1,0 +1,3 @@
+# An output condition can move the local-density crossover
+
+The complete integer wall stratifies admissible gap words. Multiplying each tuple's phase counts before grouping gives a different comparison from counting traces, counting words, or weighting the unfiltered language. For two cap-22 languages, overall Euler-product rank reverses at four gaps; on low-wall words it reverses strictly at three. Some exact traces identify a language entirely. [Full ratio and trace census](https://github.com/eliottcassidy2000/math/blob/577cbe08a9da6467edde429cce304eab065db26c/research/gilbreath-cap22-wall-conditioned-singular-series-reversal.md). Transfer the conditioning operation, not the particular numerical ranking. The ratios for actual consecutive primes remain conditional.
