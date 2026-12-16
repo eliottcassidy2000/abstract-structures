@@ -1,0 +1,5 @@
+# Distinct-lag binary-place switches
+
+Carrier: a signed subset of a finite integer slot board, with binomial moments. For grade k, choosing different dyadic lags h_i makes the product of (z^{h_i}−1) a switch on 2^k distinct physical addresses. Its first nonzero moment is the product of h_i. Split a desired binary exponent between the lags, rather than dilating one fixed shape. This preserves exactly the intended integer place and every lower moment, but it does not preserve width, translation availability or compatibility with a preexisting chosen set.
+
+[Worked octic replay](https://github.com/eliottcassidy2000/math/blob/b34c6ff7095efed6078baddbbcd5cd9a5fc8761d/research/heraclitus_gilbreath_octic_binary_digit_reserve_3096.md): real moment fitting followed by this bank closes both original polynomials with 3096 reserved positions. A branch with repeated lag is not a valid replacement: middle subset sums collide and may create coefficient ±2. One-orientation banks can reduce the reserve further by shifting the available integer interval.
