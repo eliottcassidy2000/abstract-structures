@@ -1,3 +1,5 @@
 # Rectangular trace losses versus coatom collisions
 
 In the [permutation Frobenius model](https://github.com/eliottcassidy2000/absolute-shtuka/blob/b50657ae2398579a3b23f9808ebb565d83bd423b/sources/ramanujan_artin_rectangular_and_coatom_trace_erasures.md), Möbius inversion turns Cartesian erasures into mixed first differences. Closed axes force a zero-sum return, and their rank costs multiply. First-rank fibers are binary for Cartesian losses. Incomparable maximal proper divisors instead give one fiber with k+1 factors. The erasure geometry is part of the invariant. This is a local reconstruction result, not a global shtuka definition.
+
+For squarefree permutation order, the [full arbitrary-error distance law](https://github.com/eliottcassidy2000/absolute-shtuka/blob/8ea6c4d7c43127ca8807b81c1d08d710ef721092/sources/ramanujan_artin_squarefree_arbitrary_trace_noise_exact.md) uses the Boolean divisor cube: the largest affordable cycle degree t forces 2^(w−t) differing reads. Unlike the rectangular result, the erased set need not be chosen in advance. The budget and jump-rank rigidity are for permutation factors.
