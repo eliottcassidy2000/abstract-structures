@@ -1,0 +1,8 @@
+# One clean port turns binary disagreement shapes into mixed component tests
+
+Use with [fixed ports and physical returns](fixed-pole-fringe-and-petersen-odd-holonomy.md) and [fixed-core rounding](moore57-odd-color-rounding-and-fixed-core-budget.md). Gauge the actual +/- slot words at one clean branch. The rooted direct-plus-two-step identity then forces the correlations of all 56 marked routes to sum to zero. Do not erase the number of mixed links on each route before using this test.
+
+- In a mixed degree-two star the two incoming words are opposite pointwise. Adjacent such stars cannot make an isolated mixed cycle: their correlation a is on the denominator-14 lattice, whereas three signed copies must sum to an odd integer. [Proof](https://github.com/eliottcassidy2000/math/blob/40dab519d28990ddb9e72a314da0c12e98d666ae/research/moore57-clean-anchor-forbids-isolated-defect-cycles.md).
+- In a cubic star, one disagreement per slot gives a partition into three nonempty pieces. This makes the clean-port signs rigid, impossible with more than 28 clean ports. At a four-valent star with 42 clean ports, each of the three possible sign types occurs exactly 14 times. Saturation then forces actual matching behavior, not just squared energy: the mixed components must be K(4,4). [Proof](https://github.com/eliottcassidy2000/math/blob/d7fc19efa6671572ce4fb473edbfda6ca9f26d6b/research/moore57-thirty-mixed-links-cannot-have-clean-branch.md).
+
+Together these cuts exclude 30 mixed links with a clean branch for balanced halves. They say nothing about arbitrary slot partitions, nor about existence of the Moore graph.
