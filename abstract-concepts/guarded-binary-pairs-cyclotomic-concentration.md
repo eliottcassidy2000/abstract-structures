@@ -1,0 +1,9 @@
+# Guarded binary pairs and cyclotomic concentration
+
+**Carrier and read.** A finite set of evaluations of one polynomial with binary nonconstant coefficients. Each named evaluation rules out a finite set of scalar outputs. The zero chart reads only the constant.
+
+**Move.** On each four consecutive exponents, choose one from the two even positions and one from the two odd positions. This fixes two coarse reads, the values at +1 and −1, while leaving two independent bits. Reserve disjoint exponent blocks for a deterministic correction to those two coarse reads and a monomial used at nontorsion inputs.
+
+**Composition.** At a nonreal root b the two choices read as two bit sums in powers of b⁴, one multiplied by b. If b⁴ is still nonreal, the residue classes spanning the cyclotomic field give independent binomial counts. If b⁴ is real, the two tracks themselves are independent over the reals. In either case an assigned evaluation hits with probability O(1/m) for m pairs. This is genuinely stronger than collapsing to one antichain direction, which spends O(1/√m). A single union bound now gives linear degree without using a common multiple of orders.
+
+**Scope.** The guard buys min-entropy only at nonreal torsion. At ±1 it intentionally preserves the coarse reads, so those tests must be cleared deterministically; at nontorsion use distinct monomial powers. See the [Mordell norm interface and proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/80a81855df5cc47df42b95e935bde8e3acd01395/sources/mordell-zero-height-linear-degree-all-torsion.md). This is not ramification descent. Compare [affine-line torsion gluing](../affine-line-torsion-gluing/README.md): the shared pattern is preserving a cheap quotient while using independent directions for the information that quotient erases, not an identification of the two carriers.
