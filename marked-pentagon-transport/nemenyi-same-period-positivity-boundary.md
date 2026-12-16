@@ -1,0 +1,16 @@
+# Same Neményi periods, different positivity on the physical domain
+
+The [joint Airy and displacement certificate](https://github.com/eliottcassidy2000/math/blob/a308e626f3ba7d92d26d5b11ea6955bc85192797/research/nemenyi-joint-airy-displacement-two-loop-certificate.md) determines the possible amplitudes from the loop moments (J,I,K)=(∮h dz,∮zh dz,∮z²h dz). The moments do not determine whether a nonzero amplitude is strictly positive on the physical domain. Here is an exact same-chart comparison, followed by the general positivity test in each surviving branch.
+
+## Same chart and marked loop, different answer
+
+Put w=z−1 and h=H+w⁻¹−w⁻²+w⁻³. Fix 0<ε<1/2 and H>ε⁻¹+ε⁻²+ε⁻³. Compare the annuli ε<|w|<1/2 and ε<|w|<2. The chart is nonvanishing on both by the triangle inequality. Both can use exactly the same marked loop, of any radius between ε and 1/2. The three moments are (2πi,0,0) on each: the residues of h, zh and z²h are respectively 1, 1−1, and 1−2+1. Accordingly on both domains the only nonzero simultaneous Airy-and-displacement amplitude line is a|z|². On the smaller annulus it is strictly positive and even bounded below by a/4 for a>0. On the larger annulus the same amplitude vanishes at z=0, an interior point. This is stronger than comparing abstract period ranks: the local chart, full marked period values and surviving amplitude line all agree.
+
+## Exact tests on an arbitrary planar domain D within the model
+
+- If some J is nonzero and the rank-one period compatibility holds, put ζ=I/J for that loop. Nonzero simultaneously descending amplitudes are a|z−ζ|². Strict positivity is equivalent to a>0 and ζ∉D. A uniform positive lower bound is equivalent to a>0 and ζ∉closure(D). Thus strict and uniform positivity can also differ at an excluded boundary point without any change to the period equation.
+- If J vanishes identically but some I does not, the only possible nonzero amplitude is constant, and exists exactly when Re I is zero on every loop. It can then be chosen uniformly positive.
+- If J=I=0 and some K is nonzero, the allowed amplitudes are c+2 Re(bz), where b belongs to the real annihilator of the K period values under the pairing Re(bK). A constant positive solution always exists. For a specified allowed nonzero b, some c gives a uniformly positive amplitude exactly when inf_(z∈D) Re(bz)>−∞. The same condition is necessary for strict positivity for some c, and any such c may be increased to make it uniform. Thus nonconstant positive solutions in this branch require a genuine bounding half-plane on unbounded D; on bounded D no extra test is needed. If the K values span two real dimensions then no nonconstant amplitude survives.
+- If J=I=K=0 on all loops there is no period restriction; for example 1+|z|² works on any D. If any preceding compatibility condition kills the whole amplitude space, constant hydrostatic pressure alone is not a strictly positive amplitude.
+
+The Mac Lane pentagon preserves the full period record here. What the radius change alters is which points the surviving amplitude must be positive on, not the record's transport or associativity. These statements concern the fixed-net model, not boundary traction or global positivity of the full stress tensor.
