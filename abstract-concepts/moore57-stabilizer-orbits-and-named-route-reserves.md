@@ -1,0 +1,8 @@
+# Keep the addresses until the final rank or capacity count
+
+Two conditional Moore-57 refinements use addresses rather than aggregate certificates.
+
+* [Opposite-slot stabilizer orbits and rational rank 134](https://github.com/eliottcassidy2000/math/blob/8958d5459251d8f81aad141bd698ee5525d0c862/research/weil-moore57-double-gewirtz-orbit-stabilizers-rational-rank-134.md): the stabilizer must supply at least eight distinct values at **each** outside slot, not merely have order at least fourteen. Nonpersistent repeats are then at most two and only on adjacent Gewirtz slots. Summing squared intersections one whole star at a time improves the Gram count. Rank 134 is an assumption-dependent floor, not a completion.
+* [The last fixed address of a 77-line trade](https://github.com/eliottcassidy2000/math/blob/8ef424a9074bc5d5825763e721d5d97fe6d87a79/research/weil-moore57-77-line-trade-kept-neighbor-isolation.md): the gained and lost witnesses occupy the same named sites. The preserved routes can spend only the spare site, so all 30 preserved neighbors of a minimum-change cell must themselves be unchanged. This compares two valid completions, not existence of one.
+
+The first is the [marked duad principle](duad-torsion-marked-cycle-and-witt-profile.md) and [strip syndrome principle](gewirtz-marked-strip-binary-syndromes.md) applied to a whole stabilizer. The second extends the [static witness feedback](moore57-static-witness-feedback.md): charge a witness to the path itself, then charge the remaining site to the preserved bank. Both distinguish a scalar budget from what can actually be assigned to a slot.
