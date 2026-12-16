@@ -1,0 +1,5 @@
+# One principal digit realizes a ternary reserve matroid
+
+[Proof and example](https://github.com/eliottcassidy2000/absolute-shtuka/blob/8bb3ea7a5a5afaecaf150d978a10d7e487fff828/sources/two-anchor-reserve-ternary-matroid-realization.md). Assign one reserve prime to each column of a ternary matrix via Dirichlet and CRT. After changing basis so the target is the first coordinate, impose one principal digit and place all zero-target rows at tame clocks. Gluing then means that the named columns span the target. Minimal repairs are circuits through a marked column with that column removed. For graph incidence matrices these are terminal paths and determinant becomes the product of named edge primes. This preserves both feasible-support geometry and weighted cost. It does not make the prime realization into a polynomial-time reduction.
+
+Compare [weighted divisor pairs](../divisor-phase-collisions/reduced-pair-weighting.md), [tournament orbit joins](../marked-tournament-projection/orbit-concatenation-hamiltonian-bound.md), and [exact continuation masks](frozen-prefix-mask-zeta-continuation-and-cohort-crossover.md).
