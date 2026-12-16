@@ -1,0 +1,7 @@
+# Missing-color matchings and absolute orientation
+
+Start from the [odd-cycle missing-color read](./odd-cycle-missing-color-triangle-petersen-fault-reads.md) and the [Petersen marked-port dictionary](./fixed-pole-fringe-and-petersen-odd-holonomy.md). Every edge XOR forgets global complement. Three odd checks are necessary against one wrong report; making an edge check odd by adding a third label can restore the bit without more reads.
+
+The replaced edges must be disjoint: otherwise a complement-of-singleton input loses at least two star bits. With a common off-endpoint third label, the successful possibilities are exactly the twenty alternating hexagon matchings and the five induced missing-color matchings. For the latter, a three-path or a pentagon cannot cross all three selected edges: it would contain three independent marked endpoints. Separate third labels admit two more endpoint-graph types. [Exact census and replay](https://github.com/eliottcassidy2000/math/blob/4b0b1a3bf0a3c1e8052bd5869c021cc1bfc0b016/research/petersen-three-triple-checks-full-matching-census.md).
+
+This is about reconstructing a full binary vector, not classifying a single hidden Collatz scale. To transfer it, test a bank of distinct physical product cells against their full simultaneous supports and retain baseline parity separately. The [30-wrap hybrid](https://github.com/eliottcassidy2000/math/blob/5ecd9c7150113e1976c211f4177f48496bf69a75/research/collatz-30-wrap-absolute-hybrid-code.md) uses a different mix of supports and is not required to fit either matching family.
