@@ -1,0 +1,3 @@
+# Explicit divisor-list completeness
+
+**Carrier:** positive integer M and a named finite list of blocked divisors. **Operation:** inspect divisibility-minimal elements using polynomial-time primality; strip their powers if all are prime. **Preserves:** exact decision of whether an allowable divisor exists. **Forgets:** an explicit factor in the early acceptance branches. **Witness of the distinction:** list {1,M} over composite M makes decision a primality test but any unblocked output is a nontrivial factor. The Mondrian port transfer uses only the decision for a supplied profile. [Proof](https://github.com/eliottcassidy2000/math/blob/dc7b246fc0545859cdcbd732e3d9478af9da1a5c/research/heraclitus_mondrian_divisor_ports_decision_without_factorization.md).
