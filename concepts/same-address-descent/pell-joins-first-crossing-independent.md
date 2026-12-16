@@ -1,0 +1,3 @@
+# The early receipts are not the first crossing
+
+Freeze the odd-place tape legality by a Pell exponent period; use the remaining dyadic isometry to lift every allowed finite parity continuation. The same two sharp short square joins then coexist with arbitrarily late but certified finite first descent on one marked rung. A topology that retains those two joins but forgets the seed's first crossing has not retained the descent witness. [Proof](https://github.com/eliottcassidy2000/math/blob/5b089f778bb2c8ed9cb4c24f68b60a4c141bc993/research/collatz-sharp-square-join-every-rung-dyadic-isometry.md).
