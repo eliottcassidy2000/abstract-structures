@@ -1,0 +1,5 @@
+# Named excess cannot be respent across shadow slices
+
+In a thirteen-coordinate crown profile, record the low-weight deficits and high-weight extras that actually contain the named coordinate. The complementary shadow then sees the leftovers, not a fresh allocation. This yields linear one-name chain-count bounds and excludes all uniform candidates at 196, independently of the disputed two-name deletion calculation. In the last case, a total excess of three cannot supply at least two units at every one of thirteen coordinates; the three partitions of the excess give a direct proof. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/256bba7e41a1fb8b307ddf23433159540fe92555/research/ramanujan-gilbreath-crown-uniform-196-named-excess-cut.md).
+
+Compare [forced contact lanes](forced-contact-lanes-and-hidden-polar-directions.md) and [exterior-hole matching](rectangle-union-gaps-and-exterior-hole-matching.md). The common move is to make a scalar total travel with its exact owner before taking a complement, then reject an impossible shared ownership pattern. The unrestricted compiler and the actual prime wall are not settled by the uniform case.
