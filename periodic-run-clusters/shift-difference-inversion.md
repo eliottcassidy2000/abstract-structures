@@ -1,0 +1,3 @@
+# Periodic-run cluster inversion
+
+**Carrier:** a tape with a repeat word, marked start phase, and exact overlap rule. **Operation:** maximalize all translated starts to one cluster; difference the named-start counts at n and n+period. **Preserves:** maximal cluster length distribution. **Forgets:** location, and weights unless carried separately. **Test:** four-phase positive half-gap words share at most two gaps between distinct clusters, even when parameters vary. Trim tails for a disjoint weighted packing. [Proof](https://github.com/eliottcassidy2000/math/blob/479ba4021716a448f90dea439fef0416d0615c53/research/heraclitus_four_phase_prime_run_cluster_inversion_and_packing.md).
