@@ -25,3 +25,11 @@ This is a [Rédei-polynomial](https://link.springer.com/article/10.1007/s10623-0
 Given a fixed signed correction word, the choices of X (starting position) and Y (starting half-gap) can still depend on the prime. CRT combines admissible phase pairs. Up to n letters it suffices to check primes p≤(n+1)/2 beyond the prescribed basic wheel. Previously the immediate cardinality cutoff was p≤n. In particular no prime p≥11 can contribute to the first wheel-105 failure at 19 letters, regardless of the recurrence. For p=7, the freely chosen model first allows a failure at 13, whereas the actual signed recurrence first loses a word at 19; for p=5 the analogous split is 9 versus 12. The gaps now isolate a real restriction from the signed dynamics, not just a line-covering limitation.
 
 A signed witness through all the prime wheels is not an unconditional consecutive-prime band. These cutoffs only tell which prime can rule out an affine phase pair before imposing actual primality or bounding the half-gaps.
+
+### A first correction from the recurrence itself
+
+If c has second differences ±2, the arbitrary-intercept minimum cannot be attained for 3≤n≤p. The first three lines are not concurrent, since their slopes are equally spaced and c_2−2c_1+c_0 is nonzero. Every later line meets those three lines in at least two distinct points when its slope is new: one intersection point for all three would make them concurrent. The third line itself also meets the first two in distinct points. Thus the first two forbidden lines cover 2p−1 points and each subsequent one adds at most p−2. This gives the unconditional signed bound
+
+    S ≥ (p−1)(p+1−n) + n−2       (2≤n≤p).
+
+At n=3 this signed bound is exact. When p≥7 the same count also applies at n=p+1: remove from the first p lines the single line with the parallel slope of the added line. Among the p−1 remaining lines there are still three consecutive indices, so the added line has at least two intersections (and if it coincides with the parallel line it adds none). Hence at n=p+1 the signed bound is S≥p−1, compared with p−2 for an arbitrary correction sequence. These are phase counts before checking primality; sharpness beyond the n=3 case is not claimed.
