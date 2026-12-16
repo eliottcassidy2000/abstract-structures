@@ -1,0 +1,5 @@
+# Weighted Ferrers carry for marked Collatz cylinders
+
+[Proof and 8,190-word replay](https://github.com/eliottcassidy2000/math/blob/3b121497b61bbb7b23d0a1a1071c78e92b65519c/research/collatz-marked-ferrers-wedge-carry-and-descent-certificates.md). Keep the original table size 4n±1 as a source label, and use the odd/even events as vertices of a second marked tournament. The chord (i,j) carries weight 3^(q−i)2^(i+j−2) when even event j precedes odd event i. The marked Ferrers sum plus 3^q−2^q is the exact affine carry. Partial chord answers give feasible lower and upper Ferrers envelopes, hence sharp bounds on that carry.
+
+Triangles validate comparison consistency. A physical third edge as in Petersen may protect a fresh read; neither triangles nor pentagons by themselves check arithmetic size. Preserve the same n throughout, and test (2^k−3^q)n>C on its verified cylinder. The same word takes 7 to 8 and 263 to 251 after eight shortcut steps. Universal coverage of the positive integers by certifying prefixes remains open.
