@@ -1,0 +1,5 @@
+# A product budget forces diverse collision centers
+
+In a high cyclotomic Pell layer, either a raw prime-power read has no reflection on the full exponent board, or the full integer layer modulus forces many distinct centers. A short relation bounds the product of all factors sharing one center by H; if the layer modulus is S, there must be at least ceil(log S/log H) centers. A bank of distinct-center reads has pairwise distance at least one less than its length, regardless of how many collisions individual readers have. Choose a sufficiently high all-folded layer if one is available; otherwise use independently injective readers from disjoint layers.
+
+This proves an entirely elementary 2t+s+2 upper bound for raw prime-power reads recovering any prescribed number of low dyadic bits and the target odd phase without supplying either. [Proof and scope](https://github.com/eliottcassidy2000/math/blob/2330bc718294e4c2ade2dd82c0f20363be55df2a/research/collatz-pell-same-layer-reflection-center-diversity.md). It is one above the elementary lower bound, does not bound the largest prime, and is not a prime-only statement.
