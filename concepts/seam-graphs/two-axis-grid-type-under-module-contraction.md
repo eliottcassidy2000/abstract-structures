@@ -1,0 +1,3 @@
+# Two-axis primitive grid type
+
+**Carrier:** fixed rational normalized rectangular module. **Readout:** pair of reduced denominator lcms. **Preserves:** exactly which integral width/height boxes support the module on their integer grids. **Forgets:** graph layout, actual seams, placement compatibility and cross-module congruence. **Test:** four strips and a 2×2 array of the same area have distinct grid types. Slicing operations compose by lcm and scaled gcd; the product of the two primitive grid sizes divides k! for total unit count k. [Proof](https://github.com/eliottcassidy2000/math/blob/3d63bb2f0aef0117b3c9e6ddfba93041ba816ffb/research/heraclitus_mondrian_module_grid_type_and_joint_factorial_budget.md).
