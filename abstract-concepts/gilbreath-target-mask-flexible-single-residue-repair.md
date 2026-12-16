@@ -1,0 +1,3 @@
+# Repair the targets, not their chosen divisors
+
+Separate a named target mask from the primes first used to cover it. A 2^k suffix feasibility table decides whether the k targets can still be hit by mutually compatible future prime residue choices; use it inside a whole-window optimizer. Shift 30 at cap 73 pays just one extra unresolved site to clear all ten targets at either protected horizon, and a one-residue edit attains the price. [Proof and exact replay](https://github.com/eliottcassidy2000/math/blob/301d56bd6a5231fe2a15b6ac299b291993359aa1/research/gilbreath-shift-thirty-flexible-targets-single-residue-cap73.md). This is divisor coverage for a fresh start, not preservation of primality at an old one.
