@@ -1,0 +1,5 @@
+# Pick the closest marked root before reducing a shared input
+
+The nearest root to one local input fixes the leading valuation of every affine factor up to comparison with a finite set of mutual root distances. Equal-depth cancellation is excluded by the choice of closest root. Between counterparty root distances only parity matters; at two, enlarge each breakpoint by two digits and read odd units mod eight. Finitely many depth/unit representatives decide exact affine local square feasibility, without needing the reader's input orbit. An unrestricted local witness is not a witness on the marked Pell ray.
+
+[Proof, exact rational test, and archive comparisons](https://github.com/eliottcassidy2000/math/blob/1915c282d2d067960088d7169690ad23997b5689/research/gauss-collatz-local-cover-nearest-root-exact-square-test.md). See [marked Kummer cover](product-square-retains-marked-kummer-cover.md) and [inherited top direction on the residue tree](residue-trie-top-direction-degree-budget.md).
