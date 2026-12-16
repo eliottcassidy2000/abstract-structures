@@ -1,0 +1,5 @@
+# The same ternary dimension can have a different integer boundary
+
+Count full residue cylinders at their cheapest negative inverse cost. Distinct cheapest cylinders concatenate injectively, giving a supermultiplicative count and a concave dimension spectrum equal to the Legendre transform of its cylinder pressure. By continuity, strict and weak asymptotic thresholds have equal Hausdorff dimension. [Proof and depth-16 bound](https://github.com/eliottcassidy2000/math/blob/d273c46039c520e8a7cde424abf187df73dccdfd/research/collatz-negative-shadow-exact-dimension-pressure-and-periodic-integer-boundary.md).
+
+At the height-neutral threshold log₂3, **strict** low cost among positive integer roots is exactly periodicity on the minus rail: nonrepeating reverse paths can recover at most a polynomial factor from the sum of distinct odd height corrections. The weak critical case can still include a fixed integer without contradicting dimension or typical-root estimates. Preserve the distinction between full residue balls, program counts, and exact integer roots.
