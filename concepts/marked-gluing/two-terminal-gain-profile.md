@@ -1,0 +1,3 @@
+# Two-terminal gain profile
+
+Retain the distribution of the marked terminal difference. Series composition is convolution; parallel composition is pointwise multiplication. A fresh two-edge path of total gain h returns (p−2) times the old count plus the profile at h, making this the exact invariant for all future parallel contexts. Sparse parallel-path profiles need only store exceptions at named gains. Equal cycle counts and equal total fiber sizes do not imply equal glued counts. [Proof and literal chart](https://github.com/eliottcassidy2000/absolute-shtuka/blob/a669032e0c3b720f1eb596f1558de8445db564f4/sources/colliding-gain-theta-exact-terminal-profile.md).
