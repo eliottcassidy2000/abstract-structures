@@ -53,3 +53,14 @@ const z=scan();
 if(JSON.stringify(z.W)!=='[[28,27,1,1,-1,48,48,0],[28,27,3,3,-1,40,40,0],[28,27,5,5,-1,24,24,0]]')throw Error(JSON.stringify(z));
 
 ```
+
+## A separate analytic obstruction to pendant arms
+
+In any triangle-free mixed component of diameter at least five, both exchange digits vanish *locally*, irrespective of other components. Choose distance-five-or-more endpoints. Every vertex is far (distance at least three) from at least one, since otherwise their distance would be at most four. The far graph **inside this component** is therefore connected. At the first digit its no-common-neighbor equation forces the incident digit sums d_i constant within the component; every mixed edge has no common neighbor, so its digit is zero. Repeat with the second digit. This repetition is valid without global evenness because for endpoints inside the component all routes leaving it are clean. Thus every mixed correlation in the component has nonzero numerator modulo 7.
+
+Now suppose a pendant arm has consecutive vertices v_0,v_1,v_2,v_3 with mixed degrees 1,2,2 at the first three. Put x_1,x_2,x_3 for the signed mixed numerators over 7 along the arm, and s=A_(v_0,v_2), u=A_(v_1,v_3), both clean signs. The named route equations for the first two consecutive pairs, reduced mod 7, give
+```
+x_1+s x_2=0,
+x_2+s x_1+u x_3=0.
+```
+There are no other one-mixed terms, and no two-mixed routes, because the component is triangle-free. Substitution gives x_3=0 mod 7, impossible. In particular no path component on six or more vertices exists. The four- and five-vertex paths were already covered by the small-tree exclusion. This arm veto does not require that the component itself be a path or a tree.
