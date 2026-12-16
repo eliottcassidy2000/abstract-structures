@@ -1,0 +1,3 @@
+# Fixed-set cover meets partition rank
+
+[Proof and exact replay](https://github.com/eliottcassidy2000/math/blob/ef38c7cd9e3515c7e579eef6b18e3e282c9f36c5/research/moore57-seven-strip-palette-mixing-rank-at-least-72.md). A changed Gewirtz strip meets at least eight strips of any other palette. Distinct automorphisms' agreement sets cannot cover all 56 slots in seven disjoint pieces. The first-split rank charge, plus the two-mark trace, proves rank at least 72 in every characteristic. At rank 72 the two nonpersistent banks have sizes 8+11 or 9+10; a connected zero-intersection graph prevents an actual strip from crossing the bank boundary. The 2,900 overlap survives these conditions.
