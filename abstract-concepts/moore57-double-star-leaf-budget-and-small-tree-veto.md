@@ -139,3 +139,45 @@ for(let n=2;n<=11;n++){
 for(const a of [2,4,6])for(const t of [1,3,5])for(const u of [-1,1])
  if((t+2*a*u)%7===0&&allowed(6,4,a,t,u))throw Error('even-leaf carry survived');
 ```
+
+## Stronger addendum: neither 7+5 nor 8+7 occurs
+
+The preceding Cauchy filter drops actual sign information. If the two unit signs at the middle branch have positive correlations α=a/7 and β=t/7 to its mark, their disagreement sets against that mark have respective sizes 14−2a and 14−2t. The size of their intersection is between zero and the smaller size (the two sizes sum to at most 28). Equivalently the actual route correlation lies in [α+β−1,1−|α−β|]. In particular the retained scaled inner product H=49h satisfies
+```
+−(7−a)(7−t) ≤ H ≤ 49−7|a−t|−at .
+```
+For 7+5 only (a,t,u)=(1,5,+1) passed Cauchy. Every right sibling has negative degree zero, giving signed average 4 and forcing H_R=30. Actual overlap caps H_R at 16. Thus 7+5 is impossible.
+
+For 8+7, only a=t and u=−1 pass. Every left negative degree is 0 or 7. If one degree is 7 it is adjacent to every other vertex, ruling out any zero. Thus A_L=±7, and the commutator forces H_L=0 since (k−l)γ=η. But 49h_L≡7−a² mod 14 cannot vanish for a=1,3,5. Hence **the double star must have at least 19 branches**; first profile not excluded is (9,8) with a=t=3,u=−1. The replay below checks every smaller shore pair as well as the even-leaf second-carry case. This replaces the weaker 14-branch threshold above.
+
+For 9+8 the short shore has negative degree one at all vertices, forcing H_R=−16. For an opposite-leaf sign matrix, let q be the sum along a right leaf's nine entries. Its equation against the opposite center gives (3q−1)/7 even, so q=−9 or 5: each column has 0 or 7 positive entries. The same equation on a left leaf says (9+H_L+21q)/49 is odd, where q is its eight-entry row sum. The feasible H_L=−16,−2,12,26,40 give respectively 3,5,{0,7},2,4 positives per row. Comparing the total to a multiple of seven forces H_L=12. The positive part is therefore K_(7,7), or K_(8,8) minus a matching, with remaining rows or columns zero.
+
+There is also a spectral obligation on the outside support: the two rational Gram eigenvalues of the 9+8 component are 324/49 and 396/49, each simple; the other positive pair is (360±8√57)/49. The two rational values have nonsquare discriminants 225−4λ. Both must be repeated in the rest of the support, since a rational G-eigenspace for nonsquare discriminant has even dimension by the conjugate pair of A-eigenvalues. In particular all other components cannot be stars or isolates: their positive Gram eigenvalues in the even-carry case are k(49−a²)/49 (a=1,3,5), none giving 324 or 396. Without assuming even everywhere, a star's mixed exchange is individually even by the first carry (its edges lie on no triangles), so a can be any integer 0..6. The only ways to get 324 or 396 from that list require more than the 38 permitted outside vertices, or fail integrality: a=5 yields neither, a=6 gives neither, a=4 gives 396=12·33, which must be considered if its second digit is odd. Consequently the unconditional outside obligation is the repeated eigenvalues; exclusion of a wholly star outside support already follows from the value 324 (none of 49,48,45,40,33,24,13 divides 324).
+
+```js
+{
+function allowed(k,l,a,t,u){
+ const g=49-a*a,h=49-t*t,R=[];
+ function shore(n,m,sign){
+  const residue=(4*m)%7;
+  if(residue>=n)return false;
+  const max=residue+7*Math.floor((n-1-residue)/7);
+  for(let sum=n*residue;sum<=n*max;sum+=7)if(sum%2===0){
+   const avg=n*(n-1)-2*sum; const rhs=n*sign*((n-m)*g-h);
+   for(let H=-(7-a)*(7-t);H<=49-7*Math.abs(a-t)-a*t;H++){
+    if((H+a*t-7)%14===0&&avg*H===rhs)return true;
+   }
+  }
+  return false;
+ }
+ return shore(k,l,u)&&shore(l,k,-u);
+}
+
+const rows=[];
+for(let l=1;l<=8;l++)for(let k=l;k+l<=17;k++)for(const a of [1,2,3,4,5,6]){
+ if(a%2===0&&(k%2||l%2))continue;
+ for(const t of [1,3,5])for(const u of [-1,1])
+  if((t+(k-l)*a*u)%7===0&&allowed(k,l,a,t,u))rows.push([k,l,a,t,u]);
+}
+if(JSON.stringify(rows)!=='[[8,7,1,1,-1],[8,7,3,3,-1],[8,7,5,5,-1],[9,8,3,3,-1]]')throw Error(JSON.stringify(rows));}
+```
