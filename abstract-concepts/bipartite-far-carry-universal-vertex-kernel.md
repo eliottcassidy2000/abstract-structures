@@ -1,0 +1,5 @@
+# Bipartite far-carry kernel at diameter four
+
+A distance-four pair on one shore of a bipartite mixed component synchronizes the opposite shore and every nonuniversal vertex by far-pair equations. The only labels left are the vertices adjacent to the entire opposite shore. Handshaking there makes their local binary kernel the even subsets of the universal vertices, and only if the opposite shore has odd cardinality.
+
+This extends the tree carry rule to bipartite support with four-cycles and explains its exact exception. A thin pendant arm with degrees 1,2,2 forces at most one such universal vertex, so both carry digits vanish and the signed route equations rule out the arm. [Proof and integer replay](https://github.com/eliottcassidy2000/math/blob/716a5f06301c6e809bea09fc3bd104318b977672/research/ramanujan-moore57-bipartite-diameter-four-carry-kernel.md) · [diameter and cross-Gram guard](moore57-spanning-double-star-local-carry-closure.md). These are marked support exclusions, not a solution of Moore-57.
