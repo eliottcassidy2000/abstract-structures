@@ -1,0 +1,3 @@
+# A two-palette ambiguity is too large from the opposite axis
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/91062b14fabe87f9a8d6d1836d48dae733778de6/research/moore57-two-palette-small-bank-rules-out-rank-72.md). A locked small bank of eight or nine strips has only two possible palettes, by connectivity of its zero-intersection graph. Transpose two addresses that agree under one palette and differ under the other. Their equality set is exactly one class of row stars. The other Gewirtz mark permits at most fourteen agreements, so two palette classes cannot cover all 56 rows. This eliminates rank 72 and leaves rank at least 73 over every field in the two-ended case.
