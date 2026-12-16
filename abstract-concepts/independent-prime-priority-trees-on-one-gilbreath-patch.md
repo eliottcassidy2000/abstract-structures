@@ -1,0 +1,5 @@
+# One actual prime patch can carry incompatible valuation trees
+
+Place the real height order on a lacunary base and choose independently by CRT which coefficient positions have the lowest valuation at each marked prime. Space the valuation sites farther apart than the coefficient size cap. The least-priority nonzero coefficient controls exact divisibility and the next unit digits, while the largest ordinary place controls sign. This applies to contrasts between named cells as well as single heights. [Proof on recurring blocks of consecutive primes](https://github.com/eliottcassidy2000/math/blob/be774ae2274345a4d7fbf07f0d86440c11654a78/research/gilbreath-consecutive-prime-patches-independent-primewise-priority-metrics.md).
+
+A four-cell rectangle of intervals can have left-endpoint clusters at p and right-endpoint clusters at q, with strict closeness in both metrics. Retain the labeled interval or both partitions; no common rooted cluster tree gives both. Distinct cell heights, positivity, and arbitrary fixed shared divisibility all persist. This is a recurring late patch, not a construction on the prime-2 wall.
