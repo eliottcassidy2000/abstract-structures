@@ -1,0 +1,3 @@
+# Five fixed addresses imply a four-star repetition cap
+
+[Proof and exact replay](https://github.com/eliottcassidy2000/math/blob/117130ab31ce57df070922b30ed1c3cfef0ccd21/research/moore57-double-gewirtz-real-reshuffle-rank-at-least-136.md). The pointwise stabilizer of five named Gewirtz slots has order at most four. A nonpersistent strip occurring in five stars would give at most four distinct transposed matchings, but any star not containing the strip witnesses at least eight. Remove persistent blocks, subtract the constant eigenline, and use the centered Gram second moment. This raises the rational rank floor to 136; the argument uses real positivity and does not raise the small-characteristic floor.
