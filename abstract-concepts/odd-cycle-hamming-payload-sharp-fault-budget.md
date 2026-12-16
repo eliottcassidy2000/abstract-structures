@@ -28,3 +28,15 @@ for(const q of [3,5,7,25,27])for(let d=1;d<=100;d++){
 ```
 
 The [earlier shifted whole-report fault budget](https://github.com/eliottcassidy2000/math/blob/17bc6a7b0c2197c36af58fbe0b1df8ba4c7ecd7a/research/collatz-folded-pell-reads-sharp-adversarial-error-and-erasure-budget.md) uses distance between different query reports; here the coordinates are bits in a single compressed reply. The same omitted-cut identity works on any finite odd cycle and is independent of the Pell realization.
+
+## Three folded reports can force a triangle instead
+
+For the [three folded reports followed by a ternary last report](https://github.com/eliottcassidy2000/math/blob/28e2f5fb94153ae3b81d27a2e855a965f5bdedab/research/collatz-pell-three-folded-relays-ternary-last-report-one-lie.md), keep the fixed-branch model and allow one wrong whole reply among the first three. **Independently**, let the final packet have t bad bits and s flagged erasures. On the coarse cells where all three reflections are active, the fixed final packet has exact length
+```
+ceil(3(2t+s+1)/2).
+```
+For instance, five last-packet bits handle one error inside that packet while still tolerating one of the first three replies being wrong.
+
+Two exponent digits with equal values at one folded read have read distance two across the first three coordinates. They can therefore both fit a common transcript with one lie; the final payload must distance-separate their pair. All other distinct digits already have distance three in the first three reads and cannot occur jointly as candidates. The resulting required-edge graph is precisely the union of the three reflection matchings, with centers a,b,c. It contains the triangle with vertices (a+b−c)/2, (a+c−b)/2, (b+c−a)/2. Each bit differs along at most two edges of that triangle, so length at least ceil(3d/2) is forced, where d=2t+s+1. The linked source supplies a 3-coloring of the graph. Assign the three colors words by declaring each bit to mark exactly one of the three colors, assigning bits as evenly as possible. Each pair of colors differs at n−ceil(n/3)≥d bits, giving the upper bound. The lower bound concerns a fixed packet; it is also valid for feedback that can choose the packet after the first three replies, since the transcript that reports the three edges of the triangle leaves all three vertices possible with one lie each.
+
+[A concurrent calculation](https://github.com/eliottcassidy2000/math/blob/b8882ea668edc906fc01a288f241b6aaf1b4eb64/research/collatz-pell-optimal-faulty-binary-packets-on-reflection-paths-and-cycles.md) independently derives the 25-cycle formula and treats a different first-read model for the 225859/752861 pair. The three-full-report model above charges the first error separately from bit errors inside the last packet.
