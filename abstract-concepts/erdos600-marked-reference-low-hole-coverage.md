@@ -176,3 +176,14 @@ for(const [x,U,V,E,J,base,cap,count] of screened)
 ```
 
 These surviving rows are only relaxed records. No physical lift beating 648 is asserted.
+
+## Use the same rank guards for positive low-cut prices
+
+If a positive dual price has tag `["low",axis,h,n,min]`, it also singles out a legitimate order statistic: the n-th lowest hole count. Allow that statistic to be chosen by the same split rule as a `"set"` price. Concretely extend the `if` in `descend` to accept either tag and use `s=tag[1], n=tag[0]==="set"?tag[2]:tag[3]`. The branch condition covers every actual board regardless of which price nominated it. At depth 3, the eight rows above have these certified outcomes:
+```js
+const check3=[[144,8,9,11,61,649,648,6],[145,8,9,12,60,650,648,7],[146,8,9,13,59,649,648,6],[147,8,9,14,58,650,649,12],[147,8,9,15,57,649,648,6],[148,8,9,15,57,652,650,12],[148,8,9,16,56,650,648,11],[149,8,9,16,56,650,650,11]];
+for(const [x,U,V,E,J,base,cap,count] of check3)
+ if(String(descend([15,16,31,x,U,V,E,J],3))!==String([cap,count]))
+  throw Error([x,U,V,E,J,base,cap,count]);
+```
+Only three records remain; all have the 8×9 reference footprint. This is a relaxed upper cap of **650**.
