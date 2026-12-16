@@ -1,0 +1,3 @@
+# Puncture only after selecting rows with a shared bit
+
+[Exact 21/22-row budgets](https://github.com/eliottcassidy2000/math/blob/03433c42f5f7a1ebe1c84680bd0d31a5e17fac03/research/gilbreath-crown-twenty-one-twenty-two-sharp-prime-budgets.md). A Paley translate bank on 43 points has 22 rows omitting a named coordinate. Remove it from those rows only, retaining eleven directed witnesses at length 42. This saturating bank fixes the periodicity of the full compiler frontier. Other instances of puncture need not retain the distance unless the coordinate is constant on the retained family.
