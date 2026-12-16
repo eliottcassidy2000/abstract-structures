@@ -2,6 +2,8 @@
 
 [Source proof and support table](https://github.com/eliottcassidy2000/math/blob/c0c0a540406356651d80ec355c452e2b0ab8ca40/research/weil-moore57-grid-trade-static-witness-feedback.md). [Gauss independently gets 73 changed lines](https://github.com/eliottcassidy2000/math/blob/e6d12e2f2343e38c7002c0c5064ce362df6ef0de/research/gauss-moore57-trade-73-lines-minimum-gain-reciprocity.md); [the separate 30-row slab propagation](https://github.com/eliottcassidy2000/abstract-structures/blob/03089ad0fd5d31e799254a5c7e15bf6718555ee0/abstract-concepts/moore57-thirty-line-trade-fills-the-transverse-axis.md) also proves that all cells in that slab change.
 
+> **Later update:** [the four-sector pair budget](https://github.com/eliottcassidy2000/math/blob/352df7e59ddc672a4a0d3bd66347b1368bb010b3/research/moore57-trades-seventy-six-lines-four-sector-static-pairs.md) excludes both 73-line profiles and proves a 76-line floor. The census below is the intermediate bound from changed centers alone.
+
 ## Additional consequence: the two surviving 73-line profiles
 
 For the two profiles (35,38),(36,37), the fixed rectangle has size 378 or 380, and the number of fixed lines is 39. For any changed cell v write s(v) for its gained degree, equal to its lost degree. The support table gives min s=28. For a gained neighbor p, at least 39+s(p)−55=s(p)−16 sites of the fixed rectangle neighbor p. They are cancellation witnesses for v, disjoint across gained p and disjoint from at least s(v)−16 direct fixed-rectangle neighbors of v.
