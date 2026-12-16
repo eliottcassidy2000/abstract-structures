@@ -1,5 +1,7 @@
 # The second prime-admissible phase of the exact cap-18 terminal lift
 
+> **Correction (2026-12-16).** The finite list of complete phase-4 primorial exceptions below is false: at ($L=316767$) the least shift is twice the odd primorial. The Wilson step identifies the product of odd primes with the product of all odd integers; these are not equal. The phase classification and finite small-(L) replay are not affected. See the [direct certificate and corrected residue tariff](https://github.com/eliottcassidy2000/math/blob/639f8dcf3d3a1db06089852de682db6998a55731/research/gilbreath-complete-phase-primorial-counterexample-and-repaired-tariffs.md).
+
 The [joined cap-18 lift](https://github.com/eliottcassidy2000/math/blob/69fc54ed04492a03155ebffdc4704b4a9e2099bf/research/gilbreath-exact-00100-cap-eighteen-prime-admissible-lift.md) reaches exactly `(0,0,1,0,0)`. At reverse depths at least eight, **precisely the depths divisible by four** have locally admissible complete prime packets under a uniform half-gap translation. The previously studied phase 0 mod 8 is one of two, not the only one. The second, depth 4 mod 8, has least positive translation equal to the odd primorial through L, where L=depth−5, except **L=15 and 135**, which require three times that primorial. This is a theorem about this particular integer lift and local admissibility, not about all lifts or consecutive primes.
 
 ## Why six phases fail and two survive
