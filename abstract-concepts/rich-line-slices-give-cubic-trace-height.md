@@ -1,0 +1,5 @@
+# Quotient-lattice slices give a cube-root height bound
+
+Pin one short row. Its normal line contains order H^3 attainable projective kernels because the quotient lattice by that primitive row has covolume comparable to 1/H. At most the curve degree many of those points are bad unless the line is a component. There are order H^3 choices of first line, more than a family of that degree can contain. This is an elementary short-frame proof with no good-reduction or coefficient-height assumption. All short first-row lines form a matching degree-one family obstruction.
+
+[Rich-line proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/d2b6d0e8d9eaf2322400e8ffd82ff802d35113b5/sources/project04-cubic-rich-lines-log-free-sharp-family-height.md) and [general family theorem](https://github.com/eliottcassidy2000/absolute-shtuka/blob/794b02a9d713bc1b264c3d038db7f760d1f99343/sources/project04-sharp-family-height-codimension-one-all-image-dimensions.md). A single rational curve remains distinct from a finite union.
