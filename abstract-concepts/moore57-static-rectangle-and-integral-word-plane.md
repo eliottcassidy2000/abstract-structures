@@ -1,0 +1,5 @@
+# Static rectangles and integral word planes in Moore-57
+
+[Coupled trade bound](https://github.com/eliottcassidy2000/math/blob/45bae9aa8b73c12f36a19f2a11ed07ddae077ab3/research/ramanujan_moore57_grid_trade_static_rectangle_bound.md): unchanged rows and columns can witness the same changed pair only in their common rectangle, at sites that cannot also be direct neighbors. The [subsequent 68-line refinement](https://github.com/eliottcassidy2000/abstract-structures/blob/22cc6ddbc288b88c6bc709c98b56e5f9baeb010c/abstract-concepts/moore57-grid-trades-at-least-sixty-eight-total-lines.md) combines this inequality with connected slabs. The only remaining 68-line boundary is 34 by 34.
+
+[Integral word plane](https://github.com/eliottcassidy2000/math/blob/25fcf61aa053eb1e91335c8e2898adafd6c441a9/research/ramanujan_moore57_twenty_nine_rows_integral_quadratic_plane.md): the balanced-word equality at 29 rows needs a quadratic plane in the complementary coordinates. Its integer saturation index can only be 2,4,10,14. The last case forces a nearly two-valued signed observation. Both results are necessary conditions, not full nonexistence proofs.
