@@ -1,6 +1,6 @@
-# Named pair grid and five-blocks recover packet contacts at e≥30
+# Named pair grid and five-blocks recover packet contacts at e≥27
 
-**Conditional on a 90-site mod-five equality word.** Fix only the induced graph H on its named 45×45 two-packet grid and the named five-anchor blocks on each sign. If the common number e of same-sign five-packet edges on each sign is at least 30, these data fix all incidence between the grid and the five-packets, and all five-packet edges. In particular the whole five-packet graph and its two coordinate margins can both be omitted from the input. This is a uniqueness claim among admissible Moore-57 extensions, not an existence claim. The first argument proves 35; the last section proves 30.
+**Conditional on a 90-site mod-five equality word.** Fix only the induced graph H on its named 45×45 two-packet grid and the named five-anchor blocks on each sign. If the common number e of same-sign five-packet edges on each sign is at least 27, these data fix all incidence between the grid and the five-packets, and all five-packet edges. In particular the whole five-packet graph and its two coordinate margins can both be omitted from the input. This is a uniqueness claim among admissible Moore-57 extensions, not an existence claim. The first argument proves 35, the refinement proves 30, and the last section proves 27.
 
 The question came from [the fixed-packet-graph reconstruction](https://github.com/eliottcassidy2000/math/blob/eddf8df5747bcb625686c207c91ceb399bc2f2a7/research/moore57-support90-pair-grid-freezes-packet-incidence.md), which works at e≥27 with stronger input. The previous [grid-and-blocks-only threshold was 47](https://github.com/eliottcassidy2000/math/blob/504dc7acfcc0264ff57da9dbb2ae72c96ff8e92f/research/moore57-support90-negative-budget-exact-pair-grid-decoder.md).
 
@@ -61,3 +61,36 @@ for (let e=30;e<=34;e++) {
 }
 ```
 The same-sign compressed identity here is [the exact named same-sign grid read](https://github.com/eliottcassidy2000/math/blob/39fc47c7419c8ee8a46d8fc6fc0958cbe7cdcce8/research/moore57-support90-two-packet-grid-all-three-compressions.md); it depends only on the given grid, cycles and blocks. The packet graph is now fixed, so the [twelve-cell lower bound](https://github.com/eliottcassidy2000/math/blob/eddf8df5747bcb625686c207c91ceb399bc2f2a7/research/moore57-support90-pair-grid-freezes-packet-incidence.md) rejects the remaining grid incidence change at every e≥30. The earlier threshold of 35 remains a shorter proof without this small integer check.
+
+## Stronger threshold: 27 internal edges, still from the grid and blocks alone
+
+At e=27,28,29 the defect budgets are 618,592,566. There are at most 13 ambiguous cells since 14 cost at least 630. Packet degrees still cannot change: five five-subsets of old lost contacts would need at least 15 different cells. The same definition of exceptional (at least four lost grid contacts) still applies. Here are the additional bounds:
+
+- With eleven ambiguous cells, at most six packets are exceptional. Seven packs of four lost contacts need 28 incidences on the 11 cells, giving at least 23 common-cell pairs of packets, versus at most 21.
+- With twelve cells, the baseline is 564, and each exceptional costs at least six extra, or twelve extra if it is a nonnegative source. Thus the counts across both shores are at most nine, four, or zero at e=27,28,29 respectively.
+- Thirteen occurs only at e=27. The baseline at that size is 598, hence the extra cost ≥6 per exceptional allows at most three.
+
+Overall take J=9,6,6 for e=27,28,29. Same-sign losses can involve at most six exceptional packets because every active same-sign vertex is a nonnegative source and costs twelve extra if exceptional at size twelve or thirteen. The same-sign compression first forces at least ten affected vertices. For h such vertices, 5h−24≤2e≤58, hence h≤16. Already the lost adjacency and lost length-two paths need at least (5h−24)/2+10(h−6) pairs, more than the h choose two available for all 10≤h≤16.
+
+For the cross loss census, replace F by
+```
+F*(k,a) = F(k,a) − max(0,2y−k),  with y=max(0,2(k−a)−e).
+```
+Indeed y is a lower bound on the number of same-sign edges inside the active set. Their length-two paths forbid at least max(0,2y−k) pairs there, disjoint from common anchors and from adjacency, exactly as in the independent [44-per-shore two-step proof](https://github.com/eliottcassidy2000/math/blob/8523bdbf97f1bd6517e1c60c36e009e4d196213c/research/moore57-support90-cross-packet-hidden-trade-44.md). If the smaller size k<5 then every opposite vertex is exceptional, so both sizes are ≤9 and the mixed compression excludes the change. For all candidates the larger size l≥10 for the same reason. The following check closes the remaining integer cases:
+```js
+const C=x=>x*(x-1)/2;
+for(let h=10;h<=16;h++)
+  if(10*(h-6)+(5*h-24)/2<=C(h)) throw Error("same-sign");
+for(const [e,J] of [[27,9],[28,6],[29,6]]) {
+  const F=(k,a)=>{
+    const q=Math.floor(5*k/45),r=5*k%45,y=Math.max(0,2*(k-a)-e);
+    return C(k)-45*C(q)-r*q-y-Math.max(0,2*y-k);
+  };
+  for(let a=0;a<=J;a++) for(let b=0;a+b<=J;b++)
+    for(let k=Math.max(5,a);k<=e+a;k++)
+      for(let l=Math.max(k,b,10);l<=e+b;l++)
+        if(10*(l-b)<=F(k,a)&&10*(k-a)<=F(l,b))
+          throw Error([e,k,l,a,b]);
+}
+```
+With both packet graphs and their cross adjacency fixed, their coordinate margins now follow. The [fixed-graph ≥624-unit trade bound](https://github.com/eliottcassidy2000/math/blob/eddf8df5747bcb625686c207c91ceb399bc2f2a7/research/moore57-support90-pair-grid-freezes-packet-incidence.md) kills every remaining contact switch, since the defect budget is ≤618. Thus the fixed-graph threshold of 27 actually needs no packet graph as input. It remains a conditional reconstruction result.
