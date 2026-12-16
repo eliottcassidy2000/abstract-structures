@@ -51,3 +51,9 @@ if(JSON.stringify(hits)!==JSON.stringify([[34,17,4],[34,30,2]]))
 ```
 
 Thus the clean case also has **at least 34 mixed matchings**. At exactly 34, a clean system can only have t=17 (necessarily 4-regular support) or t=30. The [later all-affected trace result](https://github.com/eliottcassidy2000/math/blob/bf248a5ddc07e057307e45f54a40d0fceacb4072/research/moore57-balanced-halves-no-clean-branch-at-least-35.md) puts the no-clean case at 35, so the global floor is now 34. In each statement the graph is hypothetical and the restriction is on marked half-fibers.
+
+## Exactly 34 leaves only the 17-affected case
+
+The t=30 row of the integer envelope is impossible too. The clean-anchor proof shows that each degree-two affected vertex must have a higher-degree neighbor, and that when two degree-two vertices are adjacent their other neighbor must be the same higher-degree vertex. Let U be the number of degree-two vertices. Each such vertex uses at least one incidence at a higher-degree vertex, giving 3U≤2E=68 and U≤22. On the other hand there are only eight units of degree above the minimum two, so at most eight of the 30 vertices have higher degree, and U≥22. Thus there are exactly 22 low vertices and eight degree-three vertices.
+
+Let b count edges between higher-degree vertices. The latter have 24 incidences; they use at least 22 toward low vertices, so b is 0 or 1. Subtraction leaves 10+b low–low edges, necessarily a matching. Each of these edges and its two endpoints attaches to one common degree-three vertex. A degree-three vertex can host at most one such pair, so there can be at most eight low–low edges, a contradiction. Therefore **if the 34 floor is attained, there are exactly 17 affected branches and their broken-support graph is 4-regular**. That case is not decided here.
