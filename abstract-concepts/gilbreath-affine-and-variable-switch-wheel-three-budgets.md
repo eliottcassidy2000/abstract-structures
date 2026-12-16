@@ -1,0 +1,7 @@
+# Three admissibility budgets for hidden switch tapes
+
+1. [Pure dilation](https://github.com/eliottcassidy2000/math/blob/369f65d8b1a38b7370814ea5eb5a63308e5758ad/research/weil-gilbreath-hidden-swaps-prime-residue-dilation.md) fixes the stride-to-height ratio, exposing a large primorial charge.
+2. [Affine adjustment](https://github.com/eliottcassidy2000/math/blob/274901a78dd174f4fc168a0b1eeaf7bdeb7b7019/research/ramanujan_gilbreath_switch_cube_affine_admissibility.md) preserves the overlap records while changing that ratio. The depth-61 optimum for the common residue condition is largest raw gap 17,122,770.
+3. [Variable strides](https://github.com/eliottcassidy2000/math/blob/6ee8c22c1844bee03504dadf6928d825a5660452/research/ramanujan_gilbreath_variable_switch_exact_small_padding_wheel.md) give a raw span of 29,760 at depth 61, using the smallest local odd padding 15. [For growing M](https://github.com/eliottcassidy2000/math/blob/1c576c59efd579aaf65a0fd27c02bf8e3c12a04d/research/ramanujan_gilbreath_variable_switch_polynomial_admissible_span.md), the fixed-dimension sieve gives polynomial common admissible span.
+
+A largest gap and a total span are different objectives, and the three constructions have different permitted parameters. They all retain the synthetic swap information loss. None proves that a fixed tape is an actual consecutive-prime segment; the conditional Dickson lift acts on one word at a time.
