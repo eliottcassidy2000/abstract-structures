@@ -1,0 +1,5 @@
+# Wheel cuts, actual closed words, and nonhereditary alphabets
+
+[Proof and exact marked replay](https://github.com/eliottcassidy2000/math/blob/b7ea819fd2a781218af1127c52c2007f52088fc3/research/gilbreath-wheel17-19-sharp-cap-alphabets-nonnested.md). A cut on the integer lift of a prime wheel gives a finite set of crossing letters. Any infinite positive walk must choose a letter in each set, so minimum alphabet lower bounds can use a small hitting-set certificate. Upper bounds still need an actual same-residue return with the named first gap. The optimal alphabets at successive wheels 13, 17, 19 are not nested. This means the smaller wheel's efficient alphabet is not a stable coordinate list for the larger one.
+
+This is the opposite side of [inverse Pascal after a reset](gilbreath-reset-collar-golden-mean-inverse-and-wheel-filter.md): the wheel has a nonlocal obstruction before any integer wall is read. Keep the marked cycle, the alphabet, and the wall constraint as different records. These are wheel results only.
