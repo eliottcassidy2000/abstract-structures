@@ -1,0 +1,5 @@
+# A degree cutoff can make pair checks complete
+
+**Exact transfer.** Pair compatibility is not all-order compatibility. But when the target only reads degrees ≤D and all named marks have degrees in (D/3,D/2], it is exactly the right condition. Higher minors exist but are invisible for every setting. Apply a signed integral Pascal fooling-set matrix with a unimodular pivot; reduce modulo m, and realize the factors as path counts through physical channels. This attains the cut-rank lower bound Θ_m(LD√N) for N marked taps in a simple unweighted height-layered carrier.
+
+Compare Sudoku stack conservation, truncated toothpick tomography, and simultaneous named module reversals in the [proof and source links](https://github.com/eliottcassidy2000/math/blob/9b5bfc58b6e823bcb3542d27bdd5742c68051676/research/rh-witt-sharp-layered-carrier-for-pair-visible-band.md). In each instance identify the visible interactions before choosing the carrier. Do not transfer this bound to high-order requests, arbitrary baselines, or cancellation of arithmetic primes.
