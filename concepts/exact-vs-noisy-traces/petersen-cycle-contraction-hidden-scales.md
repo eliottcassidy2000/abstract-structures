@@ -1,0 +1,9 @@
+# Contract unread edges before paying the error budget
+
+**Exact mechanism.** A binary circulation projected onto read edges is a circulation of the graph obtained by contracting unread trees. If unread edges contain a cycle, a nonzero signal can already be invisible. Otherwise the cycle-space minimum distance is the girth of the contracted multigraph (loops count as 1, parallel pairs as 2). With one wrong bit, an all-zero transcript needs contracted girth ≥2, and a fixed bank needs ≥3.
+
+**Smallest geometric transition tested.** A triangle and a pentagon both carry one independent bit. Going from the degree-two Moore graph C5 to Petersen changes the cycle rank to six. The five spokes contract to produce K5, whose two edge-disjoint layers are a pentagon and pentagram. This realizes the optimum fixed bank. Three-edge connectivity forbids a second physical edge duplicating the last pivotal bit. Exact budgets on G disjoint marked Petersen bands: 10G fixed, 7G+2 adaptive. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/2c1f49cbb7d58359089d1c8fba50af05b18c2f82/research/petersen_cycle_bank_hidden_scales_20261216.md).
+
+**Neighbors.** [Ferrers graph pins](../guarded-ternary-allocation/README.md) separate one-shot repair from future pinning. [Prime-ending flow](../prime-ending-circulation/README.md) uses conservation but not independent binary errors. [Curvature and duality](../curvature-and-duality/README.md) separates polygon, degree, and Platonic geometry. [Adaptive pivots](../adaptive-pivot-charging/README.md) distinguish a new direction from a duplicate coordinate.
+
+**Transfer test.** In a modular table, construct named *physical* edge bits whose possible differences form a circulation and show that one erroneous physical cell does not corrupt several reported edges. Do not infer the circulation hypothesis for actual Collatz trajectories from the analogy or from girth alone.
