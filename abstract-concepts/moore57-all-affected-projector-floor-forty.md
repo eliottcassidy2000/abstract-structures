@@ -1,0 +1,11 @@
+# All-affected balanced Moore markings need forty mixed matchings
+
+This is conditional on existence of a degree-57 Moore graph. Given a balanced 28|28 marking of each of the 57 rooted 56-leaf branches, draw its mixed support H₀ as usual. Let m be the number of mixed edges and t the number of branches incident to such edges.
+
+The [weighted leakage projector inequality](https://github.com/eliottcassidy2000/abstract-structures/blob/528f2b08a37ded8901bf2265df7ec3f1c173f0bf/abstract-concepts/moore57-projector-forces-six-valent-mixed-branch.md) implies that the ordinary support spectral radius satisfies ρ(H₀)² ≥ m(45−m)/9 for 23≤m≤45: the weighted support is entrywise bounded by H₀, so its spectral radius cannot exceed ρ(H₀).
+
+The opposing upper bound is especially inexpensive. For any affected vertex v, the row sum of H₀² is the total of the degrees of the neighbors of v in the support. Among the t affected vertices outside that neighbor set, v consumes deg(v) degree units, and the remaining t−1−deg(v) each consume at least one. Therefore the row sum is at most 2m−t+1. Clean rows are zero, so ρ(H₀)²≤2m−t+1.
+
+For t=57 this gives m(45−m)≤9(2m−56), or m²−27m−504≥0. At m=39 the left side is −36, and the positive root lies strictly between 39 and 40. The [previous all-affected lower bound of 36](https://github.com/eliottcassidy2000/math/blob/390728d4c19b340d53296fe75ff3d1fff8d5212e/research/moore57-all-affected-at-least-thirty-five-mixed.md) covers the domain below 23; alternatively, from the same projector proof the total leakage is at least (1/2) times the rounding distance 2/5, independently of r, hence m≥23 outright. Thus **all 57 affected forces m≥40**, eliminating every outstanding 36-link profile simultaneously. With at least one clean branch the [separate lower bound of 37](https://github.com/eliottcassidy2000/math/blob/931d26a0f65df357919673d1c9e1073cefcb3aa7/research/ramanujan_moore57_clean_half_fiber_floor_thirty_seven.md) applies. No bound here excludes every balanced marking, and the existence question remains open.
+
+The direct refinement is to keep the actual signed correlations in both the Frobenius budget and the weighted two-step row sums, rather than replacing them by the support indicator.
