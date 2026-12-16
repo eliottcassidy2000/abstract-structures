@@ -1,0 +1,3 @@
+# Odd-terminal path capacity with bounded rereads
+
+The carrier is a path with an even number of terminals in each contiguous block. Vertex pins and path edges have bounded integer capacity. The least total for opposite-target distance d is b d+B max(0,d−λ), where 2b is the number of terminals and B their number of blocks; the first endpoint degree forces d≤2λ. Singleton cuts give the exact budget lower bound, and odd intervals show sharpness. [Proof](https://github.com/eliottcassidy2000/math/blob/5ee1e78eebe43366003b39eb7e6e2f643435b616/research/heraclitus_gilbreath_two_depth_capped_reread_exact_fault_distance.md). Requires independently faultable replies and free shallow coordinates, not the dyadic endpoint relation.
