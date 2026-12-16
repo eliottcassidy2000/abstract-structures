@@ -1,0 +1,7 @@
+# Empty flip support can contain a whole class bit
+
+**Exact map.** A read has a smaller-order baseline word B across scales and a merger-contrast support S. The word under a promised choice F is B XOR (F AND S), up to the common product-parity bit. On an open rational product interval each quotient floor can be locally constant for both rival orders. Then S is empty even though B may separate every opposite-class pair.
+
+**Physical example.** [Five-wrap diagonal votes](https://github.com/eliottcassidy2000/math/blob/bde2efdc0bd468d76ca3d9d5c2b1e076822c3fa3/research/collatz-petersen-class-five-wrap-square-votes.md): the Petersen rim label is literally the quotient-parity vector on an interval below six times the minimum order. The free gap to both ends allows several adjacent squares and hence independent physical errors. The fifteen-edge bank remains a separate problem.
+
+**Reuse.** [Guarded Ferrers allocations](../concepts/guarded-ternary-allocation/README.md) also distinguish the role of an unchanged transfer from its value. [Cycle contractions](../concepts/exact-vs-noisy-traces/petersen-cycle-contraction-hidden-scales.md) concern true physical edge reports, not words synthesized from difference support. A read can legitimately be discarded only when it is constant on both target classes, not when its derivative vanishes along one family of nuisances.
