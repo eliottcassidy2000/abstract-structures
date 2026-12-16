@@ -1,0 +1,3 @@
+# Agreement fixed sets bound palette-class counts
+
+Each class of a fixed-support named palette has a witness union of classes. In the 56-slot Gewirtz action witnesses have size at most 14, large ones always 14; four such sets cover at most 47 slots. Pairwise intersection forces hidden small classes into the union. A nonconstant bank needs at least seven classes, or eight if one class reaches 14. [Proof](https://github.com/eliottcassidy2000/math/blob/2e9e086c60c95b6ad5a53c7a12832ac7de73c5b8/research/heraclitus_double_gewirtz_nonconstant_bank_needs_seven_palettes_20261216.md).
