@@ -1,0 +1,5 @@
+# Balanced Ferrers rectangles determine a two-residue Newton denominator
+
+Fractional binomial Toeplitz minors are skew Schur specializations. For a p-adic alphabet with valuation −1, a straight Ferrers shape costs its area plus its hook-product valuation. In any bounding rectangle, the upper consecutive beta-number packet maximizes the number of hooks at each p-power divisibility, so the actual rectangle attains the extremal minor. Comparing the full and first-column-deleted lattices chooses two neighboring balanced rectangles.
+
+[Closed formula and proof](https://github.com/eliottcassidy2000/math/blob/46ecdda2702931491d3701b80740952ed31e1ac2/research/gilbreath-two-residue-newton-exact-ferrers-denominator.md): for agreement through order L on two pure residue sheets, the common mass must be divisible by p^(ceil(L/2)+v_p(L!/floor(L/2)!)), and this is sufficient in the signed coefficient relaxation. This links the residue histogram to the otherwise hidden integral interpolation conditions; neither step alone constructs a distinct-site repair.
