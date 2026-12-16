@@ -1,0 +1,7 @@
+# Literal six-bit tilings and 20 Sudoku reports
+
+Three four-state residue fibers (clean plus three triples) are exactly the three two-bit pairs in the size-five anchored staircase (two reflected pairs and one chosen pair of fixed bits). Split the two halves into 8 row and 8 column addresses. The XOR of those addresses survives both complement and staircase reflection, splitting the 20 reports into two slices of size four and six slices of size two. Reflection is a partial transpose, not an algebra homomorphism. Matrix multiplication of orbit aggregates generates all 32 complement-pair directions, and no more. The literal tensor still has 64 entries.
+
+In a column, the clean representative shares its report with a selected all-triple representative. Stack conservation repairs that collision globally: exactly six one-column reads without errors, ten adaptive reads or twelve fixed reads with one wrong reply. Changing the mark on the same column is allowed in those budgets, and no cross-column pool is permitted. This is distinct from the additive trit banking results.
+
+[8×8 proof](https://github.com/eliottcassidy2000/math/blob/428fc2efe758c064de5d80fe29445a0d55d84707/research/sudoku-tiling-six-bit-dictionary-and-20-to-32-composition.md) · [Physical witnesses and optimal budgets](https://github.com/eliottcassidy2000/math/blob/887772c5c2bf4aa0fbec0690facd1b22cc746c71/research/sudoku-tiling-reports-six-ten-twelve-sharp-stack-budgets.md).
