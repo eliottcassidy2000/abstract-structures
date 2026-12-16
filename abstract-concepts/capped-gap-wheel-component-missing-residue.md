@@ -1,0 +1,13 @@
+# A missing residue is a deletion; a capped gap is a component
+
+**Carrier:** the ordered survivors of a primorial wheel, with an edge joining consecutive survivors if the gap is at most H. **Mark:** the missing class at each new prime, and the component containing the candidate run. **Move:** delete the class and recut at gaps > H. **Invariant:** every admissible candidate inside the marked component stays inside some child. **Loss:** simply counting the survivors forgets which pairs can still be joined without a forbidden gap.
+
+This operation complements the [affine-phase budget](../concepts/guarded-computation/gilbreath-wheel-redei-affine-phase-budget.md). The latter chooses a feasible common affine phase for a prescribed signed correction word; the present operation enumerates possible gap sequences for a prescribed cap, without assuming a correction word. Neither retains the signed absolute-difference history by itself.
+
+**Safe pruning.** For a purely admissible extremal search, skip a wheel prime if the current component already omits any class: taking a subset cannot fill a class. Do not make this shortcut when a specified class is externally pinned. Equality cases can be recovered by following all branches of size at least the certified maximum. A final component then has the same size as the witness it encloses.
+
+**Exact test.** At cap 14, the last size-254 candidates fail at prime 89. Size 253 leaves 66 normalized winners, with diameters 1790 and 1800. Thus neither cardinality nor maximal cardinality plus a reflection quotient describes the shapes. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/07e060470dcbb351308db82dcadd9b66d56e64ba/research/prime-run-gap-fourteen-admissible-ceiling-253.md).
+
+**Transfer boundary.** A repeated interval covered by small-prime classes is an actual barrier for bounded-gap consecutive primes, but an admissible component need not be realized. Dickson plus auxiliary divisors would realize a fixed admissible pattern with all the unlisted offsets forced composite. The Gilbreath wall adds a separate nonlinear observation: even a guaranteed large source in a long cone can be erased by the absolute differences. This dictionary does not identify primality, compatibility, and wall propagation.
+
+**Neighboring operation.** In [fixed-seam tilings](https://github.com/eliottcassidy2000/math/blob/2eed4d4181a680e54ddd4390b7e21829d2680a89/research/mondrian-fixed-seam-uniqueness-and-complexity.md) supplied incidences determine a candidate; the unknown marks carry the combinatorial search. Here the missing classes and component marks play that role. This is a shared separation of incidence search from checking compatibility, not a reduction between decision problems.
