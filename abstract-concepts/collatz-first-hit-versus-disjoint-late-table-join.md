@@ -1,0 +1,7 @@
+# Marked first hit versus first two-arm meeting
+
+A Ferrers crossing compares the current height to its original marked seed. A table join compares two inverse affine suffixes at one exact integer target. A pair of prescribed Collatz arms is compatible exactly when its terminal classes agree modulo the smaller power of three. The height questions then become affine inequalities on the common progression. The first meeting is a different test: shared suffixes cause premature overlap, and distinct final bits reduce accidental earlier intersections to finitely many targets.
+
+Just as a quotient alone does not certify the marked height in the [Zeckendorf shear](zeckendorf-shear-return-quotient-and-metric-height.md), neither a common ring quotient nor a 111-free tape certifies descent. Repeating 110 gives arbitrarily long 111-free ascent. Compatible cooling tails give a true first meeting below both starts, on either signed rail, for infinitely many constructed pairs. This does not certify a cooling tail for an arbitrary seed.
+
+[Proof and explicit routes](https://github.com/eliottcassidy2000/math/blob/e4935d69668d2c99367cab4bb079fd5cff9bd398/research/collatz-first-hit-and-disjoint-late-table-joins.md).
