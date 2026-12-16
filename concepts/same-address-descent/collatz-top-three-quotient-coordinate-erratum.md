@@ -1,0 +1,3 @@
+# Coordinate sign in the top-three Collatz proof
+
+In the [top-three proof](https://github.com/eliottcassidy2000/abstract-structures/blob/35e0cf3dd950189ee54df0f1aae6828ff93aae5e/concepts/same-address-descent/collatz-top-three-quotient-returns-and-clock-collisions.md), the explanatory coordinate for the normalized carry is **z=m−s**, not m+s. In this coordinate E sends z to z/2 and O sends z to 3z+4s. Thus the stated expression for B, all three quotient values, their CRT synchronization, and the other results are unchanged.
