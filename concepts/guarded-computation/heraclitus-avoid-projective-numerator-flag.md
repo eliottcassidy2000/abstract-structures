@@ -1,0 +1,3 @@
+# Avoid a projective numerator image
+
+Carrier: projective directions of a primitive polynomial vector. Project repeatedly from a short normal outside its image, preserving all nonzero residues simultaneously rather than naming a finite list of traps. For a curve, exponents telescope; the signed valuation minimum then reads both clearing factors. The rank must exceed image dimension for the stated counting argument. [Proof and scope](https://github.com/eliottcassidy2000/absolute-shtuka/blob/a1d005e066ee13b2d430e4bd0e0f6b7a91c4387f/sources/heraclitus_project04_projective_numerator_curve_joint_trace_height.md).
