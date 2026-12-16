@@ -1,0 +1,3 @@
+# Marked coset defect and rank-frontier census
+
+A spectral trace budget can retain a marked support census by charging what remains when the favorable eigenspace is nearly attained. For conditional double-Gewirtz Moore-57 rank 230, joint accounting of partially duplicated strips and fully doubled strips split between sign halves gives 148(1064−U)+3640(U−V)+168S≤77028. The two axes cannot spend their duplicate budgets independently. This is a condition on the surviving rank, not Moore-57 nonexistence. [Proof, source transfers, and exact replay](https://github.com/eliottcassidy2000/math/blob/931d5a60538b507d391780e0bc1f00a5d3289605/research/gauss-moore57-partial-duplication-coset-defect-rank230.md).
