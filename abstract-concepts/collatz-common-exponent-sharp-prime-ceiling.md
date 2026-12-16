@@ -1,0 +1,5 @@
+# One prime ceiling can require a multilateral shared-phase check
+
+In the relaxed fixed-pair length-72 Pell base, the hardest residual tape has an even branch that passes every prime-field flag through 67 simultaneously, but fails when 71 is included. Restrict to one base CRT class; project the local rows to their shared digits, then search for one compatible exponent. This is strictly stronger than asking whether each row has some allowed exponent. Removing any prime from the exhibited even-branch subbank {13,41,43,59,71} makes that subbank fail to reject. This prices the finite test, not the true minimal depth or exact-rung bound.
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/219c732aa8bad022c0f6ce8e22df840646080876/research/gauss-collatz-length72-veto-sharp-71-common-exponent-ceiling.md). Compare [shared low/high crown budgets](crown-shared-high-low-shadow-budget.md) and the [marked Kummer cover](product-square-retains-marked-kummer-cover.md).
