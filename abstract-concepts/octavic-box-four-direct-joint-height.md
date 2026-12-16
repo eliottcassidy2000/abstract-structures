@@ -1,0 +1,5 @@
+# The coefficient-four octavic chart has its own sharp height comparison
+
+At U=1/W−1, use a common rescaling of the original four-term tuple and take two monic reciprocal-pair quadratics directly in U. The sharp offset above 2h(U) is log[2(1+2/√3)^2], an unattained supremum approached by Gaussian rational addresses. The lower offset −log 2 occurs at U=−1/2. Also, the slow zero-divisor pair has sharp joint offset log[49/(4√3)] above 2h(U), rather than logging its two bounds separately. [Proof and source crosswalk](https://github.com/eliottcassidy2000/absolute-shtuka/blob/819dba41b0a5d5ad71bc5c2db6b2c1402c4dc8a3/sources/weil-octavic-box-four-direct-tuple-and-joint-radical-height.md).
+
+This preserves the coefficient box and all labeled valuation rates while lowering the explicit additive cost. Contrast the [rational reciprocal quotient](octavic-quotient-rational-address-sharp-upper-quintic.md) and [marked dyadic unit gate](https://github.com/eliottcassidy2000/absolute-shtuka/blob/380e2afcc6b9d6147e0ee3f3434ae8eee20e4295/sources/octavic-balanced-principal-unit-gate.md). None bounds the generic address by itself or supplies a global absolute shtuka.
