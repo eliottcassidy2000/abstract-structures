@@ -1,0 +1,5 @@
+# Separated-slab jet leverage
+
+Keep opposing lower moments until after gluing. If the first surviving coefficient of G is c in degree r−1 at W=1, then (W^D−1)G has first surviving coefficient Dc in degree r. For distant disjoint supports with compatible signs this is a legal distinct-slot flip. Separately intersecting each slab's moment zonotope with the lower-zero space discards the matched nonzero lower moments and misses the joint effect.
+
+[Exact cubic model](https://github.com/eliottcassidy2000/math/blob/a7f8d94a679eb49943a77057eb3afa2eb95e1215/research/gilbreath-joint-slab-exact-cubic-jet-saving.md): eight joint flips are necessary and sufficient versus a linear-in-width number for either individually feasible slab. Its lower proof reads the span as an integer separator, forcing local mass and first moment to vanish separately for any alleged seven-flip word. Compare the [consecutive-lag lift](consecutive-lag-primitive-jet-lift.md), which subtracts two amplified directions to pay a single unit.
