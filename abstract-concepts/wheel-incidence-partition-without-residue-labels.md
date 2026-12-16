@@ -1,0 +1,3 @@
+# Count unnamed residues using marked equality classes
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/55b110bd20576c2211b6729e455c5b2925d97c28/research/gilbreath-universal-prefix-lower-bound-unlabeled-incidence.md). Each wheel sees only the equality partition of the optional slots and which classes are missed. That costs O(n log n) bits independently of the prime, improving the worst universal stem lower bound by n/log n to Ω(binomial(n,floor(n/2))/log n). The optional slots are affine-linear in the common parameters; a small basis of equality differences determines their partition. Not a prime-realization theorem.
