@@ -43,3 +43,60 @@ const closed=[[150,[[7,10,12,58,641],[7,10,13,57,639],[7,10,14,56,638],[8,9,11,6
 for(const [x,rows] of closed)for(const [U,V,E,J,cap] of rows)
  if(LPmarkedLow([14,17,31,x,U,V,E,J])[0]!==cap)throw Error([x,U,V,E,J]);
 ```
+
+## Full page census: one page excluded, the other down to 48 records
+
+The preceding cuts close **the entire (14,17,31) page at 648**. On the (15,16,31) page only **48 relaxed records survive**, with maximum upper bound **655**. The 48 are not examples. Combined with the already closed (13,18,31) case, only the (15,16,31) isolated size-31 page remains in this host reduction. This does not exclude other largest-fiber ranges or unrestricted hosts.
+
+The pinned [mandatory-coverage census](https://github.com/eliottcassidy2000/math/blob/6c21a5ab40fca34cfb7a06d7d2245d65e16b44a5/research/erdos600-order62-size31-final-two-page-lp-census.md) proves that it suffices to retain x=142,…,162 for the first page and x=137,…,165 for the second. The second range can include x=138 harmlessly even though the earlier LP already removed it. Apply the original single-axis cut F in both orientations in those ranges. Then use the lean dual containing only count, ordinary edges, repeat overlap, and the new marked low-hole thresholds. Only if this does not close the record, run `LPmarkedLow` (which retains all previous histogram prices and the new thresholds).
+
+| Page | Single-axis records in retained x range | Lean survivors | Full marked survivors | Maximum bound |
+| --- | ---: | ---: | ---: | ---: |
+| (14,17,31) | 2552 | 37 | 0 | 648 |
+| (15,16,31) | 3798 | 124 | 48 | 655 |
+
+Survivors on the second page have x between 142 and 152. The full histogram verifier can retain more cuts than the lean verifier; using both bounds ensures no regression. Each record exclusion has its own checked integer residual.
+
+```js
+function LPlean(w){
+ const [a,b,c,x,U,V,E]=w,H=a*b-x,T=dual(w,648,true),K=c-1;
+ const D=[[K,T.map(()=>1),"count"],[2*x-E,T.map(k=>k[2]),"edges"],[E,T.map(k=>k[3]),"repeat"]];
+ for(const swap of [0,1]){
+  const aa=swap?b:a,bb=swap?a:b,UU=swap?V:U,VV=swap?U:V;
+  for(let h=0;h<=Math.min(Math.floor(H/bb)+5,aa-1);h++){
+   const n=lowExact(aa,bb,h,H,UU,VV,E);if(n<=0)continue;
+   const cap=(u,v,e)=>{
+    if(u>h+2)return 0;const d2=Math.min(n,e-v);
+    if(u===h+2)return 2*d2;
+    return Math.min(n,v)+d2;
+   };
+   const min=Math.max(0,n*(aa-h)-cap(UU,VV,E));
+   D.push([2*n*K-min,T.map(([u,v,e])=>2*n-(swap?cap(v,u,e):cap(u,v,e))),["low",swap,h,n,min]]);
+  }
+ }
+ const S=T.map(([u,v])=>u+v);
+ const y=simplex(D.map(x=>x[1]),D.map(x=>x[0]),S);if(!y)return [1e9,[]];
+ const q=100000,Y=Array.from(y,yi=>Math.max(0,Math.round(q*yi)));Y[0]=0;
+ const net=Math.max(0,...S.map((s,i)=>q*s-D.reduce((j,[B,X],k)=>j+Y[k]*X[i],0)));
+ const z=Y.reduce((s,v,k)=>s+v*D[k][0],K*net);
+ return [x+U+V+Math.floor(z/q),Y.map((v,i)=>[D[i][2],v]).filter(([,v])=>v)];
+}
+
+const expect=[ [14,17,2552,37,0,648], [15,16,3798,124,48,655] ];
+const got=[];
+for(const [a,b,xlo,xhi] of [[14,17,142,162],[15,16,137,165]]){
+ records.length=0;
+ const driver=anchored.toString().replace("function anchored","function limited")
+  .replace("for(let x=1;x<=a*b;x++)","for(let x="+xlo+";x<="+xhi+";x++)");
+ eval(driver+";limited(a,b,31,648);");
+ const K=records.filter(w=>{
+  const [a,b,c,x,U,V,E,J]=w;
+  return F.every(fn=>fn(w)>648&&fn([b,a,c,x,V,U,E,J])>648);
+ });
+ const Q=K.filter(w=>LPlean(w)[0]>648);
+ const W=Q.map(w=>[w,LPmarkedLow(w)[0]]).filter(z=>z[1]>648);
+ if(W.some(([w])=>w[3]<142||w[3]>152))throw Error("x-range");
+ got.push([a,b,K.length,Q.length,W.length,Math.max(648,...W.map(z=>z[1]))]);
+}
+if(JSON.stringify(got)!==JSON.stringify(expect))throw Error(got);
+```
