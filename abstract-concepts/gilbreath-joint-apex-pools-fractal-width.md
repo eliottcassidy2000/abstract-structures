@@ -1,0 +1,3 @@
+# Adjacent apex pools share a fractal address footprint
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/1cd7278f656d3e097c4724df43fb6757753d2be6/research/gilbreath-joint-apex-pool-scaling-fractal-width.md). Read the vector of Pascal jumps at each prefix label, pair identical labels, and partition the remaining distinct labels into zero-XOR groups. The leading count is half the size of the thickened Lucas support. Its dyadic width recurrence yields a leading cost growing as width^log₂(4/3), in the fixed-width-then-deep limit. This is an optimal independent-register readout, not a claim about prime-wall heights.
