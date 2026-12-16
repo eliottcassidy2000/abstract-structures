@@ -1,0 +1,3 @@
+# A fourth complementary chart turns diagonal choices into a module
+
+Three complementary charts leave diagonally matched repairs D⊕D. In a four-cycle the graph of a fourth chart contributes a marked cross-ratio T, and the minimizers are exactly the T-invariant diagonal choices. Frobenius adds its semilinear action b with bTb⁻¹=I−T. [Proof and example](https://github.com/eliottcassidy2000/absolute-shtuka/blob/95a2822d77f64f79ba84b654bcb7ce940e8a2f0a/notes/quartic-complementary-frobenius-median-cross-ratio.md). Identical subset meet/join ranks—even including the full orbit—can hide whether there are six middle-rank descended repairs or none. This is finite linear same-prime gluing, not a global shtuka construction.
