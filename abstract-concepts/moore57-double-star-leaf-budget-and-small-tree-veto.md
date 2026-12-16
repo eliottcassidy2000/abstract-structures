@@ -108,3 +108,34 @@ for(let l=1;l<=27;l++)for(let k=l;k+l<=54;k++){
 }
 if(hit.length!==78||JSON.stringify(hit.filter(x=>x[0]+x[1]<15))!=='[[7,5,[[1,5,1]]]]')throw Error(JSON.stringify(hit));
 ```
+
+## Addendum: remove the global even-count hypothesis for these exclusions
+
+For an isolated tree component of size less than 57, the first carry makes every exchange count *in that component* even, regardless of odd counts elsewhere. Indeed the far graph is connected (different components are all joined in it), and no tree edge belongs to a triangle. For i,j inside the tree with no common mixed neighbor, every route stays clean or has just one mixed step; every route leaving the component is clean on both legs. Hence reduction mod four uses only those even counts in the component. With y_e=e/2 mod 2, and d_i the sum of its incident y, it yields
+```
+y_ij + d_i + d_j = 0 mod 2
+```
+(take y_ij=0 on nonedges). The local binary replay below finds that for nonstar trees of size four through eleven only the double stars (2,2), (4,2), (4,4), (6,2) can have a nonzero digit. The others have every tree exchange a multiple of four, so the original mod-7 search applies unchanged.
+
+For any double star, the far comparisons of opposite leaves give one common digit on *all* leaf edges. A leaf–center comparison forces that center's incident digit sum zero; the center pair then forces its own edge digit zero. Nonzero leaf digit therefore requires both shores even. In that case α has numerator 0,2,4,6 over 7, and β has numerator 1,3,5. If α=0 the center equation has just β and an integer, impossible. Equal shores are likewise impossible by the center mod-7 equation (both signs u and −u are established now that α>0). The unequal cases (4,2), (6,2) fail the Gram inequality. For all double stars under 14 the only extra even-shore possibility is (6,4); use a∈{2,4,6}, t∈{1,3,5} in the integer refinement above. Its congruence for 49h remains valid since both shore sizes are even, making q even. No triple survives, as verified below.
+
+**Thus the nonstar tree component exclusion through 11, and the first double-star candidate (7,5) at 14, do not require all exchange counts in the whole support to be even.** The reported 78-profile larger-size total above is only for the original all-even screen.
+
+```js
+{let T=new Map([["()",[[]]]]);
+for(let n=2;n<=11;n++){
+ const R=new Map;
+ for(const G of T.values())for(let i=0;i<G.length;i++){const N=G.map(a=>a.slice());N[i].push(N.length);N.push([i]);R.set(type(N),N);}T=R;
+ let cand=[];
+ for(const [k,N] of T){
+   const E=[];for(let a=0;a<n;a++)for(const b of N[a])if(a<b)E.push([a,b]);
+   const Q=[];for(let a=0;a<n;a++)for(let b=a+1;b<n;b++)if(!N[a].some(v=>N[b].includes(v))){
+    let c=0;for(let i=0;i<E.length;i++){const [s,t]=E[i];if(s===a||s===b||t===a||t===b)c^=1<<i;}Q.push(c);
+   }
+   let w=[];for(let z=1;z<2**E.length;z++)if(Q.every(q=>!((q&z).toString(2).split('1').length-1&1)))w.push(z);
+   if(w.length&&!N.some(v=>v.length===n-1)){const D=N.filter(v=>v.length>1).map(v=>v.length-1).sort((a,b)=>b-a);if(D.length!==2||D.some(x=>x%2))throw Error(k);cand.push(D);}
+ }const expected={6:'2,2',8:'4,2',10:'4,4;6,2'};if(n>=4&&cand.map(x=>String(x)).sort().join(';')!==(expected[n]??''))throw Error(JSON.stringify({n,cand}));
+}}
+for(const a of [2,4,6])for(const t of [1,3,5])for(const u of [-1,1])
+ if((t+2*a*u)%7===0&&allowed(6,4,a,t,u))throw Error('even-leaf carry survived');
+```
