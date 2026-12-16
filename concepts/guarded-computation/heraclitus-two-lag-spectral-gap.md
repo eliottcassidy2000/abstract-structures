@@ -1,0 +1,3 @@
+# Two-lag certificate for an inward spectral gap
+
+An absolute-coefficient recurrence gives a root radius. Equality requires every signed phase to agree; for real signs a pair of lags detects every failure. Their fixed phase mismatch can be charged against the total triangle-inequality defect, producing an explicit inward gap. A gcd of lags controls the possible equality phases, not the Skolem zero set. [Proof and source crosswalk](https://github.com/eliottcassidy2000/absolute-shtuka/blob/2b4d9ec33908c7f3f963e79a5be7f1b692929aa5/sources/heraclitus_project03_skolem_characteristic_radius_and_two_lag_gap.md).
