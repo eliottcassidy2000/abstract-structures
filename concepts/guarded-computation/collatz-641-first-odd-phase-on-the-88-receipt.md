@@ -1,0 +1,9 @@
+# The fourth clock opens at a different step, not a different join
+
+Follow-up to the [88-step sharp marked receipt](https://github.com/eliottcassidy2000/abstract-structures/blob/c140991a4030fd17f2fb0bc3302cbf142366b458/concepts/guarded-computation/collatz-88-chord-excludes-nonunit-lanes.md). Keep the three initial zeros (11, 41, 19²), the same square chord, and the exact same first-spill reverse word. Add 641 at the intermediate phase of a 110 block.
+
+At an aligned block start, write the seed as X−5. The three actual signed plus-page sizes are 4X−19, 6X−27 and 9X−39, in forward order. With m=Ct², C=1993757677207169, every X has square class C mod 641 since both 8 and 9 are squares there. For the three affine equations aX=b, the quadratic-residue tests a·b·C mod 641 are respectively 211, **163**, 460. Only 163 is a square mod 641. Thus no aligned start or second-odd page can have the zero, but the page after the first odd step can.
+
+The order of 9/8 mod 641 is 5, and (9^5−8^5)/641≡41 mod 641, so at precision 641^h the order is exactly 5·641^(h−1), by binomial lifting. For each requested block there are two Hensel roots in t per 641-adic precision. Those roots combine by CRT with the existing 88-step/chord/initial-clock progression. For h=1 the eligible times are spaced by 15 shortcut steps. For h≥2 at most one of the 17 blocks can have that precision.
+
+Example t=2116997721237773641. It comes from t0+328·(8·3^23·11·41·19), with t0=183073294664329, hence preserves all three original marks and the same word. Direct replay gives 641 page zeros at shortcut times 1, 16, 31, 46 from the seed. The fresh smaller seed is 14687027836721975588934723524199385369969501838069997359392868007935. No 641 zero is asserted at the initial page, and adding this clock is not a different Collatz meeting.
