@@ -1,0 +1,11 @@
+# One survivor register for local obstructions
+Aliases: shared witness, base-branch deletion, common supported plane.
+
+Carrier: a finite set W of possible shared states with a map from every true witness to a state. Constraint i supplies an allowed subset A_i of W. Intersect the subsets before acceptance. Empty intersection proves that no true witness survives. Nonempty intersection is only necessary unless the local extensions glue once the shared state is fixed.
+
+Three realizations:
+- [Fixed Collatz pair through 75](https://github.com/eliottcassidy2000/math/blob/e46ac398dd758ac111d1d4447259359d557f269b/research/heraclitus_collatz_third_join_exclusion_75_shared_branch_bank.md): a state is one CRT class obtained by merging the full tape-specific ternary, integrality and dyadic registers. Ordinary prime periods only see the gcd of their period with the state modulus. Every base row was disproved at some prime; distinct primes need not kill the same rows. On a surviving row further compatibility can still matter, as [the cycle test](https://github.com/eliottcassidy2000/math/blob/9eea732e7156c29d07722866a385f3e02186ab9b/research/collatz-common-exponent-shared-digit-tree-and-cycle-tests.md) shows.
+- [Gilbreath shared cones](https://github.com/eliottcassidy2000/math/blob/77bd18b5a62c1e2f430ad6db2742d9a893c99d5c/research/gilbreath-shared-phase-single-patch-finite-wedge-999983.md): retain common initial phases within a cone before maximizing. Independent maximizers can yield a strictly larger upper envelope. The finite result is not a bound on an infinite prime tape.
+- [Moore supported plane](https://github.com/eliottcassidy2000/math/blob/1b546318c5fac688c2f2119b4e43b87ed085732b/research/heraclitus_moore57_common_supported_eigenline_small_neighborhoods.md): in the marked nonzero-carry mixed signs, the eigenline fixes a specific common plane on the last small support. The sum row would force that very plane to be irreducible; changing the plane between equations gives a false pass.
+
+Quick hostile fixture: W has states even and odd. Read 1 permits only even and read 2 only odd. Both independent tests pass and the intersection is empty. Conversely retaining a single base row does not resolve correlations in discarded digits: keep the provenance marks until the last constraint is applied.
