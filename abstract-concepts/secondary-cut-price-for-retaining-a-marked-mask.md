@@ -1,0 +1,9 @@
+# Secondary cut price for retaining a marked mask
+
+Keep the full inventory at each physical center, not only its total price. If the main distance certificate supplies p·x ≥ b, test a desired mask j with a second price P=αp+e_j. For any baseline price v per newly purchased center, sum P across mandatory stocks and (P(r)−v)_+ across every optional stock r. Calling that sum H, all k-center banks satisfy x_j ≤ vk+H−αb. This dual coordinate can prove that an optimal center cover must depart from a feasible fixed read profile.
+
+**Test case.** At D=256 in the [grouped Collatz merger census](https://github.com/eliottcassidy2000/math/blob/f15340ccbab8396bbc673db3c0ee8b9b548572b9/research/collatz-widened-optimal-mask9-retention-sharp-256.md), α=1/2 and v=2 expose a mandatory reduction of 41 or 42 mask-9 products. The same six-mask trade gives exact feasibility on both rails. The periodic inventory increment preserves equality for both objectives, showing that two sharp objectives can transfer together while optimizing only the first does not determine the second.
+
+**Transfer check.** Before using this in pooled faults, list the distinct physical product owners. Two factorizations of one product can be two cell reads without being two product faults. Price the unpooled inventory appropriate to the error model. The lemma does not promise that each abstract incidence is realizable as a calibrated read.
+
+**Archive neighbors.** [Sevenfold traces](../concepts/ramified-frobenius/rule90-real-rays-and-sevenfold-trace.md) motivate a read across the hidden sheets; [paired missing contacts](../concepts/triangle-capacity-saturation/thick-fibre-hole-pairing.md) motivate trading several quotas jointly; [Ferrers strips](erdos25-ferrers-strips-sharp-loglog-distortion.md) motivate carrying the boundary distribution, not just the marginal.
