@@ -44,6 +44,7 @@ A card is a transferable operation with a scope limit, not a conjecture renamed 
 | C08. Golay centroids | Translate error supports together, then retain the affine orbit of the marked support. | A cell count discards the position of hidden directed triples. Two appearances of 89 need not have a common mechanism. [Source](https://github.com/eliottcassidy2000/math/commit/c275ecc75826257b8c213ef6e4a1d746eff3e265) |
 | C09. Extraction from a proof | A size-bounded closed formal derivation may feed a geometric witness extractor. | A checked bridge, a closed derivation, and an efficient procedure for finding it are distinct. See the linked project's open final formalization gate. [Source](https://github.com/elliotglazer/hadwiger-nelson-tree3/) |
 | C10. Compactness and an exit | Separate existence of a path from a constructive rule, then charge the rule's input size and its lifting cost. | A compact model of an infinite family is not a proof that the model preserves the decision problem or yields a polynomial solver. [Source](https://arxiv.org/abs/1504.03398) |
+| C11. Critical discrete cutoff | Normalize by the shared corner mass and price the next physical update before applying a limiting expansion. | A sign-changing continuous threshold does not prove a unique discrete crossing. The one-prime increment is smaller than the error of separate asymptotics. [Proof](https://github.com/eliottcassidy2000/math/blob/4b935c9dff907abe7b95547ac06a6ee07fd26872/research/gilbreath-critical-tilt-unique-discrete-wheel-switch.md) |
 
 ## Transfer rules
 
