@@ -1,0 +1,5 @@
+# Mixed-precision endpoint graphs
+
+Represent each interval sum as the difference of two named prefix registers; its precision labels an edge. To recover a target modulo 2^K, at level j keep edges reporting at least K−j+1 bits and require the target's prefix coefficients to sum to zero modulo 2^j on each component. The highest-precision-first forest decodes any passing target. To witness failure, add 2^(K−j) on an unbalanced component; no available report changes.
+
+The smallest *level-specific* cut with a nonzero shore sum gives exact report distance for the unrestricted observer. This is an integral precision criterion, not an equality of unweighted ranks. In Gilbreath, use Pascal weights on overlap residues; known even overlaps give free parity edges. The guarded consecutive-prime fixture shows a genuine mixed-precision alias, but the guard is synthetic and cannot test the prime-2 wall. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/2aff4adfd90a40e173951b552d6208e0449c9348/research/gilbreath-staggered-overlap-mixed-precision-endpoint-criterion.md).
