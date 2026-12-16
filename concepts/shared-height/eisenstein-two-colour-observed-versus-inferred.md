@@ -1,0 +1,3 @@
+# Erased colors can be certified without being observed
+
+On the two-rail monotone Eisenstein depth chart, seeing both colors under one located erasure requires 9 adaptive or 12 fixed reads. Naming a queried depth for each color by inference still takes 6. Under two erasures the respective figures are 10, 15 and 8. Retain open angular cells and endpoint atoms, and regard an erased query as certified only when every compatible atom forces the claimed color at that same address. [Proof and replay](https://github.com/eliottcassidy2000/absolute-shtuka/blob/3383c8ab80cf613f1bb2cbd087cb527ef9af45d5/sources/eisenstein-two-colour-located-erasure-feedback-budgets.md). This is the height-event chart, not integral affine descent.
