@@ -86,3 +86,38 @@ console.log(budgets(11));
 - [Session 222: odd chains and inequivalent tiling growth](https://github.com/eliottcassidy2000/math/blob/e6dd3581c0bf12d3c39f1bcf037396d63549b012/00-navigation/S222.md): archive inspiration for separating a traversal from the labels it visits.
 - [Cap-30 physical seam: adaptive mixed faults](https://github.com/eliottcassidy2000/math/blob/0681b0096de3308c1ae7de8351d6bec46773bb29/research/gilbreath-cap30-adaptive-seam-complete-mixed-fault-budgets.md): a different read model; its query count should not be equated with the support cost of an XOR.
 - [Atlas: local updates versus global reads](../local-update-global-read/README.md).
+
+## Follow-up: nonlinear consecutive reads are much cheaper
+
+A fixed bank that reads a **consecutive** arc window at the high anchor and uses arbitrary deterministic postprocessing need not pay its XOR price. At k=17, minimum window length is **51** for parity and **also 51 for the entire phase**, compared to **65,536** for expressing parity as a fixed XOR. At length 50, phases 20465 and 3892 have the same window despite opposite parity. At k=12, the two requirements differ: 30 consecutive arcs determine parity while 36 are needed for the entire phase.
+
+The exact minimum lengths from k=1 through 17 are:
+
+- Parity: 1, 2, 4, 5, 10, 11, 15, 16, 22, 37, 35, 30, 39, 43, 45, 50, 51.
+- Entire phase: 1, 2, 4, 5, 10, 11, 18, 19, 22, 37, 35, 36, 39, 43, 45, 50, 51.
+
+For each length, readout exists precisely if identical windows never carry different requested labels. A circular window of length ℓ has the same contents as another iff its first and last blocks of length 2^floor(log2 ℓ) agree. Canonical exact IDs for those blocks come from ordered pairs of half-block IDs; no probabilistic hash is used. Shifting the entire bank by a fixed offset just permutes phases and, for parity, either preserves or flips all labels together. These are sharp **consecutive-window** budgets verified to k=17, not minima among arbitrary raw banks or an asymptotic claim.
+
+```js
+function windows(K) {
+const ans=[];
+for(let k=1;k<=K;k++){
+ const P=1<<k,M=P/2,mask=(1n<<BigInt(4*K+16))-1n;
+ const F=x=>(x^((x<<1n)|(x<<2n)))&mask;
+ let z=1n;for(let i=0;i<M;i++)z=F(z);
+ const diff=z^1n,bit=BigInt((diff&-diff).toString(2).length-1);
+ const R=[new Int32Array(P)];z=1n;
+ for(let i=0;i<P;i++){R[0][i]=Number(z>>bit&1n);z=F(z);}
+ for(let j=1;j<=k;j++){
+  const U=R[j-1],V=new Int32Array(P),D=new Map(),L=1<<(j-1);let n=0;
+  for(let i=0;i<P;i++){const a=U[i]*P+U[(i+L)&(P-1)];if(!D.has(a))D.set(a,n++);V[i]=D.get(a);}
+  R.push(V);
+ }
+ const bad=(l,all)=>{const j=31-Math.clz32(l), U=R[j],shift=l-(1<<j),D=new Map();
+  for(let i=0;i<P;i++){const a=U[i]*P+U[(i+shift)&(P-1)],v=D.get(a);if(v!==undefined&&(all||((i^v)&1)))return [i,v];D.set(a,i);}return null; };
+ const out=[];
+ for(const all of [false,true]){let lo=0,hi=P;while(lo+1<hi){const mid=(lo+hi)>>1;if(bad(mid,all))lo=mid;else hi=mid;}out.push([hi,lo?bad(lo,all):null]);}
+ ans.push(out);
+}return ans;}
+console.log(windows(17));
+```
