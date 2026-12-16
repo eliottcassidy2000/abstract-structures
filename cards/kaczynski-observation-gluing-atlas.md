@@ -58,6 +58,8 @@ A card is a transferable operation with a scope limit, not a conjecture renamed 
 
 | C16. Infer a reserve by trying to violate it | Test whether one unnamed physical strip can have a smaller reserve; if not, charge the forced supply outside each union before pricing pairwise overlap. | On the last balanced 16×16 Schläfli page, all 254 remaining records pass the old aggregate budgets but the new conditional bounds close them. The strengthened bound is valid conditional on the assumed competitor, not as an unrestricted cap. [Proof](https://github.com/eliottcassidy2000/math/blob/b22348a81224148955dcaf12e535776fbb1dbbd2/research/erdos600-order62-size30-all-pages-closed.md) |
 
+| C17. Private-owner transport | Pick one private contact per indispensable row, then transport owners at a common ratio and charge the resulting physical contacts in the complementary shores. | A coverage count alone misses this deficit. For multiplier wheels the maximal minimal-cover arity approaches half, and one fixed strict stem per dyadic width realizes near-half obstructions. [Proof](https://github.com/eliottcassidy2000/math/blob/ed019a27bf7a6ab722d3e876eab4c928a7f2eb7e/research/gilbreath-full-wheels-general-width-near-half-arity.md) |
+
 ## Transfer rules
 
 - For Ramanujan or shtukas: state whether the proposed move gives coherence, positivity, saturation, or a real arithmetic height estimate. None implies the others automatically.
