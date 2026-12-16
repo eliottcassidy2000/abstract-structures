@@ -33,3 +33,13 @@ if(String(ans)!=="636,625,636,635,634")throw Error(ans);
 ```
 
 For the survivor census, run the original `anchored(14,17,31,648)` with its x-loop restricted to 153, apply every threshold in `F` on both orientations, and keep records with `LP(w)[0]>648`. The resulting (U,V,E,J) list is exactly `cases` above, in that order. No other slabs are claimed closed here.
+
+## Additional closed slabs
+
+The same verifier, with no change in the cuts or the dual rule, closes x=150,157,158. The counts after the single-axis cuts are 136,110,110 respectively. All previously surviving records and exact new upper bounds are recorded below; the rows mean `[U,V,E,J,new bound]`.
+
+```js
+const closed=[[150,[[7,10,12,58,641],[7,10,13,57,639],[7,10,14,56,638],[8,9,11,61,633],[8,9,12,60,637]]],[157,[[7,9,10,53,635],[7,9,11,52,635],[7,9,12,51,638],[7,9,13,50,638],[8,8,14,50,635]]],[158,[[7,9,10,53,623],[7,9,11,52,637],[7,9,12,51,636],[7,9,13,50,640]]]];
+for(const [x,rows] of closed)for(const [U,V,E,J,cap] of rows)
+ if(LPmarkedLow([14,17,31,x,U,V,E,J])[0]!==cap)throw Error([x,U,V,E,J]);
+```
