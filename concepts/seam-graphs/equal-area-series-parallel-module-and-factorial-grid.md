@@ -1,0 +1,3 @@
+# Equal-area series–parallel seam module
+
+**Carrier:** positive heights and conserved edge widths in a two-pole module. **Operation:** series splits height by leaf count; parallel splits width by leaf count. **Preserves:** total area and rationality. **Forgets:** whether a true nonslicing module exists for a requested graph. **Obstruction:** deepest two leaves force congruence in any equal-area embedding. The exact universal clearing side over all k-leaf slicing trees is k!, witnessed prime-by-prime by comb trees. [Proof](https://github.com/eliottcassidy2000/math/blob/a21c7c1a1037dc289e9e5a1ee7ea64385a315d11/research/heraclitus_mondrian_series_parallel_congruence_and_factorial_denominator.md).
