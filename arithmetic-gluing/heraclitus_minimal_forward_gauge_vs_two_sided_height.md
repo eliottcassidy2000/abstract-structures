@@ -1,0 +1,3 @@
+# One-sided height and common two-sided transport
+
+Carrier: a rational diagonal comparison and a finite set of p-adic valuation differences. Without negative cycles, shortest paths give the componentwise least nonnegative gauge exponents. Inversion transposes the inequalities, but preserving both height minima with the same gauge is a different constraint. A three-vertex cycle with its negative edge rotating over primes 2,3,5 gives a sharp common-height gap. [Exact example](https://github.com/eliottcassidy2000/math/blob/3f5d86f81ce7523ea248410fc9e8cf659d56f70a/research/heraclitus_rh_witt_negative_cycle_minimal_rational_gauge_height.md). Preserve the shared marked gauge, not just the two best independent costs.
