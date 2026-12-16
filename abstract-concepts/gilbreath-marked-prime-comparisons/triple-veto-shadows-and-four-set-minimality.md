@@ -1,0 +1,3 @@
+# When a forbidden triple hides a minimal quadruple
+
+[Sharp finite width-eight results and replay](https://github.com/eliottcassidy2000/math/blob/5caa7c6bd2e2d421384cae93d8e8dba5e5967e0f/research/heraclitus_gilbreath_sixteen_pair_triple_quadruple_tradeoff.md). A 16-pair wheel bank with T failing three-element partial transversals and Q minimal failing four-element partial transversals obeys Q+3(T−58)≥42. Equality is realized at (58,42), (59,39), (60,36). The two spare primes 29 and 31 add selected triple vetoes without adding pair conflicts, and each veto removes three previously minimal four-sets. The count concerns minimal failed sets, not all failed four-sets; not a statement about consecutive prime gaps.
