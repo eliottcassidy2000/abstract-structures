@@ -1,0 +1,9 @@
+# Raw scale, exact order, and calibrated incidence have different apertures
+
+**Carrier:** first rooted Petersen-shaped layout of ten actual distance-12 Collatz merger pairs. Observations are exact parities at literal products. **Retained mark:** the distinction between the smaller parity mask, the larger parity mask, and their XOR (the flip support). No read knows the hidden scale.
+
+- [Exact two-wrap threshold](https://github.com/eliottcassidy2000/math/blob/8a606a8ea13c05b2c241e515315db25947b0aadf/research/weil-collatz-two-wrap-raw-classification-threshold.md) for the six pentagon class partitions. For raw cross-scale separation, first-wrap slopes below the cap distinguish pairs; the only obstruction is unwrapped scales from both classes. This is an existence threshold, not a minimum cell count.
+- [Exact three-wrap threshold](https://github.com/eliottcassidy2000/math/blob/a044b53e72e0c17be7dab987db70a8ef25645f4a/research/weil-collatz-three-wrap-full-order-identification.md) for lower versus upper and for full identification of all 20 orders, with one wrong report. Cross-scale separation uses wide intervals, while same-scale separation uses actual cells factored by simultaneous CRT inside the narrow first strips.
+- [No common raw-baseline calibration](https://github.com/eliottcassidy2000/math/blob/7ce90f699b5641da0305edb492bba15070dd37f7/research/weil-collatz-thirty-wrap-petersen-no-uniform-raw-baseline.md) for any nonempty flip support in the first 30-wrap bank. This limits direct incidence simulation, not raw-word decoders. Full pure-edge constructions exist at larger apertures.
+
+**Open metric:** simultaneous small (square-root-sized) aperture at the exact wrap threshold for the narrow strips, and exact read counts when optimizing both costs. None of these finite diagnostics implies Collatz descent.
