@@ -1,0 +1,10 @@
+# Flat chart transport does not pay strict descent debt
+
+[Exact Collatz construction and replay](https://github.com/eliottcassidy2000/math/blob/afc625342fc2a08bb27c2fde0429952720d71a13/research/collatz-triangle-pentagon-certified-descent-atlas.md). Three faces flatten the tetrahedral chart. The six hemi-dodecahedral faces on the Petersen graph leave one possible involution. The positive affine group rules that involution out, whereas reduction in some odd table charts admits it. Mark and bound the exact carries before gluing. After gluing, verify the pulled-back congruences on the same starting integer and pay the strict bias inequality on a directed Collatz route. A larger tournament is a named carrier for growing certificates; it does not prove termination.
+
+- [Original adaptive wedge](https://github.com/eliottcassidy2000/math/blob/27fe7d0ace059d16d281f301fa45861647632ccc/05-knowledge/results/simplex_tournament_mod18_20261205/COLLATZ-ADAPTIVE-TOURNAMENT-WEDGE.md): legal chronological prefixes are exact dyadic addresses.
+- [Named Moore magnitude circuits](https://github.com/eliottcassidy2000/math/blob/27fe7d0ace059d16d281f301fa45861647632ccc/research/moore57-double32-magnitude-boundary-four-circuits.md): returning the magnitude bit does not guarantee returning its sign.
+- [Uniformizer-depth arithmetic arrows](https://github.com/eliottcassidy2000/absolute-shtuka/blob/df79e8e81e058cf6ee21ccfdb6051265559e3dff/sources/project03-dyadic-quadratic-uniformizer-depth-object-arrow-ladder.md): finite charts can see the object before discarding false arrows.
+- [Named CRT phase changes](https://github.com/eliottcassidy2000/math/blob/930e7f7706ec639eb8803b2b0dc977d92830e10b/research/gilbreath-one-tie-crt-cover-phase-rigidity.md): the same admissible endpoints can admit different transports, and single phases can be rigid.
+
+Read this crosswalk when defining a new chart: ask separately which loops check coherence, which marks fix the lift, and which named inequality proves progress. These are different obligations, not interchangeable invariants.
