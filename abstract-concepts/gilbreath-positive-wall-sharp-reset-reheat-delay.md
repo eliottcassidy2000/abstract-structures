@@ -1,0 +1,5 @@
+# A minimum-time reset need not give permanent cooling
+
+Odd wall options 1,3,…,2M−1 need at least r=ceil(log₂ M) folds to merge (every output has at most two parents). For every M≥4 a positive scaled tail starting with the descending r powers of two attains this bound and merges to 1. Pad with ones and place a single final value r+2 at any later time to force the first reheat exactly there. The pulse crosses only a bounded number of nonzero siblings, however long the unit plateau. [Proof and sharp cap transition](https://github.com/eliottcassidy2000/math/blob/bdd047677680ccf1f35c33ecd000af2d8e2bc35d/research/gilbreath-positive-tail-all-cap-sharp-reset-then-reheat-deadline.md).
+
+The smallest positive tape in the first new cap is physical (4,2,8), with taps (4,2,4). That 2/4/8 echo is a typed fold construction here, not a connection established by numerals alone. The result prices an already realized capped input family, not prime gaps.
