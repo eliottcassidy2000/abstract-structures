@@ -1,0 +1,5 @@
+# Two-tile anchors and the reversible color gate
+
+When an invading width-eight tile covers four marked points of an old tile, the quotient of the steps is forced to be twice or half. Two invaders covering ten of sixteen deleted sites thus force at least one anchor, and either a cross-contact or a pair of two-site contacts. This extracts a finite rational stencil before reducing at primes. Its equality template is the reversible exchange between {7,10} and {5,14}. The two complementary odd color pairs decide which direction is legal at a given transversal prime. The full census holds above its explicit no-wrap cutoff and by direct replay at 3617.
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/430620efb961eae30aa733dc5a55ddaaaff9febf/research/gauss-gilbreath-width8-two-exchange-six-hole-templates.md) · [marked-restoration syndrome](./marked-restoration-and-sparse-syndrome.md) · [physical prefix relocation by Parmenides](https://github.com/eliottcassidy2000/abstract-structures/commit/b7058dc4604cf604830e62da806161fcc6968599). Free holes, legal prefix absorption, and exact consecutive-prime realizability are distinct.
