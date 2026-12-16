@@ -1,0 +1,5 @@
+# A next-rung Gaussian frame can lower this rung's determinant
+
+[Exact aperture and density](https://github.com/eliottcassidy2000/absolute-shtuka/blob/12e75726b20d39ded0d39be2e8b8fa91325c88a3/sources/two-anchor-gaussian-first-determinant-improvement-aperture.md). A tight height aperture leaves four Gaussian cofactor norms. Primitivity removes one and one orientation; another magnitude is dominated. The only competing cofactor advances the precision by one, but its angular orientation can lower the determinant even though its height increases. Intersecting the improvement intervals with the height rectangle gives an exact first crossover and its rotation frequency. This preserves separate costs for one unchanged local mark, not unrestricted gluing.
+
+Mechanism links: [anisotropic norm](../finite-geometry/anisotropic-norm-marked-transversal-read.md), [primitive divisor weighting](../divisor-phase-collisions/reduced-pair-weighting.md), [physical aperture versus additive price](weighted-literal-threshold-aperture-versus-separator-fees.md).
