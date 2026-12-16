@@ -15,3 +15,15 @@ Choose a cyclic orientation and sum the noisy edge reports around an arc, using 
 ## Tight two-width boundary
 
 At N=2k+1 the graph is three internally disjoint paths between prefix sites k and k+1. One length-two path goes through 0, the other through 2k+1. The third starts k→2k→k−1→2k−1 and continues alternating a forward k-step and a backward (k+1)-step to finish from 1 to k+1. Its length is 2k−1. Every simple cycle pairs two of these paths, so the three paths are exactly the three series classes. The longest class has size 2k−1, proving the stated adaptive optimum, versus k fixed reads. For k=1 the longest class instead has size two and both costs are one.
+
+## Closed form for every length
+
+For N≥2k+1 the largest series class is exactly
+```
+r = max(2, 6k+1−2N).
+```
+In particular once N≥3k, *one* additional adaptive read always suffices, regardless of k; the fixed optimum is still k.
+
+For 2k+1≤N≤3k, put t=N−2k−1. The vertices k,k+1,…,k+t+1 are the central chain. Each consecutive pair of central vertices is joined by two internally disjoint two-edge paths, one through a lower index and the other through its reflected upper index. Specifically, for central k+i,k+i+1 with 0≤i≤t the lower intermediary is i, and the upper ones follow by reflecting the entire chain in site N/2. The remaining edges are one path joining the extreme central vertices: k→2k→k−1→2k−1→…→k+t+1, of length 2k−2t−1. This includes the direct edge at t=k−1. These paths account for every edge (their total count is 4(t+1)+2k−2t−1=2N−2k+1). Each two-edge path has its own local cycle with the other path across that link; to distinguish the two paths from one another, use the cycle consisting of the extreme-to-extreme path plus one chosen two-edge path across each link. Thus the displayed paths are precisely the series classes.
+
+For N>3k, append the new prefix vertex and its two edges back into the preceding graph. This graph is connected and bridgeless. The two new edges are a series class, and no old edge belongs to it: choose a path between the old endpoints avoiding any given old edge, which is possible by bridgelessness. The new cycles cannot merge any old series classes because all old cycles persist. Induction gives the claim.
