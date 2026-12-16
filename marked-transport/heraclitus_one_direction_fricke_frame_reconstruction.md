@@ -1,0 +1,3 @@
+# Named scalar analytic report versus frame reconstruction
+
+An even Fricke function determines a nonzero torsion vector only modulo sign, but within a cyclotomic determinant and trace-zero transport class a single such report reconstructs the whole matrix modulo sign. This uses the basis v,Jv off the split eigenlines; on eigenlines determinant fixes the other sign. Countermodel without the transporter: a determinant-one shear agrees on a chosen fixed line. [Project 04 proof edge](https://github.com/eliottcassidy2000/absolute-shtuka/blob/8ae6dbdb8a21eb1a6704897509f7315a4e851eaa/sources/heraclitus_project04_one_fricke_direction_signed_frame_composition.md). No global section or newly compiled claim.
