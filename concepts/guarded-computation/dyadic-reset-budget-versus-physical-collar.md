@@ -1,0 +1,5 @@
+# Dyadic reset budget versus physical collar
+
+[Sharp theorem and witness](https://github.com/eliottcassidy2000/math/blob/dad66603ec3108a445bbbdaf93fe00c1ac8af8ab/research/littlewood-gilbreath-odd-wall-reset-virtual-physical-gap.md). A fold by a bounded even driver D merges at most half the possible odd states and at most D/2 pairs. Interval support makes the virtual recurrence exact: q_{R+1}=q_R+min(q_R,D/2), q_0=1. But a list of individually legal driver values may not be the edge of one difference triangle. At wall cap 56 and even-top ceiling 10 the virtual optimum is 7 and the physical optimum is 8. The virtual optimum fixes a prefix whose next cell cannot be the required 4.
+
+With a dyadic ceiling the optimal fold schedule has a realizable collar, and a zero continuation keeps the wall at 1. The transfer principle is to check prefix compatibility of a projected control sequence, not merely its range or arithmetic clock. This does not prove the actual-prime wall lies in any fixed cap.
