@@ -1,0 +1,7 @@
+# Proper-interval conflict counts and prime readouts
+
+Carrier: normalized connected motifs of a two-lane packet conflict graph. In a proper interval order, a connected induced subset can be extended iff its last vertex touches the new one. The alternating count by size equals maximum packing, by the same prefix recurrence as interval scheduling. In the screened Gilbreath train, the component length bound at prime 17 makes the expansion terminate on exactly 64 named motifs. [Exact packing proof](https://github.com/eliottcassidy2000/math/blob/ae7e6daf56be340f25dd69793f5b4f980806413f/research/fermat-gilbreath-exact-conflict-series-terminates-at-five.md).
+
+Readout: trust the number of marks, and ask how many residue bins are occupied at a prime. Distance between readouts matters only within a mark-count class. Multicover of pairs gives a universal fixed bank. Adaptive states remember which motifs have spent a report error. In this example 3 distinct prime reports identify the motif and 6 correct one wrong report; a bank chosen after the cardinality announcement instead needs 2 or 5 in the worst case. [Optimality and exact replay](https://github.com/eliottcassidy2000/math/blob/f23f411edcdc2566bde25afbe0523eaf2a05ddec/research/fermat-gilbreath-sixty-four-motif-prime-read-budget.md).
+
+Do not merge this 64-motif catalogue with the 64 tournament tilings without a map preserving the observations. This code does not realize a prime train.
