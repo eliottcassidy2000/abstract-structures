@@ -1,0 +1,3 @@
+# balanced symplectic index versus inverse denominator
+
+The integral pullback of a unimodular alternating form fixes the index without fixing directional precision. Split each alternating elementary divisor at each prime into floor and ceiling half-valuations. The result minimizes every upper partial sum simultaneously, by Cauchy–Binet and integer convex hinges. Principal level has no loss; determinant 36 in genus one can be balanced to inverse denominator 6. [Proof and actual period crosswalk](https://github.com/eliottcassidy2000/absolute-shtuka/blob/85c405e755e7dbcbdc4e9adcd88ade90cad63334/sources/heraclitus-balanced-integral-period-normal-form-smith-20261216.md).
