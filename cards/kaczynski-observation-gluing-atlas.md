@@ -46,6 +46,8 @@ A card is a transferable operation with a scope limit, not a conjecture renamed 
 | C10. Compactness and an exit | Separate existence of a path from a constructive rule, then charge the rule's input size and its lifting cost. | A compact model of an infinite family is not a proof that the model preserves the decision problem or yields a polynomial solver. [Source](https://arxiv.org/abs/1504.03398) |
 | C11. Critical discrete cutoff | Normalize by the shared corner mass and price the next physical update before applying a limiting expansion. | A sign-changing continuous threshold does not prove a unique discrete crossing. The one-prime increment is smaller than the error of separate asymptotics. [Proof](https://github.com/eliottcassidy2000/math/blob/4b935c9dff907abe7b95547ac06a6ee07fd26872/research/gilbreath-critical-tilt-unique-discrete-wheel-switch.md) |
 
+| C12. Mandatory coverage at equality | Restrict to the exact supporting face of the budget. At each physical row or column, retain both the capacity for repeated uses and the minimum number of first uses. | Upper capacity can admit an impossible equality record. The page-local size-32 example needs 20 heads of two disjoint types and has only 12. In a multi-page model the minimum must be charged across all covering pages. [Proof](https://github.com/eliottcassidy2000/math/blob/a002004e161acf040918b01521e92b00f5f93efb/research/erdos600-order62-size32-mandatory-coverage.md) |
+
 ## Transfer rules
 
 - For Ramanujan or shtukas: state whether the proposed move gives coherence, positivity, saturation, or a real arithmetic height estimate. None implies the others automatically.
