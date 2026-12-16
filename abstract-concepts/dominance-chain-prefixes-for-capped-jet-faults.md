@@ -1,0 +1,7 @@
+# Dominance-chain prefixes for capped jet faults
+
+**Carrier.** Keep on each named probe its original length and the residual floor after its individual cap. The two-coordinate partial order controls the erasure search. Along a chain, the prefix of length k minimizes both sums among k choices, regardless of the total budget. Reserve a named nondivisible baseline first when a tame equality witness is required.
+
+**Transfer.** Prefix sums along each chain are discrete convex; their supporting lines give an integer program in three variables per chain. Thus width, not the numerical jet size, controls the bit-complexity. The general unequal-cap problem remains weakly NP-complete. The tame radical predicate can be tested by a large power modulo the prime-to-characteristic part without finding its prime factors. This is a precise algorithmic distinction, not a factorization claim or a separation result for the polynomial hierarchy.
+
+Compare the [named Pascal erasure bank](../concepts/marked-integral-lattice/meet-closed-erasure-two-loss-chain-or-six.md) and the [canonical-pencil query problem](project04-adaptive-canonical-pencil-cover-versus-recovery.md). [Proof and replay](https://github.com/eliottcassidy2000/absolute-shtuka/blob/b82cd162d38d0723595a8c1e69c215f0d7845df7/sources/project04-heterogeneous-jet-dominance-width-fpt-without-factoring.md).
