@@ -1,0 +1,5 @@
+# Signed Collatz table arcs: overlap the cells, not the ring quotients
+
+On signed integer x, assign the outgoing arc the multiplication table mod |4x+1|, using the half/inversion-of-two cell on evens and the −1 cell on odds, with a same-sign representative. The modulus-one table is the zero self-loop. The plus and minus sheets have distinct size labels. Their adjacent tables have no nontrivial common ring quotient, yet their centered literal grids overlap exactly on every centered rectangle whose side radii have product at most half the smaller modulus minus a half. Longer endpoint overlap is the gcd of the initial modulus and the affine word translation. Every finite admissible parity word can run on either sign and then reach any chosen cycle of the same sign. This last statement speaks about finite words, not eventual behavior of a fixed labeled starting integer.
+
+[The construction, exact overlaps, and parity-prefix limit](https://github.com/eliottcassidy2000/math/blob/f18b1ed15f1eae4c60950eff9522219e9cbb019f/research/weil-collatz-signed-multiplication-table-arcs-and-exact-overlap.md)
