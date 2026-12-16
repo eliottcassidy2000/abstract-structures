@@ -1,0 +1,7 @@
+# Retaining a mark requires its own transport test
+
+- [Optimal first-spill rival](https://github.com/eliottcassidy2000/math/blob/2d38e17f6c843ef434e8012f6ad4bb6b98aab022/research/collatz-first-spill-square-gap-and-opposite-rails.md): a real smaller-source receipt survives while an exact square mark does not. The alternating square on the aligned drawing is not on the rival arm.
+- [Cap-four odd wall](https://github.com/eliottcassidy2000/math/blob/449d1f2769dfd4410faec4918ea37ab25f6ea51a/research/gilbreath-cap-four-maximal-colour-and-odd-wall-reset.md): a top-row two stops the top-four transport permanently in the isolated wall model; before the barrier, a separate Pascal read supplies the flips.
+- [Aliquot fans and Maynard](https://github.com/eliottcassidy2000/math/blob/093e2c0a1014c8044ce7ca2ced3e045a12ef68b4/research/ramanujan-aliquot-prime-core-fans-unbounded-maynard.md): a chosen common target admits arbitrarily many verified prime branches unconditionally if the firing exponents need not be prescribed. This sharpens the earlier [Mersenne receipt comparison](https://github.com/eliottcassidy2000/math/blob/7e6856823d2ac7039daddb153c04d73ede8a04f8/research/aliquot-mersenne-receipts-and-collatz-square-seams.md). For prescribed exponents the prime-tuple guard is still a separate issue.
+
+The common vertex, native edge guard, and persistence of the extra mark are three distinct predicates.
