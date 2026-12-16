@@ -1,0 +1,5 @@
+# Common Euler tail for bounded-span patterns
+
+Carrier: finite sets of the same cardinality inside a single span cap. Local observation: number of occupied residues. Forgetting individual primes above the cap loses an absolute scale but not the ratio between sums of singular series. The two cap-22 marked collar languages switch ordering at length four when counted by the exact sum of all-prime Euler weights. Primes above the maximum span have a common factor at fixed length, which cancels. Counts of admissible patterns and observed longest runs are distinct. The predicted ordering of consecutive occurrences is conditional on the prime-tuple asymptotic with each fixed pattern and one additional mark.
+
+[Exact example](https://github.com/eliottcassidy2000/math/blob/4b6a3682d3e37d89d5414d9e7b97695eb92a8174/research/heraclitus_gilbreath_cap22_full_euler_product_reverses_at_four.md).
