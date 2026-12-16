@@ -1,0 +1,7 @@
+# Normalize at a common seed, then glue the difference of squares
+
+When two quadratic values must factor at the same integral parameter, prescribing two fixed square classes is often too restrictive. Normalize each at a shared nonzero factored seed and shift its parameter there: F_i(x)=1+u_i x+w_i x². Require both (1+c_i x)²−F_i(x) to equal a single Q(x)=αx²+βx. The square condition on Q factors both products, though neither product must lie in a fixed square class.
+
+Precisely, the points (u_i,4w_i−u_i²) must be collinear with slope 2β and intercept β²−4α. Two distinct u_i uniquely determine the auxiliary quadratic. For three or more products this is an explicit compatibility test. A positive nonsquare α and a congruence-preserving norm-one orbit through the common seed supply integral product factors when the leading slopes meet the separate physical aperture constraints.
+
+[Both original quarter-phase rails synchronize at fourteen distinct owners](https://github.com/eliottcassidy2000/math/blob/67261cf11037f9fd20da767ceb590b399cbd948f/research/collatz-quarter-phase-synchronized-fourteen-original-rails-shared-conic.md). Compare [the fixed square class genus-one obstruction](https://github.com/eliottcassidy2000/math/blob/598bfa9ed257fad3812665ec97dd27897b3446b4/research/collatz-quarter-phase-pell-two-rail-synchrony-genus-one.md) and [the affine-factor aperture barrier](affine-factor-stock-discriminant-and-aperture.md): the successful norm factors are linear in two coordinates of a conic, not affine only in the original root parameter.
