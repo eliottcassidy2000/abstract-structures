@@ -1,0 +1,5 @@
+# Two small marked tests in Moore degree 57
+
+[Minimum eigenfunction sign support](https://github.com/eliottcassidy2000/math/blob/819faaffb86024218c2dcea9908176d7304474e0/research/ramanujan_moore57_minimal_sign_support_star_remote_components.md): a 50-site sign of a +7 eigenfunction is a 49-leaf star or an induced Hoffman–Singleton board. The star drives an explicit eigenfunction and its other eight branches have components of size divisible by 56. Two anticomplete Hoffman–Singleton boards are precisely the 100-site total-support case.
+
+[397-cell coclique profiles and the 26-cell boundary](https://github.com/eliottcassidy2000/math/blob/a334e7b4a92970a0fbfb3e60251c78fb3ec85a66/research/ramanujan_moore57_grid397_row_column_defect_rigidity.md): sum contact defects separately along both edge-grid foliations. The overlap of their required negative mass leaves only two occupancy profiles. In the 26-site extreme, one corner of a full 5×5 core is replaced by two adjacent outside-strip cells. Both tests are conditional; neither asserts existence or nonexistence. For the prior two-coclique support bound and first negative-core check, follow the source links.
