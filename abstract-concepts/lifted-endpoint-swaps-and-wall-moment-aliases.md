@@ -1,0 +1,13 @@
+# Lifted endpoint swaps, cone extinction, and exact moment aliases
+
+**Objects.** An even-gap walk on a prime wheel, a marked even seam, and the odd left observer of the absolute-difference triangle. The gap path is lifted to integers: two successive arcs may exchange their lengths, fixing both outer endpoints and moving only the middle endpoint.
+
+**Exact operation.** A local exchange must pass two unrelated tests. The new endpoint must be legal modulo the wheel, and the resulting difference cone must die before reaching the seam. Check cone death on a finite integer triangle. Two such edits compose when their active supports cannot be adjacent while both live. All selected edits preserve the complete wall and the gap multiset, not just the residues or the eventual wall state.
+
+**Lost information.** The 13-wheel cap-22 example gives 105 independent bits per 2,048 gaps. Period-spaced choices have polynomial response to gap-position moments, so the Prouhet product masks the first arbitrarily many fixed moments without changing the wall. This is a literal compatibility between an arithmetic path constraint and a cellular-automaton observer kernel. [Exact proof and replay](https://github.com/eliottcassidy2000/math/blob/4c2b18ee37cf772c870837a43cfd7dd1ac93ded9/research/ramanujan-gilbreath-wheel-local-swaps-preserve-entire-wall.md).
+
+**Boundary.** The floating endpoint is not invisible to a larger wheel: on the cap-14 example one swap delays exhaustion mod 19 while advancing it mod 13. Nor does a prime-to-wheel path certify consecutive primes: all skipped sites still need a covering by genuine composite factors.
+
+**Adjacent mechanisms.** [Local edits versus reads](../concepts/local-update-global-read/README.md) separates transmitted data from compulsory raw probes. [Prime-ending circulation](../concepts/prime-ending-circulation/README.md) keeps actual realizable paths instead of just conserved sums. The [marked winding repair formula](https://github.com/eliottcassidy2000/absolute-shtuka/blob/fb70d7aa2d2a9329ca4d8aac0c3104056eb47e44/notes/unit-clock-repair-circulation-and-steiner-cost.md) gives a parallel warning: connector traversals can cancel in the quotient and still cost a physical walk. Here the discarded data affects arithmetic legality rather than travel length.
+
+**Decisive next test.** For named finite primes, a desired omitted residue only constrains which swap options are allowed at each moved endpoint. Can an overlapping replacement bank, rather than a bank entirely after the first failure, extend the actual admissible prefix while keeping the same wall?
