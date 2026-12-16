@@ -1,0 +1,5 @@
+# A conserved carry couples digitwise reserve flows
+
+[Exact algorithm](https://github.com/eliottcassidy2000/absolute-shtuka/blob/eaed1ee617cb78e4b4cca61d2d36325280ffa272/sources/two-anchor-valued-graph-conserved-vertex-carry.md). Carry within a fixed edge and unit type preserves the entire incidence column. Solve one bounded priced divergence problem per digit, and pass only its vertex carry vector. The component sum is determined by the target prefix, so omit one root coordinate per component. This closes the finite carry algorithm even for overlapping cycles, with arithmetic-operation complexity linear in precision at fixed graph and unit menu. It does not bound the bit length of full determinant products or optimize unrestricted shtuka gluing.
+
+Mechanism links: [one-digit reserve circuits](one-principal-digit-ternary-reserve-matroid.md), [shared-edge constraints](../concepts/cut-codes/shared-edge-erasure-two-batch-exact-bmatching.md), [continuation masks](frozen-prefix-mask-zeta-continuation-and-cohort-crossover.md).
