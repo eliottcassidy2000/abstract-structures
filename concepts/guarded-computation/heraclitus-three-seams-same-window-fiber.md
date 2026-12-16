@@ -1,0 +1,3 @@
+# Three seams in one marked window
+
+Combine four local phase lists for three signed comparisons, keeping the common start and the same exact dyadic rung. The only shared odd-prime/table exponent compatibility comes through the low two bits of the 727 and 25 observers. Checking that fiber rather than independently minimizing each comparison gives exact first rungs between 7 and 338. This is address compatibility, not equality of orbit vertices. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/0478f49e3717bf8e0f32c48fd3c34daee9e1a259/research/heraclitus_collatz_same_start_all_three_signed_seams_exact_rungs.md).
