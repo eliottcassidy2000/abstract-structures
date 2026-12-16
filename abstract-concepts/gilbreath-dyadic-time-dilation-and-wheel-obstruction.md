@@ -1,0 +1,7 @@
+# Dyadic duplication preserves first-hit history, not the prime wheel
+
+**Carrier:** a positive even gap tail next to a marked odd wall. **Move:** repeat every tail cell b times. **Mark:** the first unequal wall time and the first eventual full-row agreement, kept separately.
+
+In [the proof and replay](https://github.com/eliottcassidy2000/math/blob/cafb2fc20454d51293edcc8c36d34b6a404813b1/research/gilbreath-exact-dyadic-time-dilation-and-prime-wheel-obstruction.md), the full sampling identity D^b S_b = S_b D holds universally precisely for powers of two. Intermediate cells are disjoint Pascal pulses with the exact integer amplitudes of the next coarse row. Each positive wall time t becomes (t−1)b+1, and stays visible b steps; full-row coalescence has that same exact timing rule. Compare the [one-pulse spatial delay](gilbreath-cap-three-single-contact-dyadic-delay.md) and [the half-lattice's one-time write](gilbreath-half-lattice-pascal-erasures.md): neither changes the entire clock this way.
+
+The cap-six example places a first wall failure arbitrarily late and then erases it, keeping the same mod-4 labels. The cap-14 splice even retains common future labels and mod-8 parity. But b repeated gaps force an arithmetic progression of b+1 labels; survival at each odd prime through b+1 forces that prime into the gap. Finite phase preservation, exact eventual equality, and actual consecutive-prime realizability are distinct tests.
