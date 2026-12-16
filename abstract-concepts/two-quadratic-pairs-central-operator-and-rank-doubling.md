@@ -1,0 +1,5 @@
+# Two named quadratic pairs have one joint central operator
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/0f90f42e14661d51b069343a4c80d4b9b8582fbc/research/frobenius-two-pair-mixed-zero-central-operator.md). The marked generator difference can be squared without losing the simultaneous zero-defect query lattice for *fully complementary* charts. The resulting field-normalized operator is Z₀; the entire lattice of joint zero-defect queries is the ordinary invariant-subspace lattice with ranks doubled. The excluded eigenvalues 0 and Δ mark exactly the cross-chart intersections that would invalidate the reduction. The primary blocks of Z₀, not the independent histograms or the complete pure-rank deck, carry the joint organization.
+
+This connects [marginals vs joint reads](quadratic-mixed-rank-marginals-and-joint-comparison.md) with [the hidden mixed product and comparison maps](../gauss-atlas.md). Relabeling just one pair sends Z₀ to Δ−Z₀, while relabeling both keeps it. This is same-prime finite geometry only.
