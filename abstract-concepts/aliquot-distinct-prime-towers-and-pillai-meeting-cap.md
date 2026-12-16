@@ -1,0 +1,5 @@
+# A second prime driver raises the aliquot meeting cap from two to three
+
+Fix the coprime cores on two prime-power rails, and retain the full divisor sums rather than just the phase. Clearing the denominators turns a common aliquot target into the fixed-sign generalized Pillai equation U p^e−V q^f=D. For distinct primes p,q and D≠0, the Scott–Styer theorem gives at most three nonnegative exponent pairs; if D=0 two valuations pin both exponents. Three is sharp even requiring distinct sources at every receipt: 3·2^e and 5^f meet at 1, 6, and 156. [Proof and exact example](https://github.com/eliottcassidy2000/math/blob/3e943a3edb118f8b3f145c125ef9cf53af7c5256/research/aliquot-distinct-prime-fixed-core-towers-sharp-three-meetings.md).
+
+**Transfer:** A valuation guard prices each marked exponent gap, but to assert a shared vertex retain both actual towers and their offset. The global cap uses a result on a fixed two-base difference; it does not bound all source cores or further aliquot iterations. The example includes exponent zero.
