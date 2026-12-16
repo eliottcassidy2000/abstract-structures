@@ -17,3 +17,5 @@ Radix plus CRT and repeated rounded-time reads solve different error models. Nei
 [Erase registers before retaining a checksum](erasure-seam-cycle-threshold.md): seam unions make odd cycles before any conflicting pair collapses. Distinguish the suffix decision, complete shape, and predecessor response.
 
 [Dual face checks and shared-edge faults](dual-face-shared-edge-faults.md): dual distance measures how many shared faults can fake a pair; independent read distance is a different resource.
+
+[Pool compatibility and feedback timing](https://github.com/eliottcassidy2000/math/blob/7b1feb113290d4ac45cbfef01adb8641c3d236e0/research/ramanujan-gilbreath-cap30-minimum-pool-compatibility-and-early-feedback.md): a minimum set of available static taps need not support a minimum-depth policy with a prescribed basis or late-feedback architecture. At a sphere-tight prefix, possible single faults must pair by nonzero syndrome. A physical depth common to every eligible late prefix can be erased adversarially, even when each prefix by itself has enough two-way backup separators. This is an intersection-of-certificates obstruction, not a Hamming-distance obstruction.
