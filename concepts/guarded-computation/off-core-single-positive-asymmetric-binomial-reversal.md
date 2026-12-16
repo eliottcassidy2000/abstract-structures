@@ -1,0 +1,8 @@
+# One positive off-core flag: asymmetric binomial reversal
+
+**Object.** Two protected CRT endpoints, two retained sites controlled by separate primes, and one excluded site that can clear in either prime. At one prime the excluded positive hit implies a retained hit; at the other it rules out that prime's retained hit.
+
+**Exact read.** With primes 5 and p and endpoints 0 and 5p, choose the included residues ((1,0)) and ((0,b)) with (b
+e0,1), and excluded residues ((1,1)), in the order ((p,5)). After an excluded clear the two included marginals are (4/(p+2)) and (1/(p+2)), with joint equal to the smaller. The same-mean binomial underprices joint clearance by (4(p+2)/25), unbounded while both marginals shrink. The sign survives the clean tail; it is not a uniform claim for arbitrary later active primes.
+
+**Contrasts.** The [equal-marginal cycle](off-core-crt-read-cycle-sharp-binomial-failure.md) forces two extreme outcomes, and does not describe this three-state posterior. The [one-flag safety theorem](https://github.com/eliottcassidy2000/math/blob/9b0b02cc717515f6c344a8f11053f934aa791c4d/research/littlewood-gilbreath-one-off-core-flag-two-site-all-tail-bound.md) is specific to the leading cap-83 core. [Literal construction and proof](https://github.com/eliottcassidy2000/math/blob/389d94feb30840eac2070faedbe8318c0978d4e5/research/gilbreath-designed-single-off-core-flag-unbounded-binomial-reversal.md). A clear/not-clear observation may turn a product of legal CRT choices into a union; it is not evidence of a prime packet.
