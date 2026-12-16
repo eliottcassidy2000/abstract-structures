@@ -1,0 +1,110 @@
+# Moore-57: the two shores of a double star must balance
+
+**Conditional on a degree-57 diameter-two Moore graph.** For a balanced 28|28 mark on its rooted branches with all mixed exchange counts even, no nonstar tree on at most eleven vertices can be a connected component of the mixed-matching support. The last small-tree survivor of the named-route congruences is a double star with 7 and 1 leaves. It fails the exact Gram commutator. Under the same parity hypothesis, the combined commutator, carry and sibling-degree screen permits no double star on fewer than 14 branches; at 14 its only candidate has 7 and 5 leaves. These are obstructions to support components, not a Moore-57 nonexistence proof.
+
+Use the [named route parity](https://github.com/eliottcassidy2000/math/blob/c2e73812bb507ea7e15faadbc14a67eca8dd4000/research/moore57-four-branch-mixed-path-parity-veto.md), the [two-carry law](https://github.com/eliottcassidy2000/math/blob/4e9fe245e817e5e810066aab472bf02dec2ceedb/research/moore57-balanced-matchings-two-carry-parity-gate.md), and the [double-star center-pair congruence](https://github.com/eliottcassidy2000/math/blob/1adf599e635f60ba0ea5e35b4f4d1050f804c0b7/research/moore57-no-star-forest-mixed-support.md). The neighboring [atlas projector card](https://github.com/eliottcassidy2000/abstract-structures/blob/ca51ab156e3989db12475dbac5062d6c80eb4b46/abstract-concepts/moore57-three-branch-conjugate-cancellation-floor-forty-four.md) keeps leakage modes distinct from sign letters. Here the additional marks are the two named sibling sets.
+
+## The local leaf rule
+
+Let A be the signed compression and G=56I−A−A² the leakage Gram. Clean correlations are ±1; mixed correlations in a tree component can all be made positive by flipping vertex sign lines. Any mixed tree component with fewer than 57 branches has connected far graph for the two-carry test **if the whole mixed graph is disconnected**, which is automatic in that situation. Tree-component mixed edges lie in no triangle. The second carry uses the hypothesis that all mixed exchange counts are even; this hypothesis is automatic if the whole mixed support is triangle-free and has connected far graph. The unconditional-in-the-mark Gram inequalities below require neither that hypothesis nor the carry.
+
+In the even-count case the two-carry theorem makes each tree correlation equal to a/7, a in {1,3,5}. All leaf correlations in a nonstar tree component have the same absolute value, without using carry. For siblings the only nonclean route between them is via their common parent; its correlation must be ±1 since the other 55 terms sum to an odd integer. Their transported signs agree after the positive normalization. For different parents, only the two routes through those parents are nonclean, and their two magnitudes are strictly less than one. Their signed sum must be an even integer, hence zero, giving equal incident magnitudes.
+
+For any pair with no common tree neighbor the rational correlation identity reduces, in the even-count case, to the sum of the direct mixed numerator plus the signed numerators of the one-mixed routes being zero mod 7. Enumerating these finite gates on each unlabeled tree leaves only the stated 7+1 double star among nonstars through eleven vertices. The replay constructs trees by adding a leaf and identifying rooted parenthesis forms. This is a necessary-test census, not a census of actual completions.
+
+## Two exact diagonal equations
+
+Let the adjacent centers be b,c with k and l positive leaves. Orient all mixed correlations positively as above; write α for the common leaf correlation, β for the center-edge correlation, γ=1−α² and η=1−β². For each pair of opposite leaves the two exceptional routes cancel. Thus every left leaf has one common clean sign u to c and every right leaf sign −u to b.
+
+In the plane spanned by the normalized sum of left leaves and the coordinate c, the Gram block has diagonals kγ and lγ+η and off-diagonal √k h_L. Here h_L is the inner product of the common left-leaf leakage at b with the center-c leakage at b. This plane is G-invariant: the Gram block on the other side uses the right-leaf sum and b, sibling differences lie in the kernel, and all external components have disjoint mixed targets. The projection of A onto this plane has diagonal entries A_L,0 and off-diagonal √k u, where A_L is the average signed row sum inside the left sibling set. Since AG=GA and this plane reduces G, their compressed matrices commute. Likewise for the other plane. The two off-diagonal equations are
+```
+A_L h_L = u ((k−l)γ−η),
+A_R h_R = −u ((l−k)γ−η).
+```
+No modular hypotheses were used. For k≥l, Cauchy gives |h_R|≤√(γη) and |A_R|≤l−1, so with x=√(η/γ)>0,
+```
+k−l+x² ≤ (l−1)x,   hence  k−l ≤ (l−1)²/4.
+```
+In particular a one-leaf shore is impossible, eliminating the last small-tree candidate under the carry hypothesis. It is also impossible for a spanning double star, independently of any far graph hypothesis.
+
+## The integer refinement (even-count case)
+
+Let α=a/7 and β=t/7, a,t in {1,3,5}. The center-pair condition is t+(k−l)au=0 mod 7. For a left leaf, compare it with b: the nonclean terms are the direct α, one α for each clean sibling sign with that sign, and βu. Combining with the center-pair condition gives 2r≡l mod 7 for its number r of negative sibling signs. The right side gives 2r'≡k. The *sum* of those degrees on each side is even, since each is a degree sum of a simple undirected graph. The left signed average equals k−1−2(sum of its negative degrees)/k; similarly for the right.
+
+For the pair left leaf and c, one two-mixed route has correlation αβ+h_L, the l one-mixed routes have signed total αq with q≡l mod 2, and the other 55−l clean terms sum to an integer of that parity. Thus 49h_L≡7−at mod 14 (α has odd numerator). Likewise for h_R. Now apply the two equations with integer numerators and Cauchy. Through all nonspanning component sizes there are 78 ordered size pairs k≥l that survive these necessary gates; the sole pair k+l<15 is (7,5), with (a,t,u)=(1,5,+1). This does not assert actual realizability of that remaining component.
+
+## Replay
+
+```js
+function type(N){const f=(x,p)=>'('+N[x].filter(v=>v!==p).map(v=>f(v,x)).sort().join('')+')';return N.map((_,i)=>f(i,-1)).sort()[0];}
+function screen(N){
+ const n=N.length, edges=[],cleans=[], tests=[], leaf=[], eid=Array.from({length:n},()=>Array(n).fill(-1)),cid=Array.from({length:n},()=>Array(n).fill(-1));
+ for(let a=0;a<n;a++)for(let b=a+1;b<n;b++){
+  if(N[a].includes(b)){eid[a][b]=eid[b][a]=edges.length;if(N[a].length===1||N[b].length===1)leaf.push(edges.length);edges.push([a,b]);}
+  else{cid[a][b]=cid[b][a]=cleans.length;cleans.push([a,b]);}
+ }
+ for(let a=0;a<n;a++)for(let b=a+1;b<n;b++){
+  if(N[a].some(c=>N[b].includes(c)))continue;
+  let terms=[];for(const z of N[a])if(z!==b)terms.push([eid[a][z],cid[z][b]]);for(const z of N[b])if(z!==a)terms.push([eid[b][z],cid[z][a]]);
+  tests.push([eid[a][b],terms]);
+ }
+ const q=edges.length,fixed=new Set(leaf), rest=edges.map((_,i)=>i).filter(i=>!fixed.has(i)), vals=[];
+ for(let u of [1,3,5])for(let z=0;z<3**rest.length;z++){
+  const x=Array(q).fill(u);let v=z;for(let i of rest){x[i]=2*(v%3)+1;v=Math.floor(v/3)}
+  if(tests.every(([i,t])=>{const a=t.map(([e])=>x[e]);let s=new Set([i<0?0:x[i]]);for(let k of a)s=new Set([...s].flatMap(z=>[(z+k+7)%7,(z-k+7)%7]));return s.has(0)})) vals.push(x);
+ }
+
+ const wins=[];
+ for(const x of vals){
+  const use=Array(cleans.length).fill(0);for(const [i,t] of tests)for(const [e,c] of t)use[c]++;
+  const order=cleans.map((_,i)=>i).filter(i=>use[i]).sort((a,b)=>use[b]-use[a]);
+  const s=new Int8Array(cleans.length);
+  const go=k=>{
+   if(!tests.every(([i,t])=>{let Z=1<<(i<0?0:x[i]); for(const [e,c] of t){let a=x[e], z=s[c]; if(z>=0) var P=((Z<<a)|(Z>>(7-a)))&127;else var P=0;if(z<=0)P|=((Z>>(a))|(Z<<(7-a)))&127; Z=P;}return Z&1;}))return false;
+   if(k===order.length)return true;
+   const a=order[k];s[a]=1;if(go(k+1))return true;s[a]=-1;if(go(k+1))return true;s[a]=0;return false;
+  }; if(go(0))wins.push([...x]);
+ }
+ return [N.map(x=>x.length).sort((a,b)=>a-b).join(''),edges,wins,vals.length];
+}
+
+let T=new Map([['()', [[]]]]), survivors=[], counts=[];
+for(let n=2;n<=11;n++){
+ const R=new Map;
+ for(const G of T.values())for(let i=0;i<G.length;i++){
+  const N=G.map(a=>a.slice());N[i].push(N.length);N.push([i]);R.set(type(N),N);
+ }
+ T=R;if(n<4)continue;counts.push(T.size);
+ for(const [k,N] of T){
+  if(N.some(v=>v.length===n-1))continue;
+  const [d,e,w]=screen(N);if(w.length)survivors.push([n,d,w]);
+ }
+}
+if(String(counts)!=='2,3,6,11,23,47,106,235')throw Error(counts);
+if(JSON.stringify(survivors)!=='[[10,"1111111128",[[1,1,1,1,1,1,1,1,1],[3,3,3,3,3,3,3,3,3],[5,5,5,5,5,5,5,5,5]]]]')throw Error(JSON.stringify(survivors));
+
+
+function allowed(k,l,a,t,u){
+ const g=49-a*a,h=49-t*t,R=[];
+ function shore(n,m,sign){
+  const residue=(4*m)%7;
+  if(residue>=n)return false;
+  const max=residue+7*Math.floor((n-1-residue)/7);
+  for(let sum=n*residue;sum<=n*max;sum+=7)if(sum%2===0){
+   const avg=n*(n-1)-2*sum; const rhs=n*sign*((n-m)*g-h);
+   for(let H=-Math.floor(Math.sqrt(g*h));H*H<=g*h;H++){
+    if((H+a*t-7)%14===0&&avg*H===rhs)return true;
+   }
+  }
+  return false;
+ }
+ return shore(k,l,u)&&shore(l,k,-u);
+}
+const hit=[];
+for(let l=1;l<=27;l++)for(let k=l;k+l<=54;k++){
+ let w=[];for(let a of [1,3,5])for(let t of [1,3,5])for(let u of [-1,1])
+  if((t+(k-l)*a*u)%7===0&&allowed(k,l,a,t,u))w.push([a,t,u]);
+ if(w.length)hit.push([k,l,w]);
+}
+if(hit.length!==78||JSON.stringify(hit.filter(x=>x[0]+x[1]<15))!=='[[7,5,[[1,5,1]]]]')throw Error(JSON.stringify(hit));
+```
