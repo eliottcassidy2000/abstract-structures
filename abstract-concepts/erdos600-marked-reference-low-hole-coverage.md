@@ -100,3 +100,46 @@ for(const [a,b,xlo,xhi] of [[14,17,142,162],[15,16,137,165]]){
 }
 if(JSON.stringify(got)!==JSON.stringify(expect))throw Error(got);
 ```
+
+## Coupling cardinality, aggregate holes and link width: 14 records remain
+
+On the last isolated (15,16,31) page the 48-record screen can be tightened to **14 records, with upper bound 652**. For each n use the n lowest-hole columns, not a separately estimated number below one fixed threshold. Put h for the largest hole count in that group, and sort the reference lower bounds ℓ_1≤⋯≤ℓ_b. The actual column counts sorted in the same order necessarily dominate these sorted lower bounds. Therefore for the given h:
+```
+ℓ_n ≤ h,   sum_{j<n} ℓ_j + h + sum_{j>n} max(h,ℓ_j) ≤ H,
+S_n ≤ min(nh, H−sum_{j>n} max(h,ℓ_j)),
+```
+where S_n is the group's total holes. Branch over h only inside this local upper calculation; take the largest S_n for the mandatory minimum n·a−S_n on ordinary-plus-reference usage of the group.
+
+For one link with u touched rows, q degree-one and j degree-two columns in this group require q lower hole demands u−1 and j demands u−2. Among the first n reference lower bounds, assigning larger demands to larger baselines minimizes the sum of the coordinatewise maxima: swapping a larger demand away from a smaller baseline cannot increase this sum. Put the degree-one demands on the q largest baselines, the degree-two demands on the next j, and check their total against the S_n cap at the **same h**. Then maximize 2j+q over feasible h and over q≤2v−e, j≤e−v, q+j≤n. This is an upper bound on link coverage even without knowing the actual orders of the columns. As before, subtract the maximal reference contribution from the mandatory minimum. Score both axes separately in the exact rational dual.
+
+The intermediate version that uses only h_max and one pooled S_n, and does not charge reference baselines against the per-link demands, leaves 24 records. Coupling the actual h with the sorted demands leaves these 14:
+```js
+const remaining=[[143,8,9,11,61,649],[144,8,9,11,61,650],[144,8,9,12,60,650],[145,8,9,12,60,651],[146,8,9,13,59,649],[146,8,9,14,58,649],[146,8,9,15,57,649],[147,8,9,14,58,650],[147,8,9,15,57,650],[147,8,9,16,56,650],[148,8,9,15,57,652],[148,8,9,16,56,652],[149,8,9,16,56,650],[150,8,9,12,60,650]];
+```
+
+To replay, in the marked low-hole verifier add the following valid constraints. The engine and the original thresholds remain unchanged. Enumerate n from 1 through bb in each orientation; compute [B,L,S0] with `lowJoint`, drop the empty B, set h=B.at(-1)[0], s=max of all paired S values in B, and substitute `capJoint` for the low-set cap. Use `min=max(0,n*aa-s-cap(UU,VV,E))` and the usual cap deficit charge `2*n-cap` with budget `2*n*(c-1)-min`. Run on the 48 previously surviving records and keep caps >648. This uses the exact same integer verification of prices.
+```js
+function lowJoint(aa,bb,n,H,UU,VV,E){
+ const L=Array.from({length:bb},(_,j)=>j<2*VV-E?UU-1:j<VV?UU-2:0).sort((a,b)=>a-b);
+ const bounds=[], first=L.slice(0,n-1).reduce((x,y)=>x+y,0);
+ for(let h=L[n-1];h<=aa;h++){
+  const tail=L.slice(n).reduce((x,y)=>x+Math.max(h,y),0);
+  if(first+h+tail<=H)bounds.push([h,Math.min(n*h,H-tail)]);
+ }
+ return [bounds,L.slice(0,n),L.slice(0,n).reduce((x,y)=>x+y,0)];
+}
+function capJoint(n,bounds,L,S0,u,v,e){
+ let ans=0;
+ for(const [h,S] of bounds)for(let j=0;j<=Math.min(n,e-v);j++){
+   if(j&&u-2>h)break;
+   for(let q=0;q<=Math.min(n-j,2*v-e);q++){
+    if(q&&u-1>h)break;
+    let cost=S0;
+    for(let s=n-q;s<n;s++)cost+=Math.max(0,u-1-L[s]);
+    for(let s=n-q-j;s<n-q;s++)cost+=Math.max(0,u-2-L[s]);
+    if(cost<=S)ans=Math.max(ans,2*j+q);
+   }
+ }
+ return ans;
+}
+```
