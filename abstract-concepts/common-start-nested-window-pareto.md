@@ -1,0 +1,3 @@
+# Score two nested windows without moving the start
+
+Protect twelve named endpoints, keep one CRT residue, score the old and full windows separately. The sharp cap-73 frontier is (45,54), (46,53), (47,51), with 1,26,8 classes. Separate optima (45,51) cannot be combined even though many old-optimal starts already protect the new endpoint. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/05f98d480f2c28cdb34375a9aa940a5d95e85e08/research/gilbreath-shift-thirty-common-start-cap73-pareto.md). Compare common-start versus independent-start restrictions before reading off a joint budget. This is divisor coverage, not actual primality.
