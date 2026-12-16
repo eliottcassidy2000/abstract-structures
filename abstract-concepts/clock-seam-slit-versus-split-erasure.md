@@ -1,0 +1,3 @@
+# Clock slit versus split erasure
+
+Carrier: complete cycle of label cliques; each adjacent seam is initially complete. Operation: delete comparisons and test a monotone carrier, a simple winding-one cycle, or named integral basis. At the minimum seam budget a split loses only the monotone carrier; one zero-step edge recovers winding and the basis. A full slit kills winding, while an isolated vertex may kill the full lattice without affecting winding. The surviving residue labels alone forget which mechanism occurred. [Proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/98d76ddcc8a90b25a3f932c04fb6dabe79021fb5/notes/heraclitus_marked_clock_sharp_slit_erasure_threshold.md).
