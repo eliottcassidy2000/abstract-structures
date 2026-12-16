@@ -1,0 +1,7 @@
+# Moore half-fibers: a local windmill veto forces a sparse subdivision
+
+[Proof on math main](https://github.com/eliottcassidy2000/math/blob/3c2175f49b58b6104ee93f6592324857ec08cf0b/research/ramanujan_moore57_clean_half_fiber_floor_thirty_seven.md). Conditional on a degree-57 Moore graph: with any clean branch, at least 37 marked 28|28 matchings mix. The all-affected case is separate.
+
+**Transfer recipe.** At a clean anchor, obtain a pointwise sum constraint rather than just an aggregate defect. In a degree-four windmill, matching two opposite pair sums first kills the within-pair correlation. Then exact route-count parity forces every cross-pair correlation to be ±1, contradicting the within-pair zero. Charge surviving paired incidences by twice the excess over degree three. At the boundary the only clean support is a subdivision of a cubic multigraph. Compare its row-sum leakage bound with the fractional projector trace to reject it.
+
+**Read alongside:** [clean-compression binary word](moore57-balanced-halves-32-seam-clean-compression-veto.md), [Berggren / Rule 90 marked gluing](berggren-tetrahedron-and-pentagonal-rule90-gluing.md), [Gewirtz pair shells](clebsch-gewirtz-pair-shell-golay-flag-bridge.md), and [antipodal CRT blind trades](antipodal-parity-in-crt-blind-trades.md). The analogy is about keeping marked slots and comparing integer and binary summaries, not an identification of graphs or of proof hypotheses.
