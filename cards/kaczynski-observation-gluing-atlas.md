@@ -53,6 +53,9 @@ A card is a transferable operation with a scope limit, not a conjecture renamed 
 
 | C13. First hit with mixed marks | Keep a common left offset, but test the actual cone across the change of mask. First-hit transfer and wheel coverage are separate tests. | Modulo 3 and a unit filler, two distinct steps force one full mask and one alternating mask. A near-primorial scale makes the full tuple admissible without realizing it as consecutive primes. [Proof](https://github.com/eliottcassidy2000/math/blob/5b99766fc40575aff75e4738d2381b06cdc25d47/research/gilbreath-mixed-pascal-seam-near-primorial-scale.md) |
 
+| C14. Pairwise repeated-edge budget | If many induced matching rectangles must share a physical edge pairwise, count the shared uses before optimizing individual rectangles. Preserve reference components when deriving each overlap. | In the size-31 Schläfli page every pair of induced 8-by-8 matchings reuses an edge, but one edge can serve only one pair. The cap of nine holds even if the independent reference budgets admit fourteen. [Proof](https://github.com/eliottcassidy2000/math/blob/ef1b627513fbd9228a67a4105f2ef86400e165f2/research/erdos600-order62-size31-closed-reference-shape-and-matching-cap.md) |
+| C15. Tilted endpoint budget before the carry | Keep the endpoint cost in the tilted one-large-part convolution, and then apply the carry chart only on the surviving bounded-surplus states. | Exponential endpoint tail is not cancellation of the signed carry; the exact high-address extension mask need not have any smaller period. [Proof](https://github.com/eliottcassidy2000/math/blob/03e37b81aba9a4fe70af5ce2fb12328fa9e95e42/research/collatz-first-hit-endpoint-budget-local-law.md) |
+
 ## Transfer rules
 
 - For Ramanujan or shtukas: state whether the proposed move gives coherence, positivity, saturation, or a real arithmetic height estimate. None implies the others automatically.
