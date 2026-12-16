@@ -1,0 +1,5 @@
+# Rooted directed circles at a moving boundary
+
+In the positive Collatz graph, collapse all vertices above N into one boundary point while keeping arrows. A directed circle through n and the boundary means exactly that the orbit of n exits the cutoff. One such circle is a finite first-exit witness; escape needs the same rooted mark at every cutoff. The incoming reverse ray is supplied by doubling. The outgoing path must be followed in its original order, so unoriented homology or an unlabelled cycle count cannot replace the test.
+
+[Proof and the three concrete pairs](https://github.com/eliottcassidy2000/math/blob/90547756b13bd021bdd3b2cf0c02693b37093260/research/collatz-directed-boundary-circles-and-smooth-descent.md). The 31 orbit produces boundary circles up to cutoff 4615 and no longer at 4616. A proper smooth height with strict decreases on the marked Collatz edges is equivalent to Collatz on any marked smoothing. Mere atlas replacement yields no such height. For the tournament comparison, separate the intrinsic reachability topology from the marked continuation through stage maps, just as in the horned-sphere gluing atlas.
