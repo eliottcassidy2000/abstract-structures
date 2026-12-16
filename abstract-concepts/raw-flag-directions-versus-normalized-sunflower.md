@@ -1,0 +1,5 @@
+# Normalizing the center can change which faults are cheap
+
+Two conflicting worlds have separate directional difference counts. Fixed separation against f false alarms, g hidden losses, e erasures requires the sum of their excesses over f+g to exceed e. Hence for a pair-generated conflict system fixed width only sees f+g. Feedback sees the directions, since it spends different error registers based on physical replies.
+
+In the pinned shift-15 561-reserve banks, one missing report and two directional errors cost 8, 10, or 12 adaptive reads as the number of hidden losses rises, versus 13 fixed. The selected 562 bank costs 6 adaptive and 7 fixed under any of these splits. [Raw word census](https://github.com/eliottcassidy2000/math/blob/1880b5e70f0a83d2801527c1315b099e60a689f8/research/gilbreath-shift-fifteen-raw-directional-flag-frontier.md). The normalized [sunflower read law](https://github.com/eliottcassidy2000/math/blob/a5ede7ce68fd1a3c33bb5531f3607883a1c0d866/research/centered-sunflower-asymmetric-errors-and-located-erasures.md) is separate; do not complement physical bits without carrying their error directions.
