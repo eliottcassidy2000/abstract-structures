@@ -1,0 +1,5 @@
+# Sublinear Newton repair, with named quotas
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/0729b65cb6d9d8c6ecef2e30ca34ac67bdd0408f/research/gilbreath-newton-saturation-with-named-slab-quotas.md). This localizes the [reserve–refit method](reserve-refit-round-newton-interior-saturation.md). Reset the rounding discrepancy at every integer-quota slab boundary; the global prefix error never accumulates across slabs. A repair interval of length L can buy grade k at size L^k per large switch. Paying O(b^k) worst-case residual therefore needs O((b/L)^k) large switches; all fine digits cost O(log L). For fixed degree r this yields a sufficient margin of order [log L+(b/L)^r]/L entirely in the repair slab, even if every other slab is rigid.
+
+**Failure case:** one selection per adjacent pair, with the number of pairs 2 mod 4. The quota slice's exact fractional center has an odd increment in the second Newton coordinate relative to the lower sites. Every allowed integral move changes it by an even number. Removing the quotas loses the obstruction.
