@@ -1,0 +1,3 @@
+# Moore grid binary form and odd rank parity
+
+The saturated negative eigenspace of the zero-row/column edge grid is even unimodular at two, and its determinant contains both odd gluing ranks. An elementary plane decomposition at two shows that the ternary rank of the full shifted adjacency is odd and that the quinary rank parity reads the binary Arf invariant. The latter is independent of the marked edge. [Proof](https://github.com/eliottcassidy2000/math/blob/24ad28e5fb5816305d3d08dbbf7430127bfcd52d/research/weil-moore57-binary-form-odd-prime-rank-parity.md). These are compatibility tests, not an exclusion of degree 57.
