@@ -1,0 +1,9 @@
+# Equal tape counts and named Pell fibers
+
+In the [sharp Collatz two-landing test](https://github.com/eliottcassidy2000/math/blob/e026677577df820215da51e614039cf4100817ca/research/ramanujan-collatz-two-fresh-square-joins-sharp-horizon-32.md), the guard has three levels: the inverse tapes must accept one common seed, the two square roots must solve one common norm equation, and the resulting integer parameter must replay the actual first meetings. Passing either projection is not a substitute for the next level.
+
+At the jth shortcut landing on the initial all-odd prefix, a reverse tape of length l with h odd inverses gives raw-sum slope (3/2)^j(1+2^l/3^h). Consequently equal (l,h) at two consecutive landings chooses the fixed Pell discriminant 6, while reordering the tape changes the norm constant, legality cylinder, and root marks. This is a reusable split: count statistics classify the ambient quadratic equation; order statistics still determine which integer fibers survive.
+
+The complete horizon-31 bank leaves three common seed cylinders. Non-square coefficient ratios at the primes 41, 43 and 773 exclude them at their second powers. At 32 there is an actual pair with equal (l,h)=(32,21). On rung seven, the marked norm has two positive-root orbits, with sixteen exact exponents per orbit modulo the common period. This is not a general Collatz descent law.
+
+Useful neighbors: [raw square phase fence](collatz-raw-square-sum-phase-fence-and-aliquot-test.md), [joint Pell test](https://github.com/eliottcassidy2000/math/blob/4ff009760985a35a2d2fb0b63c054d0370088ecf/research/collatz-simultaneous-raw-square-joins-pell-test.md). When transferring this to a different inverse graph, preserve the named landing, intercept, and seed congruences instead of just the ratio of the slopes.
