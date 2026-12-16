@@ -9,3 +9,5 @@
 **Transfer:** one trusted read moves all remaining residues into a common kernel. Optimize the new read in that *same* quotient rather than normalizing each place separately; the saving is one dimension in the electrical/coding bank and in the primitive height exponent. A field change does not independently change the rank of a fixed probe matrix.
 
 **Boundary:** coefficient height does not bound the trace-dual basis or the actual divisor arithmetic height. No Frobenius descent is implied.
+
+**All shared ranks:** [the complete fixed-mark exponent and congruence/fault law](https://github.com/eliottcassidy2000/absolute-shtuka/blob/ead855aca94c956e8435a0ea954fb3af546fdcc8/sources/project04-joint-trace-height-complete-grassmannian-and-fault-law.md) count short bases on both sides of the rational Grassmannian. A bad polar vector fixes one normal-space direction, costing a factor (R^d) in the candidate count. A fixed prime bank preserves the exponent through simultaneous inverse-image tests; an outer error code changes only the effective read rank.
