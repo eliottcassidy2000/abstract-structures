@@ -1,0 +1,7 @@
+# Anchored arithmetic cuts do not pay for alphabet size
+
+**Operation:** compare residues for equality across a physical host but ask only whether all labels agree. A constant labeling matches a transcript with at most s positive reports under s lies. Given a competing m-color labeling at distance d, isolate each color in turn, producing m binary cuts. Their report distances sum to (m−2)p+2d for p positive reports. Therefore whenever p,d≤s, at least one binary cut is a rival. This is exact for adaptive as well as fixed zero-testing, including a marked anchor; it is not label reconstruction.
+
+**Collatz use:** retain the initial integer and terminal dyadic divisibility guard, compute residue defects using wedge products and the affine intercept, and lift from residue to integer using a separate certified height. A fixed residue wheel can certify a false descent; adding more loop tests at that same precision cannot fix it. A sparse cubic graph can protect the anchored comparison reports from one lie where degree-two cycles cannot.
+
+[Proof, explicit counterexample, receipts and replay](https://github.com/eliottcassidy2000/math/blob/c67b5ade63a6c464c89dc1977d5d3ed6d9cd3d6c/research/collatz-anchored-wedge-arithmetic-cut-certificates.md). See also the [mixed carry chart](figurate-four-zero-grid-curried-gilbreath-carry.md) for the distinction between a projected comparison and its actual integral lift.
