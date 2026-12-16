@@ -1,0 +1,3 @@
+# One-tile suspension with alternating transpose
+
+A full-width strip of area 1/(m+1) and a transposed, vertically compressed copy of an m-tile square preserve equal area and add exactly one tile. The dimension recurrence h→1/((m+1)h) has injective oriented heights and gives pair-product recurrence S→[m/(m+1)]/S. The exceptional interval moves monotonically. If a pair leaves it, it never returns, and newborn pairs cannot enter. Three exact seed pair trajectories certify the [entire integer tile-count spectrum n≥42](https://github.com/eliottcassidy2000/math/blob/main/research/mondrian-integer-perfect-square-for-every-tile-count-at-least-42.md).
