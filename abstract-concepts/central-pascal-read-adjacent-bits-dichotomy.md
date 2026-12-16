@@ -1,0 +1,5 @@
+# The middle Pascal read is either inside the apex support or disjoint
+
+For scale s the supports in question are the submasks of 3s and the translate by s of the submasks of s. Their overlap is the entire translated set iff s has no adjacent 1 bits, and empty otherwise. The shortest proof adds complementary addresses s+j and s+(s−j): at the first pair of adjacent set digits both sides must carry or already collide; two carries then collide at the next zero.
+
+This counts the exact value of the central mark for individual-read recovery on an arbitrary two-value alphabet. It also explains why the central mark alone is not a reliable quantitative proxy on general integer inputs. The helpful scales are counted by a path-independent-set Fibonacci number, while weighting each chosen digit by 2 gives mean savings tending to 4/3 across a dyadic cohort. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/2b795da1fdbdda9be8cbf20445421011294abd53/research/ramanujan-gilbreath-central-pascal-support-no-adjacent-bits.md).
