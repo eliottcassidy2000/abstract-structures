@@ -1,0 +1,3 @@
+# Extremal capped-run halo guard
+
+**Carrier:** an admissible offset set of maximum size with a fixed upper gap cap. **Test:** add any missing position inside the interval or one cap beyond it. The augmented set is nonadmissible. **Preserves:** an exact small-prime composite certificate once marked sites are prime above the wheel. **Forgets:** existence of a simultaneous prime translate. In the cap-twelve family primes through 61 cover the entire halo and leave exactly 64 start classes. [Proof](https://github.com/eliottcassidy2000/math/blob/f121ba8b721a9ddc300c787cbdf8f383ce9d69ff/research/heraclitus_gap_twelve_165_ceiling_and_64_start_classes.md).
