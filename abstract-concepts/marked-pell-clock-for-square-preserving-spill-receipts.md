@@ -1,0 +1,5 @@
+# Two scalar clocks return together without returning the square roots
+
+A named Collatz rival has an affine seed formula in m. Requiring m and a fixed translate of the rival to be squares turns it into a Pell sector d∈{1,2,3,6}, with residue checks on both integer coordinates. In a nonsquare sector each guard is periodic on finitely many unit orbits, and a surviving phase repeats indefinitely if the height inequality is eventually feasible. [Exact compiler and clock table](https://github.com/eliottcassidy2000/math/blob/ad13cf5d9c7285d510aae229345908afa6b34e66/research/collatz-square-spill-pell-receipt-and-four-exact-clock-orders.md).
+
+The marked primitive root periods at 41/641 are respectively 5/320, 14/642, 42/642 in sectors 2,3,6. Each extra local digit multiplies period by the prime. This separates the familiar scalar 9/8 return (five at both primes) from the return of two linked square roots. The phase test is exact for a fixed word, not an existence claim over all words.
