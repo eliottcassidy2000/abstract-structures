@@ -1,0 +1,7 @@
+# Donor carry mass as weighted closure
+
+In a fixed fractional orbit of x_v=B x_u−ε_uv, threshold bits for integer carries form an implication poset. The sum of the arc labels has one coefficient per carry: B times physical out-degree minus physical in-degree. It is modular under meet and join, but an unweighted cap can break both operations in the same strongly connected orbit. For B=3, four independent carries of weights 8,8,−1,−1 give a witness: at increment cap 15, the two positive singletons lose their union, and the two positives with either negative lose their intersection.
+
+A cap's *feasibility* is still a weighted closure question: sum the signed label coefficients on collapsed implication components, put a prohibitively large cut capacity on every implication, and solve one cut. Do not confuse optimization with counting low-mass lifts. If arc weighting is allowed, a positive circulation replaces the two degree terms with the same weighted degree and makes every carry coefficient nonnegative, so sublevels recover meet closure. Neither weighting nor cutting provides the missing Lean descent comparison.
+
+[Construction and proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/e14e216b9af128b65089e8586b8a00c622161324/sources/bombieri-lang-donor-mass-caps-neither-lattice-operation.md). Compare [bounded integer lifts of residue paths](bounded-integer-lift-of-residue-paths.md): a fractional quotient does not price the physical lift.
