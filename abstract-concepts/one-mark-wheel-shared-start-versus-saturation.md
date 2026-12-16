@@ -1,0 +1,5 @@
+# Two nonempty start fibers can be disjoint
+
+At the saturated one-mark prime wheel p=R+k−1, additive interval expansion forces the legal nonzero period return to be +1. It leaves a singleton start fiber, and the zero-return block visits its omitted residue. Hence separate starting residues do not glue, even though the two residues are independently admissible. A common start is possible exactly above saturation. For the one-mark Pascal construction, the dyadic width doubles with independent starts only when p+1 is twice or three times a power of two; it never doubles with a common start.
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/3c5d02b60cf6fe8c89322ec6bbacf290cdff114e/research/gilbreath-pascal-one-mark-shared-start-and-saturation-rigidity.md). This compares two alternative blocks starting at the same read. Adjacency is a different glue constraint, and neither condition proves realization by consecutive primes. Related archive moves: adaptive preservation of a shared gap, carried signs in a negabinary Smith interval, and staircase contact multiplicity.
