@@ -1,0 +1,3 @@
+# Virtual denominator clearance as a first-hit invariant
+
+[Collatz construction](https://github.com/eliottcassidy2000/math/blob/edc61a8820ef5a4a66115a0fe6fb1b6a02906f2a/research/heraclitus_collatz_valuation_two_exit_unbounded_join_delay_table_boundary.md). Carrier: affine inverse words on 3-adically guarded targets and a virtual dyadic start. Separate legal division by three from disappearance of the dyadic denominator. The first integral virtual point is an exact constraint on eventual parity and height. At a valuation-two exit a possible virtual predecessor 1 would force the first integral point to be 2, after which the cumulative slopes forbid a smaller real source. At valuation three explicit smaller joins exist. This is a boundary distinction, not eventual descent.
