@@ -1,0 +1,5 @@
+# A failed initial cutoff keeps a named hole
+
+[Gilbreath collar proof and replay](https://github.com/eliottcassidy2000/math/blob/244f9a53000ee9ef17277e7153e058ac3443d909/research/ramanujan-gilbreath-cutoff-holes-never-heal.md). Invert the fold y=|x−c| on nonnegative integers: any old safe or unsafe label x survives with that verdict at x+c. The maximum safe label increases by c. Therefore once a prefix fails to produce an initial interval, later folds cannot heal it. The last hole and the top safe band move together without changing their separation.
+
+**Small sidecar:** keep the radius just before the first failure. If it is R, all subsequent inverse safe sets have exactly 2R+1 consecutive safe entries at the top, and the prior label folds to 2. Related to the [named-cell handoff](single-front-adaptive-named-cell-run-search.md), but here the label is an exact incoming height; pooled parity or primality alone does not establish it. The example from consecutive primes 41 through 59 is interior, not anchored at 2.
