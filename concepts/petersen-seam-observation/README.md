@@ -1,0 +1,9 @@
+# Named Petersen seams and an overlapping two-break bank
+
+[Proof and replay in math](https://github.com/eliottcassidy2000/math/blob/ab4a37968094d077676a68f89b6ebe6d12bd5657/research/collatz-petersen-three-seam-tetrahedral-read-budget.md) · [Actual Collatz input bank](https://github.com/eliottcassidy2000/math/blob/e3346d3d4650a495406b4431989df251f8d3fea3/research/collatz-hidden-scale-adaptive-one-bit-error-exact-budget.md)
+
+**Operation.** Root the Moore graph and name each sheet in its outer branches. Degree two gives a single seam closing a pentagon, while degree three gives a two-sheet cover of a triangle. Relative to a valid reference, its even three-bit changes are the four vertices of a tetrahedron. Permuting the roles of the three sides of a primitive Pythagorean triple gives the three nonzero parity words, but does not preserve the triangle's real metric or its tree of descendants.
+
+**Overlap rule.** Draw a graph H on the distinct physical seam labels, with edges for allowed pairs of changed labels. At most one returned bit can be wrong and each seam has two separately addressed incidences. The exact fixed read budget is |V(H)| plus the minimum vertex-cover size, after deleting isolates. The feedback budget is |V(H)|+1 when there is a fractional perfect matching. For example, two triangles sharing one seam pay eight fixed and six adaptive rather than ten and seven for disjoint triangles. This assumes actual sharing of reads, not two unrelated checks with the same name.
+
+**Do not transfer the wrong thing.** The Collatz scales have common locator bits, unlike the seam triangles; the exact budgets differ. This card does not grant a Moore-57 candidate an allowed-pair graph, or protect against a fault shared by both incidence reads. Compare [separate allowed-overlap budget](../../translations/absolute-shtuka/petersen-guard-budget-and-allowed-overlaps.md), where the invariant is an overlap component count, not a vertex cover.
