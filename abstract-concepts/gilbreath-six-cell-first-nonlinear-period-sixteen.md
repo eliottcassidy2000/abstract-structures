@@ -1,4 +1,4 @@
-# A six-cell absolute-difference strip can run twice as fast as its linear period bound
+# A six-cell absolute-difference strip can have twice the maximal Pascal period
 
 The [cap-sixteen constant-tail example](https://github.com/eliottcassidy2000/math/blob/4e968f8b2ec9911b959c377612d16c2510bd3358/research/gilbreath-cap-sixteen-ordered-reset-obstruction-and-arbitrary-delay.md) obtains a four-tap clock from a three-cell strip; a [cap-eight construction](https://github.com/eliottcassidy2000/math/blob/23b24e8c18944635bfb833a35fa68c8f959c11a6/research/gilbreath-cap-eight-unbounded-post-reset-pascal-periods.md) gets arbitrarily long clocks by widening the strip. Here we keep the width fixed. Width six is the first where an absolute-difference strip can exceed the maximal binary Pascal period at the same width, for any integer cap.
 
@@ -12,7 +12,7 @@ In particular the linear bound at w=6 is 8, whereas the nonlinear example has ex
 
 For a periodically forced scalar x↦|x−y_t| with forcing of period P, the P-step map is 1-Lipschitz on a finite integer interval. On any eventual cycle it must preserve every distance, since distances never increase and return to their initial values. A distance-preserving permutation of a finite subset of the line is either identity or reflection. Therefore adjoining a cell on the left can at most double the suffix period. This is the scalar counterpart of recording the actual marked return map rather than just a return time.
 
-The special step that blocks an earlier extra doubling is **width four**. If the rightmost two cells have a nonconstant period-two orbit, choose its phase so that the next-left cell reads a,b with a≥b, alternating. (The rightmost value is the constant a+b.) If the third cell has period four, its two values at alternate times form a nontrivial two-cycle for the two-fold map. Both folds act isometrically on the interval between those two points. Only the first fold can reflect: if just the second reflected, the putative center would be (a+b)/2≤a, whereas the first translation needs the entire interval at or above a. Hence the four-time waveform of that third cell is
+The general scalar bound was obtained in parallel in the [periodic wall synthesis](https://github.com/eliottcassidy2000/math/blob/728a1f37a1cf5c261938a333b2111178bd935244/research/littlewood-gilbreath-cap-eight-periodic-wall-synthesis.md). The special step that blocks an earlier extra doubling is **width four**. If the rightmost two cells have a nonconstant period-two orbit, choose its phase so that the next-left cell reads a,b with a≥b, alternating. (The rightmost value is the constant a+b.) If the third cell has period four, its two values at alternate times form a nontrivial two-cycle for the two-fold map. Both folds act isometrically on the interval between those two points. Only the first fold can reflect: if just the second reflected, the putative center would be (a+b)/2≤a, whereas the first translation needs the entire interval at or above a. Hence the four-time waveform of that third cell is
 
     x, z+b, z, x+b,    x+z+b=a.
 
@@ -50,6 +50,21 @@ const sizes=[2,...rows.map(r=>2*r[0])].map(d=>{
  return bank.length;
 });
 if(sizes.indexOf(1)!==6)throw 2;
+
+// Exact graph census; each trajectory is marked once.
+function census(C){
+ const B=C+1,N=B**6,tag=new Uint32Array(N),depth=new Uint32Array(N),counts={};
+ const move=x=>{let a=x%B,y=0,p=1;
+  for(let j=0;j<5;j++){x=Math.floor(x/B);const b=x%B;y+=Math.abs(a-b)*p;a=b;p*=B;}
+  return y+a*p;
+ };
+ for(let i=0;i<N;i++)if(!tag[i]){let x=i,j=0;
+  while(!tag[x]){tag[x]=i+1;depth[x]=j++;x=move(x);}
+  if(tag[x]===i+1){const d=j-depth[x];counts[d]=(counts[d]??0)+1;}
+ }
+ return counts;
+}
+if((census(7)[16]??0)!==0||census(8)[16]!==1)throw 3;
 ```
 
 This shows at fixed support how both the exact parity tape and a successfully synchronized boundary can lose information about later nonlinear heights. No actual-prime cap or constant-tail hypothesis is taken for granted.
