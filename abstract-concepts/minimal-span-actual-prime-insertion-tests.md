@@ -1,0 +1,3 @@
+# Minimal-span actual prime insertion tests
+
+A single full wheel can forbid exactly the all-one marked word while all smaller visible subsets have actual consecutive-prime witnesses. For odd primes, two marked endpoints and 3,4,5,6 optional locations, the smallest spans of such modular obstructions are 14,20,22,28. Positives are certified by checking every site, not only the designated primes. A full visible Boolean projection of order less than m is the entire cube, even though the m-way union fails. See [the proof, enumeration, and witnesses](https://github.com/eliottcassidy2000/math/blob/main/research/gilbreath-actual-minimal-span-insertion-obstructions-through-six.md).
