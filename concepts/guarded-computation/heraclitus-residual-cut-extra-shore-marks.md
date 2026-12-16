@@ -1,0 +1,3 @@
+# Residual-cut compatibility of additional shore marks
+
+A minimum cut with initial marked source and sink constrains new marks jointly: its source side is forward closed in the residual graph. An extra source and sink may each be possible separately without being simultaneously possible. The fixed Brouwer complement bank has 415 such endpoint pairs at loss nine; tracking the two marks simultaneously raises the loss floor to ten when each shore must have at least two rows. This does not cover freely relabelled shores. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/389b51937ed0a174d11ea070764f1c66525e07d9/research/heraclitus_gilbreath_exact_mixed_160_brouwer_complement_union.md).
