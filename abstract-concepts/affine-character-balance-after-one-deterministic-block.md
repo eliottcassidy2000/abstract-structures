@@ -1,0 +1,3 @@
+# Remove the deterministic block before pricing color balance
+
+[Width-eight proof](https://github.com/eliottcassidy2000/math/blob/47a1104f1348f03c89781e63d55e98b84cc06291/research/gilbreath-width-eight-balanced-prefix-ratio-asymptotic.md). At a tiling prime the full block already places one residue in each coset. The only remaining balance test is whether the eight independent-root linear forms from the alternating block give a permutation of the colors. The exact main term is 8!/8^8, not the multinomial probability of balance in sixteen independent draws. This is for the necessary coset filter, not for actual covers.
