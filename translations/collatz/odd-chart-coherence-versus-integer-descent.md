@@ -1,0 +1,7 @@
+# Odd-chart coherence versus integer descent
+
+[Exact proof and worked cycles](https://github.com/eliottcassidy2000/math/blob/b90ee42c7c277c8aa974e5fa0b24c4e13a7d428d/research/littlewood-collatz-odd-chart-descent-aliases-13-157.md). For shortcut Collatz, a simple marked residue circle has at most one ambiguous branch: its site x=-1/2. Different integer lifts on that site can coalesce immediately yet finish on opposite sides of their respective starts. This remains invisible to the full multiplication table at that odd modulus. With opposing affine slopes, the maximum ambiguous modulus at length k>=3 is (2^(k-p+1)-1)3^p-2^k, where p=floor(k log_3 2). In particular it is 13 at a triangle and 157 at a pentagon. A second construction produces 9,27,81 at lengths 3,4,5.
+
+**Transfer rule.** Keep coherence checks and outcome witnesses separate. Triangles triangulate map coherence on a complete chart, and the Petersen pentagon is a new check on the sparse carrier. Neither turns a residue start into a specific integer. Keep the genuine start (or a monotone cylinder guard) next to any graph that checks the carry. Distinct-query/noisy-check optimizations are only useful after the physical bank sees that anchor.
+
+**Nearby.** [Marked pentagon support](marked-pentagon-candidate-support-multigraph.md) concerns which actual readings can emulate a parity selector. [One-bit dyadic seam](one-bit-geometric-seam-and-dyadic-orbit-cost.md) concerns the cost of retaining an extra coordinate. Neither supplies a proof of universal descent.
