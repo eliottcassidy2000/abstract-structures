@@ -1,0 +1,3 @@
+# One wheel realizes the partition entropy
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/644d3a36e489c16e66f9ae25e56cc572592c26e7/research/gilbreath-single-wheel-incidence-entropy-is-sharp.md). The logarithm of the number of wheel predicates on n optional labels is (1+o(1))n log n. A single prime and a fixed O(n/log n)-gap prefix realize the lower bound by assigning the branches to disjoint unfilled tiles. For the upper bound, a basis of vanishing address differences specifies the partition; for each basis only polynomially many exceptional wheel primes can affect its closure. A global improvement must use inter-wheel constraints or restrictions on the target families.
