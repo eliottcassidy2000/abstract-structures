@@ -1,0 +1,5 @@
+# Three-candidate majority adversary
+
+Any binary question to three candidates has a majority. Answer that bit until one candidate exhausts its lie allowance: at most one unit of the combined budgets is spent per round. Then the two surviving allowances give the exact usual two-candidate cost. With asymmetric lie allowances a,b,c and s flagged erasures the total adaptive cost is a+b+c+s+2. A fixed packet costs a+b+c+ceil(3(s+1)/2). The difference is floor(s/2), so lies alone do not create a feedback advantage on the triangle.
+
+In the folded Pell bank, the triangle may survive a wrong first whole report, which is separate from faults in the bit packet. [Proof and matching constructions](https://github.com/eliottcassidy2000/math/blob/38409574e62847ccd59d86eb00139b67d992230a/research/collatz-pell-triangle-adaptive-bit-budget-majority.md). Related moves in the archive: variant-weighted blockers preserve per-candidate budgets; half-neighborhood reflections separate shared reports from shared states.
