@@ -15,3 +15,5 @@ Radix plus CRT and repeated rounded-time reads solve different error models. Nei
 [Exact mixed error-and-erasure budget for the quadratic apex digit](https://github.com/eliottcassidy2000/math/blob/a7bd7223546973abdbd718ac4308ab5942e45678/research/gilbreath_quadratic_apex_mixed_error_erasure_exact_budget_20261214.md): the complement requires an all-ones code. For odd-length distance-four codes, shortest odd circuits force five deficient fibers near the binary cap ceiling. This keeps one wrong read plus one marked erasure separate from simultaneous bounded errors and the actual integer wall.
 
 [Erase registers before retaining a checksum](erasure-seam-cycle-threshold.md): seam unions make odd cycles before any conflicting pair collapses. Distinguish the suffix decision, complete shape, and predecessor response.
+
+[Dual face checks and shared-edge faults](dual-face-shared-edge-faults.md): dual distance measures how many shared faults can fake a pair; independent read distance is a different resource.
