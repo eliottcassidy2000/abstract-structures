@@ -1,0 +1,22 @@
+# Distinct physical checkpoints turn robust fixed reads into interval multicover
+
+The [adaptive repeated-report theorem](https://github.com/eliottcassidy2000/math/blob/3362301e2a3a86f49069669c006bf179d78a2f49/research/collatz-adaptive-ternary-window-faults-no-saving.md) allows one named checkpoint to be queried repeatedly. Here each physical checkpoint is usable at most once. Work in the same buffered binary packet model: a checkpoint decodes the exact bits in its visible interval, has no information about the other bits, and may return a whole-report error or an erasure. Assign a distinct time/physical ID to each available interval even if spans agree.
+
+## Exact fixed cost: greedy multicover of the actual bank
+
+For e errors and s erasures, the chosen checkpoint set must cover each packet at least k=2e+s+1 times. This is sufficient by minimum Hamming distance: two distinct packet words differ in some packet, hence in at least k reports. It is necessary even just to detect one broken seam: compare the all-zero word and one broken packet with fewer than k covers. Erase up to s differing reports and split the remaining discrepancies between the two inputs using at most e errors each. Therefore fewer covers cannot distinguish them.
+
+The minimum is exactly the following greedy calculation. Sweep packets from left to right. If the first deficient packet is short by d covers, take the d still unused physical checkpoints containing it with farthest right endpoints. If there are fewer, no fixed bank can do the job. The exchange proof is exact: place all former greedy choices into an optimum inductively. To insert new greedy choices that are not already there, replace an equal number of optimum-only checkpoints containing the current packet, not among any of the d new greedy ones. The excessive old choices needed to replace always exist because the optimum covers the packet at least k times. Each replacement reaches at least as far right as the removed interval. No earlier point loses necessary coverage, because the old greedy choices by themselves already covered every earlier point. Thus neither feasibility nor optimum cardinality is lost. This also handles multiple named physical checkpoints with identical spans.
+
+## Smallest shape showing that repetition changes the adaptive cost
+
+Take two packet bits a,b, one physical checkpoint reading both, two distinct checkpoints reading only a, and two distinct reading only b. With one arbitrary report error and no erasures:
+- If repetition were allowed, the joint checkpoint alone would suffice in three reads.
+- The exact fixed distinct cost is five because each packet needs three covers.
+- The exact adaptive distinct cost is four.
+
+For the upper bound, read the joint checkpoint and one singleton at each packet. If both singleton reports agree with the joint report, the word is verified. If both differ, the joint report was the sole error and both singleton reports are correct. If exactly one bit disagrees, use that packet's spare singleton as a tiebreaker.
+
+For the lower bound, follow the truthful all-zero transcript of any strategy constrained to three reads. If some packet is seen at most once, that same transcript is consistent with its single flip under one error. Otherwise a three-query prefix must use the joint checkpoint and one singleton at each packet. At the last query, choose a packet in its interval and flip that bit in the last report. It appeared exactly once previously. The resulting transcript is consistent with all-zero using the last report as its error, and with the single flip using its earlier report as its error; the strategy asks the same queries on this transcript because the first two reports are unchanged. This proves four even for detection. A bank with only one singleton per side cannot tolerate one error at all, despite a repeated-report cost of three. Thus physical multiplicities, not just the greedy number G of one-fold covers, govern the distinct-read problem.
+
+This is an exact result for an explicitly supplied interval bank. It is not a theorem that every such bank is available at arbitrary consecutive positions of a positive orbit, or an adaptive formula for every interval family. In a physical packet construction, repeated singleton spans can arise from distinct times on the same post-boundary guard without revealing a new packet; availability needs to be checked for that construction.
