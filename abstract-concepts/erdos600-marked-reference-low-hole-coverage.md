@@ -143,3 +143,36 @@ function capJoint(n,bounds,L,S0,u,v,e){
  return ans;
 }
 ```
+
+## Splitting on two actual hole ranks leaves eight records
+
+Branching on two of the actual order statistics used by the dual, with no assumption on which branch the physical board takes, reduces the 14 to **eight**. All eight have (U,V)=(8,9), with x=144,…,149; maximum 652. The branches are quantitative refinements of the *same* sorted lower-bound histogram.
+
+A guard (m,v) on one orientation means that the actual m-th lowest hole count equals v. Before computing any low set on that orientation, raise L_i to max(L_i,v) for every i≥m (indices start at 1). Restrict the candidate h for its n-th hole count to h≤v whenever n≤m. These inequalities follow from sortedness. If some guarded L_m>v, or a call for a low set leaves no h, the branch is impossible. No additional property of any specific reference graph is assumed. Use these changes in `lowJoint`, and name the resulting price verifier `LPGuarded(w,guards=[[],[]])`; it returns bound zero on an impossible branch. A second branch further refines, rather than replacing, the first guard. Floating prices choose an informative rank, but every possible rank value is checked and the largest verified bound is retained.
+
+```js
+function descend(w, depth, guard=[[],[]]){
+ const v=LPGuarded(w,guard);if(v[0]<=648||!depth)return [v[0],1];
+ const [a,b,c,x,U,V,E]=w,H=a*b-x;
+ let best=null, q=-1;
+ for(const [tag,y] of v[1])if(Array.isArray(tag)&&tag[0]==="set"){
+   const [,s,n]=tag, [aa,bb,UU,VV]=s?[b,a,V,U]:[a,b,U,V];
+   if(guard[s].some(([m,v])=>m===n))continue;
+   const [B]=lowJoint(aa,bb,n,H,UU,VV,E,guard[s]);if(B.length<2)continue;
+   if(y/(B.length-1)>q){q=y/(B.length-1);best=[s,n,B.map(x=>x[0])];}
+ }
+ if(!best)return [v[0],1];
+ const [s,n,B]=best;let ans=0,num=0;
+ for(const h of B){
+  const nn=guard.map(v=>v.slice());nn[s].push([n,h]);
+  const [r,c]=descend(w,depth-1,nn);ans=Math.max(ans,r);num+=c;
+ }
+ return [ans,num];
+}
+const screened=[[143,8,9,11,61,649,647,7],[144,8,9,11,61,650,649,7],[144,8,9,12,60,650,647,8],[145,8,9,12,60,651,650,7],[146,8,9,13,59,649,649,7],[146,8,9,14,58,649,648,8],[146,8,9,15,57,649,648,7],[147,8,9,14,58,650,650,1],[147,8,9,15,57,650,649,8],[147,8,9,16,56,650,648,8],[148,8,9,15,57,652,652,1],[148,8,9,16,56,652,650,8],[149,8,9,16,56,650,650,1],[150,8,9,12,60,650,648,6]];
+for(const [x,U,V,E,J,base,cap,count] of screened)
+ if(String(descend([15,16,31,x,U,V,E,J],2))!==String([cap,count]))
+  throw Error([x,U,V,E,J,base,cap,count]);
+```
+
+These surviving rows are only relaxed records. No physical lift beating 648 is asserted.
