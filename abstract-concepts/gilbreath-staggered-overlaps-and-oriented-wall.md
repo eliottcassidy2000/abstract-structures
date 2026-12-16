@@ -1,0 +1,5 @@
+# Staggered overlap inversion and the oriented Gilbreath wall
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/11d11d4faff67ab893faa240136588091eea6a35/research/ramanujan_gilbreath_two_width_overlaps_and_oriented_wall.md). Adjacent-width window sums recover all N minima when N≥2k−1. Below that threshold the missing middle is pooled to one total. Two successive fold-overlap layers bound integer interior mass, but even all layers cannot decide the wall when the endpoint pair is left unoriented.
+
+**Transfer:** In a [Moore trade](moore57-trade-low-contact-incidence-cut.md), knowing a static mass is weaker than knowing its named incidence columns. In a fold the failure of unnamed reporting has a different mechanism: the left or right boundary point survives as a pure spike, invisible to every interior overlap. This is an abstract tape obstruction, not evidence of failure on consecutive primes.
