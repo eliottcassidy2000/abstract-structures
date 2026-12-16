@@ -1,0 +1,3 @@
+# Projective sublines as closed pooled-cycle packets
+
+Take the binary incidence rows of a block design, then puncture one coordinate. Pairwise intersection bounds give the remaining Hamming distance; even point replication gives zero XOR, which is the independent condition allowing prefix integration around a physical cycle. Projective sublines over an odd prime field in an even-degree extension supply such packets. The ten-point design gives [an exact nine-cut bank on the 30-cycle](https://github.com/eliottcassidy2000/math/blob/9fc23e418bb33c7917248fe33d57181999dad135/research/pooled-cycle-thirty-projective-steiner-packet.md), contrasting with the perfect-length 14-cycle gap. This is a pooled construction and does not supply a single raw arithmetic edge read.
