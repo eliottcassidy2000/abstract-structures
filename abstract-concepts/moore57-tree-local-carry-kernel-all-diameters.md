@@ -1,0 +1,3 @@
+# Tree support ↔ local binary carry kernel
+
+The [exact local equations](https://github.com/eliottcassidy2000/math/blob/89241c25558d1ffd8a0766f2a04982c2be070f48/research/heraclitus_moore57_spanning_tree_two_carries_and_spanning_double_star_veto.md) attach a binary digit to each mixed tree edge and an incident sum to each vertex. Edges read the sum of their endpoints; every far pair equates its incident sums. Stars admit even leaf subsets, double stars admit one nonzero pattern only with two even shores, and diameter four or larger has only the zero pattern. This holds locally even when another support component has odd counts, so the argument can be repeated for the second digit. The computation restricts marked components, not existence of Moore-57.
