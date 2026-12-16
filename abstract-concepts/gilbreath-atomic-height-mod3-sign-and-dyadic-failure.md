@@ -1,0 +1,7 @@
+# Atomic Gilbreath height: one sign, no dyadic transfer
+
+**Carrier:** The four marks of the exceptional XOR square: outer half-gaps a,d, middle first difference e, and third difference h. **Operation:** Keep the sign σ of c−b at the middle. Reverse triangle inequality gives h≤|a−d+σe|, sharp even when the missing gaps are required to pass every prime in a fixed wheel.
+
+**Why all wheel signs are already decided mod 3:** Once the first two prime positions are fixed units, each of the three other affine positions forbids at most one residue of the unknown middle gap b at odd primes. For primes ≥5 this cannot remove a sign. At prime 3, if d is nonzero and s=p+2a mod 3, the sign is permitted exactly when σe≠d−s. CRT gives a common positive b with that sign where the height bound is attained. This statement does not cap b or force consecutive primes.
+
+**Failure at scale two:** For consecutive primes starting at 331, the seven half-gaps (3,5,1,2,3,4,3) have equal ends and zero marked middle second difference; the sixth difference is 2. Parity is still preserved. The missing data are the integer comparison folds, not a finer parity relation. [Proof and finite prime replay](https://github.com/eliottcassidy2000/math/blob/113ce6c6d96972f9b406377eeb17a27e8fae9439/research/fermat-gilbreath-atomic-signed-wheel-height-and-dyadic-failure.md).
