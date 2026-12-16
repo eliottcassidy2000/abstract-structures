@@ -1,0 +1,5 @@
+# Reserve both sides before fitting fractional moments
+
+For several exact integer moments of a subset of a fixed bank, don't fit the continuous profile and ask a rounded subset to supply all repair moves by chance. Reserve disjoint positive/negative copies of lower-moment-null switches first, set their negative sites selected and positive sites unselected, and then solve the fractional problem on the free sites with the fixed selections subtracted. Cumulative-mass rounding preserves the total count and controls higher discrepancies. The signed-place-value reserve then repairs the remaining integer digits successively, using neither new sites nor repeated switches.
+
+[Exact Gilbreath application](https://github.com/eliottcassidy2000/math/blob/f8736bc27803322ec083e7a79225940966aab380/research/gilbreath-four-hole-octic-exact-onset-1048576.md): two width-2²⁰ four-hole octic witnesses, and the exact dyadic onset using the earlier lower bound. This is not generic zonotope normality: the bounded fractional profile and residual capacity are checked after reservation. Nor does a frozen signed subset provide a realizable consecutive-prime tape.
