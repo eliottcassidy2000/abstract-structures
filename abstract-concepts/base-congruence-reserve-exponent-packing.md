@@ -1,0 +1,5 @@
+# Base congruence separates all deeper reserve witnesses
+
+[Fixed-anchor packing proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/427b353624776e250d81f2a729c915ad2de71b93/sources/two-anchor-fixed-reserve-packing-median-cost.md). Choosing cheapest exponent vectors for different attainable marks places all the vectors in the same base congruence kernel. Distinct vectors are separated by its shortest nonzero vector in the log-weighted norm. A volume packing gives a median cost bound that grows with the deeper mark count even when the residue map is surjective. Base positivity forces norm separation at least log(D−1) by comparing numerator and denominator magnitudes. This is stronger than counting all low exponents without the base congruence. It does not constrain unrestricted anchor changes or construct a global shtuka.
+
+Mechanism links: [optional-prime conflict wheel](gilbreath-optional-prime-conflict-hypergraph.md), [aperture versus additive cost](weighted-literal-threshold-aperture-versus-separator-fees.md), [product-gap checkpoints](congruence-supported-product-gap-checkpoints.md).
