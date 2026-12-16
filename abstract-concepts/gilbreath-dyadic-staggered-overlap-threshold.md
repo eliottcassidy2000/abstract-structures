@@ -1,0 +1,5 @@
+# Equal-width staggered overlap pools and the marked wall
+
+After separating the interval endpoints, a width-w overlap sum has multiplier 1+X+⋯+X^(w−1), while the named wall contribution has multiplier (1+X)^n. Over Z/2^k, width w≥4 works precisely when w is a power of two and n≥(k+1)w/2−1. For any odd-prime modulus, widths larger than two lose information on unrestricted rows. This is recoverability of the named weighted contribution; the known seed is still needed and the actual primes can admit extra shortcuts.
+
+[Proof and exact replay](https://github.com/eliottcassidy2000/math/blob/21c7a619e1caf01eab973a9f9ac479aa1b4f81be/research/weil-gilbreath-staggered-overlap-pascal-pooling.md). Compare [Rule 90's binary shell](berggren-tetrahedron-and-pentagonal-rule90-gluing.md), the [missing apex bit in coarse marginals](gilbreath-all-proper-driver-marginals-parity-trade.md), and the [fixed Ferrers sheet](ferrers-projection-one-fixed-sheet-interval.md). Here the extra bit costs another w/2 layers of depth, not a change in topology or a new prime-distribution estimate.
