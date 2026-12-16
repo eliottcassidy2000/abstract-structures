@@ -1,0 +1,5 @@
+# The four-world Hamming matrix loses an exact two-batch inventory parameter
+
+[Global theorem](https://github.com/eliottcassidy2000/math/blob/ceb38140e31ad6fe91c43f5f57be962f7af17df7/research/weil-four-world-entire-isometric-family-global-two-batch-optimum.md). In the symmetric family with three rivals, t lies, s all-rival coordinates, t−s coordinates per pair, and s+1 per private petal, the optimum is 3t+2+max(0,ceil((13s−6t+1)/7)). The pair distances remain fixed while s varies. An optimal first batch reads all pair coordinates, holds common coordinates for the second batch, and distributes the small private opening equally.
+
+The exact lower bound requires named stocks: a first batch heavy on private coordinates allows an adverse shared-support report keeping two rivals alive, while a light private opening permits three live rivals after truncating the pair-ones assignment to the read inventory. Thus a symmetric Hamming metric and read count cannot substitute for the physical incidence tensor. This is a flag-decoder theorem, not a theorem about actually consecutive primes.
