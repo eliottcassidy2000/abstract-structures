@@ -1,0 +1,5 @@
+# An Eulerian seam with three displacement types
+
+At a conditional double-Gewirtz Moore edge, send a strip's binary displacement mask through the opposite Gewirtz adjacency. Middle strips vanish, and low and high strips have disjoint nonzero syndromes. Thus paired cancellation of two nonzero strips preserves type, and the nine observed strips of a marked star can veto the tenth strip before choosing its labels. [Complete proof and finite replay](https://github.com/eliottcassidy2000/math/blob/7983e2311f0cf8f0dc3611769e3d1fed4b90a48f/research/weil-moore57-double-gewirtz-displacement-syndromes.md).
+
+The key abstraction is **compress a zero-sum boundary using a map that remembers the type of a nonzero witness**. A scalar weight is not enough here: both low and high nonzero images can have the same weight. Contrast the [CRT parity seam](antipodal-parity-in-crt-blind-trades.md) and the [shell marks that retain pair addresses](clebsch-gewirtz-pair-shell-golay-flag-bridge.md). The rank-20 test supplies a conditional constraint, not a classification of individual circuits or a proof about the unrestricted degree-57 problem.
