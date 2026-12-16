@@ -1,0 +1,7 @@
+# First crossing needs a second coordinate
+
+**Transfer.** In a symbolic system where words determine affine returns, compactify the marked states using their congruence address and inverse ordinary height. The infinite boundary sees the coefficient; the marked point sees the coefficient and the carry. An ordered tournament can name the cylinder, a guarded Ferrers address can recode it, and a Gilbreath boundary names the first failure rather than a final endpoint. None of those substitutes for the ordinary height. The Alexander analogy is about the dependence on the ambient embedding, not an assertion of wildness or exotic smooth structure.
+
+**Exact Collatz instance.** In the unmarked full congruence topology, the actual first-drop map is continuous at precisely those seeds where first coefficient drop and first actual drop agree. In the marked compactification the map always extends continuously, with coefficient drop as its boundary value. For a first-crossing affine word with deficit D and carry c, the exceptional upward increment k is read from Dn=c−2^j k and accelerated height bounds. There is a uniform finite horizon above which the carry cannot alter the first drop. The survivor boundary has uniform local dyadic dimension, and every ultimately periodic survivor is a negative rational. The positive intersection is still an arithmetic question.
+
+[Proof and scopes](https://github.com/eliottcassidy2000/math/blob/06de830b321191efa362cbce5ce4a11ff5d52c87/research/collatz-split-compactification-survivor-boundary.md).
