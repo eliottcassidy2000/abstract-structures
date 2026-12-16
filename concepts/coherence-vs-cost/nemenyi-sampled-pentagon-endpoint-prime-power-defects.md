@@ -1,0 +1,5 @@
+# Mark adjacent states before reassociating endpoint compressions
+
+[Exact Neményi–Mac Lane extension and replay](https://github.com/eliottcassidy2000/math/blob/d5dcca4b4e919cd10aa3435ac4ae895d0a33147d/research/nemenyi-mac-lane-prime-power-endpoint-smith_20261215.md). In one archived Airy field the pressure-line and angular deviator samples read two distinct branches of a second-order recurrence. Grouping four blocks keeps the same marked boundary states in all five parenthesizations. The pentagon is coherent even when an endpoint-only read has a nonunit determinant.
+
+At angular order 25, eliminating a five-step block is nonsingular over either rational branch, but the glued integral cokernel is Z/25 ⊕ Z/5 rather than the branchwise (Z/5)^3. The defect is the nonzero off-diagonal class of the difference between the branch multipliers; it promotes one relation by one digit. An actual sample at an interior index prime to 5 restores the adjacent state. Distinguish loss under boundary compression from failed associativity, and from a change to the physical stress field.
