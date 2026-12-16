@@ -1,4 +1,4 @@
-# At least 33 mixed seams for every balanced half-fiber system
+# At least 34 mixed seams for every balanced half-fiber system
 
 Start with the [even clean-compression obstruction](moore57-balanced-half-fibers-exclude-both-29-profiles.md), the [clean-anchor inequality 9t≤8E](https://github.com/eliottcassidy2000/math/blob/40dab519d28990ddb9e72a314da0c12e98d666ae/research/moore57-clean-anchor-forbids-isolated-defect-cycles.md), the [star bound d(t−1)≥56](https://github.com/eliottcassidy2000/math/blob/bf9f7c51663c0c8faa7ff72e69d99ac1a5927e7c/research/moore57-approximate-block-systems-29-broken-matchings.md), and the [separate all-affected bound of 34](https://github.com/eliottcassidy2000/math/blob/f315e11a62891b63449f4f241d2b00bb066c8c45/research/moore57-balanced-half-fibers-at-least-thirty-one-mixed.md). The result is conditional on a degree-57 Moore graph. A seam is clean if its matching preserves or swaps the two prescribed 28-site halves, and mixed otherwise.
 
@@ -25,3 +25,29 @@ For a split type occurring f times, the two column pairs grouped together by tha
 Orient s_a,s_b so the direct matching preserves the sign words, and place w=(s_a,−s_b) on these two branches. Then z=(M+I)w is supported just on the clean branches. On their marked lines it has coefficients 0 or ±2: exactly 28 are nonzero, since 28 of the 41 clean route signs are negative and 13 are positive. The exact Moore identity gives Mz=56w. Hence the clean compression, with zero diagonal and off-diagonal signs, kills z/2. But mod 2 this matrix is J+I on 41 coordinates, whose entire kernel consists of constant words. The binary reduction of z/2 has weight 28, neither zero nor 41. Contradiction.
 
 The key extra information over an energy bound is the **support** of the would-be clean null vector, not merely its norm or the parity of the clean dimension. This is a restriction on approximate block constructions, not a solution of degree 57.
+
+## Stronger uniform consequence: at least 34, even after rechoosing every split
+
+The clean-kernel obstruction actually bounds the clean route correlation for **every pair of affected branches**, without assuming a tight star. Let there be t affected and m=57−t clean branches. For a pair a,b of affected branches, let C_ab be the sum of the normalized correlations of its routes via clean branches; it is an integer of parity m. The direct and other affected routes number t−1, so |C_ab|≤t−1. If equality holds, orient the words so every omitted route preserves the sign and the clean sum is −(t−1). Set w=s_a−s_b on the two marked lines. Then z=(M+I)w is supported on clean lines and Mz=56w, as before. The reduction of z/2 has exactly (m+t−1)/2=28 ones, since those are the negative clean routes. If m>28, it is neither zero nor constant and cannot lie in the kernel of J+I. If m=28, J+I is invertible. For m<28 equality is already impossible. Since m and t−1 have the same parity, the uniform bound is
+
+    |C_ab| ≤ t−3.
+
+For t≥30 this is automatic from |C_ab|≤m; its force is at smaller t. In the squared clean-boundary star proof the relevant v_a and v_b are scalar multiples of their marked sign words, so its cross-term bound now uses t−3, not t−1. Retaining the odd-degree estimate gives the stronger necessary inequality
+
+    57−t ≤ (t−3)·(4 floor(d²/4)/d − 1)
+
+at every affected vertex of broken degree d. Combine it with 9t≤8E and the degree sum 2E. An exact integer replay of the resulting clean-anchor bound is:
+
+```js
+const hits=[];
+for(let t=2;t<57;t++)for(let E=1;E<=34;E++){
+ if(9*t>8*E)continue;
+ let d=2;
+ while(d<t && (57-t)*d>(t-3)*(4*Math.floor(d*d/4)-d))d++;
+ if(d<=t-1&&t*d<=2*E)hits.push([E,t,d]);
+}
+if(JSON.stringify(hits)!==JSON.stringify([[34,17,4],[34,30,2]]))
+ throw Error("strengthened half-fiber envelope");
+```
+
+Thus the clean case also has **at least 34 mixed matchings**. At exactly 34, a clean system can only have t=17 (necessarily 4-regular support) or t=30. The [later all-affected trace result](https://github.com/eliottcassidy2000/math/blob/bf248a5ddc07e057307e45f54a40d0fceacb4072/research/moore57-balanced-halves-no-clean-branch-at-least-35.md) puts the no-clean case at 35, so the global floor is now 34. In each statement the graph is hypothetical and the restriction is on marked half-fibers.
