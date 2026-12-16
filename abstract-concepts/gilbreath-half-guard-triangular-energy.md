@@ -1,0 +1,3 @@
+# The half-guard keeps triangular energy
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/6788c51d704c3d3fcaecd094f6ab42c2aa4d6635/research/gilbreath-half-guard-exact-triangular-energy.md). Writing the true odd-wall excess as b and the half-guard excess as e, the guard applies integer reflection around 2b−e. The triangular potential is invariant under reflection k→−k−1. It gives a one-step balance with cross term 2be. In a finite word the guard sum plus the terminal countdown and the cross-term losses equals exactly ∑ b(2b+1). The resulting lower and upper bounds are sharp for odd wall words and do not assert prime realizability.
