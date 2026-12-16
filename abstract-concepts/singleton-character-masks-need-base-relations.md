@@ -1,0 +1,5 @@
+# A full character mask need not recover the base
+
+[Marked Kummer singleton lanes](https://github.com/eliottcassidy2000/absolute-shtuka/blob/0fb3aab9040e981b2000bea099b0cdb10381600b/sources/project04-singleton-character-lanes-exact-ratio-field.md) give two independent exact readouts. The gcd of the active characters gives the visible quotient over the already-known rational base. Weight-zero products of ratios generate the *part* of that base actually heard. Their lattice, not the mask alone, gives the leftover field index. A pair of cubic examples has all lanes one-dimensional with identical budgets; one sees x² and the other recovers x. For the mask {0,1,d−1}, the hidden index can be exactly any divisor of the common factor degree t. Two nonzero singleton lanes give the full rational base for generic branch data.
+
+Compare [algebraic versus full generation](project04-algebraic-read-versus-full-field-registry.md) and [Pascal shared endpoints](pascal-local-hit-trains-prefix-horizon.md): local visibility and compatibility of the actual overlaps are different tests. No arithmetic-height or absolute-shtuka statement follows.
