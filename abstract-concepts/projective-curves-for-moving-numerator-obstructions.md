@@ -1,0 +1,5 @@
+# Projective curves for moving numerator obstructions
+
+In one variable, the primitive coefficient tuple P(T) gives a projective curve. A shared trace bank creates a spurious common factor exactly if its normal plane meets the affine parameter image of that curve. This handles all new factors without first naming them. A codimension-one normal sees at most O((n+1)R²) forbidden bounded lines for degree n, against Ω(R^d) short-basis lines. The projection leaves a primitive tuple of no larger degree, so the short-lattice exponents telescope to 1/(r−1)−1/(d−1) for r≥2 final rows. [Proof and exact audit](https://github.com/eliottcassidy2000/absolute-shtuka/blob/2f6289104e20aae2b7964f882c3ba281ab230448/sources/project04-full-signed-trace-height-by-projective-curve-avoidance.md).
+
+The mechanism changes from the [fixed local normal marks](short-normal-lattices-with-marked-local-frames.md): a marked direction vetoes one normal at codimension one, whereas the entire curve prices all factors that the eventual projection could create. The guarantee is input-selected, not a fixed oracle menu. Sharp degree dependence and multivariable extensions remain separate.
