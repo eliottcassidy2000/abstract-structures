@@ -1,0 +1,5 @@
+# Reserve rank and tame-clock witnesses
+
+**Objects.** In a fixed two-anchor rational chart, reserve primes give the named exponent coordinates. Tame clock rows constrain those coordinates, and a principal row tests the surviving subgroup. The [exact comparison](https://github.com/eliottcassidy2000/absolute-shtuka/blob/b7f9b517a04ab08ddf879d214940feeb13be45f9/sources/two-anchor-reserve-rank-obstruction-witness.md) takes the principal row modulo the tame row span over a finite prime-power ring. At most r tame places witness the obstruction with r reserve primes, and all r can matter.
+
+**Typed duality.** The [penultimate boundary quotient](penultimate-sign-two-parity-blocks.md) pairs permitted moves with all unchanged parity readouts. Here one instead pairs admissible exponent vectors, a kernel, with the named local readout rows. In both directions the exact annihilator gives the readout loss; a list of separate successes does not. The tame module is over a prime-power ring, so field rank alone loses the precision. Unlike the frozen sign model, it is a rational frame existence test; it does not give a general absolute shtuka or optimize determinant and height.
