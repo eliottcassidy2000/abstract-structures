@@ -1,0 +1,5 @@
+# Two square marks must keep the same seed
+
+The [shared-seed Collatz cutoff](https://github.com/eliottcassidy2000/math/blob/82205518aa69a424ec2bd4e549a6bce330ba697d/research/collatz-shared-seed-exact-length-32-two-raw-square-fresh-joins.md) separates three tests: individual square progressions, overlap of literal ternary cylinders, and simultaneous integral squares. At horizon 31 the first two leave three pairs; each has an odd-prime obstruction in its joint norm equation. At horizon 32 an exact Pell witness has no early meetings and has both smaller sources. This says nothing about arbitrary Collatz descent.
+
+[Exact exponent classes](https://github.com/eliottcassidy2000/math/blob/f0a00af61fa3baace17c00eeed29e3eb5faa932a/research/collatz-shared-seed-length-32-exact-pell-exponent-classes.md) retain the required square rather than the full Pell point. Sign changes can shrink the true exponent period; the witness has four allowed classes on rung seven. When comparing other residue clocks, distinguish a phase of the full state, a phase of a promised observation, and a phase that actually realizes the integral object.
