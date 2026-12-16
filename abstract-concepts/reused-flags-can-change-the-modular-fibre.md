@@ -1,0 +1,5 @@
+# Reusing flags can change their modular fibre
+
+In the December 14 Beal paper, a cube map and a Möbius transformation followed by a square give the Legendre j-map up to a base change. The six flags are the cusps plus the j=1728 fibre. Rotate upstream by i before postcomposing with a second square, and *the same* six flags are instead the whole single fibre j=3456. Its curve y²=x³−6x+4 is non-CM; the shared mirror quotient has a different CM elliptic reading. The two elliptic curves are not isogenous. [Identity, finite checks, and equation ledger](https://github.com/eliottcassidy2000/math/blob/02ad350f2a10ceea6d5481dcc6dbc3d9fe31d29c/research/ramanujan-beal-equation-ledger-level-two-and-noncm-marked-fibre.md).
+
+This is a precise case of keeping marked points while changing their incidence and the arithmetic object they report. The rotation is not a factorization through the original unrotated chart. Similar-looking small-prime costs still depend on whether they come from actual flag reduction, a derivative pivot, or a selected frequency overlap.
