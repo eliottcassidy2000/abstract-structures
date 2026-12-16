@@ -74,3 +74,11 @@ const expected=[[7,[[0,8292],[1,7128],[2,5362],[3,1704],[4,633],[6,216],[7,80],[
 if(JSON.stringify(got)!==JSON.stringify(expected))throw Error("spectrum");
 console.log(got);
 ```
+
+## A named secant: the threshold is still typical with three poles off the line
+
+Fix a line and condition on exactly q−n of the critical q poles lying on it, with 1≤n≤q−2. Every exterior center is off that line. For a fixed off-line center, its q+1 spokes are in bijection with the q+1 points of the line. The q−n named poles use their spokes. To realize an exterior center the n off-line poles choose n out of the n+1 unused spokes and one of q−1 points other than the center and the line point on each chosen spoke. Conditional even on the exact on-line addresses, therefore,
+```
+E[s | n poles off the named line] = q² (n+1)(q−1)^n / binom(q²,n).
+```
+This expression decreases in n up to n=q−2, since successive ratios are (n+2)(q−1)/(q²−n). The mean at n=1 is exactly 2q−2; at n=2 it is 6(q−1)/(q+1), consistent with the [two-line address calculation](https://github.com/eliottcassidy2000/absolute-shtuka/blob/4fa3df4513b222d210c5fb8a6a17997556fe858c/sources/project04-critical-two-line-poles-affine-deletion-deck.md). For all 3≤n≤q−2, the chance of any exterior center is at most the n=3 mean, 24(q−1)³/((q²−1)(q²−2)) ~ 24/q. Thus a named line, even one containing q−3 fixed poles, does not typically lower the trap threshold unless only one or two poles lie outside it. This is uniform in the actual fixed pole addresses. When the on-line count q−n≥2 stays fixed as q grows, the mean has the same leading asymptotic as in the unconditioned calculation; for n=3 the estimate given here is an upper bound on probability, not a matching asymptotic.
