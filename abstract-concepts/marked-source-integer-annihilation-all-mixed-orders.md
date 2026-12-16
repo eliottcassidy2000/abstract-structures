@@ -1,0 +1,5 @@
+# Two marked sources can be blind over the integers
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/2919e3e262d2641aafeea5c0e948d89750251dd6/research/gilbreath-first-two-sources-exact-integer-mixed-blindness.md). The source-one downstream ledger cancels in adjacent boundary-sign pairs, and the residual source-two ledger cancels in pairs of those paired returns. The last edited gate then gives a literal zero factor on all mixed terms at both named sources, independently of order. The only possibly surviving singleton is a height-one pair response, and one additional boundary sign removes it. This strengthens a fourth-bit obstruction to integer invariance in the supplied frozen model; it does not constrain which formal edits move actual prime gaps.
+
+Compare [midpoint depth barrier](dyadic-midpoint-slice-barrier-and-quarter-depth.md), [base-congruence separation](base-congruence-reserve-exponent-packing.md), and [fourth-sector return](../tensor-gluing/binary-fourth-return-witness.md), where raising order does recover a missing direction.
