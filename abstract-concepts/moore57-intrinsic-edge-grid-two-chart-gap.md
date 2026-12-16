@@ -1,0 +1,3 @@
+# Intrinsic pair of edge-grid charts
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/35fb7b48d4e3725929749aa25064d74bced06036/research/gauss-moore57-exact-two-chart-gap-and-edge-exchanges.md). A closed-neighborhood chart read has squared defect equal to twice the number of rook-disjoint pairs plus twice the number of internal graph edges. Zero forces the literal row or column. The smallest repair is exchanging both ends of one true matching edge; this is an exact overlap criterion rather than a dimension comparison. For degree 57 the first positive defect is 108 per set and 216 per equipartition. The recovering invariant uses the whole marked edge grid and does not settle abstract existence.
