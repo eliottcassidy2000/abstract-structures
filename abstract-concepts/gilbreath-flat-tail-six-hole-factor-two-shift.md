@@ -1,0 +1,3 @@
+# Six fringe holes and the factor-two shift law
+
+The long arithmetic tail forces all odd primes through L−6 into the shift. For each remaining prime normalize the tail to consecutive residues: the six head terms must fill every named hole to block an otherwise admissible shift. This identifies the exact two large fringe clauses and sharpens the overhead from thirteen to **at most two**. It is local admissibility, not prime realization. [Proof and small exception replay](https://github.com/eliottcassidy2000/math/blob/e467ca0ed14b9493f35185d325329ed15e28a580/research/gilbreath-flat-tail-six-hole-local-wheel.md). Compare [finite shallow wheel exclusions](https://github.com/eliottcassidy2000/abstract-structures/commit/9e589e5ae355ec01af5bab33580a3306e03c46d4d).
