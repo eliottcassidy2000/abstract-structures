@@ -1,0 +1,5 @@
+# Physical-start packing from extremal wheel charts
+
+First classify exactly the near-maximum local shapes; don't try to sieve every possible interval. Each extremal shape has a rigid start register, and all ordered pairs therefore have finitely many CRT displacement classes. Retain a displacement only if the union of the corresponding offset sets survives every small prime; the prime cutoff grows with the number of objects being packed. For three runs, extract candidate triangles from the pair-distance lists, then test the union, not just the edges. Pairwise optimal gaps can fail to compose.
+
+The sharp cap-ten pair and triple spacings in [math](https://github.com/eliottcassidy2000/math/blob/main/research/gilbreath-gap-ten-extremal-run-pair-and-triple-separation.md) are unconditional exclusions for actual prime runs and exact for wheel admissibility. This is a physical-start version of the coupled-center difference wheel. It also distinguishes pairwise compatibility from a globally realizable face, as in marked tournament tiling reports, common-phase gluing, and same-scale Collatz joins.
