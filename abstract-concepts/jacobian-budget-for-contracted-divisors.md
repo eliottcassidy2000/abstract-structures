@@ -1,0 +1,5 @@
+# Jacobian budget for contracted divisors
+
+A rational codimension-one projection creates numerator content only when an entire height-one divisor is sent to the chosen rational kernel line. If the primitive direction map has rank at least two, one nonzero determinant of P and two derivatives detects every such divisor. A depth-e contraction costs 2e−1 vanishing orders, since the two lowest transverse terms in the derivatives are parallel and cancel in the wedge. The degree bound then controls the entire bad-direction list. Preserve differential rank through the flag and the trace-height exponents telescope to the sharp fixed-mark exponent 1/r−1/d. [Proof and exact audit](https://github.com/eliottcassidy2000/absolute-shtuka/blob/55264f2d73c2bd135846d7dbb94e08c8ea814706/sources/project04-multivariable-signed-traces-jacobian-divisor-budget.md).
+
+Compare [curve avoidance](projective-curves-for-moving-numerator-obstructions.md): rank one can sweep out a full curve of contracted directions; rank at least two reduces the problem to a finite divisor list, despite a larger geometric image. This is codimension-one arithmetic, not control of all geometric base points.
