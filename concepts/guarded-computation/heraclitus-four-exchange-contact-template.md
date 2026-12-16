@@ -1,0 +1,3 @@
+# Four-exchange contact template
+
+Old tile marks connect if a foreign tile can touch both. Each actual foreign contact lives in one component of the potential graph, so optimize local coverage separately and allocate the foreign budget across components. In the width-eight 3617 carrier this gives 20 covered addresses for disconnected shapes and an exact 22 for the single sharp connected shape. The template can reverse when the two residual odd colors swap; that transfers the construction, but not the lower bound. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/93d9635c006875446ee4ef31be48028d1336024d/research/heraclitus_gilbreath_four_exchange_exact_ten_holes_3617.md).
