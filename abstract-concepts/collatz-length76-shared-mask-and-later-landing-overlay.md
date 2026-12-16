@@ -1,0 +1,5 @@
+# At length 76, the fixed-pair Collatz third join has no initial-ascent landing
+
+The later-landings proof and the exact landing-four replay cover complementary regions with the same seed family. The latter intersects all small-prime tests on the 56-state marked Pell register before running exact ternary linked vetoes. At landing four it reduces 477,055,379 dyadic tapes to 10,578 and leaves none. [Proof and census](https://github.com/eliottcassidy2000/math/blob/6b4630286afbef952efa96d9f14ee365cb151a1c/research/collatz-third-square-join-exclusion-76-whole-ascent.md). This does not invalidate the genuine (32,32) pair, classify other pairs, or prove Collatz.
+
+Related transfer: the [wheel boundary monoid](../concepts/guarded-computation/prime-wheel-exact-boundary-monoid-and-streaming-states.md) retains what a future neighbor queries, the [marked reference holes](erdos600-marked-reference-low-hole-coverage.md) make all link tests use the same reference board, and [shared fine labels](../concepts/residue-tree-precision/shared-fine-label-for-dense-branches.md) constrain multiple observers to the same hidden state.
