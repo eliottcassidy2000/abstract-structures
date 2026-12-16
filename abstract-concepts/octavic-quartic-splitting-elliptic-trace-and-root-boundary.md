@@ -1,0 +1,5 @@
+# Marked splitting: one elliptic trace plus named root corrections
+
+In the octavic quartic rung the two marked factors are quadratics f_±(r)=(r±1)²−8. Their product character sum is the trace of a fixed genus-one curve, explicitly birational to y²=x(x−1)(x+7). The trace does not recover the two marked signs by itself: see which residue classes make a single factor vanish and keep the other factor's unit character. Then lift with the exact valuation distribution. At the collision prime 7 the joint two-root lift must be kept separately.
+
+**Exact output:** at 7 the simultaneous fully split marks have density 1/56 among return parameters, and at least one marked ramification has density 11/28. All fourteen available ordered squareclass types have exact weights. Finite local conditions multiply for parameter density by CRT, without implying independence over primes for a fixed field or density among distinct fields. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/1f087be164e1a714062187c468869b62f7db9ac9/research/octavic-quartic-rung-exact-local-splitting-densities.md).
