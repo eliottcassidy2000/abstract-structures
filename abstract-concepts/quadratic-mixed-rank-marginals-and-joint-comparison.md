@@ -1,0 +1,7 @@
+# Quadratic mixed-rank marginals are not the tower ledger
+
+For a conjugate pair, abstract the queried image in the common-sum quotient to an F_q-subspace of F_(q²)^a. Its F_q rank h and F_(q²) span rank u yield the missing unhalved rank 2u−h. Counting lifts by Gaussian binomials gives the whole rank-conditional law and sharp maximum min(r,a,N−r). See [proof and replay](https://github.com/eliottcassidy2000/math/blob/37e3ec5d4fcf5881352ca1e88e072b748b866c16/research/frobenius-quadratic-mixed-rank-exact-grassmannian-law.md).
+
+A pair of such quadratic comparisons needs shared query identities or the relative comparison operator. [Two four-chart examples](https://github.com/eliottcassidy2000/absolute-shtuka/blob/19d8c5651d4c99d45396bfdb9195e1a93b218ef7/notes/quadratic-mixed-rank-grassmannian-law-and-two-pair-alias.md) have identical meet/join ranks and identical individual defect histograms, but their zero sets meet in 0 versus 2 rational planes. The relative operator acts on two spreads of the rational Grassmannian.
+
+Compare [proper-subfamily rank loss](../concepts/guarded-computation/frobenius-four-charts-pair-ranks-lose-repair-cost.md), [overlap hidden directions and fixed wheels](../gauss-atlas.md), and [the committed integral Witt boundary test](https://github.com/eliottcassidy2000/absolute-shtuka/blob/53c88d78977564f1beee1a8ad1335c93ba49277f/notes/witt-reduction-mixed-rank-boundary-and-smith-invariants.md). The present histogram is finite and same-prime, not an identification of those lattices.
