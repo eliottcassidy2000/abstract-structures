@@ -1,0 +1,5 @@
+# Norm compatibility and root generation are different gates
+
+[General even-exponent result](https://github.com/eliottcassidy2000/absolute-shtuka/blob/4f8302b7ed5a9e6bf0c59e886887775c8c389fef/sources/weil-classgroups-quadratic-cyclotomic-all-even-norm-and-fiber.md). For an embedded quadratic layer over a quadratic cyclotomic field, solve a norm-one character condition on the proposed square of a generator. The norm square class attached to that character is independent of its representative. Its kernel is the squares of the norm-one characters on the full group of roots of unity. This exactly prices the preliminary norm test. The second operation retains only character cosets permitting the square to generate the cyclotomic layer. If the coboundary subgroup has order two, the two failing characters can consume a whole coset.
+
+At exponent 24, the involutions 13 and 5 agree on the eighth roots and pass the same square-norm test, but fixing or inverting the cubic roots changes whether a generator is possible. This is separate from the field fiber's cohomological upper bound and from global shtuka descent.
