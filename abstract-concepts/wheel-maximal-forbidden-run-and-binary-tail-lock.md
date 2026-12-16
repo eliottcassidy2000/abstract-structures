@@ -1,0 +1,5 @@
+# Maximal wheel runs and binary tail lock
+
+Carrier: ordered wheel units together with a distinguished odd wall and an integer difference seam. A wheel of r primes greater than r forces r! disjoint maximal forbidden runs by CRT, while the width cap follows from the pigeonhole bound. Greedy unit gaps yield a periodic integer row; the marked carrier remembers residue phase and initial gap. Finite entry into an invariant set, not the width bound alone, forces the later binary dynamics.
+
+[Verified examples](https://github.com/eliottcassidy2000/math/blob/96d10b93140043be41ea37fbd0a1dc2934d78aab/research/heraclitus_gilbreath_minimal_wheel_bridge_low_wall_return.md): the 5·7·11·13 case forces a gap of 30 in the multiple-of-6 rail, yet its sharp last hot depth is 14. The finite integer prefix is lost if one records only XOR; actual prime occurrence is outside the carrier.
