@@ -1,0 +1,3 @@
+# After one cyclic inverse, read each sparse correction as a run
+
+[Proof and exact results](https://github.com/eliottcassidy2000/math/blob/589d36c727eed3b4e8adc7c1c53093b082e5147b/research/gilbreath-all-ratio-million-screen-closed-binary-run-inverse.md). Two missing marks in one log lane divide by the eight-cell kernel into a geometric run. One cyclic inverse per wheel and binary doubling evaluate the eight rotations without a general dense product. The remaining even-class flips are priced by eight population counters. This completes the all-ratio million screen for eighth-power transversal primes, not prime occurrence.
