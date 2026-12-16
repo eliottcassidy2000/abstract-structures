@@ -1,0 +1,5 @@
+# Sliding symbolic windows versus orbit occupancy
+
+A single prefix constraint does not control a trajectory. A bound on a cumulative cocycle along one orbit restrains *every* sliding window. If each word locates one congruence class, a short archimedean interval supplies a second, independent occupancy bound. A nonrepeating orbit can be excluded when the combined capacity is sublinear in elapsed time. Neither independence of windows nor equidistribution of one orbit is required.
+
+[Collatz implementation](https://github.com/eliottcassidy2000/math/blob/31d22086f81fa009b77e9a516ededcf80cc199f4/research/collatz-survivors-must-build-logarithmic-drift.md): the positive coefficient-survivor case forces running log₂ drift greater than (log₂ N)/28 by every sufficiently late horizon N. Compare [shared-input Gilbreath parity strips](https://github.com/eliottcassidy2000/math/blob/41de85e5a25b718e56c6e6b8c97326b862eb84c2/research/littlewood-gilbreath-two-strip-rank-and-dyadic-xor-circuit.md), where overlap is exact linear dependence rather than arithmetic residue occupancy. This is a finite-to-infinite transfer for one drift regime, not a proof of Collatz or Gilbreath.
