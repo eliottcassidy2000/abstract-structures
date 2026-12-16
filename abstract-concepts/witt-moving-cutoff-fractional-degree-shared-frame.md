@@ -1,0 +1,7 @@
+# Renormalized Witt clocks keep fractional degree labels
+
+**Carrier:** At precision k and cutoff d·p^k, normalize raw degree i to q=i/p^k. The limit is ordinary multiplication of bounded truncations of fractional series, with coefficient at q∈Z[1/p] divisible by p^max(0,−v_p(q)). It is not just an abstract product of clocks.
+
+**Observer:** The integral normalized logarithmic derivative mod p reads exactly the quotient by T↦T^p. Fractional degrees are independently free, but ordinary integer ghosts obey g_(pn)=g_n. The labels and the cyclic factors are different information.
+
+**Shared-frame obstruction:** Rescale then raise to the p-th power, S_p(f)=f(T^(1/p))^p. It keeps the integer grid modulo p, but its first fractional coefficient has valuation one more than the lowest valuation among input degrees off pZ. Distinct primes share only integer normalized-degree labels; no nontrivial integer-degree subgroup is stable under this S_p at every precision. This tests that particular literal frame, not classical Witt Frobenius or the existence of global descent. [Proof and replay](https://github.com/eliottcassidy2000/absolute-shtuka/blob/aed9ef67e3680a0180d2ccdc435c56f21b548005/sources/fermat-witt-moving-cutoff-fractional-degrees-and-common-frame.md).
