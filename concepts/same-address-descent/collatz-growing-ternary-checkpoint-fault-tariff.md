@@ -1,0 +1,41 @@
+# Exact growing-wheel tariffs for guarded Collatz checkpoints
+
+This builds on the [fixed-wheel lower bound](https://github.com/eliottcassidy2000/math/blob/1ef01c68469cba7a4f1a8da5c2efd9fb9ff91a9d/research/collatz-fixed-wheel-interior-queries-linear-gap-loss-lower-bound.md) and the [exact varying-buffer packet slots](https://github.com/eliottcassidy2000/math/blob/595f032d0548a42157e6793d244cd3d45c1306a4/research/collatz-interior-ternary-checkpoints-exact-gap-bit-slots.md). The new output is a sharp query count with adversarial mistakes, and a seed-cost rule for named mixed words. The underlying packet histories are finite, may use different positive seeds, and are not asserted to lie on a common escaping orbit.
+
+## The tariff for whole reports
+
+A named packet has one independently switchable bit, contributing either zero or two broken gaps. At a checkpoint after packet j, a modulus 3^h reads exactly the contiguous suffix of bits whose slots are below h. Distinct visible bit strings give distinct replies. Fix allowed checkpoint positions and precision, let the resulting reading windows be intervals on the N packet positions, and suppose they cover all N. Let g be the minimum number of windows covering all bits. Repeating a read is allowed. Require the exact count, or the full string. With e adversarial wrong reports and f announced erasures, the optimal worst-case budgets are
+- fixed bank: **(2e+f+1)g**;
+- adaptive: **(e+1)g+e+f**.
+
+Proof. Greedily take the leftmost uncovered bit and a window containing it reaching furthest right. The g selected witness positions are pairwise incompatible in one window: if a window containing one pivot reached the next, the greedy interval would already have covered that next pivot. Any cover needs at least g windows, and the greedy cover uses g. For a fixed bank, each pivot must occur at least 2e+f+1 times, since two strings differing only at that pivot have different weights and their report transcripts must have Hamming distance above 2e+f. Replicate the greedy cover for equality.
+
+For adaptive recovery, query each covering window until one reply has occurred e+1 times. That reply must be true; at most e wrong replies and f erasures are paid in total, not per window. For the matching lower bound, keep all nonpivot bits zero. Erase the first f queries, then follow the all-zero replies until the algorithm is about to give the *last* pivot its (e+1)st nonerased read. It cannot stop earlier because a singleton at any pivot seen at most e times could have been hidden. The final pivot has already answered zero exactly e times; all others have at least e+1 nonerased readings. From that moment answer as if that last pivot were one, for its next e queries, and keep other reports zero. Both the zero string and the one-pivot string remain possible until at least one more read of that pivot. This proves the lower bound even for just the total or for detecting whether a single B exists. The count is only for this named window observer; an arbitrary nonlinear query of the whole integer is a different model.
+
+With uniform buffer t and precision h>=t+1, a window holds at most W=ceil((h−t)/(2+t)) bits, capped at N. Every block in the natural length-W partition can be read at its end, giving g=ceil(N/W). With no faults and additive error at most d in the number of B packets, the exact query count is ceil(max(0,N−2d)/W) for integer d: covered bits are known, and the remaining possible weights span an interval of length equal to the uncovered count. On the all-zero branch an unseen bit can change without changing the transcript, which gives the matching obstruction. Multiply additive errors by two to express them in broken gaps.
+
+For clean exact recovery with at most Q variable-precision readings (Q>=1), the minimum total trit precision is **(t+2)N−min(Q,N)**. Indeed a window carrying w actual bits needs at least (t+2)w−1 trits; a partition into min(Q,N) nonempty consecutive groups attains equality. The single endpoint is possible at depth (t+2)N−1; fewer queries and fewer total digits are different resource objectives.
+
+## Mixed words: exactly when an extra trit actually raises seed spacing
+
+This is independent of whether consecutive named blocks repeat. Prescribe a signed shortcut word of total length K. Its unique parity cylinder has period 2^K. At each named checkpoint i let the prefix have duration k_i and o_i odd letters, with known numerator carry C_i. A receipt y_i=b_i mod 3^h_i must satisfy
+`3^o_i x = 2^k_i b_i−s C_i (mod 3^h_i).`
+For h_i<=o_i this either rejects the word or imposes no cost on its seed. For h_i>o_i first check divisibility by 3^o_i, then divide to obtain one seed class modulo 3^(h_i−o_i). The classes across checkpoints are nested 3-power conditions on the *same* x, so joint compatibility is agreement on overlaps. If they agree, the combined spacing is exactly
+`2^K 3^max_i(max(0,h_i−o_i)).`
+This is the full CRT progression, not a lower bound of that order on the *least* positive representative, and not an assumption that multiple suffix receipts pay independent costs. It answers the mixed-word version of [the named ladder seed-cost calculation](https://github.com/eliottcassidy2000/math/blob/4981cd196e32170083d00ffa6dd385ece9ab37fe/research/collatz-ladder-repeat-minimal-seed-clock.md).
+
+## Gilbreath: distinct fixed reads with one corrupted report
+
+The [32-million depth-16 collision scan](https://github.com/eliottcassidy2000/abstract-structures/blob/f50d62dd46fc85902d9420d5badc54cce7e4c21f/concepts/same-address-descent/collatz-broken-fibonacci-seams-two-ended-residue-decoder.md) has twelve pairs of odd-apex windows that agree on the 17 input half-gaps modulo four but differ at the apex modulo four. Using full negative-comparison amounts, strict-drop indicator bits, or negative-comparison amounts modulo four at the 36 available late positions, direct mask covering gives the following sharp banks on this finite set. Coordinates (t,i) are zero-based parent-row depth and edge index.
+
+- Clean exact amounts: two, (8,0),(8,6). With one wrong report: four, (8,6),(9,0),(9,6),(15,0).
+- Clean indicator bits: two, (8,0),(11,4). With one wrong report: six, (8,0),(8,1),(8,2),(12,2),(13,2),(14,0).
+- Clean amounts mod four: two, (9,4),(14,0). With one wrong report: six, (8,0),(8,1),(8,6),(9,4),(10,0),(15,0).
+
+Reconstruction means apex residue on the scanned odd-prime windows, not the full window. Compare only pairs with the same supplied seed and different target. Every reported clean bank hits all twelve masks; the one-error banks hit every mask at least three times. Exhaustive subsets below the stated sizes fall short. All masks were independently rebuilt by trial-dividing from the twelve pairs of starting primes. There are 1,973,797 scanned windows, and this bank has not been shown sufficient on larger primes or on the actual prime-2 wall. The exact numbers distinguish how much a sign report forgets compared with an integer read.
+
+## Three archive moves
+
+- [Icosahedral integral face repair](https://github.com/eliottcassidy2000/math/blob/f24122684e4ca115b24e8b96f5860f6ad3bab3ad/research/icosahedron-five-marked-face-integral-repair.md): rank-complete local reports need not repair a lifted instance. Here onefold window cover is enough for clean packets but not for corrupted reports; the packed pivots price that extra coverage.
+- [Sylvester's Egyptian-fraction tower](https://github.com/eliottcassidy2000/math/blob/f24122684e4ca115b24e8b96f5860f6ad3bab3ad/05-knowledge/hypotheses/HYP-3724-phi6-is-the-sylvester-map-egyptian-fraction-tower.md): a local increment and a global residual budget need separate counters. The checkpoint analogue is that the wrong replies are paid once globally, whereas the e+1 agreeing reports are required per chosen interval. No Egyptian-fraction identity is assumed for the resulting costs.
+- [Anisotropic Selberg–Kraft boxes](https://github.com/eliottcassidy2000/math/blob/f24122684e4ca115b24e8b96f5860f6ad3bab3ad/01-canon/theorems/THM-2144-anisotropic-selberg-kraft-relation-box.md): a shared budget on unequal axes differs from independent per-axis guarantees. For the mixed-word seed cost all checkpoints read congruences on one variable x, and the largest excess trit count, not a product, measures their joint cost.
