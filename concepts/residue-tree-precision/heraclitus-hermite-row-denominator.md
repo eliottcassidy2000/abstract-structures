@@ -1,0 +1,5 @@
+# Hermite row denominator, not determinant height
+
+Carrier: finite recurrence interpolation from the first N values over a discretely valued characteristic-zero field. Change powers k^j to falling factorials; the Stirling part is integral unimodular and the diagonal j! α_i^j is not. Then Taylor duality identifies each inverse row with its Hermite cardinal polynomial and preserves the minimum coefficient valuation after multiplication by a monic primitive factor. Combine the diagonal cost and inverse Taylor coefficients of the *same root and jet*. The last Smith exponent clears every initial vector, and a coordinate vector attains it. 
+
+Two roots 1,8 at 7 with multiplicities 3,3 need exactly five valuation digits, while the determinant spends nine. This preserves precise local integrality; it forgets the global choice of a denominator with simultaneous numerator and house bounds. [Proof and replay](https://github.com/eliottcassidy2000/absolute-shtuka/blob/74429c1b2181cce5195f0e3c8c3ebe59f5522fe8/sources/heraclitus_project03_skolem_exact_local_hermite_denominator.md).
