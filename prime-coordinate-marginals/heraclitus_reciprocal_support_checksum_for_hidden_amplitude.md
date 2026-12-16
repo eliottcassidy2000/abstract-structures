@@ -1,0 +1,3 @@
+# Named support checksum vs phase-blind weight histogram
+
+For two alternating interval lanes in an odd wheel, a rational address transform pairs h and −h and makes their reciprocal sum independent of position. The total inverse sum identifies the unobserved amplitude locally, unless a boundary parity makes the support the whole residue field. An unordered histogram sees only whether the amplitude is a unit. Keep the oriented first gap, prime, and tape length. [Exact formulas](https://github.com/eliottcassidy2000/math/blob/25092539c8afc4d2409494032cb6a4034cb4288a/research/heraclitus_gilbreath_alternating_amplitude_reciprocal_support_inverse.md). This is an inverse of an admissibility read, not a prime occurrence argument.
