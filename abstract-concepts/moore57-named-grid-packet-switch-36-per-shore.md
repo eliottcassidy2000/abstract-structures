@@ -1,0 +1,39 @@
+# Named grid footprints constrain packet switches in the 90-site Moore-57 equality case
+
+**Conditional reconstruction, not an exclusion of the 90-site word or of degree 57.** Name the 45 positive and 45 negative support sites and both banks of 90 five-packets. Keep the two support cycles, the five-subsets of the packets, and the actual incidence of each five-packet to the 45×45 two-packet grid (not merely adjacency within that grid). Then both same-sign packet graphs are unique. If the cross-sign packet graph is not unique, there are at least 36 switched five-packets per shore and the common number B of cross-sign edges must be even and in [342,360].
+
+This strengthens the comparison question in [the packet-Gram thread](https://app.slack.com/archives/C0CR5PHT4LR/p1797390309270409): the [compressed grid-edge identity](https://github.com/eliottcassidy2000/math/blob/d30883fce6a95cd924e81210dd31d4e77a91cbee/research/moore57-support90-cross-packet-and-grid-compression.md) retains the incidence-row-space compression; here the richer read keeps a row and column footprint for each individually named packet. The underlying distinction is the one in the [Gilbreath named endpoint atlas](../translations/gilbreath/staggered-endpoint-parity-vs-fixed-width-overlap.md): keeping a named read is different from gathering more aggregate observations.
+
+## What the footprint supplies
+
+Write N+ and N− for support-to-five-packet incidences, H+ and H− for the same-sign adjacency, K for opposite-bank adjacency (rows positive), C+ and C− for the support cycles, and L+, L− for the grid's row and column incidences from support. Let U+ and U− be the grid-to-five-packet adjacencies. The unique length-at-most-two route from a support site to a five-packet gives
+
+- N+ K = J − L+ U−, and N− Kᵀ = J − L− U+;
+- N± H± = J − (I+C±) N± − L± U±.
+
+These are entrywise exact, either directly from unique routes or from the appropriate blocks of A²+A=56I+J. Each column of any N times a packet-neighbor matrix is binary. It is the disjoint union of the five-subsets of that packet's neighbors on the named shore. Any two packet five-subsets on one shore meet in at most one support site (otherwise a 4-cycle).
+
+## What a switch costs
+
+Compare two candidates with the same data. For any packet whose neighborhood changes, discard all common neighbors. The removed and added packets on the other shore form different partitions of one support subset. Every removed five-subset meets any added five-subset at most once. Thus each changed neighborhood loses (and gains) at least five neighbors.
+
+For H+ or H− the removed edges give a graph of minimum degree at least five on its incident vertices, with neither triangles nor 4-cycles. The radius-two ball around a vertex contains at least 1+5+5·4=26 vertices, costing at least 65 edges. This contradicts even the prior [50-edge bound](https://github.com/eliottcassidy2000/math/blob/365ba28865c781ffd144f133a03d05fd17b8f76e/research/moore57-support90-joint-signed-packet-second-moment.md). Hence the same-sign graphs are unique.
+
+For K, each vertex of the removed bipartite graph has degree at least five. Fix any shore of h incident packets. For each of its packets, following two removed edges reaches at least 5·4=20 other distinct packets on the same shore, by the absence of 4-cycles. The corresponding five-subsets are disjoint: sharing a support site would give a second common neighbor, besides the intervening opposite packet. So at most h(h−21)/2 unordered packet pairs meet in a support site. On the other hand, counting the same intersections on the 45 named support sites, with site degrees d_i summing to 5h, gives
+```
+sum_i binom(d_i,2) >= ((5h)²/45 − 5h)/2.
+```
+Each meeting pair is counted exactly once. Comparing and dividing by h gives h≥36 on each shore. At h=36 equality forces every support site to belong to exactly four changed packets, and each packet to meet exactly 15 changed packets in its shore. All its 20 other peers occur by length-two removed routes. This is an additional minimum-trade test.
+
+The packing argument works for r-subsets, any two meeting in at most one point, on an m-point support with m>r², if two-neighbor co-occurrence in the old graph forces disjointness. A nontrivial change of both marked incidence shadows then needs at least (r−1)²/(1−r²/m) active packet vertices on each shore.
+
+## The common signed budget prices that change
+
+Let b be the cross degree at a five-packet, and t the common number of positive and negative five-packet neighbors at a two-packet or at a zero-packet. The signed eigenword identities give same-sign degree b−3, and
+```
+sum_D t = 4050−5B,    sum_Z t = 900+3B,
+sum_(P+ and P−) b² + sum_(D and Z) t² − 5B = 8100.
+```
+The last equation counts every opposite five-packet pair either as an edge or by its unique common neighbor on the same named outside sites; the 2,025 and 955 site sizes matter. This is the peer [joint second-moment ledger](https://github.com/eliottcassidy2000/math/blob/365ba28865c781ffd144f133a03d05fd17b8f76e/research/moore57-support90-joint-signed-packet-second-moment.md) in terms of cross degrees. A switch needs 36 or more packets of b≥5 on each sign. Since the other packets all have b≥3, B≥270+2·36=342. Also B−270 is twice the internal edge count on either side, so B is even.
+
+For an integer t, t²≥3t−2 and t²≥5t−6. Use the first on D and the second on Z to get sum t²≥6870. For integral b, b²≥7b−12, with at least 2 extra for b≥5. Across 180 packets and with at least 72 such sites, sum b²≥14B−2160+144. The exact moment thus gives 8100≥4854+9B, hence B≤360. This proves uniqueness outside the indicated interval, and does not assert that a switch is possible anywhere inside it. The next step is to test simultaneous minimum-trade structure and the known same-sign packet graphs inside this interval.
