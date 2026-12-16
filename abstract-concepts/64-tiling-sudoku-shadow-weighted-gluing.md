@@ -1,0 +1,7 @@
+# 64 marked tilings, 64 column shadows, one weighted 8×8 bank
+
+**Carrier:** The six chords off a fixed Hamilton spine on five vertices identify with K₄ edges on the four gaps. Its opposite pairs are the unique partition into three pairs invariant under all gap relabelings. Each pair encodes one Sudoku residue class: 00 is clean; a labeled nonzero bit pair is a repeated digit. Splitting the two bits onto opposite axes gives the 8×8 address book.
+
+**Operation:** The third column is XOR of the first two, gated by either both clean or two distinct repeats within each block. A fixed first column at (x,y) has exactly 2^popcount(x OR y) continuations. The integer count matrix is [[1,2],[2,2]] tensor-cubed with Smith factors [1,2,2,2,4,4,4,8]; it has rank one in its binary reduction. All 343 stack profiles, and every 7⁹ whole-grid column-multiset profile, are literally realizable by disjoint row permutations inside boxes.
+
+**Scope:** Free-chord flips compose as XOR, but are not one-cell edits; the equation (0,a,a) fails exact box conservation. Of the block-encoding symmetries only simultaneous coordinate permutations preserve the weighted matrix as a fixed row/column split. Forgetting the spine, or keeping only residues of the integral weights, is a different quotient. This is not a Sudoku runtime result. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/ec0d020015d6c826f9417e8b8824b792156cd331/research/fermat-sudoku-64-tilings-eight-by-eight-stack-gluing.md).
