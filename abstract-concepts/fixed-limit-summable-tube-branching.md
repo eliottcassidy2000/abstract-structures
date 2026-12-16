@@ -1,0 +1,7 @@
+# Fixed-limit branching in a summable tube
+
+A physical train may have the same normalized limit for very different local choices. First obtain a uniform lower count of legal one-step choices in intervals. Then place the j-th mark in an interval [L·2^j−b j^B,L·2^j−a j^B] with 0<a<b<2a. All choices in the next band strictly double all choices in this band once j is large. Every infinite branch tends to L, with no need to forecast which children will be useful. Compare this with a bare compactness proof, which only produces one branch.
+
+**Gilbreath instance.** At width eight the next full or alternating block can retain the same nominated omissions. The alternate block returns through x+iY and x+iY−10. Exactly when the obvious zero-return choice is unsafe, the forbidden set has at most five residues, still below 7. Hence above the mixed endpoint, any sequence of future masks can be used. Even at a fully fixed schedule the tube has log prefix count B N log N + O(N log log N), and a Cantor set of branches. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/b61a357e4cb0e017bd403156be0b9dd2aaaeed70/research/ramanujan-gilbreath-doubling-trains-fixed-limit-many-masks.md).
+
+The [CRT wheel card](erased-switch-joint-prime-wheel-moments.md) explains why a count on complete periods alone is insufficient. The [stationary-return card](unit-return-clocks-fill-at-the-largest-circular-gap.md) covers identical repeats, not a varying branching suffix. This is a model for selectable gap tapes, not for finding those gaps in the consecutive primes.
