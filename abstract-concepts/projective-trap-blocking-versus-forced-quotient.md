@@ -1,0 +1,5 @@
+# Projective trap blocking versus a forced quotient
+
+When j observations share a kernel, a local obstruction survives only if the kernel contains its entire residue span. Mark one point in each span for an avoidance certificate. With fewer than q forbidden rank-one polar directions over F_q, choose a common kernel avoiding the pole and trap points; the allowed rows still span the desired annihilator. The smallest projective blocking set is the full projective j-plane, and pole directions already in it reduce the new trap cost. Over F_2, simultaneous nonzero reports are affine equations with right side 1, so their differences force an invisible linear subspace, regardless of how many reports are taken.
+
+[Exact local trace proof and realizable witnesses](https://github.com/eliottcassidy2000/absolute-shtuka/blob/cfa60ec9395ea5367aadecbb707118c79fc33560/sources/fermat-project04-finite-field-joint-pole-trace-blocking-threshold.md). Distinguish a bank jointly seeing all poles (coding distance) from requiring every trace to see every pole (an affine constraint). Neither identifies a global height estimate.
