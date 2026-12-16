@@ -1,0 +1,5 @@
+# A full multiplier orbit pins a bounded physical address
+
+[Proof and exact local classification](https://github.com/eliottcassidy2000/math/blob/e57917446581ce650a64e42a383770e92a2c604f/research/weil-gilbreath-multiplier-subgroups-physical-start-crop.md). Simultaneously preserve the physical start in both phase charts while multiplying the shift by all elements of a subgroup J. Keeping the start fixed sends a normalized hole t to the orbit Jt. A nonzero orbit of order h>2 has second moment zero modulo the field prime, whereas a narrow interval of integer hole labels has positive bounded second moment. If the prime exceeds this bound the only possible hole is 0, i.e. physical start −35. Order two does not have the required moment cancellation.
+
+Once the hole is pinned, each nonflat mark vetoes one multiplier coset. The two moving right strips can be cropped independently; the fixed heads leave six obstructed cosets in the order-3, -4 and -6 census. Elsewhere one to three crop units suffice. This is a one-prime start compatibility statement, not a prime packet realization.
