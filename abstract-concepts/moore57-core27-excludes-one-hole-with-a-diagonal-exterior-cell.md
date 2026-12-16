@@ -2,7 +2,7 @@
 
 **Scope.** In a hypothetical degree-57 Moore graph with a 397-coclique in an edge grid, suppose the nine-contact core has 27 cells. This note rules out the one-hole case with three extras of types row-only, column-only, and outside both axes. The other one-hole distributions and layouts with two holes are not excluded here. Nothing here decides the Moore problem.
 
-The start is [Hardy's one-hole wing path and saturated radius-two ball](https://github.com/eliottcassidy2000/math/blob/27048feb936452232e2f490185cc79188cbfc609/research/moore57-negative-core27-one-hole-wing-path.md), using the [negative contact constraints](https://github.com/eliottcassidy2000/math/blob/0ffed0813e78e79a2b07fd73bc0762704a98859a/research/moore57-397-coclique-rigid-negative-contact-core.md). Call the hole (0,0); normalize the wings to x=(0,5), y=(5,0) and the both-exterior cell to z=(5,5). The wing path has midpoint z and endpoints x,y. The other four neighbors of z form a transversal in rows and columns 1,…,4; independently relabel these lines so the transversal is the diagonal. The degrees of x,y,z are 5,5,6.
+The start is [Hardy's one-hole wing path and saturated radius-two ball](https://github.com/eliottcassidy2000/math/blob/27048feb936452232e2f490185cc79188cbfc609/research/moore57-negative-core27-one-hole-wing-path.md), using the [negative contact constraints](https://github.com/eliottcassidy2000/math/blob/0ffed0813e78e79a2b07fd73bc0762704a98859a/research/moore57-397-coclique-rigid-negative-contact-core.md). Call the hole (0,0); normalize the wings to x=(0,5), y=(5,0) and the both-exterior cell to z=(6,6) (its edges to both wings forbid sharing either exterior line). The wing path has midpoint z and endpoints x,y. The other four neighbors of z form a transversal in rows and columns 1,…,4; independently relabel these lines so the transversal is the diagonal. The degrees of x,y,z are 5,5,6.
 
 ## Six first-shell centers each exhaust their allowed destinations
 
@@ -47,7 +47,7 @@ function test(){count[0]++;const groups=[];
    if(a.length)groups.push(m);
  }count[1]++;
  groups.sort((a,b)=>a.length-b.length);
- const adj=Array(27).fill(0), coord=[...cells,...par,[5,5]];
+ const adj=Array(27).fill(0), coord=[...cells,...par,[6,6]];
  function link(a,b){adj[a]^=bit(b);adj[b]^=bit(a);}
  for(let i=0;i<6;i++){link(20+i,26);for(const a of selected[i].ids)link(a,20+i);}
  function ok(a,b){
