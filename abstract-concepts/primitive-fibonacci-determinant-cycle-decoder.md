@@ -1,0 +1,3 @@
+# Primitive Fibonacci divisors recover a permutation cycle index
+
+The single integer det(18I+P+P⁻¹) is a product of 5F_(3l)², one for each length-l cycle of P. The golden sixth-power identity gives the product; descending primitive prime divisors decode it, with only small-length exceptions handled separately. This preserves the cycle type, not named points or edge labels. [Proof and all-size decoder](https://github.com/eliottcassidy2000/math/blob/427f0eebf5cc90e4268f0239173227ab7c4ce174/research/heraclitus_moore57_one_integer_recovers_two_row_matching_cycle_type_20261216.md).
