@@ -1,0 +1,3 @@
+# First nonzero pivot versus a full ratio table
+
+A vector up to one nonzero scalar needs the first nonzero label and its normalized tail, not every pairwise ratio. With m labels and each quotient in an alphabet of S symbols, the projective code has at most Σ_{j=0}^{m−1} S^j words. This bound is exact as a word model for zero joined to a finite group of roots of unity. Fixed pivots can fail. For a geometric realization, equality of codes recovers proportionality only; a separate checked comparison must produce any claimed morphism. [Original Lean crosswalk, theta case](https://github.com/eliottcassidy2000/absolute-shtuka/blob/abf4b85fda5f7359aa62327f1efa14241d6e32fb/sources/heraclitus-theta-pivot-code-and-finite-lattice-overcount-20261216.md).
