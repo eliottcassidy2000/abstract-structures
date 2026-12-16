@@ -1,0 +1,7 @@
+# Rectangle union gaps and exterior hole matching
+
+**Carrier.** A cap-two Schläfli page tracks exact row and column membership for link rectangles. The two-link matrix forgets which omissions must agree transitively across three links. In a 3×m chart, three full 2×(m−1) links cover 3m, 3m−1, or 3m−3 cells, not 3m−2. The number of equal omitted-column pairs can be zero, one, or three, but cannot be two.
+
+**Exact reserve.** Subtract each row and column's capacity inside the rectangle union from its required hole floor. Outside the union, each hole can pay a row quota, a column quota, or both. Maximum capacitated matching computes the largest simultaneous payment, so the least reserve is total residual demand minus that matching value. This counts partially covered rows and columns. Exact for floor information only; it need not attain the minimum in a page with actual link edges fixed.
+
+Compare [pair graphs versus transversal compatibility](pair-graphs-versus-transversal-compatibility.md) for the same loss of named higher-order membership. The next test is the remaining physical 16×16 page; these filters do not solve it. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/5bd86e15b2708b90420480b957a0866379d519ac/research/ramanujan-erdos600-three-link-union-gap-and-exact-exterior-hole-flow.md).
