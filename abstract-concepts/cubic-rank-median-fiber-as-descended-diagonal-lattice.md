@@ -1,0 +1,5 @@
+# Extremal rank medians enclose a special lattice, not an interval of choices
+
+For three linear subspaces, quotient the greatest rank median by the least. The three images are two complementary axes and a diagonal. Requiring all three rank-geodesic equalities forces the repair to be D⊕D. A cubic Frobenius rotates the three marks and descends D by an ordinary semilinear operation. The actual fixed choices form the smaller-field Grassmannian in each doubled rank. [Proof and defect formula](https://github.com/eliottcassidy2000/absolute-shtuka/blob/40a044e0b0a400c3fbbba70a2076bb506a2e8878/notes/cubic-frobenius-all-median-fibers-descended-grassmannian.md).
+
+This is a finite same-prime fiber classification. Pair distances price the repair but do not determine its choice lattice. Defect dimension one already gives two optima with rank gap two and no intermediate optimal rank.
