@@ -1,0 +1,7 @@
+# Exact bounds do not describe the holes in a boundary read
+
+- [Gilbreath first exposed collar](https://github.com/eliottcassidy2000/math/blob/d49a906fdd542396d63e357063b036cf643b8d05/research/gilbreath-collar-sharp-boundary-read-and-consecutive-prime-holes.md): the outer clipping threshold is exact, but the safe set can have an interior hole realized by a consecutive-prime block. A second collar loses its hole to a congruence sieve. These are grafted walls.
+- [Separated quadratic repair bank](https://github.com/eliottcassidy2000/math/blob/39fc14a4d8fb93d5b6eae0801e8cbf9ab1f27e43/research/gilbreath-two-slabs-quadratic-interval-sharp-scale.md): the support-function width and the longest contiguous interval are different objects. Small banks can fill missing residues below a spacing threshold, under distinct-slot and moment constraints.
+- [Absolute-shtuka finite-object and arrow ladder](https://github.com/eliottcassidy2000/absolute-shtuka/blob/df79e8e81e058cf6ee21ccfdb6051265559e3dff/sources/project03-dyadic-quadratic-uniformizer-depth-object-arrow-ladder.md): a coarse chart length enough to determine the object is not a bound on the false arrows at that chart. Exact images under deeper reduction rule them out.
+
+Portable question: after the outer bound is sharp, find the *image*, then ask which of its holes survive the arithmetic constraints. No equivalence asserted among the three mechanisms.
