@@ -1,0 +1,5 @@
+# A destination–midpoint recurrence compresses the 14-switch wheel
+
+For a fixed padding height and common residue witness, a hidden-switch block has two alternative midpoint positions and a short fixed suffix at its destination. The residue check separates into a Boolean test on the destination and a second test on the sum of the start and destination, so one reachability bitset per depth preserves exactly what the next block needs. At depth 61 this gives an admissible 77-site union of span 16,080 for all 16,384 switch words, with largest raw gap 1,260. [Construction and replay](https://github.com/eliottcassidy2000/math/blob/61284752dd0b4d9235d6ab9d924f51b9ce968e36/research/weil-gilbreath-variable-switch-wheel-16080.md).
+
+This is a finite compression of the [variable-height construction](gilbreath-variable-hidden-switch-common-prime-wheel.md), not a global minimum or an unconditional tuple of consecutive primes. The older [uniform-dilation obstruction](gilbreath-switches-uniform-dilation-prime-residue-cost.md) still applies to its different carrier. 
