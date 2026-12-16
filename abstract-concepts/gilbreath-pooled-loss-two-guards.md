@@ -26,3 +26,13 @@ g_(t+1)^0 = |x_t − g_t^0|,   g_(t+1)^1 = |x_t − g_t^1|.
 The two guard positions stay adjacent integers, because distance to any integer sends adjacent integers to adjacent integers. At each time the two *named* distances therefore recover x_t uniquely: subtract their squares and divide by twice the signed difference of the two guard positions. No signs or cells elsewhere in the triangular array are required for this inverse.
 
 For the threshold-1 question, even the individual distances can be discarded if their run is known to have stayed valid to that point: the two guards remain in {0,1} precisely as long as all previous left endpoints do. At a first violation x_t≥2 the outgoing endpoints are {x_t−1,x_t}. One fixed integer guard is insufficient if the data are just its sequence of mass differences. For initial guard c≥1, constant rows c−1 and c+1 give the same first guarded difference, then identical guard traces. For initial guard 0, compare rows (1,1,1,...) and (1,3,3,...), using any common finite length. Both give guard 1 forever after the first fold, but the original left-edge tapes are (1,0,0,...) and (1,2,2,...). The two-guard result is an information statement, not a bound on guarded masses on the true prime tape.
+
+## With known parity, one pooled mass difference per depth is optimal in precision
+
+The labeled guard positions are not needed when the parity of x_t is known (for example, from the initial parity tape and Rule 90). Put S_t=g_t^0+g_t^1. This is the sum of the two guarded row masses minus twice the original row mass, and is always odd. No integer x_t is strictly between the adjacent guard positions, hence
+```
+S_(t+1) = |2x_t − S_t|.
+```
+The two possible values (S_t±S_(t+1))/2 differ by the odd number S_(t+1). Exactly one has the reported parity, so a single combined mass report per depth recovers the exact left edge. In particular S_t is exactly the one odd leading guard obtained by prepending a single 1 to the doubled original row: this reformulates its information, not a new independent bound on the prime wall.
+
+For any k≥1, S_t and S_(t+1) modulo 2^(k+1) and the parity of x_t recover x_t modulo 2^k. Dividing the two candidate even numerators fixes residues modulo 2^k, and the same parity test picks the unique candidate. For k≥2, the extra precision is necessary in the unrestricted nonnegative-integer model: take S_0=1 and constant tapes x and x+2^(k−1), x≥1. The two full parity tapes agree and the combined guard reports agree modulo 2^k at every depth (the first new guard differs by 2^k and subsequent x_t are zero). The source values differ modulo 2^k. For k=1 parity alone handles the question.
