@@ -1,0 +1,5 @@
+# Separate multiplicative ordering from a terminal charge
+
+An integer time increment multiplies a base scale by two; a uniform carry distortion below two separates different time strata. In the negative Collatz shadow the distortion is controlled by per-depth minimum heights on ternary sheets that can actually continue. A finite scan gives the initial factors and an explicit height floor gives the tail. This proves minimum-height selection finds a shortest route at bounded depth without enumerating the high endpoints. An independent finite terminal census is still needed: the smallest endpoint of a shortest stratum can have a different residue from another equally short endpoint.
+
+[Proof, depth certificate and terminal replay](https://github.com/eliottcassidy2000/math/blob/a801d7cec40b80ca3481007fd2ef2ce3fd5c13bd/research/collatz-negative-shadow-height-length-rigidity-and-terminal-charge.md). The operation does not establish asymptotic subexponential growth or a Collatz convergence theorem.
