@@ -22,6 +22,10 @@ There are at most 36 such named rational candidates. Denominators are at most 70
 
 The d=1 list, converted to A and multiplied by four, is {−28,−35,−44,−52,−72}. None is double another over the rationals; the same holds modulo p>700 since the differences involved have magnitude less than 700. The d=2 singleton likewise cannot contain both A=P_L and A=2P_L. Thus when L>700, one of the two multipliers works. For 71≤L≤700 the finite check below settles both candidates directly, with no determinant approximation. P_L is the exact lower bound from the tail, so the least admissible multiplier is always one or two.
 
+## An exact paired-exception test at large primes
+
+For p>700 and L=p−1 or p−2, the two odd primorials P_L both equal the product of odd primes strictly below p (because p−1 is even). Thus **one** residue at p, namely 4P_(p−1)≡−35 mod p, forces both lengths L=p−2 and L=p−1 to use the doubled primorial. Each of the other four forbidden residues only affects L=p−1. Any other 4P_(p−1) residue affects neither length. This is a named prime-by-prime arithmetic test, not a distribution claim about primorial residues modulo the next prime.
+
 ## Finite replay
 
 ```js
