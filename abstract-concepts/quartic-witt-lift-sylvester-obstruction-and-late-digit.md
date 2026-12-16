@@ -1,0 +1,5 @@
+# A residue repair can die at any later Witt digit
+
+In complementary quartic Frobenius charts, trace-one centering gives the same operator reduction over unramified Witt rings, including at 2. If a stable summand has been lifted to one precision, its next carry lives in the cokernel of B₀X−XA₀, the two endomorphisms on its named quotient and source. Zero carry-class means liftability and the intertwiner kernel prices its nonuniqueness. [Exact proof and delayed examples](https://github.com/eliottcassidy2000/absolute-shtuka/blob/11860282275ae05dcf5995fe798475af77466445/notes/quartic-frobenius-witt-lift-obstruction-and-arbitrarily-late-failure.md).
+
+A zero operator and p^N times an irreducible residual block have the same chart carrier through digit N; at digit N+1 the first keeps every line and the second none. Thus a complete special-fiber repair lattice is not a substitute for carrying the next obstruction.
