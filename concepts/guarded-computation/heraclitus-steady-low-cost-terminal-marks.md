@@ -1,0 +1,5 @@
+# Steering and padding inside a disjoint-cylinder count
+
+The negative Collatz inverse uses odd packets of cost a, acting by x↦(2^a x+1)/3. For any modulus coprime to 6, delays 1 and 2 generate a transitive phase board by a commutator translation. Exact-length steering pads at the phase-1 loop. 3-adic inverse similarities let a fixed end mark and the next block's starting cylinder describe the same state. This preserves steady low-cost Hausdorff and packing dimensions under any cyclic list of odd-modulus phase and ternary-unit targets, with block spacing chosen. It does not force the target for a prescribed online digit stream or say that the infinite root is integral. [Proof and exact board horizons](https://github.com/eliottcassidy2000/math/blob/8cde75fe448f0a91683ab6a0f070be7d88da9846/research/heraclitus_collatz_low_cost_dimension_survives_periodic_terminal_marks.md).
+
+Required marks: actual residue phase, unit cylinder, modular transition and block length. A finite strongly connected phase graph with a loop gives uniform exact-length overhead. The argument preserves dimension in a chosen large-block limit, not each finite palette size.
