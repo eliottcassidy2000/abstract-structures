@@ -1,0 +1,3 @@
+# Least-nondivisor stretch for equal-area shape banks
+
+Retrieve a pair collision by a h_i h_j=bT, where T is common area and (a,b) the labeled stretch. If oriented heights are distinct, a one-axis stretch by the least nondivisor of T, or by T itself when cheaper, always clears all collisions. The saturated divisor-bank adversary gives the converse lower bound even for two-axis integer stretching. This yields a sharp logarithmic universal budget at the abstract-bank level, via the Chebyshev prime-power sum. Realizability as a tiling is a separate condition. [Proof and scope](https://github.com/eliottcassidy2000/math/blob/main/research/mondrian-universal-least-nondivisor-stretch.md).
