@@ -1,0 +1,3 @@
+# Track the digits generating the bill, not only the bill
+
+For 3s=s+2s, keep previous input bit and incoming carry. Two raw states share both transitions and the terminal weight, leaving just three. With separate fugacities for input and output popcounts the resulting transfer gives the exact joint spectrum. Workload weighting shifts typical input density to 5/9 and output density to 2/3; merging input and output weight would lose that difference. [Proof](https://github.com/eliottcassidy2000/math/blob/617a2f6b37f8ce31759b27766cb77292a68004a1/research/gilbreath-rule90-joint-scale-apex-digit-transfer.md). The scale is sampled in the promised two-value model; there is no underlying prime-distribution assumption.
