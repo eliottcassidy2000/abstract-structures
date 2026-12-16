@@ -1,0 +1,5 @@
+# High prime valuations force a two-endpoint carry chart
+
+At the pinned Lean coefficient gate, an annihilator controls both extremes of each p-adic valuation using its constant and leading integers. When every exponent e_p in a positive carry multiplier satisfies e_p>=floor(log_p(2^g−1)), higher monomials cannot help a missing binomial relation: either the constant endpoint of alpha_0 pays p^e_p or the first two terms must have equal valuation and split the cost between two fixed endpoints. At g=3 every smooth hole (27,32,40,45,48) lies in this regime. The exact 25 integer multipliers therefore remain the 7×7 table even when four monomials can share the exponent. This computes the actual source gate on one marked carry, not the source ideal for general tuples.
+
+[Proof, bound for the high archimedean band, and source links](https://github.com/eliottcassidy2000/absolute-shtuka/blob/360ff54036143fd594e00a15c329eaea0f292400/sources/bombieri-lang-multiterm-carry-size-three-exact-integer-spectrum.md).
