@@ -1,0 +1,7 @@
+# A midpoint sign has a Catalan height cost
+
+**Carrier.** Positive integer source row, actual iterated absolute differences, one negative ordinary comparison at row P/2 and index zero, with every other comparison nonnegative or strictly positive. Here P is even. Ties in the weak model are assigned the positive orientation.
+
+**Exact height.** With H=P/2 the smallest source peak is 1+2·binom(P−2,H−2) with ties, or 2^(P−1)−Catalan(H−1) in the strict model. The pointwise invariant is the least backward prefix-sum seed; the Catalan term is the reflected boundary correction. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/1b53400faaa84e1b27ed2293c8e97fdba24bdb17/research/gilbreath-midpoint-negative-height-catalan-barrier.md).
+
+**Failure test.** The [frozen coefficient rank result](https://github.com/eliottcassidy2000/math/blob/201bbf9399a6b2aa83fbe3295e63e7755549bb7a/research/gilbreath-one-midpoint-sign-full-interior.md) does not bound the height of the source. On actual primes above 3, even the extremal weak witness is forbidden because of its initial repeated gap of 2. The source lower bound only yields a width bound conditional on a prime-gap upper bound. Compare [finite inverse fibers](gilbreath-cap-three-fibonacci-inverse-and-collision-ledger.md) and [binomial seed normalization](factorial-moment-lift-with-descending-seed-precision.md).
