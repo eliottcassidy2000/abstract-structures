@@ -1,0 +1,10 @@
+# From two triangles of flags to a signed quarter turn
+
+In the [Beal number ledger](https://github.com/eliottcassidy2000/numerology/blob/4b549f71230fd4ae51077a0256a7e3fc62889bd8/papers/beal-2026-12-14-equation-number-ledger.md), a common six-flag carrier has coverings of degrees 6 and 12. They are not interchangeable.
+
+1. Remove the three branch values: the base is a three-punctured sphere. The degree-six cover has branch orders (2,2,3), is already normal, and has deck group of order 6. The degree-twelve cover has closure branch orders (4,4,3), deck group of order 6 on the original line, and monodromy group of order 36.
+2. General recipe: after a cyclic fourth-power base quotient, the two cubic Kummer coordinates (general mth powers work) have disjoint support at the two signed pairs of branch points. One quarter-turn rotates the two coordinates and inverts one. The closure has group C_m²⋊C₄, equation x^m y^m+i y^m−i x^m−1=0, and genus (m−1)². This is a genuine product of two local cyclic directions, not four independent roots and not a mere equality of degrees.
+3. At m=3 the signed quarter-turn is multiplication by i on F₉=F₃[i]. This is exactly the square-multiplier-plus-translation subgroup of Paley(9), an index-two subgroup of the rook-graph automorphism group. It identifies the **group**, not the graph points with the cover sheets.
+4. A separate in-paper order gate uses the same cyclotomic mechanism twice: two-cube norm primes away from 3 require order three, as do nonexceptional primes in a length-three repunit. That explains the forced prime floor 7; for length thirteen the analogous admissibility rule gives 53. Do not equate these residue-order tests with a valuation or fullness bound.
+
+[Source equations, replay and quantitative ledger](https://github.com/eliottcassidy2000/numerology/blob/4b549f71230fd4ae51077a0256a7e3fc62889bd8/papers/beal-2026-12-14-equation-number-ledger.md). The structural reading does not rerun the separate Lean proof or validate the global spectral height inequality.
