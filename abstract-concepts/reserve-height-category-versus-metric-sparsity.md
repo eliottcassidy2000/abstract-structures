@@ -1,0 +1,5 @@
+# Cheap rungs can be residual and have Hausdorff dimension zero
+
+[Fixed-reserve proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/7750cbe3ddd8f9d3038ed4387d80b03b1bb1a7f0/sources/two-anchor-fixed-reserve-residual-cheap-and-metric-expensive.md). The exact arithmetic witnesses are dense in the reachable local closure, so clopen small-height events accumulate densely for any divergent prescribed budget. Yet polynomial counting in the log-height gives only a small fraction of the exponential cylinder count. Baire produces nonexact transcendental marks with arbitrarily cheap subsequences and expensive spikes; measure shows almost every target eventually exceeds the low-height thresholds. Zero Hausdorff dimension but full packing dimension separates the two senses of genericity. This concerns the fixed-anchor reserve model.
+
+Mechanism links: [base-congruence exponent packing](base-congruence-reserve-exponent-packing.md), [tight cooling words](../concepts/guarded-computation/gilbreath-tight-cooling-word-rigidity.md), and [divisor-phase physical cost](../divisor-phase-collisions/doubling-closure-physical-cost.md).
