@@ -1,0 +1,7 @@
+# A marked state bank need not be closed under matrix composition
+
+The 64 mod-9 Sudoku-shadow columns and the 64 marked five-vertex path tilings each split into three four-state registers. Mark the chord pairs (13,14), (15,24), (35,25). Encode clean as identity and the three ghost tags as the three transvections on a two-dimensional binary space. The tensor product over the three registers gives 64 invertible 8 by 8 matrices, with exact rank distances 4,6,8. Ordinary binary matrix multiplication exposes two extra states per register: the two directions of a three-cycle. Two products already reach the whole 216-state bank.
+
+The joint Sudoku/tiling address map, physical one-chord edit graph, and matrix composition are different structures. For a row/box-valid Sudoku stack passing the column tests, multiplying its three encoded columns yields its middle matrix: the three different ghost tags give a triple of distinct transpositions, and three clean tags give identities. This alone is not sufficient for a legal stack signature. With the XOR check in a single register, the three distinct ghosts are distinguished from the repeated ghost plus clean: they have a nonidentity rather than identity product.
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/f7fe3638ab59047ca159ca9b9965904442a5558a/research/ramanujan-sudoku-tournament-64-tensor-matrix-and-216-products.md) · [Prior marked matrix atlas](../concepts/marked-binary-matrix-halves/README.md).
