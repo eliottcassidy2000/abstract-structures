@@ -1,0 +1,5 @@
+# Three scales read three different small-prime profiles
+
+[Exact proof and replay](https://github.com/eliottcassidy2000/math/blob/af8f3994721fe7638b86ddef868f84c6ee204304/research/gilbreath-wheel-alias-large-deviations-and-central-signed-gap.md). On the same growing wheel and with named endpoints protected, the large primes have a common one-hit-per-prime law. Fixed redundancy reads the expected untouched-hole count; lower large deviations read the sum of the marginal hit generating functions; upper large deviations for simultaneous success read the joint hit generating function evaluated at the saddle. In the central Gaussian window the first difference reads just the expected total small-prime hit count, because the rest of the conditional tail is exactly shared.
+
+These are distinct from optimized composite certificates (which pick only maximal-strike phases) and from the wall trace (which forgets even these arithmetic counts). Pair with [nonnested wheel alphabets](gilbreath-wheel-alphabet-cuts-and-nonhereditary-optima.md). The theorem assumes independent CRT phases, not a prime-tuple asymptotic.
