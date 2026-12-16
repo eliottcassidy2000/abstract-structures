@@ -1,0 +1,6 @@
+# Concyclic stress samples can miss the pressure period
+
+- **Carrier:** a fixed regular isothermal net, positive real stress amplitude, and the locally reconstructed hydrostatic pressure. Continue the pressure along a named path, not just its value in a chosen chart.
+- **Lost mark:** in an explicit annulus family of any size, two fields agree as full stress tensors at all named sites on the unit circle while their periods differ. Four sites on no one generalized circle determine the amplitude and hence the pressure differential; one pressure value fixes the germ.
+- **Associativity test:** concatenation of the same named transports is associative. A geometric pentagon around a hole tests a distinct condition, namely path-independent continuation. Compare the order-four permutation on native tournament slots with the nonzero, infinite-order pressure translation; neither is a Mac Lane associator defect unless one first identifies the transport with pure reassociation.
+- **Proof:** [Explicit family and sample placement](https://github.com/eliottcassidy2000/math/blob/b36e93e78310937517fd594f0498314b715f57b0/research/nemenyi-pentagon-arbitrarily-many-stress-samples-hide-pressure-return.md).
