@@ -1,0 +1,7 @@
+# Repeat an inventory increment, not a solution
+
+An ordered set of rational affine chamber boundaries sweeps periodic records. On a common period in the width, each chamber gains a whole number of records of each **full inventory type**. A feasible increment bank can be joined to any base bank without pinning the old physical locations: select representatives anew by type. If the cut lower certificate gains exactly the cost of the increment bank, one exact base solve proves the entire progression. A periodic scalar minimum alone cannot be used for this argument.
+
+In the [signed Collatz model](https://github.com/eliottcassidy2000/math/blob/a8c07512fb3666f4f1fae1fa090c74417aceab25/research/collatz-widened-center-cut-attained-by-integer-period-block.md), an integer increment attains the common limiting center slope and propagates exact grouped-center optima. This is a priced realization of a finite affine read layout, not descent and not a minimum square radius.
+
+See [affine stock versus aperture](affine-factor-stock-discriminant-and-aperture.md) for the cost distinctions and [empty contrast](empty-flip-support-raw-class-votes.md) for why even unpriced products must remain in the type.
