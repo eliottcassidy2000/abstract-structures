@@ -1,0 +1,3 @@
+# Prefix transport through a product tree
+
+For contiguous prime blocks A,B, store their products. A prefix residue mod M_A M_B restricts to A, while entering B multiplies by M_A before restricting. This returns the exact named prefix residue at every prime without building a separate cumulative product per modulus. The Gilbreath constant-tail fringe check uses one residue per prime for both nearby endpoint counts. [20-million replay](https://github.com/eliottcassidy2000/math/blob/a8aa323e1ddf62eb7c472ce8f8961b237346f5d0/research/gilbreath-primorial-fringe-product-tree-20-million.md). The census does not predict future residues or supply prime starts.
