@@ -1,0 +1,5 @@
+# Signed polynomial tests for a two-orientation bank
+
+A signed measure with individual weights in {−1,+1} is constrained by ∣ν(q)∣ ≤ Σ ∣q(site)∣ for every permitted polynomial q. This can be sharper than testing positive measures with q≥0 separately. If the demand is concentrated in a box about its exact center, normalization q(c)=1 and vanishing first centered moment control the approximation by the quadratic remainder. Cover the center range by a short polynomial bank; between roots the log of an absolute real-rooted polynomial is concave, so endpoint tests certify the entire range.
+
+[Four-hole Gilbreath case](https://github.com/eliottcassidy2000/math/blob/671e61c0d0c1639c530ec46dd30e640d55bb36ca/research/gilbreath-octic-signed-quartic-uniform-width-fence.md): three rational quartics improve the uniform asymptotic width fence and remove a finite branch that survives Gram positivity. The test proves exclusion only, not that the surviving integer moment profiles lift at that width.
