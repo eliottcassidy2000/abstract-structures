@@ -1,0 +1,5 @@
+# Rooted depth cuts versus neutral Pascal cuts
+
+[Exact budgets](https://github.com/eliottcassidy2000/math/blob/9f68fed3400382e2f3a1854e1a5bd33798a7e947/research/ramanujan_gilbreath_distinct_staggered_depth_fault_budget.md). Named depth-pair guard reports can tolerate faults precisely via cuts separating unknown depths from known starting depths. Unlike a neutral Pascal charge set, the set of all unknowns needs its own protected cut. With modest required distance, add one known depth and use a minimum-size Harary graph; above that range use the unknown clique and shared links to extra anchors.
+
+A single target height can use unmarked depths as auxiliary relays without protecting all of them. This is the across-depth counterpart of [oriented overlap pools](gilbreath-staggered-overlaps-and-oriented-wall.md) and separate from [per-fold guards](gilbreath-fixed-guards-parity-and-fault-distance.md). No actual prime-height upper bound follows.
