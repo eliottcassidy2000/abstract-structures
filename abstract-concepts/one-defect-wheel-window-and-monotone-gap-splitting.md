@@ -1,0 +1,5 @@
+# One-defect wheel windows and monotone splitting
+
+In a residue-wheel survivor list, permit a fixed maximum gap and one budgeted exceptional jump. A complete cover uses overlapping maximal feasible windows; at the second exceptional jump, restart to the right of the first. A disjoint partition would lose legal runs. Removing sites cannot turn an infeasible interior crossing into a feasible one, but inserting sites cannot make a feasible gap larger or spend more exceptions when only jumps at the maximum cost are charged.
+
+This is the ordered analogue of keeping named seams in a fixed-layout problem: a residue class and an incidence pattern do not count as interchangeable summaries. At the extremal length, the insertion monotonicity makes composite guards automatic. [Exact cap-ten/one-gap-twelve proof](https://github.com/eliottcassidy2000/math/blob/a372fcd177605d5289e52ef9b1427015e6556439/research/fermat-gilbreath-one-gap-twelve-exact-eighty-two.md): ceiling 82, 14 extremal charts, all orange (height ≥4) dies after one difference of the half-gap row. The actual prime wall has no such bounded-profile hypothesis.
