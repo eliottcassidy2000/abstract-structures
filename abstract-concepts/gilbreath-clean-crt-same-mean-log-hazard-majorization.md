@@ -1,6 +1,6 @@
 # Same-mean CRT tails: balancing prime hazards helps every convex count score
 
-This compares **two collision-free wheel banks**, not a wheel with a binomial surrogate. It starts from the [cap-83 named-address switch](https://github.com/eliottcassidy2000/math/blob/fb19bc929a48669b641ede4a73b6d555da2060a8/research/gilbreath-shift-thirty-weighted-cap83-and-exact-tail-thinning.md) and is complementary to the [Poisson-binomial representation](https://github.com/eliottcassidy2000/math/blob/592417764730d9f68a13ad95f8375a0f3c44922b/research/gilbreath-collision-free-tail-exact-poisson-binomial-law.md).
+This compares **two collision-free wheel banks**, not a wheel with a binomial surrogate. It starts from the [cap-83 named-address switch](https://github.com/eliottcassidy2000/math/blob/fb19bc929a48669b641ede4a73b6d555da2060a8/research/gilbreath-shift-thirty-weighted-cap83-and-exact-tail-thinning.md) , agrees with the [parallel two-wheel majorization proof](https://github.com/eliottcassidy2000/math/blob/85ffe209a4ac2eec6dde0a6670da57ecf58d39fb/research/gilbreath-clean-crt-tail-equal-mean-majorization.md), and is complementary to the [Poisson-binomial representation](https://github.com/eliottcassidy2000/math/blob/592417764730d9f68a13ad95f8375a0f3c44922b/research/gilbreath-collision-free-tail-exact-poisson-binomial-law.md).
 
 For a fixed initial count \(m\), a slot of strength \(x\in[0,1/m]\) removes one survivor from count \(j\) with probability \(jx\). In a physical CRT wheel \(x=1/a_q\). Write \(h=-\log(1-x)\); the individual survival probability after the whole bank is \(\exp(-\sum h)\). Pad with zero slots to compare banks of different lengths.
 
@@ -15,6 +15,8 @@ Neither comparison needs real-rootedness. They remain valid for any common initi
 For the convex indicator of zero, the gain of one mixing is exactly \(2\delta\Pr(j=2)\), where \(j\) is the survivor count after all other slots. Thus the comparison tells exactly when a single balancing move strictly helps complete clearance, as opposed to only increasing variance.
 
 **Extremizers.** With a fixed total \(H\), \(n\) slots and a common log-hazard cap \(c\), the equal bank \(H/n\) maximizes every convex score. A bank packed at \(c\) with one remainder and then zeros minimizes every convex score. These are exact in the continuous strength relaxation, not claims that the extremal strengths come from primes. Splitting a slot into two equal log hazards is itself a balancing step against a padded zero. As all slots become infinitesimal at fixed \(H\), the factorial moments converge to \(\binom{m}{r}e^{-rH}\), giving the independent-site binomial as the limit from below in convex order.
+
+The TV constant 1 is sharp: start with deterministic count 2 and compare two single-pair banks at the same total log hazard, with no other slots. The three-point mass transfer is then the whole law.
 
 ## Published 39-site row, before processing its active primes
 
