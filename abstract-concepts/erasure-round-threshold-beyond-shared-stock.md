@@ -1,0 +1,5 @@
+# Erasure batching beyond shared physical stock
+
+For a center-versus-petals game with only erasures, s shared physical flags and e≥s possible erasures, the minimax sequential cost m+e is attained in 1+ceil((e−s)/2) batches for m≥2. A live pair limits how quickly unshielded erasures can be consumed, at two per batch. At equality one usable physical flag per petal is a rigid opening, except that odd e−s permits leaving one petal untouched. The cycle is a count of surviving rival carriers, not a stochastic approximation.
+
+[Exact proof and 728 checks](https://github.com/eliottcassidy2000/math/blob/29af630294acc6b065bf6874abc710459bc3450a/research/ramanujan-sunflower-shared-core-exact-sequential-round-threshold.md). Compare the [shared-geodesic certificate](shared-geodesics-preserve-pair-multicover-certificates.md): there the pair stays unresolved because two words retain a common report; here queries only delete contenders unless erased, so the pair-survival argument becomes exact. This does not extend unchanged to lies, overlaps beyond a shared core, or worst-input expected cost against private randomness.
