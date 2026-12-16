@@ -1,0 +1,5 @@
+# Moving wedge mark: first hit is not first join
+
+[Proof and signed examples](https://github.com/eliottcassidy2000/math/blob/83eb57fa56233b3ff1243270908ef86c2ac00656/research/collatz-moving-wedge-first-hit-and-long-signed-joins.md). Keep each original seed's own diagonal mark even after its path shares a physical table with another. In centered wedges of signed modulus 4u+s the mark at a=b=2n+(s−1)/2 exists iff u≥n. Thus its first disappearance detects first strict descent. The analogous Gilbreath Young-boundary rule is to retain the original boundary test when interior paths merge.
+
+The no-111 case has a three-block inverse grammar (0,10,110), distinct from Zeckendorf's no-11 grammar. A signed shift makes 110 pure dilation by 9/8; every fixed 2-adic bad cylinder still meets all three Wythoff colors. Compatibility of two long ascent/cooling paths is instead a 3-adic congruence on the difference of their cooling lengths. It specifies both a common first-hit height and the higher first join, without claiming universal descent.
