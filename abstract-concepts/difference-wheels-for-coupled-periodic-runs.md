@@ -1,0 +1,5 @@
+# Difference wheels for coupled periodic runs
+
+Use a separate level for a local allowed-parameter set C, a physical start, and a family of parameter offsets B. Feasibility of the family is a translate containment B+g⊆C, not feasibility of each member when the base is allowed to vary. With two members the correct quotient is C−C; with an arithmetic block retain the longest cyclic run in C along its increment. Across coprime prime wheels these intersections glue by CRT.
+
+The singular case C={0} reads every parameter difference exactly modulo p. Thus lower bounds on the magnitude of independent feasible parameters transfer to upper bounds on the common length of correlated prime runs at *bounded nonzero difference*. Asymmetric C can obstruct much earlier, even though its nonzero classes individually pass. This is analogous to the named-pair contrast of a tournament metagraph and to physical table marks rather than a spectral or residue histogram. The proof and examples are in [math](https://github.com/eliottcassidy2000/math/blob/main/research/gilbreath-coupled-centers-difference-wheel-prime-run-bounds.md).
