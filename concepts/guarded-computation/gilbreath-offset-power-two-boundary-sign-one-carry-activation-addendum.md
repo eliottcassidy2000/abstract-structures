@@ -1,0 +1,7 @@
+# Exact one-carry deletion rule for the power-of-two reference offset
+
+This corrects an overstatement in [the low-bit rank and repair proof](https://github.com/eliottcassidy2000/abstract-structures/blob/789ea7122b8295182fa615b47a7a66f89e92aac1/concepts/guarded-computation/gilbreath-offset-power-two-boundary-sign-low-bit-slices.md). Its rank, invariants, and optimal gates are unchanged. The proof only needs all one-carry masks across bit q to be disabled; it is not true that only those masks can be disabled.
+
+Write n=P−1−u. Suppose the unsigned gate has exactly one carry starting at bit t and stopping at t+1. A negative boundary reference at height P−1−2^q disables this gate exactly when the reference is strictly downstream, t≥q, and **every bit q through t of n is zero**. Subtraction of 2^q must set bit t to one, since i has a one there and n does not. When this happens, it also clears bit t+1, where i has zero, and changes no other previously allowed bit.
+
+For example, P=16, q=0, (u,i)=(3,2) is a one-carry gate at t=1 that turns off. Its four-source mask preserves the low single-bit weight. For a two-source gate u=2^t the run of required zero bits of n can only have length one, so exactly the t=q two-source swaps are disabled. Every positive mask across q is disabled when q≤d−2. Any extra positive masks that are disabled already preserve the low-weight invariant. The two-source components and the height-3K witness construction remain as written.
