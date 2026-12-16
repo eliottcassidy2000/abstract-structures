@@ -1,0 +1,3 @@
+# A multi-terminal response can be genuinely algebraic
+
+Replacing internal coordinates by a Schur complement of the linearization is different from replacing the nonlinear module by fixed weighted edges. For a single balanced seam backed by m+1 marked ports, solve its signed reciprocal equation by taking the inverse of x→x+P(x)/P'(x). The inverse has degree m, while any no-interior-seam fixed-edge response at the ports is rational. The three-port case has an exact Eisenstein-norm rationality gate. It is the smallest port count at which the additive total area is not a complete exterior report. See [the seam proof](https://github.com/eliottcassidy2000/math/blob/main/research/mondrian-multi-terminal-seam-stars-exact-algebraic-degree.md).
