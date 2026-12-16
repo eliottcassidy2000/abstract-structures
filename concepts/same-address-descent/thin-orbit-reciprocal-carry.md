@@ -1,0 +1,3 @@
+# Sum the cost against the objects it is charged to
+
+A uniform occupation bound X^θ with θ<1 makes the reciprocal of actual landmark size summable. In shortcut Collatz the normalized carry multiplies by 2y/(2y−1) on an odd arrival at y; its log is at most 1/y. Thus a bound on the number of distinct marked heights pays for all carry, even if orbit times and parity windows are correlated. Raw stepwise charges only give a growing budget and miss this transfer. [Proof](https://github.com/eliottcassidy2000/math/blob/598f697b27e96e73d9ea83fe6342eb8e65fab3e5/research/collatz-thin-orbit-bounded-normalized-carry.md). A divergent orbit necessarily has coefficient drift tending to infinity; no exclusion of escape is claimed.
