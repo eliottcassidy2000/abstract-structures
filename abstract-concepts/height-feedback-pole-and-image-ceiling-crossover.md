@@ -1,0 +1,5 @@
+# Keep the height feedback pole separate from the image ceiling
+
+[Project 04 real-interface calculation](https://github.com/eliottcassidy2000/math/blob/2d7e8cbb3ea03c7107aef1cbcbed3948cd109798/research/absolute-shtuka-project04-image-feedback-crossover.md). A local height inequality (1−a)h≤K stops bounding h when a reaches one. A separate image constraint h≥G can intersect near that pole, or far above it where the factor basically disappears. Track the pair, not merely the largest log exponent. At the pole xf the dimensionless ratio Q is K/G; for an exponential feedback e^(−s/4) and image slope e^(s/b) the cutoff offset s obeys e^(s/b)(1−e^(−s/4))≈Q. When Q is tiny retain the derivative rather than subtracting independently rounded heights. 
+
+Transfer to coupled height or section budgets only after establishing the relevant inequality and monotonicity. This calculation uses a deformation of the real Project 04 exponent, not new arithmetic input or an absolute shtuka. Compare [boundary inversion](growing-depth-height-sieve-by-boundary-inversion.md).
