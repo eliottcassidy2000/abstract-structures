@@ -1,0 +1,9 @@
+# Located erasure and the width of a feedback opening
+
+**Carrier:** finite worlds, distinct physical observation slots with binary truth words, and a mask of forbidden outputs for each world.
+
+**Move:** when every fully forbidden set contains a forbidden pair, output selection reduces to pair separation, not full identification. At remaining lie budgets l and r, a second-round batch must separate each surviving forbidden pair in more than l+r positions (more than l+r+e if e located erasures can still remove disagreements). A spent missing report removes its slot from stock but spends no lie. The initial batch selects the later inequalities; whole truth-column multiplicities still matter.
+
+**Checked split:** The pinned shift-15 four-class bank with 561 reserves attains the [nine-read two-batch optimum with a three-guard opening](https://github.com/eliottcassidy2000/math/blob/476dfa12e2373ecd7c172fb4a274d9635e0fd790/research/gilbreath-shift-fifteen-two-round-flag-frontier.md). A located missing report raises the total to 12 and [forces a six-guard opening at that total](https://github.com/eliottcassidy2000/math/blob/80aeea30f9bed8f83eab735ccf82f7952c4586a5/research/gilbreath-two-round-opening-with-one-located-report-erasure.md). The four fixed classes are essential to the example. The [cyclotomic radical-fiber test](https://github.com/eliottcassidy2000/absolute-shtuka/blob/5db81e78606edaac140fd165ed9f4e5e9c9ad91b/sources/classgroups-composite-radical-fiber-cyclotomic-intersection.md) is a separate analogue: a quotient can compress candidate records without marking which lift still passes the final test.
+
+**Reuse:** distinguish knowing where a value is missing from guessing its value, and test whether early broad reads matter even when total adaptive cost does not change across round counts.
