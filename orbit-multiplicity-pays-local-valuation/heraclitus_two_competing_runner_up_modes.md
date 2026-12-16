@@ -1,0 +1,3 @@
+# Two different runner-up modes after a minimum stabilizes
+
+Carrier: distinct integer taps in nested valuation shells, with a total deficit budget. Establish the sharp price of moving out of the optimal shell profile, then separately price the first unused slot in each fixed shell. The minimum of these is the true second-best gap. The profile-changing constraint scales with arity while the local gap stays fixed. At p=2 two fixed-shell modes can tie despite a unique optimum. [Exact example and proof](https://github.com/eliottcassidy2000/math/blob/c40d0c85b87c18231193060a75293feb56aa2f58/research/heraclitus_rh_witt_eventual_template_exact_runner_up.md). Does not identify physical rail routings or imply prime cancellation.
