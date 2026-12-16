@@ -1,0 +1,5 @@
+# A common hole reserve eliminates the one-exterior page
+
+At order 62 with largest fiber 29 in the fixed page-local Schläfli lift, a hypothetical graph beating 648 edges now places every vertex on the same old page. One vertex outside contributes no edge, and the 61-vertex page screen leaves only two marked 16×16 boards. The common row/column reserves close those. [Proof and integer price replay](https://github.com/eliottcassidy2000/math/blob/a3f80e8916b6e0e6bf07bc69cbe14f731a65e9e3/research/erdos600-order62-size29-one-exterior-excluded.md). The isolated pages and unrestricted Erdős #600 are not closed by this calculation.
+
+The exact transfer is from a global budget to a reserve usable by each local comparison, without assigning distinct hidden hole boards to different comparisons. Compare the [Ferrers carry reserve](ferrers-null-reserve-and-exact-coefficient-carry.md), [marked square-sum tilings](tiling-ferrers-gates-and-induced-square-sum-paths.md), and [threshold forest rectangles](../concepts/residue-tree-precision/rectangular-threshold-forest-compression.md).
