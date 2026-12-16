@@ -1,0 +1,9 @@
+# Honest-prefix redundancy prices adaptive physical parity reads
+
+**Carrier.** An edge-query graph on unknown vertex bits. The target is the parity between two terminals, and one read may be wrong. No physical edge can be reread.
+
+**Mechanism.** One query before the advertised worst-case deadline, the all-zero transcript must already have two edge-disjoint terminal paths. Otherwise an opposite-parity seed can still fit the prefix, while the honest zero seed can give either final answer by spending or withholding its lie. At the first query that provides the second path, change just that response. An odd cycle then spends the lie, but locating it can remain hard.
+
+**Local dictionary.** When exactly one possible fault lies on a known odd cycle, a truthful chord reads whether it lies on the arc between the chord endpoints. Two nontrivial arc partitions agree, up to interchanging their sides, only for the same endpoint pair. You may contract other edges whose true reports have become known, but cannot use an unqueried vertex as a reference without first tying it to the same component.
+
+**Application.** [Dyadic named-cell handoff](https://github.com/eliottcassidy2000/math/blob/2a1fedf9978d1af5b4d37ce874cb4f7a5eab6696/research/fermat-gilbreath-eight-adaptive-literal-cells-all-dyadic-widths.md): pentagon, hexagon, and triangle-seam obstructions prove eight adaptive reads at every dyadic width with the cap promise. This differs from [pooled across-band reads](cross-band-pooled-parity-padding-and-field-spreads.md) and [shared-edge incidence flags](../concepts/cut-codes/shared-edge-erasure-two-batch-exact-bmatching.md); those instruments return different functions.
