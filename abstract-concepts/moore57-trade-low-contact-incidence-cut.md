@@ -1,0 +1,7 @@
+# Reciprocal contact cuts in a Moore grid trade
+
+[Proof and exact replay](https://github.com/eliottcassidy2000/math/blob/401447db732a9afa6512c90b548e3b22f03ae75e/research/ramanujan_moore57_trade_floor_78_low_contact_cut.md). Two distinct labeled completions must change at least 78 rows plus columns. This is a two-completion test only.
+
+At every gained edge, couple the static-contact count at one end to the gain degree at the other end. A threshold on static contacts becomes an incidence quota for vertices above a specified gain degree. That quota spends ordered pairs quadratically. In the last 77-line candidate, sites with at most eight static contacts force recipients of gain degree at least 29. The resulting quota conflicts with the [four-sector static witness budget](moore57-static-witness-feedback.md), even when the two ledgers optimize their contacts separately.
+
+**Transfer:** Like the [clean marking spectrum bound](moore57-marked-mixing-support-spectrum-and-fractional-trace.md), this first uses named local routes to get a numerical lower bound that is not visible from a total degree count. Full static-neighbor column equality is stronger than the cut and remains a separate possible test at the 78 boundary.
