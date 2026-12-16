@@ -1,0 +1,3 @@
+# Minimal conductor read for inverse depth
+
+**Carrier:** the same translating point in a ramified quadratic chart and an associated rational slope order. **Operation:** read the clipped transverse valuation at one auxiliary conductor. The inverse pole is a max of the slope denominator and twice the rational translation pole. Hence clipping deeper than the plateau is redundant, and conditioning on norms changes the minimum read exactly when it removes distinguishable valuations. This records joint sensitivity, not independent marginal tails. [Proof and special dyadic cases](https://github.com/eliottcassidy2000/absolute-shtuka/blob/447de73ab2c9c7646d9d73977b1e2b0f71560335/sources/heraclitus_project07_joint_conductor_inverse_bill_minimal_read.md).
