@@ -1,0 +1,3 @@
+# Short directed-separation banks and the next crown budgets
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/32fdc907bae51d0907f18702e948ec450ce571b1/research/gilbreath-crown-fifteen-through-eighteen-sharp-prime-budgets.md). For fifteen through eighteen crown rows, two witnesses need nine primes despite the cut bound allowing eight. Separate codes with a weight-three row from constant-weight-four codes to prove the eight-coordinate cap of fourteen. For higher witness counts, finite-field quadratic-residue constructions and affine Walsh banks reach the cut count subject to the sixteen-row parity correction.
