@@ -1,0 +1,7 @@
+# Cyclic two-break tests: from interval parity to boundary degree
+
+Carrier: each band is an ordered polygon. The hidden board is empty or has two marks in one band. A distinct physical parity check is an interval up to complement, hence an unordered pair of boundary gaps.
+
+Map: the report for a pair of marks is the cut of the gap interval between the marks. Three hits on every such cut are exactly what a fixed bank needs to detect two breaks with one erroneous report. Adjacent marks read degree at one gap. The sharp fixed bound on bands of sizes n_i ≥ 4 is Σ ceil(3n_i/2), via the cycle plus a near-antipodal edge cover. The adaptive bound is Σ n_i + 2: on the all-zero branch the minimum bank has degree 2 at every gap, so changing its last answer forces two queries to avoid a reread. A triangle is impossible, a pentagon costs eight or seven. Rectangular and tournament tilings can provide ordered ports, but the embedding must preserve distinct physical owners of the two length-two repairs at the named port.
+
+Compare [marked K4 XOR](marked-k4-xor-and-gilbreath-even-block-restart.md) for keeping physical port labels, and [the proof](https://github.com/eliottcassidy2000/math/blob/81ba8b2c6d5cbece437aec78768114cca44dc637/research/fermat-cyclic-break-interval-parity-exact-budget.md) for the exact fixed error-budget extension. Neither Moore existence nor Collatz descent transfers without a new argument.
