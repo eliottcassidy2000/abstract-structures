@@ -1,0 +1,7 @@
+# Whole-line erasures and weighted projective field recovery
+
+A lost section slot is not a lost term inside a surviving section. On a product of r hyperelliptic curves in the characteristic-zero Project 04 model, e adversarially missing slots raise the sharp algebraic and full field thresholds to r+1+e and r+2+e. Full recovery also needs e+1 slots capable of seeing all hyperelliptic signs. A single degree common to all input slots is enough: take pure powers of each surviving line to that degree and compare the resulting projective coordinates.
+
+The hostile case is different sheets over the same base point: a low section can give only a finite phase constraint on the common scale, while a surviving high section supplies an independent linear constraint. Different-base collisions instead cost one constraint per surviving slot. This proves generic recovery even though taking powers introduces roots of unity. The output grade is a sufficient bound, not an optimal one.
+
+[Proof and exact budgets](https://github.com/eliottcassidy2000/absolute-shtuka/blob/f188e4544ef46bade6042118a9cd374dc10acdde/sources/project04-hyperelliptic-sharp-whole-line-erasure-banks.md). Compare [the original line budgets](project04-hyperelliptic-products-sharp-line-layer-budgets.md) and [the distinction between algebraic and full field thresholds](project04-algebraic-read-versus-full-field-registry.md). The connection is a marked readout invariant, not a reconstruction of the absolute shtuka.
