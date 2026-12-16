@@ -1,0 +1,5 @@
+# Scattered repair of a fixed Rule 30 anchor
+
+The [consecutive-window theorem](rule30-one-anchor-noisy-consecutive-windows.md) prices span. The [scattered repair](https://github.com/eliottcassidy2000/math/blob/dffe56bff7c3ae52286b7a148182d2e864390401/research/rule30-pivot10-one-lie-scattered-anchor-repair-exact-frontier.md) retains the 37-arc truthful anchor at pivot 10, then allows physical follow-up arcs elsewhere. One lie costs four extras for the full phase and two for parity; four extras require span 132, and cannot themselves form one interval.
+
+A fixed repair must cover each remaining pair's Hamming-distance deficit. Adaptive repair keeps the clean and spent-lie hypotheses separate: one exact prefix phase plus five spent-lie phases needs nine leaves in any depth-three binary tree, even though there are only six phases. This is the same two-stage distinction as [odd-cycle payload pricing](../../abstract-concepts/odd-cycle-hamming-payload-sharp-fault-budget.md), but the second-stage questions are actual named arcs, not arbitrary predicates.
