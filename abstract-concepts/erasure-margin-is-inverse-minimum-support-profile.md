@@ -1,0 +1,5 @@
+# Invert minimum support to get the erasure margin
+
+For a compatible family of physical charts let c(d) be the minimum number of qualifying witnesses at score d. On the complete bank, the exact score after s removals is the largest d with c(d)>s. At c(d)=s+1, a transitive common symmetry makes *each* witness mandatory in a globally fixed bank: dilate a sharp support until it contains any one omitted witness. This contrasts with a gauge-normalized bank in which time coordinates can be pulled back using the recorded dilation.
+
+For a compressed fixed bank demand s+1 hits per chart. A support with exactly s+1 marks forces every one of them; remove those forced marks while lowering all remaining demands. Disjoint residual supports give a directly replayable lower bound even if the original bank was located by search. [Full physical erasure frontier and 24+26 certificate](https://github.com/eliottcassidy2000/math/blob/1f56171eea3e2121ef6215d3b3e089ecc386d40c/research/lonely-runner-fifth-grid-complete-erasure-frontier-and-pair-packing.md). The fifth removal, not the fourth, is the first to go below the nominal threshold in this family.
