@@ -1,0 +1,7 @@
+# A slope obstruction and a smaller-branch certificate are different
+
+The Collatz shortcut words with no 111, for which every positive lift stays above its starting seed through depth n, grow as Θ(1.282709…^n / n^(3/2)). A block renewal count sees this survivor envelope, but not which residue survives every depth. [Proof and census](https://github.com/eliottcassidy2000/math/blob/4a19181a4058de04edf17577e92d1ec3fcb3340f/research/fermat-collatz-no-111-nondescending-lift-sharp-growth.md).
+
+A marked 100 block has T³(z)=T((z−1)/4). The alternate odd source is fresh at the join while the actual incoming predecessor is even. Its affine expression in the original seed x has an exact slope and carry. When the slope is smaller than 1, the least positive lift gives the sharp test for the entire class. At depth 64 this eliminates 29,348 of 74,130 full survivor classes with one short inverse, leaving 44,782. [Direct arithmetic and replay](https://github.com/eliottcassidy2000/math/blob/98e68457db62dc112dd11466d466cac5431da12b/research/fermat-collatz-no-111-100-smaller-join-whole-classes.md).
+
+This is neither a period census on a signed table page nor a third-square-join exclusion. Keep the comparison with the original x and the landing address; sharing an eventual image is not itself a certified before-drop join.
