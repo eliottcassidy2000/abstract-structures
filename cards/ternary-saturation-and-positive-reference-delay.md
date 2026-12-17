@@ -1,0 +1,3 @@
+# Ternary saturation on recurring phases
+
+A forward block amplifies the real height while consuming reverse ternary dependence. Once the reverse depth is saturated, future copies have the same residues and larger candidate ancestors. [Finite Collatz frontier and exact census](https://github.com/eliottcassidy2000/math/blob/19c4b09568bec8d5cf6e93c0c804e19b88d7f354/research/collatz-repeated-growth-ternary-saturation-and-finite-fresh-join-frontier.md). A complementary [positive-reference interleaving bound](https://github.com/eliottcassidy2000/math/blob/ee426cead26e2d77486962db2e4929ecb2d93712/research/collatz-interleaved-fresh-join-linear-in-ternary-valuation.md) strips one ternary digit per return and proves a sharp linear order for attainable fresh joins.
