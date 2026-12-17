@@ -1,0 +1,9 @@
+# An affine unit selector is a residue-dependent matroid basis
+
+Given integer coordinates and auxiliary affine functions, at a residue point retain a row of the gradient matrix only when its function value is nonzero. The resulting row matroid must have full rank. A selected tangent minor then has unit determinant and both numerator and denominator of the associated logarithmic minor are units. This is the finite-place observation; it does not control global height or descent.
+
+In rank two, preserving x,y and adding exactly two affine coordinates forces a unimodular auxiliary matrix at the origin. The coordinate axes force opposite prime supports and unit differences; the resulting [global classification](https://github.com/eliottcassidy2000/absolute-shtuka/blob/309d534acfeec5e53123b1fef3b0a35279077885/research/polynomial-values-universal-two-affine-unit-frame-global-rigidity.md) contains just the signed permutations and a single coupled orbit. The former can be coordinatewise, the latter cannot, although both erase the same finite-place contribution.
+
+**Higher-rank necessary test.** Keep n coordinates and add exactly n affine rows. Normalize their constant signs at the origin. At a point supported on just one original coordinate, at most one auxiliary value may vanish: two vanishing rows leave at most n−1 rows total. Consequently each column contains each nonzero residue mod p at most once, for any prime p. In particular the matrix mod 2 is a permutation matrix, since unimodularity forces exactly one odd entry in each column and distinct rows. This is only a one-axis screening invariant, not a sufficient condition when more than one coordinate is active.
+
+**Do not confuse with rank alone.** A unimodular auxiliary matrix is necessary but its full rank can be lost after discarding rows with zero values. The rank-two proof explicitly recovers this missing selection sidecar through prime-support tests.
