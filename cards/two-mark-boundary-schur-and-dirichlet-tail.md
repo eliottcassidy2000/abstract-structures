@@ -1,0 +1,3 @@
+# Two-mark boundary Schur conditioning
+
+[Proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/f888ad097e5f85bbf6a61be56a4c8b0d407e7fc9/sources/artin-pole-two-mark-dirichlet-tail-and-conditioned-frontier.md). Pin both endpoint values of an exponential covariance kernel by its two-by-two Gram matrix. The Schur complement is the Dirichlet Green operator, diagonal in the named sine basis. Splitting the two boundary marks into even and odd parts gives the sharp imbalance penalty and the tail bound without reselecting a scale. This is a local analytic comparison, not the whole explicit formula.
