@@ -1,0 +1,9 @@
+# Root-bank nerve, pairwise shadow and ternary Helly obstruction
+
+[Proof and 4.59 million triple checks](https://github.com/eliottcassidy2000/math/blob/a7fac048a36055720c40acf086733f837bc9bedf/research/fermat-hardy-littlewood-root-bank-nerve-ternary-helly-and-prime-voids.md).
+
+Carrier: R_d={u:4u²=1 mod odd d}; each coprime prime-power coordinate is an adjacent pair. In the nerve of translates, a simplex is a family of shifts with one common root. CRT makes this the full simplicial product of cycle complexes C_(p^e), not the Cartesian graph. Total intersection count is 2^c when each coordinate projects to one adjacent pair, c the number of singleton coordinates; otherwise zero.
+
+Marginal barycentric probabilities and their product give a section and straight-line homotopy. Thus the nerve realizes a torus up to homotopy, rank ω(d). Its flag closure is the same unless v3(d)=1, in which case C3 is mistakenly filled and the ternary circle is lost. False triangles are d·7^(ω(d)−1)/3 exactly; one mod-3 test checks all higher cliques. Mixed depths have Helly number three because the deepest local request has two candidates; any false pairwise gluing requires a comparison at modulus 3. Example: {0,1} mod9, {2,0} mod3, {1,2} mod9.
+
+Applications: this is the full unsigned root bank of the Hardy–Littlewood inverse remainder, not a proof of signed cancellation or of the same topology after root-factor cap masks. Its complete small-window occupancy law gives a comparison with actual prime void windows: Σ_(L≥1) Z_N(L)=½Σ(g_i²−g_i). The [Erdős 233](https://conjectures.io/problems/erdos233-erdos-233?mode=counterexample) second-gap-moment bound is equivalently an aggregate empty-window budget or a paired-score tournament deficit bound. It would constrain high-cell density in actual Gilbreath rows, not the leading wall. Keep genuine prime occupancy and synthetic CRT phase averaging separate.
