@@ -1,0 +1,3 @@
+# Two tracks can be stopped by one permutation prime
+
+For a polynomial with exactly one permutation prime p and offsets separated by d not divisible by p, some finite wheel gives an intercept-uniform stop iff another prime q has d outside the difference set of its missing values. In that case q always makes one track hittable and p handles the other; otherwise a common intercept protects both tracks at the remaining primes and p cannot hit them simultaneously. This is a local-to-global wheel obstruction, not a prime tuple theorem. [Proof and sharp quartic example](https://github.com/eliottcassidy2000/math/blob/133abadba59e1f3a6d04a90c662dad8c4177b772/research/gilbreath-quartic-checkpoint-two-offset-wheel-criterion.md).
