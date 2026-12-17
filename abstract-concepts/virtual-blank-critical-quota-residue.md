@@ -1,0 +1,3 @@
+# Virtual blanks and integer quota residues
+
+Treat a shared random offset as a virtual null observation of precision 1/λ before allocating physical reads. The continuous optimum crosses a null-quota boundary, but the integer optimum keeps a residue-dependent shift: eliminate the movable signal site's quadratic contribution before comparing quota lattice points. In the two-site sine model the three first-blank onsets are 7,5,6 in the scaled critical window for budgets 0,1,2 modulo 3. [Derivation](https://github.com/eliottcassidy2000/absolute-shtuka/blob/b8946a7400f6414504e0c3f20f7cf857da3b8e42/research/artin-common-mode-first-blank-critical-quota.md). Scope: correlated scalar calibration, not the Artin arithmetic grid.
