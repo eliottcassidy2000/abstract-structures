@@ -1,0 +1,3 @@
+# Two marked overlaps: noisy OR-pool law
+
+If the only outputs needed are the two ORs on intersecting address sets, pool products with a gcd rather than transmit each divisibility bit. Distinguish wrong-output classes by distance d. Two tests suffice cleanly, and 2d+1 distinct tests suffice and are necessary for 2≤d≤|intersection|+1 in the full-mask model. Reuse of identical tests changes the minimum to 2d. The lower bound needs only sparse masks: saturate the opposite exclusive set and toggle one site. This is not protection against physical source erasure. [Proof and arithmetic realization](https://github.com/eliottcassidy2000/math/blob/abf2780969af4fa4a9d8a209c5f3a0dcf343ab7c/research/gilbreath-two-hull-pooling-sharp-no-repeat-report-cost.md).
