@@ -1,0 +1,5 @@
+# Fixed fiber-sum lifting
+
+**Exact.** For a finite group acting on a finite fibered set, every invariant class in its free module modulo each fiber sum lifts invariantly over a torsion-free coefficient ring with trivial action. A stabilizer could only translate a representative by a multiple of that sum; finite order forces the multiple to be zero. Transport along the orbit of the fiber. An additional permutation coefficient basis can be included in the indexing set.
+
+[Mixed cyclotomic ledger proof](https://github.com/eliottcassidy2000/math/blob/7baf224d332cf64097cdcd9f4f22b4890b08b62e/research/chebotarev-cyclotomic-ledger-smith-mixed-normalizer.md): a tame normal basis provides the coefficient permutation basis. Each lower cyclotomic read is multiplied by p after the top fixed primitive evaluation splits off. What must be kept is the joint normalizer action across the two factors. Separate marginal symmetry types do not recover this action, and its Smith form does not imply realization by a zero divisor or shtuka.
