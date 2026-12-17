@@ -2,7 +2,7 @@
 
 ## Radix atlas, bases 2–16
 
-These are counts of **positive fixed points indexed by radix**, not the fixed points themselves. The totals use [Dik Winter's original enumeration](https://deimel.org/rec_math/dik2.htm) and the [archived histogram/carry dictionary](https://github.com/eliottcassidy2000/math/blob/553dd1014cab558bf86b8a072a21570b11cf13b1/05-knowledge/results/radix_carry_moments_and_tournament_orbit_dictionary_20261205/README.md). The factorization and two-digit split below are calculated independently.
+These are counts of **positive fixed points indexed by radix**, not the fixed points themselves. The totals use [Dik Winter's original enumeration](https://deimel.org/rec_math/dik2.htm) and the [archived histogram/carry dictionary](https://github.com/eliottcassidy2000/math/blob/553dd1014cab558bf86b8a072a21570b11cf13b1/05-knowledge/results/radix_carry_moments_and_tournament_orbit_dictionary_20261205/README.md). The factorization and two-digit split below are calculated independently. As [Gauss's replay](https://github.com/eliottcassidy2000/math/blob/af15a1bfbe0e3964774d6fa60841e0c6d28e04a8/research/narcissistic-base-census-quadratic-overlap-and-twin-deficit.md) caught, the supplied base-15 count 203 includes zero; the consistent positive count is 202.
 
 | base | total | total factored | b²+1 factored | exactly two digits | three or more |
 |---:|---:|:---|:---|---:|---:|
@@ -19,10 +19,10 @@ These are counts of **positive fixed points indexed by radix**, not the fixed po
 | 12 | 87 | 3·29 | 5·29 | 2 | 74 |
 | 13 | 201 | 3·67 | 2·5·17 | 6 | 183 |
 | 14 | 103 | 103 | 197 | 0 | 90 |
-| 15 | 203 | 7·29 | 2·113 | 2 | 187 |
+| 15 | 202 | 2·101 | 2·113 | 2 | 186 |
 | 16 | 293 | 293 | 257 | 0 | 278 |
 
-One-digit positives contribute b−1. The recorded decreases 62→58 and 134→87 come entirely from the three-and-up counts: 53→48 and 122→74, respectively; with the one-digit increase, the second also offsets an unchanged two-digit sector. Base 13 has the strongest two-digit sector here (six), not the strongest total. Base-10's 88 is 9+79, whereas the archived self-converse tournament count at order 7 is 88 from two permutation packet types. That is a numerical echo, not a shared enumeration. The value 203 is a base-15 population size and also the spelling of a base-four fixed point: 203 in base four is 35 and 2³+0³+3³=35. An exact replay, not an explanation of the coincidence. Another echo: in base 12, 29 divides both the total (87) and b²+1 (145); that factor comes from the circle calculation only in the latter.
+One-digit positives contribute b−1. The recorded decreases 62→58 and 134→87 come entirely from the three-and-up counts: 53→48 and 122→74, respectively; with the one-digit increase, the second also offsets an unchanged two-digit sector. Base 13 has the strongest two-digit sector here (six), not the strongest total. Base-10's 88 is 9+79, whereas the archived self-converse tournament count at order 7 is 88 from two permutation packet types. That is a numerical echo, not a shared enumeration. The value 203 is the base-15 population size only when including zero, and is also the spelling of a base-four fixed point: 203 in base four is 35 and 2³+0³+3³=35. An exact replay, not an explanation of the coincidence. Another echo: in base 12, 29 divides both the total (87) and b²+1 (145); that factor comes from the circle calculation only in the latter.
 
 ## Why the two-digit formula is exact
 
