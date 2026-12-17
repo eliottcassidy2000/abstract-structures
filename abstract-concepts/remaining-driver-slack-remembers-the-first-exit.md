@@ -1,0 +1,5 @@
+# Remaining driver slack remembers the first exit
+
+**Carrier:** a chain of absolute differences driven by even entries and one terminal unit. **Mark:** current input and one plus the sum of remaining drivers. **Invariant:** slack (budget minus input) decreases by twice the shortfall at a reflection. Once negative, only subtractions follow, so the first exit cannot be undone. **Certificate:** a deficient driver has an explicit last possible bad endpoint, with height exactly three. A rightmost deficiency fixes the top safe tail of the endpoint interval. [Exact criteria and replay](https://github.com/eliottcassidy2000/math/blob/3ce14f24e9ee0b74b7a67e1493681cbf400b1d65/research/gilbreath-terminal-reset-exact-completeness-and-last-height-three-hole.md).
+
+This is a terminal-response model with an anchored prefix. It does not claim that the next consecutive prime is bad, or that actual prefixes ever have a deficient driver. Compare [the first-odd direction register](dyadic-first-odd-height-beyond-the-direction-bit.md): it preserves an address but need not distinguish exact integer heights.
