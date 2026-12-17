@@ -1,0 +1,11 @@
+# Private witness banks: existence, erasure cost, and event order
+
+**Carrier.** A finite downward-closed family described as an intersection of local tests. The minimal forbidden markings form a clutter. Each test gets the set of minimal markings it rejects, not just the number it rejects.
+
+**Move and read.** A fixed certificate selects tests whose rejection sets cover the clutter. To survive e erased tests, every minimal forbidden marking needs at least e+1 selected rejecting tests. This remains valid if many individual markings can share a test; then the exact optimization is a set multicover, not the sum of individual requirements.
+
+**Private-witness factorization.** Suppose there are k distinguished forbidden markings with disjoint sets W_i of rejecting tests. Suppose also that every other forbidden marking is rejected by all tests in at least one W_i. Then a fixed bank is e-erasure-safe exactly when it takes at least e+1 tests from each W_i. The cost is k(e+1), unless some W_i is too small; the minimum-bank count is the product of the binomial coefficients binom(|W_i|,e+1). Tests outside the private classes are redundant for minimum size, but can change the chronological spacing of checkpoints.
+
+**Example.** In the [quartic eight-core](https://github.com/eliottcassidy2000/math/blob/510cb7620451e03079841268b8b9dd3ee1a4552c/research/gilbreath-quartic-eight-core-optimal-intercept-bank.md), the eight private CRT classes have size 15. Each two-new-offset conflict contains two of these classes and another 113 phases. The surplus phases are abundant but cannot replace any private owner witness. Compare the [sharp chronological waiting-time census](https://github.com/eliottcassidy2000/math/blob/452fb5d48fcaed01bce634019652b8c089512b5f/research/gilbreath-quartic-alias-sharp-checkpoint-waiting-times.md): a modulus discarded by the solvability test can still affect the order of checkpoints. Neither certificate covers actual consecutive-prime windows.
+
+**Relation to marked reads.** Compare [joint switch legality](../concepts/joint-switch-legality/README.md) and [exact versus noisy traces](../concepts/exact-vs-noisy-traces/README.md). Here a mark names a minimal obstruction, not a quotient-state count. Removing a modulus from an existence test does not license removing it from a first-hit read.
