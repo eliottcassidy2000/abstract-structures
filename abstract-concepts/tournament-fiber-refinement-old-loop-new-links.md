@@ -1,0 +1,11 @@
+# Tournament fiber refinement: the old loop and the new links
+
+**Carrier.** Retain the fibers, the directed quotient, and the cyclic-triple hypergraph. The forbidden triples determine the transitive-face complex; they are not the conflict graph of odd cycles. A uniform tournament blow-up is simplicial substitution on that complex.
+
+**Exact split.** With named anchors, every extra edge circulation is a sum of basis cycles which fill in at most two fibers. A cross-fiber rectangle uses two transitive triangles; a cyclic triangle within a fiber can be coned to a vertex in a different fiber. The collapse preserves integral H₁. Every higher chain contribution is instead indexed by a marked coarse face I and its link, with the reduced child chains in the fibers of I. Repeated C₃ substitution has reduced Betti recursion B↦t(1+3B+3B²): one persistent loop coexists with new higher classes. These are additive homology statements, not a replacement for integral transport on overlaps.
+
+**Symmetry test.** The collapse is canonical; the section requires an invariant augmentation-one chain in each fiber. This is possible exactly when every fiber stabilizer has an odd orbit. Ordinary tournament automorphism groups are odd, so even fiber size alone never obstructs a section. A converse involution fixing a coarse vertex and swapping its two ports *does* obstruct it. This is the analogue, with section and collapse interchanged, of the [fixed midpoint in an even geodesic subdivision](https://github.com/eliottcassidy2000/math/blob/767a6d5af00bf7f60bd2a4ad56bda06191dc23b5/research/littlewood-golden-geodesic-recursive-marked-refinement-split.md).
+
+**Failure boundaries.** Rupturing a fiber makes cross-arcs nonuniform; then the local filling need not exist. Keeping only the number of pairs or the modular ranks loses the marked links. A topological splitting also does not produce an arithmetic coefficient system or Frobenius-compatible comparison. See [named overlap precision](marked-overlap-monodromy-precision-filtration.md).
+
+[Proof, direct boundary-rank replay, and March–December hypergraph source map](https://github.com/eliottcassidy2000/math/blob/824d55c54653181dd47fa75d49f595e7db709533/research/littlewood-tournament-fractal-cycle-memory-hypergraph-lineage.md)
