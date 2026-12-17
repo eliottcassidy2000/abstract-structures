@@ -1,0 +1,5 @@
+# Wheel phase clipping and bridge facets
+
+Given mandatory sites and optional interior sites of a bridge, pick one absent class at each checked prime. This profile is a possible wheel phase. Its open optional sites give a set, and the admissible subdivisions are the downward closure of all such sets. Clip to the physical interval before distinguishing profiles: many phases can give the same set or a nonmaximal set. This separates phase weights, attainable counts and the actual realizability of a prime tape.
+
+[First-drop example and proof](https://github.com/eliottcassidy2000/math/blob/ad9c96218205aa5f46858709cf3e524d75ec5660/research/gilbreath-nonpure-first-drop-bridge-subdivision.md): one bridge has a maximal five-site face and a maximal six-site face. Their phase counts are 12 and 15. Over a whole fixed wheel period, any two different profiles are incomparable by a one-coordinate CRT witness, but this does not hold on a short bridge. The small-prime restriction is only local; it cannot prove consecutive primality.
