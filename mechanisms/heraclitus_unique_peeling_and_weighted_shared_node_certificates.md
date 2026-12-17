@@ -1,0 +1,5 @@
+# Keep the shared structure before counting or bounding
+
+[Strip ladder](https://github.com/eliottcassidy2000/math/blob/7b246ee75c4b88cb7a771837f90692abb93fba9b/research/heraclitus_mondrian_exponential_square_tilings_by_unique_peeling.md): existence for every tile count leaves placement freedom. A uniquely recoverable extreme tile reverses each insertion. Quotienting by the global square isometry group preserves the count because the recovered seed's symmetry group is trivial. Canonical peeling detects geometry, not necessarily contact graphs.
+
+[Weighted valuation transfer](https://github.com/eliottcassidy2000/math/blob/ed455d35fb00de51445aecfb36134471d3ba96a0/research/heraclitus_project13_weighted_rule_shared_anchor_total_weight.md): several reported relative values evaluate the same marked anchor and a shared collection of meets. Expand the linear functional in distinct raw nodes, aggregate coefficients and only then apply the total weighted error budget. This is a genuine dependence saving, not a lift across primes. If only relative-value intervals are supplied, the raw-node bound does not follow.
