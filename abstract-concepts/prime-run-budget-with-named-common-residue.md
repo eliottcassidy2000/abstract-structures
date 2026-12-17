@@ -1,0 +1,5 @@
+# Prime-run budget with a named common residue
+
+[Proof and actual extremizer](https://github.com/eliottcassidy2000/math/blob/60f3a1fc5d81d7aca8d6bf50ba6192ee6c402e4d/research/fermat-gilbreath-one-gap-twelve-common-residue-ceilings-and-witness.md). One possible real gap of 12 above cap 10 combines with differences of adjacent half-gaps in one residue modulo 3. Reading budget only gives ceiling 82; keeping residues gives 8,33,7 for residues 0,1,2. The first and last are attained. The middle has two reflected wheel patterns, both excluded below 10^16, and both send hypothetical incoming wall 1 to 3 despite different boundary charges.
+
+Mechanism: overlapping gap-feasible windows cover every contender, then the longest-path filter retains the previous gap and spent bit. Delete residue classes on full parent wheels. Allow skipped sites in the path observer with their actual new gaps. Unlike an unrestricted extremum, arbitrary insertion of extra primes need not preserve the residue condition, so wheel realization still requires guards.
