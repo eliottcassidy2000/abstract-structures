@@ -1,0 +1,3 @@
+# Fixed pair cliques versus fault-state feedback
+
+For a one-error bank of four reports, a fixed bank requires every two reports to separate the whole register. This is a clique of row partitions. With feedback, only the clean and spent candidates surviving the current transcript matter: (A,B) becomes (A intersect M, (B intersect M) union (A minus M)). Empty fibers remain relevant as wrong replies. The two models already separate for the 16-state guarded multiplicative palette at moduli 14,20,21. [Exact proof and census](https://github.com/eliottcassidy2000/math/blob/c63044eeab485024f7e3fafd4d722407e0dd613c/research/gilbreath-four-mask-feedback-only-moduli.md). This is an observation identity, not a statement about which candidate registers can occur on prime input.
