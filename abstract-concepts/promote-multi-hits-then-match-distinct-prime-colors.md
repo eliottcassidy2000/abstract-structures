@@ -1,0 +1,3 @@
+# Promote multi-hits, then match distinct prime colors
+
+In a one-congruence-per-prime guard problem, scan chosen primes in order and promote any hole that gains at least three sites. Every deferred hole then covers at most two residual sites. Assign each residual site to one guard; the pairs form a rainbow matching, and the rest can be covered by private primes. This decomposition preserves budget and keeps the color constraint that scalar capacities discard. The same exact replay closed cap 144 at 40 and [cap 108 at 35](https://github.com/eliottcassidy2000/math/blob/59a3fee98be55e34b0fd0f33e37b2920d2693c09/research/gilbreath-cap108-ten-site-exact-35-crt-guards.md); neither proves a consecutive-prime occurrence.
