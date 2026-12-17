@@ -1,0 +1,3 @@
+# Two-port tomography of the hidden alternating overlap
+
+Count ordered pairs with zero pairing at every precision. The consecutive difference (p h_j−h_(j−1))/(p−1) is the radical fraction at level j. Its logarithms recover the full list of symplectic block depths, and the deepest radical size restores uniform fiber multiplicity. Thus the two-port histogram determines every higher-port chord count on the zero-anchor fiber; arbitrary affine cosets need not obey this conclusion. [Proof and exact examples](https://github.com/eliottcassidy2000/math/blob/64e0da1ccbc434d55018d5e11a9b4fad07437532/research/frieze-higher-kernel-two-port-histogram-tomography.md).
