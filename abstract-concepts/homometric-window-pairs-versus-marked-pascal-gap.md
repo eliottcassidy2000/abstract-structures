@@ -1,0 +1,5 @@
+# Homometric word-pair counts versus a marked Pascal gap
+
+**Carrier:** a cyclic binary tape encoded by constant-weight two-state macrocells. **Move:** independently reverse selected digit factors, keeping the factor times its reciprocal unchanged. **Read:** all joint histograms of two short words at every cyclic lag. A short-window indicator is affine in at most one macro-bit, so pair tables see only the two-point function. **Lost mark:** the absolute addresses of selected gap bits; both endpoint windows can remain fixed while an arbitrary number of these bits change independently. The selected Walsh tests are not reconstructible from the pair tables.
+
+[Proof, exact replay, and separate finite prime census](https://github.com/eliottcassidy2000/math/blob/8995dd69c3f3326925ceb7fcc0c404323dfd23ff/research/gilbreath-homometric-word-pairs-hide-independent-mersenne-gap-bits.md). This is a synthetic information-loss result about parity and is not a transfer to actual-prime frequency or the leading Gilbreath edge.
