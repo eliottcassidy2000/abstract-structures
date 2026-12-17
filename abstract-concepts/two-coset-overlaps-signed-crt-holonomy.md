@@ -1,0 +1,3 @@
+# Two-coset overlaps carry signed CRT holonomy
+
+Reduce each local fiber to one or two classes modulo a common effective local modulus. On overlaps one common residue pins a choice; two common residues transport the choice with a possible flip. A cycle with odd XOR or inconsistent pins obstructs gluing. If a reference global solution exists, changing each reference label to zero trivializes the signs. The raw count is the binary component count times a single full-to-reduced lcm ratio. [Proof](https://github.com/eliottcassidy2000/math/blob/861950568093067476c0f300e76526759386b673/research/collatz-pell-mixed-reports-signed-crt-consistency.md). Scope: consistency, not correcting arbitrary corruptions or improving an inverse-length cutoff.
