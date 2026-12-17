@@ -1,0 +1,5 @@
+# A discrete determinant turns a long approximate overlap into an exact one
+
+[Project 03 proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/89e7033278cf3740c598e4d13868b11621c1f9cb/sources/project03-rational-tangent-progression-denominator-gate.md). Two late reads on one side of a shrinking window bound the determinant between the phase increment and the absolute time. A rational translation a/b puts the determinant in (1/b)Z. Once the interval falls below that spacing, the approximate overlap becomes exact. The rotation problem then keeps only primitive denominators divisible by b, plus the sign of their error. Rational translations can have bounded runs even at a rotation whose homogeneous window has arbitrarily long runs.
+
+General move: first normalize both charts in a shared coordinate, then retain the alternating two-column minor and identify its value group. A small bound forces a vanishing only if that group has a discrete gap. Not a proof that absolute-shtuka overlaps carry such a gap or that Project 03's specific rotation meets the gate.
