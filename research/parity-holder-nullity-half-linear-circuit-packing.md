@@ -1,0 +1,13 @@
+# Binary averaging halves the general nullity bound
+
+The [general nullity estimate](https://github.com/eliottcassidy2000/math/blob/30becb3f5c567e28d2027493c451b1b82a7eb582/research/parity-holder-cheapest-exponent-sharp-simplex-ratio.md) bounds the small-tilt exponent ratio d/β by q+1 when the simplified generator has nullity q. The new [exact results for q=3,4](https://github.com/eliottcassidy2000/math/blob/0a4308dc885a8a35b9bd8aec1dc2325b2f9050c9/research/parity-holder-nullities-three-four-sharp-exponent-gaps.md) use stronger fractional packings at small q. For arbitrary q, an integral disjoint-support packing already gives an asymptotic improvement to **q/2+O(log q)**.
+
+In a binary code C with positive costs on named coordinates, let d be the cheapest nonzero word cost, and β the least total support cost per dimension over nonzero subcodes. Use a check matrix with q rows (after parallel generator types have been merged, if working with distinct-type nullity). For each integer s≥1 put
+     
+    L_s = max(s−1, floor((q+s)/(2−2^(1−s)))).
+     
+Then d/β ≤ L_s. In particular with s=ceil(log₂(q+2)), the first entry in the maximum is harmless for large q and L_s=q/2+O(log q).
+
+**Proof.** Start on any actual shortening with j>0 remaining dimensions. While j≥s, find a nonzero word supported on at most q+s of its available coordinates. If the shortening has more than q+s coordinates, first choose any q+s of them; a q-row check matrix has kernel dimension at least s there. If it has fewer, work with all of it. In either case take an s-dimensional subspace of the available kernel. Averaging its 2^s−1 nonzero words gives mean physical weight at most (q+s)2^(s−1)/(2^s−1): every active coordinate occurs in exactly half of all words. Choose a word of at most that mean weight, rounded down. Charge cost at least d and delete its support. The dimension falls by at most its physical length, hence by at most L_s. When the dimension is positive but below s, choose one final nonzero word and stop; this costs at least d and clears at most s−1 remaining dimensions, whether or not the final word is short. Thus at least ceil(j/L_s) pairwise disjoint charged supports were found. Their total cost is at least j d/L_s. The same applies to every shortening, so the definition of β proves the claim.
+
+This threshold is only an upper bound, not claimed optimal. It replaces the one-support Singleton-style step by averaging all the words in a deliberately small shortening before charging the physical coordinates. No assumption about how costs distribute over repeated types is needed. The result concerns abstract random-sign certificates, not deterministic Chowla cancellation.
