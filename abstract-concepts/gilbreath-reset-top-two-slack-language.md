@@ -1,0 +1,5 @@
+# Two short suffix vetoes classify an infinite reset rail
+
+Two upper choices followed by a lower fail the third slack entry; a lower-upper-lower-lower suffix fails the fourth. From the seed (2,3) these are the only forbidden words needed, apart from a repeated initial endpoint. A complete rail is all upper, or initial upper, a nonempty lower run, an alternating block, and a final upper run. The local sufficiency is that two prefix sums of the first slack one cancel the negative lower-choice ramp without spending any other nonnegative slack.
+
+For upper-choice indicator b, the full source endpoint is a binomial transform of b. Constant or alternating tails give an exponential plus polynomial, so arithmetic progressions on the rail have infinitely many prime divisors; that does not produce prime-valued infinite rails. The maximal prime-only chain on the two choices ends at 19. [Proof](https://github.com/eliottcassidy2000/math/blob/4fa3274da82faf91dafadff8db33c1d2ec57ccdc/research/gilbreath-top-two-reset-regular-language-and-prime-rail.md).
