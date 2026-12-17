@@ -1,0 +1,3 @@
+# A marked rectangle can force a unique admissible residue slope
+
+If an e-term arithmetic progression fits inside a short circular interval of length l<p/2, its differences lift to a single integer step of magnitude at most floor((l−1)/(e−1)). Near the Gilbreath rectangle fence only ±1 remain, and the marked trailing run kills +1. The negative slope also gives a constructive CRT witness farther above the fence, so both divisibility requirements can be sharp simultaneously. This concerns modular admissibility, not consecutive-prime realization. [Proof](https://github.com/eliottcassidy2000/math/blob/d02785e0fc4000dfd6738c76826fe13b2b422505/research/gilbreath-rectangular-quota-fence-sharp-joint-admissibility.md).
