@@ -1,0 +1,5 @@
+# An interleaving polynomial orients an unsigned seam
+
+**Carrier:** two alternating signed tracks on a line. **Forgotten:** separately centered reports lose their common displacement; a merged absolute comparison can also forget the sign. **Guard:** use the polynomial whose roots are one track. It is zero there and alternates on the interleaved track, so its weighted sum has a known strict sign. **Move:** orient the full polynomial jet by that sign, then use the affine second-moment relation to recover displacement.
+
+Different measurements: one named common-origin quadratic child read recovers the seam directly; one unsigned merged quadratic read can miss a reflection; a sufficiently deep polynomial probe restores its orientation. [Proof and exact prime-packet check](https://github.com/eliottcassidy2000/math/blob/6d9dd88f1bf7fdfef54a99ebb00b6f07226bdbcb/research/gilbreath-unsigned-adjacent-jet-seam-sign-repair.md). See [same-origin depth lifts](same-origin-depth-lifts-repair-alternating-shell-holes.md) for the different repair obtained by avoiding repeated zero coefficients.
