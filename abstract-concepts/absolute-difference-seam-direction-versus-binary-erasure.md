@@ -1,0 +1,7 @@
+# Binary seam erasure does not imply weighted seam erasure
+
+**Carrier:** a finite nonnegative integer row and its iterated consecutive absolute differences. **Marks:** the locations of unusual sites and a nonnegative vector v of how their heights grow together. **Move:** replace each adjacent pair by its absolute difference. **Invariant:** along input a + t v, the eventual slope in t of any cell equals the cell obtained from v alone. This follows by taking the eventual sign at each comparison. **Loss:** replacing positive weights by one remembers the locations but loses relative height.
+
+For indicator v, its slope array is exactly Pascal modulo two. If all slopes in a row vanish, further rows ignore the common parameter. But this is direction-specific. At 758 entries with marked indices 252 and 505, direction (1,1) vanishes first at depth 511. Direction (17,11) still contributes 2 at the depth-757 apex. Even reduction modulo 2 at the apex discards that surviving coefficient.
+
+**Neighbor:** the [gap-wheel component](capped-gap-wheel-component-missing-residue.md) forces where exceptional gaps can lie in a saturated capped prime run; it does not bound their ratio. [Proof, replay, and distinction between admissibility and actual runs](https://github.com/eliottcassidy2000/math/blob/35a8d04ebd999467b4893cd8060f4fb6fb7b40e0/research/gilbreath-cap-fourteen-two-seam-ray-obstruction.md).
