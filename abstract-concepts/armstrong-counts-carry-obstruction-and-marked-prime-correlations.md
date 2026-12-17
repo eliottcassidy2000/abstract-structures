@@ -25,7 +25,7 @@ The sequence Eliott supplied is the per-base count of positive pluperfect digita
 | 16 | 293 | 293 | 278 | 0 | 73 | 19 | 29 | 217_(138) |
 | 15, counting zero | 203 | 7×29 | 188 | 2 | 67 | 10 | 15 | none |
 
-Examples of the ordinal/value split: the count 62 is also 332 in base 4, and 134 is 251 in base 7; both satisfy the cubic identity. The count 293 is independently (2,17) in base 138 because 2·138+17=2²+17². Likewise 17 is 122 in base 3 and 14 in base 13; 58 is (3,7) in base 17. The **literal digit string** 203 is a PPDI in base 4 with decimal value 35, since 2⁳+0⁳+3⁳=35; it is not the decimal count 203. The string 103 is a PPDI in base 5 with decimal value 28. Also 58=2·29 and 87=3·29, while 134=2·67 and 201=3·67: two exact 2:3 ratios among counts, not evidence of a cross-base recursion.
+Examples of the ordinal/value split: the count 62 is also 332 in base 4, and 134 is 251 in base 7; both satisfy the cubic identity. The count 293 is independently (2,17) in base 138 because 2·138+17=2²+17². Likewise 17 is 122 in base 3 and 14 in base 13; 58 is (3,7) in base 17. The **literal digit string** 203 is a PPDI in base 4 with decimal value 35, since 2³+0³+3³=35; it is not the decimal count 203. The string 103 is a PPDI in base 5 with decimal value 28. Also 58=2·29 and 87=3·29, while 134=2·67 and 201=3·67: two exact 2:3 ratios among counts, not evidence of a cross-base recursion.
 
 ## Carry theorem: gap 1 is rigid; gap 2 is impossible
 
@@ -94,7 +94,7 @@ function checkWinter(text) {
  }
  const counts=Array.from({length:15},(_,i)=>seen.get(i+2)?.size||0);
  if(counts.join()!=="1,5,11,17,30,59,62,58,88,134,87,201,103,202,293")throw Error(counts);
- for(const v of seen.values())for(const n of v)if(n>=16n&&v.has(n+2n))throw Error("gap 2");
+ for(const [b,v] of seen)for(const n of v)if(n>=BigInt(b)&&v.has(n+2n))throw Error("gap 2");
  return counts;
 }
 ```
