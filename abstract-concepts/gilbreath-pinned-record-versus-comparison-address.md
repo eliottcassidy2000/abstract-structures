@@ -1,0 +1,5 @@
+# Pinned records and named comparison addresses
+
+A summary of the local data (complete directed four-gram multiset plus both ends) does not name the folds that detect the first boundary failure. At sharp width 13, four wheel-admissible ambiguity pairs have different first failures but no common signed comparison address that distinguishes them. [Exact finite obstruction](https://github.com/eliottcassidy2000/math/blob/649e26e04f7018fbcbe943f0a75ff92e29bbd917/research/gilbreath-sharp-fourgram-no-universal-comparison-address.md). Related: [fixed versus adaptive deletion queries](gilbreath-four-point-optimal-deletion-queries.md) and [wheel legality versus cooling](wheel-legality-locality-versus-cooling.md).
+
+Keep the order of quantifiers explicit: fixed address versus address chosen after seeing the record. The former fails; the latter has not been settled by this example. The parallel to Collatz is a named comparison between states, not just overlap of their modular tables. The tapes are not asserted to be consecutive primes.
