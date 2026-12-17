@@ -1,0 +1,3 @@
+# Zero slices inherit strict Fourier signs
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/0e77b90890d7db96fceffe3ee97dfd5b60706719/research/gauss-acute-conductor455-exact-eighteen-ports.md). A conductor-pure real array vanishes on trivial-mode axes. Averaging along a deleted Fourier coordinate therefore shows strict positivity survives on the physical zero slice. At 455 every such slice needs six sites, leaving at most three occupied levels per axis below support 18. Exact small-dimensional strict feasibility closes the support minimum at 18, not the prime-side GRH estimate.
