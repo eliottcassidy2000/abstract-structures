@@ -1,0 +1,5 @@
+# First-hit comparison-mask intersections
+
+For each same-record pair with differing first hit, mark the comparisons that split its answers. A uniform comparison needs a point in the intersection; a record-dependent one only needs the within-record intersection. Shallow layers can have no separating mark at all.
+
+[Exact witnesses](https://github.com/eliottcassidy2000/math/blob/8d68237881cfd50fde23d87b091e8b0aea7c82f7/research/gilbreath-sharp-fourgram-no-universal-signed-comparison.md).
