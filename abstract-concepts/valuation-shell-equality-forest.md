@@ -1,0 +1,5 @@
+# An absent Pascal valuation shell is a forest of equalities
+
+For P=2^k, pair reversed raw addresses 2Pq and 2Pq+P. Their parity differences are the high-digit Pascal transform of exactly the coefficient shell v₂(t)=k. Invertibility says that making the shell entirely zero is equivalent to imposing those equalities. Multiple absent shells produce a subforest of the tree y→y−lowest-set-bit(y); known opposite labels in one component give the exact obstruction. One shell's absence is therefore equivalent to one named registration phase never encountering a discrepant pair in the known prefix. This is stronger than a loose sufficient certificate from long runs, but it does not control a true future next gap.
+
+[Proof, missing-phase converse, and prime thresholds](https://github.com/eliottcassidy2000/math/blob/8e0c87c30bd656f93d785bf46e5f8510fae07e34/research/gauss-gilbreath-exact-single-valuation-shells.md) · [Prime-2 wall and two-append audit](calibration-audits-and-two-step-boundary-veto.md)
