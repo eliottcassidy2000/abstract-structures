@@ -1,0 +1,12 @@
+# Common-start occupancy for translated prime words
+
+**Carrier.** A finite word of integer offsets (A_i) attached to an absolute start class (r_imod M). This records a physical start, not just a rotation class. Words can be extracted from consecutive-prime wheel walks or another marked gap language.
+
+**Move.** Join words with specified differences (D_i). Reject unless (D_i+r_0=r_imod M). At each prime outside (M), take the union (igcup_i(D_i+A_i)) modulo that prime, then count the missing residues. A translated joint word is admissible exactly when this count is positive at every prime. Only primes at most the total number of distinct sites need checking. CRT realizes all the chosen local missing classes simultaneously. If the marked classes already force unmarked sites composite within each word, that property survives gluing; it says nothing about the intervening block.
+
+**Exact train test.** For (k) identical copies at step (D), if (pmid D) the local test is unchanged. Otherwise scale the residues of (A) by (D^{-1}mod p) and sort the distinct entries cyclically. The shifted union is a cyclic union of intervals of (k) slots beginning at those entries. It fills the ring exactly when the largest consecutive cyclic gap is at most (k). In particular (pmid D) is necessary whenever (ple k+
+u_p(A)-1): the largest possible consecutive gap among (
+u_p(A)) sites is (p-
+u_p(A)+1). A repeated 41-site pattern of diameter 188 consequently forces every prime in (188<ple k+40) to divide the spacing. This is a modular obstruction, not a prime occurrence theorem.
+
+**Smallest failure and repair.** In the [cap-eight fold-39 example](https://github.com/eliottcassidy2000/math/blob/55761ef6e07c1d0333c3d7059272901347870b44/research/gilbreath-cap8-fold39-billion-spacing-and-1e21-sieve.md), independent starts survive already at the six classes modulo (223092870), but joining rules out all pair spacings smaller than eight times this modulus. At the exact pair optimum, a third equally spaced copy still fails at prime 29. Record the common residue address and rerun the union test for each occupancy level. This is the multiplicative-wheel counterpart to [B10, prime-ending flow](../cards/kaczynski-observation-gluing-atlas.md) and [B02, missed interaction](../cards/kaczynski-observation-gluing-atlas.md). The cutoff concerns a restricted interior fold, not the distinguished leading entry of the prime array.
