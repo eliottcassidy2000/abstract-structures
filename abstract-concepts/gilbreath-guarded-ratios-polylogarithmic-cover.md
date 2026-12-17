@@ -1,0 +1,15 @@
+# Polylogarithmically many exact ratios suffice for the entire palette mask
+
+The [factorial divisor bound](https://github.com/eliottcassidy2000/math/blob/377dd4f56f6cf19ce3d89850facc8eebb5833dad/research/gilbreath-one-ratio-capacity-eight-bit-threshold.md) gives an Ω(log M) lower bound on guarded exact reads for M bits. Here is a nonadaptive O((log(2M))³) construction, using the prime number theorem but not any distribution conjecture for actual consecutive primes. Every row is independently decodable by tagged prime valuations. The modulus can also be fixed across the bank, if large enough to preserve each exact integer answer.
+
+Index sites in reverse by t=M−1−j, so t=0,…,M−1. For a chosen shift h use address s=4M−1−4h. When t≥h the local factor is 4(t+1−h), and when t<h it clips to one. On a single row retain only a subset of sites for which t+1−h is an odd prime. Their odd prime factors are distinct within that row. The exact guarded ratio therefore reveals every selected bit individually by the corresponding prime valuation; the common 4 is irrelevant.
+
+## Cover a dyadic shell
+
+Treat the first bounded number of sites individually. On a shell N≤t<2N, choose h uniformly from 0,…,N−1. As h varies, the integers t+1−h sweep an interval of length N inside [1,2N]. Uniformly over t in that shell there are at least cN/log(2N) odd primes in this interval for some absolute c and sufficiently large N. To see the uniformity from the prime number theorem, subtract its two endpoint estimates: for endpoints in [N/10,2N], both errors are uniformly o(N/log N) and the main term on an interval of length N is asymptotic to N/log N. An endpoint below N/10 can instead be moved up to N/10, still leaving an interval of length at least 9N/10. Thus each site is covered by one random row with probability at least c/log(2N).
+
+Choose C(log(2N))² independent shifts. The probability any of the at most N sites remains uncovered is at most N·exp(−cC log(2N)), less than one for large absolute C. This proves a fixed covering bank exists; equivalently greedily choose the shift covering the most remaining sites, since the average covers at least c/log(2N) of them at every step. The bank construction uses auxiliary primality tests on the row factors, not any assumed values of the unknown mask at the candidate sites.
+
+All dyadic shells through M cost a total O((log(2M))³) rows. Duplicate coverage can be removed by guards, so each bit can be assigned to just one row. To correct a fixed number of arbitrary wrong reports, repeat each row that many times twice plus one and take its majority independently. With exact answers each row's product is at most (4M)!, so reduction modulo any fixed integer larger than that also preserves the construction. No efficiency claim about evaluating the density ratios themselves follows.
+
+The open combinatorial gap is Ω(log M) versus O(log³ M). The proof uses single large-prime labels and shared shifts, rather than trying to make one row injective on a long composite interval. It is not an upper bound on the frequency of prime patterns or a proof of Hardy–Littlewood or Gilbreath.
