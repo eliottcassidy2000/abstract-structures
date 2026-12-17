@@ -1,0 +1,3 @@
+# Constant cardinality does not imply effectivity
+
+With a fixed nonunit frieze bracket and pivot Smith exponents b≤c, the counts at every sufficiently deep level agree, but reducing s levels subtracts s (clamped at zero) from the exponent of each orientation and completion digit. Exactly one class per pivot row lattice survives indefinitely. This is a local overlap test: a same-level cycle count or abstract kernel group is not a transition law. [Exact count and proof](https://github.com/eliottcassidy2000/math/blob/0580939a01f2208fd82d89d654c02a2c356bb839/research/frieze-gauge-precision-descent-finite-fibers-shrink.md).
