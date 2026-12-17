@@ -1,0 +1,5 @@
+# Subsequence-hereditary geometric difference dominance
+
+In a finite ordered arithmetic tape, choosing successive geometric weights much larger than the bounded-order Pascal coefficients makes the last term dominate in every signed difference, even after arbitrary subsequence selection. Translation disappears under differences. At an auxiliary prime dividing the base, the first term on the same window determines the exact valuation instead. Thus the same difference cell is controlled by opposite ends for sign and divisibility.
+
+[Consecutive-prime application](https://github.com/eliottcassidy2000/math/blob/68ad249eb7658dc1b6c5c7bf60b29d36f2c0b4a0/research/gilbreath-positive-divisible-runs-at-all-finite-depths.md): a prime-translation theorem supplies an unspecified large subsequence as consecutive primes, but the geometric domination is hereditary. It produces arbitrarily long positive, strictly increasing divisible runs in their absolute-difference rows. This improves the uniform obstruction from constant-residue strings without making a claim about the leading column or the prime size at which a run occurs.
