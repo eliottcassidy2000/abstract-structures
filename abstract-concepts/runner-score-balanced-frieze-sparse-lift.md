@@ -1,0 +1,7 @@
+# Preserving runner score turns a sparse frieze repair into a circulation
+
+**Objects:** cyclic sign table, named skew edge edits, runner score given by row sums. **Preserved data:** first residue digit and all scores. **Map:** pin a root and express every balanced edit in the triangles based at that vertex. This is an exact basis for the allowable edit even when none of the individual basis triangles is a repair. The discarded sidecar in the unconstrained chart is the vector of score changes.
+
+**Sharp checks:** at the thirteen-clock and prime three, the unconstrained second-digit repair has six edges and the balanced one has exactly ten. Once active vertices and edges have the same count, balance reduces the support to disjoint directed cycles; with fewer active vertices the anchored triangle coordinates give a small exact linear search. At prime thirteen the balanced repair requires just one triangle. [Ternary minimum and obstruction](https://github.com/eliottcassidy2000/math/blob/dab70a1df3d3009811f315019345ac33ec86ec5e/research/ramanujan-cyclic-thirteen-score-preserving-exact-ten-mod9.md) · [13-adic triangle](https://github.com/eliottcassidy2000/math/commit/aa8b994fc4c186210581a000151e43589b0c280a).
+
+**Boundary:** fixing a score is a linear constraint, not preservation of all tournament invariants, and the demonstrated ten-edge support cannot retain the same rank at the next ternary digit. Next test: classify the next precision across other minimal supports.
