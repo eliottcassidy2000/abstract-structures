@@ -1,0 +1,5 @@
+# Guarded residue boxes have exact finite evaluation lattices
+
+**Objects:** a finite monomial downset, a finite union of local residue boxes, and named evaluation rows. **Map:** in each box expand in a product binomial basis along its actual local coordinates. Finite differences show that the initial marked stencil spans all rows on that box. Stack the boxes; unlike the homogeneous slope chart, a general union has no reason to give additive losses across axes.
+
+**Preserved:** the entire integral evaluation lattice and all Smith losses. A basis chosen from the stacked rows can be marked and combined by CRT over primes, with exactly as many physical addresses as coefficients. **Not preserved:** a rectangular layout, optimal coordinate height, or a separate auxiliary Witt polynomial. [Proof and exact nonhomogeneous example](https://github.com/eliottcassidy2000/absolute-shtuka/blob/ddd563b9c9d2e48ebc48dfca1e769adc4f1dbb69/sources/project11-arbitrary-congruence-guards-exact-evaluation-module.md).
