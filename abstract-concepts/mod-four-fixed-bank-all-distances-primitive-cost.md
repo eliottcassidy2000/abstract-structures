@@ -1,0 +1,3 @@
+# Cost periodicity via exact bank extraction and finite integer certificates
+
+Modulo four, the distance-24 bank adds 42 reports. Extraction at large distances and a checked finite basis prove the exact cost recurrence from distance 2. Distance 1 is exceptional: its shortest bank has four reports, while distance 25 only needs 45. The cost recurrence is distinct from the stronger claim that every bank admits extraction. [Full formula, 25 witnesses, and 49 exact lower certificates](https://github.com/eliottcassidy2000/math/blob/b473c0d555ac2c3301fa74d06edb5a49601c5747/research/gilbreath-mod-four-exact-fixed-bank-cost-all-distances.md). The prepared-mask model does not control prime occurrence.
