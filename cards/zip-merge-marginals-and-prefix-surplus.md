@@ -1,0 +1,3 @@
+# Zip/merge marginal chains and prefix surplus
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/e21ad1321602cddd33a9103194182115f2f7f92e/research/gilbreath-lucas-weighted-nested-banks-and-interval-roundup.md). When a parent copies the same quota to both children, zip and add sorted marginal costs. When it splits a quota, merge the sorted costs. The resulting nested optimum does not dualize to choosing a destructive cut, where the cheapest child may change with the drop. Beyond exact coverage in interval geometry, a fixed total gives integer-drift difference constraints on cyclic prefixes.
