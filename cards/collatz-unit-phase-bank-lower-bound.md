@@ -1,0 +1,3 @@
+# Unit phases versus precision
+
+[Worked example](https://github.com/eliottcassidy2000/math/blob/fc053428c629a7b50f51a8874898badd27157d62/research/collatz-cap84-five-prime-budget-sharp-at-unbounded-precision.md): to rule out a bank with any amount of local precision, exhibit one common integer address where all reads are already units with the right residue character. Refinement matters only at zeros; on a returning marked orbit, solve one common digit equation for both endpoints. A uniform lower bound on fixed banks is not an adaptive lower bound.
