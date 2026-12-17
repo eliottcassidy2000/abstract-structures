@@ -1,0 +1,21 @@
+# 24: the complete affine exception spectrum of the Mondrian witness
+
+The [rectangular certificate](https://github.com/FreemanSlaughter/perfect-mondrian-rectangle) and the [upstream square construction](https://github.com/platers/mondrian-problem) have the same marked contact pattern. The linked sources report the 24-piece lower bound using a separate computer-assisted exclusion through 23; the rectangular repository explicitly distinguishes this from its Lean verification of the construction. The 39- and 42-tile squares in the prompt are not minimum-count certificates. Here is an independent exact test of every aspect ratio of the specific 24-piece pattern.
+
+## Spectrum and a sharp interval about the square
+
+Use the [published integer coordinates](https://github.com/FreemanSlaughter/perfect-mondrian-rectangle/blob/main/construction/rectangular24_coordinates.csv) with canvas (W=16128,H=13200), common area (A=8870400), and heights (h_i). Under ((x,y)\mapsto(ax,by)), set (r=b/a). All areas stay equal and the contact pattern stays unchanged. Same-orientation duplicates would require equal original heights, and the listed heights are pairwise distinct. A rotated collision of tiles (i,j) occurs iff (r=A/(h_i h_j)). The case (i=j) is exactly one square tile. Thus the bad ratios are the product set of the height list, with tile labels retained as witnesses.
+
+Exact reduction gives **240 distinct rotated-collision ratios, 24 distinct square-tile ratios, and 262 in their union**. Four ratios have three collision pairs: (7/8,7/6,14/11,35/24). The two nearest bad ratios bracketing the square parameter (336/275) are (128/105) (tiles 1 and 3) and (11/9) (tiles 4 and 9). In terms of the *resulting* canvas aspect (W'/H'=(336/275)/r), the exact maximal open safe interval containing 1 is **((3024/3025,441/440))**. Both endpoints fail; every rational aspect strictly inside has an integer realization by clearing denominators. The square is the (4435200\times4435200) upstream realization. This interval is for this contact pattern, not a global exclusion.
+
+The primitive coordinates have horizontal gcd 1 and vertical gcd 2. Relative to the primitive (16128\times6600) layout, every positive integral axis scaling is a pair of positive integers. Product 1 is forbidden at (r=1/2) (pairs 1/11 and 2/18); of the two product-2 options, doubling x is forbidden at (r=1/4) (pair 4/14) and doubling y gives the published rectangle. This explains separately the minimum area within the affine pattern and the global piece count.
+
+## Three archive transfers
+
+* [Tournament tiling slides and the square-sum 4-cycle](https://github.com/eliottcassidy2000/abstract-structures/blob/main/abstract-concepts/tiling-slides-golden-memory-square-sum-graceful-registers.md): a quotient can forget the port names; the spectrum therefore records the pairs causing each bad ratio, not just its size.
+* [Golay centroid fibers](https://github.com/eliottcassidy2000/abstract-structures/blob/main/concepts/golay-affine-centroids/README.md): the 23-cell punctured code keeps total cell size but can hide directed triples. Likewise two ratios with equal multiplicities can forbid different tile pairs. The binary extension to 24 coordinates belongs to the lattice/moonshine chain in the companion index, not to this tiling proof.
+* [Prime-ending circulation](https://github.com/eliottcassidy2000/abstract-structures/blob/main/concepts/prime-ending-circulation/README.md): boundary sums can be exact while the interior labels differ. The aspect test here assumes the same labeled contact chart; it neither picks a positive modular representative nor glues arbitrary charts. See also [three height tests for a different modular-gauge question](https://github.com/eliottcassidy2000/math/blob/9e04ca735123dcc6b06650b88422c7530eae03aa/research/mondrian-24-positive-gauge-orbit-three-height-veto.md).
+
+## Reproduction
+
+Parse the CSV, verifying total area, bounds, equal areas and interior disjointness. For each (1\le i\le j\le24), reduce (A:h_i h_j) with the gcd and add the labeled pair to that rational's list. Count fractions by presence of a self-pair or nonself pair. For the bracket, sort by cross-multiplication and take the neighbors of (336:275). No approximate comparisons or optimizer are needed. All products in this replay are smaller than (2^{53}).
