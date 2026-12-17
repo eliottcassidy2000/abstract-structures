@@ -1,0 +1,5 @@
+# A signed affine mark has two independent local seams
+
+For a fixed word, the odd modulus of an affine chord forgets the signed path except for its carry. At prime powers the sign disappears only after the marked valuation reaches the whole modulus; below that, opposite units can force different answers. The dyadic comparison on paired signed addresses is separate: opposite residues can both be squares only at zero or at the top bit with even valuation. [Exact signed chord proof and replay](https://github.com/eliottcassidy2000/math/blob/f701b847f8e7364cc2909ef4a28a4381b311808e/research/collatz-signed-raw-chord-exclusion-same-address.md).
+
+The first two tests are independent: the depth-64 fifth chord has no odd-modulus sign distinction but fails on the minus dyadic class. The odd-run even-cooling theorem instead forbids one sign before any particular dyadic class is selected. Compare [primitive CRT sheets](fermat-pythagorean-orientations-primitive-crt-sheets.md) and [short Pell reflections](pell-short-reflection-relations-and-disjoint-dyadic-banks.md). No assertion about reverse-arm existence or global descent.
