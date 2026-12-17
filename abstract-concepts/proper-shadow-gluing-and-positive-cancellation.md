@@ -1,0 +1,9 @@
+# Proper-shadow gluing versus one common geometry
+
+**Carrier.** A monotone array of pair sums (x_i+x_j), with only a prescribed strict ordering (tournament switches on marked labels). Each row of the linear feasibility test is a signed difference of two pair incidences; marks have a total order.
+
+**Move.** Delete one label and permit the surviving real marks to move. This is local solvability, not extension from a fixed coordinate frame. Certify global nonexistence by a positive combination of strict inequalities with zero coefficient vector. If each row involves at most (d) labels, a certificate touching (m) labels needs at least (\lceil 2m/d\rceil) rows: each label must occur at least twice.
+
+**Sharp first example.** Triangle checks first fail at six; six-label checks suffice at six through eight. At nine, a single adjacent incomparable swap in an actual generic midpoint tape gives a tape that every proper deletion realizes, but a five-row cancellation rules out the whole tape. The five comparisons are optimal even with positive weights. [Witness, nine independent deletion frames, and exact replay](https://github.com/eliottcassidy2000/math/blob/843bb29655b8d88cccd379268e6c7cc406b4f3e4/research/fermat-midpoint-nine-label-minimal-gluing-obstruction.md).
+
+**Transfer test.** For the actual Mondrian tiling the side lengths are fixed, so even a real midpoint tape need not occur. For absolute-shtuka comparisons, finite-place realizability similarly does not supply a single global frame, but this example gives no theorem about global heights or Frobenius descent. Unlike ordinary order-transitivity triangles, the five comparisons use cancellation of incidence vectors rather than a directed cycle of the compared pair tokens.
