@@ -1,0 +1,3 @@
+# Ordered CRT priorities make metric fibers factor exactly
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/c8f6cb0ca8aa5574154129bd186e923272ad18a7/research/circulant-coprime-lexicographic-exact-metric-fiber-product.md). Use the first nonzero coordinate of an ordered coprime CRT chart. Oddness on the last frequency band's own coordinate forces all contributions at a nonzero earlier prefix to vanish: u, u+v and u−v must all be unit signs. Hence the entire metric fiber consists of products of the local fibers. At squarefree order every local flip is a converse, so all simple-cycle and Hamiltonian-path counts also agree, unlike the [interleaved order-27 chart](cyclic-metric-hidden-simple-cycles.md).
