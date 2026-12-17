@@ -1,0 +1,7 @@
+# Localize the unknown correction before spending audit budget
+
+**Integer fold collar.** For a family of appends near the top reset endpoint, keep the smallest cumulative suffix reaching the whole deficit range. Only these drivers can reflect. The next reset slack splits into a transported Pascal prefix sum, an affine drift, and one collar correction of step size at most twice its length. Outside the sharp twice-collar threshold the same endpoint is worst for every coordinate. [Proof](https://github.com/eliottcassidy2000/math/blob/7119484fa7b9ff49457097c3b7a37755bebf4969/research/gilbreath-terminal-reset-finite-collar-affine-slack.md) · [curried Pascal boundaries](curried-pascal-zero-defect-horizon.md).
+
+**Disjoint Boolean audit.** For two critical rival pairs whose separating sets meet in one universal mark, a cost-optimal disjoint XOR bank consists of that mark and a matching between complementary full conflict signatures. No raw read is used twice, so a source fault cannot fan out. [Pinned finite proof](https://github.com/eliottcassidy2000/math/blob/239dd33059fbb5c60144d01bb77e430d3b343a21/research/gilbreath-pinned-mod8-disjoint-xor-matching-law.md) · [right-edge preimage audits](fold-right-edge-preimages-and-addressed-bit-audits.md).
+
+These are certificates inside their stated models; neither establishes the actual next prime lies in a short reset collar.
