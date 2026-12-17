@@ -1,0 +1,3 @@
+# Persistent quota ties have a finite intersection test
+
+After localization leaves finitely many quota errors per residue, the nondegenerate moving-site minimum is one analytic branch per error. An eventual exact tie is identity of two branches, not merely agreement of leading rounding penalties. For rational loss, polynomial stationarity plus cost equality bounds the first differing jet by isolated-intersection multiplicity. [All-degree Chebyshev example](https://github.com/eliottcassidy2000/absolute-shtuka/blob/9465ad09aea9275feea81cfa2cec8e84c926c820/research/artin-common-offset-all-order-quota-periodicity-finite-jet-ties.md). The residue lattice is fixed here; this does not cover irrational moving grid phases.
