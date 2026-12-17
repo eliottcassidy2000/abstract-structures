@@ -1,0 +1,9 @@
+# A private divisibility rail can force height even with feedback
+
+**Carrier.** A finite product of ordered prime-exponent menus. An integer n probes the conjunction that all true exponents fit inside n. The known alphabet of point counts reduces to this bit for a binomial Frobenius wing.
+
+**Lower-bound mark.** Freeze every coordinate at its maximum except one adjacent pair. The integers that separate these inputs form a private rail N·k, Q∤k. Different boundaries have disjoint private rails. With e errors and s erasures each needs d=2e+s+1 physical degrees; otherwise the replies can be made compatible with both inputs even against feedback. The dth address is N(d+floor((d−1)/(Q−1))). This prices the largest needed extension, not coefficient or basis height.
+
+**Feedback is still useful.** In the six-class example (p,t)=(19,72), the minimum peak 48 stays the same, but adaptive tests cut the query count from 9 to 7 and the worst-case sum of degrees from 166 to 93. Compare the [Gilbreath fixed/feedback strip](https://github.com/eliottcassidy2000/math/blob/58bf752a739e77961ec09ee693aa460157a9bc5a/research/fermat-gilbreath-eleven-site-gap-budget-deep-read.md), where one physical cell can pay towards two critical pairs and the depth cutoff, not the field degree, is the scarce resource.
+
+**Failure.** The test requires a named wing of known degree. An arbitrary whole-product count can pool wings and lose even noiseless identifiability; [unequal-wing collision](https://github.com/eliottcassidy2000/absolute-shtuka/blob/085e6fd6272052bef6bbe5592c25262ff3bb7396/sources/project11-pooled-two-binomial-wings-sharp-collision-criterion.md). [Sharp noisy case and replay](https://github.com/eliottcassidy2000/absolute-shtuka/blob/79699c8aaf5e868deb7e80c07be8ebff920d089c/sources/project11-binomial-frobenius-noisy-extension-degree-budget.md).
