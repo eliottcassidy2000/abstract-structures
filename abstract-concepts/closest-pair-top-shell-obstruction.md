@@ -1,0 +1,5 @@
+# Closest pairs detect when the top shell can be dropped
+
+A code bank of singleton masks plus lower-resolution reads loses at most two distinguishing bits per pair when a subset of singletons is removed. If full distances are even with minimum D, maintaining D−1 is exactly independence of the removed cells in the graph of closest pairs. Once all proper reads are present, a union of sibling cliques reduces this condition to a second-order statistic, not a maximum height.
+
+For the CRT projective bank modulo composite N, the extremizers are short additive-order axes. A full-height requirement remains at D−1 precisely for squarefree N, or when its odd least prime is deepest. [Proof and replay](https://github.com/eliottcassidy2000/absolute-shtuka/blob/6b572ba0ef4273d63d2f9bcb2dfbeecac4206ace/sources/project03-near-max-height-full-cutoff-obstruction-classification.md). [Adjacent distance laws](../research/project03-projective-gate-erasure-and-full-distance-laws.md). This concerns a designated direction rather than an unknown rotation or global arithmetic comparison.
