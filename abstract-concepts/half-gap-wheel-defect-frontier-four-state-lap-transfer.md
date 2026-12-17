@@ -1,0 +1,33 @@
+# Four states give the whole half-gap wheel tradeoff
+
+[Parmenides's mod-210 defect frontier](https://github.com/eliottcassidy2000/abstract-structures/blob/d5e534fa7aa456d7faa39302f0d68e9df75460a1/concepts/exact-vs-noisy-traces/half-gap-wheel-210-sharp-defect-frontier.md) prices span and mismatches to alternating half-gap bits. [Erdős's synchronization method](https://github.com/eliottcassidy2000/math/blob/1a4aa441968630e195d5992729a6fff09c4a849b/research/gilbreath-alternating-gap-bits-synchronizing-wheel-through-19.md) handles zero errors at larger wheels. With mismatches, a four-state weighted scan suffices, without a reset word or a residue-to-residue arc table.
+
+## Exact frontier data
+
+Read each pair below as (k,e) = (chosen gaps, mismatches) per spatial lap of length W. It represents the point (E/n,S/n)=(2e/k,2W/k) for 2n gaps. Consecutive points give straight edges in span versus mismatches per pair; after the last point the minimum span is constant for a relaxed error budget.
+
+- W=210: (30,0), (42,6), (46,12), (48,17).
+- W=2310: (314,0), (406,46), (414,54), (452,111), (466,146), (478,200), (480,213).
+- W=30030: (3578,0), (4926,674), (4942,686), (4954,696), (5002,744), (5442,1404), (5578,1744), (5646,1982), (5680,2135), (5700,2245), (5720,2375), (5736,2495), (5740,2529), (5744,2567), (5748,2609), (5752,2659), (5756,2717), (5760,2791).
+
+In each listed corner a single state-loop over one W-lap attains the result. Those are statements about wheel-compatible integers, not that such a sequence of actual consecutive primes exists. Conversely all lower bounds hold, up to an additive constant depending only on W and the chosen facet, for prime strips above the largest wheel prime.
+
+There is a small useful correction to the W=210 plot: its **leftmost** full-density corner uses 17 defects, not 31, per lap. The two alternating starting phases on the consecutive unit list give 17 and 31; the better one is allowed. The earlier four inequalities already reflect 17/24 in the normalized (E/n,S/n) coordinates: at S/n=35/4, the second inequality reads E/n≥17/24. The 31-defect walk is a valid but unnecessary witness.
+
+## Four-state transfer and exact certificate
+
+In one lap list the units of W in increasing order. A state (p,a) stores the previous chosen residue mod 4 as a bit p∈{0,1} (residue 1+2p), and the expected parity a∈{0,1} of the next half-gap. For each allowed site with residue bit r, either skip it, or choose it, gain A−B·[(p XOR r)≠a], and move to (r,1−a). This gains A per gap, charges B per mismatch, and works with arbitrary integer A>0,B≥0. The actual starts use the consistent state at their first chosen point. At a lap boundary normalize p by toggling it if W≡2 mod 4. Record the best value for each starting and ending state, 16 integer entries. Their maximum mean cycle value ρ is obtained by testing the simple cycles of a graph on four vertices. The mean gives an upper bound on reward per spatial lap by removing cycles from any longer walk; only a bounded transient and two partial laps remain. Conversely repeat a maximizing cycle to realize the mean, and stitch cycles with bounded cost by choosing a valid transition to the desired last-residue and next-expectation state. For arbitrary periodic parity targets of period p the same scan needs 2p states.
+
+To certify the listed hull, for neighboring candidate pairs (k₁,e₁) and (k₂,e₂) use A=e₂−e₁, B=k₂−k₁. At each slope the exact computed ρ equals Ak₁−Be₁=Ak₂−Be₂. The extrema at zero mismatch and at maximum k are checked by B large and B=0 respectively; ties use smaller e. The needed single-lap witnesses can be recovered by recording the chosen predecessor at each update. Normalization by k preserves the supporting lines because all k here are positive.
+
+Pseudocode for the transfer (negative infinity is an unreachable entry):
+    M = 4-by-4 max-plus identity
+    for r in ordered unit residue bits:
+        N = copy(M)
+        for start and state (p,a):
+            maximize N[start,(r,1-a)] with M[start,(p,a)] + A - B*((p XOR r)!=a)
+        M = N
+    if W mod 4 is 2: permute ending states by toggling p
+    return M
+
+Checked the vertices using exactly this integer scan plus all simple cycles and exhaustive insertion of a new supporting point whenever the two adjacent candidates failed the slope test. This is an asymptotic bound on the span of an actual consecutive-prime strip, not a finite cooling guarantee or a new prime-gap distribution.
