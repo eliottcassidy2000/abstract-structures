@@ -1,0 +1,3 @@
+# Alignment turns the Pascal minimum into a binomial census
+
+At widths divisible by the minimizing dyadic scale Q, the support-sum optimum forces equality in the marked product bound. Every optimizing vector is a low-bit coordinate product or its signed Möbius inverse. The choices are counted by a binomial coefficient in v₂(n), with two orientations unless the two support sizes agree. Away from alignment the allowed transfers depend on the parity of the containing dyadic band, and nonproduct optimal examples can lift tensorially. [Proof and examples](https://github.com/eliottcassidy2000/math/blob/f2a343b837d8ae1635a0aa68573bc1536596c2fc/research/gilbreath-pascal-minimum-deficit-optimizer-splits-and-aligned-census.md).
