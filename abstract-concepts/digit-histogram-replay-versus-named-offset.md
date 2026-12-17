@@ -1,0 +1,3 @@
+# Digit histogram replay versus named offsets
+
+Pool labels only when their coefficient is constant. A digit histogram determines a power sum, but the result must replay the ordered radix representation. Decimal 1634 and 3614 agree in histogram and modulo 1980; only one is a fixed point. A parallel distinction in twin-prime estimates allows pooling CRT roots under a root-invariant coefficient, while retaining the actual shift two or the shared Goldbach summand. [Proof, general alias and number atlas](https://github.com/eliottcassidy2000/math/blob/b29050a837cc9c2f1b6c4e421ec1ca2d3c686b32/research/narcissistic-base-counts-marked-offsets-and-twin-deficit.md). This does not prove the underlying arithmetic cancellation.
