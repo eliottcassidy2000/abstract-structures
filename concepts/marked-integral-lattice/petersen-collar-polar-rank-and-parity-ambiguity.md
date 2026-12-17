@@ -1,0 +1,5 @@
+# Collar Gram, Moore port rank, and what parity cannot price
+
+At a degree-three port the long-arc correction has the same polar determinant for every locally linear rule. Summing over a vertex region cancels all internal edge coordinates, leaving a literal binary matrix product with the named cut diagonal. For a connected two-shore collar of size m the polar rank is m−1 if odd and m−2 if even. The degree-two cycle versus Petersen examples give ranks 0, 2, and 4 on two-, three-, and five-edge collars.
+
+Store the middle selector before composition; in a two-tiling chart it can be put in a cross-block between tagged copies. Do not conflate that binary contraction with the integer triangular matrix that transports weight and a persistent charge. Petersen schedules with identical charge parity at each depth can have different real stretch: parity alone cannot certify 4/3. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/bba26e72044fc024f75c32ee3325ac0fc1395cb3/research/petersen-collar-gram-matrix-tiling-parity-vs-stretch.md).
