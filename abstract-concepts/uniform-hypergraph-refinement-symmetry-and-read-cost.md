@@ -1,0 +1,11 @@
+# Uniform hypergraph refinement, symmetry and exact readout
+
+Carrier: r-uniform hypergraph H; Z=kernel of its vertex-edge incidence over F2. Refine each active vertex into k copies and each edge into all k^r transversal lifts. Cyclic-triple H(T) for a tournament has exactly this refinement when each vertex becomes a transitive module and all cross arcs follow T.
+
+Lift L and coarse parity projection P satisfy P L=k^r id. Rank of fine incidence is rank(B)+n(k−1), hence detail dimension e(k^r−1)−n(k−1). For odd k, exact split with independent kernel detail. For even k and nonzero old cycle space, no linear retraction under full independent fibre relabelings, even nonlocal: L of a cycle is a sum of an even number of copies in a single relabeling orbit. Every odd-order compatible subgroup admits a retraction by averaging. Actual tournament automorphism groups are odd (an involution would reverse a swapped arc). Distinguish group of relabelings from automorphism group of a single tournament. Thus fivefold averaging survives even subdivision.
+
+Over F_p obstruction when p divides k. Over a torsion-free integral old cycle lattice, exactly k^r denominators are necessary for fully fibre-symmetric recovery of a primitive cycle, by summing over all copied assignments. At p the price is r·v_p(k). This is a finite arithmetic comparison, not a proof of the global shtuka entropy axiom.
+
+Pullback of any fixed coarse linear read under P multiplies the minimum coordinate read weight by k^r, even with exact adaptive reads: the fibre sign-count objective is separately affine and maximized at constant-fibre corners. Minimum write to a prescribed P word itself is unchanged (copy once), whereas canonical L is heavier. This prices the marked uniform refresh scheme, not the spherical wire experiment.
+
+[Proof and replay, plus 24 historical hypergraph/topology session links](https://github.com/eliottcassidy2000/math/blob/ba8f1aa01a1c906227b4c569f6c628ba8abb3659/research/fermat-tournament-hypergraph-refinement-equivariant-split-and-cycle-read-law.md). Connects Golden Geodesic cycle refinement, March Burnside enumeration, May private pivot transfer, July even-cover Moore bridge, October modular tree, and the source-aligned December saturation model. No equivalence of geodesic and tournament graphs claimed.
