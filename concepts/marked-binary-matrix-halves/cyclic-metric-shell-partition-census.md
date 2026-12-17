@@ -1,0 +1,3 @@
+# Conditional second moments leave shell-component bits
+
+[Proof and all-order census](https://github.com/eliottcassidy2000/math/blob/9819539fe17e169a142c02b88c7c46d1c34aa4b5/research/circulant-tournament-prime-power-shell-partition-census.md). A labelled prime-power cyclic simplex metric fixes squared conditional means along the divisor tree. A nonzero parent with unequal child means ties the child's reversal to the birth shell's reversal. Every partition of levels is realizable, including interleaved pairs; exact fiber sizes follow by counting equal child sums and subtracting refinements in the partition lattice, without enumerating tournaments. One marked displacement per connected component reads the missing signs. This is not arbitrary graph metric reconstruction.
