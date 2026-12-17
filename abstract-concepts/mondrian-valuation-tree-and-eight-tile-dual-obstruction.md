@@ -1,0 +1,5 @@
+# A valuation tree exposes a dual area obstruction
+
+**Carrier:** two directed contact graphs with fixed terminal coordinates and fixed side valuations. **Compression:** use a maximum spanning tree of valuation-weighted edges on each axis. Tree increments generate the allowed lattice, because every non-tree edge has a path of no smaller weights. **Move:** lift the normalized odd side units one bit. **Invariant:** an eight-tile sum annihilates all next-bit correction columns, but gives the same nonzero residual in all 256 prior branches.
+
+On the 24-piece diagram this excludes the second parity placement modulo 2048, although it lifts modulo 1024. This differs from the positive-real uniqueness proof and does not constrain other contact diagrams. [Certificate and replay](https://github.com/eliottcassidy2000/math/blob/ed5f8db69c445177c769f20e667659db3e3468c1/research/mondrian-24-eleventh-bit-eight-tile-obstruction.md). Compare [skew-precision digit pairs](beta-integral-calibrates-skew-precision-digit-pair.md): there the next-digit determinant is a unit; here a left null vector obstructs the proposed lift.
