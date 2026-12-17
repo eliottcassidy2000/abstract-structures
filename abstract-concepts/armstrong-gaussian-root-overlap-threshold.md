@@ -1,0 +1,5 @@
+# Digit fixed-point emptiness as a quadratic overlap model
+
+[Proof, factored census, exact replay](https://github.com/eliottcassidy2000/math/blob/af15a1bfbe0e3964774d6fa60841e0c6d28e04a8/research/narcissistic-base-census-quadratic-overlap-and-twin-deficit.md). [Twin–twin moving-window threshold](https://github.com/eliottcassidy2000/math/blob/a25c77b424784904239e9d234599cb801bc18f35/research/parallel-prime-shift-local-singular-series-uniform-threshold.md).
+
+Exactly two digits give a divisor chart for b²+1 with two deleted endpoints. Thus an empty chart is the prime-value event, not a statement about the other digit lengths. Compare two translated charts by tracking roots modulo p: split primes see two roots and overlap two at h=0 or one at h²+4=0; inert primes see no roots. The per-row overlap cap is the same as the twin case, but only one arithmetic progression of primes contributes to its growth. Unconditionally the moving-window singular-series threshold is log log T instead of its square; a primorial row makes it sharp. This does not prove Bateman–Horn or the twin rectangle estimate.
