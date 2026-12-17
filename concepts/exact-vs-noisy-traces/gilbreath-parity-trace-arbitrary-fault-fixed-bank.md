@@ -1,0 +1,7 @@
+# Exact fixed Gilbreath parity-trace banks for many faults
+
+In the [fixed-seam Gilbreath parity trace](https://github.com/eliottcassidy2000/math/blob/f7f1b0df5bc100b8f8145a989a6679c0e03805ae/research/gilbreath-parity-trace-one-error-exact-repair-budgets.md), with the first bit known, let T be the dyadic period and D the number of low-bit syndrome classes, all of size B=T/D≥2. The weight-two words are exactly the pairs of distinct phases within one class. Every other nonzero word has weight at least four because the dual contains the constant parity check.
+
+For t≥1 errors the exact minimum total number of fixed physical readings is **(t+1)T−D**, even if the bank is allowed to skip phases. Let m_i be the multiplicity of phase i. The weight-two words require m_i+m_j≥2t+1 for each pair in one class. If the class minimum m is at least t+1, the class costs at least (t+1)B. Otherwise all other phases have multiplicity ≥2t+1−m, giving a cost at least (2t+1)(B−1)−(B−2)m≥(t+1)B−1. Choose one multiplicity t and all others t+1 to meet that lower bound. Every other nonzero word has repeated weight ≥4t≥2t+1. Sum over all D classes. At width 14 and two errors the exact total is 44. This prices the fixed binary-seam read, not a bound on prime gaps.
+
+For one error, the linked proof also prices a genuinely different operation: log₂(T/D) separately readable parity probes after the full period. Calculating parity on already corrupted reports is not an extra probe.
