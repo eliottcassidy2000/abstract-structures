@@ -34,3 +34,18 @@ Conditionally on H>0 the comparison variables converge in law to Gamma(θ,1) sca
 For an additional exact finite-rank read, sum P_i R_i over the first k ranked pieces (ranked by mass, not time). This equals c^(-1)Σ_(i≤k)E_i, with law Gamma(k, rate c), independent of the ranked masses. In particular the full center of mass diverges almost surely even though the late mass tends to zero.
 
 The gamma-jump coordinate converts a size-biased projective read into independently marked arrivals before a common normalization. None of these statements identifies the original arithmetic rotation or exchanges the two limits used to obtain the marked spine.
+
+## Log-depth process: forward Beta losses, backward exponential repairs
+
+The [independent distant shell law](https://github.com/eliottcassidy2000/abstract-structures/blob/5a286fc8560c2a381288d5d39c68d5b23f04db33/research/project03-marked-pd-distant-shell-gamma-law.md), with its identical gamma-Poisson construction for general θ, gives a process interpretation. If W(a) denotes the limiting shell tail at a>0, the stationary log-depth process X(v)=c e^v W(e^v) has Gamma(θ,1) marginals. For h>0 its **backward** transition is
+```
+X(v)=e^(−h)X(v+h)+I_h,
+E exp(−z I_h)=[(1+e^(−h)z)/(1+z)]^θ,
+```
+with I_h independent of later values. This is the stationary Ornstein–Uhlenbeck process with unit drift decay and rate-θ exponential jumps, run backward in log depth. Indeed the jump Laplace exponent over time h is θ∫_0^h[(1+ze^(−s))^(-1)−1]ds, exactly the logarithm above. In particular Corr(X(v),X(v+h))=e^(−h).
+
+The forward process is not just an OU process with the drift sign reversed. With stationary density ρ(x)=x^(θ−1)e^(−x)/Γ(θ), reverse the jump flux of the backward process. Its jump from y to x>y has density θe^(−(x−y)) dx, so the forward jump at x to y<x has intensity density
+```
+θ e^(−(x−y)) ρ(y)/ρ(x) dy = θ (y/x)^(θ−1) dy.
+```
+The deterministic forward drift is +x (by reversing the continuous segments), the total jump rate at state x is x, and at a jump the remaining fraction y/x is Beta(θ,1), independent of the value x. These laws can also be seen in the Poisson point process on (v,w) with intensity θe^(−w)dv dw, obtained by w=c a times atom mass and v=log a. A far-out observer therefore sees a stationary gamma balance with growing state between events, size-dependent rates, and fractional losses; the memoryless repair picture holds in the *opposite* direction.
