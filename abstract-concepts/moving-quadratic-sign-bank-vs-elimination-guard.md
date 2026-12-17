@@ -1,0 +1,5 @@
+# A sign cutoff is cheaper than recording every minimum value
+
+For a real quadratic on a symmetric moving interval, separate the vertex-location test from the endpoint and interior sign tests. The five coefficient polynomials lie over the original real field. Their degrees are at most 2E, even though the product guard that records the possible minimum values can have degree 4E−2ell. The cutoff is the maximum of the separate real-root bounds. Identically zero tests have sign zero, not a reason to discard the bank. [Exact rule and proof](https://github.com/eliottcassidy2000/math/blob/582bb14b0f270838ea418d131f16766ddf485ccd/research/skolem-moving-quadratic-sign-cutoff-without-multiplying-guards.md).
+
+Method analogues: [moving zero anchors](affine-gauge-displaced-zero-anchors.md), [adaptive quadratic reads](adaptive-quadratic-reads-symplectic-rank-and-leaf-divisibility.md), [frieze precision](cyclic-thirteen-frieze-first-digit-rank-and-smith.md). The reduction applies to a rank-one moving quadratic reflection, not arbitrary recurrence phases.
