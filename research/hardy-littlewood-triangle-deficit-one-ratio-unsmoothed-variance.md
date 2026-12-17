@@ -19,9 +19,10 @@ where a reversed or empty interval contributes zero. This is just the overlap in
 
 The exact bridge to the old ramp W is
      
-    sum_n a_n W(n/X) = (1/X) integral_0^X E(u) du.
+    sum_n a_n W(n/X) = (1/X) integral_0^X (E(u)−F(u)) du,
+    F(u)=psi(u,chi)−delta*u = sum_(j≥1) E(u/2^j).
 
-Integrate psi(2u) and psi(u) termwise; their main term is exactly removed. On a dyadic block below X, Cauchy–Schwarz gives integral_Y^(2Y) |E(u)| du = O_chi(Y^(3/2)) from the proposed variance. The geometric sum bounds the ramp by O_chi(sqrt X). Conductor projection and the score compiler then give the triangle bound as in the [primitive cube register](https://github.com/eliottcassidy2000/math/blob/c52976e529b842c9faaafb1ae74cb1c4041688f5/05-knowledge/results/primitive_cube_tournament_grh_20261208.md). The variance has a one-sided, nonnegative target even though its prime-pair expansion must be canceled in signed form.
+Integrate psi(2u) and 2 psi(u) termwise; their main terms cancel. The second identity telescopes down toward zero. On a dyadic block below X, Cauchy–Schwarz gives integral_Y^(2Y) |E(u)| du = O_chi(Y^(3/2)) from the proposed variance. Thus A(Y)=integral_0^Y |E(u)| du is O_chi(Y^(3/2)), also for Y≤1 since there are no arrivals there except at an endpoint. The contribution of F is at most sum_(j≥1) 2^j A(X/2^j) = O_chi(X^(3/2)). Dividing by X bounds the ramp by O_chi(sqrt X). Conductor projection and the score compiler then give the triangle bound as in the [primitive cube register](https://github.com/eliottcassidy2000/math/blob/c52976e529b842c9faaafb1ae74cb1c4041688f5/05-knowledge/results/primitive_cube_tournament_grh_20261208.md). The variance has a one-sided, nonnegative target even though its prime-pair expansion must be canceled in signed form.
 
 ## Why the variance sees every off-line zero
 
