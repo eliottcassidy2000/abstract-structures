@@ -1,0 +1,5 @@
+# A beta integral calibrates a skew-precision digit pair
+
+**Carrier:** two p-adic exponent digits. **Read:** two adjacent coefficients of (1−z)^a(1+z)^b across the degree-p boundary. **Obstruction:** the top coefficient sees one digit earlier, and reading both at equal precision tests an additional equality. **Guard:** multiply that channel by p to align scales. On a low-sum residue disk the lift determinant is a unit beta integral, so the two-channel map is an isometry even though either channel alone loses a dimension.
+
+The singular disk at p=7 shows why matching precisions alone does not prove invertibility. [Proof, witness and exact replay](https://github.com/eliottcassidy2000/math/blob/c4f4b3f8b6150935f2f38b27dc2d075e4285fa9b/research/krawtchouk-last-digit-skew-precision-beta-isometry.md). Compare the [unsigned seam sign](interleaving-polynomial-orients-an-unsigned-seam.md): a polynomial integral tests a missing direction in one construction, while a polynomial evaluation fixes orientation in the other.
