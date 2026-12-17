@@ -1,0 +1,9 @@
+# Return word, return stride, and cumulative offset are different marks
+
+- **Prime 3:** For two separated complete residue triples and hot depth-two output constant mod 3, the prime wheel forces simple four-cycles. The actual gap word repeats. [Proof](https://github.com/eliottcassidy2000/math/blob/ebed27b016fd2368996357d2d980c987143a5ebe/research/ramanujan-gilbreath-depth-two-residue-permutation-bands.md).
+- **Prime 5:** For two complete residue quintets, a 15-state recurrent component can switch between two eight-step returns. The two words use the same multiset of physical gaps, so their marked prime boundaries still have the same stride. This yields a logarithmic run bound without a periodic gap word. [Proof](https://github.com/eliottcassidy2000/math/blob/e649baebc7e4edd880c004ca224e4299cc7de390/research/gilbreath-depth-two-ten-value-prime-five-wheel-equal-stride.md).
+- **Prime 7:** Two complete residue septets admit unequal marked return strides with even the **integer** output held constant. Concatenating long blocks of the two returns makes the cumulative displacement palette unbounded relative to any one fitted slope. [Wheel example](https://github.com/eliottcassidy2000/math/blob/fbcc50c67a16594acd6ccc5733f43fe36e5e4fb2/research/gilbreath-depth-two-prime-seven-unequal-stride-wheel-obstruction.md).
+
+**Transfer:** On a state graph, keep the return vector (length, total stride) attached to the named state. Equal ratios are weaker than equal words; equal length and equal total can be enough to get a progression of boundary primes. Two same-length return cycles of unequal totals defeat any fixed finite-displacement bound in that wheel model.
+
+**Boundary:** The seven-wheel example is synthetic. It does not rule out a bound using additional actual-prime features and does not pin a real prime-2 apex.
