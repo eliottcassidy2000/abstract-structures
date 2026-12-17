@@ -1,0 +1,5 @@
+# Private witness groups price a legal-versus-illegal decision
+
+**Objects:** a legal all-YES word and a monotone downset of markings. Each exposed owner conflict has its own disjoint witness group. Every other minimal obstruction also fails an entire group. **Fixed preservation:** one must repeat the distance budget in every private group. **Adaptive move:** certify each group by t+1 YES reads but keep the NO budget globally. An all-YES prefix makes the last unresolved owner an indistinguishable alternative until the additional YES appears.
+
+In the quartic wheel, eight groups of fifteen give exact budgets 8(2t+s+1) and 8(t+1)+t+s. [Proof and exact phases](https://github.com/eliottcassidy2000/math/blob/4a1b67f77d03b4a8f5b979c239771171979daca3/research/ramanujan-gilbreath-quartic-alias-sharp-noisy-intercept-budgets.md). This is decision, not restoration of the whole marking or checkpoint order. Contrast the [M3c rotation capacity](https://github.com/eliottcassidy2000/abstract-structures/commit/69ac64a05b82b5932fdc7b6708a29b018143c3fc): interval queries can distinguish many named locations at once. In the alias switch, no query sees two owner conflicts.
