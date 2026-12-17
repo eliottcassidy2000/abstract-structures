@@ -1,0 +1,7 @@
+# Braided return census versus a fused port
+
+**Carrier:** integral affine transports on named consecutive tournament ports. **Move:** full Hurwitz twist, or rebracketing of four blocks. **Read:** count all marked factorizations of an endpoint whose drift vanishes through a specified digit. **Defect:** a block product retains its total scale Q but loses A=min v_p(q_i−1) over its leaves. This loss can change whether any integral fixed factorization exists, not just its period.
+
+**Composition:** retain (Q,T,A,n): affine composition on (Q,T), minimum on A and addition on the leaf count n. This associative summary preserves the exact finite census, not the return of each named internal tuple. At fixed Q and n, two different A values always give different censuses for some precision with unit T. Collapsing the summary to a single physical factor is not Mac Lane rebracketing.
+
+[Exact proof and replay](https://github.com/eliottcassidy2000/math/blob/908031ec9be50b30db18663fc4ea4e3331432135/research/nemenyi-unequal-scale-braided-tournament-port-valuation.md). Compare [clock versus cokernel](../concepts/period-vs-cokernel/README.md) and the [balanced integral collar](https://github.com/eliottcassidy2000/abstract-structures/blob/42840b20b25a9f01089bfcdf51d8592c199a01d1/research/braided-integral-collar-balanced-shifts-exact-budget.md): an intermediate integrality budget is distinct from both an endpoint and a return census.
