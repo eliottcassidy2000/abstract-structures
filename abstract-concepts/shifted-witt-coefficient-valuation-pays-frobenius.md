@@ -1,0 +1,3 @@
+# Coefficient valuation pays for backward Frobenius
+
+On perfected additive Witt charts an intertwiner of Teichmüller weights a,b is zero unless b/a=p^q. In the surviving block it is cF^q. An ordinary chart exists for a nonzero block exactly when v_p(c)+q≥0, with separate finite precision condition v_p(c)+m≥n. The identity p=VF converts paid inverse Frobenius to outward digit shift; a fractional power in the first live digit certifies unpaid loss. Track the semilinear product in order and do not substitute this test for a global slope. [Proof](https://github.com/eliottcassidy2000/math/blob/4967674dddfd5931808ca3e06e042ca7cc06f7f3/05-knowledge/results/shannon-witt-shifted-weights-exact-frobenius-descent-20261217.md).
