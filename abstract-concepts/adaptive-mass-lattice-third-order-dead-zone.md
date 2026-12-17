@@ -1,0 +1,3 @@
+# A finite mass lattice can suppress a continuous variance gain
+
+For R bins on R² mass ticks, the third-order retuning is an integer quadratic problem with zero total tick change. The inequality j²≥|j| blocks all third-order gains when mass times log-slope oscillation is at most one. Above one, a paired single-tick transfer across a positive fraction of the cuts is enough. This is a scalar lattice obstruction, not a statement about congruences or the arithmetic grid. [Proof](https://github.com/eliottcassidy2000/math/blob/746c1f8f76edbf02ac744415d0e0c4d5cb303e9c/research/artin-adaptive-bin-mass-lattice-sharp-retuning-threshold.md).
