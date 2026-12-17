@@ -1,0 +1,3 @@
+# Mixed precision separates scalar from structure
+
+Allow a binary support probe or a full calibrated scalar read on each marked label. In the finite minimax keep remaining full-read budget and fault layers; fresh magnitudes are exchangeable and no binary answer breaks that symmetry. [Exact shifted-chart example](https://github.com/eliottcassidy2000/math/blob/2f2c740d7d90faa837d89c199e57ecc3b534d69d/research/mondrian-24-shifted-chart-mixed-precision-pareto.md) uses only 3 exact reads among 7 adaptive reads against one lie. For a fixed bank, distance counts binary disagreements or full-value disagreements according to query mode.
