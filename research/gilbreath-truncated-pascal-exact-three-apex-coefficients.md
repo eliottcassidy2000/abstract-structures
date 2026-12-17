@@ -1,0 +1,19 @@
+# The truncated Gilbreath Pascal collar with three marked coefficients
+
+For the [apex-one contact model](https://github.com/eliottcassidy2000/math/blob/1fbebd65e0f0ff03f0d3578fdd9b70bd07b9af64/research/littlewood-gilbreath-pascal-contact-apex-sparsity-uncertainty.md), work over F₂ on the first n binary masks. Write n=N+t for N the largest power of two ≤n and 0≤t<N. For n≥3, with at most three nonzero coefficients including the apex, the **exact minimum unpunctured output weight is max(N/2,t)**. The n≤2 optima are 1. By involutivity on the downset the same formula holds with input and output interchanged. At n=12 the minimum is 4, attained by the top two coordinate bits, while the product bound only gives 4 and cannot explain the entire plateau from 8 through 12. At n=15 the product bound gives 5 while the exact minimum is 7.
+
+## Compress the two masks to two distinct singleton bits
+
+Write U_S for the principal upper cone of S inside the binary downset. For three coefficients the output is 1 plus the indicators of U_S and U_T, so we maximize the symmetric difference. The following compression works on any downset.
+
+If S and T are incomparable, drop their intersection from both: the old disagreement implies the new disagreement, and both masks remain nonempty. Now the masks are disjoint. Shrinking S to a singleton cannot shrink the total disagreement: each lost disagreement in the newly added portion of U_S lies in U_T, and turning off a fixed bit of T injects these losses into newly gained disagreements. The downset property keeps the image in the domain, and the changed bit is outside S, so it stays in the same newly added portion. Shrink T in the same way.
+
+If S is strictly contained in T, first shrink S to a singleton s. This can only increase U_S minus U_T. Choose t in T outside s. On switching to the pair {s},{t}, every lost disagreement has both bits set but is not in U_T. Turning off s injects these losses into the newly gained disagreements U_t minus U_s. Thus distinct singleton bits suffice. A two-coefficient word cannot beat the optimum: the largest one-bit cone is at most floor(n/2); the same bound holds for any nonempty cone by flipping off a required bit.
+
+## Exact extremal pair
+
+If t>0, choose bits N and N/2. Their disagreement on [0,N) has size N/2. In the tail the high bit is set, and the next bit is zero precisely for the first min(t,N/2) masks. This is optimal for a pair involving the high bit: any other bit has at least max(0,t−N/2) ones in the tail. Indeed the number of ones in the first t integers for bit 2^j is `floor(t/2^(j+1))*2^j + max(0,t mod 2^(j+1)−2^j)`; alternatively, amongst the full N low masks there are only N/2 zeros for each bit. If both selected bits are low, their disagreement size on the full lower block is N/2 and on the tail at most min(t,N/2), using containment in a full N-block again. If t=0 any two different existing bits achieve N/2 disagreements. Subtracting the maximum from n gives the theorem.
+
+This is a symmetric-difference statement about local Boolean collar coefficients, not a consecutive-prime result.
+
+Archive links: [the parallel-divider law](https://github.com/eliottcassidy2000/abstract-structures/blob/21f58263583ec3d68338f37b62516b2e3a6dbc29/research/mondrian-parallel-divider-gcd-covariance.md) separates complete digit levels; here the incomplete final block is where the plateau lives. [Artin mass rounding](https://github.com/eliottcassidy2000/math/blob/746c1f8f76edbf02ac744415d0e0c4d5cb303e9c/research/artin-adaptive-bin-mass-lattice-sharp-retuning-threshold.md) also uses a paired loss-to-gain move under a conserved budget. [The Collatz common suffix](https://github.com/eliottcassidy2000/abstract-structures/blob/322c31cd9f4e5ab1f9f52ba4a60d734c80f45c25/research/collatz-common-suffix-sharp-post-spill-two-thirds-law.md) has a different sharp plateau from shared landing tests; neither threshold transports without its own model.
