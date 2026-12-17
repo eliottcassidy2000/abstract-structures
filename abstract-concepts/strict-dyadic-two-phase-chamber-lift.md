@@ -1,0 +1,7 @@
+# Dyadic transport of two strict chambers on one tape
+
+**Operation.** Interleave two independent input tapes. A signed-affine correction makes curvature alternate while an ordinary affine correction preserves increasing input. The two corrections are both invisible to a stride-two second difference. A height mark keeps one phase above its neighboring phase, so each two-step absolute-difference update cancels shared terms and evolves each phase by its own one-step rule.
+
+**Exact retention.** Every overlapping window and every doubled depth ≥4, in both phases, keeps its own coefficient row with literal gaps in the stencil. This is stronger than individually realizing each window. Iterate for any power-of-two fan-in. [Proof and exact replay](https://github.com/eliottcassidy2000/math/blob/bba23ec0e5b0d04b8a8681889213b2b550c9712b/research/gilbreath-two-tape-simultaneous-dyadic-chamber-lift.md).
+
+**Adjacent cards.** [Signed stencil and Lucas supports](https://github.com/eliottcassidy2000/abstract-structures/commit/433634afc006910694222498a65291efcffb11a6) handles support; [weighted shell reads](https://github.com/eliottcassidy2000/abstract-structures/commit/19e0bcf69de84521371160f3aa9b9995b0394fa3) handle marked balances. Here the height mark acts as a gate, not as an arithmetic weight. The construction is finite and makes no claim about realizability by consecutive primes, or the prime-2 wall.
