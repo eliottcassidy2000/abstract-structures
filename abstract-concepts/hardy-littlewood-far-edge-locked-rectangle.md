@@ -1,0 +1,5 @@
+# Far-edge rectangles and a locked signed read
+
+[Proof and integer replay](https://github.com/eliottcassidy2000/math/blob/c0fc9c6ff9149509f0a5ac31c4937532b02f411b/research/hardy-littlewood-parallel-quadruples-far-edge-cross-rectangle.md). [Global parallel-quadruple precursor](https://github.com/eliottcassidy2000/math/blob/18b975f1572787ac7538ddfabfc41dc9b765d951/research/hardy-littlewood-triangle-deficit-from-almost-all-parallel-quadruples.md).
+
+A cross rectangle reads two separated blocks of twin starts. Put the smaller cutoff at a fixed power of the larger cutoff. The logarithm of the normalized count satisfies a signed delay rule: the longer direct negative edge and the chain of short positive edges land at the same mark, giving strict contraction even with variable weights. Without locking, explicit alternating phase aliases survive exact leading-order rectangle values. The rectangle can lie in any prescribed fixed-width fractional band adjacent to the largest separation, and only an averaged four-prime estimate on it remains. Local singular-series averaging and the upper sieve are unconditional; the prime estimate is not proved.
