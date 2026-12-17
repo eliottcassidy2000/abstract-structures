@@ -1,0 +1,3 @@
+# Projected compatibility does not price positive height
+
+A common projected reflection center only establishes an overlap. Lift both centers into the full clocks to compute the first positive CRT sum. A separate parity and target congruence fixes the cheapest positive difference; their half-sum is the sharp height of a reflected pair. A finite cap then becomes arithmetic-progression counting on the two marks. [Depth-14 Pell example](https://github.com/eliottcassidy2000/math/blob/33476314f752b050fc7703a9f4f3a5953eb17aab/research/collatz-depth14-double-reflection-smallest-positive-witness.md). Exponent addresses, not Collatz seeds or an inverse-length exclusion.
