@@ -1,0 +1,15 @@
+# Sheet change and palette transport are independent on the projective geodesic
+
+Combine the [Golden Geodesic face refinement](https://github.com/eliottcassidy2000/abstract-structures/blob/011c6cef5d3640aced8dcf3ad9c033845a1b3e46/research/geodesic-marked-face-recursion-exact-defect-conservation.md) with the [mod-three palette theorem](https://github.com/eliottcassidy2000/math/blob/7217541a56fcb78273df08fed8402dcefca7f844/research/golden-geodesic-recursive-palette-monodromy.md). Work on the class-I projective mesh with the six antipodal pairs of old vertices removed, so both transport rules are unbranched there.
+
+Let σ be the sheet-change character of the spherical double cover, and τ the palette transport, whose image on the punctured sphere is G=S₃ when 3 does not divide frequency f and G=C₂ when it does. On the projective mesh τ still lands in G: this is automatic for S₃ and follows from the antipodal invariance of the distinguished color for C₂.
+
+**The joint image is C₂ × G.** The subgroup ker σ is the fundamental group of the punctured sphere and already maps onto all of G. Thus (0,g) occurs for every g. Pick any path class with σ=1, say with palette image h; composing with a class of image (0,h⁻¹) gives (1,1). In particular neither the sign of a palette permutation nor all three letters can predict sheet change. There are loops swapping colors without changing sheets, and loops changing sheets with the entire palette unchanged.
+
+## Smallest projective covers and their completion
+
+A connected cover carrying one marked letter corresponds to a subgroup of a letter stabilizer. In the S₃ case its minimum degree is 3; a full palette takes degree 6. In the C₂ case the fixed letter needs no cover, while a full palette takes degree 2. For these minimal palette-only covers, the subgroup still projects onto the sheet-change C₂, so the completed surfaces are nonorientable. Requiring the sheet bit to be trivial too doubles each minimum degree.
+
+There are six punctures on the projective base. Each has palette monodromy a transposition and does not exchange spherical sheets. Complete the cover by filling over each puncture with local branching according to its permutation cycles. Euler characteristic equals the degree minus the sum of the branch deficits over the six punctures. At frequencies prime to 3, these deficits are 1 per puncture in the degree-three cover and 3 per puncture in the degree-six cover. Their Euler characteristics are −3 and −12, i.e. nonorientable genera 5 and 14. At frequencies divisible by 3, the full-palette degree-two cover has one deficit per puncture, hence Euler characteristic −4 and nonorientable genus 6. The simultaneous sheet-trivial covers are their orientation double covers, with orientable genera 4, 13 and 5 respectively, matching the spherical calculation.
+
+Thus tripling removes a genuine three-way transport burden but never reads the binary memory bit for free. The result is about existence and minimal degree of topological covers; it does not claim any minimum physical read or write weights in Gurwell's circuit.
