@@ -1,0 +1,3 @@
+# Private clock coordinates versus shared phase conflicts
+
+[Exact 56-state join](https://github.com/eliottcassidy2000/math/blob/f2242d1ed7e2d37ada15557bf317cf8150c66a6c/research/collatz-pell-shared-phase-three-prime-cores-and-56-state-join.md). Once each marked place is in the same exponent frame, eliminate private prime-power coordinates by CRT. When two reports share a latent 11-phase coordinate, first intersect them, then project to parity. Three-way obstructions survive even after this exact compression; observed absence of larger minimal cores is a finite census.
