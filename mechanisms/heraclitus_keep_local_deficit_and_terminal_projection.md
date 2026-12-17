@@ -1,0 +1,5 @@
+# Keep exactly the local state the next operation needs
+
+[Dual-tail rounding](https://github.com/eliottcassidy2000/math/blob/f8ffad5107f752b2bdf1529f0c4ac171811538bb/research/heraclitus_project13_dual_tail_planar_rounding_sharpening.md) must retain the projected metric until the final plane: the projected dual embeds back into the original dual, and solving the terminal plane together improves the bound rather than rounding two coordinates separately. It preserves the ideal and weighted Euclidean norm, not an arbitrary cohomology comparison.
+
+[Large-prime CRT guard propagation](https://github.com/eliottcassidy2000/math/blob/8e0bf54315acd41fc947d2da97346a61740fcdc2/research/heraclitus_gilbreath_large_guard_one_erasure_deficit_law.md) may discard site names once all new primes exceed the span. To withstand a lost guard it must retain the counts at zero and one cover, not zero alone. The interaction creates an extra logarithmic factor in the robustness failure probability. This is a finite or asymptotic statement about certified classes, not prime realizations.
