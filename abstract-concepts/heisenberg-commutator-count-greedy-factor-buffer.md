@@ -1,0 +1,3 @@
+# Decode factors without unpacking a whole rank histogram
+
+[Proof and finite replay](https://github.com/eliottcassidy2000/math/blob/e272f6db91ee35020f9ad2c4f97d393889fd4474/research/gauss-heisenberg-logarithmic-commutator-word-exact-greedy.md). A normalized ordered-commutator count is a product of positive factors near one. If p^(2k−1)≥D, all factors after degree a together are smaller than one copy of the degree-a factor. Exact rational comparisons then peel off every field multiplicity. This retains multiplication despite forgetting the frame, and is not implied by the unmarked exterior tower.
