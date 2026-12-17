@@ -4,13 +4,13 @@ The [64-clock determinant proof](https://github.com/eliottcassidy2000/math/blob/
 
 ## Reduce the clock to the largest base lane
 
-Let p be odd, q=p², 2M=2^b and a=v₂(q−1)≥3. Set B=min(M,2^(a−1)) and H=M/B. The crucial fact is **B≤p+1**: exactly one of p−1 and p+1 has valuation one, so 2^(a−1) is the full power of two dividing the other one.
+Let p be odd. As in Gauss's split, take q=p if p≡1 mod 4 and q=p² otherwise. Write 2M=2^b and a=v₂(q−1)≥2. Set B=min(M,2^(a−1)) and H=M/B. The crucial fact is **B≤p+1**: if q=p this is immediate from 2^a dividing p−1; if q=p², exactly one of p−1 and p+1 has valuation one, so 2^(a−1) is the full power of two dividing the other one.
 
 Write the half-mask polynomial by residue lanes
 
     F(X)=Σ_(r=0)^(H−1) X^r F_r(X^H).
 
-Every F_r is a length-B polynomial with every coefficient ±1. For every primitive 2B-th root y, X^H−y is irreducible over F_q. When H=1 this is immediate. Otherwise all its roots have order 2^b; they have degree ord_(2^b)(q)=2^(b−a)=H. The order formula follows inductively from v₂(q^(2^s)−1)=a+s, since q≡1 mod 8. The polynomial already has degree H and y belongs to F_q, proving the claim.
+Every F_r is a length-B polynomial with every coefficient ±1. For every primitive 2B-th root y, X^H−y is irreducible over F_q. When H=1 this is immediate. Otherwise all its roots have order 2^b; they have degree ord_(2^b)(q)=2^(b−a)=H. The order formula follows inductively from v₂(q^(2^s)−1)=a+s, since q≡1 mod 4. The polynomial already has degree H and y belongs to F_q, proving the claim.
 
 Thus all H primitive roots above y vanish for F, or none do. They vanish exactly when **every** lane vanishes at y: the remainder modulo X^H−y is Σ_r X^r F_r(y). It is enough to count nonvanishing for *one chosen lane*, not to find a common good lane separately for each spectral read.
 
