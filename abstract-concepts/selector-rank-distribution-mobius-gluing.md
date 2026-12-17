@@ -1,0 +1,3 @@
+# Selector rank law by marked Möbius inversion
+
+[Proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/a1fdc2782f0ccaa9ba5bc84aeeae3f6907a31f74/research/polynomial-values-selector-rank-distribution-mobius-gluing.md). Count the affine systems for overlapping requested zeros, then recover exact zero patterns before labeling the projected tangent ranks. The law is multiplicative under block sums and invariant under reversal of the two charts. Generic ranks preserve the count polynomial away from a finite set of marked primes; no height comparison follows.
