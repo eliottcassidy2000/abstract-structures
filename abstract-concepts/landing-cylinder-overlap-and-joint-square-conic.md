@@ -1,0 +1,5 @@
+# Shared reverse addresses and the joint square conic
+
+Keep the seed address fixed while transporting doors between landings. For prime-power cylinders, intersection is containment or disjointness; compare a finer residue with the coarser modulus. An antichain of maximal hit cylinders computes each landing's union exactly. Pairwise counts do not detect higher intersections without tracking the same cylinder.
+
+A square gate is an extra equation, not a change of address. A constant nonsquare residue kills a whole marked landing before the reverse search. After that filter the first common ternary addresses arise at reverse length 65 for landings 5 and 12. Eliminating their common seed gives one binary norm equation; both marked progression classes survive at all primes yet lack an established positive integer double-square realization. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/146ded5547f82be7a204455fbf3ceac952186b08/research/fermat-collatz-first-thirteen-sharp-65-shared-cylinder-two-chords.md)
