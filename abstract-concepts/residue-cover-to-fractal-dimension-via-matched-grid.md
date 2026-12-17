@@ -1,0 +1,5 @@
+# Residue-cover upper bound + matching grid lower bound
+
+For infinitely many levels j, suppose the successful set is covered by q_j arcs of radius O(1/(q_j L_j)). If it also contains q_j arcs of matching radius centered on an O(1/q_j)-dense grid, and q_j grows at least exponentially, its limsup has Hausdorff dimension 1/(1+liminf log L_j/log q_j). The upper argument sums q_j radius^t; the lower inflates radii to their t-th power on a favorable subsequence and applies mass transference. The two arcs need not have the same centers. A small measure bound alone supplies no lower dimension bound.
+
+[Source calculation for shifted tangent progressions](https://github.com/eliottcassidy2000/absolute-shtuka/blob/f075c95c2ab46799d9736b9f91e2c334ba4cea7c/sources/project03-shifted-tangent-sharp-scale-hausdorff-dimension.md). For another setting where winding/placement survives an arithmetic quotient, see [endpoint torus](two-band-endpoint-torus-primitive-complementary-winding.md). The latter supplies no grid lower bound by itself.
