@@ -1,0 +1,3 @@
+# Stacked saturation pays first support, then the longest stage
+
+For a corrected shift recurrence on period p^r Q, only the phase S≡1 mod p gains new modes from taking more differences. Its first saturation depth is u(p^r−1)+(k−1)up^(r−1)(p−1), u=p^v_p(Q), modulo p^k. The initial length sums all cyclotomic stages; each additional digit costs only the last and longest stage. All other phases retain only Q-periodic inputs. [Proof and checks](https://github.com/eliottcassidy2000/math/blob/2b31eb750e3e38ccfe00f696fee71603cc148d38/research/gilbreath-corrected-phase-multiple-prime-extensions-sharp-saturation.md).
