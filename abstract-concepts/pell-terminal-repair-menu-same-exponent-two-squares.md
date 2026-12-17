@@ -1,0 +1,5 @@
+# Repair the terminal run but keep the exponent shared
+
+Freeze the incoming inverse prefix, then rewrite the whole terminal odd run. Strip pairs of final halvings before applying the odd square suffix; match the ternary addresses by containment before asking about squares. In this example the individually cheapest suffix menus do not intersect. For the longer compatible menus, reductions of the two endpoints must be evaluated at the same marked exponent: test the pair against the product of square sets, not a product of two marginal counts. [Exact finite exclusion and replay](https://github.com/eliottcassidy2000/math/blob/54fb7edac863c8aa95027099c8e793f59df6dc5f/research/collatz-71-75-shared-join-fixed-prefix-square-repairs-excluded-through-82.md).
+
+This transfers [small connector menus](terminal-connector-menus-vs-local-fault-count.md), [quadratic decisions](adaptive-quadratic-reads-symplectic-rank-and-leaf-divisibility.md), and [prime-dependent frieze compression](cyclic-thirteen-frieze-first-digit-rank-and-smith.md). The conclusion covers the named earlier prefixes through a finite cap, not arbitrary reverse words or Collatz descent.
