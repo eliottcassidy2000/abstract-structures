@@ -1,0 +1,3 @@
+# Distant repeats desynchronize the translation, not the pattern
+
+For H∪(D+H), subdivide the circle into D cells. Resampling inside each cell decouples the translation phase from the internal phase at O(1/D) geometric cost. Keep the two internal configurations identical; they still share the same angle. A quadratic lower tail guard allows taking logarithms and gives a strict density cost for adding the duplicate. [Circle proof](https://github.com/eliottcassidy2000/math/blob/d25ccdccd1819ff763577486d5b4a5e1feac0800/research/gilbreath-equal-train-density-distant-block-product-limit.md). This concerns modular densities, not actual prime trains or the least admissible period.
