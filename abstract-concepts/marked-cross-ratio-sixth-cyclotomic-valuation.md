@@ -1,0 +1,3 @@
+# Marked cross-ratio comparison loses exactly six cyclotomic digits
+
+For primitive prime-order ratios not related by inversion, the centered cross ratio first changes in degree two; its coefficient keeps both opposite slot differences and the multiplier-square difference. Clearing two denominators of degree two gives exact valuation six at the orbit prime. Removing that compulsory contribution leaves the norm test for genuine exceptional characteristics. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/2bad5dc536b141ead54f0390873c7b0978c8896a/research/chebotarev-marked-orbit-four-point-exceptions-orders-5-through-23.md). Requires named orbit points; ordinary splitting types do not supply them.
