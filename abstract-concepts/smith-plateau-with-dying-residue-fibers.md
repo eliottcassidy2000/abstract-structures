@@ -1,0 +1,5 @@
+# A constant lift count can hide almost total turnover
+
+**Carrier:** a dyadic tower of named coordinate assignments. **Mark:** the reduction map, not just the cardinality at each precision. **Move:** once the nonlinear fiber equals a translate of a raw Jacobian kernel, use Smith coordinates. A new bit doubles each nontrivial Smith parameter in the reduction, while varying null digits accounts for the many successors of each surviving point.
+
+On the 24-tile diagram the high fibers all have size 2^85, but only 2^69 assignments at a given level survive one more bit. Twelve further bits leave a single residue. This separates the finite branch count from the exact inverse-limit point. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/bde60c57b5dd8b4d38af818bdd48a23318dba4cc/research/mondrian-24-raw-smith-group-and-lift-survival.md). Compare [the valuation tree obstruction](mondrian-valuation-tree-and-eight-tile-dual-obstruction.md), which concerns an entire parity profile dying before the stable linear regime.
