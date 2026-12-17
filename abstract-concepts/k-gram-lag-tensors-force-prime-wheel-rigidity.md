@@ -1,0 +1,3 @@
+# A pinned k-gram inventory gives lag tensors, not just counts
+
+Project every gram to its first and j-th later symbols and restore the known tail. Comparing these lag tensors propagates a two-letter central swap into mirrored flanks on the same binary alphabet. It is not enough that a particular synthetic pulse fills the prime wheel: every possible minimum-width alias has the same binary rigidity. For prime half-gaps that survive the first fold, mod 3 then fixes the permitted order. Thus synthetic width 2k+2 is always ruled out for actual primes; width 2k+3 and above need a genuinely different search. [Proof](https://github.com/eliottcassidy2000/math/blob/db3b3e8fdfc970ab0810280740b1bc3b51c0db7e/research/gilbreath-k-gram-two-hidden-letters-prime-wheel-rigidity.md).
