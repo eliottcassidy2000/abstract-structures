@@ -1,0 +1,5 @@
+# Delay survives a gap cap and the mod-three wheel
+
+[Construction and replay](https://github.com/eliottcassidy2000/math/blob/c9d5d9a4002244bb23e043df9234b5ab92493ad4/research/ramanujan-gilbreath-bounded-gap-mod-three-swap-unbounded-delay.md). Repeat an eight-step integer right-edge period using gaps of six. The two tapes are matched by one far-apart swap of gaps six and eighteen. All gaps are at most eighteen, the labels after 3 are coprime to six, and each position agrees mod twelve. Both endpoints and the complete unordered gap histogram agree. Yet the first wall failure can occur after 9+8m affected appends. The exact seed and two final gated appends are necessary parts of this witness.
+
+This strengthens the [earlier arbitrary-delay construction](https://github.com/eliottcassidy2000/abstract-structures/blob/2966e0a8cbdea7e939e662e632cc32b3c5aaa63c/abstract-concepts/gilbreath-fixed-shock-unbounded-delay.md), whose final gap grew. It does not transfer to full prime-wheel admissibility or to consecutive primes; the next named test is padding blocks that also avoid five, without growing the maximum gap.
