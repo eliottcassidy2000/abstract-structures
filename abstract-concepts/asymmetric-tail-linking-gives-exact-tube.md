@@ -1,0 +1,3 @@
+# Asymmetric tail linking gives an exact tube
+
+[Pascal slack proof](https://github.com/eliottcassidy2000/math/blob/e5172abfe11ce4ee660f05c7f8898c1f80fecd9d/research/gilbreath-pascal-slack-small-scaled-sum-exact-tube.md). Do not synchronize equal digit levels in two differently scaled copies. Match the main copy's tail **diameter** to the smaller copy's whole diameter, while bounding the largest tail **gap** by the next smaller diameter. The two sets are then linked at every translated overlap; thickening the main tail supplies a Cantor gap-lemma certificate. This proves equality with the ordinary tube and an exact component count rather than just eventual connectedness of synchronized tails. The proof concerns sets of arithmetic encodings, not prime occurrence.
