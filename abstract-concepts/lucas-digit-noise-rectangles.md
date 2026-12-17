@@ -1,0 +1,5 @@
+# Rectangular Lucas digit banks
+
+A simple-root p-adic recurrence with a·pᵏ clustered roots has a reduced read chart that is a rectangle: each low-digit row carries an independent polynomial in the high digit. An unprotected row does not only lose row rank; a supported polynomial of full local degree necessarily hits the hardest interpolation coefficient. Thus the minimum Hamming-distance test is an exact low-row multiplicity condition and has a balanced consecutive optimum.
+
+[Proof and nonrectangular p+1 warning](https://github.com/eliottcassidy2000/absolute-shtuka/blob/6c70aaed68439a598bbd2a242ff593f993e379af/sources/project03-cluster-rectangular-lucas-arbitrary-noise-budget.md). The Lucas product makes the reduced read code accessible, while marked Lagrange numerators tell which codewords really alter the output at clean precision. This does not assign noise to the original Lean proof.
