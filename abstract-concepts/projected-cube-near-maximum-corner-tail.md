@@ -1,0 +1,3 @@
+# Projected cube: near-maximum mass comes from marked corner simplices
+
+In the wall-surcharge sampler, each maximizing signed corner must be counted in every upper face chart containing it, with face mass L_i/L. Nonzero inward derivatives cut out a simplex, and its first radial correction is the simplex mean of the restricted quadratic. The upper tail is of order ε^(m−1); for even m its leading constant sees only the product and total of the masses. [Proof and explicit second coefficient](https://github.com/eliottcassidy2000/math/blob/06064a509509fcb0430da39e93697aef81d121ce/research/artin-wall-rounding-voronoi-corner-upper-tail.md).
