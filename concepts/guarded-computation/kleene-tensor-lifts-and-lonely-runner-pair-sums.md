@@ -41,3 +41,17 @@ console.log(replay());
 ```
 
 Scope: exact fixed-input optimization and a pair of obstruction examples. The universal lonely runner inequality and absolute-shtuka existence are not established. For the prime-grid lane, the concrete next test is to select composite denominators from *named active pairs* among the survivors, not just add higher powers of the same primes.
+
+## 4. Even finite free quadratic torsors need not lift arithmetic sections effectively
+
+This strengthens the split tower above, following the background construction that alternated a free sign with a quadratic exclusion. One transition per bit suffices, and the obstruction occurs over **every nontrivial finite localization of Z**, not only Z[1/2].
+
+Let R=Z[S⁻¹] for a nonempty finite set S of primes. Choose a nonsquare D in R× with (1−D)/4 in R. If 2 belongs to S use D=−1; otherwise choose an odd q in S and use D=q for q≡1 mod 4 or D=−q for q≡3 mod 4. Write B=R[X]/(X²−X+(1−D)/4). It is a domain (D is not a rational square) and a quadratic étale R-algebra. Its involution X↦1−X has fixed ring R, including when 2 is not invertible: comparing coefficients would give 2b=0 in R for the nonconstant coefficient b of a fixed element.
+
+Start with A₀=R. At level n each R-factor is named by its n selected bits; other factors are copies of B. On an R-factor ask whether its word contradicts any binary diagonal output phi_j(j) discovered by time n with j<n. Take D_n=D on rejected R-factors and D_n=1 on all others (including the B-factors). Adjoin one X with X²−X+(1−D_n)/4=0. The [étale criterion](https://stacks.math.columbia.edu/tag/024W) applies because the derivative has square D_n, a unit. The sign involution exchanges the two roots on every geometric fiber, so every transition is a finite free quadratic C₂-torsor. An allowed R-factor splits into two R-factors with child bits recorded as its roots 0 and 1. A rejected R-factor becomes B and can never acquire an R-section; any B-factor just splits into two B-factors. All decompositions and transition maps are effective.
+
+Choosing each bit opposite any eventual binary diagonal answer gives a compatible R-section. A computable section would give a computable bit program and violate its own diagonal at a finite later stage. In particular, finite freeness, étaleness, constant rank two, and geometric surjectivity do not give effective survival of named arithmetic sections. After the one fixed base change to B, every factor splits and picking the first root gives a computable lift. No computable lift can be invariant under conjugation on its values: it would then land in R. This is a separation between **computable split lift** and **computable descent**, not a claim about an instance of Lonely Runner.
+
+The base Z is different. The [discriminant bound](https://www.jmilne.org/math/CourseNotes/ANTc.pdf) rules out nontrivial number fields unramified at all finite primes, so finite étale Z-algebras are split. With effective multiplication tables, enumerate maps to Z until the number of distinct sections equals the rank. A faithfully flat map between split algebras lifts every named section; choose its first enumerated successor. A rank-one finite free algebra transition is an isomorphism, so degree two is the first possible counterexample after localization.
+
+For a proposed arithmetic tensor proof this narrows the useful guard: provide a computable stabilization bound on the images of **named arithmetic sections**, not merely geometric lifting after changing scalars.
