@@ -1,0 +1,3 @@
+# Matching moments is not matching a frozen edge palette
+
+A degree-balanced difference is alternating. Two rectangle trades preserve a rainbow length palette only if they exchange entire pairs: equal centers, same unordered shore spacings, opposite directions. On one alternating octagon, forbidden row-and-column matches leave one even incidence cycle and hence precisely two uniform label shifts. The final graph can still disconnect. [Proof and sharp five-edge example](https://github.com/eliottcassidy2000/math/blob/b7d788c5895f6eb51332cc6cf99f9fe20de6c678/research/gilbreath-fixed-site-four-and-five-edge-trades-42.md). This is edge mobility with sites frozen, distinct from site edits and from actual consecutive-prime occurrence.
