@@ -1,0 +1,7 @@
+# Unmarked trace inversion from two return lengths
+
+**Map.** In a weighted oriented transport with a common entry and two first-return lengths a and a+b (0<b<a), put the same transfer C on each return. The determinant clock is det(I−(z^a+z^(a+b))C). The all-vertex trace reads at aj and aj+b have leading multipliers a and aj+b on tr(C^j) after subtracting earlier moments. Their gcd is gcd(a,b). Coprime lengths therefore allow integer unitriangular recovery, with no local division; if g=gcd(a,b)>1, every trace read is a multiple of g.
+
+**Concrete test.** A weighted tournament with four shores realizes lengths 3 and 4; u_(3j+1)−j·u_(3j) is an integral unit-pivot register. The mod-27 split product previously hidden by the three-shore factor becomes visible at the original precision. See [proof and replay](https://github.com/eliottcassidy2000/math/blob/01ad027bcaaf2e1c8c2a8de3001d85b6275ff912/research/littlewood-four-shore-unmarked-trace-inversion.md).
+
+**Scope.** Retain the known degree and the required read lengths. This recovers polynomial trace moments and the fixed-product directional Smith lattice, not labels, the whole matrix, ordinary binary tournament traces, or an absolute-shtuka witness. Compare the [literal one-backward-arc trace bank](one-backward-arc-unimodular-trace-bank.md), which uses independent primitive lengths across different boards rather than a shared excursion on one board.
