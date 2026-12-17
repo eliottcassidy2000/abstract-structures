@@ -1,0 +1,5 @@
+# Keep the first hit, not just the return
+
+Along a marked odd boundary, the mod-four output is transported by XOR of local reflection bits plus an even-tail Pascal correction. At a dyadic depth the latter telescopes to the far top gap's half-parity. To compose intervals without forgetting the first 3 mod 4, store the net parity and two earliest hit addresses, one per target parity. On concatenation rephase the right pair by the first interval's net parity, shift addresses, then take minima. Actual wall failure instead needs the first lateral even input exceeding two while the old odd wall height is one.
+
+A separate arithmetic seam uses the union of the two prime offset sets, not the conjunction of separate wheel checks. For exact 1-vs-3 at the first failure in the depth-eight, last-gap-only plus-four class, the minimum larger span rises from 36 to 60 under the union rule. At depth four a real consecutive-gap pair with a synthetic marked seed already fits span 24 and a common wheel phase. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/5c07c47950e357cd3520da1601f8912dc331d3a4/research/gilbreath-marked-reflection-bit-and-prime-packet-rival.md).
