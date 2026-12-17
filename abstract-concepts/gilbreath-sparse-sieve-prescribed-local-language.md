@@ -1,0 +1,9 @@
+# Sparse sieve with prescribed local language
+
+**Proof:** [Sparse infinite sieve with arbitrary local difference rows](https://github.com/eliottcassidy2000/math/blob/85945dca93409762fed9ea772075503ace6be753/research/littlewood-gilbreath-sparse-infinite-sieve-arbitrary-local-rows.md). **Adjacent cards:** [Prime tags and the arbitrary-subset obstruction](gilbreath-prime-tags-and-all-subset-obstruction.md), [Cap-three pulse and dyadic delay](gilbreath-cap-three-single-contact-dyadic-delay.md).
+
+**Operation.** Scale a finite positive half-gap word by an odd multiple of half the existing wheel modulus. Protect those sites; make every other old survivor on that finite interval hit a different new sieve prime. CRT pins the whole local language, and putting every later prime above the protected interval freezes it. Every added prime at most doubles the old global gap cap if it exceeds the previous cap. Choose the activation heights fast enough that the doubled cap fits any fixed growing envelope.
+
+**What survives.** One set containing all primes, an arbitrarily small loss of density from the base wheel, and arbitrarily slowly growing gaps. In the very same set, every finite word recurs up to odd scale; the unsigned difference triangle commutes with that scaling. Binomial words then write arbitrary constant odd runs at any fixed fold, and the scale can carry an extra odd-prime factor.
+
+**Where the dictionary breaks.** Unlike a finite wheel plus a bounded number of fresh primes, the global post-deletion gap bound need not bound the number of deletions across a dependency cone. Unlike this sparse construction, the actual-prime sieve cannot choose to retain unmarked composites. A quantitative transfer would need control at the position of a growing dependency cone, not just a statement about the gaps or the existence of finite witness words. The construction does not test the leading-one wall.
