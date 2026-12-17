@@ -1,0 +1,3 @@
+# Nonexchangeable precision budgets
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/87e3edf11a4ab9694c55c163254a020cf5686969/research/gilbreath-quartic-mixed-precision-all-four-sharp-even-with-exact-companions.md). To show a mixed precision is indispensable, hold all other marked equations exactly and produce a solution that first fails in the selected next digit. Unit and nonunit slot displacements give small scaled p-adic systems whose Jacobians can be triangular even though their unscaled sensitivities differ. No number of extra digits on the companion marks recovers the omitted one.
