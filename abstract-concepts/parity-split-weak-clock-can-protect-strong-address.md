@@ -1,0 +1,3 @@
+# A weak clock can protect a strong address through parity
+
+When comparing two exponent addresses, their sum and difference have the same parity. A weak clock can be held equal directly at even difference; if its period is even and the difference is odd, it must instead pay a reflection test. Split before taking the compatible-center clique. CRT attains the resulting exact Hamming distance in both parities. [Proof and Pell example](https://github.com/eliottcassidy2000/math/blob/cc148b06c0fa9e7694c9222bb4a01d1224260fb8/research/collatz-ternary-mark-exact-parity-split-bank-distance.md). The result is for fixed numerical address banks, not an orbit descent bound.
