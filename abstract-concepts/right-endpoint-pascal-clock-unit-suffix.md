@@ -1,0 +1,3 @@
+# A unit suffix makes the right-marked Pascal clock exact
+
+Trailing zeros to the left of a first nonzero bit and a bank of fixed right endpoints turn each row into multiplication by (1+X)^d modulo X^R. The initial suffix is a unit, so its unknown bits do not change the first differing column 2^v₂(d−e). A long congruent string followed to its first departure realizes arbitrarily many complete periods on actual prime parity rows. [Proof and sharp phase width](https://github.com/eliottcassidy2000/math/blob/13f84f92e5ac737c68029b9d085350fcc4e426e3/research/gilbreath-actual-prime-right-boundary-pascal-clock.md). This is a parity clock, distinct from a bound on odd runs or the first nonbinary cell.
