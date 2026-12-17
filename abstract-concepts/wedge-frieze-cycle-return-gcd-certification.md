@@ -11,3 +11,5 @@
 ## Two-row simplex bridge
 
 [Marked frieze simplex](https://github.com/eliottcassidy2000/math/blob/3c70aaaf945ca8bbe0dc292179ad504d661b2e19/research/frieze-tournament-simplex-marked-return-multiplicity.md): a pivot of valuation a mod p^e requires the tetrahedral Pfaffian at precision e+a; once the whole form is compatible, every unobserved vertex has p^a possible columns, exactly the number of additive return cycles. The runner's affine row pinned to 1 collapses that fiber to one. The F3 projective tetrahedron transmits the determinant square character to the oriented rank-three Max-Cut tetrahedron, not to its Gram matrix.
+
+- [Directed CRT sign repair](https://github.com/eliottcassidy2000/math/blob/2d9b5525cb683a6b118e51a4140abebfa7c471be/research/cyclic-thirteen-theta-positive-crt-cut-height.md): A nonzero integer correction on a marked arrow can preserve that sign and all row scores only inside a directed cycle. A positive circulation in the common modulus gives sign lifts when all support arcs are cyclic; finite minimum height is a capacitated cut test.
