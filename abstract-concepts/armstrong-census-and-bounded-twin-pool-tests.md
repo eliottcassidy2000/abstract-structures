@@ -39,9 +39,9 @@ For the first inequality use t≥min(x,z) and convexity of (1−z)_+. For the co
 
 If a smooth rational function is easier to attack than the clipping threshold, use the bounded score R(v)=v/(1+2v) with v=x_i z_i. Its exact identity is
 ```
-1/3 + (4/9)(t−1) − R(t²)
+1/3 + (2/9)(t−1) − R(t²)
    = (t−1)²(4t+1)/(9(1+2t²)),  t≥0.
 ```
-The right side G(t) is nonnegative everywhere and at least (1−t)²/27 on 0≤t≤1. Also E t≤m. If E R(v)≥1/3−δ and m≤1+ε, then E G≤δ+4ε/9; hence D≤√(27δ+12ε). The clipped statistic is sharper, but the rational statistic only asks for a lower bound on a single bounded expectation, with no moving tolerance or exceptional-set count. Conversely if E|x−1|→0, then x and z tend to one in probability and boundedness of R gives E R(v)→1/3.
+The right side G(t) is nonnegative everywhere and at least (1−t)²/27 on 0≤t≤1. Also E t≤m. If E R(v)≥1/3−δ and m≤1+ε, then E G≤δ+2ε/9; hence D≤√(27δ+6ε). The clipped statistic is sharper, but the rational statistic only asks for a lower bound on a single bounded expectation, with no moving tolerance or exceptional-set count. Conversely if E|x−1|→0, then x and z tend to one in probability and boundedness of R gives E R(v)→1/3.
 
 Precisely, 1−2R(v)=1/(1+2v). If an independent exponential variable U has mean 1, and every actual cross-block twin pairing (there are x_i(x_(i+1)+x_(i+2)) times the squared block normalization) is assigned independent Poisson multiplicity of mean U divided by that squared normalization, the conditional probability of **no mark** is 1/(1+2v). Thus the lower score is also an upper bound of 1/3+o(1) on a void probability in a concrete randomized marked-pair test. No primality information is added by the randomization. The analytic target is the actual void bound plus the calibrated upper mean; neither follows from the digit count or from a fixed-moment sieve upper bound. This is the same separation as in the radix problem: the bounded report proposes a count, and a reverse identity with explicit loss certifies what the report determines.
