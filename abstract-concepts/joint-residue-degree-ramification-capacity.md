@@ -1,0 +1,3 @@
+# Joint local-degree capacity
+
+Two distinct types can use the same conserved resource even if their supports are disjoint. For prime ideals over p, both residue degree ≥2 and ramification index ≥2 consume at least two units of the same sum Σef=[E:Q]. Count the union, not two capacities. Beyond √x only the ramification type can be missing in the cyclic Chebotarev comparison, so switch to the different's log-discriminant budget. [Proof](https://github.com/eliottcassidy2000/math/blob/f76a281d73b9545a1b255c3b516bdeec209f069f/research/chebotarev-joint-ramification-residue-degree-capacity.md). Scope: a conditional comparison preserving the original abelian input, not a construction of global descent.
