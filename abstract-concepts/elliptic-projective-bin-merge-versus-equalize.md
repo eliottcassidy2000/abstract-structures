@@ -1,0 +1,3 @@
+# The elliptic symmetric mesh bifurcates at finite size
+
+For two angular mass widths with fixed sum t, the cost is 1−cos(t)cos(a−b). Below π/2 the best pair equalizes, above π/2 it merges, and at equality it can slide without changing price. This local exchange yields a global competition between exactly the equal-width and fully collapsed layouts. A hard cap replaces collapse by a finite capped/free pattern census. This is a scalar projective model, not an arithmetic gluing claim. [Exact thresholds and proof](https://github.com/eliottcassidy2000/math/blob/701e5f9a62d8d25962cd654c46e043d75e5ab9eb/research/artin-symmetric-elliptic-mesh-exact-collapse-threshold.md).
