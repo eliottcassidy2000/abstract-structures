@@ -1,0 +1,7 @@
+# A forced prefix can coexist with a full tail on a marked norm ray
+
+First impose low-prime constraints on the observable (a squared root here), not merely on the underlying lattice coordinates. These can force part of a word. On a known integral ray, then price precision using the exact valuation of differences of the observable, and preserve every other marked prime by choosing a stride of coprime index. An exact normalized isometry gives every tail at every finite precision. It cannot alter the forced prefix.
+
+[Landing 12/13 proof](https://github.com/eliottcassidy2000/math/blob/840841155de7e0355bb16ecfcd51c1b27b73e3c4/research/collatz-landing12-13-one-triple-sharp-and-dyadic-register.md): simultaneous Collatz chord squares force seed 89083 mod 2^17. The first forced triple of odd shortcut steps ends at step 17, but every deeper dyadic address is attainable with any previously marked ternary join cylinder on this ray. Zero triples are impossible; one triple permits arbitrary finite no-drop depth. Distinguish finite compatible addresses from an infinite orbit of an ordinary positive integer.
+
+For the next square-rival test, solve the extra equation on the **same** integral ray. Surjective finite registers are not a substitute for requiring an ordinary inverse source to equal an integer square.
