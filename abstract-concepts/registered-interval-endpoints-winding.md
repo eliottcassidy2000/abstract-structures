@@ -1,0 +1,11 @@
+# Registered interval endpoints and winding torsion
+
+**Use when:** a physical read is one cyclic interval, possibly across the seam, and one needs its integral span or the error distance of a contiguous XOR bank.
+
+Each interval is an edge of an endpoint graph G with a specified path along a q-cell circle. It defines a map G → S¹ fixing the named endpoints and sending edges to their actual oriented intervals. The winding subgroup is the image of H₁(G;ℤ) in H₁(S¹;ℤ)=ℤ. The mapping cone has first homology ℤ^(c−1) ⊕ ℤ/g, where c counts graph components and g generates that winding subgroup. This is also the CRT interval column cokernel: the cone adds one spoke at each named vertex, and the spokes form a tree whose contraction leaves the original q cells and one interval relation per marked edge. Retain full-circle loops and parallel edges; endpoint lists alone cannot tell whether the map wraps.
+
+Over F₂, the same seam is a single total-parity bit. A contiguous XOR report is the difference of endpoint potentials plus its wrap label times that bit. Thus distance is the minimum of the ordinary cut distance and the least number of deletions needed to kill all odd-winding cycles. Connectedness only controls the first sector.
+
+This is the one-dimensional analogue of [closed tensor seams with programmable winding torsion](https://github.com/eliottcassidy2000/math/blob/c7a32a6f340c3e7e46d420e9c783ee04b30d242a/05-knowledge/results/littlewood_cyclic_tensor_seam_programmable_winding_torsion_20261212.md): both use the subgroup of remembered loop relations, but interval endpoint connectivity adds a separate component-sum invariant. See also [self-reference versus a named clock](self-reference-versus-named-arithmetic-clock.md). The same construction is not valid if a single column is the sum of several intervals. Two individually surjective one-runner charts can have an AND with cokernel (ℤ/2)², whereas a one-interval chart has at most one torsion factor. No claim about continuous Lonely Runner or prime-specific ascent control follows.
+
+[Proof, replay, and integer right-inverse bound](https://github.com/eliottcassidy2000/math/blob/1c49acc65698fad01d129d78b1eeea2a65bc5ff7/research/littlewood-crt-interval-winding-and-cyclic-parity-readout.md)
