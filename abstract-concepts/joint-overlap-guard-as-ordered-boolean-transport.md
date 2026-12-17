@@ -1,0 +1,5 @@
+# Joint overlap guards are ordered Boolean transport
+
+Put local chart states on a move graph, give each one an allowed phase set, and declare a switch legal only on a window where both charts pass. For periodic phase clocks the exact obstruction is a zero diagonal of the ordered Boolean matrix product; the shared phase and actual adjacent states cannot be discarded. A loop is tested only by the current chart, so holds and chart changes need separate transition rules.
+
+[Quartic seven-phase switch](https://github.com/eliottcassidy2000/math/blob/c1af9fc9f1899228051c9a75e6df590ed64e57fd/research/gilbreath-quartic-seven-phase-guarded-single-toggle-transport.md): the state graph is the product of four three-vertex paths. Single-bit transport survives a previous-and-current overlap on 96 intercepts; all placements of a contiguous three-phase guard including the handoff rule out seven-phase evasion. The overlap budget is not the marginal viability of either chart. This is a finite modular statement, not Frobenius descent or a proof about actual Gilbreath prime gaps.
