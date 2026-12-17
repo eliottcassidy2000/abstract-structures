@@ -1,0 +1,5 @@
+# Far-edge rectangle: near-alternation measures inverse cost
+
+[Proof and exact replay](https://github.com/eliottcassidy2000/math/blob/94af09e21c4943f0441854bf21603db6a5193cec/research/hardy-littlewood-far-edge-locked-rectangle-sharp-conditioning.md). [Earlier signed-delay rectangle](https://github.com/eliottcassidy2000/math/blob/c0fc9c6ff9149509f0a5ac31c4937532b02f411b/research/hardy-littlewood-parallel-quadruples-far-edge-cross-rectangle.md).
+
+For α=β^k the relative rectangle error has sharp first-order gain (1−β) times the Wiener norm of (1−βz+(1−β)z^k)^(-1). The norm scales as (1+(1−β)k)^2/(1−β). The weighted averages of two neighboring renewal convolutions overlap after the square of the delay measured in geometric standard deviations. This matches the nearly alternating spectral obstruction. Optimizing locked cuts with all gaps greater than (1−η)X gives Θ(log²(1/η)) relative amplification. Nonlinear transient constants were not made uniform as η→0. The actual rectangle estimate is unproved.
