@@ -28,4 +28,12 @@ For d↓0 the displayed single-piece probability tends to 1. For d→∞, take a
 
 It follows directly by inserting the j ordered selected pieces into the convolution series. The limiting density becomes the product of Beta(1,2) densities in remaining-load coordinates. Since it integrates to one, the atom at exhaustion and all other boundary mass vanish for any fixed j. The residual mass after j selections has limiting expectation (2/3)^j, giving convergence also for decreasing rearrangement in ℓ¹.
 
+## Earliest position
+
+Let R_min be the earliest position among the limiting finite pieces, in the rescaled coordinates. For 0≤r≤c and q=2λr,
+
+    P(R_min>r) = exp(−q) (2(d−q)+(d−q)²)/(2d+d²).
+
+Indeed restricting each spatial mark to (r,c] replaces its piece weight k_d(a) by exp(−qa)k_{d−q}(a). Multiplication over the pieces pays exactly exp(−q) because their sizes sum to one. This concerns the earliest *macroscopic* piece, not the earliest point among the original infinite cloud of small jumps. It recovers the [fixed-depth spatial law](https://github.com/eliottcassidy2000/absolute-shtuka/blob/577c9aa18aa62378486e6af98f4e1703e93ace36/sources/heraclitus-project03-large-total-spatially-marked-pd-law.md) when d→∞, but is not that exponential clipped at c: the remaining-depth polynomial also changes.
+
 No finite-depth uniformity or arithmetic realization is claimed.
