@@ -1,0 +1,3 @@
+# Balance by projection before lifting digits
+
+For an alternating matrix B with divergence δ=B·1, choose w of coordinate sum one and set P=I−1wᵀ. The projected form PᵀBP restores zero divergence and cannot increase rank. Its rank-two difference is −δwᵀ+wδᵀ, so a coordinate choice touches only one star. When the original imbalance lives on a weighted matching, using a matched endpoint cancels its edge and gives an exact sparse cost. This repairs a fixed integral weighted comparison at all precision levels; it does not realize a Mondrian port. [Proof and thirteen-clock example](https://github.com/eliottcassidy2000/math/blob/23b8c7ba1fffe1ee5a7f21eac90cc8520e98e968/research/cyclic-thirteen-all-digit-score-preserving-star-rank-repair.md).
