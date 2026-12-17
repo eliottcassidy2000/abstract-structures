@@ -1,0 +1,3 @@
+# An unclipped translation cancels the actual start count
+
+When every eligible source profile fits wholly inside its bin, translating its carrier back gives one common damped integral times the number of starts. Keep this count in the probability and tolerance sums as well, so it cancels before either inequality is applied. Qualitative interior mass or replacing the count by a nominal bin capacity loses the cancellation. On the pinned uniform Artin grid this gives a paper bound of 8Δ with a shared normalizer; no Lean replay or absolute-shtuka result is claimed. [Proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/3372af9ce4a190f91ca9004bee9ba596a6e23156/research/artin-uniform-bin-8-delta-exact-bin-mass.md).
