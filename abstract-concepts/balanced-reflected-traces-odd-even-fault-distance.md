@@ -1,0 +1,3 @@
+# Balanced wall traces have different nearest cuts in odd and even width
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/b30758dd99f79cec3765f98e1b52e3838a6ecb1c/research/gauss-gilbreath-joint-minimum-mirror-error-distance.md). Compare ANF report supports by the four intersection cells of their omitted shores. A one-for-one exchange is the closest error in even width; disjoint smaller shores are closest in odd width. Varying the active address set never decreases the minimum. At degree n−2 the support is the same-side pair mask, whose distance remains linear, whereas the full trace has exponential distance. Only the extremal binary families are classified.
