@@ -1,0 +1,5 @@
+# A fixed frieze port has a three-chart obstruction and a precision lifetime
+
+[Proof and exact examples](https://github.com/eliottcassidy2000/math/blob/e33634f96cc0664e2e93fcaa0f324207c3801960/research/fermat-frieze-shared-port-helly-and-lift-exactness.md). For a fixed unknown port in a d-coordinate frame, the combined affine rows over each prime-power ring have a generator set of at most d actual rows. Add one inconsistent reading for a failure witness. Sharp case d=2: lines x=0, y=0, x+y=p inside the common p-grid satisfy every pair but fail the triple. Distinct from long mixed-precision rim obstructions, where each vertex has its own unknown mark.
+
+For a literal fixed pivot with Smith type (b,c), one precision step retains the translate of pK in its previous fiber K. A size match or even a group isomorphism is not a map of charts unless it respects how the fibers are embedded. At equal valuation 2, types (0,2) and (1,1) give different one-digit image sizes. This does not force the ports in a physical tiling or compute absolute shtuka descent.
