@@ -1,0 +1,3 @@
+# In a Pascal tetrahedron coefficients test containment, outputs test equality
+
+The marked hidden state is one of six tetrahedral edges. A coefficient address can test whether it lies in a triple, while a distinct informative output can test only equality to one edge. This separates noiseless budgets 3 and 5. With coefficient reads and a single wrong indicator, a fixed bank needs 8 (one opposite edge pair is omitted) and feedback needs 6. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/5768862c3be4521083aad242def9eba94e7d53d9/research/gilbreath-pascal-tetrahedral-component-exact-read-budgets.md). The component must be supplied; no statement about actual prime gaps follows.
