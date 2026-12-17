@@ -1,0 +1,3 @@
+# Reflected curvature opposes the trapezoid kernel
+
+If f'' is convex, its symmetric average increases away from the cell midpoint. The trapezoid kernel decreases away from the midpoint, so their product has integral at most the product of the averages times the cell width. For nonnegative second derivative this lowers the slope-change multiplier from h²/8 to h²/12. Applying the sharper coefficient only to the rational terms, while retaining the finite inverse-square tail, yields 447Δ on the original uniform Artin grid. [Proof and scope](https://github.com/eliottcassidy2000/absolute-shtuka/blob/45f810b77e796fd51c4d9b554d3fa9927ebe91f1/research/artin-uniform-bin-453-delta-half-endpoint.md).
