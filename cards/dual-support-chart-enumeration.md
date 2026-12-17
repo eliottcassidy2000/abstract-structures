@@ -1,0 +1,3 @@
+# Dual support charts for exact census
+
+[Application](https://github.com/eliottcassidy2000/absolute-shtuka/blob/b847f9fb5db2b79f101df31326e857393adf3375/sources/project11-fully-split-wild-determinant-minimum-at-twenty-three.md). Switch charts by support size. A small support is decoded by an information set for a low-degree primitive; a dense support is read by complement holes and an additive meet-in-the-middle key. Preserve the same top mark, integer budget, and spare flag when changing charts. At 23 the approach resolves all budgets up to twenty and proves the exact root minimum, rather than assuming feasibility is monotone in the number of packets.
