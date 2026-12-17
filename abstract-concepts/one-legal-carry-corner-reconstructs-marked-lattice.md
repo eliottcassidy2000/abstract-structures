@@ -1,0 +1,3 @@
+# A single legal carry cuts out one corner and forces the lattice
+
+When the most permissive digit gets the largest weight, a short-box congruence can only carry beyond that digit on the two positive coordinates. Two different eligible displacement vectors subtract to a forbidden small carry. The unique legal direction duplicates one corner; a square corner gives the maximum overlap. At equality two sites just outside the remaining L-shaped transversal recover the whole comparison lattice, leaving a gcd test. [Proof](https://github.com/eliottcassidy2000/math/blob/c7fb2e8f9134c314214eeb20be5c1c62e37bb5c9/research/erh-anisotropic-three-ledger-hexagonal-one-collision-vector.md). Finite integer packing, not an analytic bound on Frobenius coefficients.
