@@ -9,3 +9,7 @@ Let S be a connected closed orientable surface, and sample exact additive report
 **Checkable special case.** On the [Paley torus](https://github.com/eliottcassidy2000/math/blob/7afb46d8680d75195c0a7b9f644ff612bcdfa962/research/torus-clean-winding-bank-genus-and-paley-diamond-proof.md), five edges first suffice because they can form a ribbon diamond whose two triangular cycles generate integral homology. For a fixed shared edge exactly two choices of triangle pair work. The signed affine action therefore lifts these to 42 minimal banks. No genus-one component is possible with four retained edges.
 
 **Firewall.** This is a theorem about embedded finite graphs on oriented surfaces; no arithmetic ambient surface over Spec Z has been constructed. The complementary genus and the gluing-graph rank retain different information, even though both feed the same period ambiguity.
+
+## Selective noisy observations
+
+[Prime-power cover criterion](https://github.com/eliottcassidy2000/math/blob/138f9637f941325c46204c2edc0ce731c1ef899a/research/surface-selective-winding-prime-power-cover-fault-distance.md): selected linear combinations of periods can lose primitivity even on a simple loop. Over exponent e use one cyclic cover for each requested form and each exact prime-power divisor of e. The two-loop torus with target 2a+b and only b read distinguishes exponent 2 and 4.
