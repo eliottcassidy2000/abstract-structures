@@ -1,0 +1,3 @@
+# Fold a signed Paley row without changing its norm
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/7984cae278736acbd47e0e0127fd23d29d11f312/research/gauss-dyadic-cyclotomic-integral-rational-norm-criterion.md). A primitive projective register records a nonsquare wrap. Its long negacyclic word has norm p, and the quotient by X^M+1 for the dyadic part M of p+1 keeps that norm. Multiplication of the individual prime witnesses closes the integer integrality gap for the dyadic rational norm criterion. Keeping the ordinary unsigned cyclic row would not justify the quotient. Arbitrary targets in the real subfield are not covered.
