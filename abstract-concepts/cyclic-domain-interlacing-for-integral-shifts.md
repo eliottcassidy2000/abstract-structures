@@ -1,0 +1,5 @@
+# Cyclic domain restriction interlaces Smith valuations
+
+If one full-rank domain lattice is shrunk by a cyclic quotient, its old and new image-cokernel valuations interlace. At each p-power depth the numbers of surviving generators differ by at most one. An exact determinant then recovers the last factor when interlacing freezes the middle. This is useful when a shift polynomial simplifies only after multiplying by a bidiagonal with cyclic cokernel.
+
+[Adjacent-height power-count demonstration](https://github.com/eliottcassidy2000/math/blob/13ab39f5e330cd781245e5fd28accf2e1b365111/research/erh-adjacent-height-abelian-power-bank-exact-smith.md) extends the [valuation-tail rank chart](./full-power-incidence-valuation-shift-blocks.md). It prices the integral count lattice, not the cyclotomic Hecke multiplicity lattice or the existence of a global section.
