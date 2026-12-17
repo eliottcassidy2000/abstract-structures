@@ -1,0 +1,3 @@
+# Marked suffix plus folded maximum
+
+**Exact transfer.** On the Mondrian square ladder a valuation tail v_p(n)≥k forces the last k base-p parity states, all plus on the same marked odd predecessor. Restart the remaining occupancy walk there. In the lower-band CDF for max(B,J+v_p(n)−B), every discarded stripe is then the same lattice site at a different remaining time. This recovers the correct fixed-depth constant in a range invisible to a folded-normal weak limit. [Proof](https://github.com/eliottcassidy2000/math/blob/2c19427d3b656a2df6f8338b4cb73e54410ec5d3/research/mondrian-square-ladder-exact-critical-layer-law.md).
