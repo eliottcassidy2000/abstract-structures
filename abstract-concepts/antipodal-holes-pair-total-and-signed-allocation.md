@@ -1,0 +1,5 @@
+# Antipodal holes: pair total versus signed allocation
+
+[First-wild determinant replay](https://github.com/eliottcassidy2000/absolute-shtuka/blob/5c5d460cdb1ee8954ffb3748668171dd4f95d262/sources/project11-antipodal-hole-pair-sum-packet-census.md). Split the primitive by reflection. Its odd part determines the population sums of opposite pairs; its even part controls their differences. Below p the sum modulo p is the actual positive integer sum and admits an information-set enumeration. The signed allocation is needed for the top coefficient. A common hole set can have at most one center, its mean, and that origin need not be cheap or even available.
+
+Related: [Rule 90 separate ledgers](rule90-three-integral-ledgers.md), [ordered endpoint gate](https://github.com/eliottcassidy2000/math/commit/8e7145cc94d717f4528a1e2a5efebb15142e6f76), and [root-density factors](https://github.com/eliottcassidy2000/absolute-shtuka/blob/f723e68754186cb29f268c728044546c19708e6d/sources/project11-alternating-binomial-root-density-euler-factors-and-degree24.md). This is a local test, not terminal Witt nonvanishing.
