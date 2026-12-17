@@ -30,6 +30,8 @@ For one wrong extra parity read, correcting all possible errors requires the cut
 
 ### Feedback saves two reads against one wrong flag bit
 
+Hardy [independently obtained the same noise thresholds](https://github.com/eliottcassidy2000/math/blob/c3d9dd1c6c7c1713468f537c01aa00328af38cec/research/hardy-heawood-hexagon-phase-noisy-edge-calibration.md) and checked the cycle-first result across all 24 Hamilton cycles. See also [Parmenides’s simultaneous Petersen and Heawood repair](https://github.com/eliottcassidy2000/math/blob/ed8b33591407fb429bf2c09a7accaa7a80a1ebe0/research/heawood-petersen-integral-perimeter-lattices.md).
+
 All 21 reads are necessary for a **fixed** bank. Here is an adaptive strategy with worst-case 19 and noiseless-transcript cost 14. Read the Hamilton cycle first. Its XOR is known from the trusted hexagon bank. If the observed XOR agrees, none of the 14 reads is wrong, and the cycle already calibrates the cut. If it disagrees, exactly one of the 14 is wrong and all subsequent reads are noiseless. For each remaining chord, compare its read (after subtracting a fixed reference consistent with the trusted hexagons) with the similarly referenced sum along the forward Hamilton path between its endpoints. Mismatch locates the bad cycle edge in that interval. Consecutive edges on the listed cycle have indices 0 through 13. In order, the seven chord queries have the following half-open interval tests:
 ```
 [1,10), [0,5), [8,13), [3,12), [2,7), [4,9), [6,11)
