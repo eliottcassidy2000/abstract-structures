@@ -1,0 +1,5 @@
+# Tournament simplex ↔ frieze determinants ↔ MC3 returns
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/d95829ef841c8bf62e26402cbc7a7b3beeb60316/research/frieze-tournament-simplex-mc3-unit-capacity.md). Normalize the pivot's incident signs by switching. A cyclic triple opposite it gives a four-vertex Pfaffian of magnitude three and obstructs real rank-two labels. Acyclicity gives a total order, the full simplex in this switched chart, and exact integral frieze determinants equal to slope differences. This is the known rank-two tournament classification in a pivot chart.
+
+With a mark on the modulus N, the unit-seam bank has exactly p+1 vertices of capacity, where p is the least prime factor. The arithmetic obstruction is a pair of coinciding slopes mod p; the corresponding MC3 translation has more than one return cycle. At one vertex over capacity, consecutive slopes give exactly one defective pair. Use this to translate local gluing tests with a unit pivot. Do not infer unit-boundary friezes, choose unseen seams, or turn slope labels into a Mondrian tiling.
