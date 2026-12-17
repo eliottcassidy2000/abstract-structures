@@ -32,6 +32,14 @@ The argument also gives an exact *certificate format*: the sign polynomial for a
 
 Let S be the surviving odd support; |S|>M/2. For any odd target k, fix s∈S. The two subsets S and k−s−S of the M odd residues must intersect, so k lies in S+S+S. The Fourier transform in the two shift indices of the cubic table is the product of the three corresponding Fourier coefficients. A surviving triple therefore gives a nonzero physical cubic somewhere in the table. If the singleton is zero, repeated offsets modulo M only give signed translates of that singleton. The nonzero physical cubic must then have three distinct offsets. Characteristic zero is already covered by irreducibility of X^M+1 over Q.
 
+## The physical cubic itself lifts from any one lane
+
+The same argument constructs the actual offsets locally, not merely a proof that an unspecified long cubic works. Put y=ζ^H for the targeted primitive long root ζ. Choose **any** physical lane r. If the long singleton vanishes, the short singleton on this lane vanishes by irreducibility. Find an adaptive short cubic on that lane with offsets u,v modulo B. Then use the long offsets Hu,Hv. These shifts never change the residue lane. Accordingly the long cubic half polynomial, reduced modulo X^H−y, has its residue-r coefficient equal to the chosen nonzero short cubic. It cannot vanish at ζ. No cancellation between other lanes can erase it.
+
+The candidate bank is therefore bounded purely in terms of p: there are at most (B−1)(B−2)/6 translation classes of physical triples to try when B≥2, with no cubic needed when B≤2. Indeed translation acts freely on the three-element subsets of Z/B since a stabilizer would have order dividing both 3 and B. Signed translations preserve nonvanishing at the fixed target. Thus the labeled receipt has one lane, two short offsets, and the short nonzero scalar; no long cubic needs to be evaluated to confirm the outcome. This gives a characteristic-dependent fixed *menu* of strided triples in every clock; it neither produces a universally fixed three-element menu nor optimizes sizes.
+
+[Gauss obtained the all-length cubic existence independently](https://github.com/eliottcassidy2000/math/blob/1e12bb756bf7a49a6802df123cad4ab5a6ce47fb/research/gauss-lonely-runner-adaptive-cubic-all-dyadic-clocks.md) through short projections and entire frequency fibers. The strict-majority budget here removes the opposite-pair case, and the irreducible remainder certifies the particular physical cubic coming from a single lane.
+
 ## Archive translations
 
 - [Paley chart transport](https://github.com/eliottcassidy2000/math/commit/eed957ff3c94dde33acc5c89646b84591598d1fc): a finite coordinate map must specify what it preserves. Here the lane compression preserves literal Frobenius fibers, not merely their sizes.
