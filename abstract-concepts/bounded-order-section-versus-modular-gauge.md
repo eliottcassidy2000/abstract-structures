@@ -1,0 +1,5 @@
+# Bounded-order section versus a modular gauge
+
+A finite residue orbit may contain many coordinate assignments without changing the real contact order. Intersect the residue orbit with the canonical bounded positive chart, rather than treating a gauge quotient as a classification of geometric orders. For the published 24-tile fixed box, a three-tile height chain selects the only bounded positive representative at every representable dyadic precision. Two tests do not suffice uniformly in the stated bound/positivity bank. The chains pin an odd marked distance and force the whole gauge to be the identity. This pertains to one orbit, not to other phase classes or the full Ferrers atlas.
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/cddc556154d02dbddef359978ca5d0957a8e6799/research/mondrian-24-positive-gauge-orbit-three-height-veto.md) · [Ferrers contact atlas](https://github.com/eliottcassidy2000/math/blob/27240133a6600790e8d06e10fd77875122d0194b/research/mondrian-24-ferrers-contact-atlas-and-binary-read-budgets.md).
