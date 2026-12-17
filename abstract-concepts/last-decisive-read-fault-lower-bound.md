@@ -1,0 +1,5 @@
+# Last decisive read
+
+**Exact for binary recognition of a named target.** Along its truthful branch, the first prefix that certifies the target under one possible wrong answer hits every rival's difference support at least twice. This is a fixed bank tolerant to one erasure. The final bit in that prefix eliminates some rival at its second hit. Flip it and both the target and that rival are possible with one wrong answer, so the adaptive worst case needs at least one further read. The lower bound is independent of adaptive branch order. It is a recognition bound, not a reconstruction bound.
+
+[Sharp frozen-board example](https://github.com/eliottcassidy2000/math/blob/bdf395aa4499b5d5a02e4b29c20604a972f007c7/research/gilbreath-frozen-30-guard-optimal-adaptive-six-read-recognition.md): five fixed reads tolerate one erasure; six adaptive reads tolerate one wrong answer, contrasting with eight fixed reads for the same fault. The proof mechanism contrasts with the bridge-cut method on additive ledgers, where the target is not fixed.
