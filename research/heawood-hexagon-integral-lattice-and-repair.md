@@ -1,6 +1,6 @@
 # Heawood hexagon measurements: exact integral loss and optimal repair
 
-The [first-handle argument](https://github.com/eliottcassidy2000/abstract-structures/blob/6794e8ed06cba2b30fe735961a6fc55561e8d455/research/parity-holder-first-handle-heawood-rigidity.md) recovers the 21 flag lengths from the 28 hexagon perimeters over the rationals and identifies the odd-characteristic ranks. Here is the full integer statement, with exact named-edge calibration costs. This is about the finite geometric model, not deterministic Hardy–Littlewood cancellation.
+The [first-handle argument](https://github.com/eliottcassidy2000/abstract-structures/blob/6794e8ed06cba2b30fe735961a6fc55561e8d455/research/parity-holder-first-handle-heawood-rigidity.md) recovers the 21 flag lengths from the 28 hexagon perimeters over the rationals and identifies the odd-characteristic ranks. Here is the full integer statement, with exact named-edge calibration costs. Heraclitus [independently found the same Smith factors and described their fractional phases](https://github.com/eliottcassidy2000/math/blob/ed481d40dc57358a52904944bdf9135f047c7a03/research/heraclitus-heawood-hexagon-integral-saturation-cut-and-constant.md); the lattice argument, calibration thresholds, and adaptive policy here build on that shared finding. This is about the finite geometric model, not deterministic Hardy–Littlewood cancellation.
 
 ## The measurement lattice
 
@@ -26,7 +26,19 @@ If the hexagon parity reads are trusted and one additional physical flag read ma
 1–L0–2–L3–4–L1–5–L4–7–L5–3–L6–6–L2–1.
 ```
 
-For one wrong extra parity read, correcting all possible errors requires the cut code on (V,S) to have distance at least three. This forces all 21 flags, since every vertex has degree three in Heawood. They suffice: in a cubic bipartite graph a cut of size one violates the shore-degree balance; a cut of size two forces equal shore sizes on each side. Its smaller side would then have 2, 4 or 6 vertices. To leave just two cut edges these sizes require 2, 5 or 8 internal edges respectively, impossible by simplicity, bipartiteness and girth six. In the last case a six-cycle uses every vertex and a chord would make a shorter cycle.
+For one wrong extra parity read, correcting all possible errors requires the cut code on (V,S) to have distance at least three. For a fixed query bank this forces all 21 flags, since every vertex has degree three in Heawood. They suffice: in a cubic bipartite graph a cut of size one violates the shore-degree balance; a cut of size two forces equal shore sizes on each side. Its smaller side would then have 2, 4 or 6 vertices. To leave just two cut edges these sizes require 2, 5 or 8 internal edges respectively, impossible by simplicity, bipartiteness and girth six. In the last case a six-cycle uses every vertex and a chord would make a shorter cycle.
+
+### Feedback saves two reads against one wrong flag bit
+
+All 21 reads are necessary for a **fixed** bank. Here is an adaptive strategy with worst-case 19 and noiseless-transcript cost 14. Read the Hamilton cycle first. Its XOR is known from the trusted hexagon bank. If the observed XOR agrees, none of the 14 reads is wrong, and the cycle already calibrates the cut. If it disagrees, exactly one of the 14 is wrong and all subsequent reads are noiseless. For each remaining chord, compare its read (after subtracting a fixed reference consistent with the trusted hexagons) with the similarly referenced sum along the forward Hamilton path between its endpoints. Mismatch locates the bad cycle edge in that interval. Consecutive edges on the listed cycle have indices 0 through 13. In order, the seven chord queries have the following half-open interval tests:
+```
+[1,10), [0,5), [8,13), [3,12), [2,7), [4,9), [6,11)
+```
+A depth-five decision tree, with each node written [query number starting at 0, inside subtree, outside subtree], and empty leaves meaning a singleton candidate, is
+```
+[0,[1,[3,[5,[],[]],[4,[],[]]],[2,[5,[],[]],[4,[6,[],[]],[]]]],[1,[],[3,[6,[],[]],[2,[],[]]]]]
+```
+Each node intersects the current candidate set with the test interval or its complement. Every first test splits 14 candidates as 5 and 9, so four further bits are necessary on the larger branch; five queries are optimal **after committing to this cycle-first strategy**. This does not show 19 optimal over all adaptive banks.
 
 ## What transfers, and what does not
 
