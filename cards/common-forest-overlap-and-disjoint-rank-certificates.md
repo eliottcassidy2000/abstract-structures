@@ -1,0 +1,5 @@
+# Common forests price a shared observation bank
+
+When two axes each ask for a spanning observation set on common labels, maximize the intersection of their independent sets before extending to bases. Minimum clean bank is r1+r2−ν. To certify ν use a labelled common independent set and a split J=S⊔T with r1(S)+r2(T)=ν. [24-tile proof](https://github.com/eliottcassidy2000/math/blob/f87f25f0793063659dfacd23d5cc5ba448048069/research/mondrian-24-common-forest-certificates-and-twenty-four-mechanisms.md). For weighted clean banks use the complementary dual problem; for errors use cuts, not a naive repetition of the clean proof.
+
+[Mechanisms forcing 24](https://github.com/eliottcassidy2000/math/blob/f87f25f0793063659dfacd23d5cc5ba448048069/research/mondrian-24-common-forest-certificates-and-twenty-four-mechanisms.md#a-mechanism-first-atlas-for-24): literal S4 relabelling, binary tetrahedral cover, universal square period, eta phase, finite differences, and surface Euler characteristic. Distinct mechanisms should not be merged merely by equal values.
