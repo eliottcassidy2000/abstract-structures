@@ -1,0 +1,3 @@
+# Conditional progression capacity
+
+A corridor already screened by smaller primes is not fully available to one later guard. Pull the small exclusions to that guard's progression and shorten only the upper sieve's cutoff, preserving the lower count of all survivors. Integrating against the density of eligible guards gives a size exponent instead of an unweighted count. [Proof and exact scope](https://github.com/eliottcassidy2000/math/blob/92808c1c06198f15d49bc1dcdd4ac1d11b589070/research/gilbreath-high-modulus-guard-density-spectrum.md).
