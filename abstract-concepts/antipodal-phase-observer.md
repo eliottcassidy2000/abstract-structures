@@ -1,0 +1,5 @@
+# Antipodal phase observers
+
+An involution that flips each binary sign forces all odd correlation moments to vanish on a full orbit. For three signs, the three pair counts therefore determine the whole triple coincidence count; merely knowing pairwise intersections are nonempty does not. This is the opposite outcome from the [shifted Pascal band](pascal-frontier-address-overlap.md), where three pairwise compatibility tests can miss a cross-band relation. Here an explicit symmetry supplies the missing third moment, not independence.
+
+On a cyclic 2-group, any antipodal ±1 row observes the entire rational odd sector under its translates: its half-row polynomial has degree below the primitive cyclotomic degree. Even components cancel. This reconstructs all opposite multiplicity imbalances from dyadic runner phase counts and identifies exactly what is lost. Reducing the signed entries mod 2 loses the rational distinction. [Proof, first three-way hostile case, and anchored sixteen-runner witness](https://github.com/eliottcassidy2000/math/blob/4f237296aa8d0095a8079ce5e65b8394fca321ce/research/lonely-runner-dyadic-quarter-band-rigidity.md).
