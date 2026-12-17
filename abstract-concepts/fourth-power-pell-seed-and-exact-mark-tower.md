@@ -1,0 +1,5 @@
+# A power relation turns a Hensel address into a rational exponent
+
+In a split or unramified norm-one chart, if the integral real return E equals a normalized local seed α raised to m, the signed seed orbit is α^(mj±1). Whenever α is 1 mod the marked odd prime, coordinate extraction by subtraction from its conjugate yields a valuation equal to a base depth plus v_p(mj±1). This replaces a computed Hensel address by an exact affine exponent and retains the sign.
+
+On the minimum square-scale Mondrian gap, m=4 and p=29. The address −1/4 has base-29 digits all 7. Pairing both signs halves the weaker log period and the exact mark deletes two separated arrivals at every depth. [Proof and explicit rounding](https://github.com/eliottcassidy2000/math/blob/e397fc9d6d57de5daff1c4c1b7f116444e82aca7/research/mondrian-pell-exact-29-tower-both-minimum-orbits.md). Compare the [square-constrained gap reduction](square-constrained-bezout-gaps-and-pell-transport.md) and [Collatz exponent reads](../concepts/guarded-computation/collatz-square-join-pell-mod19-three-realized-cells.md). This relies on the actual algebraic power relation, not just agreement at finitely many moduli.
