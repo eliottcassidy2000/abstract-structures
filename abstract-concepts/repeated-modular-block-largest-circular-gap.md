@@ -1,0 +1,3 @@
+# Repeated modular blocks: read the largest gap in the right chart
+
+Normalize by the nonzero repeat step modulo p. Then R copies of a marked set are a union of right intervals of length R, and cover exactly when the largest cyclic gap is at most R. If every nonzero step fails, p divides the physical period. Use the surviving directions in a final CRT test; the product of forced primes need not attain the true minimum. [Replay on the tight four-window Gilbreath block](https://github.com/eliottcassidy2000/math/blob/23040c4f0f42c98c3c09ade1c9acd0f8fe52e5d3/research/gilbreath-cap8-tight-four-block-exact-repetition-period.md). Scope: the fixed-template modular grammar, not actual primes or the unrestricted many-window problem.
