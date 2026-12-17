@@ -1,0 +1,5 @@
+# Two local rank targets can force unbounded integral height
+
+A named minor can be kept nonzero at one prime while required to accumulate high valuation at another. **Object:** a score-preserving alternating matrix. **Preserved reads:** first-digit marks and prescribed local blocks. **Witness:** a principal Pfaffian that remains a unit at one place. Its vanishing order at another place is bounded by its archimedean size. The higher rank branch also carries a full-core Pfaffian with divisibility at both places.
+
+**Construction:** CRT on a principal score core lifts all finite levels, and CRT on symplectic frame factors preserves the maximum required rational rank exactly. No claim of optimal height or minimum sparse support. [Exact bound and constructions](https://github.com/eliottcassidy2000/math/blob/dff1993392841ff455743e8b385450b3c483c5b1/research/ramanujan-cyclic-thirteen-joint-prime-height-support-free.md) · [Balanced second-digit support](runner-score-balanced-frieze-sparse-lift.md).
