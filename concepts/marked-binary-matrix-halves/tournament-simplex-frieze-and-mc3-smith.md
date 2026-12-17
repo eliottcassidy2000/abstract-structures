@@ -1,0 +1,5 @@
+# A tournament simplex stores paired determinant channels
+
+[Proof, census and replay](https://github.com/eliottcassidy2000/math/blob/2e4a20ca25917d5df166fd63d535426e6dbb3e64/research/tournament-simplex-frieze-mc3-paired-smith-returns.md). Prescribe the actual entries ±1, not only their signs. The (n−1)-simplex supplies its full alternating form; at even order its top Pfaffian is odd by the mod-2 chart. Splitting the integral alternating form into paired Smith directions makes each direction an MC3 gcd return. Keep the separate translations or their whole commuting marked action; a single synchronous translation collapses the invariant to N^(n−1). Mod 3, two frieze planes fit at most seven vertices, and at order six depth 9 distinguishes exact witnesses that depth 3 identifies. This is about signed determinant planes, not positive frieze completion or Mondrian tilability.
+
+Adjacent inputs: [matrix halves](README.md), [marked lattice](../marked-integral-lattice/README.md), [wedge, frieze, and cycle returns](../../abstract-concepts/wedge-frieze-cycle-return-gcd-certification.md).
