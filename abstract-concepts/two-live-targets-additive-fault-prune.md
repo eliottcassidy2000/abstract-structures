@@ -1,0 +1,5 @@
+# Two live targets give an additive fault obstruction
+
+Given two truthful words with different targets and remaining lie budgets b₁,b₂, an adaptive adversary can keep both possible for b₁+b₂ further queries. Agreeing replies cost nothing, and at a disagreement return either candidate's value, spending one lie of the other. Thus no strategy with at most that many queries can decide a target. The argument is independent of allowed queries or their timing, and yields exact minimax pruning when combined with the complete transcript state.
+
+In the binary three-root sample register the exact four-error adaptive cost is 17, while its top-bit-only subgame costs 14. A simplified word alphabet cannot replace the full reply alphabet. [Proof and replay](https://github.com/eliottcassidy2000/absolute-shtuka/blob/595178d922f78f2d099264cbb72464e152f5afab/sources/project03-binary-three-root-adaptive-four-errors.md). [Adjacent Lucas read chart](lucas-digit-noise-rectangles.md).
