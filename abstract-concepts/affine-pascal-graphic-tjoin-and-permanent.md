@@ -24,6 +24,12 @@ If there are N vertices in G*, then every T-join has at least N/2 edges and equa
 
 This is not an assertion that evaluating the integer prime wall is #P-hard. It separates two well-defined operations within the affine binary mask model.
 
+## Even the total unweighted report count is #P-complete on simple Eulerian bipartite graphs
+
+The leading coefficient can be recovered from only *total* count queries. Given the simple Eulerian graph G* above, replace each old edge by j private two-edge paths, with a fresh **unmarked** middle vertex on each path. The result is simple, bipartite (old vertices versus new vertices), remains Eulerian, and has the same marked parity in each component. In a reporting forest the set of old edges carrying a complete two-edge path must itself be a reporting forest on the old graph. Two complete paths in the same edge gadget would form a 4-cycle. Partial paths add only unmarked leaves and impose no further condition; an unused middle vertex can also be isolated.
+
+Thus each old edge not selected by the old forest has 3^j expansions (empty or either one-edge choice per path). A selected old edge has j·3^(j−1) expansions (which complete path, then arbitrary partial states on the rest). If E is the number of old edges, the total unweighted count on the new graph is exactly 3^(jE) F(H,b;j/3). Query j=1,...,E+1 and interpolate the original degree-at-most-E polynomial over the rationals. The inflated matrices and all queried integers have polynomial bit length. This proves #P-hardness under polynomial-time Turing reductions and membership follows by guessing a physical report subset. The total count and the least report degree remain different computational tasks.
+
 ## Independent archive bridges
 
 - [Petersen friezes and paired covers](https://github.com/eliottcassidy2000/math/blob/31b2eb1caf1e510da80d2477b06b557cd2888118/05-knowledge/results/petersen_frieze_345_20261206/README.md): endpoint-preserving comparison is stricter than generic independence. The gadget here enforces the original endpoint pairing.
