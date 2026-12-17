@@ -1,0 +1,3 @@
+# Finite-log hole conservation
+
+[Proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/acca50f8943be88d454c1869c688e7e2beb38031/sources/project11-split-wild-finite-log-hole-flow.md). Replace all occupied-residue derivatives by partial fractions on absent residues. The retained field-valued edge is c·ℓ(d/c), skew under reversal; its internal sum vanishes. The actual comparison asks for a common charge λ at all holes. An added zero-residue root pays exactly −λ, and nonuniform occupied populations can supply external flow without that root. Do not reduce this weighted rule to a binary tournament orientation.
