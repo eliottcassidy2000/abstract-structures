@@ -1,0 +1,3 @@
+# Plane cut slices and log Pythagoras
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/76b35c699018fb66a38adfe3ca4ec296b9ea75f2/research/mondrian-plane-contact-dual-slice-and-log-pythagorean-stability.md). A positive gradient determines two connected sides at every regular cut; the dual of the resulting bond is a cycle. Removing the exterior edge reads consecutive, nonoverlapping intervals. Under a product constraint, log perturbations split into a marked relative-gradient projection and the orthogonal flow piece with area weights. This upgrades one-axis local feasibility only when real planar incidence is present.
