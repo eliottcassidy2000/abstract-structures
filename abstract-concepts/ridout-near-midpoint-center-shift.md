@@ -1,0 +1,3 @@
+# Reflection before optimization
+
+[Exact test](https://github.com/eliottcassidy2000/absolute-shtuka/blob/f52637aa6dfb04fd47fd3115979dcc9dc00ebcd5/sources/effective-ridout-near-midpoint-escaping-prime-all-depths.md). At symmetry the exact diagonal forces divisibility in the local scale variable, at every order in the global degree variable. Continue that factor analytically before balancing a moving parameter. The resulting constant center shift is separate from discrete rounding skew.
