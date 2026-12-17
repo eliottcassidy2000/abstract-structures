@@ -1,0 +1,5 @@
+# The weighted cost of satisfying a Pascal difference equation
+
+For D^j B=A over F₂, a particular solution is computed by shifting Newton coefficients. The remaining choices are evaluations of Newton indices below j, periodic with the next dyadic width. Aggregate the cost of each correction bit by residue. At each bisection the two halves repeat if the high degree digit is absent. Otherwise they differ by a smaller-degree codeword, while one half is free; minimize over the free coordinate pairwise and recurse on the difference.
+
+[Exact Gilbreath example](https://github.com/eliottcassidy2000/math/blob/6bf79d0506e8a8086d15c32da1e54e06acf29e72/research/fermat-gilbreath-exact-pascal-suffix-weight-dyadic-recursion.md): the lane relaxation gave 36, the exact threshold weight is 134, and the same rooted prime prefix certifies 1,782 bounded arbitrary appends. This compares completions of a finite difference equation; it neither proves integer reachability of each completion nor renews the rooted certificate indefinitely.
