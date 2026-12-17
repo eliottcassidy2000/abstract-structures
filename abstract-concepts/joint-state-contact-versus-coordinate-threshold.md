@@ -1,0 +1,3 @@
+# Joint state contact versus coordinate threshold
+
+**Carrier:** strict two-mark shuffle path. **Preserves:** the named rank and the path occupancy state. **Forgets:** lengths. **Operations:** ask whether exactly one mark lies before the probe, or compare one named mark to the probe. The exact-one read is not a single coordinate threshold. **Test:** 2^t slots need 2t−1 adaptive contact reads but 2t thresholds for t≥3. Threshold-only banks cannot survive a flagged erasure without physical copies. [Proof](https://github.com/eliottcassidy2000/math/blob/c625d4180aed1df297d3b981fd4ffa037ee9d35d/research/heraclitus_mondrian_ferrers_dyadic_threshold_contact_gap.md).
