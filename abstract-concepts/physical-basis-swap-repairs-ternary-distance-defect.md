@@ -1,0 +1,5 @@
+# Repair the residue-prime witness without breaking the distance floor
+
+When a nearly robust physical bank has a named modular failure, keep the low-weight words in the fields that already pass. A candidate swap cannot delete the only contribution keeping one of those words at the distance floor. Independently, retain the failing field's named word: remove a read outside its old support and add one inside its new support. A unit coefficient at the removed systematic pivot lets the exact integral check continue in a new physical basis.
+
+For the [64-grid two-error phase bank](https://github.com/eliottcassidy2000/math/blob/7a38c3903fc66fee8dd4b741f91f3b80f8d0aed0/research/lonely-runner-64-grid-two-errors-optimal-universal-26-bank.md), the swap [25] → [11,19] preserves each binary weight-five word, grows the sole ternary weight-four support, and gives a unit maximal-minor gcd after every four-row deletion. These are three distinct tests; the first two find the swap, and the third proves it works over every modulus. Universal here means every residue ring on this fixed finite phase problem, not unbounded runner convergence.
