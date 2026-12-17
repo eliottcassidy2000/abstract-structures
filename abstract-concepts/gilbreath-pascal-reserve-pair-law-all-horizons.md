@@ -27,3 +27,9 @@ At total fair width N the final integer masses sum to 2^N. The procedure uses po
 Simple replay: initialize a map with keys (0,1),(1,0) and unit mass. For each stated combine rule loop over the two maps' atoms, compute the new pair, and add the product of masses. In the identical-leaf case both maps are the current common map. Then fold N to H, subtracting H from k in the min rule, until a terminal case. Power the terminal one-site generating polynomial to the number of remaining sites. For the independent brute control, construct the k generators by the bit-submask test (i&j)=j and use Hamming distance to all their XORs.
 
 The resulting distribution is exact for the chosen input laws. Nothing here says prime-derived target tails are independent or that the moving seam remains safe; those are separate arithmetic obligations.
+
+## Fixed-weight comparison without an i.i.d. assumption
+
+For a uniform comparison among targets at the observed total weight w, attach an integer w_i to each input pair and add w_i at every combine, alongside the two costs. Keep joint masses in (cost₀,cost₁,w) until the final convolution and extract coefficient w. Although the uniformly chosen fixed-weight bits themselves are dependent, this works because the underlying count first takes the product of unrestricted disjoint subtree counts, and conditions only after combining them. It gives the same deterministic score but a different reference law, preserving the observed density as in the earlier Gilbreath named-lag controls.
+
+At N=16,k=5 and weight 8, among the 12,870 such targets the positive counts are 22, 1,280, 7,728, 3,584, 256 at distances 0,2,4,6,8 respectively; there are no odd distances. Checked by literal enumeration. This is a combinatorial baseline, not a theorem about the actual ordering of the prime tail.
