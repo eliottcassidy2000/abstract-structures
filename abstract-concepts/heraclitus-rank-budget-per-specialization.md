@@ -1,0 +1,7 @@
+# Keep a rank budget per specialization
+
+A coarse upper bound can be correct while losing the decisive coordinate. In the [three-bank Pascal ribbon](https://github.com/eliottcassidy2000/math/blob/a89a0df39b5bf3f69d0b35ce66b3a7187bdb6cd6/research/heraclitus-gilbreath-phase-resolved-pascal-cell-overlap.md), retain the two half-block bits and the wrapped/unwrapped low mask before projecting the rank-one terms. The even, mixed and odd banks have a common address but each needs its own rank. A wrap-free phase can keep two banks live while making the third identically zero. This is an exact finite-field tensor calculation.
+
+A separate [arithmetic measurement model](https://github.com/eliottcassidy2000/absolute-shtuka/blob/8f6b9024792d8a16be1a7ffeeb74f0682a144e20/sources/heraclitus-project03-ferrers-torsion-determinant-smith.md) has a similar coarse-versus-resolved distinction. In the Ferrers staircase of offsets, a determinant records the sum of Smith exponents, but not where precision was lost. Over the 2-adics the one-root length-three stride-two staircase has exponents (0,0,3), not (0,1,2), with identical sum. There is no asserted functor or common theorem between the two categories.
+
+Kleene-style self-reference can name a search that runs the phase-resolved tests on its own subsequent outputs, but it does not produce a resource bound or a passing infinite path. The algorithmic invariant that transfers is more modest: retain the addressed specialization before summing cost; prove separately which obligations survive that contraction.
