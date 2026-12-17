@@ -1,0 +1,9 @@
+# A wheel ranking can reverse as the wheel grows
+
+**Carrier.** Fix marked offsets and skip offsets. Sample a start phase uniformly, conditional on no marked offset being struck by the finite prime wheel. The state is the subset of skipped sites still unguarded, not its size, at small primes.
+
+**Collapse.** Once no marked or unmarked offsets can coincide modulo the next wheel prime p, the size K alone becomes sufficient. There are p−m allowed phases for m marks; each of the K unguarded offsets is hit by exactly one distinct phase. Thus K decreases by one with probability K/(p−m), otherwise stays fixed. The cumulative probabilities evolve by a positive bidiagonal operator. Stochastic dominance, once attained, is permanent.
+
+**Example.** With thirteen marked prime sites and at most four 12-gaps in the 6/12 alphabet, the four span-96 templates split into two reflection pairs. Every one admits a complete guard by prime 43; the inner pair has the better coverage probability through 1423, then at 1427 the outer pair takes over at every unguarded-count threshold for good. [Exact finite computation and recurrence](https://github.com/eliottcassidy2000/math/blob/6e4e151f0e9400ed16f65e39a963449192557972/research/fermat-gilbreath-thirteen-site-guard-tail-reverses-at-1427.md).
+
+**Limit.** Complete wheel coverage is sufficient for skipped sites to be composite above the wheel, but not necessary. No wheel probability above is a count of actual consecutive-prime packets. A related dynamic applies to reliable marks versus true geometric realizability in the [proper-shadow card](./proper-shadow-gluing-and-positive-cancellation.md), but its proof uses positivity rather than a modular ranking.
