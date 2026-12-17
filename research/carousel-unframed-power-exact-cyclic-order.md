@@ -1,0 +1,19 @@
+# Forgetting the carousel's base frame leaves exactly cyclic order
+
+Follow-up to [Littlewood's named carousel returns](https://github.com/eliottcassidy2000/abstract-structures/blob/558571391754e5ed4abe7d6a57f2717045a37891/research/carousel-pentagon-arbitrary-named-ordered-square.md). Forget only the base frame (simultaneous conjugacy), not the names of the returned generators. Let R=Z/M, and use the two-step group (x,z) with x in R^r, one central coordinate per i<j, and multiplication
+`(x,z)(y,w) = (x+y, z+w+(x_i y_j)_{i<j})`.
+For any permutation pi, let P_pi be the product of the coordinate generators in that order.
+
+**Theorem.** For any positive m, if M divides m, all P_pi^m agree. Otherwise P_pi^m and P_sigma^m are conjugate exactly when the two lists differ by a cyclic rotation. Thus for the physical pentagon square m=2, mod 2 gives one class, while mod 4 gives (r-1)! classes. Seven names give 720 unframed classes, versus 5,040 with a base frame. Rotations do not include reversal, except in the trivial sizes.
+
+## Proof and readout
+
+All powered words have abelian coordinate m times the all-ones vector. Their (i,j) central coordinate is binom(m,2)+m t_ij, where t_ij is 1 if i precedes j, 0 otherwise (i<j). Conjugation adds m(a_i-a_j) for arbitrary a, with overall sign depending on the direction of conjugation. Subtracting the common binomial term and dividing by m takes place in Z/(M/gcd(M,m)), not by inverting m modulo M. Any centered edge difference is a cut exactly when every triangle circulation vanishes: take the edges to any chosen root as vertex potentials. The uncentered group also yields a physical read: sum the central coordinates with signs +,+,- around the triangle and subtract binom(m,2) before descending to this quotient. Its value there is t_ij+t_jk-t_ik for i<j<k, either 0 or 1, precisely the orientation of the labeled triple in the circular order. Dividing is unambiguous even when m is a zero divisor. A fixed named root turns triangle reads with that root into ordinary comparisons of all other names in the list beginning at the root. Thus they recover the circular order, and every rotation is indistinguishable. Alternatively, conjugate by the prefix to move it to the end. This proves the classification.
+
+Among fixed banks restricted to triangles containing the root, all binom(r-1,2) are necessary: any omitted nonroot pair can be made adjacent, and swapping it changes only its anchored triangle. Adaptive anchored reads are exactly the ordinary comparison-sorting problem on r-1 labels. For seven names, binary insertion by balanced comparisons uses 0+1+2+2+3+3=11 reads, and the 720 outputs require at least 10. This theorem does not assert a sharp unrestricted fixed-bank or adaptive budget.
+
+## Three connections and limits
+
+- [Paley(7) frieze and torus periods](https://github.com/eliottcassidy2000/numerology/blob/main/atlas/first-42-exact-arithmetic-geometric-cross-index.md): star triangles are the exact cut quotient on a complete graph. A restricted family of faces may leave periods, the same distinction as the two missing torus checks.
+- [Fixed-port tournament tails](https://github.com/eliottcassidy2000/math/commit/c322f6b577b46c71ced8eee8f4f328d424feb524): fixing a named generator as a cut does not reinsert the old frame. It provides a comparison coordinate on the quotient, valid as new named returns are adjoined.
+- [Neményi marked-period register](https://github.com/eliottcassidy2000/math/blob/be5f2ebda05ed5f8b13187a7442b423452b07cb7/research/nemenyi-marked-period-tensor-two-independent-prime-power-delays.md): quotienting by a vertex potential removes frame information, not cycle holonomy. This is a finite two-step parallel to the pressure-period distinction, not an equivalence to the analytic theorem. The Mac Lane pentagon does not change any brackets-invariant ordered product; it neither creates a frame nor erases these triangle reads.
