@@ -1,0 +1,3 @@
+# Equal-area anisotropic collisions are product shadows
+
+For tile widths w in one fixed equal-area layout, axis ratio t causes a rotated collision exactly when w_i w_j=A/t. The involution w↦A/(tw) pairs widths, with square tiles as fixed points. This maps exact shapes to an unordered multiplication table including its diagonal; in prime-exponent coordinates it is an additive sumset. The table preserves collision multiplicities but forgets tile placement, and cannot establish global piece-count minimality. The [24-piece source-pinned replay](https://github.com/eliottcassidy2000/math/blob/09891f3b7ad2b136ef46abb9dcd4445f48e09ff7/research/heraclitus_mondrian24_complete_affine_spectrum.md) gives 263 forbidden ratios when the square canvas is counted separately.
