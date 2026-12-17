@@ -1,0 +1,3 @@
+# A pooled observer with a marked gain
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/88cbe1843dea87f0823c19cb847c71eb3886b4bf/research/krawtchouk-blind-free-two-three-mixture-and-sharp-pell-gain.md). With a known shell and one shared scalar, combine two normalized channels rather than take the union of their blind sets. Division by a linear shear address turns possible zeros into divisors of a fixed integer. Preserve parity before allowing any root; a Pell orbit constructs the exact weak-signal frontier. With independently unknown channels or an unknown shell this is a different readout problem.
