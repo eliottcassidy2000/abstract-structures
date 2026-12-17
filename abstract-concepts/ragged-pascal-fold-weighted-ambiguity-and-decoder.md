@@ -1,0 +1,3 @@
+# Ragged folding prices ambiguity, not only rank
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/0c28d2575a7f0cfd565c88390e257dd9a926e30a/research/gauss-gilbreath-ragged-pascal-weighted-decoder.md). Fold physical sites by the dyadic period. At each step a discrepancy either takes a cheapest intraclass pair or uses a matched lower/upper pair whose weights add before recursion. Unweighted minimum nonzero ambiguity is always a power of two; equal ranks can hide unequal ambiguity distances. An affine syndrome uses the same register with two parity costs per named class. This needs a trusted binary remainder, not an estimate of actual Gilbreath frequencies.
