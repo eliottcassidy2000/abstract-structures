@@ -1,0 +1,8 @@
+# Marked valuation meet and self-indexed recursion
+**Aliases:** shared-root AND; Frobenius slice minimum; coefficient-basis depth.  
+**Carrier:** an unramified complete DVR A and a free unramified extension B with a marked power basis. On every CRT root block, express f as a coefficient tuple over A. The largest e with f in p^e B is the minimum of the coefficient depths.  
+**Operations:** keep the root address; at fixed precision recursively AND child divisibility flags. Equivalently intersect the children’s sets of lost roots. In the dyadic clock the children come from even and odd coefficient positions. The tree gives a decreasing rank even when a Kleene compiler equips the checker to call its own index.  
+**Preserves / forgets:** the valuation profile determines the complete local elementary divisors of the principal quotient on each unramified block. It forgets units, coefficients, and inter-prime descent. A software fixed point adds no arithmetic compatibility.  
+**Counterexample to forgetting:** at 193 in 64 short phases, mask 21732314 loses only the primitive root 11 to depth three. Odd coefficient dilation produces a mask losing only a different root to depth three. Assemble these as two slices. Both slices independently have a depth-three loss; the combined block has none.  
+**Provenance:** [finite proof, census and exact replay](https://github.com/eliottcassidy2000/math/blob/0957af58425e09926dadc5b61f5a2945b43266cb/research/heraclitus-lonely-runner-64-phase-193-depth-three-cubic-barrier.md).  
+**Next check:** replace the unramified power basis by a ramified filtration. Identify the basis weights and determine when the coefficient minimum survives cancellation.
