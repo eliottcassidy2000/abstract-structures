@@ -1,0 +1,3 @@
+# A quintic fingerprint misses one wild bit
+
+For the A5 involution correction, orbit sizes plus inertia orbit sizes identify the two mixed splitting types. Totally ramified quintics away from 5 also need the tame Frobenius direction p mod 5. At 5, the fingerprint and discriminant exponent can agree while the closure has or lacks an unramified quadratic subfield. Retaining that bit gives an exact correction; omitting it leaves a count interval of width at most one. [Local proof and ambiguity example](https://github.com/eliottcassidy2000/absolute-shtuka/blob/7d426149e6d4b309ef2518b6684abcb4c06fcea1/research/chebotarev-a5-involution-quintic-fingerprint-wild-ambiguity.md). Scope: local classification and a conditional count transfer, not a global shtuka.
