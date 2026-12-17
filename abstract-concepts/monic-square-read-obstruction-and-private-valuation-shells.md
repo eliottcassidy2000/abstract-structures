@@ -1,0 +1,5 @@
+# Monic square reads and private valuation shells
+
+At the fixed prime 2 and with all slopes 1, simultaneous local square passage has unbounded Helly number. A lower anchor forces square valuation parity and unit; an upper cutoff excludes the eventual common disk; middle offsets at spacing four remove named shells. Removing one middle constraint restores a full dyadic class, even though adding it back removes a different class depending on its neighbor. The exact multiple-omission measure is a weighted vertex-plus-adjacent-pair count. This separates inexpensive tests for two named reads from a bounded-size certificate for the full bank. It does not establish which banks come from one Collatz trajectory.
+
+[Proof and exact measures](https://github.com/eliottcassidy2000/math/blob/2c3ef91bd4d825e45981a3d697216616e18e10b0/research/collatz-monic-dyadic-square-reads-unbounded-minimal-obstructions.md).
