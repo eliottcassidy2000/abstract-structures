@@ -1,0 +1,7 @@
+# Realized separately is not jointly wheel-admissible
+
+**Definition.** For two finite prime offset shapes, separate realization allows different starting residues. Common-wheel admissibility requires their union to omit a residue at every prime, so both could pass the same finite wheel phase. Neither condition implies simultaneous actual primality; common-wheel admissibility alone does not prove even one actual realization.
+
+**Exact example.** Two actual consecutive nine-prime blocks, starting at 45,821 and 102,730,697, give the same depth-eight triangle modulo eight after prepending a virtual 1 and have equal span 66. Seven exact wall ones and every wall comparison agree, but the apices are 1 and 17. The union fills all residues mod five. A span-86 pair has the same type of matching and apices 1 and 9, and its union does pass every wheel. [Full finite census](https://github.com/eliottcassidy2000/math/blob/b4d89280ef3ac7ba309646384136670fa7ae32ed/research/fermat-gilbreath-depth-eight-full-mod-eight-actual-prime-wall-alias.md).
+
+**Transfer.** Across different places, compare actual compatible lifts with sharing one calibrated representative. Across finite automata, distinguish the concealed side of a signed fold from the common output. These witnesses concern translated tapes, not the pinned prime-2 wall or absolute-shtuka descent.
