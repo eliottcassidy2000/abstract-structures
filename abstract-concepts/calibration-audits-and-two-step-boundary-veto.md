@@ -1,0 +1,7 @@
+# Audit the frame and the boundary separately
+
+A known two-sheet calibration and an observation of the calibrated object are different registers. In the period-37 example every cross-sheet name transposition spoils injectivity, but the set of dangerous swaps is complete bipartite. A clean diagnostic bank is exactly a vertex cover; naming the bad swap is harder and needs all but one address in the worst case. Compare [shared drift](common-sheet-drift-difference-frames.md), which calls for a joint reference rather than better bits in one frame.
+
+At the Gilbreath prime-2 boundary, passing one hypothetical gap and retaining the full interval for the next one are distinct. An old-driver matching supplies reusable lower costs on *all* new trajectories. An exact suffix minimum isolates which old constraint can actually create the next hole. A fixed Pascal anchor supplies a different, sharper lower cost on subsequent synthetic extensions, not only actual ones. Neither proves consecutive-prime gap control.
+
+[Calibration proof and replay](https://github.com/eliottcassidy2000/math/blob/c1ab7ea5f4d2622b94680b8334fbd625a84ca5d3/research/gauss-period37-calibration-transposition-audits.md) · [Two-append veto](https://github.com/eliottcassidy2000/math/blob/f41751c5550fa504ac8882206b58c914b3089701/research/gauss-gilbreath-two-append-matching-veto.md) · [Returning carrier and exact debt potential](https://github.com/eliottcassidy2000/math/blob/50bca6c809aa9cecc6ebd5018b118eec6374de8a/research/gauss-gilbreath-29-site-exact-return-grammar.md)
