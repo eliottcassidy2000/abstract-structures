@@ -1,0 +1,3 @@
+# One reserve stores a sign that the optimal triangle count forgets
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/f64fe1cca516a93aabd462301ef839599d453ce1/research/gauss-append-only-signed-triangle-edit-register.md). An extremal one-score tournament has edit distance magnitude plus the count of compensators with obstructing arrows. During one sign of an excursion charge one old oppositely oriented reserve, then use ordinary new compensators. On return discharge the good ones first. The triangle minimum still reads magnitude; the excess edit reads sign. This construction is not an arithmetic cancellation bound.
