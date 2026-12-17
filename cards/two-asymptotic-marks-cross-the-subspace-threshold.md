@@ -1,0 +1,3 @@
+# Two affine asymptotic marks can force finiteness
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/264c23c71c5e275b1352b50291899f64677970bc/research/krawtchouk-six-seven-rescaled-collisions-finite-by-subspace-theorem.md). Eliminate at infinity to a simple algebraic branch, retain the constant term in both real expansions, and charge the *product* of their small affine errors. Two errors of order 1/m beat the integral m factor in four independent forms, while one is borderline. Use rational independence of the leading marks to exclude infinite points on any exceptional rational subspace. This is an ineffective proof until the finite affine set is resolved.
