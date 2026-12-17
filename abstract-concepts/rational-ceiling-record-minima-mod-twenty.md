@@ -1,0 +1,3 @@
+# Rational ceiling laws: residue minima say where witnesses are needed
+
+[Modulus 20 proof and integer replay](https://github.com/eliottcassidy2000/math/blob/d44da444d802ef49b5909a6e0dc2ca107de10ca7/research/gilbreath-mod-twenty-all-distance-ceiling-law.md). If C(D)=ceil(pD/q), reduced, a distance in 1..q is unsplittable at cost C(D) exactly when its residue −pD mod q sets a new descending record. Supply one bank for each record, then close all distances by concatenation. For p/q=59/42 the records are 1 and 2+5j (0≤j≤8); the ceiling is exact at every distance. The cost period begins immediately, while physical block extraction has its own indecomposability test. This is a finite palette readout, not a prime realization.
