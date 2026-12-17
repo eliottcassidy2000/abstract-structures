@@ -1,0 +1,11 @@
+# Nullity two: the low-tilt exponent ratio has sharp supremum two
+
+The [rank/simplex bound](https://github.com/eliottcassidy2000/math/blob/30becb3f5c567e28d2027493c451b1b82a7eb582/research/parity-holder-cheapest-exponent-sharp-simplex-ratio.md) also gives d/β≤q+1 when the simplified column matroid has nullity q. For q=2 this can be improved from three to **two**, with sharp limiting examples whose two checks are genuinely coupled.
+
+After merging parallel generator columns, use a binary parity-check matrix with two rows for the simplified code C. Give coordinates positive costs, and rescale so its least nonzero word cost d is one. For any shortening to an actual coordinate set S, let j=dim C_S. I claim a(S)≥j/2. This suffices because β is the minimum such a(S)/j over nonzero shortenings (equivalently the minimum over subcodes and their supports).
+
+Group the check columns in S by their types 00, 10, 01, 11. Every zero-type column costs at least one (a weight-one word). In each nonzero group of size m≥2, every pair has cost at least one, because its two identical check columns sum to zero. Adding the pair constraints gives total group cost at least m/2. The only uncharged coordinates are singleton nonzero types. If there are at most two of them, they are independent as check columns, so the rank of the restricted check matrix is at least their number. This is exactly enough: one half the number of charged columns is at least (|S|−rank)/2=j/2. If there are three singleton nonzero types then every nonzero group is a singleton and their three check columns sum to zero. Their combined cost is at least one, while their contribution to kernel dimension is just one. The zero types are already paid. This proves the bound for every S, including a rank-one restricted check bank.
+
+**Sharp coupled family.** Take m≥3 positions of check type 10, two of type 01 and two of type 11, all at cost 1/2. The three dual checks have weights 4, m+2, m+2, so no generator columns are zero or parallel. The kernel has dimension m+2 and total cost (m+4)/2. The least word cost is one (a repeated-type pair). This gives d/β≥2(m+2)/(m+4)→2, with all three nonzero check types present.
+
+The conclusion is about the relative exponents of the exact codeword correction and the optimized Hölder correction, not cancellation of fixed Liouville signs.
