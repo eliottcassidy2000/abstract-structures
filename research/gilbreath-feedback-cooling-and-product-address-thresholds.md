@@ -54,3 +54,34 @@ function feasible(q,D){
  if(feasible(i+2,d-1)||!feasible(i+2,d))throw Error(i+2);
 });
 ```
+
+## Two wrong reports modulo five: seven with feedback rather than nine
+
+The [exact fixed-bank result](https://github.com/eliottcassidy2000/math/blob/7ed41df3e99c9b083d877fa4a59a2520ce39ae23/research/heraclitus-gilbreath-mod-five-four-mask-all-fault-budgets.md) takes nine reads for two wrong symbols. In the same model with feedback, seven are necessary and sufficient. Use a third set C for candidates that have spent both lies. It updates to (C∩F)∪(B\\F), using the pre-report B. Each clean candidate can generate 1+4d+16 binom(d,2) suffix transcripts. An already once-wrong candidate can generate 1+4d; a twice-wrong candidate one. Distinct candidates must support disjoint transcripts. Here is the exact replay of infeasibility at six and feasibility at seven. It also works with zero reports and repeated physical measurements.
+
+```js
+const p = new Uint8Array(65536), rows=new Map();
+for(let i=1;i<65536;i++)p[i]=p[i>>1]+(i&1);
+for(let s=0;s<16;s++)for(let g=0;g<16;g++){
+ const F=Array(5).fill(0);
+ for(let x=0;x<16;x++){
+  let v=1;
+  for(let j=0;j<4;j++)if((x&g)>>j&1)v=v*Math.max(1,s+1-4*j)%5;
+  F[v]|=1<<x;
+ }
+ rows.set(F.join(','),F);
+}
+const memo=new Map();
+function win(a,b,c,d){
+ if(p[a|b|c]<=1)return true;
+ if(!d||p[a]*(1+4*d+8*d*(d-1))+p[b]*(1+4*d)+p[c]>5**d)return false;
+ const key=a+65536*b+4294967296*c+281474976710656*d;
+ if(memo.has(key))return memo.get(key);
+ for(const F of rows.values())if(F.every(f=>
+  win(a&f,(b&f)|(a&~f),(c&f)|(b&~f),d-1))){
+   memo.set(key,true);return true;
+ }
+ memo.set(key,false);return false;
+}
+if(win(65535,0,0,6)||!win(65535,0,0,7))throw Error("feedback threshold");
+```
