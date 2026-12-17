@@ -1,0 +1,3 @@
+# Shared Pascal ancestry, signed magnitude rather than flags
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/a1f0558ba5d08eaa7c04419e6ebafb97f91da092/research/gilbreath-eta-folds-eight-to-eleven-first-two-strict-parent-reversal.md). For two overlapping absolute-difference cones, add the aligned Pascal weights before taking extreme masses. Strictly correct signs in both parents can still reverse the child's comparison: the hidden interaction is the signed magnitude discrepancy. From a glimpse of a flag alone do not infer later preservation; carry the marked common scale and magnitude information.
