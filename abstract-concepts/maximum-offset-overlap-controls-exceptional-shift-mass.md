@@ -1,0 +1,3 @@
+# Maximum offset overlap and sparse shift mass
+
+For two fixed admissible marked patterns, the maximum number of points aligned by a translation is the exponent of log log(1/density) in exceptional singular-series mass. Maximizing the local collision row and using CRT attains the constant at every sparse density; a high moment of the residual large-prime product costs asymptotically one. [Exact theorem and proof](https://github.com/eliottcassidy2000/math/blob/deb9f0b301f30bfb620c35ed835ab56eb33a14c7/research/hardy-littlewood-shift-exceptional-mass-exact-overlap-constant.md). Local-factor concentration is not arithmetic cancellation on actual primes.
