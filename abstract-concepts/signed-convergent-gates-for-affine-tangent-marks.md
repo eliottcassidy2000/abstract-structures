@@ -1,0 +1,3 @@
+# Small real window → exact affine residue gate
+
+[Proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/64147af3600ac751184991dc7e9e895e3c442877/sources/fermat-project03-translated-tangent-affine-convergent-gate.md). Long one-sided progressions force their common rational approximant to close at the marked shift. For β=(r+tα)/s and reduced p/d, the required congruence is tp+rd=0 mod s; the sign of the error is independent. This supports exact counterexamples to transferring ordinary non-bad approximability to named shifts. For almost every generic shift the periodic short arcs instead recur in either orientation. Neither statement identifies the specific Lean angle.
