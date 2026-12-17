@@ -97,3 +97,5 @@ A card is a transferable operation with a scope limit, not a conjecture renamed 
 - [First-42 archive and data index](https://github.com/eliottcassidy2000/numerology/blob/93459e994f53118c239bdb30b0af70b6f9e309f7/first-42/README.md).
 
 - **Budget versus rigidity of parity labels.** A bypassed tournament at optimal read budget can still admit a mixed parity label set. Its size is bounded by the vertex-connectivity separator in the projected smaller cube; 32 is rigid while 42 is not. [Exact proof](https://github.com/eliottcassidy2000/math/blob/f2ef5997bb33fd81365d10e375e045bc7c1d8634/research/carousel-parity-bank-rigidity-near-cube-capacity.md).
+
+- **Retiming contiguous guards.** Shifting every toggle by the change of guard placement keeps its checked interval fixed. This is a complete-schedule bijection on any fixed move graph. It does not preserve prescribed finite endpoints or freely waived switches. [Proof and exact projected-wheel repairs](https://github.com/eliottcassidy2000/math/blob/11c9a2a6922985d9c5ca035abc301aa6203f8e1c/research/gilbreath-quartic-guard-placement-retiming-and-eleven-waiver-profile.md).
