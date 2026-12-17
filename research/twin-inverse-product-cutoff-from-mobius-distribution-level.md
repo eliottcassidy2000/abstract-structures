@@ -19,3 +19,19 @@ A fixed ε slack makes the better one save a power of X, and summing the boxes p
 The first expression for r wins until θ=27/28, with the second larger thereafter (cross-multiply the positive denominators). This distinguishes a gain on moduli from a gain on the inverse phase: they change different regions, and neither by itself resolves both-large divisors. The moment countermodels do not contradict this because multiplying by the exact arithmetic Möbius weights and imposing the determinant seam uses more than single-prime residue marginals.
 
 For perspective, [Murty–Vatwani](https://mrammurty-ai.github.io/TwinPrimes-Parity.pdf#page=4) use a genuinely *shifted* Möbius distribution hypothesis with prime weights and ordinary prime EH. Their Theorem 1.1(a) conditionally identifies the twin main term with a fixed-shift Möbius-on-primes cancellation conjecture. The present input is unshifted and the conclusion smaller: it prunes the same tournament target at the divisor level, but leaves the complementary product uv≪X^(2−r(θ)+ε) to analyze. No implication between those two Möbius distribution hypotheses is asserted.
+
+## Update: paired endpoints raise the full-level cutoff to 28/27
+
+The [paired-endpoint estimate](https://github.com/eliottcassidy2000/math/blob/bf5335fb501df21b391aaf0c509b6c3f52558be3/research/hardy-littlewood-inverse-paired-endpoint-frequency-gain.md) keeps the signed difference of the two Fourier phases before taking absolute values. Combine it with the same level-θ shore removal. Put s=1+θ and P=AL. For P≥X and on the surviving boxes L≪P^(1/s) times fixed logs, the Bettin–Chandee scales are bounded by
+
+    X^(3/20) P^(7/10+1/(4s)) and P^(7/8+1/(8s)),
+
+and the Dong–Robles–Zeindler scale by
+
+    X^(1/8) P^(3/8+15/(16s)).
+
+The Bettin–Chandee second scale gives endpoint 8s/(7s+1), strictly larger than the first endpoint 17s/(14s+5) on 3/2≤s≤2, so it does not bind. The new full-range exponent is therefore
+
+    max { 17(1+θ)/(14(1+θ)+5), 14(1+θ)/(6(1+θ)+15) }.
+
+For P≤X the same branch of the unpaired bounds saves a power whenever its improved endpoint is greater than one; for exponents below one the range is vacuous for large X since D=X/log^B X. The corrected trilinear theorem's numerator range is inherited from the paired-endpoint note, as the threshold is never above 28/27. The branches switch at θ=91/94. Thus a near-full unshifted Möbius distribution level now gives **28/27** across all aspect ratios (and quotient cutoff 26/27), with fixed slack and no GRH. Distribution level 3/4 alone gives 119/118 by the first branch. The threshold for any extension beyond P=X stays θ>2/3. The remaining high-product sum is not controlled.
