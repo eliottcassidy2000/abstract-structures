@@ -1,0 +1,3 @@
+# Cyclic agreement geometry and an antipodal Pell transfer
+
+[Proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/02fa8eee7a23a3bc301eb969dd4fdeb0d0f72897/sources/project11-prime23-optimal-orbit-pell-read-budgets.md). Impose the discrete integer optimum before measuring: its marked residual orbit can be much smaller than its ambient affine code. A shift normalization turns collisions into translated subsets. Here the common-agreement triples force full antipodal pairs to be followed by empty ones. At equality that quotient is a weighted matching, so a Pell/Lucas trace counts extremal observers. This antipodal symmetry is of the observing coordinates, not of the hole set being observed.
