@@ -1,0 +1,3 @@
+# Unequal endpoint weights remove blind log modes
+
+A flat log window has equal endpoint amplitudes and hence exact harmonic zeros. A compact exponential weight replaces its Fourier numerator by 1-exp(-(1+is)L), which is bounded away from zero at every real s for fixed L. The same fact in physical space is a telescoping inverse with geometric decay into past windows. A first-order differentiation penalty plus one-sided monotonicity gives sharp square-root recovery. [Proof and Hardy–Littlewood translation](https://github.com/eliottcassidy2000/math/blob/917ea99336a32f66348c808c28fb614c8ed3da20/research/twin-deficit-compact-exponential-window-sharp-square-root.md). This reduces an observation requirement, not the arithmetic needed to estimate the observations on primes.
