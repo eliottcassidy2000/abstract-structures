@@ -1,0 +1,3 @@
+# A marked divisor makes known digits free
+
+For the specified split-torus rows, the first v_q(m) digits of the decomposition order are known. To distinguish the two earliest live values, a coset action must retain the whole residual q-power in its degree. These same two values give a sharp Hamming lower bound, so each residual factor must be read 2t+b+1 times with t wrong reports and b erasures. [Proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/6f18a1e74a0091ad1d9b4d130867f38b023a1007/research/chebotarev-psl2-marked-divisor-robust-resolvent-bank.md). This prices subgroup-row recovery, not the named generator or all local pairs.
