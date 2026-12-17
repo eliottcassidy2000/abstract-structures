@@ -7,3 +7,7 @@
 - **Source boundary:** determinant normalization and short certification do not choose a compatible integral witness across primes.
 
 [Proof and replay summaries](https://github.com/eliottcassidy2000/math/blob/387f26ec5ef21df29e610d03580a71db71b8a032/research/mc3_eighth_wedge_frieze_completion_factoring_and_ph.md) · [Old signed wedge](https://github.com/eliottcassidy2000/math/blob/57d67e95a184de2238725c2a5723f09770bb82b6/05-knowledge/results/paired_tilings_multiplication_wedge_20261209/README.md) · [MC3 primary paper](https://arxiv.org/abs/2504.11943).
+
+## Two-row simplex bridge
+
+[Marked frieze simplex](https://github.com/eliottcassidy2000/math/blob/3c70aaaf945ca8bbe0dc292179ad504d661b2e19/research/frieze-tournament-simplex-marked-return-multiplicity.md): a pivot of valuation a mod p^e requires the tetrahedral Pfaffian at precision e+a; once the whole form is compatible, every unobserved vertex has p^a possible columns, exactly the number of additive return cycles. The runner's affine row pinned to 1 collapses that fiber to one. The F3 projective tetrahedron transmits the determinant square character to the oriented rank-three Max-Cut tetrahedron, not to its Gram matrix.
