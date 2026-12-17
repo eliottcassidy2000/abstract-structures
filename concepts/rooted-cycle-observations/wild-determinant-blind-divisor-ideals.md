@@ -1,0 +1,5 @@
+# A determinant detector clock is not the root-splitting clock
+
+For the first wild contrast c(y^p−y), cyclic inflation by h gives powered evaluation y=x^h. The whole F_(p^f) is blind iff (p^f−1)/(p−1) divides h. Every finite divisor-closed set of degrees containing 1 is an exact blind menu: use the product of Φ_d(p) over its d>1, whose leastness follows from prime-wise valuation chains. For more than one residue prime, taking the common lcm can force unintended invisibility. [Proof and cubic counterexample](https://github.com/eliottcassidy2000/math/blob/8284d40b71b0fae1741eaf05d6297109da063183/research/project11-wild-determinant-extension-blindness-divisor-ideals.md).
+
+This quotient itself does not recover named inventory addresses. In the 415-root orbit, the QR and NQR banks are the only optimal fixed population reads against one wrong answer, even though forcing Paley symmetry on the physical holes is costly. [Separate observation census](https://github.com/eliottcassidy2000/math/blob/8d8987aabefd85212df4cf88df6a425abf5d6ed7/research/project11-415-root-inventory-dilation-read-budget-and-paley-banks.md).
