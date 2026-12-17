@@ -1,0 +1,3 @@
+# Dual cover slack charges each repeated hit exactly
+
+Give each site an integer charge and each legal one-per-prime hole a capacity. The gap from the fractional lower bound is exactly the sum of unused-prime penalties, chosen-hole deficits, and per-site repeat charges. Branch over the largest penalties and pay overlaps immediately. Remaining options can be relaxed completely without invalidating a pruned branch. [Cap-108 proof and exact 223-node certificate](https://github.com/eliottcassidy2000/math/blob/684f453dead4abca07652ecd56b341ad94d1bf19/research/gilbreath-cap108-guard-budget-weighted-overlap-32-36.md). This is a modular preblocking budget, not an estimate of actual prime occurrences.
