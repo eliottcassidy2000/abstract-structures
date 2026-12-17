@@ -21,3 +21,46 @@ For 1≤r≤t the lower bound is saturated only if Y=4r and each of the four sta
 For arbitrary vertex capacity, 6(X+Y)−2X≥24t+16 gives X+Y≥4t+3. All-vertex banks with weights (t,t+1,t+1,t+1) attain it. At equality there can be at most one equality probe. If there is exactly one, say ab, then Y=4t+2 and all four star slacks are exactly one. At stars c and d not incident to ab, the three neighboring vertex scores must each be {t,t+1,t+1}; it follows y_c=y_d=t and y_a=y_b=t+1. But then at star a the edges ac and ad have distance only 2t. So no equality probe is possible at optimum. With no equality probes all pairwise sums of vertex weights must be at least 2t+1. If a weight is t−h with h>0, the others must each be at least t+1+h, exceeding the budget. Hence the unique profiles are the stated four permutations.
 
 In the zero-layer case assume at least t+1 equality replicas per edge for the matching construction; if each edge has only t replicas, correction of t lies is impossible. For r≥1 and t=0 the noiseless optimum is three probes when at least one vertex layer is available, consistent with the all-vertex proof. The theorem concerns fixed recovery in a known component, not prime gaps.
+
+
+## Three lies on one vertex layer: 15 adaptive reads
+
+With one copy of each vertex probe and exactly three copies of each equality (22 addresses in total), the fixed optimum is 20. The adaptive optimum is 15. I ran the following decision recurrence: depths 11,12,13,14 reject; depth 15 accepts. Candidate layers record errors already used. Drop any state admitting two candidates for which the remaining separating addresses can all be split between their remaining lie budgets; the full double-consistent transcript then also defeats every adaptive subtree. The ordinary transcript volume bound provides another pruning rule. Both are necessary conditions only, so the final acceptance still checks both branches of each query.
+
+```js
+const E=[3,5,6,9,10,12];
+const masks=[1,2,4,8,16,32,...[7,11,13,14].map(t=>
+  E.reduce((s,e,i)=>s|((t&e)===e?1<<i:0),0))];
+function pc(x){let n=0;for(;x;x&=x-1)n++;return n;}
+function volume(q,k){let c=1,s=1;for(let i=1;i<=Math.min(q,k);i++){
+  c=c*(q-i+1)/i;s+=c;
+}return s;}
+const M=new Map();
+const slot=(R,i)=>i<6?((R>>(2*i))&3):((R>>(i+6))&1);
+function can(a,b,c,d,R,q){
+  const live=a|b|c|d;
+  if(pc(live)<=1)return true;
+  if(q<=0||pc(a)*volume(q,3)+pc(b)*volume(q,2)
+            +pc(c)*volume(q,1)+pc(d)>2**q)return false;
+  const budget=i=>((a>>i)&1)?3:((b>>i)&1)?2:((c>>i)&1)?1:0;
+  for(let i=0;i<6;i++)if(live&(1<<i))
+    for(let j=i+1;j<6;j++)if(live&(1<<j)){
+      let sep=0;
+      for(let k=0;k<10;k++)if(((masks[k]>>i)^(masks[k]>>j))&1)sep+=slot(R,k);
+      if(sep<=budget(i)+budget(j))return false;
+    }
+  const key=a+64*b+4096*c+262144*d+16777216*R+1099511627776*q;
+  if(M.has(key))return M.get(key);
+  for(let i=0;i<10;i++)if(slot(R,i)){
+    const w=i<6?1<<(2*i):1<<(i+6),m=masks[i],l=63^m;
+    if(can(a&m,(b&m)|(a&l),(c&m)|(b&l),(d&m)|(c&l),R-w,q-1)
+       &&can(a&l,(b&l)|(a&m),(c&l)|(b&m),(d&l)|(c&m),R-w,q-1)){
+      M.set(key,true);return true;
+    }
+  }
+  M.set(key,false);return false;
+}
+for(let q=11;q<=15;q++)if(can(63,0,0,0,65535,q)!==(q===15))throw Error(q);
+```
+
+The initial mask 65535 encodes six counters equal to three (two bits each) and four single-use flags. The memoization key is exact in JavaScript integer precision at these depths. Rejected depth 14 also excludes all shorter depths.
