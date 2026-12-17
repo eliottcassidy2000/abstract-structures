@@ -1,0 +1,3 @@
+# Mellin antiderivative: join charges and budgets
+
+[Proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/238a0d6f021c3064739e59275ea70f74818739dc/sources/project11-hole-flow-antiderivative-and-root-budget.md). A multiplicative finite-log convolution is diagonal on monomials with eigenvalues 1/(j+1); multiplying its output by the coordinate gives the marked primitive. Hole values, the origin derivative, and the top coefficient independently read the charge, residue budget, and witness at strict support. Coincident value and zero derivative give double roots; use Hermite interpolation rather than solving all occupied entries separately. Integer cost still requires least-residue lifting.
