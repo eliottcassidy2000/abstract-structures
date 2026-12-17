@@ -1,0 +1,7 @@
+# Conditional wheel ports can be individually safe but negatively correlated
+
+Fix mandatory offsets B, and condition a wheel start on passing them. At each prime p the allowed starting set has size a=p−ν_p(B). Each optional offset removes at most one of these a phases. If its forbidden phase is already absent, it does nothing. Distinct active forbidden phases give joint survival 1−k/a for k ports, bounded by the product (1−1/a)^k. Combine the local mask tables by AND-convolution across primes. If optional offsets coincide at an active forbidden phase, the sign of the comparison can reverse; distinctness is an actual hypothesis, not implied by distinct integer offsets.
+
+The Gilbreath span-168 bridge has two possible ports; the through-17 mask ratio is 1:9:2:12. Their offset difference is 6, so collisions can happen only at 2 or 3, where neither is active. The actual prime tape loses one port to 43 even though it survives through 41. [Proof, conditional Hardy–Littlewood factor, and census](https://github.com/eliottcassidy2000/math/blob/a93cda0906e54273e1b49f1ebcbe346fa9bf2497/research/gauss-gilbreath-168-two-port-bridge-wheel-anti-correlation.md).
+
+Adjacent: [rootless wheel colors](gilbreath-rootless-wheel-colors.md), [staircase survival vs. address](gilbreath-staircase-address-survival.md), [bridge phase counts](../research/gilbreath-bridge-exact-wheel-phase-fibers.md). The finite wheel counts are not occurrence probabilities for actual primes.
