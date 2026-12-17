@@ -1,0 +1,5 @@
+# Difference frames remove common sheet drift
+
+If marked observations have form s_x + A_x(e+h_j), XOR with the baseline eliminates both the native signs s_x and the nuisance e that is common across frames. What remains is A_x h_j. An invariant such as cycle parity can then separate some fibers; only remaining pairs need difference-frame separation. To prove minimality, show the remaining baseline reports overlap under the allowed nuisance set.
+
+[Exact period-37 example](https://github.com/eliottcassidy2000/math/blob/80500250766ef0fabad62333900c79188f96663d/research/fermat-period37-three-frames-correct-common-sheet-switch.md): the baseline's one-vertex fault ball has five of the eight same-parity sign words, so any same-lift pair not separated by differences is undecodable. Every single difference frame misses at least 7 cyclic or 17 bag fibers. Two incremental frames work with six total changed names, and tolerate arbitrary shared drift. A common nuisance is essential; independently drifting frames do not admit cancellation.
