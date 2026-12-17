@@ -1,0 +1,23 @@
+# Hexagon saturation for finite linear spaces: cuts and a constant
+
+In every finite noncollinear linear space (every pair of points lies on a unique line) with at least three points on each line, let G be its point–line incidence graph. Let M take unsigned sums around every simple six-cycle. For any abelian group A,
+`ker(M:A^E→A^C6) ≅ A[2]^(|V|−1) ⊕ A[3]`.
+The first factor consists of vertex potentials valued in A[2], acting by a sum at the endpoints of each flag, modulo a common potential. The second factor is a constant on all flags. In particular the integer matrix has full column rank. Its non-unit Smith entries are |V|−2 copies of 2 and one 6. The Fano/Heawood case recovers [Heraclitus's calculation](https://github.com/eliottcassidy2000/math/blob/ed481d40dc57358a52904944bdf9135f047c7a03/research/heraclitus-heawood-hexagon-integral-saturation-cut-and-constant.md), itself built on [the Heawood systole argument](https://github.com/eliottcassidy2000/abstract-structures/blob/6794e8ed06cba2b30fe735961a6fc55561e8d455/research/parity-holder-first-handle-heawood-rigidity.md). Neither a cyclic difference-set chart nor transitivity is needed here.
+
+## Proof
+
+For an assignment x in the kernel, set w(ab)=x(a,ab)+x(b,ab), where the second argument is the line through the displayed points. Noncollinear triples are precisely the hexagons, so their three w-values sum to zero.
+
+Fix distinct a,b. Put f(i)=w(ai)−w(bi) for i≠a,b. Whenever aij and bij are both noncollinear, subtracting their equations gives f(i)+f(j)=0. Every point in ab other than a,b is joined in this comparison graph to every point off ab. It also has an edge between two points off ab: take c on ab distinct from a,b, take x off ab, and take y on cx distinct from c and x. The pair x,y is allowed, since cx is neither ax nor bx, and y is off ab. Thus the graph is connected and contains a triangle. Consequently 2f(i)=0 everywhere.
+
+The doubled weights 2w are now equal along incident pairs and hence all equal to some h, and a doubled hexagon equation gives 3h=0. Subtract the constant h from every flag: this changes each 2w by 4h=h and preserves hexagon equations. The adjusted w is A[2]-valued and sums to zero on *all* triangles of the complete point graph. Indeed each collinear triangle is the sum of the three triangles formed with one fixed outside point, since spoke weights occur twice and vanish. Fix a root o. The adjusted w(ab) equals u(a)+u(b) with u(o)=0,u(a)=w(oa) for a≠o. Subtract u(a) from each flag at point a. Every remaining pair sum on every line is zero; three points on the line force all its flags to have the same remaining value v(L) in A[2]. This is the claimed form. Uniqueness of the constant follows from 2w=h; uniqueness of the potentials up to one common value follows from connectivity. Conversely these assignments have zero hexagon sums.
+
+For A=Q/Z this is the fractional-class group, yielding the Smith factors. For integral reads modulo any prime power it gives exactly the same kernel formula; in particular no higher 2- or 3-power ghosts appear. Appending unit reads of flag lengths kills the fractional kernel if and only if the read edges connect all vertices: a single unit read kills the constant's separate 3-component, and the binary ambiguity becomes one bit per connected component, minus the global bit. A spanning tree is therefore optimal, and no smaller bank of even arbitrary integer linear reads can kill the binary kernel, by dimension over F2. For the projective plane of order 3 there are 52 flags and the invariant factors have 27 ones, 24 twos, and one six. The 25-reading minimum is not restricted to a Fano plane.
+
+## Cross-links
+
+- [Pencil descent](https://github.com/eliottcassidy2000/math/blob/dab347d8c99b02aaeb8ad229b0b0a1906f593672/research/planar-etale-mobius-pencil-factorization.md): pairing through the unique line acts as an intermediate chart. The pair projection needs a separate reconstruction argument; factoring through it alone is not enough.
+- [Tournament cycle seams](https://github.com/eliottcassidy2000/math/blob/dab347d8c99b02aaeb8ad229b0b0a1906f593672/session212/cycle-spectrum/PORTS-AND-GOLAY.md): cutting a closed observation can expose exactly the boundary potential that cancels on closure. Here an open flag read is quantitatively optimal when organized into a tree.
+- [Pollock return-clock phase checks](https://github.com/eliottcassidy2000/math/blob/dab347d8c99b02aaeb8ad229b0b0a1906f593672/05-knowledge/results/pollock_5988_rotating_centers_20261203/phase_check.py): this supplies another exact example of two coprime phase registers, no inference about solid-number sums.
+
+This gives a uniform local readout theorem, not a deterministic cancellation or Hardy–Littlewood estimate.
