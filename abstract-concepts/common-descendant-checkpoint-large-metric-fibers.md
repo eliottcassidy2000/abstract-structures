@@ -1,0 +1,7 @@
+# A common descendant checkpoint can isolate several levels at once
+
+**Map.** The [coset lock graph](coset-tree-packet-locks-tournament-simplex.md) compresses all cyclic metric ambiguity into independent orientation bits. A common plus count at *all* descendants below a span of r levels simultaneously imposes the incoming equality tests on that span. Making the root cosets of the r shells monochromatic kills outgoing tests as well. The two tests use disjoint coordinates, although the incoming equalities at individual levels do not.
+
+**Quantitative consequence.** For every fixed r, the probability of at least 2^(r+1) charts stays exp(−Theta(sqrt(n log n))) at odd prime powers. [Exact certificate and growing-r bound](https://github.com/eliottcassidy2000/math/blob/9ba34ade8c36cf40900cd4a4a22b9a4ee52dcac0/research/ramanujan-cyclic-simplex-large-fiber-rare-tail.md). In contrast, at [cyclic order pq](https://github.com/eliottcassidy2000/math/commit/47200404a505c798ce4eefedfaa346a6cb41813f), the two coordinate axes meet and the extra reversals cannot both occur. That is an obstruction to treating overlapping filtrations as independent.
+
+**Boundary:** independence is for random arc signs, not overlapping prime gaps. Compare the [shared-parent fold bound](https://github.com/eliottcassidy2000/math/commit/9cc40a8c1b49cb83bb8511467be757013a3a7043), which gains from retaining a parent but does not produce an exact additive checkpoint. Next test: price the large-fiber tail when the threshold grows with depth.
