@@ -1,0 +1,3 @@
+# First occupied cells and a deterministic terminal atom
+
+Independent coefficient valuations select a lexicographic first occupied cell. Its marked residue is uniform and survives as a uniform quotient coset. If only the fixed monic term remains, changing other coefficients only moves inside the inertia subgroup; the quotient outcome is then forced by the base. [Exact wild Frobenius coefficient law](https://github.com/eliottcassidy2000/absolute-shtuka/blob/329c8cedc347a2b71ebd43c9f879c06463b49bd6/research/wild-prime-degree-frobenius-coset-coefficient-law.md). Scope: Haar Eisenstein coefficients, not an unweighted probability law on field isomorphism classes.
