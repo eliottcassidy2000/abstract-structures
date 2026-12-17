@@ -1,0 +1,5 @@
+# Low-weight reports force complementary allowed frames
+
+For a linear report map, first quotient the input by its kernel. A nonzero class is allowed precisely when its whole coset avoids the forbidden differences. In a rank-one output parity constraint, preimages of free units form one allowed frame; preimages of even pairs on the parity support form the second, after choosing a pivot. These frames must complement. This characterizes one-error protection, not only detection. If the allowed quotient avoids a two-dimensional subspace, two parity checks cannot fit nine output positions: zero syndrome can appear at most once and every nonzero syndrome at most twice.
+
+For the [pinned mod-32 Gilbreath audit](https://github.com/eliottcassidy2000/math/blob/232a185e16de402860d5ef51084d500fd3387a85/research/gilbreath-mod32-nine-report-unique-kernel-and-ten-banks.md), exact classification forces rank eight, one specific kernel, a five-output parity support, and ten banks up to output permutation on the conflict span. This is a prime-subsequence and coding result, not a height theorem for consecutive primes.
