@@ -1,0 +1,3 @@
+# Direct marked measure versus cumulative window
+
+Applying a bounded compact exponential weight to the local pair measure rather than to a cumulative count removes one integration from the observation. Factor the observation as a delayed geometric difference of causal exponential mass and convert exponential rates by a bounded resolvent. Uniform noise then transfers linearly; the remaining L^p-to-pointwise cost is only one-sided monotonicity. [Hardy–Littlewood instance and sharpness](https://github.com/eliottcassidy2000/math/blob/d51820d5ca744669cfa9c10d497ad4b8980a0cb6/research/twin-deficit-direct-pair-window-linear-inverse.md). This is not an estimate of the observed prime measure.
