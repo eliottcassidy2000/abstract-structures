@@ -1,0 +1,3 @@
+# Marked affine cube, exact perturbation budget
+
+[Proof and square-peg application](https://github.com/eliottcassidy2000/math/blob/99bf424dd5b0107273824beba774caa3f24cccf2/research/square-peg-transverse-four-arc-sharp-noise-threshold.md). Put local equations in a common marked invertible affine chart. Independent error tubes become a Minkowski sum whose row support functions give the exact cube invariance threshold. Brouwer then yields an actual joint solution for rough data, without derivatives. Constant shifts maximizing one row certify sharpness. Disjoint observation tubes keep geometry nondegenerate. This is not a theorem that every input admits a transverse chart.
