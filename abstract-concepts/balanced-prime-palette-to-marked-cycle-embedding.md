@@ -1,0 +1,3 @@
+# Balanced palette → marked cycle → full-wheel admissibility
+
+[Sharp 42-edge replay](https://github.com/eliottcassidy2000/math/blob/82e54738fbe8b45e1cd614b09e27aebe3187eb43/research/fermat-gilbreath-full-wheel-sharp-42-cycle-span.md). The mod-3 wheel and odd lengths put both shores into fixed residue classes mod 6. Equal alternating sums are necessary for closure, not sufficient for nonnegative, distinct shore coordinates. Normalize each length by its deficit from the marked maximum; the update x'=b−y, y'=a−x retains both shores and provides a placement. Test residues on the finished vertex word rather than on the length palette. At sharp span 1103, the 42-edge witness has a unique missing residue modulo 23. No claim of consecutive-prime realization.
