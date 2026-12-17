@@ -1,0 +1,5 @@
+# Moving odd boundary versus geometric wall
+
+**Operation:** pull a residue correction back to the unique moving odd path, not the edge at which the final output is read. When the first four input half-gaps are odd and the fifth even, the odd site after each fold moves one column left. A sign reversal there changes an odd difference by 2 modulo 4. The wall anchored at 2 has a different parity profile: the odd path is on the geometric wall.
+
+**Transfer test:** swap two interior half-gaps with residues equal at any requested modulus, preserving span, end gaps, earlier left heights, and even every left comparison. One interior comparison changes and gives 3 versus 1. An actual consecutive-prime pair realizes the effect at modulus 8, with initial gap agreeing only modulo 8. This does not prove any failure at the anchored wall. [Proof and exact replay](https://github.com/eliottcassidy2000/math/blob/2f8597f6d1132f8bac6bcf83723ae155f42aed05/research/gilbreath-fixed-left-history-moving-odd-boundary-alias.md) · [Rule 90 ledgers](rule90-three-integral-ledgers.md) · [four-zero carry charts](figurate-four-zero-grid-curried-gilbreath-carry.md).
