@@ -1,0 +1,7 @@
+# Prime-local residue balls and global named locks
+
+A collision of optional endpoints in a physical hub slot is a linear congruence. At each prime power it is one residue ball, the whole unit root, or the empty set. The balls are nested or disjoint, so their immediate-child counts give a histogram of whole named-pair masks without scanning a prime power's units. Multiply the prime-local weights and intersect the masks by CRT. Marginal edge frequencies do not suffice: after intersection, an entire collision class must be avoided by one common letter.
+
+[Proof and 126 real-hub cross-checks](https://github.com/eliottcassidy2000/math/blob/ca7e7aed2e46d2df06a66ed3929a2ea56f4d0b50/research/gilbreath-periodic-hub-exact-composite-cylinder-law.md). The result reconciles [slope/quotient carry and valuation](./periodic-slot-collision-valuation-filtration.md) even when prime-power exponents are in different regimes. This differs from the [Erdős #25 laminar cut](https://github.com/eliottcassidy2000/math/blob/8f9a1b5e94752c77317aba8ac497d05f599ae4ce/05-knowledge/results/erdos25_laminar_core_erdos_20261210.md): the present finite histogram keeps joint labels and makes no density assertion for infinitely many congruences.
+
+Exact class histogram is not physical simultaneity. In the {0,107} two-slot bank every possible block fails to attain some class optimum, while for large slot count disjoint translates suffice to realize all classes. Neither statement certifies a run of consecutive primes.
