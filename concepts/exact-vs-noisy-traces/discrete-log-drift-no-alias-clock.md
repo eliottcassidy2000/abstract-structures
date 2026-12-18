@@ -1,0 +1,3 @@
+# Price the geometric denominator in the discrete frame
+
+For one-clock signed cubic comparisons, apply summation by parts to the actual phase increments within a single 2π gap. A genuine nonalias then costs O(1), however large the slow drift. Exact aliases keep the slower drift derivative and cost O((log N)^a); two distinct log drift scales prevent cancellation. This produces O((log N)^a/N) instead of a square-root limitation from sum–integral estimates. [Proof](https://github.com/eliottcassidy2000/math/blob/bfc94d55b38064ceba06bba171cc7f19cd6a949c/research/integer-valued-triangle-artin-cubic-nearly-inverse-discrete-clock.md).
