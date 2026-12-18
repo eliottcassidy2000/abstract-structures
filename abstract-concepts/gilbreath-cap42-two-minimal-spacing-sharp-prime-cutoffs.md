@@ -1,6 +1,6 @@
 # Cap-42 at its two local minimum spacings: exact prime-screen cutoffs
 
-The tied [cap-42 shapes](https://github.com/eliottcassidy2000/math/blob/51aa7e92fa8f5695b91ac6859075e99f73920d7d/research/gilbreath-width-seven-moment-collision-sharp-gap-caps-35-55.md) are not the same as the span-65 examples. In ordinary prime units, the two sets of offsets within their own windows are
+The tied [cap-42 shapes](https://github.com/eliottcassidy2000/math/blob/d7c5bc0e304804d4e87f7c30b613dbebff2d21c1/research/gilbreath-width-seven-exact-collision-gap-caps.md) are not the same as the span-65 examples. In ordinary prime units, the two sets of offsets within their own windows are
 ```
 A = (0,2,42,54,68,80,120,144)
 B = (0,2,44,50,72,78,120,144).
