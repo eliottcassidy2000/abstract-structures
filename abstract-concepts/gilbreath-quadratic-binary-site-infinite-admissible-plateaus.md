@@ -15,7 +15,7 @@ Here g is the raw half-gap. Prime 2 sees only zero. At an odd prime dividing B t
 ```
 |Q ∩ (Q+t)| = (p+1+chi(t)+chi(−t))/4 >= 2.
 ```
-Use the square indicator (1+χ+1_(zero))/2, then sum; the cross-correlation is −1 because (u−v)(u+v)=t has p−1 solutions in (u,v). Thus the union has at most p−1 elements. For comparison, with nonzero normalized t it fills the field at p=3, and at p=5 exactly when t is a nonsquare. Our choice of B avoids both issues. The whole infinite site set is therefore admissible, irrespective of S.
+Use the square indicator (1+χ+1_(zero))/2, then sum; the cross-correlation is −1 because (u−v)(u+v)=t² has p−1 solutions in (u,v). Thus the union has at most p−1 elements. For comparison, with nonzero normalized t it fills the field at p=3, and at p=5 exactly when t is a nonsquare. Our choice of B avoids both issues. The whole infinite site set is therefore admissible, irrespective of S.
 
 ## Forcing a prescribed folded height
 
