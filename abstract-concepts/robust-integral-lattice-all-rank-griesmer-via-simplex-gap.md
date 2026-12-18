@@ -29,3 +29,15 @@ Hence as soon as q≥5C+ceil(4r/M) every binary-optimal bank already has enough 
 All statements concern local labeled lattice redundancy. They provide neither an integral height budget nor cross-prime Frobenius transport.
 
 **Sharper existence benchmark.** [Heraclitus's Solomon–Stiffler analysis](https://github.com/eliottcassidy2000/absolute-shtuka/blob/9b9078ce7612b64221fc7b2597e50b4fd631a447/sources/robust-integral-punctured-cube-all-prime-solomon-stiffler.md) pays the odd-prime loss separately within each full cube. It removes the extra LM/4≥u−w condition for any disjoint-coordinate packing, in particular covers rank six from margin 65 onward (and closes the margin 68 target mentioned above). That is stronger for the explicit construction. The separate last-section result here certifies **every** binary-optimal bank at a higher margin, without assuming it was obtained by puncturing.
+
+## A much earlier automatic-lift cutoff from binary slack
+
+Let n_B be the length of a given binary bank of margin at least m and B=M n_B−S m the total slack. If m≥3B, the *same* bank works over every prime, with no optimality assumption. In fact for an odd non-binary-visible trace z(v)=1_(a·v≠0), put h=Σ z≥5M/4 and extend z(0)=0. Then
+
+    Σ z(v)x_v = hm/M + (1/M) Σ_u s_u Σ_v z(v)(2H_(u,v)−1).
+
+For nonzero u the final sum is the Walsh coefficient of the zero indicator of this odd form on the full Boolean cube: the total character sum on that cube is zero. Its absolute value is at most 2M−h. Hence the retained count is at least (hm−(2M−h)B)/M, which is ≥m if m≥3B. This uses the number of actual zeros, not the former bound obtained by paying for complete cube copies one at a time.
+
+At a Griesmer length m=LM−u admits B=M popcount(u)−u exactly. By [Littlewood's sharper all-prime packing benchmark](https://github.com/eliottcassidy2000/math/blob/17391d9c56070f528f56742396d90cc9570d4be7/research/all-prime-griesmer-coordinate-punctures-convolution.md), the binary optimum has this length once L≥floor(d/2). It follows that **every binary-optimal bank lifts for m≥3(d−2)M+2** for d≥3. Indeed if u<M−1 then popcount(u)≤d−2, so 3B≤3(d−2)M. If u=M−1 then 3B=3(d−2)M+3, but m≡1 mod M and m≥3(d−2)M+2 already implies m exceeds that threshold. In rank six this gives a uniform cutoff of 386 for every optimum, separate from existence of one optimum at much lower margins.
+
+There really is a difference between “one” and “every”: in rank d≥5 take the binary affine half-cube whose first five bits sum to one modulo 2, with the other d−5 free. It is binary Griesmer-optimal at margin M/2, since every nonparallel hyperplane cuts it in half and the parallel homogeneous hyperplane misses it. But over F_3 the sum of the first five bits is zero at exactly the ten weight-three words, so this form retains only 6·2^(d−5) columns instead of the target 8·2^(d−5). This is a concrete characteristic-three obstruction at an already-attained binary length, not a Griesmer gap.
