@@ -1,0 +1,3 @@
+# First-hit sum/max forces real weights into a single lattice unit
+
+[Full theorem](https://github.com/eliottcassidy2000/math/blob/a07766c9fb62abfcc80f0fbc5407f2340a56ef4c/research/gilbreath-all-weighted-masks-classification-pinned-max.md): arbitrary nonnegative real weights cannot add any universal Gilbreath block mask. A height-zero probe bounds the named boundary report by the maximum of incoming pulses; a tall probe reads their sum. Equality forces one pulse. The inverse difference triangle propagates its height unit to all inputs, and the (3,1) maximum principle forces every occupied height to equal that unit. This is a local test on fixed blocks, not a prime-gap proof.
