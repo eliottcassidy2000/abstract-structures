@@ -1,0 +1,3 @@
+# Artin–Hasse chart for the second carry digit
+
+The Newton derivative functional reads log(1+z)/z against one integral lattice. The integral change z=E_p(t)−1 separates the p-typical powers, leaving a single exact cancellation (p−X^p)F, X=t^(p−1). The first nonintegral term counts the least degree p(2p−1), and two named functional entries attain it. This is stabilization after ambient linear repair, not the input period or a general height estimate. [Proof](https://github.com/eliottcassidy2000/math/blob/11c85865d9feeba7219204021e731af0fe6e4997/research/integer-valued-triangle-sharp-second-conductor-degree.md).
