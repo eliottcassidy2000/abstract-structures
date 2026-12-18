@@ -1,0 +1,5 @@
+# Frobenius carry: simplex counts versus quotient boxes
+
+[Proof in the Witt source project](https://github.com/eliottcassidy2000/absolute-shtuka/blob/57f56dcdf7a0073176e69a52ab78fdd02d9e6bee/sources/riemann-witt-simultaneous-frobenius-diagonal.md). If an old probe vanishes on a Frobenius diagonal but any lift gives a nonzero answer, the defect lives in the kernel of the precision map, independent of lift. In the truncated polynomial box it is a monomial witness. Degree in the kernel ideal groups witnesses into bounded simplex slices; in binary the coarse indices are subsets of coordinate names. In contrast, preserving those witnesses in a monomial quotient requires their entire divisor downset. The top witness generates a box, not a simplex. Linear read size, multiplicative quotient size, and off-diagonal tensor rank are three different optimization problems.
+
+Search by: Frobenius, Witt carries, coarse/fine digits, simplex, Boolean cube, Pascal, Rule 90, monomial ideal, defect, witness downset.
