@@ -1,0 +1,3 @@
+# Capacity spacing makes the named inverse a uniform string
+
+[Optimal-prior spectrum](https://github.com/eliottcassidy2000/math/blob/c5e639af32770880489c2a6ade8961ae117432d5/research/gilbreath-capacity-optimal-deadline-spectrum-endpoint-masses.md). Applying the capacity-achieving prior on the equal-log path makes adjacent stiffness constant. In the continuum the mass law has two atoms e−1 and 1 in addition to length measure, giving eigenvalue-dependent endpoint conditions. The [concurrent Monge search](https://github.com/eliottcassidy2000/math/blob/6144a8926c1dc1edfb20db5cc0d84cbff160aca8/research/gilbreath-deadline-concave-log-kernel-sharp-menu.md) handles optimal input-menu selection; it is not a spectral claim by itself.
