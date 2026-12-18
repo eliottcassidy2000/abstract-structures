@@ -39,7 +39,7 @@ The scaled cumulative residue belongs to S=(1,2,4,7,8,11,13,14) modulo 15. For c
 ```
 1 0 0 1
 0 2 1 0
-0 2 2 1
+0 1 2 1
 1 0 1 2
 ```
 Its characteristic polynomial is (z−1)(z³−6z²+9z−1). Thus the Perron eigenvalue is (2 cos(π/9))², by the triple-angle formula, and is larger than 7/2. B is connected in both directions as a directed graph and has loops, so standard Perron–Frobenius asymptotics apply without a periodic loss. The other two blocks have smaller radius. This gives the global upper bound on the number of tapes, even ignoring the ends; summing over the 15 translations and the eight allowed initial residues only changes the constant.
