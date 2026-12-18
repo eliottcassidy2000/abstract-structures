@@ -1,0 +1,9 @@
+# Rainbow packings: physical locations, affine orbits, and trade components
+
+The [odd Mersenne midpoint inverse](https://github.com/eliottcassidy2000/math/blob/32d8bea04339cecf7fcd090ca56c4b4c18313ae1/research/tournament-mersenne-all-rainbow-leaves-closed-midpoint-formula.md) identifies a packing with a named translated circular order of binary steps.
+
+* [Affine orbits and stabilizers](https://github.com/eliottcassidy2000/math/blob/f3d6a5cd40024accc9882fd2aae4a1b1fddf5a37/research/tournament-mersenne-rainbow-leave-all-odd-interval-formula.md): after translation, doubling conjugates the successor cycle. At nine layers the reflection-inclusive affine class counts by rotational stabilizer order 1,3,9 are 2238,5,3.
+* [Circular repair components](https://github.com/eliottcassidy2000/math/blob/9806b7a114c3ee8188d5cee15e5e0e09b673e85f/research/tournament-mersenne-rainbow-adjacent-trade-connectivity-cutoff.md): capped swaps generate source/sink classes on the forbidden-pair graph. This is the same order relation as [graph update-sequence equivalence](https://arxiv.org/abs/0909.1723), not a statement about their actual nonlinear dynamics. The last disconnected cap has Eulerian component sizes. For a fixed cutoff through even gap 2r, the normalized component count is e^(−r)[1−r(r+1)/m+O_r(m⁻²)]. The first correction needs triangles of the allowed-pair graph, not just its edges.
+* [Physical holonomy](https://github.com/eliottcassidy2000/math/blob/f18a2fa7525698db5e82b69ead2624a1882401c5/research/littlewood-mersenne-unmarked-seam-holonomy.md) is a separate register. Forgetting translation can identify whole repair components, even when no closed path can move the actual physical packing to a translated copy.
+
+The mechanism is exact in the named single-clock model; no general assertion is made for three-clock Steiner fills, prime-gap patterns or tournament isomorphism.
