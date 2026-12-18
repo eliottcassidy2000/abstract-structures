@@ -1,0 +1,13 @@
+# A rational circle gives an unbounded digit radix in four Pollock slots
+
+The [four-slot construction and sublogarithmic ladder](https://github.com/eliottcassidy2000/math/blob/5d6c16f2733d89a4bb604b97a14d3652a4e61bfc/research/pollock-rational-circle-four-slot-banks-sublogarithmic-coverage.md) hold two integer moments fixed by using two centered pairs on the same rational circle. On an arc away from a critical point the cubics are monotone with derivative bounded above and away from zero, so k uniform parameter steps give maximum gap roughly total width divided by k. Clearing denominators simultaneously preserves the order and the width/gap quotient. This is how four named indices can have unbounded effective radix, despite having no long consecutive unit-gap digit string at their original scale.
+
+**Preserved marks:** number of indices, first and second moments, positive distinct indices, and the cubic difference under translation and scaling. **Not preserved:** the output at a specified target height. The result gives some interval of length M with O(log M/log log M) terms and total index O(M^(1/3)); it does not fill every target or give a fixed term count.
+
+## Complete an arithmetic progression without sacrificing distinctness
+
+On the same centered indices x, the identities O(x)=4f(x)+x and x³=6f(x)+x turn the marked tetrahedral interval into a progression of step 4 or 6. Apply a common shift of 6 to the centered indices **before** transfer: the output shift is constant across tetrahedral choices by the two retained moments, while none of the existing indices now belongs to {1,…,6}. The extra index cost is O(number of terms).
+
+For octahedra append one output from {O(1),O(2),O(3),O(4)}={1,6,19,44}. The four outputs have distinct residues modulo 4, so the four translated progressions cover every integer between their maximum starting endpoint and minimum finishing endpoint. If the base starts at A and has L positions, the common closed interval is [A+44,A+4(L−1)+1], of length 4L−46 when positive. This uses a slightly conservative endpoint compared with [the exact endpoint calculation](https://github.com/eliottcassidy2000/math/blob/b87ab47cd7d60f2bf981c47ff8a560e7fa8b2df9/research/hardy-pollock-sparse-radix-628-and-octahedral-transfer.md).
+
+For cubes append one of 1³,…,6³; x³≡x mod 6, so the same argument gives the interval [A+216,A+6(L−1)+1], of length 6L−220 when positive. In either case all summands remain distinct, and the length M intervals have the same absolute sublogarithmic term and cube-root index orders. Only the base bank, not the final bank with the extra residue-selecting summand, has fixed moments.
