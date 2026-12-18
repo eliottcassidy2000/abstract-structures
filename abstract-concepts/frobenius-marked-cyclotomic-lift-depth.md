@@ -1,0 +1,5 @@
+# Frobenius-marked depth of a cyclotomic obstruction
+
+A determinant gives the sum of valuations and mod-prime nullity gives the size of their positive support. Neither determines the lift tower. Over an unramified cyclotomic factor, multiplication by the comparison polynomial has one integer depth per Frobenius orbit. A ramified extension multiplies the depth by its ramification index but preserves the residue-degree gate.
+
+[Proof and model example](https://github.com/eliottcassidy2000/math/blob/5d5cff8c91ba093df042b496072da5b985a01462/research/prouhet-cyclotomic-norms-exact-witt-lift-depth.md): at (order,characteristic)=(7,2), profiles (2,2) and (3,1) have the same norm valuation and nullity, but the marked counts through precisions 1,2,3 differ. For the Chernick and Gloden stencils, norm valuation equal to one orbit degree forces exactly one residue layer, with no lift mod p squared. See [the 326-slot visibility atlas](./prouhet-sixth-moment-326-slots-frobenius-obstructions.md). No global shtuka or prime-weighted estimate follows.
