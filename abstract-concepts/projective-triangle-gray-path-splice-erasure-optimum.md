@@ -1,0 +1,5 @@
+# A three-path splice makes the projective triangle erasure bound sharp
+
+One flagged erasure in the full triangle alphabet needs K+1 fixed probes in even rank and K+2 in odd rank, for K equal to the phase dimension modulo linear gauge. The obstruction is circuit parity: every dependence among three-point rows uses an even number of rows.
+
+For the construction, remove one old triangle and put a cut Gray cycle in each of three new affine cosets. The cut labels are the three points of the missing triangle. Two connector triangles join the path ends. Outside the old space there is only one possible nonzero dependence, across all three paths, and the trace inside is literally the removed triangle. This rebuilds one spanning circuit and raises rank by two. One extra coset cycle handles the odd ranks. [Proof and puncture replay through rank nine](https://github.com/eliottcassidy2000/math/blob/4762f4c2ce2e59f6d825522c33edfa0cd18abcef/research/split-witt-triangle-erasure-hyperplane-splice-all-ranks.md). This is an abstract triangle register, not a new physical-board realization.
