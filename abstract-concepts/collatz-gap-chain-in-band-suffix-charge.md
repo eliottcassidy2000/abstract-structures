@@ -93,3 +93,15 @@ This bound is uniform in the unknown exit count. The same binary search works wi
     fail = 900*D*F >= (265*k−68*s)*S
      
 in the branch L<300. The guard for L≥300 remains unchanged. To see monotonicity, interpolate F(n,B) linearly on each sector of n/B. Its n-derivative is the active chord slope M, and F≤nM by convexity of C with C(0)=0. Increasing B can only lower F. Therefore log F decays with s at rate at least 1/n wherever F>0, faster than the new positive right side, whose log derivative has magnitude (17/75)/[(53/60)k−(17/75)s]. Beyond the search endpoint the found lower bound holds automatically. In exact replay the minimizing row is again (u,v)=(1,0). This still rules out shapes, not periods.
+
+## Nested height tiers: merge the excursion and image bounds
+
+[Littlewood's image count](https://github.com/eliottcassidy2000/math/blob/bd3b06bb66208cf6af286370466c8a84ca315a65/research/littlewood-collatz-suffix-and-image-height-combined-447.md) gives at least 2k−h−s in-band sites above 3m/2. They each save at least 1/3 of the minimum-height reciprocal cap. We do not need to decide if they are also high sources: charge them only an additional 1/3−1/5=2/15 after the preceding high-source allowance, whether they were counted there or not. The outside-band savings are still disjoint. The joint ceiling is
+
+    3 D F < (37/60)k + (2/15)h − (7/75)s.
+
+In the same exact search replace the small-L failure test by
+     
+    fail = 900*D*F >= (185*k+40*h−28*s)*S
+     
+(using ASCII subtraction in code). The minimum across the same 447 periods is **44,975,266,145,060** outside sites. The upper search guard and derivative argument remain valid. This is a different mechanism from the [110-return run bound](https://github.com/eliottcassidy2000/math/blob/6e810eacae2687cb22a9f8630183e685fc9b0bd3/research/heraclitus-collatz-110-return-runs-reciprocal-gap-budget.md), which gives a larger floor already; the value of this test is as a separable occupancy constraint for multiband gluing. Do not add the two reciprocal debits without checking overlaps.
