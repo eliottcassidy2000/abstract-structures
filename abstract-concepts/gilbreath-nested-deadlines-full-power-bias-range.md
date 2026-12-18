@@ -1,0 +1,15 @@
+# The 1/6 cutoff disappears: restart the clock at a first crossing
+
+In the depth-dependent longest-gap rule with proportions 1/2±c j^(−a), 0<c<1/2, **every 0<a≤1/2** attains the sharp nested cubic deficit ratio 3/[8(log 2)^3]. The upper half of this statement starts from [Hardy's range 1/6<a≤1/2](https://github.com/eliottcassidy2000/math/blob/main/research/hardy-gilbreath-nested-deadline-split-decay-phase-diagram.md). His deterministic mean-clock window pays for fluctuations accumulated from depth zero. Restarting at a *first crossing* removes those old fluctuations, with no assumption about its exit phase.
+
+## Conditioning and two subsequent windows
+
+Put H=log 2, and use the usual independent size-biased increments Y_j=−log(1/2±cj^(−a)). Fix 0<a<1/2 and choose 0<ε<min(a,1−2a). For final level T let τ be the first crossing of T−D, where D=T^(2a+ε). Conditional on the stopped past, τ is comparable to T (increments are bounded above and bounded away from zero), and the exact remaining distance x=T−S_τ is D+O(1). All subsequent increments are independent with their prescribed depth laws. Let m be the largest integer for which the conditional mean of their first m increments is at most x−T^ε. This m depends only on the stopped past; it is comparable to D and all its contributing depths are comparable to T, since D=o(T).
+
+The variance of that block is O(D T^(−2a))=O(T^ε), uniformly in the stopped past. With conditional probability 1−O(T^(−ε)), the residual distance after the block lies between T^ε/2 and 2T^ε. No earlier point can then have crossed T because all increments are positive. On every nonzero circular Fourier mode modulo H, each factor loses at least a positive constant times T^(−2a) in modulus for large T. Thus their product is O(exp(−c_k T^ε)) uniformly over the stopped past. The phase after the block is asymptotically uniform even when the stopped phase had arbitrary law.
+
+The remaining crossing requires only O(T^ε) steps on the high-probability event. Throughout that last window, replacing every increment by H changes any partial sum by O(T^(ε−a))=o(1), deterministically. Thus the exactly dyadic and actual crossing agree, except on a vanishing-probability boundary interval in the now-uniform phase, and the overshoots differ by o(1).
+
+## What transfers
+
+The overshoot tends to Uniform[0,H], exactly the input needed in [the capacity calculation](https://github.com/eliottcassidy2000/abstract-structures/blob/75891e775584f07bf4e78a17b30a3088cc6c0d5d/abstract-concepts/gilbreath-nested-deadlines-attain-universal-infimum.md). In particular the disappearance of the mass at an exact tie still gives the limit for every partially split batch. The case a=1/2 follows from the existing harmonic-variance argument. For a>1/2 the [retained phase and nonconstant capacity profile](https://github.com/eliottcassidy2000/math/blob/e31d7079533c55a5806a29f949ebc2c8e4cb6d10/research/riemann-gilbreath-nested-deadlines-square-summable-bias-obstruction.md) are the contrasting regime. No claim is made for zero decay (fixed split ratios) or actual prime gaps.
