@@ -27,6 +27,18 @@ The term δb_(k−1) is already known from δe_(k−1). The remaining polynomial
 
 The [actual append-51 proof](https://github.com/eliottcassidy2000/math/blob/14e9715b081344342f072af8fe663a4ba11ce1ab/research/gilbreath-last-receipt-full-lift-box-exact-reset-51.md) is a separate finite synchronization theorem for one genuine prime tape. The quotient here is for arbitrary drives and the probes are not claims about allowable actual prime gaps. It suggests a way to merge strip states before examining named future gaps, but does not claim further speedup on that proof.
 
+## An exact transition without rebuilding the strip
+
+The quotient has a simple closed update. Given old boundaries b_0,…,b_(k−1) and e_0,…,e_(k−1), start B_(−1)=x and compute
+
+    B_i = |B_(i−1) − b_i|       (0≤i<k).
+    E_i = e_(i+1)              (0≤i<k−1).
+    E_(k−1) = B_(k−1).
+
+Here B and E are the new left and right boundaries. To see this, put the drive in front of the old state. In each row of its extended difference triangle, the old triangle is still the entire segment to the right of the newly inserted first entry; each new first entry folds against b_i. Removing row zero gives the updated state. Thus the observable machine consists of one fold along the left boundary and one shift of the right output queue. If the future output is already pinned (as in an inverse carry cut), any proposed state whose right boundary disagrees with the next k−1 pinned heights can be excluded before considering arbitrary old input heights.
+
+This is a quotient of one *full* driven state. It cannot be substituted blindly for a window's exact overlap coordinates in the six-strip relaxation, because two equal output futures need not retain equal subwindow coordinates. One can use the right-boundary check as a pruning constraint, or use the full-state quotient wherever only the observed output remains in scope.
+
 ## Replay
 
 This checks the theorem for all states in {0,1,2,3}^k at widths 2 through 6, with alternating prescribed drive parities.
