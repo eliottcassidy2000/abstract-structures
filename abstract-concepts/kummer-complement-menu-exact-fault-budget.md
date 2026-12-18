@@ -1,0 +1,29 @@
+# An extra parity rival closes the pair-omission Kummer budget
+
+Let the supported primes be 3,p_1,...,p_n, where n≥3 and the p_i are distinct primes congruent to 3 mod 4 and different from 3. The target is the 3-exponent modulo L=6 product_i p_i. Allow one order type per pair {i,j}: its modulus is L/(p_i p_j). One can reuse an order type at distinct auxiliary primes, but rows and primes are fixed before faults. For t wrong and f erased complete reports, put D=2t+f+1.
+
+**Exact result.** With all pair-omission types admissible, the smallest parity bank has D ceil(n/2) reports. For the full marked exponent modulo L the same formula holds for n≥4, but n=3 costs 3D. A single-report counting argument only gives ceil(nD/2). For odd n, the stronger answer comes from one additional correlated rival. This extends [Littlewood's singleton-omission budget](https://github.com/eliottcassidy2000/math/blob/380cb96461b09c0d16a6a7209186bfc994b47afc/research/littlewood-gilbreath-kummer-mixed-order-minimum-physical-reads.md) in a different direction; it is not a result on the size of actual auxiliary primes or on prime runs.
+
+## Lower bound: add a global parity rival
+
+At top 2-adic depth one, the allowed rows (a,b_1,...,b_n) have b_k=a for k outside the omitted pair. Indeed the supported odd squarefree products with quadratic discriminant dividing the order correspond exactly to even subsets of the included primes; their orthogonal complement demands a constant bit there. Both omitted coefficients are free. This is the [even-order Kummer criterion](https://github.com/eliottcassidy2000/math/blob/645173cd8e90934dd90e3029de60ea9addb4af41/research/gilbreath-signed-shell-even-kummer-exact-obstruction.md).
+
+Work with differences (L/2)(1,y), y in F_2^n, so all odd-primary components are silent and the marked exponent differs. Unique decoding requires at least D differing raw entries for each such rival. If y is a coordinate vector, the row responses are a+b_k, and can be nonzero only at i,j. Each row distinguishes at most two of the n rivals, giving 2N≥nD.
+
+For odd n include y=(1,...,1), distinct from all n coordinate rivals. Its response is a+sum b_k = (a+b_i)+(a+b_j). Therefore the row's three relevant answers on rivals i,j,all are (u,v,u+v), which have total Hamming weight zero or two. Every one of n+1 rivals still needs D reads: 2N≥(n+1)D. This is a fixed-bank bound, not a test in which the row can be chosen after the noise.
+
+## Construction and the full odd register
+
+Choose ceil(n/2) omitted pairs covering all n companions. For even n use a partition into pairs; for odd n use disjoint pairs and one last pair through the remaining companion. For n≥4 the indicated cover has empty common intersection, so its moduli have lcm L. The n=3 exception is below. For the binary part choose a=1 in one row and a=0 in the rest. The compulsory included coefficients are then fixed. For each nuisance coordinate, use one row omitting it to correct its aggregate coefficient to zero. The sum is the marked unit row. For every odd prime divisor of L that is covered, select one full-order row containing it and set that prime component to a pure marked measurement. These assignments coexist by CRT and can be realized at distinct selecting primes by the Kummer criterion. Replicate the resulting bank D times, or each row D times, to tolerate the stated faults.
+
+**Important distinction: parity versus the full odd register.** The formula D ceil(n/2) for the *full* register applies as written for n≥4. When n=3, any two chosen pairs share one companion and can recover parity but not its odd prime tag. Nevertheless **the same lower bound is sharp for parity** at n=3. For full recovery with n=3, the three pair types must each have multiplicity at least D because each type is the only one containing its own complementary companion prime. Hence the full count is actually 3D. Take one read of each type, use the binary construction above over the three pair cover, and repeat D times. This gives the corrected scope: full count 3D for n=3 and D ceil(n/2) for n≥4; parity count D ceil(n/2) for all n≥3.
+
+## Even larger omission sets
+
+With size-k omission types, each row distinguishes at most k of the coordinate rivals. For odd n and even k, the added all-ones rival has response equal to the parity of the k answers, so the row still distinguishes at most k of the n+1 rivals. Thus parity requires N≥ceil(nD/k), strengthened to ceil((n+1)D/k) when n is odd and k is even. If k is even and divides n or n+1, this is sharp for parity: cover all n companions with n/k or (n+1)/k sets, respectively, and repeat the lifted clean bank. In the n+1 divisible case, use consecutive groups of k with just one repeated companion. The same optimum is full-register achievable whenever that cover can be chosen with empty common intersection of omitted sets. These statements concern the complete set of omission types with k<n.
+
+## Archive lenses
+
+- [Ternary tournament replay](https://github.com/eliottcassidy2000/math/blob/df5ae1208c752eded9348b39ec24dc8c25bf20b1/05-knowledge/results/ternary_tournaments_s20bc.out): ties change which path predicate survives. Here a third correlated rival is needed rather than adding a free copy of an old coordinate.
+- [August two-sort matching-logic audit](https://github.com/eliottcassidy2000/math/blob/70fa85057372bfa4aa43fe57577cdfe4cbf2b6cd/.scratch/matching_two_sort_referee_20260825/REPORT.md): one quantified mismatch empties an intersection; likewise one common omitted companion erases its odd tag from the entire bank.
+- [Bott and marked Chan–Pak continuations](https://github.com/eliottcassidy2000/math/blob/a68f25dff7103f848ff121a44df93837336339bc/05-knowledge/results/chanpak_bott_cayley_periods_20261115/BOTT.md): similar affine matrices lose native residue classes when the mark is forgotten. Full modular recovery here has an odd obligation not captured by a parity certificate.
