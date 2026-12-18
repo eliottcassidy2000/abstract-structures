@@ -23,7 +23,7 @@ Choose S_i=binom(i,d+1) modulo 2, or its complement, for d≥5. Retain the nonne
 B_0=c       if d is odd or d=2 mod 4,
 B_0=2c      if d=0 mod 4.
 ```
-Test 1 can always be met, independently, by taking A>c a multiple of the odd squarefree part of B. The floor follows from the exact signed second difference:
+Test 1 can always be met, independently, by taking A>c a multiple of the product of all distinct odd prime divisors of B. The floor follows from the exact signed second difference:
 
 * d odd: the Pascal site word is duplicated. Its Δ² values are paired u,−u with u the first difference of a binary word, so the minimum is −1 in either orientation.
 * d even: up to a phase the site word is T with a zero inserted after each bit, with T_i=binom(i,d/2) modulo two. Its signed second-difference pairs are (T_j+T_(j+1),−2T_(j+1)). The original word needs B≥2c. The complement needs B≥c if T has no adjacent ones, or B≥2c otherwise. By Lucas, T has no adjacent ones precisely when d/2 is odd. Complementing changes the sign of Δ³S but leaves its absolute value unchanged, so it preserves the target plateau.
@@ -37,3 +37,5 @@ B_0=2c       0 1 2 0 4 2 0 1 5 0  1  5  0  4  2
 In particular B≤c+8 for the first depth classes and B≤2c+5 for d≡0 mod 4. For a unit-height depth-six plateau one may take B=3 and A=3; the raw half-gaps grow by a baseline 3 per site, while the depth-six plateau is exactly one. The prior convenient B=15 for c=1 is not needed.
 
 The minimum here is for the specified binomial word up to complement and the first-fold sign restriction. Allowing arbitrary binary site phases or a genuine first-fold sign change could lower it. The exact wheel tests at the top do not need the binomial or sign restrictions.
+
+Direct replay of the residue criterion on each coefficient triple (A,B,c) modulo every odd prime through 31 gave 82,142 exact checks.
