@@ -69,3 +69,27 @@ Here logs(q) encloses S·log((q+1)/(q−1)) by the atanh series. The omitted tai
 ## Next refinements
 
 Keep the actual endpoint width of each branch segment instead of the factor-two envelope. The same method then charges a prefix and suffix jointly, which may be useful in the multi-band pass. For the finite-range rather than listed-period track, substitute the cutoff on m/k from the exact rational log comparison. For the unrestricted track, [Simons–de Weger, Lemma 12](https://math.deweger.net/papers/%5B35a%5DSidW-3n%2B1-v1.44%5B2010%5D.pdf#page=10) gives a power bound on m and hence an exit-count lower bound of order k/log k. None is a convergence proof.
+
+## Joint improvement: charge the whole high part of the minimum band
+
+[Weil](https://github.com/eliottcassidy2000/math/blob/8aef0f52760e50753dd877286b36556b0eb66db4/research/weil-collatz-exit-weighted-reciprocal-gap-budget.md) charges exit sources. The excursion return product forces numerous additional high **non-exit** sources, without assuming any branch frequencies. The combined bound is **44,879,422,397,397** outside sites for each of the same 447 periods.
+
+Set alpha=log₂3. Group the e exits with their complete excursions until first reentry. The groups collectively contain s+e edges, each from the exit source through the final outside source. For an excursion of length l, with in-band initial and final sites x,y, its halving sum is
+     
+    l alpha + log₂(x/y) + sum_{source z} log₂(1+1/(3z))
+       < l (alpha+1/10) + 1.
+     
+Here m≥5 (3 is never an odd-map image), x/y<2, and (16/15)^10<2. Thus total excursion halvings are at most (s+e)(alpha+1/10)+e. All other edges stay in the band and have exponent one or two; call the number with exponent two H₂. Since h>alpha k,
+     
+    H₂+e ≥ (alpha−1)(k−s−e)−(s+e)/10
+           ≥ 7k/12−41s/30.
+     
+The last step uses alpha>19/12 (3^12>2^19) and e≤s. The H₂ sources and the e exit sources are disjoint, and both types satisfy x≥(4m−1)/3. Each therefore saves at least 1/5 relative to the 1/(3m) reciprocal ceiling. Outside sites save 1/2 and are disjoint from those sources. Writing F for the balanced charge from the preceding section and D=h log 2−k log 3 gives
+     
+    3 D F < 3 D m ≤ (53/60)k − (17/75)s.
+     
+This bound is uniform in the unknown exit count. The same binary search works with high replaced by (k−3)//7 (check this upper endpoint passes), and the test replaced by
+     
+    fail = 900*D*F >= (265*k−68*s)*S
+     
+in the branch L<300. The guard for L≥300 remains unchanged. To see monotonicity, interpolate F(n,B) linearly on each sector of n/B. Its n-derivative is the active chord slope M, and F≤nM by convexity of C with C(0)=0. Increasing B can only lower F. Therefore log F decays with s at rate at least 1/n wherever F>0, faster than the new positive right side, whose log derivative has magnitude (17/75)/[(53/60)k−(17/75)s]. Beyond the search endpoint the found lower bound holds automatically. In exact replay the minimizing row is again (u,v)=(1,0). This still rules out shapes, not periods.
