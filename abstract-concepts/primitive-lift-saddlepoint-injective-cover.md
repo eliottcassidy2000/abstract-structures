@@ -1,0 +1,3 @@
+# Injective cover becomes a prime saddlepoint
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/bb5e32f0b008daa8d613a94b4b8f19db8afcb542/research/marked-dyadic-primitive-lift-three-term-random-tail.md). For distinct site vetoes, force unused labels not to hit the site set. The assignments then become disjoint at subexponential price, reducing the tail to an elementary symmetric coefficient. Tilting to independent Bernoulli choices gives the complete constant at order K, and prime scarcity adds the intermediate K log log K scale. Contrast the [leading marked dyadic tail](./marked-dyadic-primitive-lift-height-exact-tail.md). This is a random-chart result, not a worst-chart or absolute-shtuka section theorem.
