@@ -1,0 +1,3 @@
+# An oriented comparison is a prime-power cycle constraint
+
+A symmetric pair moment reduces the overlap to a reflection orbit. Keep an antisymmetric cubic to select the direction. The common phase exists iff signed edge labels close on cycles at precision 1 and at every prime-power layer. Connectivity in every such layer is exactly what determines the common chart up to global translation; the component count per layer gives the residual alias group order. This is a uniform shared-phase model with integer widths, not a claim about the arithmetic source. [Proof and integer replay](https://github.com/eliottcassidy2000/absolute-shtuka/blob/4a36c1947f86dbd9034b963d92ac2ced3a7fefe8/sources/project-zeros-oriented-cubic-prime-power-cycle-tests.md).
