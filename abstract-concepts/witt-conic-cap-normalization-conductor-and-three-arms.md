@@ -16,3 +16,9 @@ The normalization defect k[Sbar]/k[S] is this module shifted up by h, since mult
     z(1+2z)/((1-z)(1-z²)).
 
 Equivalently degree m has 3m/2 holes when m is even, and (3m−1)/2 when m is odd. These are counts of distinct missing profiles with the three charts still named, not dimensions of the original source carrier. The three arms come from the three facets on which the equal-lower-mark parity obstruction can persist.
+
+## Total profile count and the ring distinction
+
+At total degree m the cone has (m+1)^3 profiles with all three marks at most m. Otherwise the unique largest mark is m+j for 1<=j<=m; the two others can each be 0 through m-j. Thus the lattice-point count is (m+1)^3+3 sum_(i=1)^m i² and the normalization has degree-counting series (1+7z+4z²)/(1-z)^4. Subtract the missing-profile series above to get the degree-counting series of k[S].
+
+This nonnormal **support semigroup algebra** is not the actual tagged witness algebra: [the latter is normal by its valuation-ring description](https://github.com/eliottcassidy2000/math/blob/38c40ee27c9dbe9b00c3399363c6d9c07d049d6e/research/witt-conic-marked-normal-ring-with-parity-holes.md). In particular the formal monomial h here represents only a missing profile, not a missing Witt polynomial whose square was found.
