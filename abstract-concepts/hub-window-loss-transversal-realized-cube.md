@@ -1,0 +1,5 @@
+# Project the transversals, then realize their joint signatures
+
+An inconsistent short bank forces each marked shorter window of a long survivor to lose at least one expired guard in every obstruction core. That necessary hitting-set test does not specify which guards are lost at a given edge. At 18 returns, two signed single-block comparisons force prefix losses at 541 and 593, while the suffix always loses 677. Complementing each remaining one-phase box by the first failed coordinate keeps a union of boxes and makes witness search exact. Every one of the resulting eight signatures is realized, so there is no further logical constraint on these three flags. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/2ab5d6f544f3e542a6146f397d9c035cd153c94a/research/gilbreath-depth18-window-loss-complementary-edges-and-free-cube.md).
+
+Compare [eight-return signature cube](gilbreath-old-guard-window-signature-cube.md), which counts rather than just realizes its support. Both are wheel models.
