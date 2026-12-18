@@ -1,0 +1,5 @@
+# Selected symmetric reads as a projective coloring problem
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/eea58f4b2148b1a7dff973cdb74ca9f0b8d260ae/research/witt-symmetric-pair-marks-finite-field-clique-budget.md). In the full binary square-zero collision register, a coefficient order whose binary support is E reads the squarezero monomial on E. A k-uniform family of retained monomials fits in dimension 2^k exactly when it is representable by bases in one k-dimensional space. For pairs over F_q this is (q+1)-colorability; over F₂ a clique on four names already exceeds the individual budget. The exact binary clique thresholds through 14 labels distinguish linear, alternating-form and filtered witnesses.
+
+Adjacent: [full minimal generator orders](witt-truncated-symmetric-jet-minimal-read-generators.md), [top-only compression](witt-symmetric-collision-top-pairing-lucas-tensor-quotient.md), [named versus free monomial carry](witt-named-cut-versus-free-monomial-carry.md). Retention means nonvanishing, not matching all coefficient values or constructing a global comparison.
