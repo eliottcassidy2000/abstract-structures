@@ -1,0 +1,3 @@
+# A full base bank can be smaller than its enclosing hexagon
+
+The [exact ten-state cover threshold](https://github.com/eliottcassidy2000/math/blob/fe3aad422bc77745129163107892c935ec0d5cbe/research/artin-ten-state-cover-exact-rigidity-order.md) is harmonic order 2m: an asymmetric ten-row Fourier minor fits every translated residue hexagon at that order and forces all 10m² sheet masses. One order below, uniform sheets over a base H₁ sublaw use at most 7m² sites. The general full-hexagon embedding was sufficient but not necessary. This is a finite rank and support statement on inherited addresses, not a horizon result for moving supports.
