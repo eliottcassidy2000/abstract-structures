@@ -1,0 +1,5 @@
+# Affine signed cubes and graphic cut spaces
+
+A signed integer affine chart on a Boolean cube, bounded in {−1,0,1}, has at most two live bits in each coordinate. So its named binary support map is a graph cut map with one grounded vertex. [The exact converse and primitive realization](https://github.com/eliottcassidy2000/math/blob/c83f88572fe2ec36800c79e02a4ebfbde8481afb/research/signed-affine-boolean-lifts-graphic-cut-space-rigidity.md) build a lift for every coset of such a cut code. A single full odd check forces a cycle; the signed path is that cycle cut at ground. The seven Fano forms are a minimal-size obstruction in rank three: four vertices give only six different edges.
+
+This pinpoints the scope of [the existing path lift](https://github.com/eliottcassidy2000/math/blob/e8952b9d73f628a4fdd661e1f05bff7d8aa792b1/research/all-rank-odd-half-cube-signed-lift-path-boundary.md). Separate parity checks must share an incidence graph for an affine lift of this kind. Non-affine sign lifts, unrestricted integer banks, and global Frobenius or height comparisons are separate questions.
