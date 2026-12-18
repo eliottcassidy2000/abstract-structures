@@ -1,0 +1,3 @@
+# Gibbs weights can hide a hard marked register
+
+On matched blocks of a finite seam, local energies change the probability π of the missing common label, not the exact label alphabet. Conditional information is H(π), fixed-marginal total variation is 1−Σπ², and unrestricted right-repair total variation is 1−max π. [Proof](https://github.com/eliottcassidy2000/math/blob/3fe1fb08b82af2c20420526d4d4e14bd4b05275c/research/marked-markov-seam-weighted-gibbs-recovery.md).
