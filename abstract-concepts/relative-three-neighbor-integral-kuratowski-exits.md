@@ -1,0 +1,5 @@
+# Relative three-neighbor gluing: two exits, one integral frame
+
+[Exact drawing proof and crossing replay](https://github.com/eliottcassidy2000/math/blob/938d6e7f420afaf8b072d0ab77801532c83df73b/research/harborth-simultaneous-petersen-kuratowski-marked-integral-drawing.md): contracting five marked Petersen spokes onto fixed representatives gives K5; a different deletion/suppression gives K3,3. All three straight drawings achieve the minima 2,1,1 on one lattice, with all edge lengths integral. The union, including three new chords, still admits a relative three-neighbor elimination over the five fixed anchors. Rational-distance density pays the joint constraints. The new K3,3 crossing involves two shortcuts, not a surviving pair of originally crossed edges.
+
+Dictionary: fixed frame = named Pollock slots or the anchored marked comparison lattice; costly extra reads = newly straightened chords; sequential feasibility = an elimination order in the **union** of the constraints; geometry stays valid by open determinant signs. Neither isolated Reed-style repairs nor local congruence coverage controls global height.
