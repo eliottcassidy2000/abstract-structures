@@ -1,0 +1,3 @@
+# Cell sampling, missing phase, and Schur gluing
+
+[Proof in math/main](https://github.com/eliottcassidy2000/math/blob/09ccd72a4a41c267d8c8b3b0c75139e6589f4105/research/selberg-prime-cell-phase-space-sharp-threshold-and-endpoint-schur.md). Below the Selberg derivative threshold dρ=2, a Hankel wave packet cannot be recovered by any constant scattered across a single cell. At equality a shorter upper-only trace partition retains the logarithmic weight, and the joint dyadic operator is small by a Schur estimate even when its block norms are not absolutely summable globally. The endpoint prime lower counts and the manuscript's full arithmetic construction are separate questions.
