@@ -1,0 +1,3 @@
+# Signed reciprocal graph of an integral deletion lift
+
+Modulo two, short directed cycles govern precommitted deletions. Integrally, a second graph tracks pairs with nonzero reciprocal entries. Single and double deletion units force a signed degree equation in that graph, giving an even number of negative diagonal marks per component. Three deletion units force chords across reciprocal two-edge paths and constrain the products in every reciprocal triangle. [Proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/0fee43ad2e1cd402e54529a0e52874a66f1d025e/sources/witt-integral-three-erasure-reciprocal-graph-sign-rules.md). These are necessary constraints on a proposed integer lift, not a rank-eight construction.
