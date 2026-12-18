@@ -1,0 +1,5 @@
+# Blind wheel gluing: cyclic versus elementary abelian
+
+Two residue systems of the same cardinality can have different blind-sampler costs. The [cyclic prime-power proof](https://github.com/eliottcassidy2000/math/blob/73198d3228e724bae91ee3ad9aae8532d9c2a5fa/research/prouhet-blind-unit-weight-cyclic-prime-power-board-bound.md) puts all unit-weight survivor tests in the quotient by the full norm element, not in a single character quotient. Cyclotomic factor gluing raises the unavoidable power in the list size from max(h,d) for the elementary-abelian group to h+d−1 for the cyclic group, where d=ceil((m−s+1)/(p−1)). The cyclic bound is exact below p² effective groups, and admits a larger-range constructive upper bound.
+
+For three effective groups, 16 boards are necessary and sufficient mod 4, versus 8 over the additive field of four elements. Compare [the integer-versus-extension radix obstruction](prouhet-resultants-versus-integer-radix-obstructions.md): local observations at separated characters are weaker than an integral gluing condition. The physical realization of copies and the distribution on actual primes are separate questions.
