@@ -1,0 +1,5 @@
+# The same contact has two very different deletion fibers
+
+A 21-center, 19-mark eight-cube bank has one contact and must use a high-capacity 12-shore opposite a 9-shore. The possible opposite shores are a single orbit under the larger shore's stabilizer. Drop either endpoint of the contact and all 20 remaining centers become marks. Dropping on the 12 side gives an 11+9 code with a unique restoring center. Dropping on the 9 side gives a 12+8 code with eight restoring centers, exactly the full neighborhood of one named center.
+
+Thus the single-edge matching records the scalar mark cost, but forgetting the endpoint's shore hides the inverse degree. The separate [edit-distance census](https://github.com/eliottcassidy2000/math/blob/5ae11e41b486cc2b8fd756d6a52594998b0cf850/research/split-witt-eight-cube-frontier-edit-distances.md) says which optimum 20-code shapes can be extended without deletion; the [orbit replay](https://github.com/eliottcassidy2000/math/blob/fd394834168041a6ec9132029297daa927791f75/research/split-witt-eight-cube-single-contact-orbit.md) counts all parents for the two extendible types. This is for the eight-cube contact model.
