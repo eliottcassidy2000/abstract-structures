@@ -1,0 +1,19 @@
+# A second cycle cutoff for three-factor Pollock majority banks
+
+In the [three-factor majority rule](https://github.com/eliottcassidy2000/math/blob/2d5b082a9b049910d671f6089cf2e3583de916ea/research/pollock-three-factor-sentinel-cube-four-slot-tournament-test.md), mixed two-coordinate ties orient the edges of a complete tripartite graph on the magnitudes. A positive point has nonnegative sign score, so four-slot zero targets are exactly directed four-cycles. A directed five-cycle is also a five-slot zero target (opposite pairing at each factor). Here is a sharp additional graph classification:
+
+**An orientation of a complete tripartite graph has no directed 4- or 5-cycle iff each strongly connected component is either a singleton or a cyclic blow-up of a directed triangle.** This gives a direct ordered-block test. Without the five-cycle restriction the conclusion is false, even on five vertices.
+
+## Proof
+
+In any nontrivial strong component choose a shortest directed cycle. If its length is at least four, a chord between vertices two steps apart produces a shorter directed cycle in one of the two directions. Therefore all vertices two steps apart must be in the same part. This forces even length and alternation between two parts. If the cycle has length ≥6, vertices three steps apart then have a chord, again shortening it. So a shortest cycle has length at most four, hence is a triangle under the hypotheses.
+
+Inside the strong component choose a maximal cyclic triangle blow-up with parts A,B,C (all nonempty) and edges A→B→C→A. Take an outside vertex x in the part of A. It cannot have both b→x for some b∈B and x→c for some c∈C, since x→c→a→b→x would be a four-cycle. If it has mixed directions to B, say b₁→x→b₂, then every c∈C points to x by the previous test, and x→b₂→c→a→b₁→x is a five-cycle. Likewise, mixed directions to C force x→B and then a five-cycle. Thus x has constant directions to each of B and C. The only remaining profiles are a clone of A, a vertex dominating both sides, or a vertex dominated by both. Maximality excludes the clone. The same holds in the other two parts.
+
+Call the two remaining types sources and sinks relative to the blow-up. There cannot be an arc y→z from a sink to a source in different parts. Among the three cyclic arrows within the blow-up choose u→v with u not in z's part and v not in y's part (at most two arrows are excluded). Then y→z→u→v→y is a four-cycle. Consequently a sink cannot reach the blow-up or a source, and the blow-up cannot reach a source. Strong connectedness therefore excludes all outside vertices. The converse is immediate: any cycle stays inside its strong component, and in a cyclic triangle blow-up its length is a multiple of three.
+
+## The sharp five-vertex witness
+
+Use parts {a₁,a₂}, {b₁,b₂}, {c}. Between the first two parts use a₁→b₁ and the other three arcs from B to A. Set both aᵢ→c and c→both bᵢ. There is no directed 4-cycle: the bipartite A,B orientation is Ferrers, and any directed 4-cycle containing c would require a two-step path b→z→a with z in A or B, impossible because b and a belong to opposite parts. But a₁→b₁→a₂→c→b₂→a₁ is a directed five-cycle. Choosing one admitted mixed sign label per arc gives a zero sum and zero cube sum with five slots even though all four-slot zero targets are avoided. This witness can use nonzero magnitudes in CRT factors with at least two magnitudes on A and B; extra vertices may be adjoined as successive sink blocks.
+
+The graph theorem classifies the **sign-balanced** five-slot obstruction. It does not say that every actual five-slot solution of the ordinary and cubic equations must come from a graph cycle: the four-variable factorization does not extend to five unequal magnitudes. This distinction is the finite counterpart of the [Erdős 361 safe-set principle](https://arxiv.org/html/2612.28414v1#S2.SS2): changing the permitted completion changes the structure of the avoiding family.
