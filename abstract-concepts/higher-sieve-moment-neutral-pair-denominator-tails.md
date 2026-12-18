@@ -1,0 +1,5 @@
+# Neutral pairs in higher sieve denominator tails
+
+Group frequencies by their joint reduced denominator. In a centered moment, neutrality requires at least two nonzero coordinates at each active prime. The exactly-two sector supplies the leading Dirichlet pole: its coefficient is binomial(r,2) binomial(4m,2m) for the mth power of coefficients at order r. Centering excludes globally trivial characters, not locally trivial coordinates.
+
+[Sharp tail formula and constants](https://github.com/eliottcassidy2000/math/blob/0c28b60e7a69e5008a76714022090cc4ab25ae1b/research/ramanujan-higher-sieve-polyspectra-reduced-denominator-tail.md). For the third-moment surface the uniform tail is of order (log Y)^8/Y² for the quadratic chart and (log Y)^17/Y² for parallel twins. The tail has one sign at zero lags, so the uniform exponent is sharp. This gives the error of truncating the sieve benchmark, not an estimate of actual prime counts. Compare [CRT lag projection](https://github.com/eliottcassidy2000/abstract-structures/blob/main/abstract-concepts/positive-local-overlaps-and-crt-lag-projections.md).
