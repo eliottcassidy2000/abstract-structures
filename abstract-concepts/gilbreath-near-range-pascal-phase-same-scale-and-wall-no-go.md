@@ -1,0 +1,15 @@
+# Near-range phase survival does not need a second exponential loss
+
+Use depth d≥2, range R, apex A and deficit δ=R−A. Put C=binom(d−1,floor((d−1)/2)). The [sharp stability proof](https://github.com/eliottcassidy2000/abstract-structures/blob/ea1df68c3d7a9528b4ba9e2cbddc684b353acaa9/abstract-concepts/gilbreath-near-range-stability-exponential-sharp-base.md#exact-constant-the-central-pascal-coefficient) controls more than the first row. It controls distances to the original endpoints 0,R in **every** row by Cδ. Indeed, stop the same backward proof after h≤d steps; its bound only uses the fixed containing interval [0,R] and the top marked height, not attainment of either endpoint in the stopped row. The coefficient there is the central coefficient of row h−1 (and 1 at h=0), at most C.
+
+If R>3Cδ, label every cell low/high according to its nearer endpoint. The labels are unambiguous, and are an exact Pascal XOR triangle. Two equal parent labels give a child of size ≤Cδ. Two different labels give a child of size ≥R−2Cδ>Cδ; because the child is within Cδ of an endpoint, it must be high. The apex is high. No iterative forward perturbation estimate is needed.
+
+For the [stable renewal of near-range runs](https://github.com/eliottcassidy2000/abstract-structures/blob/cde01fd19338c77e482248ed8664d7218fd63c9a/abstract-concepts/gilbreath-near-range-runs-dyadic-renewal-stability.md), suppose N=d+L addresses, every deficit ≤J, and every local range exceeds max(N−1,3)CJ. Cluster addresses by chains of gap differences ≤CJ as in that proof. Each window label has its own endpoint component, these two components cannot merge because the diameter of any cluster is at most (N−1)CJ, and the present argument gives the required exact local Pascal phase. The same dyadic renewal and fixed-d,L prime-sieve bound now work with max(N−1,3)CJ in place of max(N−1,1+2^d C)CJ. For N≥4 the cluster diameter condition itself suffices. This removes a second exponential factor in the local phase condition; it is not a claim that the prime sieve constants are uniform in growing d or L.
+
+## A leading-wall first failure need not itself be near range
+
+The missing wall implication is false for arbitrary positive integer tapes, even for an exponentially delayed range ratio. For any d≥2 choose 1≤j<d and start with
+```
+x_i=1+binom(i,j)  (0≤i≤d),
+```
+then add 2 only to the last entry x_d. The unperturbed left edge is at most one at every depth: at depth 0 it is 1, for 1≤s≤j the row is binom(i,j−s), and thereafter all zeros. The final perturbation stays exactly +2 on the extreme right entry at every fold, since each unperturbed row is nondecreasing. It cannot reach the left edge before depth d. The perturbed apex at d is therefore 2, the first bad wall value, but its local range is binom(d,j)+2. With central j the apex-to-range ratio decays exponentially in d. This controls only the full anchored window: there can still be near-range witnesses in other windows or in rows closer to the failure. The synthetic tapes are not claimed to be consecutive prime gaps.
