@@ -1,0 +1,3 @@
+# A common gauge for generalized erasure charging
+
+Pointwise sparsity is not enough to add representatives. Here a signed Walsh cutoff and point-incidence inequality force every phase in a small erased subspace below N/6 point support. Three such representatives cannot sum to a nonzero linear gauge (weight N/2), so the entire small subspace has one linear point frame. Count named label multiplicities and canceled lines there. The exact price of the s-th erased dimension is sL−binom(s,2), with equality only on line-free s-point spans. [Proof and threshold](https://github.com/eliottcassidy2000/math/blob/11a6af2489668a7a06ad13aea22e55993accf5c2/research/split-witt-projective-triangle-generalized-erasure-weights.md).
