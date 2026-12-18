@@ -1,0 +1,3 @@
+# Preserve the marked crossing, not just the quotient
+
+Kintali's planar paid-arc strategy preserves cyclic boundary order. Petersen has one orbit of 60 ordinary optimal crossing schemes; each uses a four-edge matching. For each scheme the two perfect matchings avoiding all four edges preserve the same crossing independently in K₅ and make the other adjacent. Vertex deletion at a crossed edge's endpoint instead transports a single crossing to the K₃,₃ subdivision. The crossed strands can be made integral and straight if uncrossed edges may bend. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/e94bb43511971711dc6365b7b05ea6faea691132/research/harborth-petersen-marked-crossing-census-and-two-exits.md).
