@@ -30,3 +30,35 @@ Translate the entire strip by an arbitrary integer c, to model positive consecut
 For odd k ≥ 9, the base 2 is sharp *for this wheel alone*. Take c=1, prefix (2,4,5,2), and the reversed suffix. Both ends pass permanently: the interior edge colors begin 1,3 on either end. The four prefix half-gap residues are (0,2,0,0), sending scaled initial residue 2 to 1 without hitting 0. The four reversed suffix residues take 2 to 1 as well. At the k−8 free interior steps choose either safe landing except that the last must land at residue 2. Alternating parity remains available and gives exactly 2^(k−9) distinct tapes. No conclusion is made about the other prime wheels or about consecutiveness.
 
 The exact open obligation is no longer to reproduce a large cap-five boundary fiber. It is to use the true prime constraints *after differentiation*, or prove renewal of a binary-tail certificate on actual prime inputs. This wheel statement is about raw half-gaps and does not transfer unchanged after the first fold.
+
+## Addendum: the exact joint 3-and-5 growth base
+
+With one translate required to pass both wheels, the exact growth base (upper bound at all widths and sharp on odd widths) drops further to **2 cos(π/9) = 1.879385…**. This number is a growth rate, not a count of realizable prime blocks.
+
+The scaled cumulative residue belongs to S=(1,2,4,7,8,11,13,14) modulo 15. For c mod 15 and interior parity e, let M_e(x,y) be one if y=x+c+t mod 15 for some t in {e,e+2,e+4}, and zero otherwise. There are no parallel edges. Pair consecutive steps to obtain A=M_0 M_1, or M_1 M_0; they have the same characteristic polynomial by the determinant identity for AB and BA. For c≠5 the replay below gives ||A^j||_∞ < (7/2)^j for some j≤6, hence spectral radius <7/2. For c=5 the paired odd-even matrix has two separate two-state blocks with polynomial z²−3z+1 and one four-state block B on (2,7,11,13):
+```
+1 0 0 1
+0 2 1 0
+0 2 2 1
+1 0 1 2
+```
+Its characteristic polynomial is (z−1)(z³−6z²+9z−1). Thus the Perron eigenvalue is (2 cos(π/9))², by the triple-angle formula, and is larger than 7/2. B is connected in both directions as a directed graph and has loops, so standard Perron–Frobenius asymptotics apply without a periodic loss. The other two blocks have smaller radius. This gives the global upper bound on the number of tapes, even ignoring the ends; summing over the 15 translations and the eight allowed initial residues only changes the constant.
+
+For the matching lower bound use odd k≥9 and c=5. The prefix (2,0,1,4) takes scaled residue 1 to 13, through 8,13,4,13. The suffix (4,1,0,2) takes 2 to 14 via 11,2,7,14. Both already force the first change to be 1→3, as viewed from their own ends. Use (k−9)/2 odd-even pairs within B from 13 to 7. One final odd height 5 sends 7 to 2 for the fixed suffix. The number of possible middle words is the indicated matrix-power entry, of order (2 cos(π/9))^(k−9). Other primes and consecutiveness remain untested.
+
+Replay for the finite upper checks (exact integers):
+```js
+const S=[1,2,4,7,8,11,13,14];
+const M=(c,e)=>S.map(x=>S.map(y=>BigInt([e,e+2,e+4].some(t=>(x+c+t)%15===y))));
+const mul=(A,B)=>A.map(r=>B[0].map((_,j)=>r.reduce((s,x,i)=>s+x*B[i][j],0n)));
+for(let c=0;c<15;c++) if(c!==5){
+  const A=mul(M(c,0),M(c,1));
+  let v=S.map(()=>1n), ok=false;
+  for(let j=1n;j<=6n;j++){
+    v=A.map(r=>r.reduce((s,x,i)=>s+x*v[i],0n));
+    if(v.every(x=>x*2n**j<7n**j)){ok=true;break;}
+  }
+  if(!ok)throw Error(c);
+}
+console.log(mul(M(5,1),M(5,0)).map(r=>r.map(String).join('')).join('\n'));
+```
