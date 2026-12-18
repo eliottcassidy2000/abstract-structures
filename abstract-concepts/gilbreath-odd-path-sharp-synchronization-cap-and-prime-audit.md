@@ -46,7 +46,7 @@ function audit(N,lim) {
  const stats={};
  for(const [K,r] of Object.entries(caps)){
   const z=stats[K]=[r,0,0,0,0,0];
-  for(const [d,h] of heads)if(d>=r)for(let j=0;j<h;j++){
+  for(const [d,h] of heads)if(d>=r&&d<t)for(let j=0;j<h;j++){
    let k=j,E=[];for(let f=d-1;f>=r;f--){
     const left=A[f][k],right=A[f][k+1];
     if((left^right)%2!==1)throw Error("ancestry");
