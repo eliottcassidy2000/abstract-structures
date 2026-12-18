@@ -1,0 +1,5 @@
+# Row parity delays the first correction in a balanced carry wheel
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/a1d470eba3c8b718e3d95a1107ab4c105df90675/research/hardy-littlewood-balanced-even-blocks-sharp-pointwise-repunit.md). For 2h binary blocks and one globally balanced weight, reflecting a half makes the residue law an autocorrelation mixture. The carry row has just two terms: a binomial term and an alternating parity term of order 2h. The correction is therefore delayed to order L^(1−h), with coefficient the stationary carry's parity times a Gaussian moment. Four, six and eight blocks give exact leading constants 1/16, 1/108 and 17/12288. All lower saddle contributions are shared with the known binomial baseline and cancel without individually evaluating them.
+
+This improves a pointwise integer wheel estimate only, not the twin-prime indicators. Compare [the opposite regime of repunit resonance](fixed-histogram-repunit-orbit-total-variation.md) for biased or dilute histograms.
