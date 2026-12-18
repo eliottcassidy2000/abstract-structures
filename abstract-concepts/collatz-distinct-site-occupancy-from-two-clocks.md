@@ -1,0 +1,3 @@
+# Two clocks certify distinct odd sites, not just compatible phases
+
+The [0110 occupancy frontier](https://github.com/eliottcassidy2000/math/blob/92df636ad079350045630e5eab38a50465d280b7/research/collatz-0110-693-odd-height-occupancy-frontier.md) counts actual marked sites in forward and reverse histories. Positive-depth backward slopes have strictly negative ternary valuation; forward slopes have nonnegative valuation. This separates the lists before adding their occupancy profiles, rather than counting the same site twice. Under the 6.93 cap, the finite tests force 106 distinct odd sites and the sharp count tradeoff (42,10), (44,9), (46,8) for counts at least twice and four times the minimum. This is a local shape and finite-proof constraint, not a period exclusion.
