@@ -1,0 +1,7 @@
+# Cubical marginals: when one bit costs the same as the whole quotient
+
+A table of nonnegative masses on binary labels maps to its total and individual 1-marginals. This preserves whether the mass is concentrated at one label and forgets correlations: the two diagonal supports of a 2×2 table are the smallest hostile example. The continuous image is a cube pyramid.
+
+Do not infer that a linear report of the decision bit can use a sparser lattice than an injective report on that pyramid. Put the accepted endpoint at a corner of the lower of the two slices. Choose each corner sign from the displacement; the other endpoint is forced off the corners whenever the displacement comes from the pyramid with cap reduced by one. Thus every nonzero difference of the slightly smaller pyramid already flips the decision. This holds in all cube dimensions, and its exact limiting clock size is the corresponding critical lattice determinant for general finite abelian clocks.
+
+The square gives an elementary clock floor of 7/12 versus the 39/64 construction. The floor does not apply to unrelated folds or actual prime gaps. See [the proof and all-dimensional replay](https://github.com/eliottcassidy2000/math/blob/d46d2908da0e32871e1ee578476e49404b97cda1/research/gilbreath-cubical-marginal-defect-full-difference-body.md) and [the independent square boundary classification](https://github.com/eliottcassidy2000/math/blob/1b7cc31fdb4beddf904bfc37838a9b2e5d23c75d/research/gilbreath-square-margin-exact-forbidden-pyramid.md).
