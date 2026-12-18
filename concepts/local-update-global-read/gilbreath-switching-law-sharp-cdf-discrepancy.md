@@ -1,0 +1,24 @@
+# The switching-bit law differs most at the alternating address
+
+Let μ be the [cap-three switching law](https://github.com/eliottcassidy2000/math/blob/3247b95f0f6263e84320fdbce4f754e23db08965/research/gilbreath-cap-three-nondyadic-singular-scaling-law.md) on binary fractions and ν the independent law with one-probability 2/3. Before switching, μ takes each of three actions with probability 1/3: write 0 and stay, write 1 and stay, or write 0 and switch to ν. These measures are nonatomic: for ν this follows from its cylinder bound, and μ is a countable mixture with ν-suffixes. The [density proof](https://github.com/eliottcassidy2000/math/blob/c35cb578cd62b9ea63f2eefee9172098b2fca7bb/research/gilbreath-cap-three-density-relative-to-biased-bits.md) compares them on arbitrary events. Here we compare ordered thresholds.
+
+**Result.** The Kolmogorov distance is 3/8, with unique maximizer x=0.101010…₂=2/3. On the grid of mesh 2^(-m) the exact maximum is (3/8)(1−9^(-ceil(m/2))). The 1-Wasserstein distance is 1/4. In particular a single ordered threshold distinguishes the laws with success 11/16 under equal prior and optimal decision using that read.
+
+Put H_a=F_μ−aF_ν on [0,1]. The left and right child identities are
+```
+H_a(x/2)     = H_{a−1}(x)/3,
+H_a((1+x)/2) = (2−a+H_{2a}(x))/3.
+```
+For integer a≥3, the right child is nonpositive (H_{2a}≤1); the left maximum is positive in the continuum, by visiting leading zero cylinders with more than a−1 zeros. For a=2 the right maximum is max H_4/3, strictly below max H_1/3: H_4<H_1 at all x>0 by full support of ν, and H_1 has positive maximum. For a=1 the left maximum is at most 1/3, whereas the right maximum is 1/3+max H_2/3>1/3. Thus any maximizer of H_1 begins 10 and its tail must maximize H_1 again. The unique address is (10)^∞ and the maximum satisfies M=1/3+M/9. On the finite grids these branch comparisons hold weakly (max H_4≤max H_1, and each maximum is nonnegative at zero). The same recurrence M_m=1/3+M_{m−2}/9 holds for m≥2 with M_0=0, M_1=1/3. This needs no uniqueness on the finite grids. Optional exact replay: start with (μ,ν,pending) units (1,1,1) and split the triple (A,B,C) at each node into (A+C,B,C) and (2A−C,2B,C), with common denominator 3^m; scan sums of A−B. Replayed every threshold to depth 16.
+
+For the order needed to turn the maximum into an absolute Kolmogorov distance, couple with common independent uniform digits: pending μ writes a one only in the first third and switches in the last third; ν writes a one in the first two thirds. After switching use identical digits. Then X_μ≤X_ν in this coupling. The expected gap at digit i is (1/3)(2/3)^(i−1), so E(X_ν−X_μ)=Σ_i 2^(−i)(1/3)(2/3)^(i−1)=1/4. The monotone coupling attains this transportation cost; any coupling costs at least the absolute mean difference.
+
+**Local certificate.** For an observed prefix w of length m, the posterior pending probability is q_w=3^(−m)/μ([w]). After rescaling to the prefix interval, its μ-conditional suffix law is exactly q_w μ+(1−q_w)ν. Thus the largest conditional threshold discrepancy is 3q_w/8, uniquely two-thirds of the way into that cylinder, and the conditional Wasserstein distance in original coordinates is q_w 2^(−m)/4. If one replaces every suffix at depth m by independent ν digits while preserving the μ-prefix weights, the resulting global Kolmogorov discrepancy is exactly 3^(1−m)/8 (attained at two-thirds of every cylinder), and Wasserstein discrepancy is exactly 4^(−1)3^(−m). For the latter, integrate the conditional CDF discrepancy over each cylinder: μ([w])q_w is 3^(−m), and the widths sum to one.
+
+### Three archive starting points
+
+- The old [Collatz first-crossing staircase](https://github.com/eliottcassidy2000/math/blob/20cec8c624fc3f1a8363f78c6a040533f9385b4e/research/ramanujan-collatz-first-crossing-ferrers-signed-table-joins.md) distinguishes a pending boundary decision from a later meeting. The pending/switch distinction here gives a literal two-state certificate, not a Collatz transfer.
+- The [parity-constrained singleton-star median](https://github.com/eliottcassidy2000/math/blob/9596273ce66dae51264950d0f05c06fb1c488a34/research/mixed_prime_singleton_star_parity_constrained_weighted_median_20261214.md) organizes an extremal threshold by cumulative weights. Here the CDF difference, not a weighted absolute-deviation objective, is the quantity to maximize.
+- The March [Cayley-transform Mersenne ladder](https://github.com/eliottcassidy2000/math/blob/864c31d3a1cdfb05a7ba675c71ed477d2b97a781/04-computation/special_constants_s116f.py) uses powers to parameterize special binary addresses. Here an alternating dyadic address is selected by a strict two-step extremum recursion, not by numerical matching.
+
+The thresholds concern the synthetic gate-scale law, not the distribution of actual prime gaps.
