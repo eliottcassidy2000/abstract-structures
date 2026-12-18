@@ -1,0 +1,3 @@
+# One-port gluing on cactus constraint graphs
+
+Each block allows the four labels of an attaching vertex equally often, for either singleton or double type. Multiply block counts and divide by four per attachment. On cacti, mark any two sites of every odd cycle and lift exactly; articulations can pay several quotas at once. This yields a weighted linear-time optimum, explicit binary embeddings, and [proof with 2,560 checks](https://github.com/eliottcassidy2000/math/blob/80228bcdb964c5b3dd884eabfab5b1d5afe51f7a/research/split-witt-cactus-double-fiber-frontier.md). Local cube result, not arithmetic descent.
