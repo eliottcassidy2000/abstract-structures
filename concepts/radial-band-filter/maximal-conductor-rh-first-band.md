@@ -1,0 +1,3 @@
+# First spectral band of the maximal carry conductor
+
+The polynomial conductor preserves each named prime but delays its higher digits in the degree variable. Mellin expansion puts the result in dilated zeta log-derivative bands. All bands except the first are holomorphic strictly right of 1/2; at 1/2 the second gives a negative real pole large enough to dominate the first band's integrated critical-line oscillations under RH. This yields an exact one-sided degree test, not a proof of RH. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/9a0d16bb7c720207c112af688d6e7c4b4e5bafeb/research/integer-valued-triangle-integrated-conductor-rh-criterion.md).
