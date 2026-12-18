@@ -1,0 +1,5 @@
+# Residue check for the Bayes first-hit tail
+
+This corrects two auxiliary numerical bounds in the [first-hit tail note](https://github.com/eliottcassidy2000/abstract-structures/blob/24f5e128172629f60123dc8f063dcad45d3b9a22/concepts/local-update-global-read/gilbreath-prefix-bayes-is-first-hit-tail.md), without changing any identity. The degree-3-and-higher absolute tail need not be below .081 and the negative terms from degree 7 need not be below .001. Neither estimate is needed.
+
+At t=z and .674<z<.675, the absolute first nonconstant term of Ψ_z(z) is z³/(1−z)<.947. Each later term is smaller in absolute value than the previous one: their ratio at new degree j=2^k−1≥3 is z^(j+1+2^(k−1))/(1−z^j), at most .675^6/(1−.675³)<1. Signs alternate. Therefore Ψ_z(z)≥1−.947>0 throughout this interval, including at r, proving no cancellation. All payoff, finite-prefix, and residue formulas in the original note follow as stated.
