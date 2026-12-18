@@ -1,0 +1,3 @@
+# One odd probe per pair-blind component
+
+A nested shared-shift Gram splits into sign components. One signed cubic against the terminal grid recovers the sign on a marked row of each component. A two-row cubic cannot combine two unfixed components: on a Gram nonedge the coarser flip translates by a whole finer period. [Bernoulli formula and sharp read count](https://github.com/eliottcassidy2000/math/blob/814cdc52f6171f747682c01f10481996d5c9d77e/research/nested-grid-phase-signs-three-moment-complete-bank.md).
