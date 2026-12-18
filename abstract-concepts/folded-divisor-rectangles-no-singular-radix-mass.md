@@ -1,0 +1,5 @@
+# Folded divisor rectangles and no singular radix mass
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/e891419b6d9e40b94059adb513ef1565d14fd6b5/research/hardy-littlewood-folded-radix-rectangle-and-no-curve-mass.md). A switch replaces a large prime divisor with a small complementary factor but retains a named quotient-primality test. For distinct fixed marks the retained moduli have pairwise gcd bounded by their shift differences. The joint upper sieve charges one extra logarithm per switched prime, exactly offset by the corresponding original log weight.
+
+In the two-mark plane the only point where both retained moduli can jointly use the full available progression length is the double square-root seam. Elsewhere joint mass is bounded by rectangle area; the strip estimate rules out an atom at the seam. This separates an exact change of coordinates, a joint upper estimate, and the missing density or main term. Compare [pooled Chowla root labels](pooled-chowla-root-labels-and-moving-cuts.md): retain the named cuts until the bounds can be composed.
