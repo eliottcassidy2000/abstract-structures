@@ -49,3 +49,15 @@ This map has multiplicity n/n_c, at most |a−c|/d ≤ b−1. This follows by wr
 Use L=ceil(log_b(n+1)) transitions per block. A phase orbit with s active entries has at most 2s nonzero bounded carries, and its L-step carry word determines the initial phase to an interval of length b^(−L)<1/n. Thus there are at most (C_b(L+1)^2)^s such grid points; the all-inactive carry word only gives zero. For B=floor((k−1)/(L+1)) disjoint blocks, multiplication by successive powers of b permutes each grid. Hölder on the product of the B block penalties bounds the sum by the one-block sum with penalty exp(−c_b (r/k)B s), which is exp(−Ω_b(rs/L)). The resulting geometric series is O_b(exp(−c_b r/L)) once L≤c'_b r/log(r+2). Applying Fourier inversion on the fixed coset proves the relative estimate.
 
 The stronger estimate still does not reach power-sized moduli in the original integer scale. The [upper-sieve mass bound](https://github.com/eliottcassidy2000/math/blob/c9873eae392b0a9529e54487fe33eda1bf4661a1/research/hardy-littlewood-two-mark-small-crt-mass-bound.md) explains why even perfect prime estimates confined to this subpower range cannot carry the existing two-mark triangle test.
+
+## Sharpness at vanishing density
+
+The scale in r is sharp even with r/k→0. Adapt [the balanced resonance](https://github.com/eliottcassidy2000/math/blob/13f619c772f75e22d21c4127271648546246b512/research/hardy-littlewood-histogram-crt-nearly-exponential-range-sharp.md): set m=b^ℓ−1, k=ℓ² (ℓ equal blocks of length ℓ), and prescribe r=floor(cℓ log ℓ) ones, the rest zeros, for small fixed c>0. Then log m has order r/log r, but chi-square distance from the uniform law on the forced coset diverges.
+
+The ℓ frequencies b^j, 0≤j<ℓ, give distinct nontrivial effective modes and have equal magnitudes by cyclic rotation. Keep the last M=ceil(4 log_b ℓ) positions per block; the other positions affect the expectation by O_b(ℓ b^(−M)). The s=ℓM kept labels are draws without replacement with one-density ρ=r/k. Couple them to independent Bernoulli(ρ) draws by using the same uniform variable for the two conditional choices at every step. If S_i is the number of ones in the first i draws without replacement, the chance of a discrepancy at a step is the expected absolute difference between the two conditional probabilities. A union bound gives
+```
+Σ_(i<s) E|S_i−iρ|/(k−i) ≤ Σ_(i<s) sqrt(iρ)/(k−i) = O_b(log²ℓ/ℓ).
+```
+Here Var(S_i)≤iρ. A crude index-collision coupling is not small in this sparse regime; using the chance of changing the actual binary symbol is essential.
+
+For independent draws, the sum of squared phase distances in a single block is O_b(1), and −log|1−ρ+ρ e(x)|≤Cρ||x||² for ρ≤1/4. The product magnitude is therefore ≥exp(−C_b ρℓ)=ℓ^(−C_b c+o(1)). For c small, both discarded-phase and coupling errors are smaller than half that lower bound. By Parseval, the ℓ modes contribute ≫ℓ^(1−2C_b c+o(1)) to chi-square. This rules out uniform relative mixing beyond the scale proved above even for vanishing density. It does not show failure in ordinary total variation or a comparable barrier for a prime-weighted estimate.
