@@ -1,0 +1,3 @@
+# Value-basis exchange before overlap optimization
+
+[Proof for five triangle banks](https://github.com/eliottcassidy2000/math/blob/8fd9e92dda92bdb85a9144d3467ab31365a6b125/research/split-witt-physical-triangle-generalized-erasure-hierarchy.md). Vector majority selects one sparse gauge. Keep sites carrying a value basis: an extra site can cancel only comparisons also touching a basis site, but it exposes linearly many comparisons with no basis site. This forces independent named support in every optimum throughout a linear range. Deduplication changes the support count, not the exchange argument.
