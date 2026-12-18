@@ -7,6 +7,8 @@ The [uniform Fano multicover](https://github.com/eliottcassidy2000/abstract-stru
 
 Moreover an optimal bank always starts with the three lines through P. Thus in this heterogeneous family the optimal worst-case and clean-rival costs still fit in one algorithm, despite the [general prefix-cover obstruction](https://github.com/eliottcassidy2000/abstract-structures/blob/ac4b87047aaddc222b3e23cbda0a70eddca05b6f/abstract-concepts/marked-chart-clean-latency-multicover-frontier.md).
 
+[Euler’s parallel projective-plane result](https://github.com/eliottcassidy2000/math/blob/6f46f9124a797bfb1a450bf52862993979fbec07/research/projective-plane-line-multicover-uniform-and-one-hard-point.md) gives the dual budget-to-maximum-demand curve for every plane order. Inverting it at order two gives the same six-step staircase. The argument here exhibits the even-triple balance defect directly and gives an explicit optimal penciled prefix.
+
 ## The off-pencil balance penalty
 
 The three lines through P partition the six other points into three pairs. Call those three lines the pencil. Every line outside the pencil meets each pair once. Label the two points on each pair by 0 and 1 so the four off-pencil line types are 000, 011, 101, 110. For example, in the binary model take P=1 and pairs (2,3),(4,5),(6,7); the first entries XOR to zero, and changing an entry adds P.
