@@ -1,0 +1,5 @@
+# The second omission band includes odd deficits
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/5d3189337cc937c8ac4eceed7dcb4e08543d2f99/research/gilbreath-pair-xor-balanced-second-exact-omission-band.md). For balanced even shores of size s≥6 and mixed-odd cut distance 4s−4−t, the sharp omission count is st/2+t+2−s for every integer t from s−1 through floor((4s−4)/3). The omitted maximum-degree vertices form a complete bipartite block; the lower degrees are two below their shore maxima. At odd t the two leftover shores have different sizes. Add the extra vertex to an even number of cross omissions and reinsert a matching among its opposite recipients, balancing the degree increase without changing the required cuts. Even t needs only regular cross omissions between equal-sized residual shores.
+
+At 8+8 sites, odd deficit 9 means distance 19 and 81 queried pairs, sufficient and necessary for nine lies with no erasure. This is a balanced observation problem, not a claim that a particular prime list realizes each error pattern or that a specified width has that mask.
