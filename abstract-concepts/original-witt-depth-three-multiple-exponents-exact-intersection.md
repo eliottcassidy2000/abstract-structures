@@ -43,3 +43,13 @@ Indeed the c_e are distinct (e is nonzero mod p and 1/e distinguishes them). Thi
 Example p=5, k=20, l=100, V exponent zero. The three basis monomials are B², AB, A². Gates w_2≥125 and w_3≥225 leave precisely the line spanned by (A−c_2 B)(A−c_3 B); also demanding w_4≥325 kills it. This is an actual common same-sector intersection at three nondegenerate source exponents, not a model with unrelated copies of U.
 
 The [Fano numerator factor budget](https://github.com/eliottcassidy2000/math/commit/812ef5d62cf5d02d6c7a44618af9325d074f1f44) suggested expressing simultaneous named tests as prescribed polynomial factors. The [Gilbreath skyline](https://github.com/eliottcassidy2000/abstract-structures/blob/58adb9b78ab1ce8547322527645b1fb56875bc86/abstract-concepts/gilbreath-all-terminal-caps-last-hole-exact-skyline.md) suggests storing only the repeated breakpoints: here a capacity D and a multiplicity at each c_e. The [marked chart overlap](https://github.com/eliottcassidy2000/abstract-structures/blob/8a33fd70f2780c27e4195e0297bac41efaacd43d/abstract-concepts/witt-carry-generic-inseparable-descent-degree.md) warns that our fixed adapted chart is essential. The omitted e=1 or e≥p and the interaction of different matrices are not settled by this count.
+
+## Addendum: the original e=1 gate belongs to the same register
+
+At e=1 the center is simply the Witt product z_1 z_2. Its zeroth probe value starts at order 1 with residue z. Modulo t the first two higher coordinates are those of V(u,u',...)·z_2=V((u,u',...)·F(z_2)). Their residues are u z^p and a polynomial M_1 affine in u' with coefficient z^(p²). The positive-weight probes cannot change these residues (Witt addition commutes with reduction mod t). Hence w_1(U_1)=w_1(U_2)=0 and the earlier formula w_1(U_2)=(1−2)p² is deliberately not used.
+
+Nevertheless X has order p². The residue Z_1 of X/t^(p²) is M_1 z^(p²)/(u z^p)^(2p), transcendental over the same leading field. The leading coefficient of a base monomial in the block is a nonzero scalar times z^l u^k V^α Z_1^d_min (since M_1=Z_1 (u z^p)^(2p)/z^(p²)). The same independence of the different keys continues to prove no cross-block cancellation. Thus the e=1 condition simply adds the point c_1=0 and exponent
+```
+h_1=max(0,ceil((G_1−(l−p k+p²d_min))/p²)).
+```
+The dimension formula with the product Q_0 remains unchanged. In the actual w516496 parameterization, g_1=−Ts, so if T,s≥0 this gate is automatic; the formula is still exact for a standalone positive raw gate G_1. This leaves p-divisible e, repeated residues above p, and the crossing between different sector matrices outside the scope.
