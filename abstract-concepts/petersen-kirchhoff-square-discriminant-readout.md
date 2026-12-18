@@ -1,0 +1,3 @@
+# Kirchhoff square-discriminant readout
+
+[Proof in math/main](https://github.com/eliottcassidy2000/math/blob/3f5794376529caa7e1265ff4bff3d7c66efbed4a/research/petersen-five-vertex-energy-banks-rational-circulations.md). In the simultaneous Petersen/K6 energy chart the inverse is linear, but the data are not arbitrary weights. At each trivalent port a difference of two squared-current vectors has a binary Gram discriminant that is a rational square. A single mod-8 filter on primitive contrasts, together with two actual circulation orbit witnesses, shows exactly 30 five-vertex banks work on the full graph. This is distinct from the nine-vertex linear inverse and from two individual squared-edge reads in a marked-star subspace.
