@@ -1,0 +1,3 @@
+# Half-turn minimax for a positive simplex clock
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/d740201b3325201806e0656f8062d3d32feae9a6/research/integer-valued-triangle-artin-grid-exact-root-budget.md). Merge samples one coordinate pair at a time after projecting onto the corner response. For an entire short band, pairwise phase differences count the lost squared modulus; any nonconstant tuple has at least q nonzero pairs. A singleton outlier therefore attains the lower bound from the q+1 seams, so it suffices even in the full frequency bank. Independence imposes additive support spans and gives a strictly higher leakage floor.
