@@ -1,0 +1,3 @@
+# Favorable cutoff and deterministic height record
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/5f91e665cd14b09f7fe6abbdd986a50356a6805e/research/armstrong-wheel-height-records-prime-budget.md). For the signed third-shift wheel log ratio, a favorable collision costs log p in the factor budget and earns about 1/p. A fractional threshold relaxation forces the best score through log H for heights ≤H. Spare CRT completions permit averaging the adverse reciprocal cost; one need not find a prime in the completion progression. This matches the cutoff in the [limiting random rarity law](./armstrong-orientation-euler-law-sharp-deviation-tail.md), also with imposed fixed local residues. Not a theorem on actual prime triples.
