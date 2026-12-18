@@ -36,3 +36,21 @@ if(String(rem)!=="33974987789"||String(H.filter(h=>(rem[0]+BigInt(h))%53n===0n))
 ```
 
 This is a sharp finite selector and a refutation of primality within its whole specific inventory, not a refutation of the consecutive-prime target at spacing 150 or a claim about the prime-2 Gilbreath wall.
+
+## Minimal prime-veto bank at the sharp cutoff
+
+The original wheel {3,5,7,13} leaves 470 words. Among the additional primes up to 53, exactly six are needed to veto them all. There are twelve optimal choices; the intersection of all twelve is {11,17,53}. One is {11,17,19,23,29,53}. This counts named prime checks, not the count of words eliminated by each check separately.
+
+Append the following to the replay to check every one of the 2^11 subsets.
+```js
+const base=[...all].filter(n=>[3n,5n,7n,13n].every(p=>H.every(h=>(n+BigInt(h))%p)));
+const P=[11n,17n,19n,23n,29n,31n,37n,41n,43n,47n,53n];
+const C=base.map(n=>P.reduce((s,p,i)=>s+(H.some(h=>(n+BigInt(h))%p===0n)?1<<i:0),0));
+const count=m=>m.toString(2).replaceAll("0","").length;
+let best=12,O=[];
+for(let m=0;m<1<<P.length;m++)if(count(m)<=best&&C.every(z=>z&m)){
+ if(count(m)<best){best=count(m);O=[];}O.push(m);
+}
+const forced=P.filter((_,i)=>O.every(m=>m>>i&1));
+if(base.length!==470||best!==6||O.length!==12||String(forced)!=="11,17,53")throw Error("minimum bank");
+```
