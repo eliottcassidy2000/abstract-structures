@@ -1,0 +1,3 @@
+# Separate divisor location from signed multiplicity
+
+Smooth centering subtracts the principal pole without introducing a second spectrum that could cancel marked poles. For a meromorphic Artin factor, small integrated growth locates its net divisor but cannot distinguish central zeros from poles. Repair exactly the square conductor layer, then keep the named first Bohr response (or the real-part Poisson measure) to retain that sign. Squaring or autocorrelation loses it. [Proof](https://github.com/eliottcassidy2000/math/blob/52b29e99832891ae88fd29391f8cafe449247a8a/research/integer-valued-triangle-dedekind-direct-and-artin-signed-divisor-tests.md).
