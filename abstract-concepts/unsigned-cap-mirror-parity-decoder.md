@@ -1,0 +1,3 @@
+# Unsigned cap, mirror ambiguity, parity decoder
+
+In the six-gap Gilbreath skyline switch, the old last-height crossings hide a coordinate x. The common append sends x to max(x,q−1−x). The address of the maximum resolves the mirror in every case; if q is even the reflected coordinate has opposite parity, so the already known parity makes the cap alone invertible. At q=24 the twelve odd heights are in bijection with caps 12 through 23. This is an exact decoder on that one-coordinate integer family, with two actual prime endpoints, not an autonomous decoder for all receipts. [Proof](https://github.com/eliottcassidy2000/math/blob/22f43f11548e99265de1deaed773cfe398a453be/research/gilbreath-full-skyline-hidden-height-mirror-decoder.md).
