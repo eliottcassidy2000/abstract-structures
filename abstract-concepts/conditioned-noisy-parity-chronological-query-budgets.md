@@ -1,0 +1,3 @@
+# Earliest deadlines can admit much smaller feedback banks
+
+Supply the product fiber before the first parity read. Keep a mask of remaining candidates at each remaining-error count, and process physical times in order. Fixed menus must cover all unlike pairs, while feedback can choose later separating phases from the updated fault state. On width 52, one lie needs seven adaptive instead of nine fixed reads by the earliest deadline 26; two lies need twelve instead of fifteen by deadline 28. These are costs on supplied parity fibers, not unsigned-prime recovery. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/9aa34c538fdba1a9a88e2466037f255af819320c/research/gilbreath-width52-conditioned-noisy-adaptive-cost-at-first-deadlines.md).
