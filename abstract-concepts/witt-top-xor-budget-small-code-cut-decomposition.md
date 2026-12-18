@@ -1,0 +1,3 @@
+# Separate a hidden parity trade from the common distance cost
+
+For four through eight named words, peel off the two differing full-parity banks, then pay the remaining separation with a shortest ordinary binary code. Balanced cuts, parity of target distances, and short simplex/cut templates give the exact residual width. [Proof and formulas](https://github.com/eliottcassidy2000/math/blob/cd7f0921c94540b0bfce959760199e1a3188eb64/research/split-witt-top-xor-budget-four-through-eight-names.md). Reports must include every proper anchored XOR, not only the pair table for more than four words. This is finite cube comparison, not arithmetic gluing.
