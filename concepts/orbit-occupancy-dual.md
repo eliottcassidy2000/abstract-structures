@@ -1,0 +1,3 @@
+# A fractional orbit average preserves occupancy capacity
+
+Averaging a distinct integer set over a group retains an occupancy fraction in [0,1] on each orbit. A signed linear test bounds all orbit fractions by their positive gains even if they cannot be rounded compatibly. Its slack then sharply limits which full orbits can flip from their preferred occupation in a group-invariant bank. [Seven-cell Fano example](https://github.com/eliottcassidy2000/math/blob/7cc686f9f3531dde1d3fedb1df72081b3cc97520/research/septenary39-distinct-scale-forty-and-universal-upper.md).
