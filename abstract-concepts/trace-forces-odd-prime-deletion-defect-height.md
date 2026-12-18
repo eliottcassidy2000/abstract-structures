@@ -1,0 +1,3 @@
+# Integral trace prices a forced deletion defect
+
+[Proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/507ecf313cc0ea3f4b4142c6520bc81a9c680352/sources/witt-finite-prime-deletion-defect-sharp-tradeoff.md). If every single-deletion determinant is 1 mod odd M, the diagonal trace deficit is rank/M. Distributing that integer deficit over B defective names forces maximum determinant height M ceil(rank/(MB))−1. A rank-one complement realizes the optimum for prescribed diagonal residues. For M≥5 the minimum product cost is rank−1; modulus three has one strict small exception. A full local orientation and higher erasure minors can only strengthen these constraints, and are not preserved by the extremizer.
