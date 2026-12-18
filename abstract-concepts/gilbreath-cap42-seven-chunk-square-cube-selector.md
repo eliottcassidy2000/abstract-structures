@@ -48,3 +48,44 @@ if(F.size!==88895||R.size!==3949||Math.max(...[...R.values()].map(X=>X.size))!==
 ```
 
 This is exact integer coverage of a selected family, not uniform mixing of its full fiber or a consecutive-prime realization. For the actual Gilbreath target the prime-2 wall is unchanged.
+
+## Just the nine eligible starts: six chunks, sharply
+
+If only the nine wheel-eligible starts matter, the exact budget drops to **six chunks**, still with a common frozen two-chunk suffix. For the upper bound use suffix 1467 (the two base-64 digits are 59,22) and the joint inventory of (2,3,7,41). Permissions on the top chunk are the same as before. With up to three upper chunks, enumerate every padded joint inventory; for each inventory try all valid shifts that would hit the first eligible residue. No translated support hits the remaining eight simultaneously, even if leading restrictions are ignored. The suffix range is exactly odd S≥1 with S+294<4096: the search is within the carry-separated model, not an exclusion for a varying or overflowing suffix.
+
+The code below can be appended to the preceding replay. It reuses its shifts, packed histogram weights, and legal residues.
+
+```js
+function short(n,trimLeading){
+ const F=new Map(),P=[],mod=x=>(x%4095+4095)%4095;
+ const masks=[];for(let m=0;m<1<<n;m++){
+   const I=Array.from({length:n},(_,i)=>i).filter(i=>m>>i&1);
+   if(I.length===(n>>1))masks.push(I);
+ }
+ function gen(a,z){
+  if(P.length===n){
+   if(!F.has(z))F.set(z,new Map());const R=F.get(z);
+   for(const I of masks){
+    const E=P.filter((_,i)=>!I.includes(i)), O=I.map(i=>P[i]);
+    if(trimLeading&&((n%2?E:O).at(-1)<16))continue;
+    const hi=[];for(let j=0;j<E.length;j++){hi.push(E[j]);if(j<O.length)hi.push(O[j]);}
+    const U=hi.reduceRight((t,x)=>64n*t+BigInt(x),0n);
+    R.set(Number((4096n*U)%4095n),U);
+   }return;
+  }
+  for(let i=a;i<64;i++){P.push(i);gen(i,z+w[i]);P.pop();}
+ }
+ gen(0,0);return F;
+}
+const mod=x=>(x%4095+4095)%4095;
+for(const R of short(3,false).values())for(const x of R.keys()){
+ const S=mod(legal[0]-x);
+ if(S%2&&S+Math.max(...shifts)<4096&&legal.every(t=>R.has(mod(t-S))))throw Error("smaller bank");
+}
+const id=[2,3,7,41].reduce((t,x)=>t+w[x],0),F4=short(4,true).get(id),S=1467;
+const W=legal.map(x=>4096n*F4.get(mod(x-S))+BigInt(S));
+if(W.some((n,i)=>Number(n%4095n)!==legal[i]||n<64n**5n||n>=64n**6n))throw Error("short bank");
+for(const h of shifts)for(const b of [4n,8n])if(new Set(W.map(n=>hist(n+BigInt(h),b))).size!==1)throw Error("short hist");
+```
+
+This refinement makes the cost of complete coset coverage explicit: the seventh chunk is not required to hit the nine admissible starts.
