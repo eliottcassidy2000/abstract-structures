@@ -1,0 +1,3 @@
+# One named chart across many primes
+
+At one sufficiently large prime a symmetric Pollock menu can lose two named charts, or three only on a Schur triple. Across r primes, the additional loss depends on disjoint triple packing, not the number of triples. This gives exact budget e+2r+1 with e erasures, and sharp minimal integer center height 2e+4r within symmetric charts of minimum count. This is the fixed-menu companion to choosing a new CRT scale and says nothing about positive offset height. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/e0319923ac818349fcf81ced00df1bfc2925788c/research/pollock-one-physical-chart-crt-prime-budget-and-schur-packing.md).
