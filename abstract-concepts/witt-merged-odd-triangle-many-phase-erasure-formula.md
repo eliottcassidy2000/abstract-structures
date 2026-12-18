@@ -1,0 +1,19 @@
+# Many-phase erasures after merging odd-prime triangle reports
+
+In the [ordered bank](https://github.com/eliottcassidy2000/absolute-shtuka/blob/0924663e2ed2ea9d27e49517ae3a5cd4166587a4/sources/littlewood-odd-prime-triangle-generalized-erasure-sum-free.md), minimizing erasures for a subspace disallows all sums in its coordinate support, including doubles. The [merged two-phase calculation](./witt-projective-odd-triangle-second-shell.md) removes the doubling restriction at large characteristic. Here is the corresponding higher-dimensional law, with a sufficient (not sharp) size range.
+
+For p odd, N=p^r≥48(s+1)^2, the least number of distinct projective rows that must be erased to hide an s-dimensional phase subspace is
+```
+s D − 3 binom(s,2),     D=(3N−3)/2 if p≥5, D=(3N−7)/2 if p=3.
+```
+Every minimizing phase space consists of independent changes at a fixed set S of s nonzero points, modulo linear phase. For p≥5 the criterion is that S has no sum a+b=c with three distinct points; doubles are allowed. For p=3 there is also no antipodal pair. On arbitrary such coordinate supports before taking the minimum, the exact number of required reports is the displayed value plus the number of merged three-position rows supported inside S, plus twice the number of antipodal pairs in S in characteristic three only.
+
+## Proof
+
+The union of rows seeing a coordinate support has an exact inclusion-exclusion through three roles. Each point hits D rows. Each pair hits three shared rows, except in characteristic three for an antipodal pair, which hits one. Each genuine row with three points of S adds one back. This proves the formula on coordinate spaces. A set attaining the lower value always exists in the stated range. If a linear functional has enough points on its fiber at 1, use s of those (no sums or antipodes). Otherwise p is large since N/p<s; choose all s with first coordinate in the interval p/3<a<p/2, which has at least p/6−1 values and avoids sums and opposites.
+
+To prove arbitrary subspaces cannot do better, regard a basis as one vector-valued phase. Its failed report positions are exactly the union needed to hide that whole space. Write U for their number in the ordered bank. If merged erasures are at most the candidate optimum, then U≤(3s+1)N: use multiplicity at most two away from merged antipodes, and at most N−1 extra incidences from those antipodes. With the stated size bound, ε=U/N²<1/12. The [majority argument](https://github.com/eliottcassidy2000/absolute-shtuka/blob/664ef588335336f77906d8a9f65f56b287761ea8/sources/split-witt-odd-prime-triangle-distance-sharp.md) also applies to vector values: compare whole-vector atoms, and the same difference identity makes their most frequent values a common linear gauge. Its corrected support has h≤εN/(1−2ε)≤(6/5)(3s+1)<4(s+1). Necessarily h≥s, because the coordinate functions of the vector phase represent independent classes.
+
+Every merged row meeting that support in exactly one position must fail, even if its lone coefficient is 2. Counting point and pair incidences gives at least hD−6 binom(h,2) such rows (a row with two incidences contributes zero to this lower bound, and a row with three contributes a negative number). If h≥s+1 this is greater than sD: indeed D>48(s+1)^2 while 6 binom(h,2)<48(s+1)^2. Here the contradiction only uses W≤sD. Thus h=s; the s independent phases span the whole space of changes on those s points, and inclusion-exclusion proves the claimed equality and criterion. This is a statement about the full projectively deduplicated finite bank, not a cross-prime comparison.
+
+For example, at N=729, p=3, hiding only three dimensions is inside the proved range and needs 3·1090−9=3261 erasures. At p≥5, even the set {a,2a} is admissible when p≥5 (the only rejected relation would need three distinct points); this is the simplest separation from the ordered optimum.
