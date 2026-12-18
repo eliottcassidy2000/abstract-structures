@@ -23,3 +23,28 @@ Suppose an accepted y has the same moments as x. Set F(t)=∏_(y_i>0)(t−t_i)^2
 Take for instance t_i=i. Each moment is a nonnegative integer bounded by a constant times T. Choose an integer radix B exceeding all moment maxima, encode them by Σ_a B^a M_a, and reduce mod any odd integer bigger than the largest encoding. This is a linear homomorphism, has no wrap on the legal simplex, and has alphabet O(T^(2k+1)). Applying the [odd-order Kummer realization](https://github.com/eliottcassidy2000/math/blob/4bb8b86a47720eb2d607e9252ed669e488fc3cf5/research/hardy-gilbreath-signed-shell-odd-kummer-sign-readout.md) realizes this cyclic report at one auxiliary prime, with unmarked primes killed. This does not bound the size of the auxiliary prime.
 
 **First new case:** when d=4 and r=3, the report size is cubic rather than quartic. The three moments are mass, first moment and second moment on four fixed sites. Here the exact decision is M_0 M_2−M_1²=0, including the all-zero excess vector; the identity Σ_(i<j) x_i x_j(t_i−t_j)^2 proves it directly. The lower bound already holds on any three of the four sites. This is a finite wheel-phase readout, not an estimate for consecutive primes or a Gilbreath proof.
+
+## Four pins: square marginals and a finite cyclic read
+
+[Shannon](https://github.com/eliottcassidy2000/abstract-structures/blob/eba477b6687058b5d929f70781daae59fb35ca9b/abstract-concepts/gilbreath-multiface-threshold-sparse-moment-exponent.md) and [Littlewood](https://github.com/eliottcassidy2000/math/blob/a21a0c085507a72c5b02dbe49e14daed80378b0b/research/littlewood-gilbreath-all-face-threshold-report-exponents.md) independently obtained the exponent. There is a particularly small three-coordinate carrier for four pins. Arrange x_1,x_2,x_3,x_4 as the entries of a 2×2 matrix in row-major order. Report its total mass, second row sum, and second column sum. The matrix has at most one positive cell iff each marginal is concentrated at one address (or the total is zero). The reports for the diagonal matrix with both diagonal entries 1 and the opposite-diagonal matrix with both opposite-diagonal entries 1 are identical: for support (2,3,5,7) these correspond to products 14 and 15. Both reject. Thus the geometric projection intentionally loses information that a full decoder would need.
+
+With weights log(2,3,5,7) and product cap 10,000, an odd cyclic quotient of order 415 suffices. Its report is
+```
+x_1 + 18 x_2 + 494 x_3 + 511 x_4 (mod 415).
+```
+It comes from weighting the total by 1, second column by 17, and second row by 493. Exact integer enumeration gives 338 legal exponent vectors: 31 accepted and 307 rejected. The accepted residues are
+```
+0–13, 18, 36, 54, 72, 79, 90, 96, 108, 126, 144, 158,
+192, 237, 288, 316, 384, 395.
+```
+None of the rejected vectors meets this set. The following finite check uses multiplicative recursion instead of floating log comparisons. No optimality claim about 415 is made.
+```js
+const p=[2,3,5,7], a=[1,18,494,511], ok=new Set(), bad=new Set();
+let A=0,B=0;
+function go(i,n,z,k) {
+ if(i===4){if(k<=1){A++;ok.add(z%415);}else{B++;bad.add(z%415);}return;}
+ for(let x=0;n<=10000;x++,n*=p[i])go(i+1,n,z+a[i]*x,k+(x>0));
+}
+go(0,1,0,0);
+if(A!==31||B!==307||ok.size!==31||[...ok].some(r=>bad.has(r)))throw Error("collision");
+```
