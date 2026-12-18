@@ -1,0 +1,5 @@
+# Shielded maximum lifetime as a renewal read
+
+The boundary can be deterministic while the maximum extinction time has a sharp random law. In a dyadic shield, middle symbols separate independent runs of extreme symbols. Each run's lifetime is the last nonzero Pascal index plus one. Fair extreme bits give a geometric lifetime tail with an exact coefficient. Biased bits pull out an XOR over the high submasks of the depth, and the late-life coefficient changes at a binary carry. This is not prime-conditioned behavior.
+
+[Proof, generating function and replay](https://github.com/eliottcassidy2000/math/blob/6f6d66644386afbbb9ecd8f4d81d2fb583a72f1f/research/gilbreath-dyadic-shield-extinction-renewal-digit-phases.md). [Dyadic safe shields](./gilbreath-sharp-dyadic-shields-persistent-extremes.md). [Exact first contacts](./gilbreath-odd-contact-reset-flip-and-extreme-clock.md).
