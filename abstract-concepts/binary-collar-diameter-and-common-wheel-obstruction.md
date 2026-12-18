@@ -1,0 +1,3 @@
+# Binary collar diameter and a common wheel obstruction
+
+The known prefix of powers of two makes inverse-fold candidates a single full arithmetic progression. It realizes the minimum possible diameter for a full binary fiber at fixed residue precision. The same progression is an obstruction to a common wheel phase: the variable prime offset exhausts each odd prime up to the fiber size unless that prime divides the scale. At widths r+1 a power of two, the parity projection forces all completions to have their first zero at the apex, despite the exact exponential gap-reconstruction budget. [Proof and scope](https://github.com/eliottcassidy2000/math/blob/a74e85ada26ec7eab7e99b1dd613fc6c7beab803/research/gilbreath-balanced-collar-powers-two-optimal-height-wheel-cost.md).
