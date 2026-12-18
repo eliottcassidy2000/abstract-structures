@@ -22,3 +22,49 @@ if(cut.join()!=="19,18,17,19")throw Error("11-wheel");
 ```
 
 **Archive connection.** The [phase-bearing Pascal strip](./gilbreath-dyadic-stride-drive-exact-crossing-decoder.md) separates phase from period. Here the phase shifts the exact next-prime cutoff even though the period advance is fixed, and a CRT bit never substitutes for the underlying primality/adjacency conditions. For positive lower first-row height a, two half-gap moves have displacement of magnitude c or c+2a. With c≥H/2 these move between lower and upper halves; every four moves have displacement 0 or ±2a. Keeping that stride lattice might allow a similarly cheap cycle analysis beyond the zero rail.
+
+
+## The full two-height 3×5×7 wheel also first cycles at cap 72
+
+An exhaustive finite-state check allowing *all* lower heights a shows there is no cycle at any cap H<72 in the high range c≥ceil(H/2). At H=72 there are exactly two parameter pairs that admit cycles, (a,c)=(0,39) and (1,37). For the positive rail a literal repeated half-gap word is (71,33,34,72), with first differences (38,1,38,1) cyclically. Its prime-step period is again 420. On adding 11, its four phases permit respectively 18,21,20,19 gaps, so this named repetition lasts at most 21 gaps. This does not give a 3×5×7×11 bound for all positive-height words.
+
+At H=71 the longest wheel-admissible word has 40 gaps. The bound refers to that cap and the active high range; raising H changes the lower cutoff on c, so monotonicity in H cannot replace the all-cap test.
+
+For replay below, a state is (r,h,s), with r the current prime residue, h the half-gap being used, and s the phase of the magnitude for the next gap change. A transition first checks the endpoint r+2h, then takes h±(a+sc) and toggles s. The initial state is freely chosen among all r coprime to the wheel. A repeated state on the current recursion stack is exactly a repeatable word; otherwise cache the length of the longest extension.
+
+```js
+function firstCycle(P,Hmin,Hmax){
+ const W=P.reduce((a,b)=>a*b,1), R=Uint8Array.from({length:W},(_,r)=>P.every(p=>r%p));
+ let values=[];
+ for(let H=Hmin;H<=Hmax;H++){
+ let loops=[], B=new Int16Array(2*(H+1)*W), se=[], max=0; 
+ for(let c=Math.ceil(H/2);c<H;c++)for(let a=0;a+c<H;a++){
+ B.fill(-2);let wit=null;
+ function f(r,h,s){
+  const i=(s*(H+1)+h)*W+r,v=(r+2*h)%W;
+  if(!R[v])return 0;
+  if(B[i]===-1){wit=se.slice(se.findIndex(x=>x[0]===i)).map(x=>x.slice(1));return Infinity}
+  if(B[i]>=0)return B[i];
+  B[i]=-1;se.push([i,r,h,s]);let k=1; const D=a+(s?c:0);
+  const g=h-D,j=h+D;
+  if(g>=1)k=Math.max(k,1+f(v,g,1-s));
+  if(k!==Infinity&&D&&j<=H)k=Math.max(k,1+f(v,j,1-s));
+  se.pop();if(k!==Infinity)B[i]=k;return k;
+ }
+ let m=0;
+ for(let h=1;h<=H&&m!==Infinity;h++)for(let r=0;r<W&&m!==Infinity;r++)if(R[r])for(let s=0;s<=1&&m!==Infinity;s++)m=Math.max(m,f(r,h,s));
+ if(m===Infinity)loops.push({a,c,wit});else max=Math.max(max,m);
+ }
+ values.push([H,max,loops]);if(loops.length)break;
+ }
+ return values;
+}
+const z=firstCycle([3,5,7],2,72);
+if(z.length!==71||z.at(-2)[1]!==40||z.at(-1)[0]!==72||
+ z.at(-1)[2].map(x=>x.a+":"+x.c).join()!=="1:37,0:39")throw Error("cycle bracket");
+const g1=[71,33,34,72], p1=[0];
+for(let j=0;j<100;j++)p1.push(p1.at(-1)+2*g1[j%4]);
+const a1=g1.map((_,s)=>Math.max(...Array.from({length:11},(_,r)=>
+  p1.findIndex((_,j)=>((r+p1[j+s]-p1[s])%11)===0)))-1);
+if(a1.join()!=="18,21,20,19")throw Error("second 11-wheel");
+```
