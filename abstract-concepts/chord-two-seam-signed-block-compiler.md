@@ -14,9 +14,9 @@ Setting all flags equal to 1 gives the actual two-seam Hamilton count. Since the
 
 Let distinct marked edges meet at x, with their other endpoints y<z, and assume z−y≥2. The coefficient of their joint flag is
 
-    +2^(z−y−2),   if y<x<z;
+    +2^(z−y−2) + [z−y=2],   if y<x<z;
     −2^(z−y−1),   if x<y or x>z.
 
-Indeed the only candidate blocks are (y,x,z) and its reversal. The increasing endpoint order is impossible as at least one free vertex would lie between y and z, except when y<x<z and z−y=2. The descending endpoint order lets each free vertex between y and z choose either gap, giving the displayed powers. The sign is positive when both selected moves within the descending block are backward, and negative when exactly one is forward. For the exceptional case y<x<z and z−y=2, the exact coefficient is 2 rather than 1 because both orders contribute one. Thus the displayed formula in the middle-pivot case applies for z−y≥3; all neighboring square seam applications have gap ≥5.
+Indeed the only candidate blocks are (y,x,z) and its reversal. The increasing endpoint order is impossible as at least one free vertex would lie between y and z, except when y<x<z and z−y=2. The descending endpoint order lets each free vertex between y and z choose either gap, giving the displayed powers. The sign is positive when both selected moves within the descending block are backward, and negative when exactly one is forward. For the exceptional case y<x<z and z−y=2, the exact coefficient is 2 rather than 1 because both orders contribute one. All neighboring square seam applications have gap ≥5, so the indicator is zero there.
 
 For neighboring square sums s=k² and t=(k+1)², the two outer labels at a shared pivot are s−x and t−x, so their gap is exactly δ=2k+1. For k≥4, among the k²−4 shared pivots, exactly k lie strictly between s/2 and t/2. These k yield +2^(δ−2); the other k²−k−4 yield −2^(δ−1). This identifies the overlapping degree-two coefficients of the Hamilton polynomial. It is not the sum of *all* degree-two coefficients, since disjoint edges also interact through their gap choices, and it does not settle the Chan–Pak spectrum.
