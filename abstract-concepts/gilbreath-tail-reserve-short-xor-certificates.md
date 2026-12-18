@@ -1,0 +1,13 @@
+# Sharp short certificates for a moving-tail odd reserve
+
+In the [16-phase erasure decoder](https://github.com/eliottcassidy2000/math/blob/64c5121701b52c34cfcca434d15c3be54548e8f2/research/fermat-gilbreath-moving-tail-erasure-decoder-and-336-cut-through-thirty-million.md), the latest L erased phases, for L a power of two, independently complement the terminal row bits within each residue class mod L. The robust odd reserve B is the sum of the class minority counts. An invariant pair read is an XOR within a class.
+
+For any partial transcript of invariant pair reads, make its query graph. Orient the bits consistently in each connected component, up to simultaneous complement. If a component has a zeros and b ones, count min(a,b). The least robust reserve over all completions of the transcript is exactly the sum of these minima, including isolated rows. Indeed each component can flip independently. Within a class, flip them so all smaller sides land on the same side. This attains the lower bound given by summing the minima.
+
+A positive certificate of B≥k has sharp size k: use k disjoint unequal pairs from maximum class disagreement matchings. Conversely fewer than k pair reads cannot certify it, since in a connected component min(a,b) is at most its number of query edges. This is the cost of verifying named witnesses, not of finding them blind (and does not replace the q−L worst-case budget to learn the exact reserve).
+
+For shifted reads u_j XOR u_(j+L), each class forms a path. A run of r positive checks guarantees ceil(r/2) distinct surviving odd cells via its matching. Separate runs use disjoint vertices, so sum ceil(r/2) over runs. For s positive checks without placement information, this implies at least ceil(s/2), and a single run attains the bound if other reads are absent. Read zeros can join components and strengthen the exact component bound. In particular two nonadjacent positive edges certify two, while two adjacent positive edges need only certify one.
+
+A bank of disjoint pairs with a reported-ones count A certifies at least A−t true disagreements if up to t reports can be wrong (erased reports are not counted). Thus k+2t+e known unequal pairs suffice to guarantee a k certificate even if e are erased and t ones are flipped away. That claim concerns the soundness and acceptance of the named certificate, not minimum fault-correcting discovery complexity.
+
+On width 336 with 16 erased phases, a verified reserve of at least 104 can consequently be carried by 104 named clean pair reads, rather than sending all 320 within-class spanning-tree comparisons. This is only the parity-reserve leg of the proof attempt; the remaining integer suffix and Gilbreath leading wall are not settled.
