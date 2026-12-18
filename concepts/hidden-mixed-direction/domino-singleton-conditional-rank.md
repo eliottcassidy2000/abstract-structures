@@ -1,0 +1,3 @@
+# Conditional rank for a domino/singleton seam
+
+Keep a singleton suffix parity t and a double-axis bit i. Their product i·t is the actual interaction absent from the two separate marginals. Fix one parity bit per singleton distance-one component; then all remaining phases and every double-axis bit satisfy one affine system. The rank sum counts complete lifts, without separate domino guesses. A double hub around a singleton pentagon makes every rim deletion legal but the joined support impossible. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/cb1ed70f8139b5fac1f7285b90c5b3a22ef739f8/research/split-witt-two-coordinate-domino-affine-rank-gluing.md).
