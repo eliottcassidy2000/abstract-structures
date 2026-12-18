@@ -1,6 +1,6 @@
 # No 56-gap depth-six affine tape below 4×10^18
 
-There are **at most 55 consecutive gaps** in the marked depth-six affine two-height family when its entire run is within 4×10^18. This improves the [60-gap exclusion](https://github.com/eliottcassidy2000/math/blob/main/research/gilbreath-affine-cap1476-no-60-gaps-through-4e18.md) and uses the exact [previous affine replay](https://github.com/eliottcassidy2000/abstract-structures/blob/680b0420fc08ef1834f032ef431a496f2789d10e/abstract-concepts/gilbreath-affine-cap1476-no-69-gaps-through-4e18.md). The family is (u+(v-u)b_{jmod8}+alfloor j/8floor), with positive even initial heights u<v, nonzero even drift a of either sign, and parity-one mask on both parity quartets. No claim is made that 55 is attained.
+There are **at most 55 consecutive gaps** in the marked depth-six affine two-height family when its entire run is within 4×10^18. This improves the [60-gap exclusion](https://github.com/eliottcassidy2000/math/blob/main/research/gilbreath-affine-cap1476-no-60-gaps-through-4e18.md) and uses the exact [previous affine replay](https://github.com/eliottcassidy2000/abstract-structures/blob/680b0420fc08ef1834f032ef431a496f2789d10e/abstract-concepts/gilbreath-affine-cap1476-no-69-gaps-through-4e18.md). The family has `g_j = u + (v−u)b_(j mod 8) + a floor(j/8)`, with positive even initial heights u<v, nonzero even drift a of either sign, and parity-one mask on both parity quartets. No claim is made that 55 is attained.
 
 Use the [published exact prime-gap cap 1476](https://sweet.ua.pt/tos/bib/4.12.html). At starts A>241 the local wheels at 3 and 5 force 30|a (maximal normalized nonzero-drift prefixes of 9 and 23 gaps, as in the previous replay). Both heights occur in every one of the seven complete blocks, so 6|a|+4≤1476. Enumerate all 64 masks, both signs, all such drift magnitudes, and the two even heights satisfying the cap. The first three odd wheels leave 4,483 shapes per sign; the remaining local wheels up to 57 leave 146 shapes. No larger prime could exhaust 57 offset residues.
 
@@ -28,7 +28,7 @@ The exact bounded-height CRT sieve takes **2,618,480,736 pairs of shape and star
 | -120 | 756 | 1374 | 232 | 1524633752853787111 | 36720 | 251 |
 | -120 | 834 | 906 | 232 | 775385343988790369 | 24774 | 263 |
 
-Small starts use consecutivity. Direct sieve through 1,000: from any starting prime at most 241, the first 56 consecutive gaps span at most 358, attained from 199 to 557. The first seven affine blocks already span at least (8(2+4+cdots+14)=448), even allowing even drift magnitude 2. Hence no small starts can give these runs either. This finite result does not cover nonaffine runs or the Gilbreath leading wall.
+Small starts use consecutivity. Direct sieve through 1,000: from any starting prime at most 241, the first 56 consecutive gaps span at most 358, attained from 199 to 557. The first seven affine blocks already span at least `8(2+4+…+14)=448`, even allowing even drift magnitude 2. Hence no small starts can give these runs either. This finite result does not cover nonaffine runs or the Gilbreath leading wall.
 
 ## Standalone replay
 
