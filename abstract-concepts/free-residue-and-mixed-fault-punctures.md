@@ -1,0 +1,3 @@
+# A free residue is not a free set of physical probes
+
+[The mixed-error profile](https://github.com/eliottcassidy2000/math/blob/d506e6d65f3a7f7e68d4c51a98d2be7153f52f7c/research/rule30-mod16-exact-mixed-error-erasure-table.md) gives exact periodic sizes for named fixed error and erasure budgets. [The 54-read witness](https://github.com/eliottcassidy2000/math/blob/d8cbb6cc186b5a8c0f25271e0ecf10739eb50ee8/research/rule30-54-two-lies-one-erasure-free-residue.md) finds a residue untouched by all tight distance-six comparisons, but removing two of its physical representatives works only at opposite positions because of the next higher distance layer. This gives a useful middle level between coarse residue occupancy and fully expanded probes.
