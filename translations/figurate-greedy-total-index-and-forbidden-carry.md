@@ -1,0 +1,3 @@
+# A finite carry controls an exact asymptotic greedy optimizer
+
+Convex majorization caps the value of any competing representation whose largest index is smaller. The resulting n^(2/3) penalty dominates the next greedy error. For distinct indices the only correction is the finite set of unrepresentable remainders; otherwise the largest index in every min-total-index representation is the ordinary greedy index. The centered cost has exact limiting CDF t³/3 and a carry survives even at the fixed remainder 2. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/3b6ea15b3f08b9844c38b571fc96bdd38e0018d5/research/pollock-exact-eventual-greedy-index-optimum-and-second-order-law.md).
