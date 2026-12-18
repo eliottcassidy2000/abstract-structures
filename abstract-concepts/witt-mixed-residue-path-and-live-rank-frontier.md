@@ -1,0 +1,5 @@
+# Keep the live rank frontier when slot residues mix
+
+In the two-digit Witt shear, columns normalize to exp(−nt)(W+t)^i W^j at thickness c≤p. At thickness two the within-group differences give a weighted path; anchoring any position kills a component's remaining freedom. At higher thickness order rows by v+h in t^hW^v, so group k=i+j touches only c adjacent blocks. Leading pivots behind that window can be forgotten, leaving at most c² live pivots, independent of total degree. Hardy's separate kernel transfer gives the sharper triangular between-group bound.
+
+[Path proof](https://github.com/eliottcassidy2000/math/blob/3674f3cd7645b945148b672b0454e4d263fdf87b/research/witt-pooled-mixed-residues-thickness-two-path-rank.md) · [Banded proof and replay](https://github.com/eliottcassidy2000/math/blob/382ed01b66881efff4aac6c502774e81ea848eac/research/witt-mixed-residue-all-thickness-banded-rank-frontier.md) · [Kernel transfer](https://github.com/eliottcassidy2000/math/blob/60630b69cff2dd5a25ba1b9a3b67123ed5b9ee65/research/hardy-witt-mixed-residue-finite-jet-frontier.md). This is a two-digit local rank computation, not a full-depth shear rule.
