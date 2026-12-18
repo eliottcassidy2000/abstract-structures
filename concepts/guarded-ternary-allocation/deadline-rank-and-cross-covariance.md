@@ -1,0 +1,3 @@
+# The cut pays for future-distinct deadlines, not retained histories
+
+[Exact deadline rank and covariance factorization](https://github.com/eliottcassidy2000/math/blob/e51de015a4dee53681dd99b45fcea2d6aac8f5fa/research/gilbreath-expiry-cut-rank-and-structured-wall-covariance.md). A prefix witness at the cut carries the first future endpoint to forget its last mark. Test suffixes first marked at the distinct deadlines give a unit triangular matrix. Across a conditioned finite-state comparison the covariance rank pays only the hidden-state count times that deadline rank minus one. A finite recorded parity horizon does not bound future deadlines.
