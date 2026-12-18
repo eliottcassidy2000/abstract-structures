@@ -1,0 +1,25 @@
+# The dyadic renewal clock of consecutive full-range Gilbreath apices
+
+Let d≥2, and call a window of d+1 input gaps saturated if its absolute-difference apex at depth d equals its **positive** local range. The [range equality classifier](https://github.com/eliottcassidy2000/abstract-structures/blob/c5a93b6d7c4df32a1f9184390bad76e6c48e69db/abstract-concepts/gilbreath-range-saturation-two-gap-alphabet-sieve.md) says that the window then uses exactly two heights with binomial XOR one. The new statement concerns *consecutive* saturated windows, not the marginal event.
+
+At each step retain the last d gaps. If they use two heights, the next height is unique: the last Pascal coefficient is one, so it is determined by the required XOR. The equation is unchanged under a simultaneous interchange of the two labels since the full Pascal row sums to zero modulo two. If the d gaps are all equal, any different value is allowed. That is the only opportunity to introduce a new height.
+
+**Return time.** After a homogeneous state, the time in emitted gaps to the next homogeneous state is
+```
+P(d) = d                           if d is a power of two;
+     = smallest power of two > d   otherwise.
+```
+In the first case the homogeneous value swaps to the just-introduced height; otherwise it returns to the old height. To prove this, encode the old height by zero and the new by one. Until the next homogeneous state the emitted bits b_n satisfy b_n=0 for n<0 and Σ_(j=0)^d binom(d,j)b_(n-j)=1 over F₂ for n≥0. Thus their extrapolated series is (1+z)^(-(d+1)). If T is the smallest power of two >d, multiply by 1+z^T: its numerator becomes (1+z)^(T-1-d). Within a period the one positions are exactly subsets of the binary complement of d in T−1. The longest one-run has length 2^v₂(d), and begins at 0: the lowest 1-bit of d excludes the next block of that size. Consecutive one positions before wrap differ by 1+(d mod 2^j) for some free bit j, by the binary carry formula, so there is no internal zero-run of length d. The last one is at T−1−d, followed by exactly d zeros. Hence the first terminal homogeneous run is d ones for dyadic d, or those d final zeros otherwise. A homogeneous state allows a completely new label, so the same proof starts again without retaining the old alphabet.
+
+**Sharp alphabet bound.** A run of L≥1 saturated windows involves d+L gaps and at most
+```
+K = max(1+ceil(L/P(d)), 2+ceil((L−1)/P(d)))
+```
+distinct heights. The first term is for a homogeneous initial d-prefix; the second is for a two-height prefix whose first opportunity is no sooner than step 2. Both are realizable over an unrestricted alphabet: choose a new height at every opportunity and, for the second term, take the mixed state one update before a canonical return. For L large the fresh-letter rate is exactly 1/P(d), not 1/d at nondyadic depth.
+
+**Prime transfer.** For fixed d and L the earlier [alphabet upper sieve](https://github.com/eliottcassidy2000/abstract-structures/blob/c5a93b6d7c4df32a1f9184390bad76e6c48e69db/abstract-concepts/gilbreath-range-saturation-two-gap-alphabet-sieve.md) therefore bounds the number of such runs in actual consecutive-prime gaps ending by X by O_(d,L)(X/(log X)^((d+L+1)/(K+1))). This gives no assertion for d or L growing with X. Direct folding on primes through 10^6, using positive range only, gave maximal run lengths 6, 6, 2, 1, 1, 0, 0, 0, 0, 0, 0 at depths 2,…,12, respectively. At depths 2,3,4 one maximizing run starts at prime 40037, 344221, 118801, respectively. The homogeneous-return formula was independently tested on every d=2,…,2048 by finite bit runs. None of this bounds an isolated nonmaximal apex or the Gilbreath leading wall.
+
+Archive parallels:
+- [Skew-arc imaginary-unit experiment](https://github.com/eliottcassidy2000/math/blob/e6fb1a7c6d812f98a7c6c53b0c1c56f71e8987d9/05-knowledge/results/imaginary_units_s126.out): distinguish a return to the opposite sign from return to the starting sign, just as the dyadic renewal swaps its homogeneous label but the nondyadic renewal does not. No quaternion multiplication is needed.
+- [Radial moment-depth experiment](https://github.com/eliottcassidy2000/math/blob/9571e215c710284f31a63e6b9270fccf76b8da3b/01-canon/theorems/THM-1790-the-emp-floor-detection-depth-at-least-degree-plus-one.md): the exact checks at radial degrees 1 through 4 make depth visible as a parameter. Here the certified delay jumps across powers of two, so a fixed depth cutoff cannot predict the clock at the next rung. This uses the finite checked claims, not a general radial-depth assertion.
+- [Marked Kummer normal slice](https://github.com/eliottcassidy2000/math/blob/92824d5f0739f6fc9c13692647fc14bfeda1a51e/07-reflections/d5-marked-kummer-h1-normal-slice-and-frobenius-flux-no-go-codex-20260816.md): preserving one marked return observer does not preserve an extra flux invariant. Similarly the exact renewed two-label clock says nothing about the amplitude lost on *nonsaturating* windows. The latter remains a separate sought observer.
