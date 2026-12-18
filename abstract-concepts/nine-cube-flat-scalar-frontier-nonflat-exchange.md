@@ -1,0 +1,3 @@
+# Flat scalar frontier, nonflat exchange geometry
+
+The scalar optimum hides a barrier: in the nine-cube the classical all-isolated 40-code makes every at-least-mark optimum identical, yet the first legal edit at fixed size needs four replacements. A per-candidate blocker set remembers precisely which named centers must be deleted before insertion. A distinct global one-contact obstruction follows from unique extension of the classified 39-codes. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/62fe28e98361233897c67d8194e916537bd45073/research/split-witt-nine-cube-flat-frontier-exchange-barrier.md). This is finite packing, not an arithmetic descent theorem.
