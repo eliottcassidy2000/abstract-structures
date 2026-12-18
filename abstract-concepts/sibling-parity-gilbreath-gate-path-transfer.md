@@ -1,0 +1,7 @@
+# Sibling parity prices a local path without knowing the sibling height
+
+[Gate-only path bound](https://github.com/eliottcassidy2000/math/blob/c6db6a5186b0271cb75f8ba3ce0b3a05170ebeed/research/littlewood-gilbreath-binary-lane-gate-cost-and-persistent-spike.md) → [Trace phase quotient](https://github.com/eliottcassidy2000/math/blob/68271bec08dc7c960c5eaff91d3fc7ed2cbcac94/research/cauchy-gilbreath-primitive-trace-path-cooling-certificate.md) → [Sibling-parity certificate](https://github.com/eliottcassidy2000/math/blob/749a268b47efbd1009f15af708268f6f7ed42cf0/research/gilbreath-sibling-parity-path-budget-trace-gate.md).
+
+**Mechanism.** Given one kept parent, inspect the parity p of the **discarded sibling**, not the parity of the kept parent. At a hot output the larger parent loses at least p+2g(1−p), where g is the gate bit. The parity tape itself still evolves by XOR. A marked synthetic trace clock thus retains the same phase quotient but gives the two outgoing edges potentially different costs. The terminal parity also determines which height (2 or 3) would count as the smallest hot one.
+
+**What it does not preserve.** Minimum-cost paths need not be physically realizable because two overlapping cones can demand incompatible integer siblings. The finite 22–43 versus 47 step comparison is a certificate on a synthetic trace clock, not on actual prime-derived tapes. The prime window in the [both-parity cutoff](./gilbreath-integer-to-xor-both-parities-and-run-statistics.md) supplies a distinct type of exact observation.
