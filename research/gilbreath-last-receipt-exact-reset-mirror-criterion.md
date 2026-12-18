@@ -1,0 +1,11 @@
+# Why the sharp append-50 witness disappears in one fold
+
+The [full finite marked box](https://github.com/eliottcassidy2000/math/blob/14e9715b081344342f072af8fe663a4ba11ce1ab/research/gilbreath-last-receipt-full-lift-box-exact-reset-51.md) resets at append 51, certified by two SAT encodings. Here is a direct explanation for the lower-bound witness, which also gives a necessary and sufficient condition for any two known edges to merge at the next append.
+
+Let a and b be old unsigned right edges. Run an incoming half-gap x through a, and let c_j be its entering carry immediately before folding the gate a_j. Then **the entire next edges agree iff, at every j, either b_j=a_j or b_j=2c_j−a_j**. Indeed if all preceding output values agree, both edges reach the same carry c_j, and |c_j−a_j|=|c_j−b_j| is precisely this alternative. Induction proves sufficiency, and equality of complete next edges proves necessity at every index. This is reflection about a *named entering carry*, not reflection about the old height cap.
+
+Conditioned on the genuine edge and a fixed x, all edges that merge to it in one step therefore form a Cartesian product of one- or two-value coordinate sets. Each mate must be nonnegative, and a coincident mate adds no choice. In particular, if one can prove that every attainable edge at append 50 lies in this box, that is an equivalent target for the unrestricted upper bound at 51. Checking only the old independent domains is not enough.
+
+## Exact sharp witness
+
+At 1,965,289 replace the old height at depth 13 by 0 as in the [sparse witness](https://github.com/eliottcassidy2000/abstract-structures/blob/63d04608c42cbbbdd0de0140bca953cb49595534/research/gilbreath-last-receipt-sparse-discrepancy-footprints.md). At append 50 its only differences are depths 65,67,69,71, all 0 on the genuine edge and 2 on the edited edge. The actual half-gap at append 51 is 3. At those four old depths the genuine entering carry is exactly 1. Thus every surviving discrepancy is a mirror mate and is erased by the next fold. The difference counts at appends 44–51, in order, are 1,4,1,2,1,8,4,0; the mechanism is not monotone shrinking of the support. This is a direct account of the sharp finite witness, not an alternative exhaustive proof of the SAT upper bound or a law for the infinite prime wall.
