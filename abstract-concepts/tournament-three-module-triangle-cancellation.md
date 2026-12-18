@@ -1,0 +1,5 @@
+# A triangle hides two extra bits of a multi-module interaction
+
+Hold each module's size and internal Hamilton count fixed. The signed interaction over three independent module replacements is a sum of products of path-cover count differences. In any exterior each difference is divisible by four, giving 64. In a directed triangle the two- and three-visit normalized differences have tied parities, and the oriented skeleton's mixed visit words force two further powers of two. The result is sharp at 256.
+
+[Proof and full corner replay](https://github.com/eliottcassidy2000/math/blob/16d8f247c16e2e8a795343acefb84522da5d0290/research/weil-tournament-hamilton-three-module-sharp-256.md). Compare [single-module signature](tournament-module-odd-cycle-compression-complete-signature.md) and [first extra register](rule30-module-hamilton-mod8-proper-cycle-register.md).
