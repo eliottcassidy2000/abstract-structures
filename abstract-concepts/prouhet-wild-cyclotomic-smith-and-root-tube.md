@@ -27,3 +27,9 @@ For precision N, take the least integer j_N≥1 such that F(j_N)≥N. Then j_N�
 **Example.** In K=Q_3(ζ_9), e=6 and q=3. Here F(j)=j+2 min(j,3)+3 min(j,1). At depths 1,2,3,4 the six primitive roots occupy respectively 1,2,2,6 balls. Thus precisions 1–6 have 3^(N−1) classes, 7–9 have 2·3^(N−2), 10–12 have 2·3^(N−3), and every N≥13 has 6·3^9 classes. The Smith calculation describes a different object: for Q=(T−1)^8 the norm valuation is 8 and the multiplication exponents are (1,1,1,1,2,2). Neither number is the cardinality of the radix tube.
 
 This is local mixed-characteristic arithmetic. It neither identifies the integral charts across different primes nor asserts prime-weighted cancellation.
+
+## A nonsplitting complement: no critical slope, no lift past e
+
+In a tame-root disk over a field that need not contain the wild roots, put j=v_π(b/α−1). The polynomial Φ_(p^s)(1+Y) is Eisenstein of degree n=φ(p^s): modulo p it is Y^n, and its constant coefficient is p. Every intermediate term evaluated at Y has valuation >e. Thus the only possible tie is n j=e. If n does not divide the ramification index e, there is no tie and the valuation is exactly min(e,n j). Consequently for N≤e each visible tame disk contributes q^(N−ceil(N/n)) classes, and for N>e it contributes zero. In particular a tame extension with e prime to p cannot lift a p^s-step with s≥2 past e.
+
+For s=1 the critical slope is also completely explicit. If h=e/(p−1) is integral, set b/α=1+π^h u and divide Φ_p(1+π^h u) by π^e. Its reduction is u^(p−1)+p/π^e, with simple nonzero roots. If this polynomial has no root over the residue field there is no lift past e. Otherwise its p−1 distinct slopes lift by Hensel, and on slope u_* the valuation is e+v_π(u−u_*). This describes the first ramified step in nonsplitting fields too; at s≥2 the critical residual polynomial is inseparable and this simple-slope argument must not be used.
