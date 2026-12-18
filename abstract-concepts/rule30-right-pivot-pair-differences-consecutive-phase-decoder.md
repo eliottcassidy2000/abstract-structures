@@ -50,3 +50,38 @@ for(let m=0;m<want.length;m++){
 ```
 
 This is an exact finite comparison, not an asymptotic upper bound for Rule 30. A future useful test is the shortest window robust to a missed arc or a wrong report; physical errors in ordinary arcs and in pair-XOR reports are different models.
+
+## Faults in ordinary arc reports: 56 for one erasure, 62 for one lie
+
+A fixed contiguous run can survive one flagged erasure iff its phase words have minimum Hamming distance at least two. One unflagged wrong bit is correctable iff that distance is at least three. At pivot 41 the exact lengths are **56** and **62**, not just the noiseless 51 plus the number of faults. At length 55 the phases 77,808 and 58,915 differ at only one site. At length 61 the phases 25,800 and 7,059 differ at only two.
+
+For an exact upper certificate without comparing all phase pairs, divide each length-L word into k+1 contiguous chunks. Two words at Hamming distance ≤k must agree exactly on at least one chunk, so only compare pairs in those buckets. The following runs after, or independently of, the previous replay (wrap it in a scope if combining the programs).
+
+```js
+const N=131072,F=x=>(x^((x<<1n)|(x<<2n)))&((1n<<43n)-1n), w=[];
+let x=1n;for(let i=0;i<N;i++){w.push(Number((x>>41n)&1n));x=F(x);}
+function pop(x){
+  x=x-((x>>>1)&0x55555555);x=(x&0x33333333)+((x>>>2)&0x33333333);
+  return (Math.imul((x+(x>>>4))&0x0f0f0f0f,0x01010101)>>>24);
+}
+function bad(L,k){
+  let x=0n; const W=[],M=(1n<<BigInt(L))-1n;
+  for(let j=0;j<L;j++)x=(x<<1n)|BigInt(w[j]);
+  for(let i=0;i<N;i++){W.push(x);x=((x<<1n)|BigInt(w[(i+L)%N]))&M;}
+  const A=Uint32Array.from(W,v=>Number(v&0xffffffffn)),
+        B=Uint32Array.from(W,v=>Number(v>>32n));
+  for(let j=0;j<=k;j++){
+    const s=BigInt(Math.floor(j*L/(k+1))), e=BigInt(Math.floor((j+1)*L/(k+1))),
+          mask=(1n<<(e-s))-1n, heads=new Map(), prev=new Int32Array(N).fill(-1);
+    for(let i=0;i<N;i++){
+      const key=Number((W[i]>>s)&mask);let z=heads.get(key)??-1;
+      prev[i]=z;heads.set(key,i);
+      for(;z>=0;z=prev[z])if(pop(A[i]^A[z])+pop(B[i]^B[z])<=k)return [i,z];
+    }
+  }
+  return null;
+}
+function dist(i,j,L){let d=0;for(let z=0;z<L;z++)d+=w[(i+z)%N]^w[(j+z)%N];return d;}
+if(bad(56,1)||bad(62,2)||dist(77808,58915,55)!==1||dist(25800,7059,61)!==2)
+  throw Error("fault budget");
+```
