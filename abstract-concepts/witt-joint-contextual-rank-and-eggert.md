@@ -1,0 +1,5 @@
+# A carry bank gives an Eggert quotient
+
+Keep a vector of named pure next digits and identify inputs only when every multiplication continuation has the same vector answer. The common annihilator quotient has nilpotent part N. Its mth powers are exactly the d independent named socle outputs. The reduced carry flattening then has rank dim N−d: omitting the unit probe loses exactly those d dimensions. Iterated Eggert bounds the unrestricted rank. The binary case follows via Asgharzadeh–Mahdavi's v1 Theorem 4.13 at q=2,j=1; the two-generator case follows by iterating Korbelář. The [degree-bounded projective-power argument](witt-named-carry-bank-and-veronese-avoidance.md) works at all primes without external Eggert cases.
+
+[Exact derivation and scope](https://github.com/eliottcassidy2000/math/blob/48d12c3a7049c8ec70afd705ca058fd3426aec14/research/witt-unrestricted-joint-carry-eggert-bridge.md). Compare the all-append contextual quotient: testing every future input defines a genuine ideal here. This is not a claim about global arithmetic descent.
