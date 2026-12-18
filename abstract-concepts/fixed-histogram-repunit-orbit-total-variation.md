@@ -1,0 +1,5 @@
+# A slow Fourier orbit becomes a separating observation
+
+[Proof on math/main](https://github.com/eliottcassidy2000/math/blob/8b8190e5b6a97cadcace1ae0c5a985dc2cc21838/research/hardy-littlewood-histogram-repunit-total-variation.md). A large chi-square norm can come from a few spikes. Here a rotation makes every named mode in the repunit orbit have the same complex mean. Retaining only the largest phases makes each mode depend on a short cyclic window. Most pairs have disjoint windows; the exact histogram differs from independent digit sampling on their union by a controlled collision probability. The averaged test concentrates around different values in the histogram and Haar models, with total variation tending to one. A fixed compatible wheel can be kept.
+
+Compare the [root-label cut](pooled-chowla-root-labels-and-moving-cuts.md): here pooling the named orbit helps precisely because the phases are coherent, but a covariance check is essential. The result concerns the integer carrier, not twin-prime mass on the named large products.
