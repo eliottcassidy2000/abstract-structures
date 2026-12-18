@@ -1,0 +1,7 @@
+# Which marked obstruction survives a quotient?
+
+The [Erdős #361 proof's safe sets](https://arxiv.org/html/2612.28414v1#S2.SS2) suggest keeping which quotient can still reject a target. In the [periodic Pollock theorem](https://github.com/eliottcassidy2000/math/blob/9435aa89e92b453b47ef94e4222f344862b1150c/research/erdos361-pollock-periodic-avoidance-exact-prime-power-banks.md) the tail subgroup consists exactly of multiples of the gcd of the admitted values. Avoiding a progression is equivalent to one prime-power zero gate, and the optimal periodic mask is the largest such gate. This is distinct-subset-sum completeness in a restricted host, not fixed-slot representation.
+
+The independent integral conjugation test is elementary. For any finite-rank free integral lattice L with involution j, the quotient L/(L^+ + L^−) identifies with im(1+j on L/2L). Indeed x maps to (1+j)x mod 2. If its image is zero, y=(1+j)x/2 is integral invariant and x−y is anti-invariant; the converse is immediate. The quotient is elementary 2-torsion of rank rank_F2(1+j). In the permutation lattice on number-field embeddings, each complex pair contributes one generator and each real embedding contributes zero. The sign twist changes the eigenlattices but not this quotient. In a free lattice on directed arcs, each pair of reverse arcs similarly contributes a generator.
+
+Keep the prime-power gate, eigensum index and global regulator comparison separate. This calculation does not compute the regulator or prove the [Lichtenbaum preprint](https://hexagonmath.org/2612.03275v1).
