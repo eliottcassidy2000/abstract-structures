@@ -1,0 +1,3 @@
+# A new prime can repeat a missing parity
+
+Fresh prime unit probes realize any determinant parity infinitely often. One flagged erasure costs exactly one extra adaptive query when the no-erasure budget is positive. This also covers an erased native flag by querying its singleton parity at a new prime. For eight native bits and two lies, the adaptive budgets for zero through three erasures are 7,8,9,10; fixed linear budgets are 8,9,11,12. The latter use a shortened Golay code and its parity extension. [Proof and exact masks](https://github.com/eliottcassidy2000/math/blob/fc1397a3d0058a35323e76e4df240c6644da26f1/research/split-witt-determinant-two-lies-flagged-erasures.md). This tests only the determinant mark.
