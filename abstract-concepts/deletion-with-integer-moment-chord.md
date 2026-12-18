@@ -1,0 +1,3 @@
+# Deletion with an integer moment chord
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/ce6e7ce4baa97c2d0d7ce553b73d28fa1ebfa010/research/hardy-littlewood-microscopic-discrete-second-moment-frontier.md). Delete rare high sites, but retain the gap of the compressed low tape, in original-length units. That gap pays for drift in the low moment. On the high sites, use the supporting integer chord through adjacent heights, not a real quadratic tangent. The gap and chord absorb each other's errors. The remaining error is exponentially small while the retained integer phase first affects the inverse-cubic term. Calibration, moment constraints and observed score are distinct. This is not a prime estimate.
