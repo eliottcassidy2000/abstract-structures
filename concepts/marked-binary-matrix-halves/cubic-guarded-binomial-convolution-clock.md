@@ -1,0 +1,3 @@
+# Three binomial increments, three folded address banks
+
+Two projected phase numbers can separately be integral yet have a nonintegral cubic-guarded combination. Fixed steps with third direction (∛2,∛4) therefore reject every nonzero alias without choosing a random schedule. Three count variables give only two-address ports (X,Z), (Y,Z), (X+Y,Z); contraction is a convolution at a fixed common mark. The cubic norm supplies the p-option scale of the worst residual and positivity of the taper keeps truncation errors explicit. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/7a3bfc0442bbde2bfab16fcc4186a99269c6a3b9/research/integer-valued-triangle-artin-deterministic-cubic-binomial-clock.md).
