@@ -1,0 +1,5 @@
+# Reference-sign chart: four-way balance as an exact two-trade
+
+Choose a reference sign in an antipodal transversal. The reference balances only if the four slots split two and two. Reverse the entries on one shore. A balanced tuple is now two pairs with **equal coordinate sums in {0,1,2}**, not equal XOR. This distinguishes 00 from 11, which both give XOR zero.
+
+In the [zero-target Pollock case](https://github.com/eliottcassidy2000/math/blob/83c59eb7ed64d8815319c1c3552d8b265346c001/research/pollock-sign-cube-balanced-tetrahedra-census.md), each coordinate of a forbidden tetrahedron belongs to one of the three possible pairings of four slots. All three must occur, or the bank would already contain an antipodal pair. In the [Gilbreath two-height front](https://github.com/eliottcassidy2000/math/blob/6c2a364ed004273df964362576f72ffc105d0344/research/gilbreath-three-one-pascal-normal-form-proof.md) mod-two behavior likewise needs a marked integer read to resolve the boundary. The carry analogy is structural; the finite CRT calculation is not a prime-gap estimate.
