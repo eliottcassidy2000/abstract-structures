@@ -1,0 +1,5 @@
+# One missing weight: cyclic lifts expose a Latin fiber
+
+For p−1 groups (p≥5), an arbitrary nonempty survivor set, and arbitrary lifts of all unit residues except one, the equally weighted cyclic p^h sampler needs strictly more than the interpolation divisor p^(h+p−3) for h≥2. Since the size is divisible by that number, twice it is a lower bound. In particular, 625 boards mod 25 work for literal weights 1,2,3 but cannot handle their arbitrary lifts.
+
+At the hypothetical minimum, the lower mod-p words would have uniform projections onto every p−2 coordinates, each a unique full word after dividing by the mandatory fiber size p. Fourier variation of lifted weights recovers that fiber even if one coordinate is erased. Its top-digit field sampler then needs p² points, contradiction. Induction propagates the gap through higher cyclic powers. This is a strict lower bound, not an exact new optimum or prime-conditioned estimate. [Proof](https://github.com/eliottcassidy2000/math/blob/01eb18dd74272f21b3322c88cac29d88ae48dd70/research/weil-prouhet-cyclic-one-missing-weight-unknown-lift-gap.md).
