@@ -1,0 +1,5 @@
+# An exact height budget for rare wheel records
+
+The [independent Euler tail](https://github.com/eliottcassidy2000/abstract-structures/blob/e2aa30bc8a16ea05efc67ef529240ce97aa05833/abstract-concepts/armstrong-orientation-euler-law-sharp-deviation-tail.md) charges log p to force the favorite residue at p. The [finite-height envelope](https://github.com/eliottcassidy2000/math/blob/2253b719cdb9122f56f54144eface983d3d46541/research/armstrong-wheel-finite-height-sharp-primorial-envelope.md) instead spends the divisor budget of one actual integer h−2s. With Y the largest prime for which the product of primes from 5 to Y is at most H, both signs have deterministic records B_s(Y)+O(1/Y).
+
+The common threshold comes from a payoff 1/p versus a price log p/(Y log Y). The difference is that finite height cannot realize an arbitrary independent draw. Leave a polylogarithmic number of CRT completions at the edge of the budget; their average suppresses all unpaid collisions. This is a transfer from a stochastic rarity calculation to a deterministic size constraint, not a transfer from local densities to actual prime counts or a proof of the triangle deficit.
