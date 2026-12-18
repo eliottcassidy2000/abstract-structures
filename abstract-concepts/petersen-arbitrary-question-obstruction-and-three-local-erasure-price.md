@@ -1,0 +1,7 @@
+# Three locality levels in adaptive Petersen recovery
+
+[Proof and exact replays](https://github.com/eliottcassidy2000/math/blob/1ca8b0a7254f2ac4b3911bd1fd08fd627f156cf7/research/project-zeros-petersen-three-local-two-lie-six-erasure-frontier.md). The two-local, no-repeat reader can handle two lies in ten questions, but adding one erasure already exhausts the measurements touching a single flag. Allowing triples does not save a question in the pure two-lie case: even an arbitrary Boolean question cannot escape a small sphere obstruction. Nine questions force successor states with three clean candidates at depth two, then at least two clean and one once-lied candidate with six questions left. The obstruction uses only counts, not linearity or the graph.
+
+Three-locality does add six independent erasure slots. At e=0,…,6, read depth 10+e and worst touch cap 5+e are jointly sharp. Singleton flag differences force the cap and impose the maximum e. At the last rung a fixed bank needs all 25 singleton, pair, and triple XORs, while feedback uses 16. The fixed distance-seven optimum is uniquely the odd-mask bank (all singletons and triples), an affine hyperplane of the five-flag dual with its single forbidden mask removed.
+
+This is the named-state analogue of the [Gilbreath certificate locality tradeoff](https://github.com/eliottcassidy2000/math/blob/9a0475dd76042ac409926083b92773ab5646654e/research/gilbreath-opposite-only-adjacent-certificate-all-fault-budgets.md), not a translation of row recovery into a primality or carry argument.
