@@ -1,6 +1,6 @@
 # A marked simplex gives the exact fault cost of threshold certification
 
-Let q≥2, and let X={0,...,q}^q. The marked point is x*=(1,...,1). Let a bad set B contain every corner q e_i of the coordinate simplex but be contained in the union of the faces x_i=q. The task is to accept x* and reject B, allowing t false answers and e flagged erasures. Outcomes on X outside these requirements are free. A fixed read is one binary comparison against a linear halfspace. Count different physical comparisons, not copies of one read.
+Let q≥2, and let X={0,...,q}^q. The marked point is x*=(1,...,1). Let a bad set B contain every corner q e_i of the coordinate simplex but be contained in the union of the faces x_i=q. The task is to accept x* and reject B, allowing t false answers and e flagged erasures. Outcomes on X outside these requirements are free. A fixed read is one binary comparison against a linear halfspace. Count physical comparisons with separately delivered answers. Different coefficient vectors can induce the same Boolean function on the finite grid; the general claim does not demand truth-table-distinct probes or tolerate a systematic fault affecting a whole equivalence class.
 
 **Exact number of reads:** ceil(q(2t+e+1)/(q−1)).
 
@@ -13,3 +13,5 @@ Let N=ceil(qD/(q−1)). Choose N omitted-coordinate labels so no label occurs mo
 For repeated labels choose different integers m. The marked point passes every comparison. If x_j=q, every comparison not omitting j fails, so its answer word is at distance at least D from the marked word. Test for compatibility with the marked word under the stated fault budget. This gives the bound for all B as claimed. In general it does not identify the bad coordinate or recognize every unmarked good point.
 
 At q=3 the lift region at [the first Gilbreath receipt](https://github.com/eliottcassidy2000/math/blob/6dcd143e5cd510c060086ce21763e49bff4d0bd1/research/gilbreath-first-join-pooled-threshold-versus-exact-read.md) meets the two hypotheses after the six early heights are pinned. An exact integer sum can identify the relevant marked fiber with one report, but a yes/no halfspace cannot. This is a finite comparison-model lesson for marked gluing: the fiber that certifies one integral lift and a bank that reads all lifts are different objects. It is not a global arithmetic descent theorem.
+
+For the three-coordinate, one-error case the five comparisons can even be made truth-table distinct: take the three bounds x+y≤2 on the three coordinate pairs and the two bounds 2(x+y)+z≤5 on two different pairs. They are distinct on the grid, all accept x*, and every bad point has at least three no answers.
