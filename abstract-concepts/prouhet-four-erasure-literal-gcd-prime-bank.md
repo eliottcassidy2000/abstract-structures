@@ -1,0 +1,5 @@
+# Four erased switches and the literal GCD
+
+The mark lower bound uses a parity witness that cannot all be erased and a final different witness by Newton identities. At degree six, the sharp total for four losses is 654. Five large switches use disjoint prime-order menus and one small ideal switch uses 14 marks. No characteristic in the norm factorizations can witness a prime-field common root. The exact width for the fixed 30-order bank is 1192: partition the orders into five even sums as evenly as the distinct-subset-sum requirement permits, then anchor each parity stencil. Disjoint placement after erasures is a different problem, requiring stripping known radix powers.
+
+[Proof and exact replay](https://github.com/eliottcassidy2000/math/blob/bcc566f1bb9ae60306860b12e428946115774118/research/prouhet-degree-six-four-erasures-sharp-654-marks.md). [Marked orbit-depth dictionary](./frobenius-marked-cyclotomic-lift-depth.md) explains what can be lost on specializing a polynomial identity to integer radices. This is not a prime-weighted estimate.
