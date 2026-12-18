@@ -1,0 +1,3 @@
+# Self-conjugate report modes change the minimum bank
+
+[Odd-harmonic subgroup proof](https://github.com/eliottcassidy2000/math/blob/ec74e0d4726d8c5a2edc41ff573c3a5ac3becd24/research/artin-odd-harmonic-clock-exact-local-report-budget.md). In an ordinary mode, three different affine lifts resolve three complex Fourier coefficients. A self-conjugate residue instead has three real unknowns: one report returns the mass coefficient and one position direction, and a second nonparallel report completes it. Count physical conjugates before comparing report budgets. This is local linear recovery of a finite clock.
