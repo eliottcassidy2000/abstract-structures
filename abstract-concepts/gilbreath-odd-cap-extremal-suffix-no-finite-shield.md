@@ -1,6 +1,6 @@
 # At odd cap M≥3, no finite Gilbreath prefix shields the wall
 
-Let a be any nonempty length-m row with heights in [0,M], where M≥3 is odd. There exists a suffix of **at most 2m−1 letters, all 0 or M**, that makes the left wall attain a height at least 2. If the original wall already fails, no extension is needed. At cap 2 a first nonzero 1 is a permanent shield, by the [ternary wall law](gilbreath-ternary-first-nonzero-wall-certificate.md). At cap 3 there is no finite shield at all. This is a controlled adversarial continuation, not a prediction on prime data.
+Let a be any nonempty length-m row with heights in [0,M], where M≥3 is odd. There exists a suffix of **at most m letters, all 0 or M**, that makes the left wall attain a height at least 2. If the original wall already fails, no extension is needed. At cap 2 a first nonzero 1 is a permanent shield, by the [ternary wall law](gilbreath-ternary-first-nonzero-wall-certificate.md). At cap 3 there is no finite shield at all. This is a controlled adversarial continuation, not a prediction on prime data.
 
 ## Proof
 
@@ -12,7 +12,7 @@ After m−1 steps the first coordinate has not yet seen the drive. If it is ≥2
 * If w=0 and the resulting row is zero, drive with M once and then with zeros. The new M walks left through zeros; it reaches the wall after m further steps.
 * If w=1, drive with M once. The new row is even and not identically zero, since its first parent equals 1 and the appended parent equals M. Continue with zero and again the first nonzero reaches the wall within m further steps.
 
-These cases prove the asserted worst-case bound. For M=3, exact reverse reachability on the 4^m strip states achieves 2m−1 for every m from 1 through 10; this finite check is not a lower bound at all m.
+These cases produce a failure by **depth** 2m−1. At depth t the leftmost height only depends on input positions 0 through t, so at most max(0,t+1−m) actual appended letters are needed. This proves the m-letter bound. It is **sharp at M=3 for all m**, by the [extreme-suffix wall code](https://github.com/eliottcassidy2000/math/blob/48313f720cc1c14693633711dee30e2f7c051bc4/research/gilbreath-extreme-suffix-wall-code.md): the starter (1,2,…,2) first fails when the parity wall sees m consecutive zeros, and any m requested suffix wall bits can be realized. The reverse reachability check below independently gets sharp depth 2m−1 through width ten.
 
 ## Consequence for finite prime wheels
 
@@ -40,7 +40,7 @@ let checked=0;
 for(let M of [3,5,7])for(let n=1;n<=6;n++)for(let i=0;i<(M+1)**n;i++){
  let v=i,a=Array.from({length:n},()=>{const k=v%(M+1);v=Math.floor(v/(M+1));return k;});
  const d=poison(a,M);
- if(d.length>2*n-1||wall([...a,...ext(d,M)]).every(x=>x<2))throw Error([a,M]);
+ if(d.length>2*n-1||wall([...a,...ext(d,M).slice(0,Math.max(0,d.length+1-n))]).every(x=>x<2))throw Error([a,M]);
  checked++;
 }
 if(checked!==361038)throw Error("count");
