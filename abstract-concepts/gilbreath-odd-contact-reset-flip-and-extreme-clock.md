@@ -1,0 +1,5 @@
+# Odd contacts, reset flips, and the extreme clock
+
+At any wall parity-one tick, check the leading odd head (all 1) and its terminating even boundary (0 or 2). A failed mark at offset r propagates unchanged as a discrepancy to the wall at time t+r. Under cap four, an odd cell's unique odd-parent path has a two-state observer: even sibling 0 keeps, 2 resets, 4 flips. A single output depends on the rightmost reset and the suffix flip parity. The older maximum-support lemma separately computes the full first extinction time using Pascal wall inversion on extreme blocks. Weighted parity-preserving removal of maximal apices is exact interval multicover, not a prime construction. [Proof and replays](https://github.com/eliottcassidy2000/math/blob/1e3be3026ed599767c38558c6cf4adbc8b04086d/research/gilbreath-cap-four-reset-flip-and-extreme-extinction.md).
+
+See [cap-three odd ancestry](gilbreath-cap-three-odd-ancestry-and-period-four-wall-language.md) and [the first-nonzero cap-two certificate](gilbreath-ternary-first-nonzero-wall-certificate.md). Infinite prime-wall safety remains open.
