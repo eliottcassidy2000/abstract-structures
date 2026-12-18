@@ -21,3 +21,14 @@ On degree ≤p−1, D^m has kernel exactly the polynomials of degree <m, since b
 At p=5 and m=3, keep normalized lifts 5,16,27 at residues 0,1,2. An integer replay gives the other lifts 11778 and 3879 modulo 5^6 for zero targets. The residues of B_i/5 are (2,1,2,0,0) in residue order. I checked 72 independent anchored modular lifts at p=3,5,7,11, with both zero and nonzero prescribed targets. The check solved the finite-difference lift system on the roots directly, rather than using the polynomial-basis isomorphism in the proof.
 
 At m=p the top term has valuation one at every center, as in the existing theorem; no movable bottleneck remains. Nothing here identifies a global gluing map or the complete Smith profile for arbitrary lifts.
+
+## Random lifts: number of centers saving an extra digit
+
+Fix any m anchor lifts and take the other lifts independently Haar-uniform in their prescribed residue classes. Put d=p−m and let Z be the number of centers at which v_p(B_i)≥2. The first digit of B_i/p, up to a common unit, is a polynomial of degree d with fixed nonzero leading coefficient and all d lower coefficients independent uniform. This follows directly from the tangent isomorphism in the proof. For k≤d, any k named residues vanish jointly with probability p^(−k) by interpolation; for k>d no such set vanishes. Inclusion–exclusion gives the exact law
+```
+Pr(Z=z) = binom(p,z) p^(−z) Σ_(j=0)^(d−z) (−1)^j binom(p−z,j) p^(−j),
+0≤z≤d.
+```
+Thus Z tends to Poisson(1) whenever d→∞ as p→∞. If d stays fixed, the distribution instead tends to (1/z!) Σ_(j=0)^(d−z) (−1)^j/j!, the fixed-point count of a uniform permutation on d letters. For m=p−1, for example, one center always saves the additional digit and its label is uniform. This extends [the random two-jet law](https://github.com/eliottcassidy2000/absolute-shtuka/blob/6f283f72539cb80e4a118b77c793e3b7f3c2b20e/sources/witt-full-packet-random-linear-loss-sharp-counts.md), and explains what replaces the Poisson limit near the largest jet lengths.
+
+The factorial moments here are exact for the first digit; when the anchors were fixed before drawing the lifts, some saving labels could be among those anchors. The higher digits at those labels should not be inferred to be independent under that conditioning. If instead *all* lifts are Haar, condition on all first digits and on the actual values of any m non-saving anchors. The remaining lift-to-coefficient map is a bijection on each residue cylinder by the digitwise proof, and preserves uniform measure there. It gives independent geometric further savings at the selected zero labels. This is a statement about the top marked coefficient; other coefficients can still determine a given center's total local precision loss.
