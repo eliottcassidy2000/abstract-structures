@@ -1,0 +1,3 @@
+# Separate the maximum-gap budget from span
+
+Enumerate free-site internal gaps first, compare equal centered moments and the translation class, and intersect the strict sign tapes before attaching any outer pins. At width seven the sharp tied half-gap cap is 20, or 21 for joint wheel admissibility. At width eight no four-moment alias can match all signs through half-gap cap 40. [Exact enumeration and replay](https://github.com/eliottcassidy2000/math/commit/d7c5bc0e304804d4e87f7c30b613dbebff2d21c1). Compare [total-span tetrahedral coordinates](gilbreath-tetrahedral-moment-coordinates.md): neither objective implies the other's witness attains its optimum.
