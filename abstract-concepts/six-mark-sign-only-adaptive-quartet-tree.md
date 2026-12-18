@@ -1,0 +1,3 @@
+# One sign-only branch saves a full quartet read
+
+[Exact positive-cone certificate and minimax replay](https://github.com/eliottcassidy2000/math/blob/8ac07f5079619d003c1964342a0743b55086963c/research/weil-six-name-adaptive-four-quartets.md). On six named leaves read the three reports complementary to a perfect matching. Choose the fourth from two named options using only the pairing types, not the depths. This recovers all positive split lengths. Three adaptive reads already fail on unit-depth trees; five are needed if the bank is fixed. Retrieve for: pairing menu versus named shape, adaptive certificates, finite positive-cone feasibility, feedback versus fixed faults. Scope: local split-Witt tree, not absolute gluing.
