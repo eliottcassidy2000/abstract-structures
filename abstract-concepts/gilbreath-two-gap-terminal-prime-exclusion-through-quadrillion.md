@@ -1,12 +1,12 @@
 # The deepest two-long-gap cones are excluded from actual prime blocks through 10^15
 
-The [admissible-wheel proof](https://github.com/eliottcassidy2000/abstract-structures/blob/8adfd61b83dc54e264cd5baee07f0570217391ce/abstract-concepts/gilbreath-two-long-gaps-and-unbounded-separated-gap-cutoffs.md) allows at most two ordinary gaps exceeding 8 and gives sharp admissible binary depths 24,26,27 at caps 10,12,14. Imposing actual primality, I get **19,23,25** as upper bounds for blocks whose primes are ≤10^15. These are verified upper bounds, not claimed sharp. The arithmetic filters are applied only to hot words from the proved exhaustive cone enumerator, not to every integer or every prime to that height.
+The [admissible-wheel proof](https://github.com/eliottcassidy2000/abstract-structures/blob/8adfd61b83dc54e264cd5baee07f0570217391ce/abstract-concepts/gilbreath-two-long-gaps-and-unbounded-separated-gap-cutoffs.md) allows at most two ordinary gaps exceeding 8 and gives sharp admissible binary depths 24,26,27 at caps 10,12,14. Imposing actual primality, I get **19,23,23** as upper bounds for blocks whose primes are ≤10^15. These are verified upper bounds, not claimed sharp. The arithmetic filters are applied only to hot words from the proved exhaustive cone enumerator, not to every integer or every prime to that height.
 
 | Ordinary cap | Excluded hot width | Hot word/start classes mod 15015 | Translations through the 37 wheel | Through the 127 wheel |
 |---:|---:|---:|---:|---:|
 | 10 | 20 | 18 | 301613077 | 389780 |
 | 12 | 24 | 20 | 42923117 | 13809 |
-| 14 | 26 | 22 | 29644197 | 4476 |
+| 14 | 24 | 60 | 113280632 | 35327 |
 
 For each remaining translation at least one required prime has a base-two strong compositeness witness. This last test is used only to **disprove** primality. No assertion about the sufficiency of base two for proving primality is used. For starts ≤127 the short range is checked by trial division because equality to a wheel prime must not veto a required site. Those starts have no hot width above nine in the class under consideration. Once a width is excluded, all greater widths within the prime interval are excluded by the hot-parent implication.
 
@@ -60,7 +60,7 @@ function exclusion(rows,X=10**15){
 }
 ```
 
-The modulus after lifting is 7,420,738,134,810. All translated integers and offsets are below 2^53 at this horizon; modular exponentiation uses exact integers. The small-start exception can be checked by listing the consecutive primes through 600 and replaying windows of 20,24,26 half-gaps whose starts are at most 127. This excludes the marked bounded-gap case only and does not prove the unrestricted Gilbreath conjecture.
+The modulus after lifting is 7,420,738,134,810. All translated integers and offsets are below 2^53 at this horizon; modular exponentiation uses exact integers. The small-start exception can be checked by listing the consecutive primes through 600 and replaying windows of 20 or 24 half-gaps whose starts are at most 127. This excludes the marked bounded-gap case only and does not prove the unrestricted Gilbreath conjecture.
 
 ## Why a fixed wheel cannot remove the last templates globally
 
