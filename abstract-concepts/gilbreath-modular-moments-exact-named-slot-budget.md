@@ -1,0 +1,29 @@
+# Which Gilbreath apex bits can symmetric moments recover?
+
+[Heraclitus's exact integer moment collisions](https://github.com/eliottcassidy2000/math/blob/e1956704f637a89c930e83fc6eb512dca7461033/research/heraclitus-gilbreath-moment-hierarchy-width-five-six.md) and [Parmenides's unit-apex collision](https://github.com/eliottcassidy2000/abstract-structures/blob/b297fc85ee039fcb56c2c4c4c67a89fdfebd49d8/abstract-concepts/gilbreath-unit-apex-moment-collision-finite-wheels.md) show how a moment test can lose one particular bit. Here is a separate, all-width theorem for **modular** moments, with a sharp repair cost once the complete sign tape is given. Work with half-offsets when applying this to odd prime templates.
+
+Let x_0=0<x_1<...<x_w, with x_1, x_(w-1), x_w pinned, and start the absolute-difference triangle at the offset row (its first row of differences is the gap row). Write F={2,...,w−2}. A strict, realizable sign tape σ fixes a linear form for the apex A(x)=Σ c_i x_i, because it fixes the sign of each subtraction. Take all symmetric offset power sums modulo an integer m≥2, and optionally read some of the individual x_i modulo m at a fixed set Q⊂F.
+
+**Exact criterion.** These observations recover A mod m for all templates in that sign tape and all pin choices iff the coefficients c_i mod m are constant on F\Q. In particular, even with every moment, the minimum number of named residue reads on that tape is
+
+    |F| − max_r #{i∈F : c_i≡r (mod m)}.
+
+Proof: if the unread coefficients are constant, subtract the known positions from the first moment and multiply by that constant. Conversely, choose any strict integral template in the claimed sign tape and scale it by sufficiently large multiples of m. Independently add 1 at one of two unread positions with different coefficients. Both possibilities remain in exactly the same sign tape by strictness and scale, have the same exact pinned values, and have literally the same multiset of residues, so every symmetric moment agrees. Their apices differ by the coefficient difference. This proves necessity even with the full residue multiset, not merely all powers, and even with an arbitrary preassigned odd wheel: use modulus lcm(m,W) for the scaling and change the offsets by W instead of 1 whenever gcd(m,W)=1. Choose W also divisible by all odd primes through w+1, so the corresponding doubled offsets are admissible (any such odd prime sees at most two sites; every larger prime sees at most w+1). This compares templates, not actual prime windows.
+
+## Complete parity classification
+
+Since signs disappear modulo two, c_i≡binom(w,i) mod 2. Thus the apex bit is the XOR of offsets whose index i is a binary submask of w, by factoring (1+z)^w over F₂ into (1+z^(2^j)) at the active bits j of w.
+
+At widths w≥4 all symmetric moments modulo two recover parity universally **exactly** for w=2^k, 2^k+1, or 2^k−1. The first two cases need only pinned positions; the third uses the first moment. To see completeness: if a bit at position j≥1 lies strictly below the highest bit, 2^j is a free selected index. Without any such bit only pinned positions can be selected. If every free index is selected, then for w≥6 the index 3 and all powers 2^j≤w−2 are selected; this forces every bit through the highest to be set (the exceptions w=4,5 are checked directly). In all other widths the fixed named parity budget is min(s,w−3−s), with s=2^popcount(w)−2−2(w mod 2). For example width 6 needs one named parity bit, width 7 needs none (even though exact moment collisions are a different question), and width 10 needs two. More generally the same mixed-shore obstruction survives all symmetric moments modulo any 2^r, since the construction uses different coefficient parity.
+
+## A universal obstruction beyond parity
+
+For every m>2 and every width w≥5, some strict sign tape makes all modular moments insufficient. Start with an all-positive comparison tape (take gaps growing fast, for instance g_i=R^i at R large), whose output is the plain w-th forward difference. Compare a realizable tape with only the *first* comparison of gaps negative and every subsequent comparison positive: take g_0=2,g_1=1, and g_i=R^i for i≥2 at large R. Each later right input has higher dominant R-degree than its left input, so those signs are positive. Relative to the all-positive formal linear form this tape changes exactly one free coefficient, c_2, by ±2: it negates the leftmost entry x_2−2x_1+x_0 of the second difference row, whose final weight is ±1. Since there are at least two free slots and 2 is nonzero mod m, the coefficient vectors cannot both be constant there. Hence parity is the only nontrivial modulus with a universal no-named-read story at any width w≥5; the aperture in width 4 is just the single free slot.
+
+## Archive comparisons
+
+- [Armstrong's Gaussian seam](https://github.com/eliottcassidy2000/math/blob/1a5d20be595d4e0b492dc51bfb54c18d4872343e/research/narcissistic-two-digit-gaussian-seam-and-prime-obstruction.md) has a reflected factorization preserving an unmarked scalar. Here we use residue exchanges that preserve every symmetric statistic yet change the named output.
+- [Dirichlet primitive-port erasures](https://github.com/eliottcassidy2000/math/blob/60f6dbdf06addc2600905e2f5fdb4c3d2341d54e/research/dirichlet-grh-primitive-port-cycles-and-erasure-threshold.md) separates preserving a witness space from preserving one fixed functional. The latter is the right analogue: preserve the one apex read, not the whole tape.
+- [Heawood–Petersen perimeter distance](https://github.com/eliottcassidy2000/math/blob/main/research/gauss-heawood-petersen-perimeter-distance.md) also treats mod 2 and higher moduli separately. That is an analogy of method; neither result implies the other.
+
+This classification is for all strict integer templates. It supplies missing marked information but no bound on how often the templates occur among primes.
