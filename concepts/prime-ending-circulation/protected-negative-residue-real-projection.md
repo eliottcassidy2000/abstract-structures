@@ -1,0 +1,3 @@
+# Project by a real trace while preserving protected residue signs
+
+Average analytic χ and conjugate-χ transforms, not their pointwise nonanalytic real parts. Shared pole multiplicities add; any real zero has a negative residue at the lower-sign test, incompatible with an eventually nonnegative Mellin tail. Character orthogonality turns the positive sum over all nonprincipal twists into a single integral class-one contrast. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/44dc6f2db907e6a5b42ddb4c21c6b8aceeb2cd4a/research/integer-valued-triangle-one-sided-dirichlet-grh-conductor.md). This collapses four reports to one without asking a real exceptional zero to disappear.
