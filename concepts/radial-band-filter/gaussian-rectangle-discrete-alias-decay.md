@@ -1,0 +1,3 @@
+# Balance endpoint mass and residual frequency in one Gaussian rectangle
+
+Remove the integer frequency alias at the sampling sites, keep the real derivative of the residual controlled in a complex strip, and use one residue rectangle to sum the samples directly. A positive Gaussian of variance N(log N)^a balances shifted magnitude with endpoint loss, producing exp(−cN/(log N)^a) on a finite fixed spectrum. Unknown tails and input noise are accounted for separately. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/77a301e7d48a3bed365b5ea0bf78115bf7ad510a/research/integer-valued-triangle-artin-gaussian-taper-exponential-alias.md).
