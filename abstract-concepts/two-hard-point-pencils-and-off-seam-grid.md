@@ -1,0 +1,3 @@
+# Two hard points turn a projective plane into an off-seam grid
+
+Removing the line joining the two marked points leaves a q×q grid. The two pencils are row and column tests. Every line through neither mark hits exactly one point in each row and column, so the summed grid demand forces a floor constraint on the two coverages. Above the pencil budget, the constraint is sufficient using only rows, columns and the shared line. The integer remainder creates a genuine odd-demand penalty. [Proof and finite checks](https://github.com/eliottcassidy2000/math/blob/437496b4f3e5d152edbe63f07826546f2edab2e0/research/projective-plane-two-hard-points-exact-pencil-frontier.md). This is a comparison-bank result, not prime-edge regeneration.
