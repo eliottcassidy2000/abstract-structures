@@ -1,0 +1,3 @@
+# Dyadic Pascal retraction and converse views
+
+[All-depth theorem](https://github.com/eliottcassidy2000/math/blob/68f722d8f72865c09da8369b1906584f1a838f9e/research/gilbreath-exact-dyadic-mask-pascal-retraction-all-depths.md). A named cut keeps the right boundary in {1,2} while parity passes through an all-ones row; this forces a single physical height-two pulse. Input mask W becomes X^s(1+X)^r, with s the first occupied address and r the order at X=1. Reversing the two heights anchors the same row at the last occupied address. Hidden coefficients form an affine Boolean cube, and the marks compose under W(X^M)V(X) by dyadic radix concatenation. This is a fixed-mask theorem, not a prime-gap law.
