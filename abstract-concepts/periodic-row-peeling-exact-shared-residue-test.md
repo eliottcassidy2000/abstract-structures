@@ -1,0 +1,9 @@
+# Exact CRT row peeling uses only the shared residue support
+
+For a finite family of periodic constraints on a common integer j, let row i have period b_i and allowed set A_i⊆Z/b_i. The [Pell coset criterion](https://github.com/eliottcassidy2000/math/blob/fb8a2ba99928a18dbb35088f6b952b55e52c1880/research/collatz-pell-square-clock-global-crt-row-peeling.md) tests every coset left over after fixing the other rows. The exact finite operation is projection to the shared gcd, even when no uniform coset estimate is available.
+
+Let L=lcm of the other periods, g=gcd(b_i,L), and let P_i be the image of A_i in Z/g. **Replacing row i by P_i modulo g preserves the entire feasible projection onto Z/L**, not just nonemptiness. Indeed a fixed j_0 mod L can extend to some a∈A_i mod b_i iff j_0≡a mod g, by the elementary two-modulus CRT. If P_i fills Z/g, delete the row. Otherwise keep P_i at the smaller period. Empty support rejects immediately.
+
+More generally, if other retained tests only reach a subset U⊆Z/g, deletion is exact iff U⊆P_i, even if P_i is not full. One cheap sufficient check for this uses any other row h with g|b_h: if its projection A_h mod g is contained in P_i, no candidate permitted by that row can see the excluded part. The same works with intersections of projected supports from several other rows. These checks can retain some degenerate Pell rows symbolically but shrink their periods; they do not require a lower bound for any square count.
+
+Every exact projection can be unwound. Record the current row and current other lcm; after solving the smaller system, restore earlier rows in reverse by choosing an allowed a with matching shared residue, then solving the pair of congruences. Periods only decrease, and the potential Σ log b_i decreases on each strict shrink. This separates a reusable modular gluing test from the original arithmetic objective: a common modular phase does not certify an integral square or close a Collatz prefix.
