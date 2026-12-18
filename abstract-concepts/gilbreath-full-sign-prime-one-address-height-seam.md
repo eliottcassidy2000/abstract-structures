@@ -1,0 +1,5 @@
+# A one-address height seam can survive every comparison read
+
+Two actual consecutive six-prime windows of span 72 differ in exactly one translated interior prime address. They have the same ordered residues mod 16, the same full difference triangle mod 8, and the same **exact ternary comparison sign** at every gate, including equality flags. The apex changes from 1 to 9. With the signs fixed, the edit is a linear height direction (+x,−x,0,0,0) on half-gaps. An additional genuine pair preserves the same data at mod-16 triangle precision, with apices 1 and 17. These are interior witnesses, not the leading wall.
+
+[Exact windows, sign chart, and trial-division replay](https://github.com/eliottcassidy2000/math/blob/fcc46c297746cc0b2842da0b9b1ee0ad7b13e5a2/research/gilbreath-actual-full-sign-chamber-prime-height-aliases.md). Extends [the mixed mod-8 interior comparison witness](https://github.com/eliottcassidy2000/abstract-structures/blob/c9a82381e5feedeba1b5c8ea0e5c4aa4fa09fa59/abstract-concepts/gilbreath-actual-mixed-comparison-mod8-first-hit-alias.md).
