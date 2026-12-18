@@ -1,0 +1,5 @@
+# All unit-weight survivor sums: cyclotomic divisibility and minimal sampling
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/e15b34fdc7e4e926edbb66e8e51f2bd45f9f3ea0/research/fermat-prouhet-blind-erasure-unit-weight-finite-field-exact-budget.md). For m groups, every subset of size ≥s must give a uniform sum in (F_p)^h. The exact equally weighted board budget is p^max(h,ceil((m−s+1)/(p−1))), even among nonlinear samplers. Character cancellation makes a multilinear polynomial degree <s; the two-point grid {1,zeta_p} forces every value divisible by (zeta_p−1)^m. Interpolation recovers its constant term with loss at most s−1 powers. The construction uses the field F_(p^r), repeats basis coefficients at most p−1 times, and projects multiplication by every nonzero subset sum to the target.
+
+This is a sharp unit-weight sum model, not arbitrary coefficient weights, cyclic prime-power rings, or actual prime-conditioned sampling. Product CRT across distinct primes multiplies the exact budgets. The distinction is useful for absolute-shtuka residue fields versus higher Witt precision.
