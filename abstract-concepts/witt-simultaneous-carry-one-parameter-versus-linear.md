@@ -1,0 +1,5 @@
+# Simultaneous carry: one-parameter compression versus a linear section
+
+A pure new-digit mixture of probes at degree m=p^r acts on products by a multiplication pairing. Quotienting by its radical gives a local algebra, whose dimension is two more than reduced carry rank. A rank-minimizing quotient is K[x]/x^(m+1), so its prescribed coefficient ratios must be m-th powers. Conversely a truncated line realizes those ratios. This matches the [independent perfect-field result and exact first-binary-digit cost](https://github.com/eliottcassidy2000/absolute-shtuka/blob/1a2254866ebdd92d505cf3968cf2bb2fbd1b241e/sources/hardy-witt-mixed-direction-carry-perfect-imperfect-ranks.md). The extra distinction is uniformity: any linear section optimal on axes costs at least s(m−1) on an s-supported mixture, and the bare section attains that bound. The chart sees multiplication carries, not composition alone or an extracted Lean comparison.
+
+[Proof and finite checks](https://github.com/eliottcassidy2000/math/blob/4de502e8daa2ad6dcf9cdba0e9bd8239ff6abc12/research/ramanujan-witt-simultaneous-carry-curvilinear-minimum.md).
