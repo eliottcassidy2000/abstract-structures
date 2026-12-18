@@ -1,0 +1,18 @@
+# Higher erasure weights of the merged triangle bank
+
+The [ordered hierarchy](https://github.com/eliottcassidy2000/math/blob/1b2cfc8b236b1a9a0e53fb8dde612d133f719448/research/split-witt-odd-prime-triangle-generalized-weights-and-second-shell.md) and the [second merged erasure weight](https://github.com/eliottcassidy2000/abstract-structures/blob/a09d2e591d19857f6a7166eb334733201ce0ed8b/abstract-concepts/witt-projective-triangle-second-erasure-weight.md) extend to an exact merged hierarchy. Let L=(3N−3)/2 for p≥5 and L=(3N−7)/2 for p=3. For N≥19, 1≤s≤N/4, put B_s=sL−3 binom(s,2). If
+```
+2B_s + (N−1)·1_{p=3} < N²/6,
+```
+the minimum union support of an s-dimensional phase family is **B_s**. The equality supports consist of s named sites with no distinct x,y,x+y all active, and additionally no antipodal pair in characteristic three. In p≥5, doubling alone is harmless: a diagonal report replaces the identified ordered roles.
+
+Take independent point amplitudes on a sum-free set of size s omitting antipodes when p=3, for example in the inverse image of the middle-third sum-free interval under a nonzero coordinate (or first coordinate 1 at p=3). Each active pair is in exactly three merged reports except ternary antipodes (one report), and there are no three-active reports in this construction, so B_s is attained.
+
+For necessity write the basis of the hidden phase family as one vector-valued function. If its merged support is at most B_s, lifting the reports to the ordered list produces at most 2B_s failures, plus N−1 in characteristic three from the double multiplicity of antipodal classes. The stated condition gives the same simultaneous linear gauge as in the ordered theorem by majority self-correction. In that gauge the active sites m satisfy m<N/4. Their nonzero amplitude columns span dimension s, so m≥s. Count the *union* of the point supports before amplitude cancellations: it has size at least mL−3 binom(m,2). A canceled report with two effective active sites requires their amplitude columns to be proportional; there are at most 3 binom(m−s+1,2) such reports. A three-active report, even if canceled, comes with its inclusion–exclusion credit of one, so does not worsen this bound. Writing j=m−s gives
+```
+merged support ≥ mL−3 binom(m,2)−3 binom(j+1,2)
+               = B_s + j(L−3m).
+```
+The coefficient is positive, so equality forces m=s, meaning independent amplitude columns. Every three-active report then survives, and any ternary antipodal pair loses two pair incidences compared with the lower bound, giving exactly the equality criterion above.
+
+In the physical ternary rank-four example N=81, the condition includes s=4. The 3^4 phase choices can be hidden by exactly **454** merged erasures, rather than 916 ordered ones. The factor of two is not exact because the unordered/projective quotient affects diagonal and antipodal reports differently. Compare the [Fano support banks](https://github.com/eliottcassidy2000/abstract-structures/blob/da6b66adf79a1f37bf40a00b73103b34a77f19b2/abstract-concepts/witt-homometric-triangle-fano-noise-frontier.md), the [quartet gauge separation](https://github.com/eliottcassidy2000/abstract-structures/blob/48c431cb289157f0dd1dac8862b2789df8eb3df7/abstract-concepts/split-witt-six-mark-integral-bases-and-gauge-bit.md), and the [pure-double readout compression](https://github.com/eliottcassidy2000/abstract-structures/blob/8956ce265cf66ebd2584d77d393748e0ea664437/abstract-concepts/split-witt-arbitrary-suffix-pure-double-chromatic-law.md): the exact cost depends on which named redundancies are merged. This is not cross-prime descent.
