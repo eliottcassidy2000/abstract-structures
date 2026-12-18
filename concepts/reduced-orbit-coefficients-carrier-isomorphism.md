@@ -1,0 +1,3 @@
+# Different carriers can have the same positive lattice cone
+
+Keep a physical orbit registry on each carrier and reduce the incidence equations with the same free coordinates. A permutation of the resulting coefficient expressions identifies nonnegative integral banks, not just their scale sets. On the two 350-row Fano carriers it identifies a three-coordinate ladder, conductor 23, and all 21 primitive banks. [Exact transfer](https://github.com/eliottcassidy2000/math/blob/3c4e69d4b7284fae29dfb506de73359bc813812f/research/septenary350-two-carriers-exact-conductor-and-hilbert-basis.md).
