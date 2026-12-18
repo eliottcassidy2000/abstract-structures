@@ -1,0 +1,5 @@
+# A divided square detects what scalar Smith tests forget
+
+[Proof, sharp dimension, replay](https://github.com/eliottcassidy2000/math/blob/0e4fc340aeeb71a07a11eb96435c5d76c3f0271a/research/weil-witt-scalar-smith-blindness-and-divided-square.md). Over W₂(K) take A_w=E12+pE23+p[w]E31, w≠0. The characteristic polynomial and Smith data of every scalar polynomial in A_w are constant in w. Nevertheless C=A_w²/p mod p satisfies C²=wN, where N=A_w mod p. The two maps transform in a common internal frame. Dividing first exposes the invariant; squaring before dividing kills it. Dimension three is least for a hidden Frobenius defect with this bank.
+
+**Retrieve for:** Witt carry versus residue shadows; graph-pencil descent; named return vs. independent gauges; composition of an upper/lower triangular stencil; the applicability limit of field Jordan jets. The more precise read is relational, as with the [margin/circulation distinction](gilbreath-shared-clock-bipartite-girth-margins.md). This example does not lift the absolute shtuka, identify the source's other gates, or assert a classification of higher Witt lengths.
