@@ -1,0 +1,5 @@
+# Nonsymmetric quintets and a strict endpoint adjustment
+
+[Proof and integer replay](https://github.com/eliottcassidy2000/math/blob/5a0bfcce360cd2bde7133ce97cef3352b564e368/research/gilbreath-width-eight-choudhry-unit-apex-span-727.md). Choudhry's parameters (−9,11,6) produce a nonsymmetric ideal quintet pair whose internal difference signs already agree. Common endpoint pins and a one-unit adjustment then produce a strict four-moment collision at width eight in half-span 727, with apices 1 and 83. Joint all-wheel admissibility is attained at 2179, with apices 1 and 247. These are explicit upper bounds, not certificates of minimum span or of actual consecutive primes.
+
+The common mechanism is equality of four symmetric root moments combined with equality of one piecewise-linear chamber. The reflection veto shows why a matching polynomial identity is not enough. Varying the common final endpoint leaves the root moments of the free offsets untouched and can repair one apex without identifying the two boards.
