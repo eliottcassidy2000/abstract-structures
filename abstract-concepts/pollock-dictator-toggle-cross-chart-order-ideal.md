@@ -23,6 +23,12 @@ Each magnitude cancels, so the witness is valid at every prime power by choosing
 
 For a full residue product, include every unused magnitude as a marked priority coordinate. If any priority coordinate occurs in a label, admit the label exactly when its highest such coordinate is positive. A zero-summing four-tuple cannot use any priority coordinates: the highest one present would have only positive signs. Hence the same necessary and sufficient condition holds for these full banks, not just the subdomain.
 
+## In this family the four-slot test is already an all-length balance test
+
+Every safe choice has a strict linear separator on the magnitude vectors. Take b's weight to be 1 and write c's weight as 1+λ. The chart toggles exactly when a's weight is less than λ. When no H toggles, choose λ=1/2; give untoggled H weight 5/4, toggled L weight 1/4, and untoggled L weight 3/4. When some H toggle, all L toggle by the theorem: choose λ=3/2 and give toggled H, untoggled H, and L weights 5/4, 7/4, and 1/2 respectively. In both cases the weights give the required comparisons; when a's weight exceeds λ, the three weights satisfy all strict triangle inequalities, so the full-support rule is majority. Add successively dominant weights for the priority coordinates if used.
+
+Thus four-slot avoidance in this family is equivalent to strict positive-halfspace separation and to avoidance of sign-balanced zero sums of every positive length. For arities beyond four, balancing every signed magnitude is not necessarily equivalent to vanishing of the first and third moments: this conclusion only excludes the sign-balanced witnesses.
+
 ## Smallest visible repair
 
 With one a in H and one a′ in L, neither toggle, only a′, and both toggles are safe. Only a fails. Turning on a second dictator really repairs the first (it removes a′+b−c); this is not monotonicity under adding labels, because a toggle simultaneously removes its opposite. It also explains why a bank of individually valid local charts need not glue even over an acyclic comparison graph.
