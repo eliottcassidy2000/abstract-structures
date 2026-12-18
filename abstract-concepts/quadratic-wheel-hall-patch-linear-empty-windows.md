@@ -1,0 +1,5 @@
+# Sieve first, match the leftovers to make an empty window
+
+A typical quadratic-wheel window sees its first repair on the order of log z. A suitably chosen starting residue can instead make an entire interval of length proportional to z unrepairable. Sieve first through z/(log z)^2. On length cz, the remaining requests of each offset are concentrated near c C_e z/log z. Now match each named survivor, not each index, to a distinct unused splitting prime, and set its root address by CRT. Because sites of the same offset have the same prime neighbors, only the subsets of offset labels enter Hall's inequalities. The coefficient is any c below the minimum ratio of available splitting density to summed survivor constants.
+
+This is an extremal CRT choice rather than independence of prime gaps. It is consistent with Poisson spacing at a random point. [Proof and exact coefficient bound](https://github.com/eliottcassidy2000/math/blob/e344df843588c5ce54a623fbd75985bc301d4f11/research/gilbreath-growing-wheel-linear-veto-hall-patching.md).
