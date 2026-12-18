@@ -1,0 +1,5 @@
+# Rational-root versus geometric-root obstruction and writable placement
+
+[Exact compact construction](https://github.com/eliottcassidy2000/math/blob/955294e91d53ee377ac57e5f88d59de3ad97aafe/research/fermat-prouhet-sixth-moment-compact-overlap-and-writable-banks.md): the symmetric 14-mark degree-six Prouhet switch (5,9,56,90,143,172,190) versus (0,18,47,100,134,181,185) admits a 128-mark partner with width 318, or 360 when their physical sites must be disjoint. The mark total 142 is sharp from parity/Newton identities. Safe prime step q means every prime p dividing the cyclotomic resultant differs from q and is not 1 mod q. Thus no prime field has the shared root, even though extensions may. Translation adds a power of the radix; anchor at least one switch at address zero to avoid an extra gcd.
+
+This is the exact distinction between a rational-point test and unit polynomial resultant, and between alternative reads and simultaneously writable sites. It is a finite analogy for absolute-shtuka observers, not a cross-prime comparison or a prime-distribution proof.
