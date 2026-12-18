@@ -1,0 +1,5 @@
+# Conditional menu covers for future-apex clocks
+
+A fixed schedule universal over all product fibers is a set cover of every signed trade. When the products are supplied *before* schedule choice, take a set cover on the family of realizable fibers instead: each schedule hits the fibers it separates internally. Maximal cliques of compatible ternary relations enumerate these fibers up to known bit translations. This is different from feedback after additional heights.
+
+At width 52, exactly three four-read schedules suffice to meet the first possible deadline 18. All use times 1,4,6; the initially known information chooses 3,5, or 18 for the extra read. A universal four-read schedule first succeeds at 51; no schedule of three reads, even with reply feedback, can decode the largest fiber of 11 masks. [Exact schedules, census, and noisy deadlines](https://github.com/eliottcassidy2000/math/blob/a8b3b3d6249b060aebc312915e49a942804c9083/research/ramanujan-gilbreath-width52-product-conditioned-apex-deadline.md). This concerns parity masks and common appended parities, not unsigned prime gaps or autonomous receipt regeneration.
