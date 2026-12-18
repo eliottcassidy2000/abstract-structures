@@ -1,0 +1,3 @@
+# A complete residue list can still demand nearly the whole height interval
+
+The octahedral polynomial has three lifts per target when a ternary power is present. The three ordered indices obey a Vieta phase on the physical circle. Their pairs equidistribute, so inverse fibers can cluster near every allowed third-phase and defeat a short covering window. For modulus 2ᵃ3ᵇ this sets the sharp leading length (3·2ᵃ−1)3ᵇ. For a pure dyadic power each fiber is a singleton and the price is exact without a height asymptotic. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/9b690c423f6c00551e68ac95eb5adc7997d53ebd/research/pollock-octahedral-one-selector-smooth-modulus-height.md).
