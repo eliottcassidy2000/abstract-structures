@@ -85,3 +85,8 @@ function dist(i,j,L){let d=0;for(let z=0;z<L;z++)d+=w[(i+z)%N]^w[(j+z)%N];return
 if(bad(56,1)||bad(62,2)||dist(77808,58915,55)!==1||dist(25800,7059,61)!==2)
   throw Error("fault budget");
 ```
+
+
+## Exact chronological adaptive budget
+
+The [balanced-prefix replay](https://github.com/eliottcassidy2000/math/blob/4546e6d6f5da00bfb2bea5134494649f7fb52660/research/rule30-pivot41-exact-adaptive-phase-budget-and-erasure.md) drops the exact worst-case budget from 51 consecutive fixed reads to 17 adaptive reads (18 with a flagged erasure). The query offsets are strictly increasing, and no branch rereads an offset. A first read orients the half-period involution; every later read halves the remaining normalized fiber. This does not settle the optimal fixed bank.
