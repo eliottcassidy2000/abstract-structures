@@ -1,0 +1,11 @@
+# Smith ghost profiles and affine compatibility
+
+Extend the [sharp Smith precision cutoff](https://github.com/eliottcassidy2000/abstract-structures/blob/d321d5ef27b49949b33752670f1752d54b822e43/abstract-concepts/witt-hom-base-change-sharp-smith-precision.md). For an integral compatibility matrix E over Z_p, write v_j for the valuations of its nonzero Smith factors. Put K=ker E. At output precision k, solve the homogeneous equations at precision k+s and reduce. Modulo the reductions of K, the image has size
+```
+p^( Σ_j min(k,max(0,v_j−s)) ).
+```
+Thus the drop in logarithmic size between s and s+1 is the number of v_j in (s,s+k]. At k=1 this recovers the positive Smith valuations with multiplicity, not just the deepest correction. It follows by counting each constrained Smith coordinate: at solve precision k+s it is divisible by p^max(0,k+s−v_j), leaving the indicated count when reduced modulo p^k.
+
+There is a separate existence obstruction when the compatibility equations are inhomogeneous, E x = b. Let a be the largest v_j, with a=0 if there are no nonzero factors. Assume the right-hand side b is rationally compatible, i.e. belongs to the Q_p-image. A solution mod p^a already certifies existence of an integral solution; if a=0 this is automatic. Indeed, in Smith coordinates rational compatibility handles the zero rows, and the modular check forces each nonzero right-hand coordinate to be divisible by p^v_j. If a>0 the threshold is sharp: put p^(a−1) in a right-hand coordinate attached to valuation a, and zero elsewhere. It passes at precision a−1 and does not lift. Once existence holds, the set of solutions is a translate of K. Solving modulo p^(k+s) and reducing therefore gives an affine translate of the same ghost filtration as above.
+
+Without rational compatibility there is no finite test determined by the Smith factors alone: choose a nonzero right-hand side divisible by arbitrarily large p-powers in a zero row. It passes every prescribed finite modular check and fails over Q_p itself. This splits the affine gluing task into two distinct checks: whether the required map exists rationally, and how many extra digits are needed for its integral overlap. It does not identify either check for the original varying-prime Lean witnesses.
