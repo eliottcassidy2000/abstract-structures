@@ -37,3 +37,7 @@ for (const p of [3,5,7]) {
 }
 ```
 In these three tables every nondivisor j costs at least p, so it is dominated by a single cluster at the next digit b+1. Each divisor d of p-1 costs exactly d, attained by the dth roots of unity. Thus the advertised staircase is exact. It is a scalar first-signal statement, separate from the independent-variable generator bank and from recovering labels.
+
+## The divisor staircase fails over F11
+
+With four slopes, the leading coefficients (1,1,2,7) have vanishing first two moments over F11, and third moment 1. This gives delay 3h, larger than the divisor-only prediction 2h. It is sharp: delay 4h would force a degree-four split polynomial with nonzero constant term and only its leading and constant coefficients nonzero, requiring fourth roots of unity over F11. Such roots do not exist. An example cannot arise from just three active slopes either, since cubic splitting into three nonzero leading coefficients with the first two symmetric changes zero would require third roots of unity. Thus 4 is the exact cost of the nondivisor order 3 in the F11 menu.
