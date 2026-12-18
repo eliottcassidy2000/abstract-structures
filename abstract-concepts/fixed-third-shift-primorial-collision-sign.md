@@ -1,0 +1,3 @@
+# Fixed-shift collision amplification
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/5fa4fb9e10630352dc18cc5eb7b356f596cb81c6/research/armstrong-fixed-third-shift-wheel-extremes.md). A noncolliding third constraint changes an orientation ratio only at reciprocal-square scale, but a collision changes it at reciprocal-prime scale. A primorial congruence can align all small-prime collisions without changing a low-prime sign, and the distant colliding factors are too few to undo them. This gives sharp log-log extremes for fixed shifts, even though averaging complete periods gives the original fixed sign. It concerns the wheel model, not a law of actual primes.
