@@ -1,0 +1,5 @@
+# Keep a named symbol inside a swap shell
+
+If a rainbow anchor of size q is common to all coordinates, rename each coordinate's symbols canonically by its anchor positions. For one symbol v, record its count at each nonanchor position. Every k of these counts must sum to at least the number of k-subsets of the anchor that contain v: each such removed set requires a distinct coordinate with v present among the inserted positions. Thus the kth smallest count and the total of the k smallest yield a lower bound for the full column. Summing the column bounds survives unbalanced coordinates.
+
+At four symbols this gives seven analytically rather than by permutation search. At six symbols it proves at least 22 coordinates; a direct 23-coordinate witness covers all 462 subsets. [Proof and witness](https://github.com/eliottcassidy2000/math/blob/9ff95947df9d12cce2f4e9ea73b8ecd9df74d008/research/rainbow-menu-six-symbol-anchored-width-22-23.md). The common rainbow anchor is part of the hypothesis; there is no prime-phase realization claim.
