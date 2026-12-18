@@ -1,0 +1,7 @@
+# Square-sum slice plus two marked words
+
+A square-sum row gives a linear condition x+y=k² once the square root is named. A pair of marked affine Collatz words gives a second condition by identifying their actual terminal integers. The two equations have at most one solution on every slice because both affine slopes are positive. The terminal equality is not a matching congruence and the next square-sum label is not a directed move.
+
+The [logarithmic join bound](https://github.com/eliottcassidy2000/math/blob/bb97a1d39738185b0f469595221b878c3bdca0fe/research/square-sum-collatz-joins-logarithmic-odd-cost-obstruction.md) counts only the **total** number of odd moves on both arms, allows even endpoints, and prices even division at zero. Stars and bars on excess halving valuations still leaves fewer than N admissible edges up to the stated logarithmic threshold. Even choosing a sign separately at every move does not evade the bound. This extends [the individual-mark count](https://github.com/eliottcassidy2000/math/blob/127db08eebb8f35ea43b02ed39850b813028b037/research/first-25-chord-cap-square-sum-signed-collatz-density.md) without treating a square-sum edge as an orbit arrow.
+
+A natural next test is to exploit congruences on k from the marked words to reduce the count further. Keep the actual common future and the halving valuations while pruning. A residue equality alone does not establish a join.
