@@ -1,0 +1,3 @@
+# Omitted rungs as positive boundary pins
+
+For a shared dyadic covariance, invert the geometrically sampled correlation kernel before estimating its Gram matrix. Missing rungs add a nonnegative cross-edge term and positive mass to each adjacent endpoint. Drop only the cross-edge terms, and the resulting Robin path gaps give an exact worst-case bound: repeat symmetric first modes on equal runs to saturate it. [Proof](https://github.com/eliottcassidy2000/math/blob/7b20a6d7aca3df5f7306cbfeeafc0c8420cfb0ad/research/dyadic-rounding-sharp-run-cap-robin-bound.md).
