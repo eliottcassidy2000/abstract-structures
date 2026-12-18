@@ -1,0 +1,6 @@
+# Pollock: closed root phases and physical square lifts
+
+- [Petersen pairing-plane neighborhoods](https://github.com/eliottcassidy2000/math/blob/e933cc67a7166df4be856a8071aeac3ecebb60f8/research/pollock-petersen-pairing-planes-exact-neighborhood-mass.md): exact odd-prime tube mass near the fifteen affine cancellation planes, including nodes. The missing mass is transverse at high depth.
+- [Pure ternary selectors](https://github.com/eliottcassidy2000/math/blob/fdad654b4b1d46b931c5a699fafe09e79135799c/research/pollock-ternary-centre-three-selector-geometric-law.md): the three physical ports are pairwise uniform but keep one marked sum. Exact height-window coverage and obstruction.
+- [Mixed-center common torus](https://github.com/eliottcassidy2000/math/blob/2c035de497e953a56b7be9239c218f62542b176a/research/pollock-mixed-smooth-center-common-torus-certificate.md): one marked ternary triple controls the full bank; gives a finite interval certificate for a passing bank.
+- [Off-scale repair](https://github.com/eliottcassidy2000/math/blob/cb91ec9983c73da1c84caa8441cf16c4e7ca353e/research/pollock-common-bad-phase-offscale-seven-term-repair.md): the common failed phase is actually repaired by the center 2^41·3^(-28)A with a positive distinct seven-term lift. This covers a neighborhood, not the whole torus.
