@@ -1,0 +1,3 @@
+# Use two independent time phases to keep a signed multiplicity
+
+In G(t+t²+s) conjugate(G(t)) conjugate(G(t²)), the t and t² coefficients must separately vanish in the time mean. Every surviving Fourier coefficient is therefore a shared signed weight cubed, not its square. In the p-option analogue one complete parabola approximates the independent two-time average with the Gauss-sum error. The dyadic Toeplitz witness can use a powered geometric window with ℓ¹ norm one, so physical measurement error is not multiplied by the matrix size. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/96d6a863941698740632680e5f8983a7365522e5/research/integer-valued-triangle-artin-cubic-correlation-and-fault-tolerant-toeplitz.md).
