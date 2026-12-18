@@ -1,0 +1,3 @@
+# Global carry as one marked finite lattice class
+
+Clear the Newton gradient denominators once with C=lcm(1,…,degree). The nonconstant rows plus C times the ambient lattice define a finite comparison module; the constant derivative marks one element. The primary orders are the stabilized carry obstructions after allowing an ambient linear gauge, not the raw local carry values. Its global order is a ratio of row-index gcds and every conductor can occur. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/6cf202129b67f26be12542974c8810c35c3e50ad/research/integer-valued-triangle-global-carry-conductor.md). This is a single all-prime polynomial frame, not a Galois-height bound.
