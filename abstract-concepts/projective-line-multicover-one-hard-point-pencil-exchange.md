@@ -1,0 +1,3 @@
+# One harder point: exact plane-to-pencil exchange
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/6f46f9124a797bfb1a450bf52862993979fbec07/research/projective-plane-line-multicover-uniform-and-one-hard-point.md). Fix uniform demand d=(q+1)n+r in an arbitrary projective plane of order q. Every line avoiding a harder point consumes at least n−floor(m/q) copies after spending m above the uniform optimum, or zero if that expression is negative. A full plane swaps for q+1 copies of the point's pencil at cost q, preserving all other degrees and attaining the bound. Optimal banks still allow a complete pencil as an initial cover, so the general heterogeneous clean-latency penalty is absent here. Exact finite comparison model, not a prime claim.
