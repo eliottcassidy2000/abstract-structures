@@ -1,0 +1,3 @@
+# Named harmonic gaps share a positive quadrature
+
+The full list v,2v,…,mv costs one almost-full turn on a port, not a harmonic sum of individual notches. A Toeplitz Rayleigh quotient proves the span and a local moment chart repairs it onto any fine grid. The correlated cubic clock sees a difference hexagon: an anticode forces exactly ceil(3(m+1)^2/4) atoms and cyclic or three-coset quotients attain this. Time horizon remains a separate residue optimization. [Proof and replays](https://github.com/eliottcassidy2000/math/blob/520a828c0361f9c524992e9fd8a8396fcf2696cd/research/integer-valued-triangle-artin-shared-harmonic-exact-notch-span.md).
