@@ -1,0 +1,3 @@
+# A named bijection from installed reports to extra-read covers
+
+At any positive exact level of the [two-star period maximizer](https://github.com/eliottcassidy2000/math/blob/adefe22e54f3bd4cd6561ae795794ed363ed12b4/research/two-star-extremal-verifier-one-extra-cover-fibers.md), there are 2P−2 covers one read above optimum, one per installed report. For each heavy shore, a base pattern names its base report, raising exactly one left leaf names its swap report, and leaving exactly one opposite leaf unlowered names that leaf's swap report. The final family is absent at zero demand. At gap residues the counts vary even though the extra-read cost is constant. The dictionary preserves named reports and multiplicity vectors, not the order in which the probes are read.
