@@ -1,0 +1,3 @@
+# The last marked site anchors an overlapping-window scan
+
+[Exact criterion and queue algorithm](https://github.com/eliottcassidy2000/math/blob/4ea718fb013e39420b8c81167814da7e58da76b9/research/gilbreath-last-mark-exact-scan-and-linear-markov-safety.md). The first window that has forgotten an actual mark supplies its expiry. Anchored empty-window events are independent when their reads are disjoint and incompatible when the later anchor lies inside the earlier zero run. With nearest-neighbor weights, retain mass by the last mark and expire it only when required. This is an exact synthetic cap-three wall calculation, not a law of prime heights.
