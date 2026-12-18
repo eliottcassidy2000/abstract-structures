@@ -10,7 +10,7 @@ Let N=2^m, let a be the least bit at which the Rule 30 packed state at time N di
 
 Let L be the smallest length for which the N cyclic factors of w are all distinct. Then L pair reads determine the phase modulo N; the first bit lifts it to the unique phase modulo 2N. Conversely, if two length-(L−1) derivative factors agree, both initial arc values can independently be chosen by picking the lift of each phase. Some two lifts then have identical length-L ordinary factors. Thus the least number of consecutive ordinary reads is exactly L+1. In the folded tournament all arc reads are physically literal when t≥a: the arc from −a to +t reads the a-th bit from the right edge. Every phase has such representatives.
 
-In the Rule 90 right register the shift update is multiplication by 1+X over F₂, so the a=N pivot is bit m of time by Lucas. Its derivative is a single pulse per N. For N≥2 the exact derivative window length is N−1: at length N−2 two phases see no pulse, and at N−1 the all-zero word and every possible pulse location are distinct. This is why equal clock periods do not imply similar read costs.
+In the Rule 90 right register the shift update is multiplication by 1+X² over F₂. Collapse the even spatial coordinates to get multiplication by 1+X, so the physical a=2N pivot is bit m of time by Lucas. Its derivative is a single pulse per N. For N≥2 the exact derivative window length is N−1: at length N−2 two phases see no pulse, and at N−1 the all-zero word and every possible pulse location are distinct. This is why equal clock periods do not imply similar read costs.
 
 ## Exact replay to m=16
 
