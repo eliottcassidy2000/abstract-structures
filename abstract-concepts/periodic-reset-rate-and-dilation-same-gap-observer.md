@@ -1,0 +1,7 @@
+# Periodic phase-reset rate and dilation use the same gap observer
+
+For a fixed periodic hub tape and a periodic nonempty selection of passing windows covering all returns, minimizing phase resets separately at each prime is a longest-valid-segment problem. The optimal strategy is greedy because deleting a prefix from a coherent segment keeps it coherent. The largest gap in the normalized forbidden residues controls the maximal segment length to an additive constant; its reciprocal controls resets to summable error.
+
+[Proof and checked coefficients](https://github.com/eliottcassidy2000/math/blob/c5cc9602fbeee3c88bc795ef6d604477f7756199/research/gilbreath-periodic-hub-phase-reset-mertens-law.md): summing per-return reset rates over primes up to Y gives K log log Y+O(1), where K is exactly the same fixed tape's logarithmic dilation rate. [The packing maximizers](./hub-packing-gap-automaton-and-shortest-periods.md) optimize the number of separate passing windows, not necessarily the reset coefficient. [Riemann's pair-seam budgets](https://github.com/eliottcassidy2000/math/blob/d101338bcaa4c4e3e8c99b69c82172abff35ebb7/research/riemann-gilbreath-short-overlap-phase-resets-and-periodic-witness-cost.md) measure the complementary short-range cost.
+
+The sum keeps named primes but does not demand one common reset boundary. A synchronized reset clock is a different optimization, and neither model establishes a consecutive-prime run.
