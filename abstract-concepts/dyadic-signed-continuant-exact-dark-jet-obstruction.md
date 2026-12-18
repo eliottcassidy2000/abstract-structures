@@ -1,0 +1,8 @@
+# Dyadic reflection: exact high-order dark-mode obstruction
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/4fabf284934e14daeea84c4ecf2c3bf21200dbb4/research/fermat-dark-pole-dyadic-signed-continuant-jet-obstruction.md).
+
+A signed continuant K_w with diagonal ±z on a path of length n has maximal zero order 2^v₂(n+1)−1. Mod-2 recursion bounds it, and the signed reflection w→(w,ε,−reverse(w)) gives the exact factorization K_new=(−1)^|w| ε z K_w², attaining that depth. Pure monomial occurs exactly at n=2^k−1.
+
+Use these signs in a genuinely positive mass perturbation m=1±t in one n-site interval, pinning two neighboring external marks via m1=1. With least period p=n+3 and repetitions of phases 0,2, the full mark IDEAL is (λ−2,(2t)^n) for dyadic n. Real darkness disappears for every nonzero sufficiently small t, but all jets below n remain dark. The simple physical eigenvalue's displacement and marked-coordinate amplitude have order n; the absolute residue intensity has order 2n. At odd prime ℓ the depth at t of valuation h is nh; at 2 it is n(h+1).
+
+The general first-variation flux identity relates mark derivatives to mismatch between block-normalized energy changes. The explicit folded family proves that passing this linear test is not enough. Precise toy model for the distinction between an exact ideal/finite local agreement and effective depth sufficient for global comparison; not an absolute-shtuka construction.
