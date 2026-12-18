@@ -1,0 +1,8 @@
+# Sharp two-step integer lane separation
+[Proof, actual-prime census and billion-scale counterexample replay](https://github.com/eliottcassidy2000/math/blob/bc754c47e6de749b8dcfcdc3a5a573620a38cbee/research/fermat-gilbreath-two-step-lane-separation-sharp-recovery-checkpoints.md).
+
+For absolute neighbor difference D, D²(A,B,C)≤|A−C| and is congruent to A+C mod 2. With A,C fixed its attainable outputs are all parity-compatible integers between 0 or 1 and |A−C|. For any threshold q, two-step hot carriers remain inside the same-parity endpoint cones. If opposite parity hot sites have minimum separation δ, they cannot become adjacent for 2t≤δ−3. The first possible collision bound is sharp on two isolated equally tall spikes over zeros.
+
+For q=1, absence of adjacent hot sites forces every cool→hot onset to immediately recool on the low branch. Across every even depth ≥94 in the actual odd-prime array through 30 million, 6,208 transitions recool immediately, versus 2,226 failures among 2,578 odd-depth transitions. Three actual rows at d=96,102,162 certify the entire even region ≥96: separations 19,75,∞, last row binary. A billion-scale counterexample at prime 163,709,687 instead has adjacent opposite-lane hot ridges moving left by two across six consecutive even depths, from (9,10) at 112 to (9,8) at 122. Thus sharp finite certificate, not uniform recovery.
+
+Dictionary: checkerboard parity lanes ↔ two-step Rule 90 carrier; integer endpoint comparison ↔ geometric guard; cross-lane gap ↔ finite safety horizon; first contact ↔ potential failed recovery. This is an exact comparison law and finite certificate, not a proof of the leading prime-2 wall.
