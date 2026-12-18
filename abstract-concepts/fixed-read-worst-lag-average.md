@@ -1,0 +1,3 @@
+# The worst-lag average prices a fixed cyclic read bank
+
+For a cyclic tape, freeze one phase separation and translate the starting phase. Each fixed read contributes the same average disagreement at that lag, even when all columns are dependent. Therefore the weakest lag prices every fixed bank, not just random or symmetric ones. [At the finite Rule 30 pivot](https://github.com/eliottcassidy2000/math/blob/bf2186fc8d266f6dffe727567518024608e65c12/research/rule30-worst-phase-lag-exact-fixed-rate.md) this gives a sharp repeated-read slope 65536/16339, with exact quarter-period omission geometry near the full nonrepeated bank. An adaptive tree can steer toward different lags and is not covered by this proof.
