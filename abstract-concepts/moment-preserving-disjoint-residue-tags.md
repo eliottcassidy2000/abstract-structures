@@ -1,0 +1,15 @@
+# Disjoint residue tags preserve fixed moments without knowing repeats
+
+**Object.** A fixed-length tuple of positive integers; some coordinates may be equal. Compare tuples that agree on their first (d-1) power sums. The observable is a degree-(d) polynomial sum.
+
+**Move.** Give slot (i) a packet (A_i) of (r) integers. Packets have equal power sums through order (d-1), and all tags have globally different residues modulo (K). Substitute (Kx_i+a), (a\in A_i), for (x_i). Each new index is distinct, independent of the collision pattern of the old tuple. Normalizing the finite tag band makes the indices positive. By the binomial theorem, comparisons of moments below (d) are unchanged (all differences are zero); differences of the degree-(d) polynomial sum are multiplied by (rK^d). The sum of the top powers of the tags themselves contributes only a tuple-independent constant.
+
+**Existence in any degree.** For (m\ge2) slot labels, partition (0,\ldots,m^d-1) by their base-(m) digit sum modulo (m). For each nontrivial (m)-th root of unity (\zeta), the generating function of this character is
+```
+prod_(j=0)^(d-1) sum_(a=0)^(m-1) zeta^a z^(a m^j).
+```
+Each factor vanishes at 1, so the derivatives below order (d) vanish. Character inversion proves equality of the packet sizes and moments through (d-1). Take (K=m^d). This is the general, larger Prouhet construction; the cubic worked example uses instead three-element packets on an Eisenstein shell.
+
+**Lost information and repair.** Distinctness does not mean consecutiveness. The top output now lies in one residue class modulo the expansion factor. A separate finite, distinct, fixed-moment bank spanning that factor consecutively fills the holes; translate its indices out of the source range without changing its gaps. Existence of such a filler is a separate problem for general (d) or a general polynomial. The tag partition alone does not imply it. This is a transparent comparison with an ordered prime-array read: equal moments do *not* generally preserve the nonlinear difference dynamics, and even the mod-2 Pascal stencil needs its marked positions.
+
+**Checked cubic example.** [79 distinct tetrahedral slots with fixed moments](https://github.com/eliottcassidy2000/math/blob/a9493784f0e7b2925c8cba93291cd7819181f681/research/cauchy-pollock-79-distinct-fixed-moment-cubic-interval.md). This is a compiler for arbitrary repeat patterns, not the lowest known specialized slot bound. Compare the [14-slot direct construction](https://github.com/eliottcassidy2000/math/blob/b61d4836abcad65c055fbdd2186bf34d71fdecfb/research/pollock-fixed-fourteen-slot-distinct-cubic-intervals.md) and the [ordered Gilbreath mask failure](https://github.com/eliottcassidy2000/abstract-structures/blob/497ab6a9dc6d2239f18893b5b663bb0d25c8e60c/abstract-concepts/pollock-octahedral-selector-width-gilbreath-ordered-mask.md). A necessary next test in another family is the attainable difference gcd on fixed lower-moment fibers, before seeking a consecutive filler.
