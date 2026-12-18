@@ -1,0 +1,3 @@
+# Minimum, labeled fiber, and counting clock
+
+For balanced paired two-edit banks, normalize each component by its minimum and retain its finite two-shore profile. The unbounded minima contribute factors (1-z^s)⁻¹ and the bounded profiles contribute a marked numerator. Counting at a binary demand uses a recurrence of order half the probe count; bounded treewidth gives the finite numerator. The eventual counting quasiperiod records surviving cyclotomic poles and need not be the least cost period. Complete components of sizes two and three have cost period one and optimum-count quasiperiod six. [Proof and enumeration](https://github.com/eliottcassidy2000/math/blob/95d779e77a18b35c8c463687507cbe5e445bcf88/research/paired-swap-binary-cover-counting-and-fiber-quasiperiod.md).
