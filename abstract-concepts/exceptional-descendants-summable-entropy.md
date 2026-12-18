@@ -1,0 +1,3 @@
+# Exceptional descendants cannot supply bulk entropy
+
+[Finite-window bound](https://github.com/eliottcassidy2000/math/blob/007d2b57b7f1e3622766c14178ce6e552cddd24c/research/gilbreath-nested-actual-information-optimal-entropy-blocks.md#finite-window-version). A wide-bin subset can be detected by a triangular prior, even if wide bins are scattered. At budget N low loss permits only O(1/ε) exceptionally wide bins. In a geometric block with relative width O(ε), all exceptional descendants came from those same roots, so tree entropy telescopes within their original total mass. Consequently the sharp 1/log 2 actual-information penalty recurs in every sufficiently long large multiplicative budget window. This is not a law of prime-gap heights.
