@@ -1,56 +1,86 @@
-# No 67-gap depth-six affine tape below 4×10^18
+# No 63-gap depth-six affine tape below 4×10^18
 
-This sharpens the [72-gap exclusion](https://github.com/eliottcassidy2000/math/blob/29ceb9d1bf52ddc52b48a8de0d34fe532f6f4f47/research/littlewood-gilbreath-affine-cap1476-no-72-gaps-through-4e18.md) for the depth-six affine family, using the [partial-block window](https://github.com/eliottcassidy2000/abstract-structures/blob/8cf486feb5c2caf321d1d5228495921e0c3ef5ad/abstract-concepts/gilbreath-affine-cap1476-no-76-gaps-through-4e18.md). There are **at most 66 actual consecutive gaps** in this family when the entire run lies below 4×10^18. No claim of attainment or of a Gilbreath leading-wall proof.
+This sharpens the [72-gap exclusion](https://github.com/eliottcassidy2000/math/blob/29ceb9d1bf52ddc52b48a8de0d34fe532f6f4f47/research/littlewood-gilbreath-affine-cap1476-no-72-gaps-through-4e18.md) for the depth-six affine family, using the [partial-block window](https://github.com/eliottcassidy2000/abstract-structures/blob/8cf486feb5c2caf321d1d5228495921e0c3ef5ad/abstract-concepts/gilbreath-affine-cap1476-no-76-gaps-through-4e18.md). There are **at most 62 actual consecutive gaps** in this family when the entire run lies below 4×10^18. No claim of attainment or of a Gilbreath leading-wall proof.
 
-We consider even gaps g_j=u+(v−u)b_(j mod 8)+a floor(j/8), with 0<u<v even, a nonzero even of either sign, and XOR one on each parity quartet of the eight-bit mask b. The [published exhaustive prime-gap cap](https://sweet.ua.pt/tos/bib/4.12.html) is 1476. For starts above 241, primes 3 and 5 force 30|a: if a is nonzero modulo either prime, normalize it to 1 by scaling the residues. Running the two residue loops over u,v and the 64 masks gives maximal locally admissible prefixes of 9 and 23 gaps respectively, independently rechecked. Both heights occur in the first eight full blocks, so 7|a|≤1472 is necessary. In the partial ninth block compute the last block j_b in which each of the two heights occurs. For each h=u,v enforce
+We consider even gaps g_j=u+(v−u)b_(j mod 8)+a floor(j/8), with 0<u<v even, a nonzero even of either sign, and XOR one on each parity quartet of the eight-bit mask b. The [published exhaustive prime-gap cap](https://sweet.ua.pt/tos/bib/4.12.html) is 1476. For starts above 241, primes 3 and 5 force 30|a: if a is nonzero modulo either prime, normalize it to 1 by scaling the residues. Running the two residue loops over u,v and the 64 masks gives maximal locally admissible prefixes of 9 and 23 gaps respectively, independently rechecked. Both heights occur in the first seven full blocks, so 6|a|≤1472 is necessary. In the partial ninth block compute the last block j_b in which each of the two heights occurs. For each h=u,v enforce
 ```
 2 ≤ h + min(0,a j_b),       h + max(0,a j_b) ≤ 1476.
 ```
-Thus unused entries of a partial block do not impose a false bound. For each resulting shape the offsets must omit a residue modulo every prime ≤68; beyond 68 no modulus can cover 68 offsets. The screen at 3,5,7 leaves 2944 shapes each way, and the full local check leaves 39 shapes. Using cumulative offsets S including zero, lift exactly the legal residue classes `A+S not 0 mod p` through p=47 and test all further primes through 241. All lifts with 241<A≤4×10^18−max(S) are included.
+Thus unused entries of a partial block do not impose a false bound. For each resulting shape the offsets must omit a residue modulo every prime ≤64; beyond 64 no modulus can cover 64 offsets. The screen at 3,5,7 leaves 3227 shapes each way, and the full local check leaves 67 shapes. Using cumulative offsets S including zero, lift exactly the legal residue classes `A+S not 0 mod p` through p=47 and test all further primes through 241. All lifts with 241<A≤4×10^18−max(S) are included.
 
 | a | u | v | mask | classes through 47 | first empty at |
 |---:|---:|---:|---:|---:|---:|
-| 30 | 24 | 756 | 23 | 156800 | 109 |
-| 30 | 54 | 786 | 23 | 60480 | 109 |
-| 30 | 12 | 918 | 232 | 4447872 | 197 |
-| 30 | 42 | 948 | 232 | 1747200 | 149 |
-| 30 | 72 | 978 | 232 | 2116800 | 173 |
-| 30 | 78 | 522 | 232 | 86400 | 107 |
-| 30 | 108 | 552 | 232 | 127008 | 131 |
-| 30 | 252 | 1158 | 232 | 211200 | 127 |
-| 30 | 282 | 1188 | 232 | 217728 | 139 |
-| 30 | 408 | 852 | 232 | 56100 | 109 |
-| 30 | 438 | 882 | 232 | 11232 | 103 |
-| 30 | 624 | 816 | 232 | 117600 | 127 |
-| 30 | 924 | 1116 | 232 | 34560 | 113 |
-| 30 | 1014 | 1206 | 232 | 49140 | 127 |
-| 60 | 18 | 402 | 232 | 156800 | 137 |
-| 60 | 78 | 462 | 232 | 134400 | 137 |
-| 60 | 156 | 1044 | 232 | 86400 | 103 |
-| 60 | 492 | 918 | 232 | 152064 | 139 |
-| 60 | 552 | 978 | 232 | 24192 | 109 |
-| 90 | 222 | 798 | 232 | 53760 | 139 |
-| -30 | 222 | 1128 | 23 | 3265920 | 151 |
-| -30 | 252 | 1158 | 23 | 4257792 | 157 |
-| -30 | 282 | 1188 | 23 | 1720320 | 151 |
-| -30 | 288 | 732 | 23 | 113400 | 103 |
-| -30 | 318 | 762 | 23 | 100800 | 173 |
-| -30 | 462 | 1368 | 23 | 218400 | 157 |
-| -30 | 492 | 1398 | 23 | 129600 | 127 |
-| -30 | 618 | 1062 | 23 | 150480 | 137 |
-| -30 | 648 | 1092 | 23 | 26880 | 101 |
-| -30 | 1134 | 1326 | 23 | 34560 | 127 |
-| -30 | 1224 | 1416 | 23 | 45360 | 127 |
-| -30 | 264 | 996 | 232 | 96768 | 109 |
-| -60 | 438 | 822 | 23 | 36288 | 109 |
-| -60 | 498 | 882 | 23 | 112896 | 113 |
-| -60 | 576 | 1464 | 23 | 113400 | 139 |
-| -60 | 912 | 1338 | 23 | 133056 | 139 |
-| -60 | 972 | 1398 | 23 | 54432 | 113 |
-| -90 | 852 | 1428 | 23 | 73920 | 113 |
-| -90 | 792 | 1308 | 232 | 576000 | 131 |
+| 30 | 24 | 756 | 23 | 264600 | 139 |
+| 30 | 54 | 786 | 23 | 172800 | 139 |
+| 30 | 84 | 816 | 23 | 725760 | 157 |
+| 30 | 126 | 144 | 23 | 58320 | 127 |
+| 30 | 12 | 918 | 232 | 7207200 | 199 |
+| 30 | 42 | 948 | 232 | 6289920 | 197 |
+| 30 | 72 | 978 | 232 | 4374000 | 197 |
+| 30 | 78 | 522 | 232 | 288000 | 149 |
+| 30 | 108 | 552 | 232 | 193536 | 131 |
+| 30 | 132 | 1248 | 232 | 72576 | 127 |
+| 30 | 252 | 1158 | 232 | 599040 | 139 |
+| 30 | 282 | 1188 | 232 | 340200 | 149 |
+| 30 | 408 | 852 | 232 | 175560 | 113 |
+| 30 | 438 | 882 | 232 | 54000 | 137 |
+| 30 | 624 | 816 | 232 | 295680 | 193 |
+| 30 | 924 | 1116 | 232 | 58320 | 127 |
+| 30 | 954 | 1146 | 232 | 62208 | 157 |
+| 30 | 1014 | 1206 | 232 | 65520 | 131 |
+| 60 | 252 | 288 | 23 | 58320 | 109 |
+| 60 | 18 | 402 | 232 | 236544 | 137 |
+| 60 | 78 | 462 | 232 | 230400 | 157 |
+| 60 | 156 | 1044 | 232 | 288000 | 139 |
+| 60 | 492 | 918 | 232 | 419904 | 167 |
+| 60 | 552 | 978 | 232 | 120960 | 137 |
+| 90 | 162 | 678 | 23 | 691200 | 191 |
+| 90 | 378 | 432 | 23 | 58320 | 137 |
+| 90 | 768 | 822 | 23 | 217800 | 173 |
+| 90 | 222 | 798 | 232 | 98560 | 139 |
+| 90 | 246 | 654 | 232 | 15552 | 107 |
+| 120 | 114 | 186 | 23 | 742500 | 157 |
+| 120 | 504 | 576 | 23 | 58320 | 107 |
+| 150 | 90 | 180 | 23 | 2488320 | 167 |
+| 150 | 24 | 396 | 232 | 285120 | 137 |
+| 180 | 6 | 114 | 23 | 552960 | 181 |
+| -30 | 222 | 1128 | 23 | 8467200 | 191 |
+| -30 | 252 | 1158 | 23 | 6289920 | 181 |
+| -30 | 258 | 702 | 23 | 645120 | 149 |
+| -30 | 282 | 1188 | 23 | 5529600 | 179 |
+| -30 | 288 | 732 | 23 | 147000 | 149 |
+| -30 | 312 | 1428 | 23 | 82320 | 179 |
+| -30 | 318 | 762 | 23 | 225792 | 173 |
+| -30 | 432 | 1338 | 23 | 235200 | 157 |
+| -30 | 462 | 1368 | 23 | 599040 | 163 |
+| -30 | 492 | 1398 | 23 | 466560 | 163 |
+| -30 | 618 | 1062 | 23 | 180576 | 137 |
+| -30 | 648 | 1092 | 23 | 73920 | 131 |
+| -30 | 834 | 1026 | 23 | 268800 | 137 |
+| -30 | 1008 | 1452 | 23 | 116640 | 139 |
+| -30 | 1134 | 1326 | 23 | 38880 | 127 |
+| -30 | 1194 | 1386 | 23 | 63360 | 131 |
+| -30 | 1224 | 1416 | 23 | 88704 | 131 |
+| -30 | 234 | 966 | 232 | 302400 | 163 |
+| -30 | 264 | 996 | 232 | 380160 | 139 |
+| -30 | 306 | 324 | 232 | 272160 | 139 |
+| -60 | 438 | 822 | 23 | 215040 | 151 |
+| -60 | 498 | 882 | 23 | 179200 | 149 |
+| -60 | 516 | 1404 | 23 | 645120 | 179 |
+| -60 | 576 | 1464 | 23 | 147000 | 139 |
+| -60 | 852 | 1278 | 23 | 1049760 | 179 |
+| -60 | 912 | 1338 | 23 | 192456 | 157 |
+| -60 | 972 | 1398 | 23 | 61236 | 131 |
+| -60 | 612 | 648 | 232 | 272160 | 113 |
+| -90 | 852 | 1428 | 23 | 140800 | 151 |
+| -90 | 792 | 1308 | 232 | 691200 | 149 |
+| -90 | 918 | 972 | 232 | 272160 | 157 |
+| -90 | 1308 | 1362 | 232 | 725760 | 263 (direct divisor) |
+| -120 | 1224 | 1296 | 232 | 272160 | 137 |
 
-The last unique survivor (shape 30,12,918,232) after 193 is A=3,957,865,422,255,013,237. Its offset 14,304 gives a composite endpoint: A+14,304=197·20,090,687,422,614,353. Small starts separately use actual consecutivity: a direct sieve to 1000 shows the first 67 gaps from any starting prime at most 241 span at most 418, whereas the first eight affine blocks alone span at least 576 even allowing drift magnitude 2.
+The unique survivor through 241 is the shape (a,u,v,mask)=(-90,1308,1362,232), at A=1,384,232,184,447,536,653. At offset 28,698 its prescribed endpoint equals 263·5,263,240,245,047,777, so it is composite. All other 66 shapes already died by prime 241. Small starts separately use actual consecutivity: a direct sieve to 1000 shows the first 63 gaps from any starting prime at most 241 span at most 400, whereas the first seven affine blocks alone span at least 448 even allowing drift magnitude 2.
+
+For comparison, the [66-gap exclusion](https://github.com/eliottcassidy2000/math/blob/9580fb33b64394c1b36fc82692a2ee3d1e176337/research/gilbreath-affine-cap1476-no-66-gaps-through-4e18.md) gave a ceiling of 65 in this range. The [direct scan through one billion](https://github.com/eliottcassidy2000/math/blob/cd141b90b9aa691f86653db054c94e2e68c35b70/research/hardy-gilbreath-actual-affine-record-1e9-and-reversal-seam.md) verifies 11 actual runs attaining nine gaps at that smaller bound; no larger attainment is claimed here.
 
 ## Exact replay
 
@@ -68,9 +98,13 @@ for(const a of al[13]){const t43=mod((a-x43)*i43,43);for(const b of al[14]){cons
 for(let t=t0;t<=mx;t+=2021){if(t===0&&x<=241)continue;counts[14]++;let j=15;for(;j<P.length&&allowed[j][(x%P[j]+mr[j]*t)%P[j]];j++){counts[j]++;if(counts[j]===1)samples[j]=(BigInt(x)+bm*BigInt(t)).toString();}}}}}
 const dead=counts.findIndex((x,j)=>j>=14&&!x), lastSample=samples[dead===-1?P.length-1:dead-1];out.push({word,span,classes,dead:dead===-1?null:P[dead],lastSample,endcount:counts.at(-1),counts:counts.slice(14,dead===-1?P.length:dead+1)});}
 return out;};
-const {pre,words}=census(67), result=lift(words);
-if(String(pre)!=="2944,2944"||words.length!==39||
-   result.some(x=>x.endcount!==0)||Math.max(...result.map(x=>x.dead))!==197)
+const {pre,words}=census(63), result=lift(words);
+const leftover=result.filter(x=>x.endcount);
+if(String(pre)!=="3227,3227"||words.length!==67||leftover.length!==1||
+   leftover[0].endcount!==1||leftover[0].lastSample!=="1384232184447536653")
   throw Error("unexpected result");
+const shape=words.find(x=>x.d===-90&&x.u===1308&&x.v===1362&&x.mask===232);
+if(!shape.S.includes(28698)||(1384232184447536653n+28698n)!==263n*5263240245047777n)
+  throw Error("missing final divisor");
 console.log(result);
 ```
