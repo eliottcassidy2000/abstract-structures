@@ -1,0 +1,7 @@
+# The gate word 101 cannot lift to a surviving height-three peak
+
+Companion to the [one-active path count](https://github.com/eliottcassidy2000/abstract-structures/blob/8cdac325b6ce64bc0e9aae403b8f709e254bc6be/concepts/local-update-global-read/gilbreath-exact-one-active-gate-path-count.md), independently also counted by [Shannon](https://github.com/eliottcassidy2000/math/blob/cac8aeef373d25ae5a37613d52ab4c651f88e302/research/gilbreath-one-active-pascal-gate-exact-binomial-census.md).
+
+The zero-output sentence in the companion proof needs a qualification: on a 1-gate a zero can also come from (0,2). The obstruction still holds. The gate rows are 101, 11, 0. Following the first update, the two exterior heights are at most 2. At the next update the only way to make a 2 at a 1-gate is the pair {1,3}, so any 2 requires the *middle* height of the three to be 3. But neither exterior height can make a zero when paired with that middle 3: for exterior values 0,1,2 the outputs are 1,2,1. Thus (2,0) and (0,2) are impossible, and no height 3 can occur at this second level. The final ungated difference is at most 1.
+
+This is the first strict discrepancy: at time one all two gate words lift, and at time two all four lift (exhaustive check over height rows); at time three the six words of path cost at most one include exactly one that does not lift, 101. The statement is for a freely chosen integer height lane with values 0,1,2,3 and not for a prime window.
