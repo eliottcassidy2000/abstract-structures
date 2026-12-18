@@ -1,0 +1,5 @@
+# Common carry split, rather than three separate filtrations
+
+The [full proof and source crosswalk](https://github.com/eliottcassidy2000/absolute-shtuka/blob/d46fae1d01c58dc33f9fe1e5cd4137ed66875d8b/sources/fermat-witt-three-sector-carry-splitting-pascal-rank.md) straightens the actual Witt addition on first tails in all three sectors at e=2 by allocating each degree-p carry monomial to whichever head exponent exceeds p/2. The shift is of strictly higher valuation in the protected sector. This makes the exact three-sector count a product Pascal rank problem, all thresholds at depth two, and raw cutoff <=2p² at depth three (nonbinding original slot caps). The Frobenius bidegree (p,3) at cutoff 2p has exactly two common directions. This is a transfer of the marked Pascal operator, not a proof of Gilbreath or absolute shtuka existence.
+
+Use this pattern when a local coordinate change can be distributed into higher-order terms without disturbing existing marked boundaries. The support assignment must cover every carry term. In the same coordinate-shift class, e>=3 has uncovered middle terms. The total-weight grading survives, separate slot grading does not.
