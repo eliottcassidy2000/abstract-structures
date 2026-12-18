@@ -1,0 +1,7 @@
+# Common-radius obstruction versus ordered padding
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/5d9f259104eb0c2385f732a1276501d7f42132d6/research/fermat-same-radius-hub-thirteen-obstruction-and-ordered-padding-code.md).
+
+* Geometric register: impose the chord–disk Ferrers sandwich on every hub over a common named transitive chain. Common forced endpoints give a core with H≥2^m+1, even for arbitrary mutual hub orientation. The strict family cannot realize 13 at any nondegenerate radius. One external cell at radius 2 realizes 13; orientation reversal yields 15. Transitive hubs cover exactly 49/251 odd counts through 501.
+* Ordered register: a scalar Hamilton count can identify distinct binary words. Changing only the multiplicity L of a named leading A gives an affine observation H_L=1+β+P_u(2)+(2^L−1)S, where S is the full binary tail. Two evaluations reconstruct its order. Long padding L≥m is itself injective. Distinct short padding evaluations give an exact distance n−1 code when any L<m; all long reads give distance n.
+* Dictionary: Young shape → permissible local incidence; hub order → noncommutative glue; padding evaluation → weighted path-count observable; tail S → named arithmetic register. Same geometric radius is not the same as unconstrained graph size, and equal aggregate counts do not imply equal ordered carries.
+* Transfer status: proved for these toy models only. The missing Collatz theorem is an actual integer descent inequality; the missing Chan–Pak theorem concerns unrestricted tournaments.
