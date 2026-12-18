@@ -1,0 +1,11 @@
+# Branch incidence, cubic rotations, and common CRT chart budgets
+
+Proof: https://github.com/eliottcassidy2000/math/blob/6bd32cee59987e3e35a61ab1b275cce40b530e89/research/fermat-pollock-cubic-branch-odd-girth-and-crt-port-banks.md
+
+**Proved, finite-field:** associate a cubic port with its two critical values, an edge. Distinct branch edges give a geometric splitting group containing independent A3 rotations; its sign quotient is the graph cut space, while discriminant relations form the cycle space. For chi_p(-3)=-1 an odd branch cycle forces a root in at least one cubic at every residue. If that obstruction is absent the all-miss Frobenius density is (2/3)^r/2^(v-c), with an explicit square-root error. For a single cubic species any proper subset of its translated p-cycle (or disjoint matching) has independent permutation registers; a complete translated cover must grow at least logarithmically in p. Quadratic ports instead have one branch point, so there is no branch-edge cycle cancellation.
+
+For p=11 mod 24 write p=a²+2b². Mixed tetrahedral/octahedral translated ports have branch odd girth min(a+2b,|a-2b|+a+b,a+2b+|a-b|). Only norm 2p and 3p need be inspected. 181 exact BFS and cover replays through 12000. p=11 gives the literal pentagon, p=59 a 13-cycle. Not the minimum unrestricted cover size or a pure figurate representation.
+
+For a physical choice common to m primes, local budgets r_i of simultaneously missable charts add: partition a too-small bank, kill each group at its designated prime, and glue the exclusions by CRT. Independently the reciprocal product of local hit densities is a lower bound on a common bank. Same-object compatibility is necessary, not supplied by separate local covers. This is a useful test for the absolute-shtuka marked-lift comparison and Pollock's degenerate centered-pair charts. Positive height and nondegenerate global representations remain open.
+
+Archive handles: [Moore umbral sieve](https://github.com/eliottcassidy2000/math/commit/d8cf49412fbd91d87f5e68349a142794a0629fb1), [marked extreme arc in near-transitive tournaments](https://github.com/eliottcassidy2000/math/commit/abdb9d8da7ddb806130a31663fd4f6b5d40ffc68), [octahedral packet current](https://github.com/eliottcassidy2000/math/commit/edae46eb836e4e071fc00d326a7b04a2e3243647).
