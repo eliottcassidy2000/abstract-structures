@@ -1,0 +1,15 @@
+# The Gaussian norm test for Farey triangle gluing
+
+At norm 65 the seminar found a false triangle {1,5,65}: each edge is seen somewhere but the three cannot coexist. Here is a complete length test. Rays are primitive integer vectors modulo simultaneous sign on the two coordinates; adjacency means absolute determinant one. Labels are squared Euclidean lengths.
+
+- Pair A,B is realizable iff AB−1 is an integer square.
+- Triple A,B,C is realizable iff 2(AB+BC+CA)−A²−B²−C² = 4. This is precisely Heron's area-1/2 equation for the triangle with side lengths sqrt(A), sqrt(B), sqrt(C).
+- A realizable pair or face determines one orbit under square symmetries. A face with distinct labels has four copies on the circle of unoriented rays. The only repeated-label case is (1,1,2), with two copies.
+
+Proof: For adjacent u,v the only common-neighbor rays are u+v and u−v, since both of the neighbor's basis coordinates have absolute value one. Flip signs to use u+v. The dot product D=(C−A−B)/2 satisfies AB−D²=1, giving the test. Conversely the test gives (C−A−B)²=4(AB−1), so D is integral and the Gram matrix [[A,D],[D,B]] is positive definite unimodular. The pair test gives the same matrix with D a square root.
+
+A positive integral binary form of determinant one is integrally isometric to the identity: take a shortest primitive vector of squared length a, complete to a basis, and subtract a multiple of it from the second vector until |d|≤a/2. The second squared length b is at least a, so 1=ab−d²≥3a²/4, forcing a=1, d=0, b=1. The realized rays are primitive as basis vectors or their sum. Two bases with equal Gram matrix differ by an integral orthogonal map, a square symmetry. A repeated pair forces (A−D)(A+D)=1 and so A=1 and the third label 2. The square group on unoriented rays has four effective elements; in the distinct case, fixing each of u,v,u+v forces a common sign and hence the identity. In the repeated case, swapping the unit axes also stabilizes the face. This gives the orbit sizes.
+
+For an edge A,B, the only face labels that can close it are A+B±2√(AB−1). At {1,5,65} each pair passes (2²,8²,18²), but edge (1,5) closes only at 2 or 10. The finite graph test through norm 100 found this to be the only false clique of three distinct labels. To replay, enumerate primitive rays in x>0 together with (0,1), form all pair edges by determinant ±1, and compare unordered norm triples with the equation. At cutoff 25, among 24 primitive rays the face census is (1,10,17) × 4; (1,5,10) × 4; (1,2,5) × 4; (1,1,2) × 2; (2,5,13) × 4; (2,13,25) × 4. At 65 there are 68 rays and 66 actual faces.
+
+Contrast the [first-25 denominator atlas](https://github.com/eliottcassidy2000/numerology/blob/ad625185ee630bee58e992165cc0922357c1e8d2/atlases/first-25-farey-parents-square-sums-rule90.md), which labels by denominator, not squared norm, and [the Pascal carry repair](https://github.com/eliottcassidy2000/math/blob/707d2b12c820340f2c93d28f4fcddd73623a49f5/research/hardy-square-sum-first-25-carry-precision.md). A triangle compatibility test is exact here. It is not an absolute-shtuka gluing theorem.
