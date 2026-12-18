@@ -1,0 +1,3 @@
+# Top and bottom Gauss exponents price one integral carry
+
+At the radius where two p-typical terms tie, the residue is Z^a(1+Z^b). Match its greatest exponent against a proposed integral relation to force existence of a marked torsion order. Match its least exponent against the dual Laurent coefficient read to exclude a shorter truncation. This gives the exact degree p^(e−1)[1+e(p−1)], and all prime costs glue by taking a maximum. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/188fa08c3a66bf14490dbf40f60b885e5b917607/research/integer-valued-triangle-sharp-all-prime-power-conductor-degrees.md). This prices the Newton polynomial transport carrier only.
