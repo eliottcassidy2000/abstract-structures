@@ -24,10 +24,6 @@ Give each center two reads, let p be odd, and suppose all pairwise differences h
 ```
 If 2≤r<p, some inverse sum is nonzero mod p. Indeed for the residue polynomial P(X)=∏(X−u_i), that sum is P''(u_i)/(2P'(u_i)). The nonzero polynomial P'' has degree r−2 since the leading coefficient r(r−1) is a unit, so it cannot vanish at all r roots. The exact worst loss is therefore D+v.
 
-If r=p, P=X^p−X modulo p, so **every linear coefficient saves at least one digit** relative to that naive D+v bound. For the equally spaced packet u_i=i, i=0,…,p−1, the saving is exactly one. Put S_i=Σ_(j≠i)(i−j)^(-1) as a rational p-adic integer. Its successive difference is
-```
-S_(i+1)−S_i = 1/(i+1)+1/(p−1−i) = p/[(i+1)(p−1−i)],
-```
-with valuation exactly one. Since all S_i vanish modulo p, at least one has valuation exactly one. Thus the worst loss at equally spaced centers is **2v(p−1)+v−1**. At p=5, centers 0,5,10,15,20 lose eight digits rather than nine; spacing 25 gives seventeen rather than eighteen. No pairwise-distance bound sees the cancellation by itself.
+If r=p, P=X^p−X modulo p, so **every linear coefficient saves at least one digit** relative to that naive D+v bound. The saving is exactly one for **every** choice of distinct normalized lifts, not just equally spaced centers. In fact P'(u_i) is an integral unit, and if all inverse sums vanished modulo p² then all P''(u_i) would vanish modulo p². The evaluation Vandermonde on the u_i is unimodular (all pairwise differences are units), so every coefficient of P'' would then vanish modulo p². Its leading coefficient p(p−1) has valuation one. Thus the exact worst loss is **2v(p−1)+v−1**, uniformly across the full residue packet. At p=5, centers 0,5,10,15,20 lose eight digits rather than nine; spacing 25 gives seventeen rather than eighteen. No pairwise-distance bound sees the cancellation by itself.
 
 For independent checks, compute the determinant valuation of the 2r-by-2r integer matrix whose rows at a are (a^j) and (j a^(j−1)). Subtract the least valuation of its cofactors. This gives the same values at p=3,5,7, v=1,2,3, and r=2,p−1,p (24 distinct parameter triples), without relying on the inverse-series formula. This only obtains the worst exponent; it does not determine all middle exponents.
