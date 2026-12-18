@@ -1,0 +1,5 @@
+# Sign conflicts consume one endpoint budget
+
+The two-prime signed Ferrers rectangle is a special seam for the zero target. With three different prime-coordinate pairings the four slots carry a colored K4. Each sign-cube face fixes one port, and each star can waive one of three preferred signs. An edge demanding equal signs at both ends must appoint one waiving endpoint. The exact test is a tree with at most one forced stub or an unstubbed unicyclic component; retain parallel edges when pairings agree. All four stars pass on K4 iff at most four edges conflict. Zero magnitudes have no sign port, so the same test applies to mixed sentinel banks.
+
+[Proof, threshold and exhaustive replay](https://github.com/eliottcassidy2000/math/blob/7a399c98211c17fe12d424e632e92560f9ac3bd6/research/pollock-three-prime-ferrers-tetrahedron-conflict-forest.md). Compare the [reverse matching ledger](../joint-switch-legality/README.md): what transfers is the endpoint-capacity test. The local CRT test does not select positive indices of the required height.
