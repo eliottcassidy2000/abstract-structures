@@ -1,0 +1,3 @@
+# Signed quotient before cycle lifting
+
+[Exact five-prime cap](https://github.com/eliottcassidy2000/math/blob/ac6cc48afc0df4e2bebbe3bb059d5ebb5b9b2370/research/gilbreath-high-plateau-five-prime-first-repeat-cap291.md). The signed chart at 3 either confines a cycle to literal period four or forces the entire tape divisible by three. Divide in the second case. Project the remaining marked cycle to the smaller wheel and search the full wheel only where a projected cycle exists. The old projected cycle need not itself lift; the full search also allows different paths on the same projected height pair.
