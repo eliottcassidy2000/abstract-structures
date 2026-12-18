@@ -49,3 +49,15 @@ console.log({good,cyclic});
 ```
 
 Like the [Erdős 361 safe-set construction](https://arxiv.org/html/2612.28414v1#S2.SS2), the definition of a forbidden completion is part of the data. Unlike the full subset-sum problem, here a three-term relation does **not** invalidate a chart that only forbids exactly four terms. This is a local 27-label classification, not a classification for all magnitudes, nor a positive Pollock bound.
+
+## Global extension: a directed-four-cycle test with arbitrarily many magnitudes
+
+Return to the full product of three odd fields, or the associated CRT unit and zero strata. For every nonzero magnitude in every factor choose a positive sign. Make a complete tripartite graph on the three sets of nonzero magnitudes and orient its edges arbitrarily. Now fill a half-bank by the following choices:
+1. For a label with one, two or three nonzero coordinates, accept it if more of its nonzero coordinates are positive than negative.
+2. For a label with exactly two nonzero coordinates of opposite signs, accept it iff the edge points from its positive magnitude to its negative magnitude. Exclude the origin.
+
+This always takes exactly one member of each nonzero global antipodal pair. **It avoids the four-slot zero target if and only if the oriented tripartite graph has no directed 4-cycle.** This classifies the whole majority-with-oriented-ties family, not all arbitrary half-banks.
+
+Proof. At each prime the four local values must split into opposite pairs, by the factorization of the cubic sum under zero ordinary sum. Thus each individual magnitude, including when magnitudes repeat, has as many positive as negative occurrences. In particular the four labels have total signed score zero. Every admitted label has nonnegative score, and only a mixed two-coordinate label has score zero. The four labels must therefore give a balanced multiset of four directed graph edges. Such a multiset decomposes into directed cycles, and no loop or length-two cycle exists in this oriented tripartite graph. Four edges can only be a single directed four-cycle. Conversely, four directed edges on such a cycle give exact sign cancellation at every magnitude, hence opposite pairing locally and an admitted zero target. As before, CRT lifts the pairings to exact opposite values in every higher prime-power cylinder pulled back from the fields.
+
+In particular orient all edges cyclically between the three parts. Every directed cycle then has length divisible by three, so there is no directed four-cycle, even with arbitrarily large parts. Pick any magnitude in each part: their three mixed labels sum to zero in every factor. This gives a family of maximal-density four-slot avoiders that cannot be represented by any consistent ordering of the magnitudes or any strictly positive real separating score. The microscopic two cyclic banks are exactly the one-magnitude case of this construction.
