@@ -27,6 +27,10 @@ For p≥5 and W≤3N−8, U≤2W≤6N−16. At N≥37 this makes U/N²<1/6 and h
 
 This distinguishes ordered reports, unordered reports, and physically merged reports as different metrics on one phase space. It is a finite recovery result, not a cross-prime gluing statement.
 
+## Two independent changes have a different hiding threshold
+
+To erase a two-dimensional phase space in the merged bank requires exactly 2D−3 flagged erasures, i.e. 3N−6 for p≥5 and 3N−10 for p=3, in the same ranges. Indeed if a plane's common support is at most 2D−3, each of its words meets that weight limit. The same sparse-gauge estimates give h≤2: for p≥5 use U≤6N−12 and h<9, then compare endpoints 3,8; for p=3 initialize U≤7N−21 and h<9, bootstrap U≤6N−4, and compare those same endpoints. For a basis choose the corresponding two sparse representatives. Any linear combination agrees with its own sparse representative, since their difference would be a linear functional of support at most six. If the two basis supports together use at least three points, their intersection has size at most one. Choose a nonzero amplitude ratio avoiding any cancellation there, and the literal combination uses at least three, a contradiction. Thus the plane is exactly the full point-amplitude plane on two points. Its erased support is the union of the columns, of size 2D−c. In p≥5 **every** distinct point pair has c=3 (doubling allowed), while in p=3 only nonantipodal pairs do. This shows another effect of merging reports: doubling pairs minimize plane erasures for p≥5, even though they do not minimize either the ordered plane or the second individual merged weight. Compare [the ordered plane result](https://github.com/eliottcassidy2000/absolute-shtuka/blob/b406f4d219b052319d026b6874105622f87a5fd9/sources/split-witt-odd-prime-triangle-second-erasure-weight.md).
+
 ## Replay
 
 ```js
