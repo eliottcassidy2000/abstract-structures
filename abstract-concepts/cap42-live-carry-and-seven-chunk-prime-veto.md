@@ -1,0 +1,5 @@
+# Cap-42 live carry and prime veto
+
+Two separate transfers on the tied cap-42 shapes with start separation 150. The eleven-chunk construction fixes only the bottom chunk: the next chunk can vary among multiples of 16 while all marked increments affect identical low base-4 and base-8 positions. Four-of-eight phase redistribution gives fine addresses; multiple caps in the same coarse class fill holes. [Construction](https://github.com/eliottcassidy2000/math/blob/77e52aacfbbe7587c617f71f865adbc8043e0ead/research/weil-gilbreath-eleven-chunk-joint-histogram-wheel.md).
+
+The more compact frozen-suffix seven-chunk design uses a different inventory. Its complete 35,784-word fiber has one candidate left through 103, then zero through 107. This separates all-address CRT support, the whole histogram fiber, and actual primality; the numerical veto is not a bound on other inventories or on unrestricted prime windows. [Exact audit](https://github.com/eliottcassidy2000/math/blob/f9d1b256aec39c217c0d4b61347b52221c4239bc/research/weil-gilbreath-seven-chunk-inventory-prime-veto.md).
