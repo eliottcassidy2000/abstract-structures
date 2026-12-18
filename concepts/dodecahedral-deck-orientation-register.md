@@ -1,0 +1,3 @@
+# A central deck involution leaves one undecidable matching
+
+Use the odd imaginary part of a relative unit quaternion to orient cell comparisons. The central involution fixes a whole inverse class, which leaves exactly one antipodal matching undecided; choosing projective representatives turns its lift into tournament switching. The multiplication cocycle detects the central bit that the tournament alone loses. The same six face-pair signs cut the sphere into 12 pentagons and 20 triangles, and adding rotation-axis normals gives the exact 120→240→480 orientation ladder. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/a0409bea4ae3f17c4a0f2394e4e14f61c0008e24/research/luminet-dodecahedral-tournament-holonomy-arrangements.md).
