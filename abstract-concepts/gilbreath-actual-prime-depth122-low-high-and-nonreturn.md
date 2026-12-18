@@ -1,0 +1,7 @@
+# Low, reflected, and delayed recovery at the same prime-window horizon
+
+[Exact census and named witness through one billion](https://github.com/eliottcassidy2000/math/blob/26758ffdfe40ed022ad65a95fa736b547aeeb062/research/gilbreath-depth122-one-billion-recovery-exceptions-and-high-branch.md). At the fixed starting depth 122, a cool initial A followed by a hot H has adjacent row entries A,A+H,C. One more append cools exactly when C is within one of A (low branch) or A+2H (reflected branch).
+
+The [100-million census](https://github.com/eliottcassidy2000/math/blob/5e3d29e19befd5655407347fd93531a7b6ed9975/research/gilbreath-depth122-recovery-two-branches-100m-census.md) saw only low returns. Going to a billion gives 14,847 low returns, three reflected returns, and 27 immediate failures. Among the 27, the longest first-recovery delay is 32 further appends. The first nonreturn starts at 163,709,687; its three row entries (0,9,8) miss both target levels.
+
+This is a finite moving-window correction, not an exception at the leading prime 2. It rules out a proposed universal one-append induction at that horizon while preserving the exact integer branch test. [Persistent synthetic cooling](https://github.com/eliottcassidy2000/math/blob/52755c13b9f7e20cb863b12724c2ee953a2ad7db/research/gilbreath-depth118-greedy-persistent-cooling-through-256-marks.md) is a different statement: there the next gap is chosen, not imposed by consecutive primes.
