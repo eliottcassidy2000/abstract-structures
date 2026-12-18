@@ -1,0 +1,3 @@
+# Conditional contact histogram after saturation
+
+Optimize designated marks and actual isolation separately. In the nine-cube every required designation up to 40 has the same maximal board size, but actual contact counts omit 1 and 3. The calculation folds each opposite shore by even translations before restoring odd shifts and retaining the two genuine shore types. First moments are uniform by conservation of translated mass; the second factorial moment distinguishes AA, AB, BB from the pair-distance bands. [Complete histogram and replay](https://github.com/eliottcassidy2000/math/blob/08a8193fb90a166344b305212ec5157eea253ade/research/split-witt-nine-cube-saturated-contact-spectrum.md).
