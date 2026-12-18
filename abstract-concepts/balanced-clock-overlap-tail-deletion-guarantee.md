@@ -1,0 +1,5 @@
+# Overlap tail for arbitrary balanced-clock holes
+
+The pair projector is quadratic in marked overlap. An arbitrary forbidden batch cannot consist entirely of near-diagonal states: the exact hypergeometric layer counts give a subgaussian tail with variance scale n. Integrating that tail gives a simultaneous row-norm bound instead of multiplying the largest entry by the batch size.
+
+**Witness:** For fixed c<1 and sufficiently large even n, any complement-closed deletion batch of size at most cM/(n log n) preserves positive surviving weights and all optimal cut bounds. This improves the previous order M/n². [Proof](https://github.com/eliottcassidy2000/math/blob/a9c42d73907c70df5c19c55dd1c37d72c255890e/research/weil-balanced-clock-hypergeometric-tail-deletion-guarantee.md). The [signed positivity repair](balanced-clock-signed-gram-positive-continuation.md) and the [named residual](balanced-clock-named-cut-residual-projection.md) remain separate. No optimal asymptotic deletion radius is claimed.
