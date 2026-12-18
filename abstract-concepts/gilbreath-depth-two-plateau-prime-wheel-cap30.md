@@ -38,3 +38,44 @@ console.log(s.top);
 For an independent finite actual-prime replay, sieve through ten million, keep primes from 13 upward, and make a sliding second-difference row of the half-gaps. A run starts only when the three underlying half-gaps are all at most 30 and its second difference is at least 15; extend until that value changes or the cap is violated. The longest matched six base gaps.
 
 **Scope.** Larger heights and lower c allow three or more first-row levels and need more than this one phase bit. The two surviving wheel words are prime-admissible, not realized consecutive-prime words. This is a bound on a restricted shape of the actual array, not on the leading Gilbreath entry.
+
+
+## Actual 22-gap exclusion through starting prime 10¹⁴
+
+Neither direction of the extremal word can even have 23 prime endpoints when the start is at most 10¹⁴. Thus the earlier 22-gap ceiling improves to **21 gaps in this finite range**. Checking for an intervening prime is unnecessary because each surviving candidate has a composite listed endpoint.
+
+For each direction the wheel through 29 has 6,240 permitted classes mod 6,469,693,230. Starting at 501, the interval contains respectively 96,449,715 and 96,449,677 wheel candidates. Sieving through 499 leaves 77 forward and 50 reverse candidates. Trial division supplies a proper factor ≤1789 in a listed endpoint of every one; the largest first factor needed by direction is 1609 and 1789. Starts 11–500 are handled directly (they cannot be removed just for equaling a sieve prime). All arithmetic in the replay remains exact as integers below 2⁵³.
+
+```js
+function crtSweep(gs,N){
+ const offset=[0];for(const x of gs)offset.push(offset.at(-1)+2*x);
+ const ps=[];for(let p=2;p<=500;p++)if(!ps.some(q=>p%q===0))ps.push(p);
+ const A=ps.map(p=>{let x=new Uint8Array(p).fill(1);for(const d of offset)x[(p-d%p)%p]=0;return x});
+ let R=[0],W=1;const split=10;
+ for(let k=0;k<split;k++){const p=ps[k],z=[];for(const a of R)for(let j=0,x=a;j<p;j++,x+=W)if(A[k][x%p])z.push(x);R=z;W*=p;}
+ let totals=new Float64Array(ps.length+1),surv=[];
+ for(const r of R){let n=r+Math.max(0,Math.ceil((501-r)/W))*W;
+  for(;n<=N;n+=W){
+   totals[split]++;
+   let k=split;while(k<ps.length&&A[k][n%ps[k]]){totals[++k]++;}
+   if(k===ps.length)surv.push(n);
+  }
+ }
+ return {W,residues:R.length,counts:[split,...[29,31,37,41,47,53,97,199,499].map(p=>[p,totals[ps.indexOf(p)+1]])],prefix:totals[split],surv};
+}
+const g=[24,27,9,6,24,27,9,6,24,21,3,6,24,21,3,6,24,27,9,12,30,27];
+for(const [j,G] of [g,[...g].reverse()].entries()){
+ const {W,residues,prefix,surv}=crtSweep(G,10**14);
+ if(W!==6469693230||residues!==6240||prefix!==[96449715,96449677][j]||surv.length!==[77,50][j])throw Error("sieve ledger");
+ const O=[0];for(const h of G)O.push(O.at(-1)+2*h);
+ let biggest=0;
+ for(const n of [...Array.from({length:490},(_,i)=>i+11),...surv]){
+   let d=2;while(d<=1789&&!O.some(o=>n+o>d&&(n+o)%d===0))d++;
+   if(d>1789)throw Error("untested candidate "+n);
+   if(n>500)biggest=Math.max(biggest,d);
+ }
+ if(biggest!==[1609,1789][j])throw Error("proper divisor ledger");
+}
+```
+
+This is a finite bound and neither proves that the 21-gap length is realized nor improves the global ceiling from the 3×5×7 wheel.
