@@ -1,0 +1,5 @@
+# Nested balanced occupancies for two kinds of survival
+
+When deleting a physical site removes every report at that site, one needs a histogram of all starts plus a nested histogram of the marked starts carrying a needed witness. Lower bounds from balancing each histogram separately are simultaneously sharp: align the heavy bins. Later starts can be singletons. In the Prouhet case, one early report and two total reports must survive; the parity histogram must independently leave a report. Pricing the two types yields exact minimum marks at several moment orders. It can be cheaper to park extra expensive reports at separate late sites than to duplicate them early.
+
+[Proof, optimization and replay](https://github.com/eliottcassidy2000/math/blob/1d2f90eda7a1c7b1cc4e97d2fb93df55fe26be8c/research/prouhet-mixed-fault-minimum-marks-two-histograms.md). [Four-erasure literal GCD bank](./prouhet-four-erasure-literal-gcd-prime-bank.md) is the separate model in which an attack removes only named switches. This does not imply prime-weighted cancellation.
