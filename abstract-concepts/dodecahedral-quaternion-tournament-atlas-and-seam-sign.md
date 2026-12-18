@@ -1,0 +1,7 @@
+# The dodecahedron has a rooted tournament atlas, not a global tournament gluing
+
+Use the five neighboring faces of a marked dodecahedron face as tournament vertices. Its outward unit normal n fixes the local sign: u goes to v iff det(n,u,v)>0, equivalently −Re(nuv)>0 for pure imaginary quaternions. The order-five carousel recovers the oriented pentagon: its directed rim edges, and only those, share one out-neighbor.
+
+[Exact proof and coordinate replay](https://github.com/eliottcassidy2000/math/blob/06171f79b32a6c5b9e1d49930f01f6c7df4dec7f/research/luminet-dodecahedral-quaternion-tournament-atlas-and-gluing-obstruction.md). Every nonopposite root pair sees two shared faces and reverses their comparison. A chart reversal is a binary gauge change, so the odd-cycle sign survives. The optimal gauge still leaves 24 of 60 seams inconsistent, with 20 marked gauge choices. This is a literal double-cover sign problem, not a flaw in the actual 3-manifold gluing.
+
+The projected fivefold turn closes the carousel, while its SU(2) lift closes at −1 on the fifth step. Conversely the incidence and local tournament marks alone cannot distinguish the Poincaré and real projective 3-space quotients of a dodecahedral ball. The actual pentagon vertex correspondences are separate data. This extends the [icosahedral palette transport](https://github.com/eliottcassidy2000/math/blob/93c00a4531176891a5a02fbc5bacd8c98b9be38a/research/golden-geodesic-recursive-palette-monodromy.md), whose S₃ labels live on triples rather than five-face rims.
