@@ -82,3 +82,65 @@ console.log(result);
 ```
 
 The two step-2 intervals can alternatively be replaced by one ordinary interval with the diameter-one test. This was checked on the 9,393-edge smaller run, where the sharp reset was 171.
+
+## The exact one-append safety ceilings at the 21 named anchors
+
+There is a useful larger-scale version of the same interval test. Cut just after the last nonbinary height. Let A be the sum of the heights before the cut, S the number of ones after it, and R the largest image of an entering height in [0,A] at the cut. During this first part the reachable range always has lower endpoint zero: its upper endpoint is at least A minus the consumed sum, which is at least the next height before that fold. So R starts at A and updates by M ↦ max(a_j,M−a_j) over the prefix. Every g≥A takes the exact nonreflecting route g−A through that prefix. Consequently the greatest incoming half-gap whose final half-gap apex is at most 1 is always A+S+1. **Every** integer in [0,A+S+1] is safe exactly when R≤S+1. This last condition is needed to rule out holes at smaller inputs. Since the old prime-2 wall was 1, final half-gap apex 0 or 1 is exactly the condition that the new wall is 1.
+
+At all 21 named anchors R≤S+1; the minimum safety ceiling is 12,899 and the maximum is 107,965. For example the first anchor 299,993 takes *every* half-gap through 12,899, and 12,900 is the first failure on that fixed edge. At the all-binary anchor 1,169,029 the sharp ceiling is 45,533. At 2,993,083 it is 107,965. These are hypothetical one-step arithmetic safety ranges with the old edge fixed, not assertions that such gaps occur and not a bound for arbitrary strings of appends.
+
+| Old prime | Nonbinary-prefix sum A | Binary-tail ones S | Cut residual R | First unsafe half-gap |
+|---:|---:|---:|---:|---:|
+| 299993 | 11 | 12887 | 3 | 12900 |
+| 353917 | 40 | 15054 | 2 | 15096 |
+| 408713 | 9 | 17317 | 4 | 17328 |
+| 463781 | 41 | 19432 | 2 | 19475 |
+| 525397 | 39 | 21707 | 5 | 21748 |
+| 606811 | 32 | 25129 | 9 | 25163 |
+| 679891 | 14 | 27484 | 2 | 27500 |
+| 928427 | 53 | 36747 | 2 | 36802 |
+| 1005679 | 18 | 39385 | 2 | 39405 |
+| 1073383 | 22 | 41917 | 5 | 41941 |
+| 1169029 | 0 | 45532 | 0 | 45534 |
+| 1258871 | 33 | 48696 | 4 | 48731 |
+| 1382039 | 63 | 53059 | 3 | 53124 |
+| 1488239 | 41 | 56584 | 2 | 56627 |
+| 1545007 | 14 | 58646 | 3 | 58662 |
+| 1965289 | 172 | 73192 | 2 | 73366 |
+| 2075867 | 95 | 76838 | 3 | 76935 |
+| 2247941 | 30 | 83237 | 2 | 83269 |
+| 2735581 | 152 | 99163 | 3 | 99317 |
+| 2847083 | 16 | 103257 | 2 | 103275 |
+| 2993083 | 31 | 107933 | 4 | 107966 |
+
+The replay below uses the same fastTape and takes the anchor list from the table above.
+
+```js
+function initial(N,lo,anchors){
+ const C=new Uint8Array(N+1),p=[];
+ for(let k=2;k<=N;k++) if(!C[k]){
+  if(k>2)p.push(k);
+  for(let j=k*k;j<=N;j+=k)C[j]=1;
+ }
+ const A=fastTape(p.length), ans=[]; let apex=1;
+ A.push((p[1]-p[0])/2);
+ for(let i=1;i<p.length-1;i++){
+  const g=(p[i+1]-p[i])/2;
+  if(p[i]>=lo&&anchors.has(p[i])){
+   const hot=A.hot(); let sum=0,max=0,ones=0,fmax=0;
+   for(let j=0;j<hot;j++){const v=A.get(j);sum+=v;max=Math.max(max,v);}
+   fmax=sum;for(let j=0;j<hot;j++){const v=A.get(j);fmax=Math.max(v,fmax-v);}
+   for(let j=hot;j<A.len();j++)ones+=A.get(j);
+   ans.push([p[i],hot,max,sum,ones,fmax,sum+ones+1,g]);
+  }
+  A.push(g);apex=Math.abs(apex-2*A.get(A.len()-1));if(apex!==1)throw Error("wrong apex");
+ }
+ return ans;
+}
+const anchors=new Set([299993,353917,408713,463781,525397,606811,679891,928427,1005679,1073383,1169029,1258871,1382039,1488239,1545007,1965289,2075867,2247941,2735581,2847083,2993083]);
+const safety=initial(3000000,299993,anchors);
+if(safety.length!==21 || safety.some(r=>r[5]>r[4]+1) ||
+   Math.min(...safety.map(r=>r[6]))!==12899 ||
+   Math.max(...safety.map(r=>r[6]))!==107965) throw Error(JSON.stringify(safety));
+console.log(safety);
+```
