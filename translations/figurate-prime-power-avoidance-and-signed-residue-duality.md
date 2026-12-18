@@ -1,0 +1,3 @@
+# Keep the target complement and the prime-power digit
+
+Any periodic modular subset-sum rule has a cyclic subgroup as its accessible set. If it avoids the target, a single prime-power constraint dominates the rule's density. Outside the modular problem, high values greater than half the target may safely be added if their reflected complement misses that subgroup. A signed polynomial identity plus a marked extra ternary digit gives exact full residue-distribution duality between tetrahedra and dodecahedra. [Proof, two source crosswalks and replay](https://github.com/eliottcassidy2000/math/blob/1c6383bf40a6bf302ac4f073ae596c4ef914d182/research/figurates-modular-subset-sum-avoidance-and-residue-duality.md).
