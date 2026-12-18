@@ -1,0 +1,3 @@
+# Marked collision quotients as factors of a pure Frobenius polynomial
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/c8cfb89a456f78b1b9360e37ad67f1a504d79fbb/research/witt-square-zero-optimal-two-digit-monic-divisor-classification.md). The optimal two-digit quotient is free over the upper-digit ring. Its lower-digit relation is a monic factor of x^p. Complement swaps degrees d and p−d. For quadratic factors, completing the square reduces every upper digit to a single nilpotence test. This classifies marked optimal ideals, not unmarked isomorphism types. Adjacent: [top-only Lucas quotient](witt-symmetric-collision-top-pairing-lucas-tensor-quotient.md) and [selected-read projective coloring](witt-selected-collision-reads-projective-coloring.md).
