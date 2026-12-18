@@ -1,0 +1,5 @@
+# Two fixed anchors recover all internal cluster edges
+
+[Proof and 23,400 comparisons](https://github.com/eliottcassidy2000/math/blob/57db1fa0ecfad4ac2be489129123b888991b4537/research/weil-witt-two-anchor-cross-ratio-loss.md). For each pair of non-anchor leaves read the signed p-adic cross-ratio with two common anchors. A nonzero signed switch locates their attachments on the anchor path; at a shared attachment the remaining coordinate gives their last-common-ancestor depth. Thus the bank reconstructs every internally charged edge, optimally within the fixed-anchor-pair restriction. The exact split Witt exponent can then be computed without enumerating all quartets. The accompanying aggregate height estimate is two-sided; see also [Littlewood's concurrent quartet-height law](https://github.com/eliottcassidy2000/absolute-shtuka/blob/b657850e0384e5dce324e43377f07bf145c3e20b/sources/littlewood-witt-euler-quartet-height-law.md).
+
+**Retrieve for:** quartet tree reconstruction, fixed named endpoints, noncrossing forests, projective cross-ratio heights, log-scale compression. Scope: normalized split factor, not global shtuka gluing.
