@@ -1,0 +1,9 @@
+# Tournament cycle conflict and Collatz excursion conflict
+
+The [tournament coefficient-2 calculation](https://github.com/eliottcassidy2000/math/blob/925f33f22d1fd9e2d50b7a2d7656574091b8649e/01-canon/theorems/THM-165-coefficient-2-theorem.md) uses the independence polynomial of the graph of directed odd cycles, in which two cycles conflict if they share a vertex. A Hamiltonian cycle conflicts with every other cycle, so it changes the polynomial at weight 2 by exactly 2.
+
+The [phase-gated Collatz bound](https://github.com/eliottcassidy2000/math/blob/fe450b09198a08a2728c0ec12bdf0081f236eb7f/research/hardy-collatz-phase-blocked-catalan-density.md) has an exact counterpart: for a fixed binary mechanical phase word, each permitted complete high excursion is a weighted interval. Include both its low entry and its low return as endpoints, but use half-open intervals [i,j): j is a legal next start. Two excursion shapes at the same start conflict, even if their internal height paths differ. The exact partition function is the weighted independence polynomial, fugacity z per high site. If w(i,j) counts permitted shapes between i and j, a right-end recurrence is
+
+    Z(j) = Z(j-1) + sum_{i<j} Z(i) w(i,j) z^(j-i-1).
+
+The initial condition is Z(0)=1. This counts abstract band words only, not realizable integer cycles; the affine carry determines the phase order and the subsequent arithmetic compiler still filters terminals. Two adjacent eligible starts always conflict. The 1.683% proof deletes a pair of weight z² and ignores all other inter-window conflicts. The interval recurrence suggests finite-window transfer certificates for further depletions, without pretending the tournament's conflict graph is an interval graph. Both structures discard products via physical overlap, not via cancellation of a signed residue.
