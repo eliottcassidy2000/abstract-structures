@@ -1,0 +1,3 @@
+# Four opposite slots, signed Ferrers diagrams, and the K4 sign cube
+
+[Exact proof and extremal counts](https://github.com/eliottcassidy2000/math/blob/eb9695ce7a61099dfc1a9e7c055d1b3cf7d9d8af/research/pollock-zero-target-half-density-ferrers-crt-classification.md). At two primes a maximal zero-target-avoiding bank chooses one member of every global opposite pair. Each sign square chooses a row or column; local opposite-pair partitions disagree precisely along rectangles. Consistent owner signs and no checkerboard are necessary and sufficient, exactly a signed Ferrers graph. On one three-factor sign cube, the two parity tetrahedra balance all signs while six faces and eight stars do not. This is a local label classification, not an archimedean height theorem.
