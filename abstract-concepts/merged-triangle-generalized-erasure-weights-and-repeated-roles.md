@@ -1,0 +1,5 @@
+# Merged triangle probes: repeated roles versus independent erasures
+
+The [physical higher-erasure hierarchy](https://github.com/eliottcassidy2000/math/blob/67e59a270904ca81bca62e9014094866cec6ad93/research/split-witt-merged-odd-prime-triangle-generalized-weights.md) is sL−3 binom(s,2) in the stated low-density range. The three shared probe classes of a pair are not generally six independent reads. At odd p≥5 a doubling pair loses an ordered duplicate but gains a genuine diagonal, so doubling no longer obstructs equality. In characteristic three the antipodal classes merge further and still cost two excess erasures. A distinct-point additive triangle contributes one extra per occupied physical row.
+
+One vector-valued majority gauge makes this a near-minimum diagnostic: the excess can be analyzed on the union of all phase supports, not inferred from the cancellation of a favored scalar amplitude. For ternary rank four, 454 flagged physical probes hide four dimensions, versus 916 flags in the ordered bank. This is a same-characteristic finite model, not a prime-to-prime map.
