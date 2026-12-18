@@ -1,0 +1,5 @@
+# The real mass ladder retains a different count modulo powers of two
+
+Read the [real inverse mass ladder](./three-phase-dark-pole-inverse-mass-design.md), then the [integral classification and exact census](https://github.com/eliottcassidy2000/math/blob/a0dbd5d3b7735e51dc5c837d9341d692217ac189/research/tournament-clock-period-three-dark-mass-ratio-2adic-census.md). The first two cuts force the same two linear coefficient equations even over quotient rings. The third reduces to a single continuant S_g(c) with g the motif gcd. Its even and odd input families lift at different rates.
+
+With cutoff 2^k, k≥2, let E and O be the two residue counts of c passing the continuant test, grouped by parity. The number of passing **mass-and-pole tuples** is 2^(k−1)(5E+O). Odd parameters lift both parity classes; valuation-one parameters have multiple preimages but can read only the even class. At g=6, k≥4, the exact weight is (5+8)2^(k−1). This does not count distinct mass patterns and does not identify real poles with their modular shadows.
