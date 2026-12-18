@@ -1,0 +1,19 @@
+# Two opposite-parity reset probes recover the entire unsigned edge
+
+In the [one-append mirror criterion](https://github.com/eliottcassidy2000/abstract-structures/blob/30b81e943de64396e15819a9bfaa4df2031a3a05/research/gilbreath-last-receipt-exact-reset-mirror-criterion.md), a known entering carry gives one distance to an unknown gate. Restart twice from the same hidden edge, at positive half-gaps of opposite parity, and read the entire two transformed edges. Their entering carries at every depth differ in parity, since each fold XORs with the same hidden gate modulo two. They therefore give distances to distinct centers, uniquely recovering the gate: if two possible gate values differed, their sum would have to equal twice each center. This holds for any edge length, independent of any height bound.
+
+## Sharp budgets with bounded probes
+
+Suppose the input menu is 1,…,B, B≥2, repeated reset probes are allowed, at most t complete outputs may be arbitrary lies, and at most e may be visibly erased. At edge lengths at least B+(B mod 2)+3, the exact worst-case budgets are
+```
+fixed: 4t+2e+2     adaptive: 3t+e+2.
+```
+The optimal worst-case number on clean transcripts while guarding all other branches is 2t+2. These are numbers of complete-output reports, not reads of individual coordinates.
+
+For the fixed upper bound repeat one probe of each parity 2t+e+1 times and take its majority among the unerased outputs. For feedback, keep querying the first probe until one output has appeared t+1 times; it is truthful. If a other nonerased answers were seen in that stage, at most t−a lies remain. Repeat the other parity until an output appears t−a+1 times. Its total nonerased cost is at most t+1+a+2(t−a)+1≤3t+2. The erasures add at most e. On clean transcripts both stages take t+1.
+
+For sharpness let m be the least even integer ≥B. Use a common run of m gates of height 1, which sends every allowed probe to its parity. Append gates (2A,3,z), for hidden bits A,C, with z=2 if C=1 and z=4(1−A) otherwise. The even probe outputs over those three gates are (2A,3−2A,1); the odd outputs are (1,2,2(1−C)). Any common extra old suffix gives greater lengths without affecting the one-bit-per-parity property. The four full old parity words coincide.
+
+Under fixed querying, two inputs differing in just one bit differ only at probes of that parity. Their allowed outputs overlap if those probes number ≤2t+e, by splitting the lies and erasing up to e positions. Under feedback erase the first e reports and answer zero on both bits until one parity has t+1 nonerased reports. The other parity has received at most t answers, all zero. Extend that parity's answers to contain t zeros and t ones after 2t responses; continue to answer zero on the first parity. Up through those 2t responses either second-bit value is still feasible with at most t lies, so a further probe on that parity is necessary. For the clean lower bound consider all zero answers with no erasures: fewer than t+1 probes of either parity leave the flipped bit feasible.
+
+These integer right edges can be backfilled into positive half-gap words: for target a with a_0>0 choose predecessor edge b_j=a_j+a_(j+1), which folds back to a on incoming a_0 by direct substitution. Iterate. Their realizability as consecutive-prime windows is not asserted. Unbounded probes with a known total height bound behave differently: a probe larger than the total height makes every fold subtract without a reflection and recovers the edge in one report. This is a whole-edge reset theorem, not the earlier [scalar-cap decoder](https://github.com/eliottcassidy2000/abstract-structures/blob/67d62f0520e1935a459b51532e242395b881ba66/abstract-concepts/gilbreath-two-cap-probes-remove-hidden-height-mirror.md) or two successive appends. The four-edge lower construction was independently replayed at all 5,049 choices of menu bound and input through B=100.
