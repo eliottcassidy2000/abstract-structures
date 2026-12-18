@@ -1,0 +1,3 @@
+# Local-unit counts recover an ideal before specializing
+
+[Theorem and Prouhet application](https://github.com/eliottcassidy2000/math/blob/87ea9b21ea40f0f3700a5fd56859b4376e78d42a/research/prouhet-robust-ideal-recovery-before-radix.md): combine received principal ideals by summing intersections over every (t+1)-subset. At a maximal ideal, e+2t+1 original divided units are necessary and sufficient for this decoder when the target element is a nonzerodivisor; sufficiency does not require cancellation. Compare [bipartite erasure covers](bipartite-erasure-cover.md) for two physical loss registers and [residue-tree precision](../residue-tree-precision/README.md) for wild blocks. Do not replace named local-unit information with a sum of valuations or an integer-only gcd.
