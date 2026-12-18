@@ -1,0 +1,5 @@
+# Named product cuts versus free single marks
+
+[Proof and exact replay](https://github.com/eliottcassidy2000/math/blob/0651e20c0bdcf7ca82c76fa05a8d10340e30a4a1/research/witt-mixed-monomial-named-versus-free-carry.md). If a mixed monomial is the only named new coefficient, the full corrected table needs one rank for each proper nonconstant divisor; the triangular complementary cut certificate allows any old correction. If all other new coefficients can be chosen, the rank is the total degree minus one below the per-coordinate cutoff; one line suffices. The first binary saturated (2,2) mark needs all seven channels even in the flexible model. The test is rank of an apolar local quotient minus two constant legs, not rank of the Witt composition algebra.
+
+Adjacent: [multi-anchor ghost ambiguity](mixed-witt-return-ambiguity-and-joint-height.md), [carry-filtered Pascal marks](positive-pascal-carry-filtered-minimum-marks.md), and [generic one-line inseparable descent](witt-carry-generic-inseparable-descent-degree.md). A flexible scalar is different from a coherent future test bank or an integral certificate lift.
