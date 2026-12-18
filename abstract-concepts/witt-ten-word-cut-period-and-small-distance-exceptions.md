@@ -1,0 +1,3 @@
+# Large separations can leave a tiny residual obstruction
+
+Two cyclic cut orbits on nine labels plus a fixed point supply ten distance units in eighteen columns. Combined with short Hadamard, simplex, and Hamming seeds this gives the exact ordinary width cost for nine or ten points, with just two low-separation exceptions. Those exceptions can recur as a *residual* after removing a large hidden parity bank. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/257f76e52dae128ada606a78725680aa886922a3/research/split-witt-top-xor-budget-nine-ten-cyclic-cuts.md). This is a finite labelled cube comparison.
