@@ -1,0 +1,3 @@
+# Distance-five trade at the marked Rule 30 pivot
+
+A verifier may ignore all original distances above six when deleting two coordinates to preserve distance five: a replacement only needs to cover the finite distance-four residue after deletion, and a distance-three residue rejects the trade. [An exact 53-read two-lie bank](https://github.com/eliottcassidy2000/math/blob/177f3813bdbe8f8f397ad1f3b5c5780ae811a707/research/rule30-two-lie-53-fixed-offsets.md) uses a 14-pair witness set up to simultaneous complement, then checks every phase independently. This is a finite pivot result and not a lower bound on the fixed optimum.
