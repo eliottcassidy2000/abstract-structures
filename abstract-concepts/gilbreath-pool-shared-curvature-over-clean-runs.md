@@ -1,0 +1,3 @@
+# Pool shared curvature before spending a prime veto
+
+Edited links break a run into pieces but do not change the common second difference on the pieces that remain. Each clean stretch spends a quadratic amount of total span. Cauchy–Schwarz pools this spend without retaining the edited heights. Then recenter a longest piece at its actual prime and choose a veto for that piece. [Unconditional bound and GRH variant](https://github.com/eliottcassidy2000/math/blob/6c7ef51f8f439ff6ee09024818e70162c77c900c/research/gilbreath-sparse-edits-shared-curvature-prime-block-bound.md). This assumes actual consecutive prime blocks and sparse edits to a single arithmetic progression. It does not derive either from Gilbreath.
