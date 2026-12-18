@@ -1,0 +1,9 @@
+# Exact carry-free isolation and carry budget
+
+In the infinite square-sum graph, keep an edge a–b when a&b=0. A positive vertex has any retained partner iff it is 0 or 1 modulo 8, or 4 modulo 32. Indeed, its low five bits must be a subset of the bits of a square residue 0,1,4,9,16,17,25; their downsets give just {0,1,4,8,9,16,17,24,25}. Conversely, take 2^L>a and L≥5, and prescribe q²≡a+1 modulo 2^L if a is 0 modulo 8, or q²≡a otherwise. These residues are odd 1 mod 8 or four times odd 1 mod 8. An odd square root lifts from precision k to k+1 (k≥3) by adding 2^(k−1) to toggle bit k of its square. Hence choose arbitrarily large q in a solution class and take b=q²−a; its low bits are zero or just the units bit in a position unused by a. Every permitted vertex has infinitely many partners.
+
+Let I(N) be the number of excluded vertices through N. Every Hamilton path uses at least I(N)=23N/32+O(1) carry-bearing edges. Its carry-free subgraph either has no edges, or has I(N) singleton components plus at least one other component; the removed edges must reconnect them. This applies even without the primitive requirement of the [Farey/Rule 90 atlas](https://github.com/eliottcassidy2000/numerology/blob/ad625185ee630bee58e992165cc0922357c1e8d2/atlases/first-25-farey-parents-square-sums-rule90.md); it is not an asymptotic existence or sharpness claim.
+
+At 25 the exact stronger minimum is **20**. Binary splits of the squares at most 49 give only four carry-free edges in the board: 1–8, 1–24, 8–17, 9–16. All four occur on
+`18,7,9,16,20,5,11,25,24,1,8,17,19,6,10,15,21,4,12,13,3,22,14,2,23`.
+The [endpoint replay](./square-sum-first-25-endpoint-atlas-forced-seam.md) finds exactly three minimum-cost paths, with second endpoints 3, 10, 23. Here cost counts edges, not the number of propagated carries.
