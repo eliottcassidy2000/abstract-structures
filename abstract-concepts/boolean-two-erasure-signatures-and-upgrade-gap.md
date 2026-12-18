@@ -1,0 +1,3 @@
+# Two-erasure Boolean signatures and a one-name upgrade gap
+
+For a systematic Boolean generator [I_r,A], two-erasure recovery is equivalent to distinct row signatures of weight at least two. This is not only binary: with two missing identity columns, a nonzero Boolean 2×2 minor is automatically a unit over the integers. The parity-check packing bound is tight at every rank. Preserving an optimal one-erasure circuit fixes a leading one in every signature and sometimes costs exactly one extra name. [Proof and replay](https://github.com/eliottcassidy2000/absolute-shtuka/blob/5b767c39084c11f963d7285b00f31de2a96d65a1/sources/witt-two-erasure-boolean-banks-all-ranks-exact-upgrade.md). The construction is about a stipulated common lattice, not an extracted Lean frame.
