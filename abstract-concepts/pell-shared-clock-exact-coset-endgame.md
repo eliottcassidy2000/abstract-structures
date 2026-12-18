@@ -1,0 +1,3 @@
+# Joint peeling leaves an exact finite-coset endgame
+
+If a retained row has a private residual clock, a uniform test of every coset can certify its removal without accepting arbitrary local phases as jointly compatible. After the width-86 Hasse–Weil peel only six rows have nontrivial private clocks. Both quadratic signs occur in every nondegenerate shift for four rows, so those can be removed. Two concrete empty-square cosets show why the universal test stops. This preserves joint modular feasibility in the nondegenerate model, not an integer-square witness or Collatz descent. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/c7d680ab08fb091a4115defd576cdfee0c92e323/research/collatz-pell-joint-peeling-exact-six-coset-endgame.md).
