@@ -1,0 +1,7 @@
+# Positive overlap spectra and CRT lag projection
+
+A three-position overlap profile (1,2,1) is the autocorrelation of two marked residue roots. Its primewise Fourier coefficients are nonnegative and O(p⁻²) off zero. A centered r-point sieve moment has coefficients given by products of the one-point coefficients subject to the neutral-frequency condition. At each prime at least two coordinates must be nonzero; this pays for weighting the full Fourier series by the frequency denominator.
+
+**Transfer.** Independent averaging of all lag coordinates in assigned classes modulo W projects exactly onto primes dividing W, with O(1/H) mean error for lag intervals of length at least H. Coupled lag sweeps instead keep the characters orthogonal to the step matrix. The mixed-sign third moment averages to −2/729 on classes (2,0) modulo 5 in both the quadratic and twin-pair sieve models. Exact labeled local pair overlaps suffice for all local r-point products; global pair covariance signs do not retain those overlaps.
+
+[Proof and five-phase table](https://github.com/eliottcassidy2000/math/blob/c1f58a573b9e68e54ee6cd208c87800f15c0895d/research/ramanujan-quadratic-twin-sieve-crt-phase-average-and-positive-polyspectra.md). This is calibration of the sieve prediction, not a theorem about actual prime correlations. Compare the independent use of sparse-anchor marks in the [short-window sandwich](https://github.com/eliottcassidy2000/abstract-structures/blob/f4e2013c149962cee49ebee0860c3fded77e9244/abstract-concepts/short-window-sandwich-and-sparse-anchor-transfer.md).
