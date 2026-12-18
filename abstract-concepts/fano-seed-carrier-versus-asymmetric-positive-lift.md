@@ -1,0 +1,7 @@
+# Fano seed carriers and asymmetric positivity
+
+A nonnegative invariant multiple of a target may provide a support on which the target has a signed lift, but neither fact gives a positive unscaled lift. In the seven-point transport problem, enumerate invariant seeds first, retain each **set of available permutations**, then forget the seed symmetry and solve the named transport table on individual rows.
+
+[All single seed supports through invariant scale 16](https://github.com/eliottcassidy2000/math/blob/a2d263a988b84756d4001728d172d7e77b3fe30b/research/septenary39-all-single-invariant-seed-carriers-through-sixteen-excluded.md) fail at asymmetric scale one. The 392-row target-specific carrier also [fails asymmetrically at scale two and requires at least three negative rows at scale one](https://github.com/eliottcassidy2000/math/blob/6bbc6e26beff7b867bba4fb7559b9589cca84aa7/research/septenary39-392-carrier-asymmetric-scales-one-two-and-negative-cost.md). At scale one, distinctness is forced by a unit-demand cell in every permutation column; at scale two, repetitions must remain legal in the search. These are finite support obstructions, not a restriction on all possible width-39 banks.
+
+The [saturation result](./three-subset-transport-index-three-and-fano-positive-hole.md) concerns the ambient integer span. The seed test instead depends on named carrier rows and nonnegative capacities. Symmetry can normalize a prescribed set of negative rows, but after such a normalization positive completions must remain unrestricted.
