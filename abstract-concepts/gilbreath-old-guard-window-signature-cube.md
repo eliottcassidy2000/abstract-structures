@@ -1,0 +1,5 @@
+# Lift old windows, then count named signatures
+
+When a depth-selected constraint family changes, a prefix cannot be tested by simply reusing the longer word's surviving phases. Lift each shorter test to its named window, existentially close it over its own phases, and leave the extra positions free. Intersect the current language with every subset of these lifted tests. Boolean Möbius inversion turns cumulative intersections into exact joint pass/fail masks. This preserves asymmetry, which pooled pass counts lose.
+
+At cap 291, 199 can pass on the first seven returns of an eight-bank survivor, but never the last seven. A single retained eight-guard, 211, already proves the difference at one ternary block. About 60.24% of eight-survivors fail all three old guards on both windows. [Exact table and replay](https://github.com/eliottcassidy2000/math/blob/62ba775881561d1f4088c7d4a205702049530727/research/gilbreath-hub-eight-reentry-old-guard-window-signatures.md). Compare [re-selected bank reentry](gilbreath-hub-decision-diagram-five-seven-eight.md) and [interior-only windows](gilbreath-eight-return-window-deck-interior-survival.md).
