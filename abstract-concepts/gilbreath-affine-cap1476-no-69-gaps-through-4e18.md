@@ -1,41 +1,56 @@
-# No 69-gap depth-six affine tape below 4×10^18
+# No 67-gap depth-six affine tape below 4×10^18
 
-This sharpens the [72-gap exclusion](https://github.com/eliottcassidy2000/math/blob/29ceb9d1bf52ddc52b48a8de0d34fe532f6f4f47/research/littlewood-gilbreath-affine-cap1476-no-72-gaps-through-4e18.md) for the depth-six affine family, using the [partial-block window](https://github.com/eliottcassidy2000/abstract-structures/blob/8cf486feb5c2caf321d1d5228495921e0c3ef5ad/abstract-concepts/gilbreath-affine-cap1476-no-76-gaps-through-4e18.md). There are **at most 68 actual consecutive gaps** in this family when the entire run lies below 4×10^18. No claim of attainment or of a Gilbreath leading-wall proof.
+This sharpens the [72-gap exclusion](https://github.com/eliottcassidy2000/math/blob/29ceb9d1bf52ddc52b48a8de0d34fe532f6f4f47/research/littlewood-gilbreath-affine-cap1476-no-72-gaps-through-4e18.md) for the depth-six affine family, using the [partial-block window](https://github.com/eliottcassidy2000/abstract-structures/blob/8cf486feb5c2caf321d1d5228495921e0c3ef5ad/abstract-concepts/gilbreath-affine-cap1476-no-76-gaps-through-4e18.md). There are **at most 66 actual consecutive gaps** in this family when the entire run lies below 4×10^18. No claim of attainment or of a Gilbreath leading-wall proof.
 
-We consider even gaps g_j=u+(v−u)b_(j mod 8)+a floor(j/8), with 0<u<v even, a nonzero even of either sign, and XOR one on each parity quartet of the eight-bit mask b. The [published exhaustive prime-gap cap](https://sweet.ua.pt/tos/bib/4.12.html) is 1476. For starts above 241, Primes 3 and 5 force 30|a: if a is nonzero modulo either prime, normalize it to 1 by scaling the residues. Running the two residue loops over u,v and the 64 masks gives maximal locally admissible prefixes of 9 and 23 gaps respectively, independently rechecked. Both heights occur in the first eight full blocks, so 7|a|≤1472 is necessary. In the partial ninth block compute the last block j_b in which each of the two heights occurs. For each h=u,v enforce
+We consider even gaps g_j=u+(v−u)b_(j mod 8)+a floor(j/8), with 0<u<v even, a nonzero even of either sign, and XOR one on each parity quartet of the eight-bit mask b. The [published exhaustive prime-gap cap](https://sweet.ua.pt/tos/bib/4.12.html) is 1476. For starts above 241, primes 3 and 5 force 30|a: if a is nonzero modulo either prime, normalize it to 1 by scaling the residues. Running the two residue loops over u,v and the 64 masks gives maximal locally admissible prefixes of 9 and 23 gaps respectively, independently rechecked. Both heights occur in the first eight full blocks, so 7|a|≤1472 is necessary. In the partial ninth block compute the last block j_b in which each of the two heights occurs. For each h=u,v enforce
 ```
 2 ≤ h + min(0,a j_b),       h + max(0,a j_b) ≤ 1476.
 ```
-Thus unused entries of a partial block do not impose a false bound. For each resulting shape the offsets must omit a residue modulo every prime ≤70; beyond 70 no modulus can cover 70 offsets. The screen at 3,5,7 leaves 2726 shapes each way, and the full local check leaves 24 shapes. Using cumulative offsets S including zero, lift exactly the legal residue classes `A+S not 0 mod p` through p=47 and test all further primes through 241. All lifts with 241<A≤4×10^18−max(S) are included.
+Thus unused entries of a partial block do not impose a false bound. For each resulting shape the offsets must omit a residue modulo every prime ≤68; beyond 68 no modulus can cover 68 offsets. The screen at 3,5,7 leaves 2944 shapes each way, and the full local check leaves 39 shapes. Using cumulative offsets S including zero, lift exactly the legal residue classes `A+S not 0 mod p` through p=47 and test all further primes through 241. All lifts with 241<A≤4×10^18−max(S) are included.
 
 | a | u | v | mask | classes through 47 | first empty at |
 |---:|---:|---:|---:|---:|---:|
-| 30 | 24 | 756 | 23 | 87808 | 109 |
-| 30 | 54 | 786 | 23 | 60480 | 103 |
-| 30 | 12 | 918 | 232 | 2965248 | 197 |
-| 30 | 42 | 948 | 232 | 873600 | 137 |
-| 30 | 78 | 522 | 232 | 60000 | 107 |
-| 30 | 252 | 1158 | 232 | 96000 | 127 |
-| 30 | 408 | 852 | 232 | 51000 | 109 |
-| 30 | 924 | 1116 | 232 | 25600 | 113 |
-| 60 | 18 | 402 | 232 | 125440 | 131 |
-| 60 | 492 | 918 | 232 | 77616 | 127 |
-| -30 | 252 | 1158 | 23 | 3870720 | 157 |
-| -30 | 282 | 1188 | 23 | 698880 | 131 |
-| -30 | 288 | 732 | 23 | 48000 | 103 |
-| -30 | 318 | 762 | 23 | 70000 | 149 |
+| 30 | 24 | 756 | 23 | 156800 | 109 |
+| 30 | 54 | 786 | 23 | 60480 | 109 |
+| 30 | 12 | 918 | 232 | 4447872 | 197 |
+| 30 | 42 | 948 | 232 | 1747200 | 149 |
+| 30 | 72 | 978 | 232 | 2116800 | 173 |
+| 30 | 78 | 522 | 232 | 86400 | 107 |
+| 30 | 108 | 552 | 232 | 127008 | 131 |
+| 30 | 252 | 1158 | 232 | 211200 | 127 |
+| 30 | 282 | 1188 | 232 | 217728 | 139 |
+| 30 | 408 | 852 | 232 | 56100 | 109 |
+| 30 | 438 | 882 | 232 | 11232 | 103 |
+| 30 | 624 | 816 | 232 | 117600 | 127 |
+| 30 | 924 | 1116 | 232 | 34560 | 113 |
+| 30 | 1014 | 1206 | 232 | 49140 | 127 |
+| 60 | 18 | 402 | 232 | 156800 | 137 |
+| 60 | 78 | 462 | 232 | 134400 | 137 |
+| 60 | 156 | 1044 | 232 | 86400 | 103 |
+| 60 | 492 | 918 | 232 | 152064 | 139 |
+| 60 | 552 | 978 | 232 | 24192 | 109 |
+| 90 | 222 | 798 | 232 | 53760 | 139 |
+| -30 | 222 | 1128 | 23 | 3265920 | 151 |
+| -30 | 252 | 1158 | 23 | 4257792 | 157 |
+| -30 | 282 | 1188 | 23 | 1720320 | 151 |
+| -30 | 288 | 732 | 23 | 113400 | 103 |
+| -30 | 318 | 762 | 23 | 100800 | 173 |
 | -30 | 462 | 1368 | 23 | 218400 | 157 |
-| -30 | 492 | 1398 | 23 | 113400 | 127 |
-| -30 | 648 | 1092 | 23 | 26880 | 97 |
-| -30 | 1224 | 1416 | 23 | 27720 | 107 |
-| -30 | 264 | 996 | 232 | 84672 | 107 |
-| -60 | 498 | 882 | 23 | 100352 | 113 |
-| -60 | 576 | 1464 | 23 | 48000 | 139 |
+| -30 | 492 | 1398 | 23 | 129600 | 127 |
+| -30 | 618 | 1062 | 23 | 150480 | 137 |
+| -30 | 648 | 1092 | 23 | 26880 | 101 |
+| -30 | 1134 | 1326 | 23 | 34560 | 127 |
+| -30 | 1224 | 1416 | 23 | 45360 | 127 |
+| -30 | 264 | 996 | 232 | 96768 | 109 |
+| -60 | 438 | 822 | 23 | 36288 | 109 |
+| -60 | 498 | 882 | 23 | 112896 | 113 |
+| -60 | 576 | 1464 | 23 | 113400 | 139 |
 | -60 | 912 | 1338 | 23 | 133056 | 139 |
-| -60 | 972 | 1398 | 23 | 36288 | 109 |
-| -90 | 792 | 1308 | 232 | 460800 | 131 |
+| -60 | 972 | 1398 | 23 | 54432 | 113 |
+| -90 | 852 | 1428 | 23 | 73920 | 113 |
+| -90 | 792 | 1308 | 232 | 576000 | 131 |
 
-The last unique survivor (shape 30,12,918,232) after 193 is A=3,957,865,422,255,013,237. Its offset 14,304 gives a composite endpoint: A+14,304=197·20,090,687,422,614,353. Small starts separately use actual consecutivity: a direct sieve to 1000 shows the first 69 gaps from any starting prime at most 241 span at most 432, whereas the first eight affine blocks alone span at least 576 even allowing drift magnitude 2.
+The last unique survivor (shape 30,12,918,232) after 193 is A=3,957,865,422,255,013,237. Its offset 14,304 gives a composite endpoint: A+14,304=197·20,090,687,422,614,353. Small starts separately use actual consecutivity: a direct sieve to 1000 shows the first 67 gaps from any starting prime at most 241 span at most 418, whereas the first eight affine blocks alone span at least 576 even allowing drift magnitude 2.
 
 ## Exact replay
 
@@ -53,8 +68,8 @@ for(const a of al[13]){const t43=mod((a-x43)*i43,43);for(const b of al[14]){cons
 for(let t=t0;t<=mx;t+=2021){if(t===0&&x<=241)continue;counts[14]++;let j=15;for(;j<P.length&&allowed[j][(x%P[j]+mr[j]*t)%P[j]];j++){counts[j]++;if(counts[j]===1)samples[j]=(BigInt(x)+bm*BigInt(t)).toString();}}}}}
 const dead=counts.findIndex((x,j)=>j>=14&&!x), lastSample=samples[dead===-1?P.length-1:dead-1];out.push({word,span,classes,dead:dead===-1?null:P[dead],lastSample,endcount:counts.at(-1),counts:counts.slice(14,dead===-1?P.length:dead+1)});}
 return out;};
-const {pre,words}=census(69), result=lift(words);
-if(String(pre)!=="2726,2726"||words.length!==24||
+const {pre,words}=census(67), result=lift(words);
+if(String(pre)!=="2944,2944"||words.length!==39||
    result.some(x=>x.endcount!==0)||Math.max(...result.map(x=>x.dead))!==197)
   throw Error("unexpected result");
 console.log(result);
