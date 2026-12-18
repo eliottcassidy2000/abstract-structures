@@ -13,7 +13,7 @@ Both starts are 7 mod 8 and both spans are 124. Their half-gap tapes and entire 
    (0,0)              (16,0)
     (0)                (16)
 ```
-The ordered adjacent-pair multisets are both {(6,6),(6,30),(30,14),(14,6)}. Both endpoint half-gaps are 6; the common phase holds even mod 16. Dividing the actual ordinary prime gaps by two is the normalization here. The interior apices 0 and 16 do not imply any failure at the leading prime-2 wall.
+The ordered adjacent-pair multisets are both {(6,6),(6,30),(30,14),(14,6)}. Both endpoint half-gaps are 6; the starts differ mod 16 (7 versus 15). Dividing the actual ordinary prime gaps by two is the normalization here. The interior apices 0 and 16 do not imply any failure at the leading prime-2 wall.
 
 **Width five is necessary even on unrestricted tapes** for integer apex ambiguity under the ordered-bigram deck with pinned ends. At width at most three these data fix the tape. At width four the only potential change is swapping the two middle symbols b,c of (a,b,c,d). If they differ, the transition a→b in the first tape must in the other be c→b or b→d, so a=c or a=b=d. Apply the same argument starting from the second tape, where a→c must occur in the first: a=b or a=c=d. Together these conditions force a=d∈{b,c}, making the tapes reversals, which have identical apices.
 
