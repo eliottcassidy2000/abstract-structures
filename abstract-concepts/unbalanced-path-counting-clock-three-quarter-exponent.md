@@ -6,7 +6,7 @@ Strengthen [Hadamard's opposed-path construction](https://github.com/eliottcassi
 
 Choose t≥2, m=2t² and X=mt. Use m positive paths with shore counts (i,i−1), i=1,...,m. Use t negative paths (b_j,b_j+1) with b_j=X+mj, j=0,...,t−1, and m−t further negative paths (0,1), namely isolated vertices. Each row is paired with its complement. Total shores agree and their common size is
 ```
-N = m(m+1)/2 + tX + m t(t−1)/2 = (5t^4+t²).
+N = m(m+1)/2 + tX + m t(t−1)/2 = 5t^4−t^3+t².
 ```
 Exact covers are constant on each path and match the two inventories by cardinality. The positive levels include the entire interval [X+1,2X] of distinct high pair levels (i+b_j), so the exact-cost period is one. The exact-count series is Σ_l h_l(z^1,...,z^m) h_l(z^b_0,...,z^b_(t−1),1,...,1), with m−t copies of 1.
 
