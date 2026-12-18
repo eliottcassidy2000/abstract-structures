@@ -1,0 +1,3 @@
+# Feed back a certified spectral band into gap charging
+
+A sampled sign first pays the between-sample defect using a coarse derivative bound. The resulting zero-free band supplies a better derivative bound on the original function and the same sample addresses. Repeating this charges every sublinear-power gap schedule down to the critical error level. [Proof and scope](https://github.com/eliottcassidy2000/math/blob/a0042bb05d4cb4af9138869d42fd69cf5374fa46/research/integer-valued-triangle-arbitrary-power-sampled-rh-criterion.md). The mechanism reformulates an eventual sign rather than proving it.
