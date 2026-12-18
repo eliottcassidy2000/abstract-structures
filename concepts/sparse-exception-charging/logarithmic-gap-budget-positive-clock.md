@@ -1,0 +1,3 @@
+# Logarithmic budget across unknown gap scales
+
+A positive marginal of a shared clock has an exact negative-log Fourier budget: the integral weighted by v⁻² is at most π times its mean. This charges each dyadic band by its requested log rejection divided by its gap. Weighted uniform-increment layers on a single mesh realize the same allocation up to constants; a band not yet named costs a share of the clock budget, not a new physical coordinate. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/0cde797014ea2bb82bda2ce4c2c78d035f30bc01/research/integer-valued-triangle-artin-multiscale-gap-budget.md).
