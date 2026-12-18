@@ -1,0 +1,3 @@
+# Split one address into its long and short time rails
+
+Use times t+s, t−√t, √t. The linear and square-root parts enforce independent equalities on the three named frequencies while keeping every read inside the same observation horizon. The discrete ruler needs a separate drift to rule out a 2π alias on its leading integer rail. [Proof and synthetic replay](https://github.com/eliottcassidy2000/math/blob/c6ea55d0ac726c8160347e76dacf74f417115bf5/research/integer-valued-triangle-artin-cubic-one-clock-split-window.md). This avoids both a fixed irrational slope and a quadratic observation window; it preserves sign but does not prove positivity.
