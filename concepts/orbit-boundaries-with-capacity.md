@@ -1,0 +1,3 @@
+# A zero oriented boundary must still fit its interior
+
+For an invariant incidence demand, an occupied circular run contributes the difference of its first row and first omitted successor. Meet in the middle on sums of these boundary vectors, carrying each run’s actual rows for a second capacity check. In the order-three Fano example, six normalized boundary trades pass every signed coordinate, but none fits the underlying unsigned cells. Positive marked capacities also give a separate run-cover cost bound. [Exact transfer](https://github.com/eliottcassidy2000/math/blob/d01473caf5cd65dc0c88d1d7f5d6328900735ea3/research/septenary39-four-exit-trades-and-order-four-cover.md).
