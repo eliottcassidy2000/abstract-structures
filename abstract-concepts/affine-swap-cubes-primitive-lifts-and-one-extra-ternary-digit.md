@@ -1,0 +1,9 @@
+# Affine swap cubes: lift one more digit only where necessary
+
+[Source proof and explicit Collatz trees](https://github.com/eliottcassidy2000/math/blob/c7b590f155d03b51bb3c91250d7a6e3e3a3738bd/research/collatz-independent-swap-join-cubes-primitive-ternary-budget.md).
+
+**Transport.** Given disjoint local switches whose full blocks preserve their linear multipliers, each affine offset change propagates independently to the global chart. Factor out the modulus needed for an ordinary joint solution. The residue of that quotient is the next-level sidecar; retain it on the switched edge rather than recomputing the whole offset.
+
+**Exact binary/ternary threshold.** At a prime-3 lift, an independent binary switch at a fixed nonzero residue is a two-point translate of {0,1}, up to reversing its binary label. Two active switches cover all three residues, proving a simultaneous avoidance obstruction that neither switch has in isolation. At most one switch may be active if every corner must avoid one forbidden value. For r switches and t active ones, a common terminal translation can retain exactly 2^r−2^(r−t) floor(2^t/3) legal corners. This follows because the three mod-3 subset-sum multiplicities differ by at most one, preserved by taking neighboring sums on the directed 3-cycle.
+
+**Named endpoints matter.** In the positive Collatz application, congruence gives actual odd preimages by inverse peeling. Keeping the remaining suffix determines precisely when two branches really coincide. For two independent swaps, four starts merge at total halving count 64; avoiding all mod-3 dead starts requires 76. These are sharp in the independent adjacent-swap class, not sharp among arbitrary word families. The abstraction is a discrete marked overlap calculation, not Frobenius-compatible global descent.
