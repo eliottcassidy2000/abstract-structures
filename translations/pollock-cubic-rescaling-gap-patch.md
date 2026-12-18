@@ -1,0 +1,3 @@
+# Compensate a cubic scale change by backing up a fixed number of steps
+
+Two retained indices carry the repair without adding a slot. Replace adjacent caps h,H by d h,H−(d³−1) on the rationally centered index lattice. The cubic increase at the lower cap cancels the fixed backward run at the upper cap; the remainder places a two-rung block over the entire new left hole. The right hole carries exactly the old defect, so the exception count is O(log log X) for the growing ladder. [Proof and exact replay](https://github.com/eliottcassidy2000/math/blob/bf6cc4b91258fc076d301385b43de114b3069666/research/pollock-cubic-rescaling-patch-loglog-exceptions.md).
