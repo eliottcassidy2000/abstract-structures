@@ -1,0 +1,9 @@
+# Odd-square mirror: node addresses become edge loads
+
+**Carrier and mark.** For odd square D, retain the reflection j↔D−j and which endpoint has been admitted. In the loopless square-sum graph, the lower (D−1)/2 addresses index a matching whose edges are born at the larger endpoint. For an anti-reciprocal polynomial of degree D, the identical address pair carries a coefficient and its negative, rather than two independent coefficients.
+
+**Proved D=25 witness.** The first twelve lower nodes index the whole matching, with first edges 12–13, 11–14 and 10–15. Their lower endpoints are exactly the doubling survivors in (9,25]. The prime 11 marks the middle edge; the preceding bracket supplies primes 2 and 3. Then the edges 9–16 and 8–17 extend the two available Hamilton-path endpoints, but 7–18 hits the interior and creates a third leaf. The archive’s odd-square doubling decoder rules out additional prime survivors in all later brackets.
+
+**Transfer with the constraint kept.** Write D=A+B, with B the prime-location exponent and A the packet-size exponent coupled to the residual cutoff. For D=25, an off-critical center and a small packet in the weighted norm require 1/2 < A/B < 3/5. The unique integral matching edge is (9,16), so here (3²,4²,5²) is selected by two inequalities and the same complement map. If you release the coupling, the paper’s packet modifications allow other centers; uniqueness is not a property of all Selberg constructions.
+
+**Proof and replay.** [Joint square-sum and Selberg analysis](https://github.com/eliottcassidy2000/math/blob/e48192d70ff4d3a2313009eb01aa49aec2d351d2/research/weil-selberg-square-sum-mirror-25-node-edge-switch.md). [Historical doubling and Q18 decoder](https://github.com/eliottcassidy2000/math/blob/8085d6ee35dc634ae06d65e1ab9d6aff50cd254b/05-knowledge/results/decoder_prime_square_20260925.md). The map retains addresses, not a proof of any implication from graph paths to analytic zeros or Dirichlet GRH.
