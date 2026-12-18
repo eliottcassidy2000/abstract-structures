@@ -1,0 +1,3 @@
+# Dense phase errors cannot imitate the first six triangle fault shells
+
+A point-incidence count resolves the shells once a signed Walsh bound limits the minimum support. For rank at least five the first six weights come from one or two points, then a triple with or without a line, then a four-set with or without a line. In the first ambiguous two-candidate window, the uncertainty is one named point. [Proof and exact counts](https://github.com/eliottcassidy2000/math/blob/1006ffe215be412d87422acdfaf9665b818621b9/research/split-witt-projective-triangle-six-weight-shells-and-list-window.md). This is the abstract named triangle register, not full board recovery.
