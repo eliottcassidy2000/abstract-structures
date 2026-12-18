@@ -1,0 +1,3 @@
+# Effective character rank after restoring marked endpoints
+
+[Pascal-Markov application](https://github.com/eliottcassidy2000/math/blob/f1bcc5d176c3b995d4b1691fd24edc93c9b9234c/research/gilbreath-markov-character-rank-and-cancelling-site-fields.md). Expand a physical edge into its two endpoint characters, restrict them to the actual code, and multiply in the group algebra of their span. A union/intersection recursion prices that rank. Gauge factors on successive edges can cancel at their common site, so neither the count of nonsymmetric bonds nor their individual ranks is the effective charge.
