@@ -1,0 +1,3 @@
+# Terminal-bin loss through hit tilting
+
+[Exact one-bin minimax](https://github.com/eliottcassidy2000/math/blob/2a1a3643eb71d0a2ece91352b45447d94b0b4fe5/research/gilbreath-output-compression-exact-single-bin-minimax.md). When a retained label registers a terminal hit, optimize using the hit-tilted prior, then undo that tilt to find the adversary. A flat-then-reciprocal density equalizes the loss above its threshold. The exact one-bin loss is linear at short log widths, whereas [reoptimizing an input menu](./nested-deadline-concave-log-channel.md) incurs a quadratic deficit. Does not prescribe a model for actual primes.
