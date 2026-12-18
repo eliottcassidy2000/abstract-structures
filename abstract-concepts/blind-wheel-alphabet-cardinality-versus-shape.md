@@ -1,0 +1,5 @@
+# Alphabet cardinality versus signed shape
+
+[The cyclic blind sampler test](https://github.com/eliottcassidy2000/math/blob/30385c7a0f31ed85de479606ca4ab3d770ce459f/research/prouhet-blind-cyclic-signed-weight-alphabet-shape.md) shows why alphabet size is an incomplete invariant. A p-adic Vandermonde test depends only on how many distinct mod-p weights are allowed. In contrast, the alphabet {−1,1} turns differences of binary subset signatures into allowed reads: a distance-s binary code supplies orthogonal observations, and saturation of an incidence count can leave a finite clique obstruction.
+
+With three active groups mod 7, {1,2} takes 7 boards while {−1,1} takes at least 21. Two equally sized alphabets can therefore have distinct budgets even at the first residue digit. Compare the [cyclic versus field distinction](blind-wheel-cyclic-versus-elementary-abelian-augmentation.md): there the carrier, not the alphabet, changes the divisibility. Neither comparison asserts prime-selected uniformity.
