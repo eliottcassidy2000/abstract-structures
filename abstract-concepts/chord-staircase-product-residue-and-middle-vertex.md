@@ -1,0 +1,7 @@
+# The middle vertex is a boundary mark, not a multiplication entry
+
+See the [radius-tip arc tournament](https://github.com/eliottcassidy2000/math/blob/3f31d8ae/research/outer-chord-gauss-tournament-collatz-triangle-cutoff.md) and the [new shell readout](https://github.com/eliottcassidy2000/math/blob/d9f966bcc085ecb5a6129c110aba12f0bc4bfc06/research/outer-chord-multiplication-shells-and-tournament-triangles.md). Keep the radius-tip chord distinct from the [rounded-octant Pell chord](https://github.com/eliottcassidy2000/math/blob/d928023fbfe7e53a33c2b85615c899f39cd79278/research/littlewood-pell-octant-chord-young-cap-chan-pak-144.md).
+
+**Dictionary.** On the diagonal i+j=s, the two boundaries give a contiguous integer interval for i. The multiplication-table mark is i(s−i) mod q. To count cyclic triples through a specified middle vertex, cut the same interval with two new upper bounds. Complete periods recover the exact product-density law; incomplete periods cost an explicit boundary error.
+
+**Counterexample.** At radius 12, the reversed arcs (2,11) and (4,9) have the same exact diagonal (13) and product residue 1 mod 7, but their long edges lie in 6 and 1 directed triangles, respectively. Even exact product alone fails: (4,10) and (5,8) have product 40 but counts 2 and 0. This identifies what a multiplication-table shell forgets before any inference about Hamiltonian paths or Collatz descent.
