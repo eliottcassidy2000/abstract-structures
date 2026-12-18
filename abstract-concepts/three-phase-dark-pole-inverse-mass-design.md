@@ -1,0 +1,5 @@
+# Three-phase marks select a finite mass-ratio ladder
+
+The [mixed-phase readout](https://github.com/eliottcassidy2000/abstract-structures/blob/22a45652e2df51f45fb0eab2d7c4e41b067d5508/abstract-concepts/periodic-dark-poles-mixed-phase-gcd-compression.md) asks whether a known clock hides a pole. The [inverse classification](https://github.com/eliottcassidy2000/math/blob/5f4d11d7e1e58ad4012029f6e7c867912dfcc3dd/research/tournament-clock-period-three-all-phase-dark-mass-ratio-ladder.md) fixes the marks and solves for all positive masses.
+
+Use motifs of consecutive lengths (2,2,2+3h). The short two cuts force equality of masses in phases 0 and 1 and fix the only possible eigenvalue. The long cut retains Chebyshev index h+1, so the union of any number of motifs leaves exactly gcd(h+2)−1 mass ratios. Complementary ratios reflect about 1. At d=2τ the first nine-site motif admits both 1/2 and 3/2; adding an h=2 motif destroys every pole. A gcd here reads oscillation denominators, not marked positions and not the ambient-period classification. No mixed-characteristic object is constructed.
