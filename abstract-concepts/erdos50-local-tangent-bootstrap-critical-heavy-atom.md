@@ -1,0 +1,6 @@
+# Local tangent transport beyond global tail probability
+[Proof and open Erdős 50 reduction](https://github.com/eliottcassidy2000/math/blob/36c81a0a60527ce227ab891aef4dac96cb17370d/research/fermat-erdos50-local-tangent-core-bootstrap-and-critical-atom-exclusion.md).
+
+For nested independent nonnegative cores X_j, dyadic scale r_j and independent tail mean o(r_j), the full CDF has a finite derivative L at x iff scaled local core measures converge vaguely to L Lebesgue measure. The reverse direction bootstraps the core local mass estimate to *all* later cores and full law: dyadic tail bands have total weighted cost at most 8C E T_j and are absorbed when E T_j/r_j→0. Lipschitz test comparison error O(E T_j/r_j).
+
+For actual totient ratio, prime counting gives E T_Y≪1/(Y logY). Thus Y_j r_j logY_j→∞ suffices for a two-way derivative test, much smaller than global tail probability o(r_j) cutoff. Also a finite derivative at x requires |x−x_S|H_S log H_S→∞ for all distinct finite prime sets S of growing H_S=∏(p−1); a bounded critical ratio already leaves a visible rescaled atom. Rational ratios not themselves Euler products automatically pass that exclusion via the rational denominator bound. Those points need pooled core shape, not just individual-atom approximants. This is arithmetic progress toward the open Erdős problem, not its resolution.
