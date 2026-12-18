@@ -1,0 +1,7 @@
+# Nonlinear dyadic zero-insertion and marked height
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/96ad7679b37cf0d08e41ef25e0a4f092ab829db7/research/fermat-gilbreath-dyadic-nonlinear-zero-insertion-deck-height.md). For nonnegative tapes D²U₂=U₂D and D^L U_L=U_LD exactly iff L is a power of two. At intermediate r<L every isolated source has its own Rule90 footprint; the max is coarse max and orange count is 2^popcount(r) times active interior source count plus both endpoint indicators. Global threshold first hit scales exactly by L. No linearized signed lift is required. At coarse seams actual absolute differences still determine the next height.
+
+The width-five actual prime tapes at 493967 and 585671 share ordered bigram deck, endpoints, starts mod8, and every difference cell mod4 but full apices 0 and8. Their dilation gives width4L+1, deck through L+1, full mod2^q array agreement (any fixed q, bounded alphabet depending on q) yet exact cap-crossing difference. Actual nine-gap pair at288991/816811 has nonconstant common binary trace. Real prime leading wall remains open; infinite tapes admissible after a wheel and consecutive-prime realization conditional on Dickson.
+
+Connections: toothpick fertility, lossless zero-padding, adelic carry-height separation. A local deck or entire fixed-precision trace is not a certificate of height, even at depths where parity reconstruction is perfect. Replayed 196 coarse rows, 268 ordered decks, 15,240 threshold-count checks and 220,740 parity cells.
