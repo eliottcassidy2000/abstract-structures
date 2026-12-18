@@ -1,0 +1,3 @@
+# Null transcript charges repeated pairs
+
+A four-name badge has six pairs, but the four internal triples force two repeated pairs. Count those incidences twice, not six times for free. The resulting quadratic lower bound is sharp at four consecutive small orders and applies even to adaptive zero certification. Contrast the repeated-pair legal-menu obstruction with the full named tree reconstruction target. [Proof, exact small banks, and replay](https://github.com/eliottcassidy2000/math/blob/87bd2b45e1ffc1aef48239bdeab5935d68865873/research/split-witt-zero-transcript-quartet-cover.md).
