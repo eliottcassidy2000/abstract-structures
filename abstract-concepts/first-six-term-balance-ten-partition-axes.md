@@ -1,0 +1,3 @@
+# Six labels, ten views, first balance
+
+[Exact result](https://github.com/eliottcassidy2000/math/blob/7b0b6ebc555f8e3bd496be4146d6d80d9f694fae/research/pollock-ten-sign-axes-first-six-slot-balance-threshold.md): an antipodal sign menu without four-term balances cannot contain a six-term balance until there are ten axes. Each axis blocks exactly one of the ten complementary partitions of the six named occurrences into triples. Taking all ten partitions as coordinates supplies a matching example. This is a literal 6-to-10 sign carrier, not merely another occurrence of ten. Through six axes, exact integer separators classify the four-slot-safe menus as halfspaces.
