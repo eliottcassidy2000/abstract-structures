@@ -1,0 +1,3 @@
+# Index clarification: the carry-poset Gilbreath wheel example
+
+In the [repunit carry-poset note](https://github.com/eliottcassidy2000/abstract-structures/blob/088faee47dfaab747488aa81f6d72ba9436bbcc3/abstract-concepts/repunit-carry-poset-exact-digit-sum-spectrum.md), the inline “span-65” label is incorrect for the particular linked replay. Weil’s replay at separation 150 uses the sharp tied gap-cap pair with **half-span 72 in each window** (ordinary span 144). The nine residues mod 4095 and full-support binary weights 12 through 24 refer to this span-72 pair. The separate span-65 minimum is a different pair. No claim about the prime realizations is changed.
