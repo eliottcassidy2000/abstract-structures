@@ -1,0 +1,3 @@
+# Finite deficit dual versus irreversible marking
+
+[Exact variable-loss repair](https://github.com/eliottcassidy2000/math/blob/5bff58a56075b1a7cb8b86a3a43d0c6720c7861b/research/gilbreath-variable-marks-sharp-density-dual-and-causal-scheduling.md) prices a family by its union size less each member's allowed holes. A density-zero repair exists iff the prefix maxima are sublinear. For causal repair, a known demand envelope lets one round the current mass without backfilling; the promise of arbitrary sublinear demands alone does not. In the Gilbreath application this concerns synthetic heights in a fixed parity frame.
