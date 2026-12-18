@@ -1,0 +1,5 @@
+# Fixed carry ranks can drop separably without changing the reads
+
+The contextual quotient and Eggert account for a one-leg flattening, not the full product count. At the first binary digit with two named outputs, every correction has left rank two. The product count is two exactly when the determinant pencil splits, otherwise three. Over F₂ the sole nonsplit pencil acts on the three nonzero inputs as a directed cycle and splits over F₄. In arbitrary dimension the normalized inverse-Frobenius field product has a d-dimensional register, at least 2d−1 ground-field products, and reaches d over a field containing F_(2^d).
+
+[Proof and finite replay](https://github.com/eliottcassidy2000/math/blob/6ebe74cf3c45d3a0d18cdfdcc23db74570afd2ca/research/witt-first-binary-fixed-bank-separable-rank-gap.md). Compare [the Eggert quotient](witt-joint-contextual-rank-and-eggert.md), which keeps track of continuation tests, and [the generic inseparable scalar-lift obstruction](witt-carry-generic-inseparable-descent-degree.md), where cheaper rank instead requires a different correction.
