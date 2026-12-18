@@ -1,0 +1,5 @@
+# Unforced wheels have an explicit next-order CRT density cost
+
+For a fixed binary-site plateau word, the difference between negative log shift density and the log of the forced prime product has exact scale N/log N. Its coefficient is a residue-class average of integrals of minus the log of clipped difference-set densities. A short-interval binomial bound handles the integrable threshold at which phases first become legal. The words 0001 and 11000110 have distinct coefficients; the leading forced-prime cost and this smaller unforced-prime cost need not prefer the same word.
+
+[Proof and exact phase formulas](https://github.com/eliottcassidy2000/math/blob/7e2e127e26d21de220a727536372fa1dc4dbe922/research/gilbreath-binary-site-wheel-density-second-term.md) · [leading forced-prime rate](gilbreath-binary-site-shift-density-prime-wheel.md). This measures fractions over a complete period rather than smallest representatives. It does not imply truncated prime-gap plateaus occur in actual primes.
