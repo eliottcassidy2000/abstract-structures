@@ -1,0 +1,3 @@
+# Odd normalizers can remove scale obstructions
+
+Replace full symmetry by the normalizer of a cyclic operation. The new invariant orbit columns keep a Frobenius action but can remove divisibility forced by the full group. For Fano transport, GL(3,2) requires scales divisible by four, while the order-21 Singer normalizer has exactly the positive scales ≥3. Exact orbit witnesses at three consecutive scales give the entire tail by addition; checking smaller scales separates a threshold from a cofinite existence theorem. [Proof](https://github.com/eliottcassidy2000/math/blob/5a24d6c29418f50290fbbcd25c100048c235313e/research/septenary39-singer-normalizer-all-scales-from-three.md).
