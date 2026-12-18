@@ -33,3 +33,19 @@ Set t=R/(k−R). The ratio of polynomial values at t to (1+t)^k is
 There is no polynomial prefactor. To see this, normalize both generating polynomials at t so their coefficients, multiplied by t^j, give probability distributions. The denominator's atom at R is a binomial probability ≫1/√(R+1) by Stirling. The numerator is an independent sum with a binomial part of size k−2J≥k/2 and success probability R/k, plus J variables taking values in {0,1,2}. Its maximum atom is O(1/√(R+1)): convolution cannot increase the maximum, and the binomial part already has that bound. The two normalizations therefore cost only an absolute constant. This proves the exponential contraction in R and hence in r. Fourier inversion gives the stated absolute and relative bounds.
 
 The loss depends on the abundance of the symbol actually distinguishing the Fourier mode, not just on the length of a very sparse digit block. No prime-weighted version, assertion about the full middle-radix range, or Hardy–Littlewood triangle-deficit estimate is claimed. Moduli sharing factors with b require freezing enough suffix digits to account for those factors separately.
+
+## Combining rare digits with sparse Fourier carry words
+
+The relative range improves to **log(m/g) ≤ c_b r/log(r+2)**, with relative error O_b(exp(−c_b r/(1+log(m/g)))), by combining the rare-symbol estimate with the [sparse carry-word argument](https://github.com/eliottcassidy2000/math/blob/473d07102eaf52975099ed841c25b0b61bd23653/research/hardy-littlewood-histogram-crt-nearly-exponential-moduli.md). This is a strengthening in the rare regime, not a competing claim about the typical histogram proof.
+
+Here one must account for the fact that different characters may require different swaps. Fix the most frequent symbol a. For each nontrivial effective character choose a witnessing symbol c. If its phase orbit has G active adjacent positions, select a disjoint bank of at least a fixed fraction of G while leaving half the sites unpaired. The coefficient bound above then gives O_b(exp(−c_b rG/k)), not just a bound obtained from one active site per logarithmic block.
+
+Write n=m/g. The effective character h modulo n maps for this pair to an initial phase with denominator
+```
+n_c = m/gcd(m,(b−1)(a−c)).
+```
+This map has multiplicity n/n_c, at most |a−c|/d ≤ b−1. This follows by writing the normalized phase as h times ((b−1)(a−c)/g)/n, with the frozen unit multiplier. Hence it is legitimate to sum separately over the at most b−1 choices of c and all nonzero modes on their grids. No unbounded multiplicity is paid for the choice of witnessing pair.
+
+Use L=ceil(log_b(n+1)) transitions per block. A phase orbit with s active entries has at most 2s nonzero bounded carries, and its L-step carry word determines the initial phase to an interval of length b^(−L)<1/n. Thus there are at most (C_b(L+1)^2)^s such grid points; the all-inactive carry word only gives zero. For B=floor((k−1)/(L+1)) disjoint blocks, multiplication by successive powers of b permutes each grid. Hölder on the product of the B block penalties bounds the sum by the one-block sum with penalty exp(−c_b (r/k)B s), which is exp(−Ω_b(rs/L)). The resulting geometric series is O_b(exp(−c_b r/L)) once L≤c'_b r/log(r+2). Applying Fourier inversion on the fixed coset proves the relative estimate.
+
+The stronger estimate still does not reach power-sized moduli in the original integer scale. The [upper-sieve mass bound](https://github.com/eliottcassidy2000/math/blob/c9873eae392b0a9529e54487fe33eda1bf4661a1/research/hardy-littlewood-two-mark-small-crt-mass-bound.md) explains why even perfect prime estimates confined to this subpower range cannot carry the existing two-mark triangle test.
