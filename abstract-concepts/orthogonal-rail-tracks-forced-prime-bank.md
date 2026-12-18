@@ -1,0 +1,9 @@
+# Endpoints and a second rail can force the entire prime bank
+
+**Input.** A periodic prime-gap path with named offsets of the form (jL+t)D+δ_t and a single terminal endpoint nLD. Forgetting the order of the gap words retains displacement but ordinarily loses the modular positions.
+
+**Operation.** Mark the block starts and one interior address. Normalize modulo a prime not dividing LD. The starts occupy n+1 consecutive positions and the interior addresses n consecutive positions; the separation of their phases determines exactly when the two tracks cover the whole circle. Where they cover, the prime must divide the displacement parameter (assuming the prime labels exceed the sieve prime). To prove that the resulting bank is sharp, exhibit a residue of the displacement for which all extra tracks fall inside the two retained tracks.
+
+**Replay.** In the [six-move mixed Gilbreath aperture](https://github.com/eliottcassidy2000/math/blob/15bb86d764d6efeba7913b8a274a11eef4e5c010/research/gilbreath-six-move-mixed-aperture-exact-forced-prime-bank.md), L=6, δ=(0,3,4,3,0,−1), and the decisive interior address is t=4. Its phase is 2/3 independently of D. In the hostile direction, D≡1 makes every other phase coincide with an already occupied track. The exact forced bank is all primes 5≤p≤1+3n/2. The real endpoint contributes the final start point and affects the rounding.
+
+**Neighbor.** The [old Pell square clock](https://github.com/eliottcassidy2000/math/blob/8cbe801a47a75d4252a65e59696523b2e9b30c7c/research/collatz-pell-square-clock-prime-powers-and-delayed-lifts.md) likewise names the observed phase rather than identifying a marked path with its net displacement. A prime-wheel phase collision is not an actual path collision, and sharp local admissibility here is not the unconditioned existence of consecutive blocks or a proof of Gilbreath.
