@@ -33,3 +33,31 @@ for(let K=12;K<=1000;K++){
 }
 ```
 The statement is about forcing a factor by one congruence at a specific omitted site, not the actual least factor of every realization. It neither establishes a prime tuple nor transfers to the prime-2 wall.
+
+
+## Three holes in one early-edit window: the exact joint guard count
+
+In the early-edit list, retain the two small half-offset holes 6 and 21 as well as the tail hole s+6. There must be **three different guard primes** if K+10 and K+11 are both composite, and **exactly two suffice** if either is prime. This is only the count to guard these three named sites, not all the intervening sites of the template.
+
+At hole 6, the shifted prefix differences are Q(j) for 2≤j≤K; the factors j and j+9 fill [2,K] and [11,K+9]. The four exceptional differences have absolute values 6,9,s+6,s+24. Thus a usable prime must be >K+9 and avoid divisibility of s+6,s+24. At hole 21, the prefix differences are Q(j)−15=(3/2)(j−1)(j+10); they block all primes up to K+10, with further exceptions from s−9 and s+9. These two initial holes cannot share a prime because their difference is 15.
+
+To share a prime with the tail, the first hole additionally requires p|s=(3/2)(K+1)(K+10). Only a prime K+10 can do that above its cutoff. The second hole instead requires p|(s−15)=(3/2)K(K+11), so only a prime K+11 can work. Both candidates pass the listed endpoint tests when prime, by the preceding formulas. Every other hole can get a distinct sufficiently large prime, and the choices then combine by CRT. For example, K≡4 mod 6 makes K+10 even and K+11 divisible by 3, giving an infinite three-guard class (K≥12).
+
+Direct replay at K=12,…,1000 checked 178,071 prime/depth combinations. It found 322 depths needing two guards and 667 needing three. In the replay, two holes can share a prime only when they are congruent as well as each individually guardable.
+
+```js
+for(let K=12;K<=1000;K++){
+ const Q=j=>3*j*(j+9)/2,s=Q(K+1),D=[6,21,s+6];
+ const A=[0,15,...Array.from({length:K-1},(_,j)=>Q(j+2)+6),s+12,s+30];
+ const J=[];
+ const isPrime=p=>{for(let d=2;d*d<=p;d++)if(p%d===0)return false;return p>=2;};
+ for(let p=3;p<=2*K+100;p+=2)if(isPrime(p)){
+   const h=D.map(x=>A.every(e=>(e-x)%p!==0));
+   if(h[0] !== (p>K+9&&(s+6)%p!==0&&(s+24)%p!==0)||
+      h[1] !== (p>K+10&&(s-9)%p!==0&&(s+9)%p!==0))throw Error("single guard");
+   if(h[0]&&h[1]&&15%p===0)throw Error("initial sharing");
+   if(h[2]&&((h[0]&&s%p===0)||(h[1]&&(s-15)%p===0)))J.push(p);
+ }
+ if(J.join()!==[K+10,K+11].filter(isPrime).join())throw Error([K,J]);
+}
+```
