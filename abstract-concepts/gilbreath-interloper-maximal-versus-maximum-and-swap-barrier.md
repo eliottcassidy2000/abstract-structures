@@ -1,0 +1,5 @@
+# Maximum pools, local maxima, and swap barriers
+
+[Exact span-150 census](https://github.com/eliottcassidy2000/math/blob/3795cf6882639722e3460ddd288aaf249e7d7828/research/gilbreath-span150-interloper-near-maximal-pools-and-seven-component.md). A local wheel-admissible pool can get stuck at 47 sites despite other pools reaching 48. The count is 317 such local maxima for the first marked tape and 397 for the second. Separate and common origin constraints give further 43-site local maxima even when the largest pool remains 44.
+
+Treat deletion sets as named marks, not only counts. All four largest-pool exchange graphs have the same seven deletion masks in one component: a fixed twelve-site core, a 2×3 Cartesian product of extra choices, and a two-neighbor exception. Other components remain separated on either individual tape even when paths can temporarily shrink by two sites. This is finite hypergraph reconfiguration, analogous to but not identified with an exchange graph of tournament tilings. It neither guarantees nor rules out prime interlopers.
