@@ -1,0 +1,3 @@
+# The transition maps decide which Markov defect survives
+
+For uniform module data the finite overlap defect is the quotient of the fiber product by the actual joint image. It gives the exact minimal missing common record and entropy cost. At all precision levels identical quotient sizes can conceal opposite reduction maps. The stable image after the largest overlap Smith exponent is exactly the image of correctly synchronized integral pairs. [Exact sequence and examples](https://github.com/eliottcassidy2000/math/blob/6ce6f673ced5304e4689f481c4368591c0f6a46d/research/absolute-shtuka-markov-seam-persistent-and-truncation-defects.md).
