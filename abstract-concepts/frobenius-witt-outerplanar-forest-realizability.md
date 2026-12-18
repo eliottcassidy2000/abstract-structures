@@ -18,7 +18,7 @@ Take G with edges 01,12,23,03,02. Its two triangles share edge 02. The minimum b
 ```
 Every pair is acyclic. Of ten triples, exactly the two actual triangles are forbidden; four edges cannot be independent on four connected vertices. So the projected depth factor need not be a product of separate cycle factors. For this diamond with unit lengths, over Q_13 one can realize the five nonsingleton depths using the following base-13 digit vectors, least significant digit first:
 ```
-(0,0,0,j), (0,0,1,j), (0,1,j), (1,j),    j=0,1,2.
+(0,0,0,j), (0,0,1,j), (0,1,j), (1+j),    j=0,1,2.
 ```
 Their hierarchy has [0,9) at depth 1, [0,6) and [6,9) at depth 2, and [0,3), [3,6) at depth 3. Enumeration gives 24 forests at c=1.
 
