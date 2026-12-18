@@ -1,0 +1,3 @@
+# Physical intervals do not require a perfect-cube radix
+
+A k-slot fixed-moment block with d consecutive totals dilates to gap a³. With an existing interval of length L, choose a=floor(cube root L); the overlapping shifts use all d choices and give L'=L+(d−1)a³. The relative losses to exact radix d are summable. Translation in a fixed-moment block keeps its gap, allowing distinct blocks to use disjoint physical index intervals. [Proof and Pollock witnesses](https://github.com/eliottcassidy2000/math/blob/42f61a2e34e85bfa843376085c9f025716d2be22/research/pollock-variable-scale-fifteen-digit-bank-and-distinct-thirteen.md).
