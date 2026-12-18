@@ -1,0 +1,5 @@
+# Nested deadlines: concave gap weights in log mass
+
+When suffix events are nested, their channel capacity is the logarithm of a weighted path sum for the optimal prior. The edge weights between positive masses depend only on the logarithmic gap, and are strictly concave. The dense optimal menu has equal log gaps, the discrete menu has ordered maximizing predecessors, and the local log-bin loss is at most `delta^2/24`, sharp to leading order.
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/7b809a0657f89aea248a723fa71d522480a8e994/research/gilbreath-deadline-concave-log-kernel-sharp-menu.md). Compare [inverse spectrum](../concepts/guarded-ternary-allocation/nested-deadline-capacity-and-inverse-spectrum.md) and [reciprocal concavity in Mondrian gluing](./strict-concavity-and-reciprocal-edge-pairing.md). For transferring the technique, require a translation-invariant positive-length kernel after transforming the mass coordinate, not simply a nested cut. Optimized channel capacity, fixed-prior information and exact seam rank are distinct targets. Does not control marks on the actual primes.
