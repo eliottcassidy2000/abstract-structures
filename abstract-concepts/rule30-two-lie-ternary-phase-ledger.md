@@ -1,0 +1,3 @@
+# Rule 30: three lie layers reach the two-lie information bound
+
+[Exact 26-read adaptive tree and 54-offset fixed witness](https://github.com/eliottcassidy2000/math/blob/4f8dd90323ce669323883ff6f61e53ed2eaef4b9/research/rule30-two-lie-adaptive-26-fixed-54.md). Store the phase candidates by their remaining lie budget rather than pooling them. The binary-transcript counting obstruction at 25 is attainable at 26 for the −41 pivot with distinct half-period probe classes. The fixed bank is only an upper bound. This is the finite folded boundary sequence, not the moving center or a prime process.
