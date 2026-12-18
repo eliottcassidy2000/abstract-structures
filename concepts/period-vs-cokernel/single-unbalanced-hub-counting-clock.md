@@ -1,0 +1,3 @@
+# Single imbalance hub: a larger counting clock
+
+If all components balance separately, the maximum optimal-count quasiperiod is Landau's function and transfers a known RH criterion. A single (+1)-charge component instead eliminates the global shore equation and changes a peripheral type (b,i) into a generator ab+i. Averaging the common multiplier a gives many private large prime factors; the determinant of two coprime types prevents collisions. This yields the sharp single-hub growth log period Θ(P^(2/3) log P), even at eventual cost period one. [Proof](https://github.com/eliottcassidy2000/math/blob/edbc019cdc1589199609074e24fc80881bac28bb/research/unbalanced-single-hub-cover-quasiperiod-beats-landau.md). The general unbalanced extremum is not claimed.
