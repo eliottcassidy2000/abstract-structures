@@ -1,0 +1,3 @@
+# Pooled totals tell you when to stop reading named switches
+
+Count the switches chosen in each component group, then identify their names. A mixed group of h components needs h−1 direction queries in the worst case, even adaptively. For a uniform fiber the exact expected cost is h minus the expected trailing runs of chosen and unchosen switches. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/b8ff1490352092d239963cedd2b7688f15a95512/research/split-witt-two-direction-pooled-summary-fibers.md). The balanced Q16 example needs 12 worst-case or 32/3 expected. This tests physical routing, not arithmetic gluing.
