@@ -19,3 +19,12 @@ Indeed the last family is equivalent to requiring a at least the degree of the f
 The semigroup is saturated (integer points of a rational polyhedral cone). In particular its toric algebra is normal. Forgetting j and a is the projection to feasible cap profiles; that projected semigroup can fail saturation. Example: at degree 1 with three unit marks the only allowed j is 0, and the required A-exponent is 3 while the maximum is 2. The doubled profile is represented by j=1 and a=0. Thus the parity hole is an exact lattice-fiber obstruction after forgetting an integer factor count, not a contradiction to normality before projection.
 
 This is an explicit associated graded for the marked conic model, not a construction of its analytic or arithmetic lifts. The existence of a Hilbert-basis finite set follows from the rational polyhedral cone; computing the smallest such set is a separate optimization from minimizing generators of the original algebra.
+
+## Exact Hilbert basis of the refinement
+
+There are precisely binom(n+3,2)+3^n indecomposable generators.
+
+- At j=0, write a binary factor as an untagged A, an untagged B, or one of the n tagged linear factors (whose leading term is A). The inequalities say the total of these n+2 inventories is 2m. Pair them arbitrarily into degree-one blocks. Distinct size-two multisets give distinct refined values, so there are binom(n+3,2) of them, all indecomposable.
+- At j>0, remove j degree-two conic blocks, carrying any prescribed min(n_i,2j) units of each tag by distributing at most two per block independently. Each of these blocks has j=1 and a=0. The residual j=0 value has tag vector (n_i−2j)_+ and satisfies its inequalities. The possible conic blocks have n_i in {0,1,2}, giving 3^n. They are indecomposable because positive j forces degree at least two.
+
+Thus for three marks this normal toric associated graded needs 15+27=42 generators, whereas the original tagged algebra needs only 19. All 27 conic values are indecomposable in the refinement, even though cancellations between low-j products recover most of their lifts in the original algebra. This is the exact algebraic distinction behind the two generator counts.
