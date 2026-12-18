@@ -1,0 +1,5 @@
+# Constant wheel repair without searching a whole CRT period
+
+A quadratic endpoint tape escapes a fixed bank of odd primes at every block boundary if one constant even shift makes all the local discriminants nonsquares. CRT gives the exact density over a full period, but says little about the size of the first shift. Expand each local nonsquare indicator into its constant term, a character term, and a repeated-root correction. A set of zero corrections fixes a progression and stays coprime to the character conductor. Completing the remaining shifted character saves a square root of that conductor.
+
+For a fixed number of primes the resulting uniform offset search interval has size O(sqrt(M) log M), rather than M for the raw CRT guarantee. This is a bounded **search** for an enlarged constant-offset alphabet. It does not say a small fixed alphabet such as {0,2} works, and it does not preserve real seam reads or actual primality. [Proof and exact three-prime example](https://github.com/eliottcassidy2000/math/blob/31e113fe7bb291127c35a37d819226cd82a8ea75/research/gilbreath-prime-bank-uniform-short-constant-offset.md).
