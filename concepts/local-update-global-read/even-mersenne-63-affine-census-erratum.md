@@ -1,0 +1,3 @@
+# Erratum: 47 affine classes at 63 sites
+
+The histogram and executable replay in the [period transport and affine orbit census](https://github.com/eliottcassidy2000/abstract-structures/blob/32cb8cc3d9cf9d303e27bfae8a9edbc8bac958e7/concepts/local-update-global-read/even-mersenne-period-lifts-and-affine-orbits.md) were correct. The final tally should be 1+1+1+2+3+2+2+13+22 = **47**, not 46. Its size-weighted sum is 22,965. All other conclusions are unchanged. See also the [independent tally](https://github.com/eliottcassidy2000/math/blob/565c4b2367a74afef4c38fa2694dc6d6bdd27bf7/research/tournament-even-mersenne-affine-census-and-doubling-fixed-words.md).
