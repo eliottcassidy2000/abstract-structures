@@ -35,6 +35,22 @@ F(r) + u [D − 3r − 3(h−1)].
 ```
 The bracket is strictly positive because r≤h<N/4 and D≥(3N−7)/2: integrality gives 4h≤N−1, so D−6h+3≥1. Therefore h=r. All g-values on S are then independent and every row touching S fails. The union ledger characterizes equality exactly as above.
 
+## Sharp next cost outside coordinate subspaces
+
+Call a hidden r-plane coordinate if, after a common linear gauge, it consists of all changes supported on some r named sites. Let r+1≤N/5, N≥19, and assume
+```
+2(F(r+1)−2)+[p=3](N−1) < N²/6.
+```
+Then the cheapest **non-coordinate** r-plane costs exactly **F(r+1)−2** erasures. In particular, on 81 ternary points an arbitrary three-dimensional ambiguity first costs 345 erasures, but every ambiguity below **452** erasures is coordinate.
+
+Indeed apply the same vector majority correction at the proposed cutoff. Write h=r+u, with u≥1 for a non-coordinate plane and h<N/4. A cancellation touching exactly two active sites requires their amplitude vectors to be proportional. There are at least r projective amplitude classes because the amplitudes span dimension r; thus the number of proportional pairs is at most binom(u+1,2) (concentrate the extra entries in one class). A generic pair shares one same-sign and two opposite-sign rows, so at most two cancel for a fixed nonzero amplitude ratio. For a doubling pair at p≥5 the cancellation ratios, with a=2b, are −1,1,2; at most one cancels. At ternary antipodes there is only one shared physical class. Every row touching exactly three active sites already contributes one positive unit to the union ledger; any cancellation of such a row uses up at most that unit. Consequently
+```
+failed ≥ F(r+u) − 2 binom(u+1,2).
+```
+This is increasing for 1≤u with r+u<N/4: its next increment is D−3r−5u−2, which is at least D−5h−2>0 when N≥19. Its first value is F(r+1)−2.
+
+For equality, take r+1 points in the same sum-free construction and assign the same basis vector to two of them, distinct basis vectors to all the others. There is no doubling or antipode among those points, so exactly two shared rows cancel and nothing else does. A nonzero linear phase has support at least 2N/3, so this representative on r+1 points cannot differ by a linear phase from one on r or fewer points. Its image in the quotient is an actual non-coordinate r-plane. The point-pair-triple count thus gives both the minimal budget and a sharp stability interval, rather than only the minimum.
+
 ## Archive links and checks
 
 The ordered majority argument tells us to synchronize the whole discrepancy before counting; the physical-row atlas tells us which copied reports are one event; the [Fano probe atlas](https://github.com/eliottcassidy2000/abstract-structures/blob/da6b66adf79a1f37bf40a00b73103b34a77f19b2/abstract-concepts/witt-homometric-triangle-fano-noise-frontier.md) gives the independent binary precedent for counting actual report classes. The additional structure here is an exact point/pair/triple incidence ledger, equivalently a weighted 3-uniform hypergraph with pair charges at ternary antipodes.
