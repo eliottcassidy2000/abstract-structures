@@ -23,3 +23,15 @@ Every pair is acyclic. Of ten triples, exactly the two actual triangles are forb
 Their hierarchy has [0,9) at depth 1, [0,6) and [6,9) at depth 2, and [0,3), [3,6) at depth 3. Enumeration gives 24 forests at c=1.
 
 Consequently, even though the shared-depth projection makes the local geometry outerplanar, every ordinary noncrossing named incidence pattern is available in a local bank. There is no assertion that unrelated local banks admit a common arithmetic shtuka, or that their Euler factors prove a Diophantine height inequality.
+
+## Least residue branching for this fixed clade placement
+
+If extra clades of size *not* divisible by three are allowed, one can say exactly which residue sizes realize the same named graphic factor. Adjoin the root to the required intervals as before. At each required node C let b_C be the number of its maximal proper required children and let r_C be the number of leaves in C not covered by these children. Then the necessary and sufficient branching condition is
+```
+q ≥ max(2, max_{C : r_C=0} b_C).
+``
+It is for the chosen interval placement, not an optimization over all drawings of the graph. It preserves the specified lengths of the graphic edges, not the total exponential charge.
+
+If r_C=0, any inserted intermediate node immediately under C that groups two or more required children would have size divisible by three and create an unwanted named chord. The required children must therefore branch directly at C. In contrast, whenever r_C>0 it is a multiple of three. Split C into one new group containing all required children and one leftover leaf, and the residual r_C−1 singleton leaves. The first group has size 1 mod 3; within it successively attach the required children to the distinguished leaf in a binary chain, always retaining size 1 mod 3. The group of r_C−1 ordinary leaves can also be split into a binary tree with no size-divisible-by-three internal node: a size 1 mod 3 above one splits as 2+(n−2), and a size 2 mod 3 above one splits as 1+(n−1). Induct down to singletons. Any trivial leaf/group is treated as itself. All new proper internal groups have size 1 or 2 mod 3, so they do not change the projected graph. Give them arbitrary positive lengths and append the prescribed length to each original clade at its *actual* parent. The same digit construction now works whenever q meets the displayed condition.
+
+In particular the 12-leaf diamond works already over Q_2: its required nodes that are full have exactly two children. The two padding clades at the root have sizes ten and two. The polynomial stays 1+5c+10c²+8c³, although the full normalized Euler factor also charges the padding.
