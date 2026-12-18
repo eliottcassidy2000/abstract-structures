@@ -1,0 +1,3 @@
+# Moore valency as a reflected Pollock chart
+
+A marked d-valent star encodes one singleton and d reflected pairs, turning the cubic into a quadratic in d independent offsets. Two-square box cutoffs converge after normalization; three-square ones retain a finite nonconstant dyadic mantissa phase. Large reduced ternary radii instead fill up to nearly the full spatial diagonal, with seven positive distinct indices. This exact transfer uses the local star, not the Moore adjacency identity. [Proof and finite witness bank](https://github.com/eliottcassidy2000/math/blob/26a8f8e7e6ad3528392022a39c12a8bd450087a5/research/pollock-moore-two-three-direction-square-box-height-law.md).
