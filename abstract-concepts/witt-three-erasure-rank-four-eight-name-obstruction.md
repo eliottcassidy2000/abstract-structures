@@ -2,6 +2,8 @@
 
 The [seven-name integral Paley lift](https://github.com/eliottcassidy2000/absolute-shtuka/blob/1ac091359540be57489bb343df997187b6923308/sources/riemann-witt-mod-two-precommitted-erasure-cyclic-trace-construction.md) settles two erasures. For three, the same complementary-projection mechanism gives a stronger necessary bound than considering either parity-check code alone: **a rank-four bank needs at least nine names**, even over F₂. This is not a construction with nine names or a proof that rank four is impossible at every length.
 
+**Direction superseded at arbitrary length.** [Hadamard's rank–girth bound](https://github.com/eliottcassidy2000/absolute-shtuka/blob/77d5fc82d94b7089b89c99f184ff35b746b53b11/sources/witt-three-precommitted-erasures-rank-four-impossible.md) and [Hardy's exact binary replay](https://github.com/eliottcassidy2000/absolute-shtuka/blob/f0a13554da5a673f5b3c3257ce793d62277109e7/sources/hardy-witt-three-precommitted-erasures-rank-four-impossible.md) rule out rank four at every length. The argument below remains an independent local diagnostic at the eight-name coding boundary, not the current frontier.
+
 ## Two codes need to coexist transversely
 
 Let P be the fixed-coefficient projection of rank four reduced modulo two, and Q=I−P have rank h=n−4. Write Q=UV where U has n rows and h columns, V has h rows and n columns, and VU=I_h. As in Riemann's test, surviving up to three deletions requires every principal Q[J,J]=U[J,*]V[*,J] to be nonsingular for |J|≤3. In particular any at most three rows of U and any at most three columns of V are independent. Thus C=ker V and D=ker Uᵀ are binary [n,4,≥4] codes. Crucially they are not arbitrary separately good codes:
