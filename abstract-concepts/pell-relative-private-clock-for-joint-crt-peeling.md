@@ -1,0 +1,3 @@
+# Peel an arithmetic row only after fixing its neighbors
+
+[Proof and census](https://github.com/eliottcassidy2000/math/blob/fb8a2ba99928a18dbb35088f6b952b55e52c1880/research/collatz-pell-square-clock-global-crt-row-peeling.md). The local square domain has period b in the common exponent parameter. Freeze all other conditions modulo their lcm L. The only freedom left for the proposed deleted row is the coset of order b/gcd(b,L). Certify this coset uniformly over offsets; then any retained solution can reattach the row. The clipped width-86 bank removes 312 rows by this stronger property. Separate this from 2,686 individual passes, from literal integral witnesses, and from finding a globally compatible old phase in the first place.
