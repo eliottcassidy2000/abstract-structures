@@ -1,0 +1,3 @@
+# A wheel does not need to complete its period
+
+Count named survivors by finite-level sieve weights, not the complete CRT expansion. The error only spends the one-residue rounding loss on moduli below the chosen level. The same rarity constants work on all translated windows with log H/log z→∞, yet one can force empty windows at length comparable to z/log z by scheduling a different splitting prime for every position-offset pair. [Proof](https://github.com/eliottcassidy2000/math/blob/b43ecbd5a6d6a48fa1983e770e40f29cc5af49f5/research/gilbreath-wheel-rarity-superpolynomial-windows.md). These are modular statements, not actual prime gaps.
