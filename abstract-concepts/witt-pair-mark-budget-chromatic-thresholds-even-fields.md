@@ -1,0 +1,33 @@
+# Small Witt pair-mark budgets are exact chromatic thresholds over every even field
+
+This extends the [binary clique census and minimum-size graph criterion](https://github.com/eliottcassidy2000/math/blob/eea58f4b2148b1a7dff973cdb74ca9f0b8d260ae/research/witt-symmetric-pair-marks-finite-field-clique-budget.md) from complete graphs to arbitrary marked graphs, and replaces the crucial length-seven search by a pencil-of-forms argument.
+
+Let G have at least one edge. In the square-zero model on the vertex generators over K=F_q, q even, let D(G) be the smallest dimension of a unital algebra quotient in which all marked edge products stay nonzero. Then
+```
+D <= 4   iff chi(G) <= q+1,
+D <= 6   iff chi(G) <= q^2+1,
+D <= 7   iff chi(G) <= (q+1)^2.
+```
+There is no intervening minimum 5. Further, if (q+1)^2 < chi(G) ≤ q(q²+q+1), the minimum is 8. Thus for q=2 the thresholds 3,5,9,14 are genuine chromatic thresholds for **every** graph.
+
+## The algebra-to-graph reduction
+
+The first line is the linked projective-line test. In a quotient of length less than eight the radical J has J³=0 (a surviving triple would embed the square-zero three-generator algebra). Put V=J/Ann_J(J), W=J²; multiplication gives an alternating bilinear map β:V×V→W with no common radical and image spanning W. The length is at least 1+dim V+dim W. Label every nonisolated vertex by the projective ray of its vector in V; marked edges are precisely required to map to pairs with β≠0. Thus we need chromatic bounds on these finite projective graphs. We may ignore isolated vertices.
+
+For scalar W, V is symplectic, so in the relevant dimensions it has dimension two or four. In the four-dimensional case its projective points partition into q²+1 isotropic projective lines: identify V with F_(q²)^2 and use the trace of the determinant for its alternating form, then take F_(q²)-lines. For a six-dimensional quotient (accounting for unit and scalar-valued product) every graph of chromatic number ≤q²+1 need not embed in this symplectic graph as a clique when q>2. Therefore the **upper bound for all graphs** and the necessity of every threshold require separate checks as below.
+
+For dim V=3 and dim W=2, the kernel of wedge² V→W is a line, spanned by a decomposable wedge. The nonadjacencies on different projective points occur exactly within its projective line. This graph is complete multipartite with one part of size q+1 and q² singleton parts, giving a clique of size q²+1 and coloring by the same number. This realizes the universal six-dimensional upper bound (1+3+2). For lengths ≤5, scalar dimension ≤3 implies symplectic dimension ≤2, and a surjective wedge from V of dimension ≤2 cannot have image of dimension two. Thus no new graph occurs at length five. For dim V=3 and dim W=3 the projective graph has at most q²+q+1 points.
+
+## The length-seven alternating pencil
+
+The only new case needing a bound is dim V=4, dim W=2. The two-dimensional pencil in (wedge² V)^* has a homogeneous quadratic Pfaffian: its zero rays are its singular forms. If this quadratic is identically zero, two independent rank-two forms have decomposable covector wedges sharing a factor (their sum has rank two), so their common radical is nonzero, excluded. Otherwise there are zero, one or two rational singular rays.
+
+* **Two singular rays.** Use the two rank-two forms as basis. Their covector planes are complementary, since a nonsingular combination exists. The graph is the union of two independent determinant tests on two-dimensional coordinate planes. Color each projection by its projective line, assigning the zero projection any color; this gives (q+1)^2 colors. Conversely choose normalized representatives on each line and take all pairs of representatives. These produce a clique of (q+1)^2, giving a seven-dimensional universal construction.
+* **One singular ray.** Let A be its form and B a nonsingular form. The radical R of A is a B-isotropic plane. To see it, put A=x_1∧x_2; then the coefficient of t in Pf(B+tA) is B_(34). The quadratic has its unique rational zero at A (at infinity), so this coefficient vanishes. Color the projective rays in R as one part. Group other rays by their projected line in V/R and normalize each projection to the same representative a in its group. For two lifts a+r,a+r', the only possibly nonzero read is B(a,r+r'). Thus each group needs at most q colors, giving 1+q(q+1) in total.
+* **No singular ray.** Set T=B⁻¹A for independent nonsingular forms A,B. It is self-adjoint for B and B(u,Tu)=0 for all u. Its characteristic polynomial is the square of the irreducible Pfaffian quadratic. Its minimal polynomial cannot have degree four: a cyclic vector would generate an entirely isotropic span, since B(u,T^(2j)u)=0 by alternation and B(u,T^(2j+1)u)=0 by the alternating form A. Hence T supplies an F_(q²)-structure, and its one-dimensional F_(q²)-spaces are common isotropic planes. They give q²+1 colors.
+
+These cases prove the exact threshold at length seven. The length-eight construction uses the square-zero algebra on three generators. On each of the q²+q+1 nonzero projective lines of linear forms choose a normalized u and a quadratic w with u w nonzero. Use the q labels u+c w, c∈F_q. Different directions multiply nontrivially already in degree two; labels on the same line multiply to (c+c')u w. This is a clique of q(q²+q+1) and the length-seven bound proves the asserted interval.
+
+## Structure transferred
+
+The [split-box torus dictionary](https://github.com/eliottcassidy2000/abstract-structures/blob/3ea277281b71e0eaba37e19b61ca0628dbfe51e3/abstract-concepts/witt-split-box-rigidity-and-maximal-torus-dictionary.md) suggests treating split and irreducible two-plane behavior separately; here the intermediate case is the unique singular ray. The [Heawood guard types](https://github.com/eliottcassidy2000/math/blob/fae576085beb3bab9765e610a1d743cf79f0ac0b/05-knowledge/results/lagrange_blue_heawood_two_marked_three_guard_types_20261211.md) suggest using the common isotropic directions rather than the cardinality of the bank. The [marked tournament completion](https://github.com/eliottcassidy2000/math/blob/bd779cb0c9822853b5d48b01017e64ad0e8ba42b/05-knowledge/results/littlewood_marked_tournament_cubic_walsh_synthesis_20261212.md) distinguishes separately feasible reads from jointly feasible marks; here the invariant for this range is ordinary chromatic number. For an actual tournament with every unordered pair marked, the graph is complete; the orientation matters only when used to select a subfamily. These finite statements do not address the source certificates or global descent.
