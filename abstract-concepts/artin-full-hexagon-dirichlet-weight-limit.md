@@ -1,0 +1,5 @@
+# A separator is not its Dirichlet weight
+
+The [full-hexagon calculation](https://github.com/eliottcassidy2000/math/blob/59f2879e978d4294263f190d471eb1e29dd97a15/research/artin-full-hexagon-dirichlet-certificate-limit.md) lowers the symmetric three-cosine horizon certificate to 16.05044. Its weight-only limit is the Dirichlet Rayleigh infimum on the regular hexagon, and boundary-vanishing invariant polynomials are dense for that calculation. The angular invariant x²y²(x−y)² adds flexibility not present in radial powers.
+
+The containing-rectangle estimate shows no choice of weight for this fixed separator can reach the independent 4π coefficient: the method cannot give below π√21. This is a bound on the certificate strategy, not a lower bound on the clock's true coefficient. Use the [triangular phase-hole atlas](https://github.com/eliottcassidy2000/abstract-structures/blob/04bcfa77a6d060b7685a11944b09a4da77deaa13/abstract-concepts/triangular-phase-hole-and-hexagonal-frequency-bank.md) to keep the physical separator and its dual weight separate.
