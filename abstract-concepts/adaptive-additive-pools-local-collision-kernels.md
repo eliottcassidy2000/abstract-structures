@@ -1,0 +1,3 @@
+# Adaptive additive pools use branch-local collision kernels
+
+A fixed additive read must avoid all differences between unlike labels. After a first modular report, a new read need avoid only the differences within that particular residue fiber, so its row and modulus can change by branch. On the marked Gilbreath cube this lowers the exact sum of declared alphabets from 15 to 12 and their worst product from 54 to 30. The number of actual used transcripts is a third resource. [Proof and exhaustive small certificate](https://github.com/eliottcassidy2000/math/blob/73c72fb2fb2e5e555f197cee24b2a31b8c5f5070/research/gilbreath-first-join-adaptive-cyclic-pool-alphabet-budgets.md).
