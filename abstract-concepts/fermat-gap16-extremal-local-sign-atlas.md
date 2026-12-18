@@ -1,0 +1,3 @@
+# Catalogue-specific local sign atlas
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/9f8cd9455df259659a9da145b81e3ff52e31a445/research/fermat-gap16-extremal-window-sign-moment-decoder.md): at width twelve the full comparison tape uniquely identifies every local gap word across all 554 oriented cap-16 extremizers. Exactly seven whole rows suffice and are necessary: six fixed rows and one of two interchangeable rows. Overlapping windows then reconstruct every longer word. For the entire catalogue, ten marked first-row signs determine the apex, six adaptive reads suffice. These are finite-family readout statements, not uniform statements on prime gaps or arbitrary admissible words.
