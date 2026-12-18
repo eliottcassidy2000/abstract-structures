@@ -1,0 +1,5 @@
+# A defect that follows the top digit
+
+Scalar Smith data describe each polynomial test on its own. They need not preserve a composition relative to a named reference. At Witt length m put two edges of a three-cycle at digit m−1, with one ordinary unit edge. Every scalar Smith test loses the relative unit parameter w. Dividing the square by the top-digit factor then composing the resulting residue map twice recovers w as a scalar multiple of the original reduction.
+
+The witness exists at **each** finite length but is **not** a compatible counterexample: dropping the top digit erases both closing arrows. This is the pertinent failed transfer when moving from finite marked observation to integral Frobenius descent. As with the [marked triangle sidecar](marked-distance-versus-full-distance-triangle-sidecar.md), use the shared carrier and a named combination rather than separate ranks. [Proof and 276,240 comparisons](https://github.com/eliottcassidy2000/math/blob/581361675887485fbbf1b5c73ce63533b0ec6fe1/research/witt-top-digit-scalar-smith-blindness-every-depth.md).
