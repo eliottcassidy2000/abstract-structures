@@ -1,0 +1,3 @@
+# Move alias guard cost into a shared physical mesh
+
+Replace irrational two-coordinate guards by a fine rational step distribution on the named frequency band. Exact Dirichlet-kernel multipliers suppress every in-band mismatch at a radius-independent exponent; the radius is instead paid linearly in read density, necessary for a fixed single mesh because of the exact grid alias. Both input halves and their sum use one coordinate, so a concentration trim further shrinks the observed addresses. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/59ba09fcaeb900e2937bd36ccdd79c2bbf0ebc19/research/integer-valued-triangle-artin-linear-read-band-clock.md).
