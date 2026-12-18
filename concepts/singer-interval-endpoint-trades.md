@@ -1,0 +1,3 @@
+# Compress cyclic support to its oriented boundary
+
+Replace every occupied interval of a cyclic orbit with the difference of its first selected row and its first unselected successor. All internal comparisons cancel. Count the exits, not the occupied rows: that gives the distance to the relabeled support. Rotate all intervals together, not individually; otherwise relative phases are lost. A finite residue may index candidate cancellations, but acceptance must use the full marked incidence vector. [Exact order-seven transfer to the Fano rainbow bank](https://github.com/eliottcassidy2000/math/blob/01a0debe3ee33909a9c4ca8ab544ee634e0d87f9/research/septenary39-singer-exit-trade-bound.md) excludes one to three exits.
