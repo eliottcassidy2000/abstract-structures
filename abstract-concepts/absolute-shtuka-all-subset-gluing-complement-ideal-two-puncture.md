@@ -64,3 +64,15 @@ count++;
 console.log({count,ex:[[0,2,4,6],[0,2,6,10],[0,2,10,18],[0,4,12,20]].map(A=>[A,direct(A,2)])});
 
 ```
+
+## All sizes: a polynomial-size exact replay, without enumerating charts
+
+Fix d=n−t>0 and any monic product W on d roots. The final ideal contains W. Work throughout in the free rank-d ring B=R[X]/W. Set J_0=B and J_i=0 initially for i>0. On reading a new address a, update in descending i:
+
+    J_i ← J_i + (X−a) J_(i−1).
+
+All J_i are ideals. Maintain only a module basis for each J_i in the d-dimensional coefficient basis: the sum step uses at most 2d generator columns, each update is just multiplication by X−a and local row/column elimination. This takes at most nd bounded-size merges, not a list of binomial(n,t) charts. At the end B/J_d gives the full Smith type. The order of address insertion and the choice of W can affect the intermediate bases, but not the final quotient.
+
+Finite precision is enough. As a simple bound, take E=max over i of Σ_(j≠i) v(a_i−a_j), from Lagrange interpolation of arbitrary integral reports. One can instead take the sharper [exact clearing exponent](https://github.com/eliottcassidy2000/absolute-shtuka/blob/fb0fc2152516817f7c72e1bad845eb5a6a5ebb70/notes/k-local-interpolation-sharp-gluing-loss.md) (per site sum the d smallest incident valuations, then take the maximum). Work mod π^(E+1); the result has no unobserved exponent and intermediate ideals in the quotient still need at most d generators. In contrast to the [arithmetic progression staircase](https://github.com/eliottcassidy2000/math/blob/b825236772bd528c83cea8c0fa4973aa45316a88/research/absolute-shtuka-all-subsets-newton-puncture-smith-arithmetic-progressions.md), this is exact for arbitrary marked addresses, but gives an algorithm rather than a closed valuation-tree formula.
+
+The two-deletion Smith law was independently obtained in [Hardy's simultaneous calculation](https://github.com/eliottcassidy2000/math/blob/5890d3ab27c3e5bf2f6c6a098dde2d8d046407d3/research/hardy-shtuka-two-mark-punctures-exact-obstruction.md). The new point here is the complementary-factor presentation and bounded-rank recursion for general d.
