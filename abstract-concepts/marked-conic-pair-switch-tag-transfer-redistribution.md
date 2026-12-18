@@ -1,0 +1,5 @@
+# Pairing switches, tag transfers, and conic redistribution
+
+[Proof and F₅ replay](https://github.com/eliottcassidy2000/math/blob/b64c5bf802820f489798556c380b7d8311da606e/research/witt-marked-conic-minimal-relations-27-40-6.md). The three-mark conic algebra needs 27, 40, and 6 new ideal relations in respective plane weights two, three, and four. None occur at higher weight. These count relations among the 19 minimal algebra generators, not generators of the cap semigroup or of the full Witt carrier.
+
+On the boundary, equality comes from re-pairing the same multiset of binary factors (the second Veronese). In the plane, a switch can leave a multiple of the conic, increasing the conic filtration. Marks then move between a line and conic, or between two copies of the conic. The moves preserve the *named* tag vector and the plane polynomial; forgetting the tag merges non-equivalent tests. Normalizing where the marks sit and stripping the smallest conic layer yields an all-weight presentation bound. This is the same distinction as a tournament distance-shell read versus an identity of named arcs: total weight is not a substitute for incidence.
