@@ -61,3 +61,7 @@ function exclusion(rows,X=10**15){
 ```
 
 The modulus after lifting is 7,420,738,134,810. All translated integers and offsets are below 2^53 at this horizon; modular exponentiation uses exact integers. The small-start exception can be checked by listing the consecutive primes through 600 and replaying windows of 20,24,26 half-gaps whose starts are at most 127. This excludes the marked bounded-gap case only and does not prove the unrestricted Gilbreath conjecture.
+
+## Why a fixed wheel cannot remove the last templates globally
+
+Conditionally on the prime k-tuples conjecture in its linear-forms version, every admissible template in the last hot bank is realized by infinitely many blocks of **consecutive** primes. For each unmarked odd offset between its endpoints choose a distinct guard prime larger than the span, and impose via CRT that the omitted number is divisible by that guard. At a guard prime no required offset vanishes, since all differences of offsets are smaller than the guard. At a prime not dividing the common progression modulus, the tail parameter still ranges over all residues, so the original admissibility is unchanged. Add the starting parity to the progression. The required linear forms are admissible, and sufficiently large simultaneous prime values leave all guarded positions composite. Thus, conditional on prime k-tuples, the all-height admissible cutoffs 24,26,27 are sharp for genuine primes despite the smaller verified depths at this finite height. This is a conditional transfer and does not claim the templates have occurred.
