@@ -16,7 +16,7 @@ with the one jet constraint u^a | y^a F+x^a G. Every such pair of tails lifts, w
 ```
 {0,...,L} ∪ {a,...,a+L}.
 ```
-For this formula assume additionally a<p, which covers all e≥2 in the stated range (a is one of floor((e−1)p/e), ceil((e−1)p/e), hence a≤p−1). Even if the interval exponents extend past p, the mod-p set is the right one because only jets of order <p are tested.
+For this formula assume additionally a<p, which is automatic for 2≤e<p (a is one of floor((e−1)p/e), ceil((e−1)p/e), hence a≤p−1). Even if the interval exponents extend past p, the mod-p set is the right one because only jets of order <p are tested.
 
 **In particular, at e=2 and Q=2r−1 with r≥(p+1)/2, the exact dimensions are 3 at p=3, 2 at p=5, and 1 at all p≥7.** At Q=2r and r≥(p−1)/2 the dimension is one for every odd p. This gives the 3–5–7 change without eliminating the true carry. It is a statement about this specified first-tail slice; higher tails may add other solutions.
 
