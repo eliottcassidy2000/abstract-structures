@@ -1,0 +1,3 @@
+# Rule 90: two seams, a balanced lie test
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/7fb5cc391414cc195045b3d27328172b2d0abf09/research/rule90-marked-label-fault-inventory-singleton-adaptive-budget.md). For arbitrary phase labels the fixed and available inventory must furnish 2t+e+1 physical probes at every changed antipodal seam class. For one marked phase, the two bounding semicircles form an AND. Adaptive cross-score balancing takes 3t+e+2 actual reads, against 4t+2e+2 fixed, and fits minimal inventory. Repetition is allowed modulo phase; the distinct-offset impossibility is a different model. This is finite readout, not about the moving Rule 30 center.
