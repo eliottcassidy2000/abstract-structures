@@ -1,0 +1,5 @@
+# A thin drift shell has an exactly paired interior
+
+[Elementary mesh estimate](https://github.com/eliottcassidy2000/math/blob/9ced5249f74edbae7a647169daff12a2badfe64e/research/gilbreath-fixed-support-thin-log-shell-effective-law.md) keeps the fixed-support joint law down to log-width much larger than 1/log log X. The [independent power saving](https://github.com/eliottcassidy2000/math/blob/f7d5fc8270dac0fdcb06f36ed384748ea5c9f734/research/gilbreath-shrinking-primorial-shell-power-saving.md) uses effective linear forms in logarithms to reach thinner windows.
+
+[Exact signed pairing](https://github.com/eliottcassidy2000/math/blob/ad328118dda59fc49a421e5b1fcc2749548f3c46/research/gilbreath-primorial-sign-drift-pairing-exact-facet.md): shifting the exponent of 3 by one exactly matches the least drift of the expensive sign to the cheap sign, leaving just the e₃=1 facet. This works at each drift, independently of any lattice error bound. It preserves the drift while changing the signed reduced phase and not identifying entrance heights. Fixed prime support and both signs active are essential hypotheses here.
