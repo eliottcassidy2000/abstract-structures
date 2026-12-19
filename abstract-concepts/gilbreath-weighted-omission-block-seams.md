@@ -1,0 +1,3 @@
+# Merge an entire run into one marked half-gap
+
+**Carrier:** difference cones from a prime half-gap tape. A consecutive omission block collapses to one marked site. Two-block contact is decidable by the first actual heights and then the depth-specific boundary parity. Pairwise seam validity for neighboring blocks implies all multi-block cells are binary; a weighted DAG counts total omissions. The once-through certificate gives 12,376 through 999,983. [Proof](https://github.com/eliottcassidy2000/math/blob/45e32ac15b5ca845de519f6358e81a11282cd025/research/heraclitus-gilbreath-exact-block-seam-12376-omissions.md).
