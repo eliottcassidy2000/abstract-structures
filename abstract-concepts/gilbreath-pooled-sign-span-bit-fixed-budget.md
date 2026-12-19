@@ -59,3 +59,54 @@ const as=pairs.map(([d,z,s])=>[z,3-s-mods.filter(q=>d%q!==0).length])
 ```
 
 This lower bound is over the admissible wheel class, not claimed sharp on finite actual primes. As one check, sieving consecutive primes through 20,000,000 and restricting to realized words already forces five fresh bits under mod 5 or mod 7 alone, and four under mod 5 and 7 jointly. That finite subset does not force the whole wheel lower bound. These are sharp finite readout statements, not estimates for the left wall anchored at prime 2.
+
+## Selecting after the sign report lowers seven to three, sharply on primes
+
+Keep the same single pooled lie, and the same second-bit-only menu plus one optional half-span read. If the entire fresh bank is selected *after* reading the signs but *before* any fresh answer, **three reports suffice**. Half-span modulo 5 or modulo 7 is sufficient; a larger or exact half-span delivers no improvement in the optimal histogram. In fact even requiring that a span read be included never raises the worst case above three, though it changes the distribution at budgets one and two:
+
+| Optional span channel | Mixed transcripts costing 1, 2, 3 | When that read is compulsory |
+|---|---|---|
+| mod 5 | 2727, 205, 34 | 2587, 320, 59 |
+| mod 7 | 2727, 205, 34 | 2612, 306, 48 |
+| exact half-span | 2727, 205, 34 | 2612, 306, 48 |
+
+Thus the span can instead be read **first** and the bit locations picked from the sign report alone; this also guarantees a total of at most three. There is no physical bit reread.
+
+For completeness, enumerate received direction logs from each word with either zero or one changed ternary symbol. Keep the parity on the key. Retain each word with remaining allowance (e=1) when the signs were reported truthfully and (e=0) otherwise. For unlike labels in one received fiber, the chosen fresh responses must differ at least (1+e_i+e_j) times. This criterion is both necessary and sufficient by disjoint answer balls, even when one coordinate is a residue with more than two symbols. Pass these pair demands to the same `feasible` routine, extending the bit mask by setting bit 28 exactly when the respective span readings differ. To test a compulsory span report, start its search at `dfs(1<<28)` instead of `dfs(0)`.
+
+```js
+const H=new Map();
+for(const g of groups.values())for(const a of g){
+ const s=a.s.map(x=>x+1).join(''), n=s.length;
+ for(let i=-1;i<n;i++)for(let t=0;t<(i<0?1:3);t++){
+   if(i>=0 && Number(s[i])===t)continue;
+   const key=a.p+'/'+(i<0?s:s.slice(0,i)+t+s.slice(i+1));
+   if(!H.has(key))H.set(key,[]);
+   H.get(key).push([a,+(i<0)]);
+ }
+}
+for(const q of [5,7,0]){
+ const hist={};
+ for(const g of H.values()){
+   const C=[];
+   for(let i=0;i<g.length;i++)for(let j=0;j<i;j++){
+     const [a,b]=g[i],[c,d]=g[j];
+     if(a.hit===c.hit)continue;
+     const delta=sum(a.key)-sum(c.key);
+     const z=(a.z^c.z) | ((q?delta%q:delta)!==0 ? 1<<28 : 0);
+     C.push([z,1+b+d]);
+   }
+   if(!C.length)continue;
+   let k=1;while(feasible(C,k)<0)k++;
+   hist[k]=(hist[k]||0)+1;
+ }
+ console.log(q,hist);
+}
+```
+
+**Unconditional lower bound even with fresh feedback.** The words `7623432` and `5423432` occur at prime starts **2,398,523 and 9,493,051**. Trial division throughout the two intervals gives exactly:
+```
+2398523 2398537 2398549 2398553 2398559 2398567 2398573 2398577
+9493051 9493061 9493069 9493073 9493079 9493087 9493093 9493097
+```
+They give identical parity and direction transcripts, with left-edge heights `7,1,3,0,3,0,3` and `5,1,1,0,1,0,1`. Each has the lie unused; the labels are depth two and never. For any two-query adaptive protocol, answer query one by the first word's true response. Both remain possible, and the first word still has its lie. Then answer query two by the second word's true response along this branch. The final transcript fits both words with at most one error each. This lower bound allows any deterministic fresh read, not just the offered bit locations. In particular there is no gain from fresh feedback for the worst case once an optional span residue is available.
