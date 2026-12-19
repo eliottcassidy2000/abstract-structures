@@ -1,0 +1,22 @@
+# Cap-two Gilbreath drivers: the sole hole-creating append
+
+The [reflection ledger](https://github.com/eliottcassidy2000/abstract-structures/blob/fcbe641e0d052fba0587bf4f2cc4e86c9e46a80a/abstract-concepts/gilbreath-reflected-frontier-slack-source-kernel.md) treats all integer drivers. For a hole-free old edge with each driver in {0,1,2}, real folds give a simpler all-width classification. Among all currently passing half-gaps, at most one can create a hole on the next edge.
+
+As usual let a be the old driver list, A=sum a, U=A+1, and b_0=x, b_(i+1)=|b_i-a_i|. A hole-free old edge permits every x in [0,U]. The empty or all-zero list is allowed. If there is a nonzero driver, hole-freeness is equivalent to the rightmost nonzero driver being 1: the only possible negative slack is a 2 with no later positive entry.
+
+**Claim.** The new edge is hole-free except exactly when x=U-1 and the old list ends in the literal adjacent pair (2,1), followed by any number of zeros. In the exception, exactly one new slack is negative, equal to -1 at the location of the 2. One subsequent maximal append repairs the edge, improving the [general recovery bound](https://github.com/eliottcassidy2000/math/blob/2e3189807ff7afe86aff3716acee9b48e857d232/research/gilbreath-near-maximal-append-sharp-hole-recovery.md) in this cap-two setting.
+
+**Proof.** Once b_i<=2, all later b_j<=2. Such a suffix could have a negative slack only for b_j=2 followed by nothing but zero. That would force a_j=2 and every later a zero, violating old hole-freeness. Since the final b_L<=1, the first crossing into [0,2] exists. Let j be the preceding index when there is one. At earlier positions the slack difference is
+```
+s'_i-s'_(i+1)=2b_(i+1)-b_i = b_(i+1)-a_i >=1,
+```
+because the height after the fold is still >=3. At the crossing the only three options are 3->2, 4->2, 3->1. The first two cannot reduce slack. The third reduces it by one; the slack at height 1 is sum of all later b's. This sum is zero precisely when the remainder of a is a 1 immediately followed by zeros. The possible empty remainder would leave a rightmost nonzero 2 and is forbidden. Thus failure occurs exactly at the stated terminal pair, and before crossing the folds only subtracted, so x=sum a. The strict slack increases going back from the unique -1 make all earlier positions nonnegative. The next maximal append takes suffix sums of slacks; the -1 is canceled by at least one terminal zero-height entry's slack of +1. All suffix sums are therefore nonnegative.
+
+**Example and replay.** With a=(2,1), x=3 is the exception and gives b=(3,1,0); the highest missing next half-gap is 0, while 1 through the cap all pass. For any exceptional edge, the suffix after the sole negative slack is (1,0,...,0), so the [general highest-hole formula](https://github.com/eliottcassidy2000/math/blob/ba24124deeaf2003b5f882c5ef52b248efd29595/research/gilbreath-leading-one-exact-gap-hole-criterion.md) identifies the highest missing next half-gap as its new cap minus 5. Exhaustive local replay: 44,298 pairs (old vector, currently passing x) for lengths 0 through 8, 1,636 exceptions. The proof is not bounded in width, but the hypothesis bounds *every current driver*, not just the newly appended gap.
+
+Three archive cues:
+- [Catalan cancellation and cycle rank](https://github.com/eliottcassidy2000/math/blob/dd2febf40f5e039537e8e48c417fbf4c7bd68887/07-reflections/genus-blindness-the-cancellation-is-across-cycle-rank.md): the superficially relevant genus vanishes from the sign, as the length of a zero suffix here vanishes from the exception test.
+- [Sun's residue-block scanner](https://github.com/eliottcassidy2000/math/blob/5cf99c1efd02a7f7f56f45c7d96fcc7fac195b11/04-computation/sun_2468_exact_residue_class_block_scan.py): use exact zero/nonzero tracking before counting multiplicities; here one negative slack pinpoints the highest hole but does not count every hole.
+- [The genus-six numerical-semigroup frontier](https://github.com/eliottcassidy2000/math/blob/d8dfba72d26ce00a15881c10d5fb809e7eb20449/05-knowledge/results/genus_six_source_frontier_20261020/FRONTIER.md): a gap-set classification need not imply geometric realization. Here the cap-two append language does not impose consecutive primality.
+
+The cap-three case can contain genuine reflections above height two, so the monotone slack argument before the crossing no longer applies unchanged. Gilbreath's conjecture remains open.
