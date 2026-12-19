@@ -35,3 +35,42 @@ if(t===n-2 && c[0]>1 && c[0]===c[1]) console.log(t,r,a,c[0]);
 if(b[0]>1) G.set(key,[r,s,k,a]);
 ```
 Run `solve(5,2,1)`, `solve(6,2,1)`, `solve(7,2,1)`. The union need not be hot, so it is essential not to demand a hot final apex: the equal-height union cools. Completeness follows because any accepted pair has a hot width-(n−1) subword, so the old hereditary frontier still generates the union. The last printed row in all three runs is `21,14312,<the word above>,2`. This concerns bounded interior cones, not Gilbreath's prime-2 wall.
+
+## Minimal modulus even with free start residue
+
+The odd modulus 465465 is also the unique minimum guard-prime product; odd starts give full modulus 930930. This is not just minimal among wheels containing all of 3,5,7,11,13. Fix the odd start, then represent each allowed pair (prime,residue) by the mask of omitted offsets it kills. Ignore empty masks. A prime above 116 kills only one omitted offset and never collides with a required offset when assigned that way. An optimal cover uses at most 35 guards (each needs a private offset). Therefore any prime past the first 35 primes above 116 could be replaced by a cheaper unused one among those 35. Those primes end at 313.
+
+For reproducibility the following exact search takes O as the required offset array and H as the even omitted offsets, and prints the minimum product and the one set of residues. Every node selects an uncovered offset and branches over every currently possible guard for it, using no more than one residue per prime; infeasible products are discarded.
+```js
+const P=Array.from({length:314},(_,p)=>p).filter(p=>{
+  if(p<3)return false;
+  for(let q=2;q*q<=p;q++)if(p%q===0)return false;
+  return true;
+});
+const all=(1n<<BigInt(H.length))-1n;
+const options=H.map(()=>[]);
+P.forEach((p,j)=>{
+  for(let r=0;r<p;r++)if(O.every(x=>(r+x)%p)){
+    let mask=0n; const idx=[];
+    H.forEach((x,i)=>{if(!( (r+x)%p )){mask|=1n<<BigInt(i);idx.push(i);}});
+    for(const i of idx)options[i].push([p,r,mask,1n<<BigInt(j)]);
+  }
+});
+let best=465465,answers=new Set();
+function visit(mask,used,prod,path){
+  if(mask===all){
+    if(prod<best){best=prod;answers.clear();}
+    if(prod===best)answers.add(JSON.stringify(path.slice().sort((a,b)=>a[0]-b[0])));
+    return;
+  }
+  let B=null;
+  H.forEach((h,i)=>{
+    if(mask&(1n<<BigInt(i)))return;
+    const row=options[i].filter(([p,r,m,b])=>prod*p<=best&&!(used&b));
+    if(B===null||row.length<B.length)B=row;
+  });
+  for(const [p,r,m,b] of B)visit(mask|m,used|b,prod*p,[...path,[p,r]]);
+}
+visit(0n,0n,1,[]);
+console.log(best,[...answers]);
+```
