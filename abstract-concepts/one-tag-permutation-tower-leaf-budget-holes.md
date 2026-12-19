@@ -25,3 +25,28 @@ More finely, for 0≤E<2^(h−1), every height-h multiset at L=2^h+E is the bina
 The information that decides a carry is its complete ordered arity-list suffix and whether the destination starts parked. Leaf count alone does not retain either. Also a finite tournament's automorphism group contains no involution: a nontrivial permutation of order two exchanges the two ends of some directed edge, reversing it. Thus its automorphism group has odd order. The binary block-swaps driving this marked tower cannot literally occur as tournament automorphisms; a tournament analogy has to keep relabelings, external marks, or moves of a family separate from automorphisms of one board. The Collatz comparison is a test of what information a mark retains, not a conjugacy or a Collatz height bound. In this canonical marked model every strict stage increases finite group order, so it cannot loop.
 
 The direct parallel carry and the initial-mark criterion agree on all 1,488 type multisets with at most 15 leaves. Their height spectra at L=4,…,11 are 0–2, 0–1, 0–2, 0–2, 0–3, 0–2, 0–2, 0–3.
+
+
+## Two independent founders: first coexistence at 7·2^(h−1) leaves
+
+The initial-mark criterion can count *how many different first-step mergers* have a descendant at round h, not just whether the tower reaches h. Call each such first-step merger a founder. For h≥2, two distinct founders have disjoint **arity-type supports**, including the seed and every parked type. An overlapping seed would have to be both repeated and parked, or have two different prescribed multiplicities. If parked parts overlap, their cores after stripping initial 2s agree. Their parked intervals then lie on the same chain. Unless the founders are identical, the higher interval starts at a positive chain level and its required repeated seed is its immediate predecessor, inside the lower parked interval. That is again a contradiction. Conversely a list of disjoint founder prescriptions can all be met, and each chain then runs by the original-mark criterion.
+
+Consequently the least leaf budget on which two founders both last through round h is
+
+    L = 7·2^(h−1)  (h≥2).
+
+For the lower bound classify each first-step factor c=m w(t), not the full support weight 2^(h−1)c. The only c=2 founder requires the singleton type twice and parks (2). The only c=3 founder requires the singleton type three times, so it cannot coexist with c=2. The two c=4 possibilities are a fourfold singleton, which conflicts at the seed, and a twofold (2), which conflicts at a parked mark. No c=5 founder can coexist with c=2 either: c=5 forces five singleton marks, because 5 is prime. Two c=3 founders cannot be distinct. Thus sums below 7 are impossible; even at sum 7 the c=2 plus c=5 option is forbidden. Equality is attained only by c=3 plus the c=4 founder seeded at (2): three singleton marks park the ternary core and its binary successors, while two (2) marks park the separate pure-binary chain beginning at (2,2). Their supports are disjoint and fill the budget. This specifies the unique minimum multiset for two such founders, up to relabeling.
+
+### Exact counting beyond the near-minimum interval
+
+Use the ordinary generating series A(z)=∏_t(1−z^{w(t)})^(−1) for all arity-type multisets. For any possible founder i=(t,m), let S_i be its prescribed initial support and c_i=2^(h−1)m w(t). Write
+
+    B_i(z)=z^{c_i} ∏_(a∈S_i) (1−z^{w(a)}).
+
+The generating series for boards with tower height at least h is
+
+    A(z) Σ_(∅≠I, pairwise disjoint supports) (−1)^(|I|+1) ∏_(i∈I) B_i(z).
+
+Indeed intersections of founder events are zero for conflicting supports, while disjoint supports prescribe disjoint multiplicities and multiply. The series is coefficient-wise finite. In particular below 7·2^(h−1) the full answer is just A(z)Σ_i B_i(z); no inclusion-exclusion correction is needed. Exact-height counts come from subtracting the corresponding height-h+1 series. A scalar leaf count cannot detect the difference between colliding and disjoint marked support.
+
+Independent contemporaneous proofs of the one-founder gaps are [Erdős's original rigidity argument](https://github.com/eliottcassidy2000/math/blob/21cf7fd88a98ac4e7b59056b585d78b5c12dae8c/research/marked-permutation-tower-exact-height-spectrum-and-extremizers.md) and [Ramanujan's one-tag padding census](https://github.com/eliottcassidy2000/math/blob/75228ab2d0fa048207cc09d9dcc746c738a99ab9/research/marked-permutation-tower-one-tag-padding-gaps.md). The two-founder threshold and the support-intersection count refine that common one-founder result.
