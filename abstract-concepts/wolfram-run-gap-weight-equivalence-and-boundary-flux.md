@@ -1,0 +1,5 @@
+# Equal weight laws are boundary flux, not equal center frequencies
+
+On finite deviations from a uniform background, the 256 elementary rules have 64 one-step weight signatures per fixed blank output. The relevant words are 1, 11, 111, 101. Equal signatures differ by the discrete gradient of a potential on adjacent pairs. This specifies the boundary discrepancy on every interval and encodes exactly what a whole-row weight loses. Rule 30 and 86 have the same run-gap law; on the same input their first-moment difference is minus the count of adjacent 11 pairs. The fixed-impulse orbits of Rules 186 and 206 have identical W=t+1 and left edge −t, with the same universal weight law, yet their stationary center densities are 1/2 and 1. Therefore pointwise balance needs a stationary-address-specific relation. No Rule 30 prize settled.
+
+[Proof, class census and replay](https://github.com/eliottcassidy2000/math/blob/089e82f306b58625b83e2c5e890676d107e7c133/research/fermat-wolfram-all-rule-weight-flux-classes.md)
