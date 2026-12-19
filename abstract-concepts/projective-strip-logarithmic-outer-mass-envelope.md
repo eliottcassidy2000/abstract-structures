@@ -1,0 +1,3 @@
+# From marginal price to tail envelope
+
+**Carrier:** saturated centered slope intervals with ordered occupied integral rows. The uniform-interval log potential converts strict next-row inactivity into a cap on every outer group, not just the last row. If J+1 is allowed and inactive, the cumulative mass of rows ≥j is strictly below log₂((J+1)/j). The full inequality keeps slopes as well as masses. **Scope:** necessary pruning, not a certificate of optimality. [Proof](https://github.com/eliottcassidy2000/math/blob/f7653ddb82a4d1d395eee0e18ae03c16b6c027c7/research/heraclitus-projective-strip-activation-logarithmic-row-tail.md).
