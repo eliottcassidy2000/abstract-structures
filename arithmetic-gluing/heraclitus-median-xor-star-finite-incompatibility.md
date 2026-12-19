@@ -1,0 +1,3 @@
+# Median-only star incompatibility
+
+**Carrier:** fair ±1 threshold indicators for named paths, with pair products read by one-row joins. **Mechanism:** realizable integer sign sums sharpen the continuous covariance test by a chord through neighboring squared lattice values. **Sharp example:** five independent-in-pairs leaves can share the three-bit address's median signs, but six cannot; all 21 edges of the seven-vertex probe graph matter if singleton medians are fixed. **Loss:** positivity of real covariance alone does not enforce the sign restriction. [Original dependencies and exact minimax](https://github.com/eliottcassidy2000/absolute-shtuka/blob/11cae61268c5f0956f95c350bba6135f4c4b9062/sources/heraclitus-project-zeros-xor-median-only-seven-path-witness.md).
