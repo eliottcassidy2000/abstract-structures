@@ -1,0 +1,5 @@
+# Integral compression of an irregular observation stencil
+
+[Proof and clock replay](https://github.com/eliottcassidy2000/math/blob/e397996be3d4d1c221e4eb28569c691d467876f3/research/chan-pak-cubic-clock-four-point-line.md). Compare [equal-step Smith defect](equal-step-smith-defect-cubic-clock.md).
+
+Equal-step triple observations can retain all three directions, with graded precision costs. An irregular stencil can instead have exact rank loss: for the cubic Tribonacci clock offsets 0,13,16,17 lie on a projective line over Q. Two of the six pair banks have determinant a unit in Z, not just Q, and recover all four reads over any ring. Thus their common gcd transfers at every depth without spending a precision digit. The four other pair banks lose precision exactly at primes dividing their pair determinants. This is a structural transfer of the marked-lattice method; it does not assert similarly compressed stencils in arbitrary recurrence or prime data.
