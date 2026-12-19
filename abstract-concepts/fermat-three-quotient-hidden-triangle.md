@@ -1,0 +1,3 @@
+# Three quotient tests: a relation not visible to any pair
+
+[Exact law and verification](https://github.com/eliottcassidy2000/absolute-shtuka/blob/e5df894e5374052cb8a333568a032eeaaa18194a/research/fermat-three-residue-quotients-hidden-triangle-rank-law.md). Draw common physical residue columns into three quotients with pairwise disjoint dual spaces. All pair reports are independent. The missing mark is k, the dimension of the third dual space inside the sum of the first two. The joint law uses A, B, A+B on k rows and independent private rows elsewhere. At rank two this changes the leading failure exponent when the sample has more than two columns. This is finite residue arithmetic, not Frobenius gluing.
