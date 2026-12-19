@@ -27,3 +27,13 @@ Two equally fair, aperiodic examples on the first possible radius, five, are:
 | {1,2,3,5} | 0,1,1,2,0,1,2,2 | 3 | limsup and liminf coefficients +1/2 and -1/2 |
 
 The first row's range follows by checking its eight partial sums for g=0 and g=1; times 1,2,3 already give the sharp interval of three ones. The second row has 3 ones when g=0 and 6 when g=1, so averages 4 of 8 as required. Both have a nonzero B, so both retain the aperiodic quotient clock. This is an additive control: a fair density may conceal two distinct fluctuation scales even at fixed radius. No conclusion about Rule 30 or the integer Gilbreath boundary follows.
+
+## Sliding windows: the sharp coefficient doubles
+
+The concurrent [prefix calculation](https://github.com/eliottcassidy2000/abstract-structures/blob/a02e4be69071b7a5d231f669d2b297b213884898/abstract-concepts/rule150-bounded-versus-logarithmic-center-discrepancy.md) gives the same prefix criterion. A different question allows the interval to start anywhere. For each L let D⁺(L) and D⁻(L) be the supremum of the positive and negative signed discrepancy respectively over all intervals of length at most L. Both are
+```
+(|Delta|/3) log2 L + O_seed(1).
+```
+In particular the leading coefficient is twice the absolute prefix coefficient, not merely bounded above by doubling the prefix error at the two endpoints (which can be arbitrarily large).
+
+To prove the uniform claim, take quotient indices n=q·2^k+r. Digit separation gives H(n)=H(r)+(-1)^k H(q). Across an interval of at most 2^k quotient packets, q either stays fixed or increases by one. Since H(q+1)-H(q)=3g(q)-1, the high-bit contribution has absolute value at most 2. The low-bit values range between -ceil(k/2) and floor(k/2), so the absolute difference is at most k+2. For either sign, start at the appropriate low-bit extremum and end at the opposite extremum, advancing to the next block if necessary to keep order. This takes at most 2^k packets and achieves the chosen signed difference k+O(1). Convert packets to sites by taking dyadic sizes directly above and below L/M; partial packets cost O(M). For the seed {1,2,3,5}, both positive and negative sliding-window discrepancy therefore have leading coefficient 1, against 1/2 for prefixes.
