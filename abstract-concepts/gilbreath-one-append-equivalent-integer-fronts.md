@@ -1,0 +1,3 @@
+# A complete one-append observer can still have exponential fibers
+
+[Proof and exact 2339 replay](https://github.com/eliottcassidy2000/math/blob/aad7b4874982a425f89c2d11cd626dff22d33e79/research/heraclitus-gilbreath-first-cooling-largest-append-endpoint.md). A block of three cold binary entries and one complementary hot height depends only on its total when entered from a surviving hot site. The entire labeled first-cooling map factors through one coarse block, while the original fronts range over seven choices per block. A fixed histogram retains exponentially many realizable positive synthetic tapes. Old cold parity resolves the ambiguity.
