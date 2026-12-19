@@ -19,3 +19,12 @@ Indeed every kernel word on the n-ring repeats an e-block, since D^e=I+S^e and k
 For fast exact evaluation at e=2l, split into two halves. If k≤l the halves coincide, giving W(e,k;z)=W(l,k;z²). If k=l+r, the XOR of the halves lies in the l-ring kernel at depth r; each position of its weight w contributes 2z, and every other position contributes 1+z². Thus W(e,k;z)=(1+z²)^l W(l,r;2z/(1+z²)). Start with W(e,0;z)=1 and W(1,1;z)=1+z. This recovers the weighted hidden phases rather than just the dimension.
 
 Checked by direct ternary replay: 80 width/time censuses for final even output, and 2,223 initial nonzero-parity branches. Reproduce by enumerating n=1…8, t=0…9 for the first claim, and n=1…7, t=0…8 for the second; within each branch enumerate choices 0/2 at even input sites, enter 1 at odd sites, iterate T, then histogram the final words. A ring with artificial wraparound is not the open prime array. No prime parity law, entrance into cap two, or Gilbreath conjecture is inferred.
+
+
+## Exact nonlinear preperiod and eventual clock
+
+The entire recurrent set is C ∪ 2C, where C = im D^e is the stable binary ring. Its size is 2^(n−e+1)−1. The first time at which the full ternary image equals this set is max(e,n−1).
+
+Indeed the all-even initial branch always remains all-even and, by time e, reaches exactly 2C. Every other branch is binary by time n−1 because every backward interval then sees the whole ring and contains an initial odd site. After time e its parity is already in C. Conversely all of C and 2C occur at every time by invertibility of D on C. Sharpness of e follows by restricting to binary seeds with nonzero nilpotent component after e−1 steps. For n≥2, sharpness of n−1 follows from one odd site and one height-two bit at the unique address whose n−1-cell backward interval avoids the odd site at time n−2. Then it still has a 2, but by time n−1 it is forever binary.
+
+The nonlinear eventual global period is therefore exactly the multiplicative order of 1+X modulo (X^n−1)/(X+1)^e over F₂ (period 1 on the trivial stable space). On odd rings this is the inverse of the [moving Koizumi–Gilbreath clock](https://github.com/eliottcassidy2000/math/blob/2f3ee85096ead9462e5948b2c345565912c77c9e/research/littlewood-koizumi-seam-gilbreath-mersenne-clock.md) on the same even-sum subspace. Thus the odd Mersenne widths n>1 have exact integer eventual global period n, but the integer full-image transient is n−1, not the binary transient of one. Exhaustive image iteration checked widths 1 through 10.
