@@ -78,3 +78,14 @@ where the convergent periodic correction on 0≤φ<1 is
            + Σ_(j≥1) log[(1−exp(−2^(φ−j)))/2^(φ−j)].
 
 Both tails converge uniformly in φ. This mark in the transition comes from the parked geometric product itself, not from rounding the final height. Together with the exact-size Poisson limit it separates the critical giant Boltzmann count, the dyadic correction, and the terminal integer-height law.
+
+
+### The dyadic correction is genuinely nonconstant
+
+For integer k≠0 use Fourier convention B̂(k)=∫₀¹B(φ)e^(−2πikφ)dφ. Then
+
+    B̂(k) = Γ(1−2πik/log 2) ζ(1−2πik/log 2) / (2πik).
+
+In particular the first harmonic is nonzero (Gamma has no zeros, and ζ does not vanish on Re s=1). Direct quadrature of the uniformly convergent phase series estimates its amplitude 2|B̂(1)| at **2.1254×10^(−6)** in log intensity. This numerical value is a quadrature estimate, not needed for the exact nonvanishing.
+
+To derive the coefficient, put g(x)=x/(e^x−1), and differentiate log P(x) twice with respect to log x. The result is Σ_(j≥0) x2^(−j)g′(x2^(−j)). At growing m in x=2^(m+φ) this tends to its bilateral periodization, with uniform differentiated tails. The quadratic log term has no nonconstant Fourier modes. For s=−2πik/log 2 the kth coefficient of B″(φ) is thus (log 2) ∫₀∞g′(x)x^s dx. For Re s>0 integration by parts and the geometric exponential series give −s Γ(s+1)ζ(s+1). The integral continues to Re s>−1, since g′ is bounded at zero and decays exponentially at infinity; the pole of ζ at s=0 cancels. Dividing by −(2πk)^2 proves the formula. This is a second, distinct lattice effect: Riemann's critical height has the Poisson stop/jump law, while the prefactor of its intensity tracks the fractional part of log₂(h/2).
