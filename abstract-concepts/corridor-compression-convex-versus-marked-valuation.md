@@ -1,0 +1,5 @@
+# Corridor compression: convex reports versus physical allocations
+
+When every read on an unmarked path has the same response function of monotone cut mass, sampling an old cut and shifting free interior mass to the two ends recovers the old sum *in expectation*. This preserves the convex hull after compressing the marked Steiner tree, not its attainable lattice. Every weighted linear functional survives. With d reported primes, d+1 compressed allocations suffice as a lottery. The marked path example at capacity 4 drops the physical (3,1) allocation but retains it as the midpoint of (4,0) and (2,2).
+
+This is the vector counterpart of [scalar corridor compression](../research/moonshine-pinned-tree-prescribed-depth-rounding.md); compare the difference between a gcd and a one-read minimum, and between a convex relaxation and a named Ferrers witness. [Proof](https://github.com/eliottcassidy2000/math/blob/6c888090bceabf3f8d9f009b812c00910d0da1d3/research/moonshine-marked-tree-corridor-convex-valuation-frontier.md).
