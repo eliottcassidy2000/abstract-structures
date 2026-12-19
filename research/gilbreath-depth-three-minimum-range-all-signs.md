@@ -1,0 +1,19 @@
+# The minimum-range depth-three Gilbreath tape is four-periodic, with a sharp mod-3 cutoff
+
+[Weil’s sharp coherent bound](https://github.com/eliottcassidy2000/math/blob/79cf3114f4dbbf8009836b6f99821497a5edbf78/research/weil-gilbreath-strict-coherent-positive-run-sharp-height.md) requires two strict uniform sign rows. Here no sign restriction is imposed, but the top half-gap range is the *smallest possible*.
+
+Let there be L≥1 positive depth-three values, all divisible by q≥2, so the top row has L+3 positive half-gaps. All intermediate absolute-difference rows have range at most the initial range R. Hence R≥q. At equality R=q every depth-three value is exactly q. The second row must alternate 0 and q (consecutive entries must differ by q). Thus in the first row consecutive entries alternate between being equal and switching between 0 and q; one switch forces both entries to be extremal, and then determines the full first row. Up to phase it is a segment of (0,0,q,q) repeated. Every top increment is now 0 or has magnitude q, and one magnitude-q increment similarly forces the two original range endpoints and propagates them throughout the top row. It follows that the original half-gap tape is a segment of the repeated four-word
+```
+(b,b,b,b+epsilon·q),     epsilon=+1 or −1,
+```
+where both levels are positive. Conversely every such word gives exactly the indicated constant q depth-three run. Thus bounded range on integer tapes alone cannot yield an all-sign analogue of the coherent bound.
+
+**Actual primes.** Suppose the prime labels are all greater than 3. Any two consecutive common half-gaps b would produce three consecutive labels spaced by 2b, impossible unless b≡0 mod 3. Every segment of length at least four of the displayed tape contains such a pair. If 3 does not divide q, each exceptional gap then adds the same nonzero residue modulo 3. Two exceptional gaps force the three successive residue phases to exhaust all residues, so at most one exception occurs. There are at most three common gaps on either side: there are at most seven gaps, hence **L≤4**. This bound is attained by actual consecutive primes for q=2:
+```
+344231, 344237, 344243, 344249, 344251, 344257, 344263, 344269.
+```
+Their half-gaps are (3,3,3,1,3,3,3). It is also attained for q=16 at consecutive primes (970457,970469,970481,970493,970537,970549,970561,970573). A direct sieve through 15,485,863 found two q=2 extremal windows and one q=16 extremal window.
+
+**CRT boundary.** This mod-3 cutoff is sharp even at the level of admissible prime patterns for each q coprime to 3: choose b divisible by every prime ≤8, take seven gaps with one exceptional increase, and observe at most two offset residues at each odd prime ≤8. For 3|q, there are arbitrarily long such *admissible* patterns with R=q. For any desired length, use CRT to make b≡0 mod 3 and 4b+q≡0 mod ell for every prime ell≥5 up to the number of labels. At these ell the period drift vanishes and there are at most four offset residues. Modulo 3 all offsets are zero, modulo 2 all offsets are even, and larger primes cannot be covered by the finite pattern. This proves admissibility only, not arbitrarily long runs among actual consecutive primes.
+
+Three archival comparisons: [Gilbreath’s marked parity sign](https://github.com/eliottcassidy2000/math/blob/ec38e5e25e63ad35e0f488fafe71b1512535884e/research/weil-gilbreath-depth-three-endpoint-sign-classification.md) contrasts endpoint-only and chamber-specific information; [corridor compression](moonshine-pinned-tree-prescribed-depth-rounding.md) is another case where a locally saturated observer has a very small exact state; the [Pell signed cap](../abstract-concepts/pell-valuation-signed-graph-compatibility.md) highlights the difference between local admissibility and a global length or height claim. No resolution of Gilbreath's conjecture is implied.
