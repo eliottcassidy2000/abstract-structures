@@ -17,7 +17,7 @@ parity weight is 3:  0000000020100020
 
 ## Actual binary impossibility
 
-The words `2154323`, `4354323`, and `6354323) in [Gauss's hard sign fiber](https://github.com/eliottcassidy2000/math/blob/9e62da308fd20ec90028e963215b6c1a85e35c86/research/gilbreath-width-seven-pooled-lie-adaptive-no-cell-reread.md) have starts 44,617; 1,155,929; and 83,726,011. They share parity `0110101` and can report the same sign string `020002201111011201102`. The first two have one lie left, with first-hit labels 2 and never; the third has none left and label 1. All three intervals were checked by trial division.
+The words `2154323`, `4354323`, and `6354323` in [Gauss's hard sign fiber](https://github.com/eliottcassidy2000/math/blob/9e62da308fd20ec90028e963215b6c1a85e35c86/research/gilbreath-width-seven-pooled-lie-adaptive-no-cell-reread.md) have starts 44,617; 1,155,929; and 83,726,011. They share parity `0110101` and can report the same sign string `020002201111011201102`. The first two have one lie left, with first-hit labels 2 and never; the third has none left and label 1. All three intervals were checked by trial division.
 
 Any depth-three binary decision tree can be padded to depth three. A candidate with one lie left has four distinct response strings: truthful, or first lie at one of the three depths, followed by truthful answers on that branch. The already-spent candidate has at least one string. The three labels are distinct, so the response sets must be disjoint. They would need (4+4+1=9) leaves but there are only 8. This applies to any binary tag selection or probe decision, whether or not a tag must be read. It does not need a fixed-bank assumption.
 
