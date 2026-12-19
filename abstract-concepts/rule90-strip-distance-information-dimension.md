@@ -40,3 +40,21 @@ function enclosure(n){
 }
 for(const n of [0,2,4,8,12,16])console.log(n,enclosure(n));
 ~~~
+
+## Sharp exponential rate of the entropy enclosure
+
+The entropy enclosure actually shrinks at exponential rate **1/3**, not merely 2/3. For n≥1 it satisfies
+
+    2·3^(−n)/(9 ln(2)(n+1)(n+2)) ≤ U_n−L_n ≤ 3^(−n)/(8 ln(2)(n+2)).
+
+For an emitted word let s,t be the two row sums of its *integer* matrix product. Its probability is (s+t)/(2·3^n); its known-initial-carry predictions differ by exactly 1/(3st), since the product has determinant one and the final expected emission has slope magnitude 1/3 in the ending carry probability. The mixing weights are s/(s+t) and t/(s+t). Throughout [1/3,2/3], binary entropy has negative second derivative between 4/ln(2) and 9/(2 ln(2)) in magnitude. The two-point Jensen gap lies between half these constants times the variance. Multiplying by the word probability shows that its contribution is bounded below and above by
+
+    3^(−n)/(9 ln(2) st(s+t)),     3^(−n)/(8 ln(2) st(s+t)),
+
+respectively. Generate all (s,t) by prepending the two symbols: each pair has children (s,s+t) and (s+t,t), starting from (1,1). The identity
+
+    1/[s(s+t)] + 1/[t(s+t)] = 1/(st)
+
+makes the sum of 1/(st) over every level exactly one. Since s+t≥n+2, this proves the upper bound. The two extreme words contribute the pairs (1,n+1) and (n+1,1), proving the lower bound. Taking nth roots gives exactly 1/3 for the width of these specifically defined upper and lower entropy bounds. The reciprocal identity resembles a Farey refinement, but here its role is literal: it sums the carry determinants over all observations.
+
+For an independently certified numerical bracket and exact dimensionality see the [stationary carry entropy calculation](https://github.com/eliottcassidy2000/math/blob/6caaca3a68189ef5b78046b7974872e00ea4e584/research/rule90-radius-information-dimension-certified-entropy.md).
