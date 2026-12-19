@@ -9,3 +9,10 @@ Proof: both spines cannot start at the empty type. If both start nonempty, each 
 If 7D≤L<8D, this is still the only compatible pair. Let R(z) be the Euler product over arity types outside the union of its supports. The exact amount by which the sum of all individual-spine counts overcounts the height-at-least-h count is [z^(L−7D)] R(z). In particular the first correction is one. At L=8D, two additional compatible pairs enter, with starts (empty,2) and ((3),2), or (empty,4) and ((2),2). No triple can fit in this range.
 
 The threshold depends on named arity types: 6D is the naive sum of the least singleton-spine budget and the least nonempty-spine budget; it is ruled out by the shared type (2), not by group order. This is a statement about finite marked permutation towers, not arbitrary abstract automorphism cycles.
+
+
+## Three simultaneous height-h lineages
+
+The first triple intersection enters at **14D leaves**, again with a unique inventory. The starting pairs are (empty,4), ((2),2), ((3),2). The three supports are indeed disjoint: the empty start has parked words ending in 4, and the other two have words ending in 2 and 3.
+
+For the lower bound, three different nonempty starts cost at least 4D, 6D and 8D. Otherwise assume an empty start and total cost at most 14D. The two nonempty costs, in D units, must be (4,6), (4,8), or (6,6): 5 and 7 are impossible, the unique cost-4 start cannot be repeated, and there must be at least two units left for the empty start. At (4,8), only an empty binary start fits, but its parked (2) conflicts with the nonempty cost-4 start. At (6,6), the nonempty starts have types (2) and (3), and again the only affordable empty start is binary, conflicting with (2). At (4,6) the distinct nonempty starts must be (2) and (3). The empty start can use neither arity 2 nor arity 3 because the corresponding parked type is already a start. It must use arity 4. Thus the third term of inclusion–exclusion first appears with coefficient +1 exactly at 14D. Enumerating supports with total budget at most 14D confirms both the bound and the unique triple for h=2 through 6.
