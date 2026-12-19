@@ -1,0 +1,7 @@
+# From a growing vacuum edge to a quantitative shift mismatch
+
+[Conditional Rule 30 proof](https://github.com/eliottcassidy2000/math/blob/77ae9ae3f5005922f4d592095e519729b09088a6/research/rule30-alternating-center-logarithmic-near-period-mismatches.md): two-site readback leaves only two possible full completions of a finite sampled right window, even if it ends in zeros. A perfect shifted match in the selected phase of any left column cycles through finitely many short memory states. Three occurrences of one memory state force equal sampled windows and then two equal full windows. Their common duration cannot outrun the later singleton vacuum edge.
+
+Consequently a fixed sample lag has at least one mismatch in every interval [n,2n+D] for an explicit constant D depending on depth, shift and onset of alternation. Disjoint geometric intervals give a logarithmic lower bound. For arbitrary odd physical shifts the two-step mismatch inequality gives half the logarithmic coefficient.
+
+Compare [exact Rule 90 and Rule 150 shift counts](https://github.com/eliottcassidy2000/abstract-structures/blob/2f5eecc7f0d251c495c4217f80186c53010ad89d/abstract-concepts/rule90-rule150-fixed-column-exact-shift-law.md): the first can attain logarithmic mismatch counts, and the second has positive mismatch density for asymmetric finite seeds. The nonlinear Rule 30 statement is a lower bound, not an asymptotic or a proof of center alternation failure.
