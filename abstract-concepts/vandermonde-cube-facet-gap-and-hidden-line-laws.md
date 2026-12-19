@@ -1,0 +1,5 @@
+# A facet can force the supports without fixing their law
+
+The marked Vandermonde cube turns its integer facet deficit into total Hamming distance above the one-coordinate baseline. Zero deficit forces complete coordinate lines. The closest off-line shape costs k−2, apart from arity two, and arity four has the extra rectangle shape. But even exact facet saturation leaves internal degrees: a centered interaction on coordinate set J can be moved between the transverse line families while keeping all vertex marginals and prime reports. Tensor supports separate and count those invisible moves.
+
+[Sharp layer gap](https://github.com/eliottcassidy2000/math/blob/620a2743542531c03dc58aa0b480bdd70ad6d0d7/research/absolute-shtuka-vandermonde-cube-facet-sharp-nonline-layer-gap.md) · [Exact law-kernel dimension](https://github.com/eliottcassidy2000/math/blob/28b2ccd26632556e5ae06c5160e0adb2bb7503ee/research/absolute-shtuka-vandermonde-cube-facet-hidden-line-law-dimension.md). The model concerns a finite CRT board, not global arithmetic existence.
