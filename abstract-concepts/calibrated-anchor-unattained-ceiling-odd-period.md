@@ -1,0 +1,5 @@
+# A sharp circle ceiling blocked by an odd quotient involution
+
+[Calibrated-anchor theorem](https://github.com/eliottcassidy2000/math/blob/fc24eeafbc6a414859f1e016c73cb356fee47944/research/dark-circle-six-anchors-four-agreements-exact.md): the short-arc average can be sharp as a supremum even when no legal reference layout reaches it. Equality forces every local span to equal its average, hence periodic gaps. In the quotient circle the antipodal read then requires exact partners, a fixed-point-free involution on an odd set. Two shrinking clusters approach the ceiling without satisfying the equality requirement at any positive separation. For N a multiple of 2ℓ and odd ℓ=k−1≥3, the ceiling is aℓ/N, with no distinct maximizer.
+
+The proof pattern is averaging equality → periodic quotient → involution obstruction. It separates the legal optimizer question from the numerical infimum. Only fixed distinct-anchor banks are compared; no uniform assertion is made for layouts colliding as the read error tends to zero.
