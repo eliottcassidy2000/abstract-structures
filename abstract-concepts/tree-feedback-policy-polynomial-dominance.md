@@ -1,0 +1,5 @@
+# Polynomial comparison can certify a feedback policy uniformly
+
+[The symmetric eight-leaf calculation](https://github.com/eliottcassidy2000/math/blob/dd2f253805a8a5b5dcbdbd61d70ffe31de1619d5/research/tree-broadcast-symmetric-depth-three-six-read-all-parameters.md) fixes a candidate adaptive policy at one flip probability, then proves it optimal for all 0<p<1/2. Express each evidence likelihood as a polynomial in odds r=p/(1−p) with a common denominator. At each information state, compare the chosen continuation to every other continuation. Replacing r by t/(1+t) and clearing powers of 1+t leaves polynomials with nonnegative coefficients, which certifies the same decision on the full interval.
+
+Feedback strictly helps only at six reads in this tree. Its success gain is 2p²(1−p)²(1−2p)^5, while all other budgets tie the best fixed bank. This is not an exponent result or a statement about unequal edge channels. The connection to the Gilbreath polynomial archive is methodological: preserve the entire polynomial, but distinguish coefficient signs certifying a policy from coefficients counting legal routes.
