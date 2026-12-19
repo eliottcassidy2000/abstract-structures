@@ -37,3 +37,17 @@ The concurrent [prefix calculation](https://github.com/eliottcassidy2000/abstrac
 In particular the leading coefficient is twice the absolute prefix coefficient, not merely bounded above by doubling the prefix error at the two endpoints (which can be arbitrarily large).
 
 To prove the uniform claim, take quotient indices n=q·2^k+r. Digit separation gives H(n)=H(r)+(-1)^k H(q). Across an interval of at most 2^k quotient packets, q either stays fixed or increases by one. Since H(q+1)-H(q)=3g(q)-1, the high-bit contribution has absolute value at most 2. The low-bit values range between -ceil(k/2) and floor(k/2), so the absolute difference is at most k+2. For either sign, start at the appropriate low-bit extremum and end at the opposite extremum, advancing to the next block if necessary to keep order. This takes at most 2^k packets and achieves the chosen signed difference k+O(1). Convert packets to sites by taking dyadic sizes directly above and below L/M; partial packets cost O(M). For the seed {1,2,3,5}, both positive and negative sliding-window discrepancy therefore have leading coefficient 1, against 1/2 for prefixes.
+
+### Exact dyadic window envelope and first attainment
+
+For k≥1, among intervals of at most 2^k *whole packets*, the signed extremes for the quotient sum H are exactly ±(k+1). Put B=2^k and G=floor(B/3) for even k, ceil(B/3) for odd k. The shortest lengths in quotient ticks attaining each sign are
+```
+              first +(k+1)      first -(k+1)
+k even          B/2 + G            B - G
+k odd           B - G              B/2 + G
+```
+For a general seed multiply the extreme values by Delta/3 and swap the signs when Delta<0. In particular for {1,2,3,5} there is no rescaling.
+
+Proof: the unique minimum and maximum of the low k digit sum occur at the alternating strings with ones in even and odd positions respectively. Their numeric distance is G. At even k the minimum residue is smaller than the maximum; at odd k the order is reversed. Within one high block the discrepancy cannot exceed k. Crossing to an adjacent block requires the ending residue to be at most the starting one. Moving from the correct extremum to its opposite in decreasing residue order uses B−G ticks. It permits the full low difference k and a high contribution of magnitude 1 with the same sign. For the opposite sign, the high contribution can instead supply magnitude 2, but using both low extrema would violate the residue order. A loss of at least one is necessary. Equality costs exactly one bit flip among the two low strings; only their highest bit can reverse their order with one flip. Flipping it gives separation B/2−G, hence length B/2+G. Both high contributions are attainable by choosing the parity of v₂(q+1). This proves the bounds and the first-attainment claims. For k=0 the only nonempty length is one, with quotient extremes −1 and +2.
+
+Brute enumeration over eight high blocks and all lengths up to B verified k=0–9; for k=1–6 the (positive, negative) first lengths are (1,2),(3,3),(5,7),(13,11),(21,27),(53,43).
