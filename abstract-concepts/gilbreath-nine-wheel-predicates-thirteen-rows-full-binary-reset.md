@@ -89,3 +89,20 @@ The [eight-test bank through cut 13](https://github.com/eliottcassidy2000/math/b
 ```js
 const nine={5:[3],7:[3],8:[5,7],10:[3],12:[3,5],13:[3]};
 ```
+
+## Addendum: one bit replaces the thirteenth row
+
+With the same eight-test bank, keep rows 1–12 and read just the **second binary digit** of the off-wall cell at depth 13 and column 15 (zero-based), the depth-13 entry at append 29. This clears all six bad prefix states by append 84. The third binary digit works independently; parity alone does not help. A scan over all 70 eligible depth-13 off-wall cells through append 84 finds no other single mod-8 color with this property. No minimum is asserted if later appends or other depths may contribute observations.
+
+The reset scan with no wheel tests and *only* rows 1–12 also has no off-wall hot entries at depth 83. Thus the single extra bit is solely an early-wall repair. To replay the one-bit upper bound, add `mask=7` after `depth=64` in the parameters of `sparse` and replace its color mismatch test `((v-data[j])&7)` by `((v^data[j])&(j===13?mask:7))`. Use the eight-test bank in the preceding addendum, and call:
+```js
+const base=(n,j)=>j<=12;
+const one=(n,j)=>base(n,j)||(n===29&&j===13);
+if(sparse(84,one,nine,true,83,2).bad)throw Error("wall failed");
+if(sparse(N,base,{},false,83).hot.length)throw Error("reset failed");
+// Optional complete single-color scan, using the full mod-8 color:
+const hits=[];
+for(let n=15;n<=84;n++)
+ if(!sparse(84,(m,j)=>base(m,j)||(m===n&&j===13),nine,true,83).bad)hits.push(n);
+if(hits.join()!=="29")throw Error("single-color census failed");
+```
