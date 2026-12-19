@@ -1,0 +1,3 @@
+# Boolean staircase sections via intervals and independent sets
+
+[The full-cube staircase projection](https://github.com/eliottcassidy2000/math/blob/147010b416f21a0ee974366a0470b5a0fe356720/research/boolean-staircase-interval-section-explicit-height.md) can use prefix labels for linear moments and interval labels for quadratic moments. Telescoping local differences make all nonempty interval coefficients unit-sized. The empty coefficient is 1 minus the number of runs, or 1 minus the induced component count on a tree. Optimizing the worst empty coefficient over trees is thus an independence-number problem, solved by a path. This is an integral section on the original full-cube coordinates, not a two-sided gluing or global-height result.
