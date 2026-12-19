@@ -1,0 +1,7 @@
+# Mark-preserving lift of local avoidance windows
+
+[Proof and exact replay](https://github.com/eliottcassidy2000/math/blob/11e520095faf13d93fc0d7b283f40539ab0e74e1/research/chan-pak-31-37-67-avoidance-all-higher-precisions.md). Start with the [shared-index clock joins](../concepts/period-vs-cokernel/shared-index-digit-clock-joins.md).
+
+If each slot in a bad window is assigned to a distinct prime and a simple named local root, the whole witness lifts uniquely whenever the shared CRT digits have stabilized. If a prime supplies two slots, both lifts must have the same next index digit. If a prime supplies no slots, its newly released digits stay free. In the 31/37/67 clock this separates 27 persistent starts from the extra 37^(e37−1) starts that die when the 67 modulus is cubed.
+
+Adjacent ideas: the [Ferrers fibers in the marked lattice](../concepts/marked-integral-lattice/README.md) retain direction separately from scale; the [fixed-short ledger](../concepts/fixed-fiber-ledger/README.md) retains the slot's mark before a coarse valuation projection; the [guarded ternary allocation](../concepts/guarded-ternary-allocation/README.md) distinguishes a free digit from one jointly constrained by two slots. These are shared proof moves, not a general theorem about primes.
