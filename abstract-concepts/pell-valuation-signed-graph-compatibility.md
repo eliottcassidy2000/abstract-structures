@@ -1,0 +1,5 @@
+# Shared clocks impose equality; exact upper caps can impose inequality
+
+[Proof for the Pell rail in Erdős #367/#935](https://github.com/eliottcassidy2000/math/blob/8ef5d0c84e158dac4a51ad0f5d130f4a3256107b/research/erdos367-935-pell-exact-valuation-signed-graph.md). Attach to each local mark its required period and its exact depth. A shared divisor between two periods forces their signs to agree, because the two actual Pell slots are coprime. A demanded extra copy of the other mark's prime instead forces signs apart. Contract the equality graph and test bipartiteness. Ordinary CRT and exclusion of one lift digit per unsaturated mark give an exact density over the integer clock. Primitive divisors realize arbitrary finite inequality graphs in this setup.
+
+This is the separate-sign version of [shared-index clock joins](../concepts/period-vs-cokernel/shared-index-digit-clock-joins.md). It differs from independent [guarded allocation](../concepts/guarded-ternary-allocation/README.md) because two clocks can pass on their own yet force an odd cycle once exact upper caps are retained. It does not identify the attainable all-start powerful-part region.
