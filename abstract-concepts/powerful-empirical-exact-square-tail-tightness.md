@@ -1,0 +1,5 @@
+# Large exact squares can be cut off under the empirical cubic tail
+
+The [fixed-square-bank lower bound](https://github.com/eliottcassidy2000/abstract-structures/blob/ff3800ddb5a59e7a8b88d3e7c8f56085bd9c778e/abstract-concepts/powerful-crossover-fixed-mark-growing-carrier.md) keeps a finite congruence label and pays only the cubic discrepancy. The [two-sided refinement](https://github.com/eliottcassidy2000/math/blob/063dc14eb0dc666a2bd8baf093478f438e219d40/research/erdos367-935-empirical-square-cube-crossover-three-fifths.md) proves tightness of that label in empirical samples for every exponent a<3/5. Its key distinction is exact valuation two versus mere p² divisibility. For a prime above the offset diameter, exact valuation two suppresses cubic contributions at that prime everywhere in the window. This restores a summable large-prime weight after conditioning on the cubic tail.
+
+The lower bound with the full Haar coefficient still reaches a=3/4. Matching both sides is proved only in the strict three-fifths range. Neither statement bounds an individual powerful-part window.
