@@ -1,0 +1,7 @@
+# Adjacent parity is an exact quotient only under the complement test
+
+The [all-256 census](https://github.com/eliottcassidy2000/math/blob/309ede45da29d02478a7f5af39f92f02d4ffb95a/research/elementary-wolfram-rules-exact-gilbreath-parity-quotients.md) classifies elementary Wolfram rules that pass through the adjacent-XOR map. The fibers are complementary rows, so closing the quotient requires the rule's change under complement to be constant in its three inputs. There are 32 passing tables and 16 distinct quotient tables. Only affine original rules pass on down the next rung and then all the others. The nonlinear quotient terms show where the hierarchy stops.
+
+Integer absolute differences project to adjacent XOR (the staggered Pascal / Rule 90 geometry). This projection preserves parity exactly and forgets integer heights; an odd wall value need not be 1. Rule 30 does not respect the projection at all. A separate [moving characteristic report](https://github.com/eliottcassidy2000/abstract-structures/blob/b712239caf8b8202e04b77bf3726043025557323/abstract-concepts/rule30-quiet-prefix-left-clock-and-observable-split.md) retains a different observable and cannot be substituted for the public vertical center column.
+
+The next test is whether an exact statistic for the public center column can be bounded using a retained two-layer local state rather than the parity field alone. Keep nonperiodicity and equal limiting frequency as separate targets; neither follows from this census.
