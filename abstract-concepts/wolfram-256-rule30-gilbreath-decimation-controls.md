@@ -58,3 +58,11 @@ const lengths=[8,16,32,64,256,1024,4096];
 if(lengths.map(t=>new Set(seq.map(s=>s.slice(0,t))).size).join()!=="31,35,35,35,35,35,35")throw Error("prefix");
 if(seq.map((s,r)=>s.slice(0,7)===seq[30].slice(0,7)?r:-1).filter(r=>r>=0).join()!=="30,86")throw Error("Rule 30");
 ```
+
+## Affine center controls and the 4–8 split
+
+All 16 affine elementary rules have eventual single-impulse center period at most two. Subtract the spatially uniform background, whose bit itself has period at most two after one step. The perturbation evolves by multiplication by A X⁻¹+B+C X in the binary Laurent polynomial ring. Its center at time n is the constant coefficient. Halve the time by Frobenius when n is even; when n is odd the factor A X⁻¹+B+C X follows an even-exponent polynomial, so only B contributes to the constant coefficient. Hence the defect center is 1 for n=0, and B for every n>0. In particular no affine control supplies a proof of center aperiodicity.
+
+Enumerating all input words of lengths 9 and 17 shows that the four- and eight-step decimators are the same 20 rules: 0,8,15,51,60,64,85,90,102,105,150,153,165,170,195,204,239,240,253,255. These are the 16 affine rules plus four constant-square degeneracies. Each resulting coarse rule at depth four is affine, and its square gives exactly that same coarse rule on the doubled grid (equivalently the depth-four background offset has already stabilized if it is constant). Therefore these 20 persist at every larger dyadic depth. The finite census excludes any other rule at depth four or eight; it does not exclude a new nonaffine collapse at a later dyadic depth in general. Rule 30 is excluded at every depth by the mixed difference above.
+
+To replay the additional census, for t=4 and 8 and each of the 2^(2t+1) input words, repeatedly apply the local rule to all consecutive triples, shortening the word by two at each update. For each of the eight assignments at positions 0,t,2t verify whether the final bit stays constant over the omitted inputs.
