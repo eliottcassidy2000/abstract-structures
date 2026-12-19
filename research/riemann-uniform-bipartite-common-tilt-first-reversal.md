@@ -1,0 +1,12 @@
+# The first bipartite sign reversal with uniform vertex choices
+
+The [five-vertex square with one pendant](https://github.com/eliottcassidy2000/abstract-structures/blob/5ca8eeba46dcaf568534749d7b6ad2b346e1eab1/research/riemann-private-page-bipartite-covariance-reversal.md) needs bias at a vertex to reverse under common reward. The [uniform two-reversal example](https://github.com/eliottcassidy2000/math/blob/a19839840aab02087e7dee1a11d1e7be7f47b05d/research/erdos-named-page-uniform-common-tilt-double-reversal.md) motivates separating uniform choices from the arithmetic of paths. Here is the smallest **bipartite** example with uniform choices.
+
+Take a square ABCD with one pendant AX and a second pendant BY at the adjacent vertex. Name AX and BC. At reward z=1+t the matching activity of any edge uv is t/(deg u·deg v). In the [alternating-component numerator](https://github.com/eliottcassidy2000/abstract-structures/blob/865cf0ac54beabf543647d90b039953402775f67/research/moonshine-named-page-covariance-exact-alternating-components.md), the short route AX,AB,BC has positive sign and can be extended only by CD. The long route AX,AD,DC,CB has negative sign and can be extended only by BY. All four witness closed neighborhoods are the full line graph: other extensions create a triangle at A or B. Thus the signed numerator after dropping positive prefactors is
+
+    x_AX x_BC [ x_AB(1+x_CD) − x_AD x_CD(1+x_BY) ]
+    = t³(8−t−t²)/1296.
+
+The covariance switches from positive to negative at z=(1+sqrt(33))/2. The second pendant changes the eligible extension of the long route, not the parity of the original square.
+
+**Minimality among simple bipartite spines.** Trees and bare even cycles keep their signs. Up to five vertices the only other connected bipartite cyclic graphs are a square with one pendant and K_(2,3). On the former, only the pendant paired with a nonadjacent square edge has opposite-parity routes. With uniform choices the two incident square activities at the attachment are equal, so the negative term exactly cancels the added positive extension term, leaving strict positive covariance for those pairs. On K_(2,3) all activities equal x=t/6. Adjacent names have negative sign. For a disjoint pair the unnormalized matching partition polynomials for neither, only either, and both names are respectively 1+4x+3x², x+x², and x². The covariance numerator is 2x³(1+x)>0. Different components are independent. Hence no smaller simple bipartite spine reverses at uniform common reward.
