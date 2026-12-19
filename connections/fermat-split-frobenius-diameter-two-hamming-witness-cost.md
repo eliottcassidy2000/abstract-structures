@@ -1,0 +1,3 @@
+# Nearby compatibility witnesses force a matching
+
+In the [diameter-two split-Frobenius classification](https://github.com/eliottcassidy2000/math/blob/41139241094bb0fb0f825945cf5c8bd9a675f4d9/research/fermat-split-frobenius-diameter-two-star-center-classification.md), k ≥ 5 missing-direction witnesses in a binary cube lie in a radius-one ball. If the common hub is absent, every pair leaf is forced; if the hub is a witness, the missing pair leaves must match the other directions in pairs. This proves the exact even/odd coordinate costs in the diameter-two regime and identifies what a smaller witness bank would have to change: put two witnesses at distance at least three. This is finite combinatorial gluing and does not establish arithmetic descent.
