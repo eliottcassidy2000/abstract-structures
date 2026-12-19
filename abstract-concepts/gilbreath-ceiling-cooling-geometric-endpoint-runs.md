@@ -33,3 +33,16 @@ for(let n=0;n<=9;n++)for(let t=0;t<=n+1;t++){
  if(B[n]!==exact)throw Error([n,t,exact,B[n]]);
 }
 ```
+
+## Biased endpoints separate consecutive depth sequences
+
+Now let the conditional probability of H at an endpoint be p in (0,1), not necessarily 1/2. Put h=2p(1−p) and D=1−q(1−h). If n q^(t+1)→s, then the no-ceiling limits along two successive types of depth are
+$
+egin{array}{ll}
+t=2^k:& \exp[-(1-q)s\,h/D],\\
+t=2^k-1:& \exp[-(1-q)s\,(1-(1-q)/(2D))].
+\end{array}
+$
+They are distinct whenever p≠1/2. In the matched scaling, the depth just before a power of two retains ceilings more often. The difference between the conditional hot-run probabilities is (1−q)(1/2−h)/D.
+
+For a fixed number J of available outputs in a run, at t=2^k each Pascal read uses just its two endpoints. When J≤t these pairs are disjoint, so the no-hit probability is (1−h)^J. At t=2^k−1 the first read uses the whole initial window, and consecutive parities differ by the XOR of one departing and one arriving bit. When J is fixed those increment pairs are disjoint and have probability h of a flip. The initial parity is asymptotically fair conditional on the increments because it includes t+1−(J−1) independent untouched bits, whose signed parity expectation tends to zero. Hence the no-hit probability tends to (1/2)(1−h)^(J−1). Average each over the geometric J (truncate the geometric tail before taking the limit), then use the same renewal sandwich as above. The fair case collapses back to the single constant.
