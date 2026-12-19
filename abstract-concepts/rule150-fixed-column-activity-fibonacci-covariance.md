@@ -37,3 +37,18 @@ The weight computation needs three coordinates, not just the two individual weig
     (A_(2x+1), B_(2x+1), C_(2x+1)) = (C_x, 2B_x, A_x+B_x).
 
 For example in the first update the XOR of the two polynomials has even part F_(x+1)(1+z²) and odd part zF_x(1+z²). On summing over the bank, the difference of the B and A totals doubles each round from 1. If S_n and T_n are the totals of A+B and C, then (S_(n+1),T_(n+1))=(2S_n+2T_n,2S_n), with S_0=T_0=1. Therefore S_n=2^n f_(n+2); subtracting the difference gives the stated result. This uses the three-coordinate register of polynomial supports, not an identification between the operators in the time and distance directions.
+
+## Second moment: the relative spread grows
+
+The dyadic mean above does not describe the spread of activity across distances. For a uniformly sampled x<2^n,
+
+    E[M_x²] ∼ c (λ/2)^n,  c>0,
+    λ = 5.350261741… is the largest root of λ³−6λ²−4λ+40=0.
+
+In particular Var(M_x)/(E M_x)^2 grows like a positive constant times (λ/(2φ²))^n; this base exceeds one. The same relative dispersion holds for the high-level spectral power at a common denominator.
+
+For the exact second moment sum the four quadratic coordinates (A²+B², AB, C(A+B), C²) over the dyadic bank and call the vector (S,U,V,W). The two first-moment updates give the transfer
+
+    (S′,U′,V′,W′) = (4S+2W, 2V, 2S+4U+2V, 2S+4U).
+
+Its initial vector is (1,0,1,1), and the total B²−A² multiplies by four at each step, starting at 1. Hence the exact sum of M_x² is (S_n−4^n)/2. The displayed nonnegative matrix is irreducible with a self-loop and has characteristic polynomial λ(λ³−6λ²−4λ+40); Perron–Frobenius gives positive leading multiplier. Substituting 2φ²=3+√5 into the cubic gives 16−8√5<0, so the Perron root is strictly larger. This constitutes an exact finite transfer and leading asymptotic; it does not identify the typical rather than mean growth of the individual column weights.
