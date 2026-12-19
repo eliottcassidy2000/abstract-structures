@@ -1,0 +1,7 @@
+# First hit versus reset state
+
+A packet can return both branches to the same interface state while its path crosses a marked threshold in exactly one branch. Independent packets compose freely without revealing their internal first-hit bits through any later interface state. This differs from the earlier [named-vs-pooled traces](../concepts/exact-vs-noisy-traces/README.md) transfer-function comparison: the incoming probe is fixed here, and even the coarse early-hit yes/no decision is an OR of independent named sites.
+
+[Gilbreath half-gap model proof and replay](https://github.com/eliottcassidy2000/math/blob/eaeb45cf4ba2542aae7003beae65f2c21fe2c035/research/gilbreath-first-cooling-sharp-residue-cap-and-probe-budget.md): a congruent adjacent swap followed by a reset has exact ambiguity threshold m+2 at modulus m. Histograms, hot mask and old apex are free. A fixed bank needs two named reads per packet against one erasure, while feedback adds just one backup in total. A lie is not equivalent to an erasure: even the whole board's named reads cannot resolve a two-site swap if one may lie.
+
+The [separated-pulse certificate](https://github.com/eliottcassidy2000/math/blob/ca0445b292372efd35992a9baee402487df36fce/research/gilbreath-separated-pulse-cooling-and-exact-erasure-budget.md) is another case where fault robustness must be stated at the actual observation layer; its pulse positions are not the named integer sites above. The open transfer is whether genuine consecutive-prime fronts allow arbitrarily many independent local swaps on a common append.
