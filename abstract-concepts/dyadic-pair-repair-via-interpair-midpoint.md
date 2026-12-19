@@ -1,0 +1,5 @@
+# Dyadic pair repair via interpair midpoints
+
+After the first absolute-difference row, name the distances inside each pair e_j and between pairs m_j. The second row's pair is (|m_j−e_j|,|m_j−e_(j+1)|). It becomes equal exactly at equal internal amplitudes or an interpair midpoint. Its discrepancy is bounded by the change of internal amplitude; literal repetition of the inputs is not necessary.
+
+Every z with entries in [0,Z] has a positive integer two-fold lift of its duplicated tape using entries ≤8Z+3 and unequal initial pairs. Construct bounded signed walks twice, first to realize adjacent internal amplitudes separated by 2z, then to realize the interleaved amplitudes and midpoint distances. The actual prime examples in the [proof](https://github.com/eliottcassidy2000/math/blob/9f7fec037a14581ae5badf364b91c1fab82ee965/research/weil-gilbreath-dyadic-pair-repair-and-bounded-lift.md) separately realize the constant-amplitude and midpoint routes. The bounded inverse applies to free tapes, not to actual next-prime steps.
