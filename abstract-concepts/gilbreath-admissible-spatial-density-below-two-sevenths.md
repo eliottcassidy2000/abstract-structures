@@ -66,3 +66,25 @@ function join(H,r,C,starts,extra=[]){
 }
 ```
 Use `join(H,r,C,[0,7])` for 3,4,3; `join(H,r,C,[0,11],[7])` for 3,4,4,3; and `join(H,4,7,[0,7,14])` for 3,4,3,4,3. These are necessary-pattern exclusions for bounded interior windows, not a claim about the anchored Gilbreath wall.
+
+## Sharper bounds from individual hot windows
+
+The dyad catalogue alone does not detect a terminal singleton. Enumerating *individual* first-hit windows and joining them with named spacings gives the improved table, still with no count limit on gaps above 8:
+
+| First hot depth | Gap cap 10 | Gap cap 12 | Gap cap 14 |
+|---|---:|---:|---:|
+| 4 | 1/4 | 1/4 | 4/15 |
+| 5 | 1/4 | 1/4 | 1/4 |
+
+At depth 5, a spacing 3 can never be followed by 4. It cannot be followed by 3 either, so each such 3 pairs with a spacing at least 5; their total is at least 8. At depth 4 and cap 12, 3,4,4,4 already fails, and the earlier branches 3,4,3 and 3,4,4,3 fail. Thus after a 3 there are at most two 4s before a spacing at least 5 (apart from a bounded fringe). Again the 5 compensates the 3 at baseline 4. At depth 4 and cap 14, keep the group-of-one-or-two rule above. A pair `3,4,3` incurs debt 5 in the charge 4g−15. If no spacing ≥5 follows it before the next 3, there must be at least five intervening 4s (joining a new 3 after one, two, three or four all fails), enough to pay 5. A singleton debt 3 is paid by either a ≥5 or three 4s. These are upper bounds; no sharp extremal prime density is asserted.
+
+The local results correspond to these exact counts for completed patterns, columns ordered by half-gap caps 5,6,7:
+
+| Depth | Spacing pattern | Counts |
+|---|---|---|
+| 5 | 3,4 | 0,0,0 |
+| 4 | 3,4,4,4 | 0,0,54 |
+| 4 | 3,4,3,4,4,4,3 | 0,0,0 |
+| 4 | 3,4,3,4,4,4,4,3 | 0,0,0 |
+
+For a minimal independent replay, generate all length r+1 words with entries 1..C, and filter to left first positive hit r and the residue test `admiss` above. Replace the initial `starts` by prefix sums of the spacing pattern, including 0; now use all these single windows as H in the same `join` and omit `extra`. There are 10,40,79 single words at r=4 and 13,68,159 at r=5. Each correct overlap is imposed exactly, and every nongluable prefix stays impossible. With spacings 3 and 4 all joins overlap for these two depths.
