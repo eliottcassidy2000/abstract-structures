@@ -42,3 +42,39 @@ In the square-root-log range, a height-h witness chosen proportional to its prob
 For accessibility, for each large h vary t on either side of the centering window by a fixed amount in the b+log₂ b coordinate, with b=sqrt(2ρ log₂(1/t)). The upper and lower intensity estimates of the centering proof give endpoints with λ_h tending to zero and infinity. The exact intensity sum is continuous between them, so choose a t with λ_h=λ. Rounding its mean leaf count to the nearest integer and taking the corresponding mean parameter changes t by O(σ_t^(−2)). For a retained witness the absolute derivative of log p_i is at most (h+2Y)/t, so the relative change is o(1); discard the same far terminal tail. This gives an actual integer sequence for any chosen λ.
 
 This is a random marked-tower result. It neither gives a loop for an arbitrary finite centerful group nor draws an inference about Collatz trajectories from the dyadic carry.
+
+
+## An explicit relative asymptotic for the transition parameter
+
+[Riemann's independent Poisson result](https://github.com/eliottcassidy2000/math/blob/f0b3aa0f67eca875bd1e69bb4b1a24ff749e3138/research/riemann-marked-tower-critical-height-poisson-witnesses.md) asks for a simpler activity than the exact sum. Let ρ solve ζ(ρ)=2 and write A=−1/(ρζ′(ρ)) for the ordered-factorization count constant. Define
+
+    P(x)=∏_(j≥0) (1−exp(−x2^(−j)))/(x2^(−j)).
+
+Uniformly when h is comparable to sqrt(log(1/t)) and tends to infinity,
+
+    λ_h(t) ~ [Aρ (ζ(ρ+1)−1)] · t^(−ρ) · Γ(h+ρ)
+                          · 2^(-(h−1)(h/2+1+ρ)) · P(h/2).
+
+In contrast with an estimate up to exp(o(h)), this gives **relative error o(1)**, so it resolves the height probabilities whenever this explicit intensity tends to a finite number. The correction P matters: it decays faster than every fixed inverse power of h, although much slower than exp(−c h).
+
+### Reduction to the gamma saddle
+
+Set d=ta2^(h−2), y=d w. On the central band h/4≤y≤h the source factor equals (1+o(1))y/(a2^(h−2)) uniformly in a≥2. The parked linear factors multiply to y^(h−1)2^(-(h−1)(h−2)/2). Their true-to-linear ratio is the finite truncation of P(y), and that truncation changes it relatively by 1+O(h2^(−h)). The full exponential left from the prescribed size is e^(−2y).
+
+Replace the sum over weights by Aρ d^(−ρ) y^(ρ−1)dy. To justify relative error with a growing h, restrict first to a≤t^(−1/4). On the saddle band w≥t^(-1/2) for small t. [Hwang's error bound for Kalmár counting](https://www.sciencedirect.com/science/article/pii/S0022314X99924678) gives relative o(h^(−2)) there (its relative error decays faster than any inverse power of log w). Partial summation costs at most an O(h) variation factor: for the positive kernel y^h e^(−2y)P(y), the absolute log derivative is at most 2+h/y, and y≤h on the band. The endpoint terms are exponentially below the saddle. Outside the band, use A(w)≪w^ρ, the upper bound P≤1, and partial summation against the gamma tails with polynomial factors. Those tails are e^(−Ω(h)) relative to the full gamma mass, while P(h/2)≥exp(−O((log h)²)). The discarded a>t^(−1/4) also has negligible weight, by the same full-kernel upper bound and the tail of Σ a^(−ρ−1).
+
+It remains to integrate y^(h+ρ−1)e^(−2y)P(y). The unweighted kernel has gamma mean (h+ρ)/2 and standard deviation O(sqrt h). For y near h/2, |d log P(y)/d log y|=O(1+log h): each factor with y2^(−j)≥1 costs at most one and the others sum a geometric tail. Thus P(y)/P(h/2)=1+o(1) on |y−h/2|≤sqrt(h)(log h)². Off that band the gamma bound beats the above lower bound on P(h/2). The integral is therefore (1+o(1))Γ(h+ρ)2^(−h−ρ)P(h/2). Finally Σ_(a≥2) a^(−1−ρ)=ζ(1+ρ)−1, yielding the formula.
+
+### The explicitly dyadic factor
+
+If φ is the fractional part of log₂ x, separate the factors with x2^(−j)≥1 from the smaller ones to obtain
+
+    log P(x) = −(log x)²/(2 log 2) − (log x)/2 + B(φ) + o(1),
+
+where the convergent periodic correction on 0≤φ<1 is
+
+    B(φ) = −(log 2)φ(1−φ)/2
+           + Σ_(j≥0) log(1−exp(−2^(φ+j)))
+           + Σ_(j≥1) log[(1−exp(−2^(φ−j)))/2^(φ−j)].
+
+Both tails converge uniformly in φ. This mark in the transition comes from the parked geometric product itself, not from rounding the final height. Together with the exact-size Poisson limit it separates the critical giant Boltzmann count, the dyadic correction, and the terminal integer-height law.
