@@ -25,3 +25,11 @@ For m≥5 this lies in [0,4/9], hence every inner quartet in the correct integer
 ## Reserved octahedral triple
 
 For the target 5m³ with reserved terms m−1,m,m+1 the mean is A=m and ρ=(1−19/m²)/6, in [0,1/6] for m≥5. The correct coset is ordinary FCC. Every integral point in the inner box yields seven positive octahedral indices; distinctness would require a separate test. The sharp real lower index ratio tends to the solution 1−h of 4h²−8h³/9=1/2, a stronger positivity margin than for the pinned tetrahedral cube. Hence Nemenyi's nonpaired obstruction and Pell solutions live in precisely the box whose points are automatically positive, not in a chart requiring an additional sign search.
+
+## Exact moved-singleton test for the four obstructed classes
+
+For the four classes 2,11,16,25 mod 27 where the pinned model fails locally, scanned every root from 5 through 1500: 221 roots, 14 with exact repaired representations, 15 sorted positive packets. The roots are 52, 65, 205, 259, 686, 835, 862, 880, 1010, 1082, 1105, 1177, 1339, 1393. First hits by class: 1010 for class 2, 65 for 11, 205 for 16, and 52 for 25. Thus the shift does more than fix congruences, but it is not a universal global repair even among these four classes.
+
+For exact replay, write a=4m−d, b=(16m³+80m−60md²−15d³)/3 and (x,y,z)=2(X,Y,Z). Then the shell equation is a(x²+y²+z²)+2xyz=b, with coordinate bound L=floor√(b/a). Signed coordinate permutations with an even number of sign changes permit 1≤x≤y≤|z|≤L since each coordinate is odd in these classes. For each positive odd x,y test whether (xy)²−a(a(x²+y²)−b) is a square H². The only possibilities are z=(−xy±H)/a. Keep integer z with y≤|z|≤L and a+x+y+z≡0 mod 4. Convert to the four index numerators (a±x±y±z)/4 and check exact cubic equality and positivity. This uses integer-sized values below 2^53 in the stated scan.
+
+First examples (sorted shifted indices, including the moved singleton): 52:38,39,53,56,74; 65:40,58,64,72,91; 205:119,191,206,225,284; 1010:576,1003,1009,1057,1405. This concerns one fixed total-index and singleton prescription, not a failure of an unrestricted five-term decomposition.
