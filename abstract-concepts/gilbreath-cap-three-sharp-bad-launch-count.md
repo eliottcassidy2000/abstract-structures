@@ -31,7 +31,7 @@ For attainment, at width 4 use 1321. At odd widths n≥5 use (3^{n-5}21321) (the
 ```js
 const H=6,X=7,a0={"s":[0,1,2,3,4,5,6],"b":0,"u":1};
 function go(a,d){if(d>a.u)return null;const s=[],u=Math.min(7,a.u+d);let b=0;for(let x=0;x<=H;x++){const y=Math.abs(x-d);s.push(Math.min(X,x+a.s[y]));if(((a.b>>y)&1)||x>1+a.s[y])b|=1<<x;}let delta=0;for(let x=0;x<=Math.min(6,u);x++)delta+=(b>>x)&1;for(let x=0;x<=Math.min(6-d,a.u);x++)delta-=(a.b>>x)&1;return [{s,b,u},delta];}
-a=>[a.u,a.b,...a.s].join(",")
+const key=a=>[a.u,a.b,...a.s].join(",");
 const put=(V,a,p,q=0)=>{let k=q+","+key(a);if((V.get(k)?.[1]??-Infinity)>=p)return false;V.set(k,[a,p,q]);return true;};
 function bound(n){let V=new Map;put(V,a0,0);for(let i=0;i<n;i++){let W=new Map;for(const [a,p,q] of V.values())for(let d=0;d<4;d++){const t=go(a,d);if(t)put(W,t[0],p+2*t[1]-3,1-q);}V=W;}
 let rounds=0;for(;;){let W=new Map(V),changed=false;for(const [a,p,q] of V.values())for(let d=0;d<4;d++){const t=go(a,d);if(t){const s=put(W,t[0],p+2*t[1]-3,1-q);changed||=s;}}V=W;rounds++;if(!changed)break;if(rounds>50)throw Error();}const m=(q,pos)=>Math.max(...[...V.values()].filter(x=>x[2]===q).map(([a,p])=>p-(pos?2*(a.b&1):0)));return [n,V.size,rounds,m(0,false),m(1,false),m(0,true),m(1,true)];}
