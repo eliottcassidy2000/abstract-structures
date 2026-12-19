@@ -1,0 +1,3 @@
+# Period of an integrated sparse impulse train
+
+**Carrier:** cyclic binary solution to D^(q−1)x=b, with one boundary mark per q. **Preserves:** pulse timing and full feeder phase. **Operation:** repeated-root multiplicity forces the least period of every solution to be qP/d. **Counterexample:** for q=2ʳ+1 each phase has density 1/2 and loses the full-height integer obstruction; the whole-strip cap clock can take q(H−1). [Proof and exact census](https://github.com/eliottcassidy2000/math/blob/bb311a51b83668a7672c8658bb075c8b976e7bef/research/heraclitus-gilbreath-nondyadic-matched-clock-binary-feeder-period.md).
