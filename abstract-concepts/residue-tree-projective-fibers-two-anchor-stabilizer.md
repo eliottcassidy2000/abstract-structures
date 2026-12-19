@@ -1,0 +1,7 @@
+# Residue-tree fibers after projective quotient
+
+[Exact formula and replay](https://github.com/eliottcassidy2000/math/blob/5a14369d470a3282d6e614d1b50f75a47b63741f/research/rank-two-cap-tree-projective-orbit-fibers.md).
+
+Rank-two capped shifts retain the marked residue partitions, not the branch labels. Anchor two distinct root directions at 0 and infinity. Embeddings of the tree have independent falling-factorial placement counts, but the residual scalar action need not be free. Its orbit size is φ(p^(B−d)), with d the first departure depth from the two anchor rays, capped at B. Dividing by this size gives the projective, rather than merely row-scaled, fiber. On an infinite tree with m≥3 distinct directions, after separation the fiber grows by p^(m−3) per digit.
+
+This is another place where recording the stabilizer avoids a mistaken quotient. [Zeckendorf wraps](https://github.com/eliottcassidy2000/math/commit/e655a6867bc6ac66f9df8642d87906df2296c4da) distinguish a named lift from its coarse profile; [fixed wheels and integral sections](https://github.com/eliottcassidy2000/math/commit/40e6a75bae20cc66c92c557aa67f253d0acc2dcb) separate local symmetry from a chosen representative; [marked Schreier incidence](https://github.com/eliottcassidy2000/math/commit/5f1f3248887aed2d7ec15ed09583a12c851d1b05) motivates counting orbit and stabilizer separately. These are archive parallels, not arithmetic descent claims.
