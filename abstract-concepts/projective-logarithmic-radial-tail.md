@@ -1,0 +1,3 @@
+# Logarithmic radial tail is a separate state from a weak limit
+
+**Carrier:** primitive integral rank-two projective frames in a tight chart. **Operation:** split by radius; the signed determinant strip records radial log mass against a fixed positive-fraction core. Attaining the disk coefficient forces vanishing mean log-radius tail; one exp(tN) outlier keeps the same weak limit and adds 2t. **Scope:** tight chart only, not the escaping finite-strip optimum. [Proof](https://github.com/eliottcassidy2000/math/blob/c6856606add5f2fef30a1ce2415fdc96ea2115e9/research/heraclitus-projective-half-ellipse-bounded-chart-optimum.md).
