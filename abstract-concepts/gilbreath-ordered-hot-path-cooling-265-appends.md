@@ -59,3 +59,23 @@ for(let j=1;j<=32;j++){
 ```
 
 The extension past 249 does not use lower caps in selected slots. It is an ordered-boundary improvement on a known finite prime prefix. It still does not show how prime arithmetic produces these guards indefinitely.
+
+## Extending the ordered first stage: 281 appends
+
+Running the same first-stage path recursion through width 192, then feeding each certified entrance time to the threshold scheduler, gives a stronger finite certificate of **281 capped appends**. The maximizing first stage in this search uses width 99: its ordered path upper bound on hot time is 5430, so all 99 edges are binary at relative depth 5431. The remaining schedule is:
+
+```
+99	99	5431	path
+15	114	6966	616	615
+15	129	8557	616	615
+15	144	10139	616	615
+15	159	11784	616	615
+15	174	13514	616	615
+31	205	17067	1488	1487
+15	220	18856	616	615
+15	235	20639	616	615
+15	250	22408	616	615
+31	281	26119	1488	1487
+```
+
+The columns have the same meanings as above. This is a guarantee from an expanded initial-stage search, not an optimum over uses of ordered cooling at later stages. Some checks on the first-stage cutoff function are: 62 edges by 2359, 95 by 5034, 127 by 8669, and 192 by 19207. All depths are relative to the start of the original binary suffix.
