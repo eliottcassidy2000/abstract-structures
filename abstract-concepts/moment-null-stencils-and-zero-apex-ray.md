@@ -1,0 +1,5 @@
+# Two independent directions for signed Gilbreath aliases
+
+The [sharp width-ten examples at moments four through six](https://github.com/eliottcassidy2000/math/blob/024810099dcc1f89a759b3bbdc6242dedef58c48/research/gilbreath-fourth-fifth-sixth-moment-sharp-width-ten-prime-aliases.md) separate the **difference between the two rows** from the **direction that moves both rows together**. A finite difference in the first direction is invisible to the indicated gap moments. The second direction lives in the common signed comparison cone and has zero signed apex, so it preserves both apex readings along a ray. The modulus test on that ray checks admissibility of the moving prime forms independently of both linear constraints.
+
+An initial pair of all-prime rows is verified; infinitely many prime pairs on a ray would require a prime-tuple theorem. Neither the cone nor the moment data pins consecutive prime ranks.
