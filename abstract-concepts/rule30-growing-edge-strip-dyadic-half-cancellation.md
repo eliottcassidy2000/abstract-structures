@@ -11,3 +11,7 @@
 **Next test.** Find a non-cancellation law for the growing interior, or use the candidate period as part of the row addresses and test whether a corresponding comparison preserves the same edge cancellation.
 
 [Proof and 3,087 direct replay checks](https://github.com/eliottcassidy2000/math/blob/c24ba7aa82f7cbbb15c860f51196ca0d04925855/research/fermat-rule30-late-dyadic-half-edge-annihilator.md) · [Earlier fixed-width Cartier clock](https://github.com/eliottcassidy2000/abstract-structures/blob/a5344eda4c2f5f91d0df304e50499b3367e2593f/abstract-concepts/rule30-edge-source-dyadic-cartier-clock.md).
+
+## Sharper unequal radii
+
+At $N=2^k$ for $k\ge3$, the cutoff distances can be enlarged independently to $3k-6$ on the left and $\lfloor(3k+1)/2\rfloor$ on the right. Left resets force two quiet positions after each period doubling. Right integration admits two successive doublings but not three. The bounds carry over to the [even dyadic jump aligned to any candidate period](https://github.com/eliottcassidy2000/abstract-structures/blob/94bec166678545f6575a9ef9e4c35c3d8e6f1ac5/abstract-concepts/rule30-period-aligned-dyadic-edge-cancellation.md) with widths held fixed at the initial cut. [Proof and ray replay](https://github.com/eliottcassidy2000/math/blob/8663fec96fe61ec1396658d56ff77fa35964835b/research/fermat-rule30-asymmetric-dyadic-edge-strip-bounds.md).
