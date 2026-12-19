@@ -1,0 +1,3 @@
+# One Pell offset, two splitting fields
+
+The [Erdős #935 +3 screen](https://github.com/eliottcassidy2000/math/blob/f7ecef68ffd624d37043def90d52e0313da97244/research/fermat-erdos935-offset-three-parity-chebotarev-screen.md) has a common biquadratic base, but the even and odd index branches lift through different quadratic extensions of it. Each screen has density 1/8, their intersection 1/16 and their union 3/16. This is a named gluing example: the two higher tests agree on their base data but are not interchangeable, and taking the intersection would discard candidates when the parity is unknown. The splitting conditions are necessary for divisors, not sufficient for Pell membership or high valuation.
