@@ -1,0 +1,27 @@
+# Chan–Pak full counts: exact signed-component factorization on mirror-cycle supports
+
+This extends the [archived mod-16/32 odd-cycle ledger](https://github.com/eliottcassidy2000/math/blob/main/05-knowledge/results/heraclitus_self_converse_hamilton_mirror_mod32_20261211.md), not the mirror-fixed Hamilton count of the [owner tournament construction](https://github.com/eliottcassidy2000/math/blob/b3553b41fb00dcace92ba21724d90401c83b17cf/research/riemann-chan-pak-mirror-path-owner-tournament.md).
+
+**Proved.** Given a tournament and reversing involution rho, write a mirror-cycle orbit as {C,C*}, with C* given by reversing C and applying rho. Cycles here are directed simple odd cycles of length at least three up to cyclic rotation. For each fixed set S of size-two orbits, consider the contribution W(S) to the Grinberg–Stanley sum over vertex-disjoint odd-cycle packings, restricted to packings with exactly those size-two orbits represented and no individually fixed cycle. Within each orbit choose 0 for C, 1 for C*. For two orbits let the allowed XORs be those for which the chosen cycles are disjoint. This depends only on XOR by rho invariance. If a pair allows no XOR, then W(S)=0. If it allows one XOR, draw an edge labeled by that bit; if it allows both, draw no edge. Let s=|S|, c count connected components (isolates included), and d count isolated orbits whose two cycles are disjoint from each other. Then
+```
+W(S) = 0                           if any edge-label circuit is inconsistent
+W(S) = 2^(s + c + d)                otherwise.
+```
+The empty support has weight 1. This is an exact coefficient rule, not just a congruence.
+
+**Proof.** Use the [Grinberg–Stanley expansion](https://arxiv.org/abs/2307.05569), in which every disjoint packing contributes 2 per cycle. A nonisolated orbit cannot contribute both cycles, because a forced XOR means that each choice in the other orbit meets one of them. Every connected nontrivial component therefore contributes exactly two compatible assignments if consistent, each with one cycle per orbit. An isolated orbit contributes weight 4 for the two single choices, and another 4 iff the double choice is disjoint. Multiplying yields the formula. A fixed odd cycle contains the unique fixed vertex of rho, if one exists, so at most one fixed cycle can occur in a packing. If F is specified, its contribution is 2W(S) iff it avoids the union of all supports in S, and zero otherwise: a rho-invariant F either meets both members of an orbit or meets neither. Summing these terms and W(S) gives the full H for either order parity.
+
+**Sharp truncation.** In even order, every support with s nonempty orbits is divisible by 2^(s+1), so H mod 2^k needs supports only through size k−2. At the first possible bit, 2^(s+1), only connected consistent XOR graphs contribute for s≥2. The coefficient bound is sharp at each s. In fact any desired edge-labeled XOR graph is realizable on a selected orbit support: allocate a fresh vertex pair for each graph edge, place the two endpoint cycles on opposite members if equal choices should be allowed and on the same member otherwise, and use private paired vertices to pad each chosen cycle to odd length at least three. Each cycle uses at most one member of each vertex pair; prescribe its directed cycle and the reverse-reflected cycle on the other members. Any two distinct prescribed cycles share at most one vertex, so their arcs never conflict. Unprescribed arcs may then be completed in reversing-involution orbits. A labeled tree attains the lower valuation for every s≥2. This realizes the chosen support, not the entire support catalogue of the containing tournament.
+
+At mod 16 this reduces to H ≡ 1 + 4I + 8(D+J) in even order: I counts self-intersecting mirror-cycle orbits; D counts internally disjoint orbits; J counts pairs of orbits with exactly one allowed XOR. The general coefficient statement isolates interactions at all orders rather than retaining undifferentiated lists of disjoint collections.
+
+**Six-vertex controls.** Use mirror i ↔ (i+3) mod 6 and encode each adjacency row by its out-neighbor bit mask. Each board has the same transitive owner tournament and the same folded half-order histogram: two impossible orders, one order with one lift, three orders with two lifts (seven literal mirror-fixed paths).
+| Rows | (I,D,J) | Full H |
+|---|---|---:|
+| 8,17,35,54,37,3 | (7,0,1) | 37 |
+| 18,8,3,37,46,7 | (4,2,0) | 33 |
+| 26,8,3,36,46,7 | (3,2,0) | 29 |
+
+The second and third differ by a single mirror seam flip (0↔3); it keeps the complete folded histogram while changing both the mod-8 bit and primality of H. The first and third have the same mod-8 residue but distinct mod-16 residues. For controls, I enumerated every prescribed fixed-point-free reversing-involution orientation at orders 2, 4, 6 (2+16+512); independent subset/end-vertex Hamilton totals agreed with the exact cycle-orbit sum on all 530. For replay, enumerate cycles from their least vertex and canonicalize the reflected reverse by cyclic rotation; test masks for intersection and use dp[S,v]=sum over u→v of dp[S−v,u], dp[{v},v]=1.
+
+**Chan–Pak scope:** in even self-converse order no full H is 3 mod 4, so such boards cannot cover both p and 7p, or produce H/7 prime congruent to 1 mod 4. The signed coefficient rule extends to the odd-order middle-vertex lane, which is not subject to the even-order obstruction. No new unrestricted coverage claim.
