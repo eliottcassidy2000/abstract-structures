@@ -32,3 +32,19 @@ For small suffix lengths 1,…,11, the exact limiting cardinalities are 2,4,6,9,
 ## Replay details
 
 Start at the all-zero prefix and either extend with zero or place the first 1. For the latter canonical branch keep a=[0], b=[1]. To append a column, if b contains a 1 iterate c→a(t) XOR (b(t) OR c) from c=0 through p steps, then use that terminal bit as the initial bit of the unique periodic word. If b is all-zero use initial c=0 and p or 2p according to the parity of a; run initial c=1 also in the even case. When a period doubles, duplicate b for the next pair. Store each appended temporal word. To check the large matched comparison, build a row by taking one entry at the same time coordinate in every stored word (reduce coordinate modulo the word's length). Check the two rows by iterating U, stopping on the first different report. At smaller widths, list all cyclic phases of the canonical branch and every shift of its first one up to the edge, plus the all-zero state. At width 1,000 the branch has not yet split, so this list is complete. An independent finite replay for the quiet-prefix stabilization enumerates successive images of V starting from the complete 2^(2L)-state set and histograms their U reports.
+
+
+## Longer window: an exact hinge formula through 29,143 reports
+
+Let A(L) be the limiting size of the suffix language. Let M(L) count the suffixes of length L with first report 1. They come from recurrent rows whose first 1 is at site 0 or 1. Sorting all suffixes by their first nonzero report gives A(L)=1+Σ_(j=1)^L M(j). Indeed shifting a recurrent row by two slots gives exactly one initial quiet report, after which its suffix state is the image under V of the original row. This permutes the recurrent states and respects the offset within the pair. Iterating gives a bijection of observed words starting with a prescribed number of zeros onto the remaining words with first report one. Both directions hold on the needed finite prefixes, since each recurrent prefix extends periodically to a longer recurrent prefix by the lift rule.
+
+The 32 old phase/offset choices (16 phases at each of sites 0 and 1) are already all distinguished by report 207, by the width-1,000 replay. Before the second split there are only these choices and their two new lifts each, so comparing different old phase/offset choices needs no new test. The next spatial splits of the two clock lifts are at widths 58,288 and 72,577 by the same two-column replay, so every report length L≤29,143 remains in this two-lift range. For site 0 use the matched discrimination lengths above. For site 1 (shift the two rows by exactly one slot before applying U), all 16 corresponding phase pairs first differ at report 26,605. Thus the full multiset of first split observations is
+```
+d        26605  26606  26608  26610  26616
+count       16     10      4      1      1
+```
+Consequently for every 207≤L≤29,143,
+```
+A(L) = 32 L − 3376  +  Σ_d count(d) max(0,L−d+1).
+```
+For example this proves the 32-per-report slope throughout the long interval through L=26,604, and the slope 64 from L=26,616 through L=29,143, without an exhaustive search over quiet-prefix seeds at those lengths. It describes the stable cardinality as the prefix of zeros tends to infinity for each fixed L, not the size of the unrestricted characteristic language. No pattern extrapolation beyond the next structural branch is used.
