@@ -1,0 +1,3 @@
+# Adjacency in a growing sieve is not prime adjacency
+
+A fixed CRT class can certify a proper prime divisor at every omitted integer of an admissible shape. Uniform phase discrepancy and the lower sieve then place the same shape in every carry chamber, as exactly the consecutive survivors of a growing finite sieve. The named survivors are only bounded almost-primes. Known comparison signs and adjacency among sieve survivors do not certify actual prime adjacency or the wall anchored at 2. [Proof and three actual-prime witnesses for the first chambers](https://github.com/eliottcassidy2000/math/blob/18220302bb3994e6c1f7c712d278a51d6bb291d4/research/gilbreath-adjacency-composite-guards-all-carry-chambers.md).
