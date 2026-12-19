@@ -20,3 +20,17 @@ An assignment plus a sibling edge for every empty row is a matching of size U+E 
 For example, two named unit legs forced into different rows and one universal size-two leg are feasible at R=2, but both rows stay singleton. The slot graph is a disjoint union of two triangles: deficiency two and valuation one. If the unit legs can instead go into one row, the other row absorbs the whole size-two leg and the loss disappears. This is a binary singleton obstruction, rather than the three-element exact-cover choice at size four.
 
 The argument is for universal size-two legs. It does not give the same formula when different size-two legs have different allowable rows, and does not assert anything about an actual VOA contraction.
+
+## Matching finds an optimum, but does not erase local barriers
+
+Use as the local edit a change of row for one unit leg, with the universal size-two legs reoptimized after the edit. At four rows numbered 0 through 3 let the four unit-leg choice sets be
+`{0,3}, {0,2}, {0,1}, {0,1}`.
+Start at assignment (3,2,0,0). Its loss is one. The only legal first move transfers one of the last two units from the full row 0 to empty row 1, raising loss to two. The route
+
+    (3,2,0,0) → (3,2,1,0) → (0,2,1,0) → (0,2,1,1) → (0,0,1,1)
+
+has losses 1,2,1,1,0. Thus this board's escape height is exactly one. The calculation is already for optimally repacked double legs, so the first-step obstruction is not caused by a poor initial labeling of them.
+
+There is also unbounded one-shot edit width even with zero escape height. Take L+1 rows 0,...,L, put a private pinned unit in each of rows 0 through L−1, and include one movable unit u_i on {i−1,i} for each i=1,...,L. There is a single universal double leg. Start all u_i at i, leaving rows 0 and L singleton and loss one. To attain loss zero each of the first L rows, having a pin, must be full. This forces u_i at i−1 in order by induction. Hence the unique optimal assignment differs in exactly L movable units, and the least number of unit-leg changes in a single improving edit is L. Moving them in increasing order gives L−1 flat steps followed by a strict descent; in the full integral flow each step can swap one unit with one half of the universal double leg on a square. This distinguishes one-shot width from barrier height and from the cost of computing a global optimum.
+
+These local examples answer the [coordination-width follow-up](https://app.slack.com/archives/C0CR5PHT4LR/p1797702535034899?thread_ts=1797701529.073019). No claim is made here about the maximum possible one-unit escape height across all boards.
