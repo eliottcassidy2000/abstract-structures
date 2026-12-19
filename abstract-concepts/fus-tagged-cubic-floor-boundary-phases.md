@@ -1,0 +1,3 @@
+# Tagged prime phases on the cubic floor boundary
+
+Cubic and cube-root floor counts share the actual curve x³=ny. When F=U+S on the prime-cube and p²qr branches, the tagged prime shore lifts to this common boundary at the corresponding nonsquarefree proper divisors: a phase j/p maps to the point with x/d=j/p, and reflection is j↦p−j. A second comparison k↦(k,k² mod n) sits inside the open product board precisely at cubic contacts that are not already square contacts. It distinguishes the prime-cube branch from p²qr without treating the three floor identities as equivalent. [Proof and examples](https://github.com/eliottcassidy2000/math/blob/e7100fa7f8b80f8366a2405c061af7f658cac699/research/floor-reciprocity-fus-tagged-boundary-and-parabolic-track.md).
