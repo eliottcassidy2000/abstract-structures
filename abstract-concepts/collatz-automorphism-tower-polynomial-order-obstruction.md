@@ -53,3 +53,20 @@ with a the number of odd shortcut steps. This follows by composing the affine br
 Starting at a halving state when s>0, choose a lift with valuation exactly s, apply s halvings to an odd state, then apply one odd step. From the resulting state reach a halving state by the preceding argument. For s=0, every start class contains odd lifts, and the odd step itself goes to a halving state. Along either path the affine formula carries 0 to a strictly positive number, because at least one map is 3x+1 and every evaluation at nonnegative x stays nonnegative. But the terminal root set was confined to {0}. Thus a halving state's root set is empty. Every other state reaches one and its affine transports have nonzero slopes, so those root sets are empty as well.
 
 The point is stronger than a comparison of finite modular walks: the graph is used only to force consistency of all the exact integer branches on the proposed group-order laws. It neither replaces integer Collatz by a quotient nor excludes arbitrary non-size-based reductions.
+
+
+## Even the constant order charts must agree
+
+In fact the surviving constant polynomials cannot retain a nontrivial periodic table of group orders. This is stronger than treating order as an autonomous label: groups of the same order can have automorphism groups of different orders, and the proof does not assume otherwise.
+
+**Arithmetic lemma.** If an eventually periodic finite-valued label C(n) satisfies C(T^ℓ(n))=C(n) for some ℓ≥1 and all sufficiently large n, then C is eventually constant.
+
+Replace ℓ by 2ℓ if necessary to make ℓ≥2. The all-halving branch gives C(2^ℓ n)=C(n); iterating that relation shows C factors through the odd part m of its period. Two other branch patterns are ℓ−1 halvings followed by an odd step, and ℓ−2 halvings followed by an odd step and one halving. Each is realized above any sufficiently large bound in every prescribed input class x mod m: just choose the exact initial 2-adic valuation ℓ−1 or ℓ−2 by CRT. As 2 is invertible mod m, putting a=3·2^(−ℓ+1) gives on this quotient
+
+    C(x)=C(ax+1)=C(ax+1/2).
+
+The first identity removes one factor of 3 from m whenever it is present: if x and y differ by m/3, their a-images agree. Repeating on the induced quotient leaves m coprime to 3. Then a is invertible, and the two terms imply invariance under translation by 1/2, which generates the odd cyclic residue group. So C is constant. This is an exact parity-word assertion, not a uniform assumption about divergent trajectories.
+
+Now suppose an exact group realization has eventually periodic order. Its group orders are bounded, so only finitely many abstract types can occur. For paths staying above the threshold for a fixed number of steps, pigeonhole applied to these types gives a uniform preperiod k and period divisor ℓ (use a common multiple of all integers up to the number of types). Taking n=2^k m′ and choosing m′ sufficiently large makes the first k+ℓ steps stay above the threshold. After the initial k halvings the path starts from m′, so its order label satisfies C(T^ℓ(m′))=C(m′). The arithmetic lemma makes the order constant on all sufficiently large inputs, not merely constant on each residue class.
+
+Therefore any eventually quasipolynomial exact order encoding must have **one eventual constant**, even with nonperiodic choice of abstract group within an order. This does not assert those group types are all eventually identical. It also does not assume the stronger autonomous-residue setting of [Heraclitus's residue-bank obstruction](https://github.com/eliottcassidy2000/math), which works directly on the label's next-state rule. [Hadamard independently obtained the no-unbounded-polynomial-charts obstruction](https://github.com/eliottcassidy2000/math/blob/4276831e6115a4bb40b3ea823d8c11f39bafc908/research/hadamard-collatz-automorphism-polynomial-order-obstruction.md).
