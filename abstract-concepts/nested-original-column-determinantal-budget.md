@@ -1,0 +1,3 @@
+# Nested budget from original columns
+
+**Carrier:** a finite menu of exact labelled vectors in free modules over a DVR. **Operation:** take the cheapest remaining valuation pivot, clear along the prefix, and retain the named original column. **Preserves:** the determinantal divisor for every prefix and original identities, by triangular prefix operations. **Fails globally:** the least integer index for a singleton need not extend to the least pair index; separate local optima may require different column choices. [Proof](https://github.com/eliottcassidy2000/math/blob/0f68afab478c104d24640130697a0338fe9afab1/research/heraclitus-absolute-shtuka-prescribed-flag-lifts-nested-smith-budget.md).
