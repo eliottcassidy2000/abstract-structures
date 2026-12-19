@@ -1,0 +1,5 @@
+# Unique ordered zero pairs and gap colorings
+
+[The tribonacci tournament return clocks](https://github.com/eliottcassidy2000/math/blob/2cbc73694164ba595ceab7830624ec95d51ab569/research/chan-pak-tribonacci-simultaneous-nonzero-windows.md) translate a simultaneous vanishing obstruction into a coloring of an interval. Time receives one color of a vanishing clock. Projective-line quotient uniqueness forbids repeated positive distances within a color; when the orbit cosets differ, it forbids them across colors too. This proves simultaneous avoidance in every 15 time steps, or every 8 in distinct cosets, under the stated nonsmall order hypotheses.
+
+The transferable input is an injective certificate for an ordered pair with named lag, stronger than an overall defect frequency. For Gilbreath or a parity automaton, a comparable transfer would need to prove such pair uniqueness or bounded multiplicity in the actual rows. Neither sparse defects nor finite parity decoding gives this by itself.
