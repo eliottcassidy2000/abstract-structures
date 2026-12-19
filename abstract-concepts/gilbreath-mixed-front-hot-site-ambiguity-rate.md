@@ -1,0 +1,3 @@
+# One-parity cooling entropy is charged to hot sites
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/b4a64f5bc7d31d9138a02d47bbffa6bd13951f3b/research/heraclitus-gilbreath-mixed-front-one-parity-hot-site-fiber.md). A low run acts by subtraction above its number of ones and by a parity fold below. Only a following height-two site changes the delayed-bucket formula. With cold entries known, the worst-case ambiguity multiplies over hot-site rounding runs; adding cold padding does not add hidden hot bits. If all effective hot increments are at least three, the observer is injective.
