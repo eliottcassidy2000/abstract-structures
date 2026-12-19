@@ -1,0 +1,3 @@
+# The cap-ten frontier needs exactly fifteen fixed row-three reads
+
+Under the wheel through 7, with span unobserved, a fixed bank of fifteen reads forces the two original half-gap tapes. A certificate of 31 rival mismatch supports rules out every bank of fourteen. This is a cardinality theorem, not merely a greedy irredundancy test. The problem with adaptive reads, or a stronger wheel, is separate. Neither admissible tape is certified on actual consecutive primes. [Bank, lower-bound certificate and exact replay](https://github.com/eliottcassidy2000/math/blob/ea4f26387c0e41ac39b14646833f02797cb0d1b5/research/weil-gilbreath-cap-ten-minimum-fifteen-row-reads.md).
