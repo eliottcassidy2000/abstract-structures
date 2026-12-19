@@ -1,0 +1,5 @@
+# Signed difference sensitivity with one moved interior point
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/2303292d4f55b43047dc73cac873c7eba18141e2/research/gilbreath-sharp-adjacent-transfer-binomial-amplification.md). Moving only the j+1st cumulative point transfers h between two neighboring top gaps while preserving total span. If the complete strict sign triangle stays fixed, the apex changes by at most |h| binom(n,j+1) for n gaps: the two signed Pascal path counts are bounded separately. Adjacent ordinary-difference coefficients have opposite signs, so that bound is attained within the positive-comparison chamber. With even h, parity cannot see the change at any level. Dickson transfers the scaled sharp ratio to consecutive odd-prime windows, not to the prime-2 boundary.
+
+This differs from the pinned terminal semigroup: here the terminal span is held fixed while one interior coordinate moves. It also separates the path-count upper bound from how often the necessary sign chamber occurs.
