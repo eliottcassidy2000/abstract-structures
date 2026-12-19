@@ -1,0 +1,5 @@
+# Prime-probe equivalence is not closed under append
+
+The current visible map can agree on the union of all tested inputs even when hidden states react differently later. In the [three-height literal prime example](https://github.com/eliottcassidy2000/math/blob/cd0412452e0422504ca72fe0fb77e20ed7620cda/research/gilbreath-untouched-two-stages-complete-prime-blindness.md), all separators are composite probes at both original bases, and again at both bases after a common actual append. The third pair of states has an available prime-valued separator, but the actual next input takes a different branch. The fourth shared input exposes the distinction. This separates three clocks: accessible separator, observed separator, and actual state merger.
+
+Contrast the [one-step all-input model](gilbreath-first-cooling-prime-wheel-adjacent-pair-threshold.md) and [staircase survival](gilbreath-staircase-address-survival.md). The data are consecutive local windows, not histories anchored at 2; no unbounded common-prime feed is claimed.
