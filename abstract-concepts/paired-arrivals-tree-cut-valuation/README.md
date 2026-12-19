@@ -1,0 +1,9 @@
+# Paired arrivals and tree-cut valuation
+
+**Carrier.** A tree of row slots of capacity p, one p-leg on each tree edge, two marked incoming units, and p−2 private units. An edge leg connects only its endpoints. The mark is the actual row where a unit arrives, not its group name.
+
+**Exact law.** The minimum loss at p is the tree distance between incoming rows. The edge cut forces one split and one lost digit precisely when it separates the two arrivals; private units can be placed at one arrival to avoid all other losses. Thus the cut indicator vector recovers the path, while the valuation only gives its length. [Proof and finite census](https://github.com/eliottcassidy2000/math/blob/725c37b9f4443c5d92e13dee94306bab90467a59/research/weil-wired-polarization-minimal-margins-tree-distance.md).
+
+**Failure after forgetting marks.** Feasibility of two units per tree is bipartite matching, but deciding zero cost when each arrival must share a candidate-triple row is 3D matching. Universal double legs are a different model and [admit a slot-matching solution](https://github.com/eliottcassidy2000/abstract-structures/blob/8aa77a47aa296b0ef1c700d61bf6fd976eb0f700/research/riemann-wired-polarization-binary-two-matching-boundary.md). The guarded-address connection is the retention of an arrival's position across a seam. Compare [fixed cut charges](https://github.com/eliottcassidy2000/abstract-structures/blob/5ef261785c4d1b94020c18d15cc3cd5dce0e999a/research/moonshine-wired-polarization-block-cut-exact-seam.md): for an articulation in the entire wiring graph the block margins are fixed, but the local tree cuts here vary with the upstream placement.
+
+**Next test.** Characterize external incidence classes in which two arrivals can always be brought together by bipartite rerouting. Neither the metric identity nor hardness asserts anything about an actual vertex operator algebra or arithmetic descent.
