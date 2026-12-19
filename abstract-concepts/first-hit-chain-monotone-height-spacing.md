@@ -1,0 +1,5 @@
+# First-hit chains: a height drop forces spacing
+
+A first threshold event carries two constraints: old values are cold, and the first hot child exceeds the threshold. In the [shift-three absolute-difference theorem](https://github.com/eliottcassidy2000/math/blob/40bfef47bd4b119af89b36ff73cd7668c2b7f564/research/gilbreath-shift-three-threshold-chain-sharp.md), reverse triangle inequality turns these into strict descent of the old marked anchors. A run of short spacings then has a height budget, giving spatial density at most (B+1)/(3B+4) for cold threshold B. Equality forces the ordered saturation stencil (a,a+B,a+2B,a−1), not just a pattern of equal new heights. A periodic integer word attains the density at depth three; primality of the input is not claimed.
+
+Compare [directed wedge filtering](../concepts/guarded-computation/directed-wedge-cycle-filtration.md): first crossings depend on the marked history, whereas equal endpoints alone can merge genuinely different histories. In the density theorem the decisive information is a strict order on shared pre-hit anchors.
