@@ -50,3 +50,9 @@ console.log(Array.from({length:8},(_,m)=>run(j=>(m>>(j-1))&1,3).cutoff));
 ```
 
 The last row gives safe cutoffs, not minimal ones. Exact three-edge enumeration finds [113,107,128,146,111,106,127,143], so ignoring correlations between integer parents can cost up to 28 depths in that check. For width 4,000 and the all-even phase, the older ordered-path test with exact phase weights cut off at 9,525. The interval calculation uses both diagonal and vertical parent information and reduces this to 9,102. Conditioning on a real launch word, then retaining correlations only near the few loose intervals, is a possible next step.
+
+## Replay on a genuine prime phase word
+
+Sieve through 360,000. Read only the parities of the first 4,000 half-gaps after 299,903, through prime 350,179. All 4,000 gaps have half-height at most 43 (verified separately). Use the old edge ending at 299,903 and feed that observed phase word to the same cap-64 algorithm. The resulting certified absolute cutoffs at widths 1, 3, 99, 281, 1,000, 2,000, 4,000 are respectively 96, 135, 489, 941, 2,611, 4,804, 9,072. Thus these actual apices are covered by a certificate robust to *every* replacement of their half-gaps in [0,64] preserving their individual parities. To replay, build a second prime list up to 360,000 (do not change the old edge), find i with P[i]=299903 in that list, and use `run(j=>((P[i+j]-P[i+j-1])/2)&1,4000)`. Result: `{certified:4000,cutoff:9072}`.
+
+Neither this observed 4,000-bit phase word nor the all-even scenario proves a bound for arbitrary phases or a transfer to a prescribed distant prime endpoint. The interesting missing step is a uniform guarantee from substantially fewer phase reads.
