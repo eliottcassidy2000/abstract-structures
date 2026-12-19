@@ -1,4 +1,4 @@
-# From nine wheel predicates and thirteen measured rows to an entire binary row
+# From eight wheel predicates and thirteen measured rows to an entire binary row
 
 On the 8,192-half-gap Gilbreath panel, keep cap 36, start 3, source residues mod 8, and mod-8 off-wall colors at depths 1–13. Use either [Riemann's nine predicates at cuts through 10](https://github.com/eliottcassidy2000/math/blob/157766d874957285f787af812175dc58241009f5/research/riemann-gilbreath-cut-ten-wheel-eleven-nine-predicates.md) or [Hardy's nine predicates with the three-prime wheel and cuts through 12](https://github.com/eliottcassidy2000/math/blob/73eeb75b30858fd54e816e585eb93191ce2b5211/research/hardy-gilbreath-eleven-individual-wheel-predicates-sharp.md#wider-menu-later-cuts-help-larger-primes-alone-do-not). Each proves the wall through depth 83. A separate scan with no predicates forces every off-wall entry of row 83 to be binary. Hence both inputs certify the entire finite wall, with no exact source reads, extra anchors, wall colors, or colors beyond row 13. Depth 12 leaves six bad-flag states at append 84 for Riemann's bank; that by itself does not show these prefixes survive the full panel.
 
@@ -80,4 +80,12 @@ if(alternate.bad||startup.bad||reset.hot.length||less.bad!==6)throw Error("bad r
 return {startup,alternate,reset,less};
 
 })());
+```
+
+## Addendum: eight tests suffice, with the same full row
+
+The [eight-test bank through cut 13](https://github.com/eliottcassidy2000/math/blob/6748db4c16741b4113446ddaf160da9c78d3d485/research/heraclitus-gilbreath-five-more-cuts-eight-tests-fifteen-rows.md) also certifies the wall through depth 83 with only rows 1–13 measured. No change to the wheel-free reset is needed. Substitute the following for the bank named `nine` in the replay and run it unchanged. The startup peaks at 4,699 states. The retained failed-state count with cutoff 12 is again six. The cited lower bound for the broader colors still applies within its exact menu (cuts 1–16, primes 3,5,7).
+
+```js
+const nine={5:[3],7:[3],8:[5,7],10:[3],12:[3,5],13:[3]};
 ```
