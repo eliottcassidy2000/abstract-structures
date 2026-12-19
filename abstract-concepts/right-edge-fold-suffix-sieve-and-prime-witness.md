@@ -1,0 +1,5 @@
+# An extendable suffix sieve for right-edge fold banks
+
+The [cap-four result](https://github.com/eliottcassidy2000/math/blob/32265c1f07698d9aec26bc3e3d7dc81caa1b33e8/research/gilbreath-cap-four-prime-right-edge-five-contacts.md) combines three tests that keep different information. The mass/depth inequality bounds the initial bank width. Right-edge ancestry says that prepending two half-gaps leaves the old drivers unchanged, so extending the bank by two unit drivers reduces to a finite suffix update. The prime wheel then deletes any half-gap word whose marked offsets cover a full residue class set modulo some prime.
+
+A surviving word is not yet a prime realization. At gap cap eight the sieve excludes seven contacts and leaves three admissible six-contact templates; a checked interval of actual consecutive primes realizes five. To promote a new survivor, check all marked and unmarked sites in a real interval or clearly label any prime-tuple argument conditional. Starting after 3 is not the initial prime-2 wall.
