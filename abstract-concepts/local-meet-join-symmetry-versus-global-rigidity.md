@@ -1,0 +1,3 @@
+# Local meet–join symmetry versus global rigidity
+
+[The truth-table degree comparison bank](https://github.com/eliottcassidy2000/math/blob/f32b47fbc7e4fc53d81e66d60f6f40d1c82f8a75/research/tt-rigidity-generic-boolean-banks-and-nonextension.md) preserves joins and even the true ambient meets of finite subsets of a generic sequence of named columns. Its atom permutations are nevertheless only local symmetries; ambient TT rigidity blocks any nonidentity extension. The exact marker budget is the number of binary bits needed to label the atoms. This separates a faithful diagram from a functor preserving the whole return map, and separates both from a no-escape proof for Collatz. Compare [the marked permutation-tower spectrum](one-tag-permutation-tower-leaf-budget-holes.md).
