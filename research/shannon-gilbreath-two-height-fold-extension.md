@@ -1,0 +1,21 @@
+# Every independent two-height packet is realizable by absolute folds
+
+This sharpens the [conditional distance-graph bound](https://github.com/eliottcassidy2000/abstract-structures/blob/abafc6b95d9bb9a78d2795fe787f9192636e9768/research/shannon-gilbreath-paired-escape-distance-flow.md): its optimum is achieved not merely by an arbitrary nearest-neighbor walk, but by an actual finite composition of integer absolute folds. The allowed stack length can depend on the packet. No assertion is made that a particular fixed past in Gilbreath generates the chosen stack.
+
+**Extension theorem.** Let x_1<···<x_m be nonnegative integers prescribed output labels y_i∈{0,d}, with d positive and odd. There exists a finite stack x↦|x−c| with nonnegative integral creases sending each x_i to y_i if and only if:
+
+1. the input/output parity shift is common;
+2. unlike-labelled inputs are separated by at least d.
+
+The necessity is parity and the 1-Lipschitz property. For sufficiency, keep the current input locations and labels. Fold about the integer midpoint of two inputs with the same label to identify them, choosing the pair as follows.
+
+* If the first input's label appears again, use the first input L and the first repetition R. All marked inputs strictly between them have the opposite label; all other marks lie to the right of R. Put c=(L+R)/2, D=(R−L)/2. The identified endpoints go to D, interior marks go below D, and right-hand marks go above D. For each interior mark u the gap to D equals min(u−L,R−u)≥d. An interior mark and an outside mark can have different labels only if the latter has the endpoint label; their separation after folding is then at least the interior gap to D. Between outside marks all separations are preserved; between the new merged point and any outside mark the distance is the old distance to R. Any new collision is between same-labelled interior marks or the two selected endpoints.
+* If the first input's label occurs only once and at least three inputs remain, all others carry the second label. Use the last two as the folding pair. Every other mark lies to their left. Such marks preserve distances to one another, and their distance to the merged point is the old distance to the nearer endpoint. In particular the sole opposite mark remains at distance at least d.
+
+The parity shift remains common after each fold, and merging decreases the number of marked input points. Stop with one point or two points of unlike labels. A single point x can be sent to the desired label y with crease x+y. For two points u<v of odd separation T≥d, use the crease (u+v−d)/2 to make their outputs differ by d with the smaller original input still smaller; the alternative crease (u+v+d)/2 reverses their order. Then fold at the smaller output to send them to the chosen 0,d. Thus a stack of at most m folds suffices if both labels occur.
+
+## Exact conditional escape
+
+For desired heights {0,d}, use the maximum-weight independent set in the bipartite conflict graph of opposite parity inputs at distance <d. Label that set with the parity-consistent 0,d prescription and apply the construction. Its hit mass attains the independent-set optimum (it cannot hit a greater mass, by necessity). The weighted cover flow is therefore exact over the class of arbitrary integer fold stacks, not merely over all parity-compatible Lipschitz walks. This supplies the finite minimax part of [the conditional relational escape test](https://github.com/eliottcassidy2000/abstract-structures/blob/bcf3e7844714d89681ffd33c64b9dc13bb912a20/abstract-concepts/gilbreath-relative-pair-escape-and-random-start-budget.md); the actual prime-prefix crease list is not an arbitrary stack. In particular the exact-history probability budget still does not settle the last surviving prime window.
+
+The midpoint merge preserves unlike-label distances, not distances within a label. This is the same distinction emphasized by the [named two-arc tile](https://github.com/eliottcassidy2000/abstract-structures/blob/f0f535770b0def05218aa29c3a64cf98a5296b31/research/shannon-gilbreath-sharp-quarter-scale-farey-carry-chambers.md) and the [rooted prime splice](https://github.com/eliottcassidy2000/math/blob/5c8947d9d6538cd7cdbb3084c526d8e7ecc118d7/research/shannon-gilbreath-one-broken-adjacency-unbounded-apex.md) in different models.
