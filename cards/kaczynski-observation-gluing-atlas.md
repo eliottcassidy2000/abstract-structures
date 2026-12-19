@@ -23,6 +23,8 @@ A card is a transferable operation with a scope limit, not a conjecture renamed 
 
 **Tree gauge versus chord.** [Y555 triflection comparison](https://github.com/eliottcassidy2000/math/blob/a3ba4157de135e72878977d99f8900081465bbe6/research/y555-triflection-toda-transfer-and-ramified-root-quotient.md): the normalized edge products allow one global diagonal unit gauge on a tree; a chord introduces the remaining cycle product. On the fixed rank-fourteen quotient at the Eisenstein prime, all scalar traces agree with an order-two comparison, while the marked kernel filtration forces order eighteen. [Universal multiarm Smith law](https://github.com/eliottcassidy2000/math/blob/b12a84fc2d29d06a776cfda8f922e79f9e2f1f64/research/toda-multiarm-coxeter-jordan-profile-at-every-eigenvalue.md); [individual affine marked periods](https://github.com/eliottcassidy2000/math/blob/4ae998b6dcaafe081d56cbaf3bd011bbd7890e0b/research/toda-affine-vertex-marked-clocks-at-every-modulus.md).
 
+**Open-leg Smith transport.** [Exact fixed-margin chunk theorem](https://github.com/eliottcassidy2000/math/blob/b018c57fe9d14b2ee18018de404ca1b42c4ee8d7/research/moonshine-general-open-leg-smith-via-chunk-transport.md) packs the maximum row/column p-power chunks at every scale in one named matrix. It gives all polarization surcharges; a separately optimal chart at each prime need not be globally cheapest. Scope: unrestricted allocation support and formal coefficients, not field-valued queries or a VOA reconstruction.
+
 ## Tournaments and circuits
 
 | Card | Operator to preserve | Scope or next test |
