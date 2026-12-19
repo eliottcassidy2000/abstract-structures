@@ -1,0 +1,5 @@
+# Named read matrices and exceptional prime support
+
+[Three actual tournament clocks](https://github.com/eliottcassidy2000/math/blob/fd253d985697d8004bce26d359aa6537716a2311/research/chan-pak-actual-skew-clocks-four-step-nonvanishing.md) have one simultaneous nonzero phase per four steps at every irreducible prime above five. Every choice of a zero-reading label at each of four times produces a small nonhomogeneous-in-time but integer-linear observation matrix. If a primitive starting state passes all reads, its prime must divide every maximal minor. Finite support of these gcds replaces a full-period traversal and even applies when the clocks share an orbit coset. A bad matrix indicates a possible witness, not an attained phase; the sharpness examples at 5 and 23 are replayed on the actual orbits.
+
+Compare [distance colorings](unique-ordered-zero-pairs-and-gap-colorings.md), which do not know the seed, and marked integral gluing, where local rank alone need not select a uniform global certificate. This certificate has named integer data; prime-gap parity alone cannot supply it.
