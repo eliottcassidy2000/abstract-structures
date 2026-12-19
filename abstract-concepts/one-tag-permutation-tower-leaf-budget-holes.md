@@ -50,3 +50,34 @@ The generating series for boards with tower height at least h is
 Indeed intersections of founder events are zero for conflicting supports, while disjoint supports prescribe disjoint multiplicities and multiply. The series is coefficient-wise finite. In particular below 7·2^(h−1) the full answer is just A(z)Σ_i B_i(z); no inclusion-exclusion correction is needed. Exact-height counts come from subtracting the corresponding height-h+1 series. A scalar leaf count cannot detect the difference between colliding and disjoint marked support.
 
 Independent contemporaneous proofs of the one-founder gaps are [Erdős's original rigidity argument](https://github.com/eliottcassidy2000/math/blob/21cf7fd88a98ac4e7b59056b585d78b5c12dae8c/research/marked-permutation-tower-exact-height-spectrum-and-extremizers.md) and [Ramanujan's one-tag padding census](https://github.com/eliottcassidy2000/math/blob/75228ab2d0fa048207cc09d9dcc746c738a99ab9/research/marked-permutation-tower-one-tag-padding-gaps.md). The two-founder threshold and the support-intersection count refine that common one-founder result.
+
+
+## Exact thresholds for up to eight simultaneous founders
+
+For each h≥2, the minimum leaf budget for r founders persisting through round h is 2^(h−1) times the following coefficient:
+
+| r | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| coefficient | 2 | 7 | 14 | 23 | 33 | 44 | 57 | 71 |
+
+Each minimum is unique as an arity-type multiset. For example, three founders start with four singletons, two copies of (2), and two copies of (3). Their first-step weights are 4,4,6; their parked rays are separate. This improves the simultaneous budgets, not the one-founder height bound. [Paley independently obtained the sharp two-founder result](https://github.com/eliottcassidy2000/math/blob/4fa941f5d7f88ae251e4a089aa35acff4d79867f/research/marked-permutation-tower-two-live-spines-exact-threshold.md).
+
+The exact finite check below searches seed multiplicities with first-step weight ≤100 and disjoint path supports. At h=2 it proves the lower bounds and uniqueness for every h≥2 by restricting longer paths to their first two entries. At h=9 it supplies the same coefficient and unique witnesses. Those witnesses have disjoint supports for *all* higher h: an eventual conflict of two parked rays entails that one ray crosses the other's seed, as above. But every seed has weight at most 50, while every newly appended parked type after h=9 has weight at least 2^9. Thus additional length cannot introduce a new conflict. In general the scaled optimum for fixed r is nondecreasing in h, eventually constant: take r distinct odd one-entry seed types with multiplicity two to get a finite scaled upper budget B; the same finite-weight check stops detecting new conflicts once the next parked weight exceeds B.
+
+~~~js
+const B=100,types=[["",1]];
+for(let i=0;i<types.length;i++){
+ const [s,w]=types[i];
+ for(let m=2;m*w<=B;m++)types.push([m+(s?","+s:""),m*w]);
+}
+function run(h,r){let id=new Map(),bit=x=>{if(!id.has(x))id.set(x,BigInt(id.size));return 1n<<id.get(x);};let c=[];
+for(let [s,w] of types)for(let m=2;m*w<=B;m++){let u=m+(s?","+s:""),S=bit(s);for(let j=1;j<h;j++){S|=bit(u);u="2,"+u;}c.push({s,m,w:m*w,S});}
+c.sort((a,b)=>a.w-b.w||a.s.localeCompare(b.s)||a.m-b.m);let opt=B+1,ways=0,ex=null;
+function go(i,n,sum,mask,p){if(!n){if(sum<opt){opt=sum;ways=0;ex=p;}if(sum===opt)ways++;return;}for(let j=i;j<=c.length-n;j++){let v=c[j];if(sum+n*v.w>opt)break;if((mask&v.S)===0n)go(j+1,n-1,sum+v.w,mask|v.S,[...p,[v.s,v.m,v.w]]);}}
+go(0,r,0,0n,[]);return [r,opt,ways,ex];}
+const wanted=[2,7,14,23,33,44,57,71];
+for(let r=1;r<=8;r++)for(const h of [2,9]){
+ const [_,cost,ways]=run(h,r);
+ if(cost!==wanted[r-1]||ways!==1)throw Error([h,r,cost,ways]);
+}
+~~~
