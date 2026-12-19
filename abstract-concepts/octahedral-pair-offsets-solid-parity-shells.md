@@ -1,0 +1,3 @@
+# Solid parity shells for octahedral pair offsets
+
+Three centered pairs of octahedral numbers convert their offset vector into a multiple of its squared norm. The cube, FCC and doubled BCC then give different exact norm sets. The all-odd BCC sheet gives an exception-free progression of actual positive representations within the radius bound. FCC and BCC combined lose exactly the one-odd offset shells among cubic hits; the three rotated one-odd cosets restore those labels. [Proof and scope](https://github.com/eliottcassidy2000/math/blob/e0a5bd7a33d1563ab54ae448291268bc17f85b20/research/pollock-octahedral-solid-parity-exact-paired-shells.md). The global choice of a center and a seventh term for an arbitrary target remains open.
