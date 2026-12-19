@@ -60,3 +60,34 @@ for(let h=0;h<=100000;h++)for(const P of profile(h)){
 }
 console.log(checks);
 ~~~
+
+## Sharpness at the native spacing
+
+The four-progression bound at spacing |C| is already sharp for a seed consisting of one occupied site at distance four from the origin. Use M=8. At length 81, starting residue 5, the far endpoint has residue 6 and the coarse displacement is h=10. Here C=−4, p_6−p_5=1, c_5=−1 and c_6=−2. The four exact count sets are:
+
+    00: 25,29,33
+    01: 27,31
+    10: 26,30
+    11: 24,28
+
+Each occupies a different residue modulo 4, so no fewer than four progressions of spacing 4 represent the spectrum. This is sharpness for the native spacing, not a lower bound for representations that mix arbitrary spacings. Radius four is the smallest seed radius that can force four distinct residue classes modulo its native spacing: at radius at most three, the possible |C| values are 0, 1, and 2. The latter statement follows by checking the eight reflection masks at M=4, and the magnitude is unchanged if the dyadic M is doubled. Complementing the center flips the sign of C.
+
+Append this check to the replay:
+
+~~~js
+function packet(mask,j,M,A,B){
+ let p=0,c=0;
+ for(let r=0;r<j;r++){const a=par(mask&A[r]);p+=a;c+=(1-2*a)*par(mask&B[r]);}
+ return [p,c];
+}
+{
+ const [M,A,B]=scan(4),mask=8,h=10;
+ const [p,c]=packet(mask,M,M,A,B);
+ const [p5,c5]=packet(mask,5,M,A,B), [p6,c6]=packet(mask,6,M,A,B);
+ const got=profile(h).map((S,j)=>[...S].map(d=>h*p+c*(h+d)/3+p6-p5+c6*(j&1)-c5*(j>>1)).sort((a,b)=>a-b));
+ if(c!==-4||JSON.stringify(got)!=="[[25,29,33],[27,31],[26,30],[24,28]]")throw Error(JSON.stringify(got));
+ const [M3,A3,B3]=scan(3);
+ const seen=new Set(Array.from({length:8},(_,x)=>Math.abs(packet(x,M3,M3,A3,B3)[1])));
+ if(String([...seen].sort())!=="0,1,2")throw Error("radius-three spacing");
+}
+~~~
