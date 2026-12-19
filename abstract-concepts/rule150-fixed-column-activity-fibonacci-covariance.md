@@ -22,3 +22,18 @@ For any shift m with v₂(m)≥log₂P, the time density on which the trace diff
     (2M/3)·2^(−v₂(m)).
 
 Indeed the shift preserves every lane. In active lanes the disagreement probability is the same as for g(q) and g(q+m/P). If d=v₂(m/P), the two valuations agree whenever q+1 is not divisible by 2^d. On the remaining event of probability 2^−d, exactly one valuation equals d; the excess J≥1 of the larger valuation is geometric with P(J=j)=2^−j. It is odd with probability 2/3. Averaging across the M active lanes proves the formula. Thus the very same integer M governs the high spectral levels and the mismatch under shifts with a large dyadic valuation. All statements are for the additive public-seed model only.
+
+## Exact activity averaged over a dyadic bank of distances
+
+For the singleton put M_x=wt(F_x(1+z)). If f_j denotes the ordinary integer Fibonacci sequence (f_0=0 and f_1=1), then
+
+    Σ_(0≤x<2^n) M_x = 2^(n−1)(f_(n+2)−1),     n≥0.
+
+Thus the exact average activity of a uniformly chosen distance in the bank is (f_(n+2)−1)/2. At every common high denominator 2^D, the mean column power is (f_(n+2)−1)/(9·2^D). For comparison, the corresponding mean number of Rule 90 lit offsets is (3^n−1)/2^(n+1), by summing Stern's elementary recurrence on this same half-open bank. The two means therefore grow at different rates, φ^n versus (3/2)^n.
+
+The weight computation needs three coordinates, not just the two individual weights. Write (A_x,B_x,C_x) for the weights of F_x(1+z), F_(x+1)(1+z), and their XOR. The doubling identities and disjoint even/odd degrees give the exact updates
+
+    (A_(2x), B_(2x), C_(2x))     = (2A_x, C_x, A_x+B_x),
+    (A_(2x+1), B_(2x+1), C_(2x+1)) = (C_x, 2B_x, A_x+B_x).
+
+For example in the first update the XOR of the two polynomials has even part F_(x+1)(1+z²) and odd part zF_x(1+z²). On summing over the bank, the difference of the B and A totals doubles each round from 1. If S_n and T_n are the totals of A+B and C, then (S_(n+1),T_(n+1))=(2S_n+2T_n,2S_n), with S_0=T_0=1. Therefore S_n=2^n f_(n+2); subtracting the difference gives the stated result. This uses the three-coordinate register of polynomial supports, not an identification between the operators in the time and distance directions.
