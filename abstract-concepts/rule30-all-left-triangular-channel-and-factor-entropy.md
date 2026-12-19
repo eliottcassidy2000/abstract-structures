@@ -1,0 +1,5 @@
+# An all-depth triangular channel on the left of an alternating Rule 30 center
+
+The [fixed-column induction](https://github.com/eliottcassidy2000/math/blob/93966dc227eca3efbd5d563290cba668d605d8a5/research/rule30-alternating-center-all-left-columns-triangular-readback.md) gives, at each left depth d≥1, an output phase that XORs the newest right sample with a Boolean function of k=floor(d/2) earlier samples. The selected phase is center-zero for odd d and center-one for even d. Fixing k initial bits is enough to invert it forward. One length-n output factor has at most 2^k length-(n+k) inputs, so the factor entropies match.
+
+The triangular property does not use the public singleton or even the no-adjacent-marks constraint. The singleton vacuum is required to exclude periodic right samples. Together the two tests show that **if its center eventually alternates, every fixed left column is already aperiodic on one of its phases**. They do not exclude aperiodic marks or center alternation. The newest-bit property is a recoverability result, not a positive-density mismatch bound.
