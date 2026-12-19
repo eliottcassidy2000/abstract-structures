@@ -1,0 +1,5 @@
+# Structured mass drift enables exact ratio recovery
+
+An exponentially small error from a dropped denominator can be a finite exact readout rather than independent noise. Compute the drift of the missing normalizer under the same transfer operator as the signed numerator. If the resulting profile is a quotient of finite exponential polynomials, multiply across; a real exponential-polynomial zero bound counts how many shared reads distinguish two profiles. This yields exact fault tolerance without a floating-point conditioning claim.
+
+[Secondary Rule 126 example](https://github.com/eliottcassidy2000/math/blob/a0930fd029d2bb6c52d76642155fafbbe64b960b/research/rule126-secondary-contact-exact-mass-aware-extrapolation.md): the normalized positive mass drifts with the same affine-in-depth law. Cross products have three exponential blocks of dimensions 3, 4 and 5. Twelve exact ratio samples identify the profile, and two further samples per arbitrary outlier suffice. The count is an upper bound, not a sharp minimum and not a result for independent dense noise.
