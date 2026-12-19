@@ -1,0 +1,5 @@
+# Compress forbidden factors before maximizing a rate
+
+An equality walk in the alternating-center Rule 30 product need not lift to the actual strip. An all-start failed trace can be trimmed from its left while fixing its final mark: survival is monotone under deletion. If deleting a complete gap from either endpoint restores a witness, every proper contiguous factor survives at that width.
+
+[Checked example](https://github.com/eliottcassidy2000/math/blob/e510a846c3a31c421924320485495d7bde5d8e83/research/rule30-width26-equality-walk-79-sample-width24-cut.md): 117 samples trim to 79 at width 24; deleting the first remaining gap leaves 269 terminal states. This one factor occurs inside four previously used long exclusions, so it can replace all four without enlarging the language. It complements the separately verified earlier 56-sample cut at width 26. Projection transfers these exclusions upward in width, not downward. A new rate needs a new graph certificate, and even a complete strip rate is conditional on the alternating center.
