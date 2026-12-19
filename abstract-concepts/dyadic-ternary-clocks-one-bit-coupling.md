@@ -1,0 +1,5 @@
+# Two count clocks can share one phase bit
+
+The [ternary wrapper theorem](https://github.com/eliottcassidy2000/math/blob/77ca333d87ad0b9945735b1b6fe8acac44b24d58/research/chan-pak-odd-wrapper-exact-ternary-clock-all-depths.md) gives exact eventual cycles on 3-adic valuation strata 1 (singleton start) and 2 (triple start). In each case every allowed residue occurs exactly once per period. The [joint clock](https://github.com/eliottcassidy2000/math/blob/6a395f8562a40f9cd2834aa3bf57d4bd4eecaa36/research/chan-pak-odd-wrapper-dyadic-ternary-parity-lock.md) shows that combining this with the dyadic cycle leaves exactly one parity lock: a distinguished binary bit tells the sign of the leading ternary digit. The rest is independent by the CRT on time indices because the two periods share only a factor of two.
+
+An unrestricted modular steering construction may choose both phases independently; this nested family cannot. Modular clocks do not give exact prescribed Hamilton-path counts or prime attainment.
