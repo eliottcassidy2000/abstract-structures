@@ -1,0 +1,9 @@
+# The one-punctured affine cube is universally optimal
+
+For rank d≥3 take all rows (1,z) with z in the binary (d−1)-cube, and remove any one row. The resulting integer bank of 2^(d−1)−1 rows survives any 2^(d−2)−2 erasures over Z. This gives an all-prime optimum whenever the binary lower bound is required. In rank five the answer to the six-erasure question is exactly 15 rows; any nine generate Z^5.
+
+**Upper bound.** For a nonzero coefficient vector over any field, consider the affine form a₀+Σ a_j z_j. If it has a nonzero slope, pair points across a coordinate with nonzero slope. At most one of the two evaluations in each pair is zero. A nonzero constant has no zero evaluations. Thus every nonzero form has at least 2^(d−2) nonzeros before puncturing, and at least 2^(d−2)−1 afterward. Removing fewer further rows cannot leave a nonzero form annihilating the survivors. The survivors therefore span over every prime field. Their integral row span is the full lattice: a proper full-rank sublattice would have index divisible by a prime.
+
+**Lower bound.** The [binary residual argument](https://github.com/eliottcassidy2000/abstract-structures/blob/6aa066543df142abc08a15fbcce09db70bacb62c/abstract-concepts/four-erasure-rank-four-universal-eleven-row-bank.md) gives length at least Σ_{i=0}^{d−1} ceil(D/2^i) for distance D. For D=2^(d−2)−1 the sum is 2^(d−1)−1. In rank five it is 7+4+2+1+1=15. The unpunctured bank is separately optimal at distance 2^(d−2) by the same calculation. The [nonzero homogeneous cube puncture](https://github.com/eliottcassidy2000/math/blob/c750a5a688ad44be6361db5654dd5387f68bbe68/research/hardy-universal-integer-erasure-bank-punctured-simplex.md) works at a different distance. Here the affine coordinate is essential to the smaller rank-five fixture.
+
+This is row synthesis for free integer lattices, not a Frobenius comparison.
