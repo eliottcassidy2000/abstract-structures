@@ -1,0 +1,5 @@
+# Rank-gap tails are chromatic exponents on ordered score graphs
+
+An ordered scalar score with distance-threshold conflicts gives each vertex a consecutive clique of later neighbors. The count C_k of conflicts joining ranks k apart is the tail of the distribution of sizes of those cliques. Successive differences give the exponents of the linear chromatic factors. The two extremal ranks of a clique also count every choice of intervening vertices, by a binomial transform. This adds a computable global invariant to the chord-palindrome rank oracle without listing its vertices.
+
+Do not transfer this to arbitrary tournament comparisons: a linear score and a single threshold are the crucial antecedents. Do not confuse the invariant with pruning: two disjoint odd paths and two disjoint even paths can have the same rank histogram but need different deletions. [Proof, finite examples, and the large compressed factorization](https://github.com/eliottcassidy2000/math/blob/733cadb119156fef700f16f3952e0a8848d0dac5/research/chord-palindrome-conflict-chromatic-histogram.md).
