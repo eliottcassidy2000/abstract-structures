@@ -32,3 +32,18 @@ for(const [p,k] of [[3,3],[5,3],[7,3],[11,2],[13,2],[19,2]]){
  if(String(A)!==String(B))throw Error(p);
 }
 ```
+
+## The named center reverses the conclusion
+
+The twin valuations are maximally anti-aligned at a shared center, not identical there. Indeed g(a)−f(a)=5(a+1). A common prime p≠5 would force a=−1 mod p, then f(−1)=25 forces p=5, a contradiction. At 5 they have identical valuations: both are 2 for a≡−1 mod 5, both zero otherwise. Consequently
+```
+gcd(Q_g(a),Q_b(a)) = 100 if a≡−1 mod 5, and 4 otherwise.
+```
+This holds at even as well as odd centers, although their 2-adic laws need not agree on even centers.
+
+For a precise inference test, choose the label g or b fairly and pick a uniform odd center modulo a finite odd prime-power bank together with parity. If the observer sees only the norm valuations, the identical marginal laws give exact optimal accuracy 1/2. If the observer also sees the center's digits, every coordinate with a positive valuation at p≠5 can distinguish the two candidates and the only ambiguous centers are those at which neither norm is divisible at each such p. The optimal accuracy is therefore
+```
+1 − (1/2) ∏_{p in the bank, p≠5} (1 − 2ρ_p),
+ρ₃=1/3, ρ₇=1/7, ρ_p=2/p at other split primes, and ρ_p=0 at remaining primes.
+```
+Here the precise test is whether the two candidates' valuation vectors differ at that **known** center, not just whether the observed vector has a positive digit. If only one candidate is divisible, observing a zero distinguishes them just as well. Reading more powers of the same prime does not improve this accuracy. Every factor is positive, so no finite bank gives worst-case identification even after preserving the named center. This name-versus-law distinction is the same one that makes a CRT mixed-hole count insufficient for the identity of the surviving holes; it does not identify the two mathematical problems.
