@@ -17,3 +17,13 @@ Two bookkeeping points make the reduction exact:
 The resulting optimum is exactly 7tau+11m−6q>0. It is at most 11m+q iff tau=q, i.e. the original instance has an exact cover. All capacities are constant, all additions are polynomial in m, and the sum is checkable from an assignment, so the corresponding threshold question is NP-complete.
 
 The combinatorial separation is between pairing leftover slots (scale two) and deciding which compulsory rows receive none of their three shared slots (scale four). The auxiliary books are used only to expose that second term, not as evidence about an Erdős extremal problem.
+
+## Full-loss strengthening: a parity-surplus pad
+
+The capacity-eight board above also reduces exact cover to minimizing the **whole** binary loss on a compulsory cover, after a different pad. Keep the same seven copies of the original board; replace the four-page-book pads by m copies of this auxiliary board: eight compulsory seven-name rows sharing one common name, with the other six names of each row private. It has 49 names, hence cover excess one. Regardless of which row gets its common name, the vacancies are seven ones and one zero. Thus each copy adds one to s, seven to the number o of odd vacancies, zero to the floor sum at D=4, and zero to that at D=8.
+
+The scale-two summand is max(0,(s−o)/2), since all vacancy sizes sum to 7s. Originally s=3(m−q)≤3m. The padding shifts s−o by −6m, so the scale-two summand is now zero at *every* assignment. No vacancy anywhere exceeds three, so the scale-eight term is always s=4m−3q. The padded scale-four argument is strictly positive: at the optimum it equals 7tau+m−6q≥m+q, and all other assignments only increase it. Therefore the exact minimum of the full loss is
+
+    7tau + 5m − 9q.
+
+It is at most 5m−2q exactly when the input has an exact cover. This is stronger than the summand separation: the cover in the new instance is forced by private names, and scale two has already been made identically free. Neither choosing the actual cover nor trading off two variable digit costs is necessary for the hardness.
