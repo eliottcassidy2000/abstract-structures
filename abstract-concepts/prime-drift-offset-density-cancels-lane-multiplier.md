@@ -1,0 +1,5 @@
+# Counting eligible offsets cancels the per-lane sieve multiplier
+
+For a short prime interval tracking a pitch D with bounded cumulative drift, the prime count per primitive offset has a D/φ(D) multiplier. The *interval* of possible offsets has only a φ(D)/D fraction of primitive classes, up to its divisor discrepancy. Count those classes before summing; the multipliers cancel. Nonprimitive offsets can contribute only prime divisors of D, even across all lanes when fitted primes are distinct. [Finite inequality and logarithmic drift conclusion](https://github.com/eliottcassidy2000/math/blob/67943e35b07081b4dce6375255287ab75bfdc411/research/gilbreath-prime-lane-drift-coprime-offset-cancellation.md).
+
+This is the same distinction as in [whole-block admissibility](https://github.com/eliottcassidy2000/abstract-structures/blob/77c4b6ab3b87deb892e50f846aa84e7e4e594e99/abstract-concepts/prime-pitch-block-selection-by-omitted-residue.md): the carrier being counted changes the arithmetic. For an arbitrary sparse set of drift offsets, keep the exact count of primitive classes instead of substituting the interval density. Neither result yields a proof of Gilbreath.
