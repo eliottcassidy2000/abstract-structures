@@ -1,0 +1,13 @@
+# Wired polarization at bounded cycle rank, with the prime in binary
+
+The [bounded-cycle-rank digit program](euler-voa-wired-polarization-cycle-rank-carry-dp.md) may enumerate p^g choices of a digit vector at each step, making its original bound polynomial only for fixed prime p. This enumeration is not necessary: for fixed cycle rank g, the algorithm is polynomial also in log p. This is distinct from fixed treewidth, where [two shared rows already give a Subset Sum obstruction](https://github.com/eliottcassidy2000/math/blob/d16f2f0c97567668572ef6fc54f545d434eddb1d/research/moonshine-wired-polarization-treewidth-two-subset-sum.md).
+
+At a given state and digit level, write each scored cell's pre-division value as b_e+σ_e·z, where z∈{0,…,p−1}^g is the next digit vector, b_e includes the constant digit and incoming carry, and the signed coefficient vector σ_e is its list of fundamental-cycle incidences. The unscored bounds have the same affine description. Every candidate next carry c_e is the integer floor of that pre-division value divided by p: there are O(g+1) possibilities per output. Each equality to a proposed carry is precisely
+```
+p c_e ≤ b_e+σ_e·z ≤ p(c_e+1)−1.
+```
+The joint profiles are cells (including boundary faces as necessary) of O_g(|E|+g) threshold hyperplanes, hence there are polynomially many for fixed g. Enumerate those with integer representatives by taking the outputs one by one: extend only a feasible partial profile and run [Lenstra's fixed-dimensional integer feasibility test](https://pub.math.leidenuniv.nl/~lenstrahw/PUBLICATIONS/1983i/art.pdf) on its accumulated inequalities and the digit box. At each prefix the same hyperplane bound applies, so this uses polynomially many feasibility tests, each with binary encoded coefficients. This algorithm needs no factoring and takes the prime as given.
+
+For one feasible profile the digit score is independent of the chosen representative: it is the sum over scored cells of b_e+σ_e·z−pc_e, and Σ_e σ_e=0 because the total cell volume is fixed under each signed cycle. Thus each profile gives one well-defined transition cost. The previous bound on reachable states across levels then finishes the minimum-loss dynamic program. Its input size includes log p and the log sizes of the margins. Applied blockwise it also works when the maximum cycle rank of a block is fixed but the total rank is unbounded; the known cut-leg multinomial charge is evaluated by ordinary factorial valuations.
+
+This is an algorithm for named incidence and tensor coefficient precision, not for an unmarked tensor or a field-theory construction.
