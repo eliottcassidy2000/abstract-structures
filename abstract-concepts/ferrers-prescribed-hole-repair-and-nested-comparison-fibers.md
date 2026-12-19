@@ -1,0 +1,5 @@
+# Ferrers hole repair and independent comparison fibers
+
+In the binary AND comparison bank, a nonempty positive mask leaves independent free bits for every mask exactly when the row neighborhoods are nested: an incomparable pair gives an induced two-edge matching, one to read positive and one to leave coupled. A missing comparison at depth d forces d disjoint witness repairs. Deletions alone give d+1 minimal repair words; adding chords yields d extra choices, without lowering the minimum cost. A minimal chord repair needs exactly one chord immediately above the diagonal. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/29f415e81049ddecd8ebc3659dafe0136ac62a87/research/gilbreath-ferrers-prescribed-hole-minimum-repair.md).
+
+The common mechanism is disjoint witness packing for a lower bound, then overlapping witnesses to force an ordered transition. It is not a statement about prime realization or how a cellular automaton evolves; a geometric read bank and an actual time evolution need different certificates.
