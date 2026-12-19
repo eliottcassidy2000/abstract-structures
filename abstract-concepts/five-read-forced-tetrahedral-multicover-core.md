@@ -1,0 +1,3 @@
+# Forced tetrahedral core of a five-read nesting obstruction
+
+**Carrier:** a family of distinct masks on five named reads. Any failure of demand-one to demand-two optimal nesting forces the same six-mask tetrahedron, with a uniquely determined outside read and partner. Twelve compatible masks can be added independently. **Preserves:** the unique optimal two-set and four-set, and their nonincidence. **Scope:** abstract coverage, not prime realization. [Proof and classification](https://github.com/eliottcassidy2000/math/blob/8f392f3b22e756f442051c0363629cf4609deb34/research/heraclitus-five-read-multicover-obstruction-classification.md).
