@@ -12,6 +12,8 @@ Each triple specifies append, depth, and binary place. Compare the fixed eight-p
 | 2 | One flagged erasure | 6 |
 | 3 | Two flagged erasures, or one wrong report | 9 |
 | 4 | Three flagged erasures, or one erasure and one wrong report | 10 |
+| 5 | Four flagged erasures, or two wrong reports | 12 |
+| 6 | Five flagged erasures, or two wrong reports and one erasure | 13 |
 
 The lower bounds hold for arbitrary fixed Boolean reports of the eight bits, under the **uniform packet condition**: the reports must separate every possible translated pair (u,u+m) for each forbidden discrepancy (m). No claim is made against a nonlinear lookup designed only for a single known clean color word, or a packet reading other addresses. The linear upper bounds distinguish the translated pairs automatically.
 
@@ -85,4 +87,27 @@ return [false,true].map((r,i)=>{
  return {robust:r,patterns:L.size,peak:x.peak,reports:rows,physical:weight(touched)};
 });
 })());
+```
+
+## Nonlinear saving at distances five and six
+
+The 32-clique also gives a radius-two packing obstruction at length 11: its 32 balls would need 32·(1+11+55)=2,144 words, more than 2,048. Thus distance five requires at least 12 bits; deleting one coordinate from a distance-six packet gives at least 13 for distance six.
+
+For matching constructions, shorten the [Nordstrom–Robinson code](https://archive.dimacs.rutgers.edu/TechnicalReports/abstracts/1993/93-49.html) on three coordinates. We obtain 32 codewords of length 13 and distance six, and length 12 and distance five after deleting one further coordinate. Encode the original five-report value by its index in either codebook. This uses no new physical addresses. In the one-missing-primality model, both numbers are one below the [exact XOR-only costs](https://github.com/eliottcassidy2000/math/blob/189f1fbbafb4c2741f2617c95a9dc95c80ea2851/research/riemann-gilbreath-seven-row-eight-address-distance-ladder.md), so genuine nonlinearity helps at these two distances.
+
+The following checks the constructed codebook directly using the [octacode description by Sloane](https://neilsloane.com/doc/Z4.html). Encode an integer (x) from 0 through 31 as `nr[x]` for distance six, or `nr[x]>>1` for distance five. All reports are fixed Boolean functions of the same physical bits.
+
+```js
+const weight=x=>{let w=0;for(;x;x&=x-1)w++;return w;};
+
+const gray=[0,1,3,2], poly=[3,1,2,1], nr=[];
+for(let m=0;m<256;m++){
+ const z=Array(8).fill(0);for(let i=0;i<4;i++)for(let j=0;j<4;j++)z[i+j]=(z[i+j]+((m>>(2*i))&3)*poly[j])&3;
+ z[7]=(-z.reduce((u,v)=>u+v,0))&3;
+ const v=z.reduce((w,a,j)=>w|(gray[a]<<(2*j)),0);
+ if(!(v&7))nr.push(v>>3);
+}
+function mindist(words){return Math.min(...words.flatMap((w,i)=>words.slice(0,i).map(v=>weight(w^v))));}
+if(nr.length!==32||mindist(nr)!==6||mindist(nr.map(x=>x>>1))!==5)throw Error("octacode shortening");
+
 ```
