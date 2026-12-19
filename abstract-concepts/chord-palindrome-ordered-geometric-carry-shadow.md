@@ -1,0 +1,3 @@
+# Ordered carry shadow with a terminal correction
+
+[Proof and exact replay](https://github.com/eliottcassidy2000/math/blob/3e967674246b68c9ec2c6745ff0b1fc8544187fd/research/chord-palindrome-macroscopic-geometric-carry-shadow.md). A long binary carry does not produce one isolated large chord gap. One marked side is a geometric ladder as the lexicographic successor or predecessor moves a single bit through the carry. The extreme q-moment tilted carry has linear length and the approximation is uniform through the final rung, where the leading factor is 3/4 of the geometric extrapolation. Histograms discard both the side and this ordering. No Chan–Pak attainment follows.
