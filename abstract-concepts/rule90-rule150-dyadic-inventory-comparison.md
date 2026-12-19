@@ -31,3 +31,33 @@ There is also a moving quadratic boundary inside the Rule 150 surface. Taking th
     F_150(x,y)=xy+1/3+(y−1)²−[(3−x)m−m²].
 
 In this rectangle the formula is continuously differentiable across x+2y=5, but the time curvature falls from 4 to 2 across that line. The curvature change is the scaled form of the exact count of missing new words per row. These comparisons are of additive spatial inventories only.
+
+## An exact finite identity before scaling
+
+For every T≥0 and k≥4T+1 the finite counts obey
+
+    2 C_150(k,T) − C_90(k,T) = (T+1)(k+T)+1.
+
+To prove it, write each count as (T+1)k+b_i(T). The two linked interceptor formulas give b_90(T)=2b_150(T)−T(T+1)−1 by direct substitution, including the trivial T=0 row. This eliminates the dyadic phase completely from the signed combination.
+
+It also eliminates the whole-row placements from an exact comparison of clipped words. Both orbits have full rows of distinct widths 2t+1. Their common full-placement contribution, including the zero word, is (T+1)k−T(T+1)+1. Let X_i count the remaining words at this width, so X_i keeps only words never obtained as a placement of any full row through T. Then
+
+    2 X_150 − X_90 = 2 T(T+1).
+
+No individual word matching is asserted; the identities compare cumulative cardinalities. In the continuum wide regime one obtains 2F_150−F_90=xy+y². The positive gap normalized by y² ranges from 2/3 to 3/4 as y varies from 1 to 2: the maximum is at y=4/3, not at either dyadic boundary. For finite counts as T→∞ and any widths k≥4T+1 this gives sharp liminf 2/3 and limsup 3/4 for (C_150−C_90)/T², by choosing T along the corresponding dyadic phases.
+
+### Direct replay
+
+~~~js
+for (let T=0;T<=48;T++){
+ const k=4*T+1, mask=(1n<<BigInt(k))-1n;
+ const A=[new Set([0n]),new Set([0n])];
+ let R=1n,S=1n;
+ for(let t=0;t<=T;t++){
+  for(let x=R<<BigInt(k-1);x;x>>=1n) A[0].add(x&mask);
+  for(let x=S<<BigInt(k-1);x;x>>=1n) A[1].add(x&mask);
+  R^=R<<2n; S^=(S<<1n)^(S<<2n);
+ }
+ if(2*A[1].size-A[0].size!==(T+1)*(k+T)+1)throw Error(T);
+}
+~~~
