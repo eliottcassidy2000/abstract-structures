@@ -36,3 +36,58 @@ For a literal upper certificate, augment the stated base set by its final vertex
 * 19 second: (0,1,2,3,4,5,6,14,16) + 18.
 
 One can replay by iterating all k-subsets, using integer Bareiss determinants of the complement matrix, then adding the displayed column pair and reducing modulo 2 or 5. This is the exact quantifier distinction between changing the marked bank with the prime and keeping one name set throughout. It concerns finite labeled paths and moments, not a structural proof of the Chan–Pak realization conjecture.
+
+## Exact replay
+
+```js
+function survey(row) {
+ const n=Math.round((1+Math.sqrt(1+8*row.length))/2),k=n>>1, T=Array.from({length:n},()=>new Uint8Array(n));
+ let p=0;for(let i=0;i<n;i++)for(let j=i+1;j<n;j++){T[i][j]=+row[p++];T[j][i]=1-T[i][j];}
+ const twos=[]; const C=[],R=[],a=new Int32Array((k+1)**2),W=k+1,hist={},mins=[];
+ function det(){
+  for(let i=0;i<W;i++){a[i*W]=1;for(let j=0;j<k;j++)a[i*W+j+1]=T[R[i]][C[j]];}
+  let prev=1;
+  for(let i=0;i<W-1;i++){
+   let q=i;while(q<W&&a[q*W+i]===0)q++;
+   if(q===W)return 0;
+   if(q!==i)for(let j=i;j<W;j++){let t=a[i*W+j];a[i*W+j]=a[q*W+j];a[q*W+j]=t;}
+   const z=a[i*W+i];
+   for(let r=i+1;r<W;r++)for(let j=i+1;j<W;j++)a[r*W+j]=(z*a[r*W+j]-a[r*W+i]*a[i*W+j])/prev;
+   prev=z;
+  }
+  return Math.abs(a[W*W-1]);
+ }
+ function go(i){
+  if(i===n){const d=det();hist[d]=(hist[d]??0)+1;if(d===1&&mins.length<2)mins.push(C.slice());if(d===2&&twos.length<30)twos.push(C.slice());return;}
+  if(C.length<k){C.push(i);go(i+1);C.pop();}
+  if(R.length<W){R.push(i);go(i+1);R.pop();}
+ }
+ go(0);
+ function rank(J,p,both){
+ const V=both?[Array(n).fill(1)]:[];
+ for(const j of J){V.push(Array.from({length:n},(_,i)=>+(i===j)));V.push(Array.from({length:n},(_,i)=>T[i][j]));}
+ let r=0;
+ for(let j=0;j<n;j++){
+ let u=r;while(u<V.length&&V[u][j]%p===0)u++;if(u===V.length)continue;
+ [V[r],V[u]]=[V[u],V[r]];
+ let g=1;while(g*V[r][j]%p!==1)g++;
+ V[r]=V[r].map(x=>x*g%p);
+ for(let i=r+1;i<V.length;i++){let z=V[i][j];V[i]=V[i].map((x,l)=>(x-z*V[r][l]+p*p)%p);}
+ r++;
+ }return r;
+ }
+ let extra;
+ for(const J of (n===15?twos:mins))for(let j=0;j<n;j++)if(!J.includes(j)&&rank([...J,j],n===15?2:5,false)===n)extra=[J,j];
+ return {n,hist,mins,extra};
+}
+const rows=[
+  "111111100000001110001111000100111010011101101011101010011101000100111010010111110100010110001011001010101",
+  "111111100000001110001111000100111010011110100111100110101101001000111001010111110100100110101011001010101",
+  "111111111000000000111100001111100000110110011000111100011000111110110111010110011101010110011010110001011000011011011110101100101010110000111011001010100110001011000011101",
+  "111111111000000000111100001111100001101010010010111110101001011101110111011000110111010111010100110001011101001011011011101100101010110010011100100110100101110011000011101"
+];
+const got=rows.map(survey);
+if(got.some(r=>!r.extra) || got.map(r=>r.hist[1]??0).join()!=="0,0,3420,3615" ||
+   got.map(r=>r.hist[0]??0).join()!=="672,672,0,1860" ||
+   got.slice(0,2).some(r=>r.hist[2]!==938||r.hist[3]!==168))throw Error("census");
+```
