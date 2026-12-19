@@ -1,0 +1,3 @@
+# The Rule 126 seam permits triples but not four equally spaced hits
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/386e91ec541faba014b3564cd70c266033b764b7/research/fermat-rule126-global-fixed-column-four-progression-obstruction.md). The cone forces the last two terms of any live three-term progression to lie in the same reset block. A crossing triple can only begin in the immediately previous block, with final block length at most twice the column radius. In a candidate four-term progression the earlier offset gains just a high bit, which cannot alter any of the pairwise Gray conflicts. Thus the within-panel obstruction extends globally. Scope: Rule 126's fixed single seed, not Rule 30 or Gilbreath.
