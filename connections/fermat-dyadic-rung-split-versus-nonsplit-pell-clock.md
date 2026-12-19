@@ -1,0 +1,3 @@
+# Higher dyadic constraints can disappear on one local branch
+
+In the [Pell +3 offset](https://github.com/eliottcassidy2000/math/blob/aef834703fcbba13096cb9c82e39672c09a753aa/research/fermat-erdos935-offset-three-higher-dyadic-split.md), changing the sign and shifting the period at a nonsplit prime lift any even-index hit to an index divisible by any prescribed power of two. The 2-primary norm-one component there has order four. At split prime 97 the first even constraint holds, the next fails, and the actual hit classes are 2,22,26,46 mod 48. The common screen is not one scalar phase; the odd-order component remains a separate orbit check.
