@@ -1,0 +1,3 @@
+# Larger-endpoint charging preserves carry direction
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/32f147746b43f9a85afcdcd3b57710241ba35730/research/chord-palindrome-fixed-lag-mixed-moments-geometric-correlation.md). Assign a two-gap product to the gap with larger magnitude and tilt by its combined moment power. The remaining ratios are bounded by one; the nondominant side either vanishes or points above the charged gap and is excluded. The marked geometric ladder then supplies factors 2^(−ku) and 2^(−kv) in the two sectors. Equal powers can erase the directional distinction. Code-gap statistic only, no Chan–Pak attainment.
