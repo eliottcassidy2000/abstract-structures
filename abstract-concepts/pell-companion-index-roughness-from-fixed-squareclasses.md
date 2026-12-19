@@ -1,0 +1,3 @@
+# Factor an index obstruction before testing its prime kernel
+
+[Classification](https://github.com/eliottcassidy2000/math/blob/ca2a1942ce7283a8499fe1877e4c979b38d18002/research/heraclitus-erdos935-twice-prime-kernel-one-remaining-pell-rail.md) and [index roughness](https://github.com/eliottcassidy2000/math/blob/cb3dc9e231e116806451dd713d5a3182e34f3ce4/research/heraclitus-erdos935-pell-companion-index-roughness.md). Chebyshev composition splits the companion into an earlier term and a quotient whose common primes divide the removed index prime. A one-prime output forces one branch into a fixed squareclass. Each such branch gives a fixed genus-one or hyperelliptic integral-point test, so bounded prime support and moving prime support have different obstructions.
