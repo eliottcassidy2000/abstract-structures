@@ -25,3 +25,13 @@ All displayed pairs distinguish the first positive hot depth. The unrestricted p
 ## Finite primality audit
 
 For each word form its cumulative ordinary offsets O. Start with residue 1 mod 2. Lift successively through primes 3,5,7,11,13,17,19,23,29,31,37; keep a residue precisely when every required site is nonzero modulo the added prime and the least representative plus the span is <=10^14. Iterate the resulting progressions, discarding starts <=199, and filter at primes 41 through 199. For each remaining start, test all sites for a base-two strong witness. The audit totals are given above. All arithmetic for translations is below 2^53; use exact integers for modular exponentiation. Every removal is justified by a proper divisor or compositeness witness, so no assertion that probabilistic primality alone proves primality enters the bound.
+
+## Extension through the quadrillion
+
+The identical four words are excluded when the last required prime is at most **10^15**. The four rows here are in the same order as the table above. Starts through 499 were checked separately by trial division and contain no full tuple. For larger starts the same residue lift through 37 suffices:
+```
+through 199: 71285, 71805, 71969, 71698
+through 499: 4018, 3924, 3974, 3999
+base-two strong compositeness witnesses: 4018, 3924, 3974, 3999
+```
+A faster but equivalent audit uses at most 135 possible stride indices k for each residue x_0 after 37, with x=x_0+k·7420738134810. For a further prime p and each value of x_0 mod p, precompute the bit mask of allowed k (all required sites remain units). Intersect the masks for 41 through 79 before iterating surviving indices; check the resulting starts through 499 and then apply the strong compositeness test. The small-start check and the comparisons x+118<=10^15 and x>499 are made on the actual translated integers, not on residues. The counts through 199, 499 and the last witness count are before imposing consecutiveness, which proves the same width-18 recovery result through 10^15.
