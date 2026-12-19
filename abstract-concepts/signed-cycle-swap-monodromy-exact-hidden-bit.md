@@ -1,0 +1,3 @@
+# Swap monodromy: an exact hidden bit
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/dc0b45e1100d09143e34ff7d0ba304f35601d1a0/research/heraclitus-signed-cycle-double-cover-marked-fiber-product.md). Doubling a marked scalar strip gives precisely the parity-compatible pair of signed reads, though the parity mismatch sequence can resist an additive section. With a two-register swap, the read map is (x,z) ↦ (x+z,x−z) after a cyclic position shift. Its kernel is the doubled scalar module's 2-torsion, nonzero exactly when n/gcd(2m,n) is even. The same parity agreement ensures existence but not uniqueness. This is local cyclic arithmetic, not absolute-shtuka descent.
