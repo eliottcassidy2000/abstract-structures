@@ -27,3 +27,15 @@ Use a state vector of the (d) heights. Discard cold-to-cold paths. For each hot 
 ## Where this meets the prime conjecture
 
 The statement is an exact sufficiency test for a **genuine** recurrent binary guard of an already recorded boundary strip; it even tolerates arbitrary gaps between guard pulses. To apply it to all primes still requires producing that guard on the actual half-gap array, and certifying the distinguished leading entry through its entrance transient. A fit to a periodic or sparse reference sequence is not enough. The new gain is removal of a periodicity, density, and bounded-gap requirement *after* a genuine binary guard exists.
+
+## Actual primes supply recurrence automatically, if a column becomes binary
+
+[D. K. L. Shiu, *Strings of Congruent Primes*](https://doi.org/10.1112/S0024610799007863) gives arbitrarily long strings in each of the two odd classes modulo 4. Thus the mod-4 prime-sign sequence is not eventually periodic: a periodic tail with arbitrarily long constant runs must be constant, but both types of run occur arbitrarily far out. Top-row **half-gap parity** is the adjacent XOR of those signs. If it were eventually periodic of period (P), the signs would be eventually periodic of period dividing (2P), by summing the parity over (P) steps. So the parity suffix at every fixed start is not eventually periodic.
+
+The time trace down that column is the mod-2 Pascal transform of the suffix. If (S(X)) is the suffix generating series and (T(X)) is the time-trace series, then over `F_2`
+```
+T(X) = S(X/(1+X))/(1+X).
+```
+The transformation is an involution. It carries rational series to rational series, and over a finite field rationality of a binary series is equivalent to eventual periodicity. Hence **the time-parity trace in every fixed column of the true prime half-gap array is not eventually periodic**. In particular it supplies infinitely many 1s and 0s.
+
+Consequently, to cool a whole finite prefix eventually, it is enough to find **one column at or to the right of it that eventually stays binary**. No separate arithmetic estimate on the recurrence or spacing of the binary pulses is needed. The theorem above propagates that binary state across the finite prefix. Once its leading half-gap column stays binary, the original prime-2 wall ultimately becomes 1 even if it entered this stage at a larger odd height: a 1-bit half-gap pulse subtracts 2 until height 1, and 0/1 drivers then preserve 1. This is only a reduction of the eventual-wall question. Existence of the eternally binary column, a bound on when it starts, and the finite early checks for Gilbreath's original claim are not supplied by Shiu's theorem.
