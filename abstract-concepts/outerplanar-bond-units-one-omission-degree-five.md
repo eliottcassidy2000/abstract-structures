@@ -28,3 +28,24 @@ Take t=ζ₁₁+ζ₁₁⁻¹ in the maximal real subfield. Its polynomial is t�
 The 45 pair differences have norms of absolute value one (22 positive, 23 negative in the listed later-minus-earlier order). To replay, form the 5×5 integer matrix by multiplying the difference by successive powers t^j and reducing modulo the displayed monic polynomial; take its determinant. This determinant was verified by fraction-free elimination, independent of the small coefficient search used to find the marks.
 
 For each block, choose as many of these marks as its longest boundary requires, sort them at the distinguished real embedding, and take the cyclic differences with the resetting difference at the attachment toward the root. Two disjoint connected shores cannot alternate on an outerplanar boundary, so these intervals exhaust the block bond tests. A bond splits just one block, and the balanced charges from the other blocks cancel. Use the same K and marks for all blocks. The commuting lifts ζ₁₁↦ζ₁₁^p for p≠11 restrict to the real subfield. Every bond sum is a unit in the ring of integers, so it also survives at the omitted place itself. This is an exact finite arithmetic model with a single lift omitted, not a construction of Frobenius descent with all lifts or an absolute shtuka.
+
+
+## The same optimum reaches size 11 and saturates this field
+
+Use the following eleven marks in the same basis:
+```
+0 0 0 0 0
+1 0 0 0 0
+2 2 -1 -1 0
+2 1 -2 -1 0
+2 0 -1 0 0
+2 -1 -1 0 0
+1 2 -1 -1 0
+1 1 -1 -1 0
+1 0 -1 0 0
+1 -1 -1 0 0
+1 -2 -1 2 1
+```
+All 55 later-minus-earlier differences have integral determinant +1 (28) or −1 (27), independently checked by the 120-term permutation determinant. Their reduction at the place over 11 sends t to 2 and the listed marks to 0,1,5,10,9,7,4,2,8,6,3. Thus they exhaust the residue field there. In particular this field's Lenstra constant is **exactly 11**, not merely at least 10. The preceding quartic obstruction is independent of the block size once it is ≥8, so the one-omission degree-five minimum holds for largest blocks of every size 8–11. No claim is made about other fields at size 12.
+
+There is one more exact separation for this minimum-degree model: if an allowed collection of lifts must preserve positivity of the whole original bond bank under *every composition* at the fixed chosen embedding, then the image subgroup in the cyclic group of order five must be trivial. Any nonidentity generates the group; that would make the cyclic graph's three-bond additive triangle totally positive, impossible by the norm obstruction. Thus the positive-preserving primes have density 1/5 (the completely split primes), while the unit-only Frobenius bank omits only 11. This is the prime-degree specialization of the [positive-orbit subgroup law](https://github.com/eliottcassidy2000/math/blob/eab3aff6bc19b6a2fc11a4fdfab631083b1c6db5/research/graphic-unit-marks-global-frobenius-density-and-positive-orbit.md).
