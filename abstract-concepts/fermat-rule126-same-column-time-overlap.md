@@ -1,0 +1,3 @@
+# Dyadic reset: joint time overlap versus fixed column
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/79f84529acdebfafe0b6e638fc47f8ceb882d3a4/research/fermat-rule126-stationary-dyadic-time-overlap.md). In the fixed Rule 126 reset panel both time rows share a reflection, so fold their joint live set after counting. The carry and borrow for a named lag give a four-state machine. Lag one and even dyadic lags have distinct exact aggregate survival, tending to one half and one third respectively, while the origin has no positive within-block overlap. Distinguish a full symmetry of each support from the first-order margins and from a fixed read. Rule 30's inherited-clock decomposition lacks the reset needed to apply this count.
