@@ -1,0 +1,5 @@
+# Repeated consecutive-prime shapes: border, wheel, phase
+
+For a fixed gap word, an overlapping translate can start only at an endpoint with an equal suffix/prefix. On a prime wheel, repeated translates at stride s≠0 mod ℓ leave exactly Σ(d−k)_+ residues after k copies, where d ranges over the cyclic spacings of normalized endpoints A/s mod ℓ. For a common golden carry chamber of width δ<1/2, the surviving phase mass is (δ−(k−1)||s/φ||)_+. This uses the whole chamber-gap distribution, not just its minimum. The two local masses multiply for a fixed finite wheel; real prime adjacency is separate.
+
+The twin-sandwich quartet offsets 0,2,6,8 may overlap at stride 6 by border, but mod 5 forbids any second copy above 5. Offsets 0,4,6,10 attain the sharp two-copy cap on the consecutive primes 97,101,103,107,109,113. [Proof and exact replay](https://github.com/eliottcassidy2000/math/blob/84bf91a349c27249b3794709b8230759e1644ade/research/weil-gilbreath-overlapping-prime-shapes-cyclic-clump-law.md).
