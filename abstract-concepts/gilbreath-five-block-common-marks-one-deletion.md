@@ -67,3 +67,65 @@ const C=[...grouped].map(([h,Y])=>({h,n:Y.size,...check(Y)}));
 
 if(C.length!==38 || C.reduce((n,t)=>n+t.count,0)!==285147250 || C.some(t=>t.out.length)) throw Error("census");
 ```
+
+## Two-deletion extension
+
+The same 38 common mark sets still exclude all starts through **10³³** after any two common marks are dropped, even if selected after observing the start. Store an ordered pair of distinct hit IDs (order immaterial for the union), or a rejection sentinel on the third distinct hit. A prime that by itself hits three distinct marks can reject immediately. At primes through 191 the replay leaves no start and processes 1,235,892,740 candidate/progression pairs before the final sieves. This gives a smaller start range with one extra adversarial deletion; it is not a two-deletion result through 10³⁶.
+
+Exact replay: retain the literal X and input declarations from above and replace the code beginning with const P by:
+
+```js
+const P=Array.from({length:190},(_,i)=>i+2).filter(p=>{for(let i=2;i*i<=p;i++)if(p%i===0)return false;return true;});
+const B=10n**33n;
+function insert(x,k){if(x<0)return -1;const a=x&255,b=x>>>8;if(!a)return k;if(k===a||k===b)return x;if(!b)return x|(k<<8);return -1;}
+function combine(a,b){if(a<0||b<0)return -1;if(b&255)a=insert(a,b&255);if(b>>>8)a=insert(a,b>>>8);return a;}
+function check(fence){
+const Y=[...new Set(fence)].sort((a,b)=>a-b);
+const pp=P.map(p=>{
+ const bad=new Int32Array(p);
+ for(let k=0;k<Y.length;k++){
+ const b=(p-Y[k]%p)%p;bad[b]=insert(bad[b],k+1);
+ }return {p,P:BigInt(p),bad,dig:Array.from({length:p},(_,j)=>j).filter(j=>bad[j]>=0)};
+}).sort((a,b)=>a.dig.length*b.p-b.dig.length*a.p||a.p-b.p);
+let step=1n,k=0;
+while(B/step>60000n)step*=pp[k++].P;
+let leaf=0,count=0, out=[];
+function scan(s,id){
+ const N=1+Number((B-s)/step), seen=new Int32Array(N); let left=N;
+ leaf++; count+=N;
+ if(id)seen.fill(id);
+ for(let i=k;i<pp.length;i++){
+  const {p,P,bad}=pp[i]; const a=Number(s%P), b=Number(step%P);let inv=1;while((b*inv)%p!==1)inv++;
+  for(let t=0;t<p;t++)if(bad[t]){
+    const first=(t-a+p)*inv%p, x=bad[t];
+    for(let j=first;j<N;j+=p)if(seen[j]!==-1){
+     seen[j]=combine(seen[j],x);if(seen[j]<0&&!--left)return;
+    }
+  }
+ }
+ for(let j=0;j<N;j++)if(seen[j]>=0){const n=s+step*BigInt(j);if(n>2000n)out.push([String(n),[Y[(seen[j]&255)-1]??null,Y[(seen[j]>>>8)-1]??null]]);}
+}
+function dfs(i,s,m,id){
+ if(s>B)return;
+ if(i===k){scan(s,id);return;}
+ const {p,P,bad,dig}=pp[i],a=Number(s%P),b=Number(m%P);let inv=1;while((b*inv)%p!==1)inv++;
+ for(const t of dig){const x=bad[t];const z=combine(id,x);if(z>=0)dfs(i+1,s+m*BigInt((t-a+p)*inv%p),m*P,z);}
+}
+dfs(0,0n,1n,0);
+// For small starts divisibility by the number itself does not prove composition.
+for(let n=1;n<=2000;n++){
+ const small=Y.filter(z=>{const u=n+z;return u<=1||P.some(p=>p<u&&u%p===0);});
+ if(small.length<=2)out.push([String(n),small]);
+}
+return {k,leaf,count,out};
+}
+const grouped=new Map;
+for(const [w,h] of input){
+ const A=w.flatMap((j,i)=>X[j].map(x=>h[i]+x));
+ const key=String(h),prev=grouped.get(key);
+ if(!prev)grouped.set(key,new Set(A));else{const s=new Set(A);for(const m of prev)if(!s.has(m))prev.delete(m);}
+}
+const C=[...grouped].map(([h,Y])=>({h,n:Y.size,...check(Y)}));
+
+if(C.length!==38 || C.reduce((n,t)=>n+t.count,0)!==1235892740 || C.some(t=>t.out.length)) throw Error("census");
+```
