@@ -1,0 +1,5 @@
+# Constant-one Pascal feeder: one phase minimizes every prefix
+
+[Proof and checks](https://github.com/eliottcassidy2000/math/blob/72d01d340c7fb7d1aa1ec2fa81ef0971d060484b/research/gilbreath-fixed-word-binary-feeder-exact-all-prefix-optimum.md). A binary feeder for slot p=d+1 is an affine Pascal word with leading term binom(t−1,d). The phase with no lower terms minimizes the number of ones in every prefix simultaneously, not only over complete dyadic periods. Fold a period in half: the XOR of the two halves is the smaller feeder, and each required one can be put in the later half. This is an exact dynamic rule for prefix pulse counts.
+
+For one marked hot slot the latest cooling pulse is the (H−1)st supermask of p−1, plus one. Maximizing the position establishes the full binary-feeder case of the [non-dyadic two-pulse witness](https://github.com/eliottcassidy2000/math/blob/659bda0b83fe18566a2dd9ec7ab9a0a401c18ba3/research/weil-gilbreath-fixed-synchronizer-nondyadic-staircase-lower-bound.md). Arbitrary nonbinary feeding and real prime-gap supply are separate questions.
