@@ -106,3 +106,26 @@ for(let t=1;t<=128;t++){
   if(count(k,t)!==(t+1)*k+b)throw Error([k,t,count(k,t),(t+1)*k+b]);
 }
 ~~~
+
+### Sharp onset of the wide-window formula
+
+The actual threshold is **k=3P**, where P is the largest power of two at most T. The formula holds at every width k≥3P. At the immediately preceding width 3P−1 its value exceeds the true count by one if j<P/2, and by two otherwise. This also verifies sharpness of the threshold as a uniform half-line statement.
+
+First, for a dyadic P≥2, the longest nonzero period-three segment of the 110 type in any row t≤P−1 has length exactly P+1. The base P=2 is read from rows zero and one. Even-time rows cannot contain such a segment of length four. At odd time t=2u+1, a length-k segment inverts to a segment of the same type of length at least floor(k/2)+1. The preceding dyadic bound P/2+1 therefore gives k≤P+1. Equality occurs in row P−1: in polynomial coordinates its coefficients up to degree P−1 agree with 110 repeated, and the exterior zero immediately to their left lies on the same cycle.
+
+For T∈[P,2P−1], both coarse time horizons E and O are at most P−1. At width k≥3P−1 with P≥4, at least one odd-phase inverse has width at least 3P/2+1, which is greater than P+1. The preceding paragraph therefore forces R(k,O)=0. The same is true at width k≥6 for P=2 by using the bound P+1=3. By induction at k≥3P every coarse width is at least 3P/2 and hence satisfies the affine law at its respective smaller time horizon, so substituting into the count recurrence proves the affine formula with the already-computed intercept. At k=3P−1, precisely one coarse branch falls below that threshold: the even-time branch of width 3P/2−1 and horizon floor(T/2), whose leading dyadic scale is P/2. The other three branches and the collision correction are unchanged from the affine computation. Thus the shortfall exactly propagates from that one branch. The bases are T=1 at k=2 (shortfall one), and T=2,3 at k=5 (shortfalls one and two, respectively, from the short-width table). Halving retains the second-highest binary digit until that base, proving the stated one/two split.
+
+### Sharp-threshold replay
+
+Append to the existing code:
+
+~~~js
+
+for(let t=1;t<=128;t++){
+ let P=1;while(2*P<=t)P*=2;
+ const j=t-P,b=(P*P-3*P+5)/3+j*(j+1), h=3*P;
+ for(const k of [h,h+1,2*h,4*t+1])
+  if(count(k,t)!==(t+1)*k+b)throw Error([k,t]);
+ if((t+1)*(h-1)+b-count(h-1,t)!==(2*j<P?1:2))throw Error([t,h]);
+}
+~~~
