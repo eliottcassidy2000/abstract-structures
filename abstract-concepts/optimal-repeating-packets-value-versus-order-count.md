@@ -1,0 +1,5 @@
+# Optimal packet values do not count their orderings
+
+In a multiplicative packet recurrence, a strict most efficient repeat unit can force an eventual periodic optimum without fixing the order or number of maximizing patterns. Remove all repeat units, certify a bounded core by strict replacement, then restore free repeats in every allowed slot. Both value and order count are exact, but the former is periodic up to scaling and the latter is a sum of binomial polynomials.
+
+[Cap-three Gilbreath proof and replay](https://github.com/eliottcassidy2000/math/blob/3e7246c400f2b1606a327f82ddcba84a09f8e38b/research/gilbreath-cap-three-periodic-fiber-maximizing-packet-orders.md): complete costs 4 and 5 suffice for all eventual optima; the terminal cost distinguishes the unrestricted fiber and histogram-restricted fiber. The counts are of ordered packet patterns, not labeled fronts. Compare [named trace vs pooled readout](../concepts/exact-vs-noisy-traces/README.md); use a new core calculation at cap four rather than transplanting the cost menu. Nothing here controls actual prime gaps.
