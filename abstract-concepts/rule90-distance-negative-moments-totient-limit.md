@@ -32,7 +32,7 @@ In particular the two limiting variables are independent, even though both came 
 
 ### Transfer of the cited theorem
 
-At level n discard the all-zero address temporarily; it contributes just one to the normalized partition sum. Every other address corresponds to a unique positive coprime pair (a,b) of birth generation j≤n, where (1,1) is generation one. The fractions a/(a+b) at a fixed j are exactly the even Stern–Brocot fractions in the cited theorem. Indeed, in denominator coordinates the two children come from the two ordered neighboring denominator pairs split by their mediant. Equivalently the pairs evolve by the two Stern–Brocot additions, starting from (1,1).
+At level n discard the all-zero address temporarily; it contributes just one to the normalized partition sum. Every other address corresponds to a unique positive coprime pair (a,b) of birth generation j≤n, where (1,1) is generation one. The fractions a/(a+b) at a fixed j are exactly the even Stern–Brocot fractions in the cited theorem. Indeed the two pair additions send x=a/(a+b) to x/(1+x) and 1/(2−x). Each full level is symmetric under x↔1−x, so its image under the latter map is precisely its image under 1/(1+x). Together with x/(1+x) these are the two inverse branches of the Farey map; the theorem identifies their iterates from 1/2 with the even Stern–Brocot levels.
 
 For continuous f:[0,1]→R, the theorem gives
 
