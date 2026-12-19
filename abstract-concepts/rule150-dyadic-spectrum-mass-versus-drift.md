@@ -1,0 +1,7 @@
+# Dyadic spectrum versus window drift
+
+The [exact Rule 150 spectrum](https://github.com/eliottcassidy2000/math/blob/3121a134dd1e98a03a1cf980480acea38fa9742d/research/rule150-stationary-center-dyadic-spectrum.md) is a finite signed section polynomial times a universal valuation-clock coefficient. Every line of sufficiently fine dyadic denominator D is nonzero for every nonconstant finite-seed stationary center. All line powers at D sum to 8b/(9D), where b is the number of nonconstant sections. Summing within one scale forgets section signs.
+
+Keeping the individual powers at one sufficiently fine scale instead recovers the signed-section autocorrelation, in particular the square of the sum of the section signs. That sum is the coefficient of the centered valuation clock in the block discrepancy. Hence the powers of one octave detect the bounded versus logarithmic split, despite [translated dyadic windows](https://github.com/eliottcassidy2000/math/blob/800a138481ce45265cda281ea7036a9f09386e9f/research/gauss-rule150-exact-center-discrepancy.md) all showing bounded discrepancy for the logarithmic seed.
+
+The mechanism parallels the [marked rim ledger of Rule 30](https://github.com/eliottcassidy2000/math/blob/590b06a750c2d39ca2f674f5f8818498b0cbebf2/research/rule30-all-dyadic-offset-early-ledger-rim-inversion.md) only at the level of readout design: keep the individual offsets or frequencies instead of summing. The Rule 150 sign calculation does not control Rule 30's late source cancellation.
