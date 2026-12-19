@@ -1,0 +1,3 @@
+# Adjacent compatible splittings can leave a mixed forcing term
+
+[Three-step flag theorem](https://github.com/eliottcassidy2000/math/blob/b4ac895e69ed84feda0c7b52b5b06242b4e14d01/research/absolute-shtuka-mixed-three-step-frobenius-splitting.md): after solving the adjacent lifting equations, the top-to-bottom return is driven by c₁₃+c₁₂σ(y), where y is the middle lift of the top line. Even with c₁₃=0, unit graded symbols, and both locally exact lifts, the mixed term can first obstruct splitting at any prescribed depth h≥2. A resonant zero return can obstruct rational splitting too. This is distinct from ordinary étale-local choices or the saturated-sum test; there is no global absolute-shtuka construction here.
