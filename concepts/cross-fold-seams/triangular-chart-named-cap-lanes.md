@@ -1,0 +1,5 @@
+# The changed chart must carry the divisibility mark
+
+In the triangular Markoff specialization, (v=xy-h) maps to an ordinary circle. A unit inverse at every prime-power level is not an integer inverse unless (x\mid(v+h)) is retained. In the strict Gauss chord cap, a fixed small mark selects one diagonal lane and retains order (R) out of order (R^2) cells. The least positive mark (h=x-v) is the exact missing register. Parallel construction: the older [signed-page seam](https://github.com/eliottcassidy2000/math/blob/507d414b5c4a61b2f948fbd3a0fe1f536576ee26/research/hardy-chorded-circle-wedge-prime-sevenfold-seam.md) needs the product carry to recover the circular side. In both the local transformation is valid; forgetting the carried mark before taking the bounded count is not.
+
+[Proof, exact floor count and replay](https://github.com/eliottcassidy2000/math/blob/4e2ebb78972994d848ce4649a7e4b36115a789f9/research/triangular-markoff-chord-cap-named-diagonal.md). This is not an orbit crossing theorem.
