@@ -72,3 +72,39 @@ if(!eq(one,adaptive(0,0,6))||!eq(byMask[95],best(fixed[6])))throw Error("policie
 ```
 
 The numerator difference is 4x⁵(x+1)²(x+2)⁵ on the common denominator 2(x+2)^14, which simplifies to the formula. In particular p=1/3 gives 8/19683. Near the noisy endpoint p=1/2 the advantage is fifth order in 1−2p. This is a finite adaptive benefit, consistent with the separate symmetric asymptotic lower bound.
+
+## Exactly which transcripts need a choice?
+
+[Ramanujan](https://github.com/eliottcassidy2000/math/blob/dd2f253805a8a5b5dcbdbd61d70ffe31de1619d5/research/tree-broadcast-symmetric-depth-three-six-read-all-parameters.md) and [Cauchy](https://github.com/eliottcassidy2000/math/blob/68df008ae0c048d1a1c1729d5992de89f02c2d05/research/cauchy-broadcast-six-read-gain-all-symmetric-channels.md) independently obtained the full-parameter formula. On the five-read panel above normalize leaf 0 to 0 by complementing all answers if needed, and read the answers at leaves 1,2,4,6 in that order:
+
+| Answers | Unique optimal sixth leaf |
+|---|---:|
+| 0011 | 3 |
+| 0101 | 5 |
+| 0110 | 7 |
+
+On all 13 other normalized histories any of the three choices is optimal. Each exceptional history and its complement have the same loss for either wrong sixth choice, so the menu size interpolates exactly. If the first five reads are fixed before observing their labels, and the sixth may choose from a menu of one, two or three predeclared leaves, the optimal fraction of the unrestricted gain is respectively 0, 1/2, or 1. The lower construction uses any corresponding subset of {3,5,7} on panel 87. For the upper bound vary the whole initial panel and the menu, not just the displayed panel.
+
+This independent replay extends the preceding code (gain is the numerator difference there):
+```js
+const menus=[[],[],[],[]];
+const pc=u=>u.toString(2).replaceAll("0","").length;
+for(let M=0;M<256;M++)if(pc(M)===5){
+  const other=255^M;
+  for(let K=other;K;K=(K-1)&other){
+    let score=[0];
+    for(let V=M;;V=(V-1)&M){
+      const choices=[];
+      for(let i=0;i<8;i++)if(K>>i&1){
+        const u=1<<i;
+        choices.push(add(payoff(M|u,V),payoff(M|u,V|u)));
+      }
+      score=add(score,best(choices));if(!V)break;
+    }
+    menus[pc(K)].push(score);
+  }
+}
+for(let k=1;k<=3;k++)
+  if(!eq(best(menus[k]),add(best(fixed[6]),gain.map(x=>x*(k-1)/2))))throw Error(k);
+```
+This menu bound assumes a nonadaptive first-five panel. It is not a lower bound on classical feedback bits when the first five places can also depend on the answers.
