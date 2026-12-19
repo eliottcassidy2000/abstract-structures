@@ -118,3 +118,26 @@ for(let T=1;T<=192;T++){
 }
 
 ~~~
+
+## Logarithmic curvature at the end of a dyadic block
+
+The [one-address comparison](https://github.com/eliottcassidy2000/math/blob/8d854c98804d4fd48375a21bc6722c0f757608f9/research/hardy-rule90-affine-boundary-one-address-scaling-surface.md) has a singular corner along the physical span boundary. Let y=2−δ with 0<δ≤1/2, and approach (x,y)=(4,2) inside the wide region on x=4−2αδ, for 0≤α≤1. Let s be the least dyadic number 2^(−j) at least δ, and set ρ=s/δ and v=min(α,ρ−1). The continuum Rule 90 deficit from its affine expression is exactly
+
+    δ² [ α² (log₂(1/δ)−1−log₂ρ) + 2αv−v² ].
+
+Indeed every scale larger than s makes a full contribution α²δ²: it is at least 2s, and hence its available interval has length at least δ≥αδ. There are −1−log₂s such larger scales through 1/2. The remaining, truncated interval at s contributes δ²(2αv−v²), yielding the formula.
+
+For any fixed α>0 the leading deficit is α²δ² log₂(1/δ), with a bounded dyadic phase correction times δ². Thus the restriction to that approach ray has the same endpoint slope as its affine expression, but no finite second-order Taylor coefficient. Since x≥3 sufficiently near the endpoint, Rule 150 is already in its affine-width regime; the very same singularity is the error in the Rule 90/150 weighted cancellation there. At α=1 this sits precisely on the line x=2y.
+
+The finite version is equally short. Put T=2P−Δ, k=4P−2A, where 1≤Δ≤P/2 and 0≤A≤Δ. Let r be the least power of two at least Δ, N=log₂(P/(2r)), and J=min(A−1,r−Δ). The exact deficit is N A(A+1)+(J+1)(2A−J). The next replay appends to the single-column check:
+
+~~~js
+
+for(let P=2;P<=256;P*=2)for(let delta=1;delta<=P/2;delta++)
+for(const A of new Set([0,1,Math.floor(delta/2),delta])){
+ let r=1;while(r<delta)r*=2;
+ const N=Math.log2(P/(2*r)),J=Math.min(A-1,r-delta);
+ const v=N*A*(A+1)+(J+1)*(2*A-J);
+ if(v!==fastDeficit(2*P-delta,4*P-2*A))throw Error([P,delta,A]);
+}
+~~~
