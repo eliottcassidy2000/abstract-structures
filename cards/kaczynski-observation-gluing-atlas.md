@@ -21,6 +21,8 @@ A card is a transferable operation with a scope limit, not a conjecture renamed 
 
 **Marked Toda seam.** [Static and dynamic star elimination](https://github.com/eliottcassidy2000/math/blob/fcfb3abe6798d75e061c01ddf9f88e1b94e99555/research/qft-toda-star-marked-integral-and-coxeter-seams.md) reads the real Gram defect, integral Smith slots, and the Coxeter polynomial in the same center frame. Keep the companion/Jordan action at a ramified prime; separated scalar lines can shorten the actual period. This transfers a finite lattice calculation, not the continuum estimates.
 
+**Tree gauge versus chord.** [Y555 triflection comparison](https://github.com/eliottcassidy2000/math/blob/a3ba4157de135e72878977d99f8900081465bbe6/research/y555-triflection-toda-transfer-and-ramified-root-quotient.md): the normalized edge products allow one global diagonal unit gauge on a tree; a chord introduces the remaining cycle product. On the fixed rank-fourteen quotient at the Eisenstein prime, all scalar traces agree with an order-two comparison, while the marked kernel filtration forces order eighteen. [Universal multiarm Smith law](https://github.com/eliottcassidy2000/math/blob/b12a84fc2d29d06a776cfda8f922e79f9e2f1f64/research/toda-multiarm-coxeter-jordan-profile-at-every-eigenvalue.md); [individual affine marked periods](https://github.com/eliottcassidy2000/math/blob/4ae998b6dcaafe081d56cbaf3bd011bbd7890e0b/research/toda-affine-vertex-marked-clocks-at-every-modulus.md).
+
 ## Tournaments and circuits
 
 | Card | Operator to preserve | Scope or next test |
