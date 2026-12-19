@@ -1,0 +1,3 @@
+# Threshold bins as affine-piece selection
+
+**Carrier:** conditional means of a discrete sum with a prescribed second moment. **Operation:** take the lower convex moment polygon and choose ≤k supporting lines. Their increasing-slope envelope solves the optimal k-bin threshold design. **Counterexample to using only variance:** four source XOR views on three bits pass any two cuts but fail three, while three views pass full resolution. [Proof, original source mapping, and rational certificate](https://github.com/eliottcassidy2000/math/blob/2f20187c57dc17b9a83c90cff849813c65d4570f/research/heraclitus-source-xor-address-threshold-knot-budget.md).
