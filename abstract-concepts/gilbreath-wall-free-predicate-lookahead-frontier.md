@@ -82,3 +82,7 @@ return {bad:early.size,antichain:hi.length,cost:b.best,count:b.opts.length,first
 
 for(const n of [16,17,18,22,23,28,29,32]) console.log(n,calc(n));
 ```
+
+## Addendum: cut 10 skips the 11-test plateau
+
+Allowing cut 10 (but keeping primes 3,5,7) gives the exact startup costs **13 at appends 18–22, 12 at 23–28, and 10 at 29 and later**. Append 17 remains impossible. Eleven ten-predicate banks already work at append 29, including mask `149181008`; all twelve work by append 32. The 10 lower bound for later horizons follows from [Littlewood's exact splices with measurements through row 64](https://github.com/eliottcassidy2000/math/blob/607cabe92371164a086bff13d27da72b67e7a112/research/littlewood-gilbreath-eleven-individual-wheel-tests.md). To rerun the startup enumeration above, change `n===9` to `n===10`, `best=28` to `best=31`, and `j<27` to `j<30`; all masks still fit a nonnegative signed 32-bit integer. Append 29 then has 421 masks, an antichain of 93, and 11 banks of cost 10; append 32 has 366 masks, an antichain of 93, and 12 banks of cost 10.
