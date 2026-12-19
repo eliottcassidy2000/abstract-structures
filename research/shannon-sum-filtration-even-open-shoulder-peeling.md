@@ -1,0 +1,18 @@
+# Box peeling closes the open half-unit shoulder in even arity
+
+For r=2m≥4 and independent uniform proper marginals, the modular law is the unique maximizer of the atom at c whenever |c−m|<1/2. By [Cauchy's parity trade](https://github.com/eliottcassidy2000/absolute-shtuka/blob/f7688aa03a0394be48ca9b95cd5cb061aa7205fb/research/cauchy-filtration-atom-odd-dimension-rigidity-exact-cutoff.md), it is not unique when |c−m|>1/2 and 0<c<r. Thus only the two endpoints remain.
+
+By reflection and the center theorem take c=m+η, 0<η<1/2. [Conditioning on odd arity](https://github.com/eliottcassidy2000/abstract-structures/blob/9888138a4e12bb2e14cdc718ec6082f952daecd7/research/shannon-sum-filtration-even-shoulder-rigidity.md) shows that any maximizer and the modular law coincide outside [0,η)^r, and that the restricted measures there have equal proper projected measures. The following operation replaces that box by smaller boxes.
+
+Suppose the remaining box is (l,u)^r of width w≤η. Endpoints may always be omitted because of nonatomic marginals. Its restricted measures have equal proper projections. List the numbers congruent to c modulo one strictly between rl and ru. There are at most m since rw<m. If at most m−1 levels remain, take the product of squared factors over them. Its degree is ≤2m−2 and therefore every monomial is visible in a proper projection. Its expectation is zero under the modular restriction, so the other restriction is modular too: its proper projection and the interval of length less than one force its last coordinate. If there are zero levels, total mass is zero.
+
+Otherwise there are m levels, from R_min to R_max, separated by m−1. On a slice where any coordinate t is below R_max−(r−1)u, the top level is out of range. Above R_min−(r−1)l, the bottom level is out of range. On either slice the squared product over the remaining allowed levels again has degree ≤r−2. There are r−1 free coordinates, so the sliced proper projections determine its expectation. Those projections agree almost everywhere: disintegrate the equal proper projected measures of the box with respect to the fixed coordinate, or equivalently test the polynomial against every bounded Borel multiplier of that coordinate. Thus in those slices the measures also agree, since the last free coordinate is forced modulo one by its proper projection.
+
+Consequently remove the low slab of width max(0,R_max−(r−1)u−l) and the high slab of width max(0,u−R_min+(r−1)l), doing so along every axis. If slabs meet, nothing remains. Otherwise the remaining cube has width decreased by at least
+```
+(R_max−R_min) − (r−2)(u−l)
+  ≥ (m−1) − (2m−2)η > 0.
+```
+Because both measures coincided on the removed pieces, the smaller cube retains equality of proper projections. Iterate: a fixed positive minimum decrease leaves only finitely many rounds. This completes the proof. At η=1/2 the decrease can be zero: the initial box has endpoints 0 and 1/2, and its lowest and highest levels lie precisely at the two slice boundaries. No endpoint claim follows from peeling.
+
+The proof combines [higher-moment certificates](https://github.com/eliottcassidy2000/abstract-structures/blob/e0382616dfbb955f17a95d9403c72a22ac1ed592/research/shannon-sum-filtration-central-extremizer-all-arity.md), the [marked-boundary separation of old and unresolved pieces](https://github.com/eliottcassidy2000/abstract-structures/blob/5ef261785c4d1b94020c18d15cc3cd5dce0e999a/research/moonshine-wired-polarization-block-cut-exact-seam.md), and [fixed-grid seam restrictions](https://github.com/eliottcassidy2000/abstract-structures/blob/50469c436877b0d4e2a11b356ebf19b15f4625dd/research/shannon-sum-filtration-seams-with-fixed-grid.md). This is scalar rigidity, not cross-prime descent.
