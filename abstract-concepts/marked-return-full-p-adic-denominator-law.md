@@ -34,3 +34,10 @@ For each earlier return, left multiply by B_n^{-1}. It is then required to have 
 For n=3, p=2 and A=diag(1,8), the cumulative probabilities for h=0,1,2,3 are respectively
 `1/27648, 1/864, 1/27, 1`.
 The group GL_2(Z/8) has 1536 elements; the last-return allowed counts are 128,256,512,1536, while conditional earlier-return counts are 32,128,512,1536. These follow either from the products or by enumerating 2×2 matrices mod 8 with odd determinant. An independent enumeration also checks all rank-two exponents e≤3 at p=2 and e≤2 at p=3.
+
+## Fixed determinant one
+
+If all n returns instead have independent Haar law in SL_r(Z_p), multiply the displayed GL cumulative probability by
+`phi(p^{max(0,a_1-h)})^(n-1)`, where phi(1)=1. No other factor changes.
+
+For the last return the allowed entry ideals are invariant under scaling any one column by a unit, so the determinant is uniform on units even under the entry test. For any earlier return, reduce by multiplication by the inverse of the last one. The constrained set has determinant congruent to one modulo p^v with v=min_j s_j. Its remaining determinant digits are uniform: scale a column with s_j=v by any unit congruent to one modulo p^v. This is a bijection on the constrained set and is transitive on the possible determinant values, including v=0 (no determinant restriction). In modulus p^e, restricting to determinant one amplifies the constrained-set probability by the index of this determinant subgroup, phi(p^v). Factors for different earlier returns multiply. For r=1 this formula gives probability one at every h, as SL_1 is trivial; for the checked diag(1,8) example it leaves the GL distribution unchanged.
