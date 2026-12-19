@@ -129,3 +129,33 @@ for(let t=1;t<=128;t++){
  if((t+1)*(h-1)+b-count(h-1,t)!==(2*j<P?1:2))throw Error([t,h]);
 }
 ~~~
+
+### Exact deficits one and two rows into a dyadic scale
+
+At the first two times of the dyadic block (T=P and T=P+1, P≥4), the approach to the affine width threshold is explicit throughout 2P≤k≤3P. Write d=3P−k and let D(k,T) be the affine formula minus the actual count. Then
+
+    D(3P−d,P)   = d              for 0≤d≤P,
+    D(3P−d,P+1) = d              for d=0,1,
+                  2d−2           for 2≤d≤P.
+
+Thus advancing just one row doubles the shortfall's slope across the whole width band, but does not change the affine threshold.
+
+At these two times the odd-phase coarse horizon is at most P/2. Up to row P/2−1 its longest 110 segment is P/2+1, and row P/2 is even, so adds no longer segment. In the width band 2P≤k≤3P the larger odd inverse width is at least P+1. Consequently R=0. With zero overlap correction, subtracting the count recurrence from the affine identity shows that D is the sum of the four coarse deficits at the indicated widths and times.
+
+For T=P the even-time horizon is P/2 and the odd-time horizon P/2−1. Both odd branches are already affine: their widths are at least P, exceeding the sharp threshold 3P/4 at that horizon (for P≥4). The two even branches have offsets floor(d/2), ceil(d/2) from the threshold 3P/2, and those offsets sum to d. The initial scale P=2, for 0≤d≤2, follows directly from the short-width table and the sharp threshold. This proves the first formula. For T=P+1 both horizons equal P/2. At d=2s the four offsets are s,s,s−1,s−1. At d=2s+1 they are s+1,s,s,s−1. Apply the first formula in the smaller block, treating offsets ≤0 as zero. All positive offsets are at most P/2. This yields the second formula.
+
+Append to the cumulative replay:
+
+~~~js
+
+const D=(k,T)=>{
+ let P=1;while(2*P<=T)P*=2;
+ const j=T-P;
+ return (T+1)*k+(P*P-3*P+5)/3+j*(j+1)-count(k,T);
+};
+for(let P=4;P<=256;P*=2)for(let d=0;d<=P;d++){
+ const k=3*P-d;
+ if(D(k,P)!==d||D(k,P+1)!==(d<=1?d:2*d-2))throw Error([P,d]);
+}
+
+~~~
