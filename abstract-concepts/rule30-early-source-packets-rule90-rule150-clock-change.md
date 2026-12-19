@@ -1,0 +1,5 @@
+# Two linear clocks for one actual Rule 30 rim
+
+The [common-time Rule 90 packet](https://github.com/eliottcassidy2000/math/blob/face65c72845094add3e95f3cf2c2433f49dbf15/research/rule30-run-end-early-slab-fixed-time-dyadic-rim-packet.md) sums the actual early run-end rows at one stationary destination and one absolute time. Telescoping gives the actual row at the cut minus the inherited Rule 90 impulse, whose extreme bits cancel. This yields a quiet band, then a triangular packet in the folded rim. The first two packet bits are (1,0) or (0,1) according to the parity of the cut.
+
+The [Rule 150 paired-source packet](https://github.com/eliottcassidy2000/math/blob/590b06a750c2d39ca2f674f5f8818498b0cbebf2/research/rule30-all-dyadic-offset-early-ledger-rim-inversion.md) keeps the same folded rim but reads it with a different clock. If F is the Rule 90 packet series at a dyadic cut, the Rule 150 series is F(t/(1+t))/(1+t). The change is invertible and retains no extra rim information. Neither linear coordinate choice supplies a bound on cancellation by later sources of the actual impulse.
