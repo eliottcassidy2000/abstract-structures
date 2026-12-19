@@ -1,0 +1,5 @@
+# Conditioning on rare frontier losses biases the common clock
+
+For random q-symbol cellular rules with a moving uniform background, the singleton's two outer edges use disjoint rule-table rows conditional on that background. This is not unconditional independence. A rare loss tilts the limiting scaled background period b by sqrt(b); two losses tilt by b. The lost-edge times become independent half-normal marks after scaling by the realized sqrt(qB), but share a positively correlated sqrt(b) scale when time is normalized just by q^(3/4).
+
+[Moment proof](https://github.com/eliottcassidy2000/math/blob/c712c50e44600771b3ec26d024dca0d8f0284c89/research/random-cellular-frontier-loss-times-common-clock.md) gives limiting two-loss correlation 0.1296265…. [Independent timing mixture](https://github.com/eliottcassidy2000/math/blob/14384b5bbcceac18bca4917e6bd79d53403191e2/research/hardy-random-frontier-conditional-failure-times.md) writes the selected background in independent Gamma and Beta coordinates. This is a random-rule moving-front statement, not information about a fixed site of Rule 30.
