@@ -1,0 +1,7 @@
+# Gilbreath buffer cuts and Petersen synthemes
+
+[The exact buffer–matching bridge](https://github.com/eliottcassidy2000/math/blob/5e4a7271e7a8b0062de7887f79e44b37c88d1679/research/gilbreath-bank-buffer-perfect-matchings-rook-and-k33.md) starts from a read-bank cube whose legality requires at least one read from every swap pair. Match an addition to its subsequent removal. A perfect matching on the ordered operation slots carries a valid direction (open at the earlier endpoint); the buffer occupancy is its cut size. Labeling the edges by named swaps multiplies each matching count by d!, not by the number of read banks.
+
+Three swaps give the 15 synthemes of K6 used in the [Petersen repair archive](https://github.com/eliottcassidy2000/math/blob/4d4a5676bce91f2ad2f778018adf1b2edab4bad9/research/riemann-petersen-subset-sum-doily-and-pollock-reflection.md). In the graph of matchings that share an edge, a two-slot cap retains nine with exactly one middle-crossing edge. They form the 3×3 rook graph. The other six are permutation matchings, forming K3,3. This is not the graph of legal add/delete moves.
+
+A weighted Dyck walk recovers the counts at all caps: closing at height h has weight h. Its tridiagonal transfer at unit visit weight has the probabilists' Hermite characteristic-polynomial recurrence. This supplies a structured way to compare schedule counts with transfer methods in other threads, without equating the underlying dynamical systems or claiming prime realization.
