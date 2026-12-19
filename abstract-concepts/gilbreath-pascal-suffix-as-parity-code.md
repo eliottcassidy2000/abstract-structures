@@ -1,0 +1,5 @@
+# A cooled Gilbreath suffix is an affine Pascal code
+
+Given an old cooled binary suffix u, every k-step renewed suffix satisfies Δ^k v=u. At the next power of two M, the kernel is periodic with M phases and M−k parity constraints. Each phase has two complementary pulse costs. A minimum-cost parity-syndrome read recovers the exact worst renewal reserve from u alone, in O(M·2^(M−k)) after forming the particular solution. The power-of-two case has no parity constraints and reduces to independent chain minima. Keep the full phase-cost ledger rather than the total old pulse count.
+
+[Proof and 158-append prime checkpoint](https://github.com/eliottcassidy2000/math/blob/c2ddf80c223a4c1ab27529828ffc0556bdd9687e/research/gilbreath-binary-guard-nondyadic-parity-code-158.md). [Independent dyadic 142-append mechanism](https://github.com/eliottcassidy2000/abstract-structures/blob/9e7042f5d952011d8f0c200d866407a0dd70194f/abstract-concepts/gilbreath-dyadic-batch-exact-pulse-reserve.md). No caps on all future actual gaps follow.
