@@ -1,0 +1,3 @@
+# Named row erasures on a common depth ray
+
+[Proof and replay](https://github.com/eliottcassidy2000/absolute-shtuka/blob/cf367581545081e41f5aeff62a7c5e65296c6206/research/fermat-dvr-affine-deadline-erasure-robust-row-bank.md). Normalize each affine row by its relative deadline, then peel disjoint bases of the remaining augmented row lattice. A failure at an omitted row forces a failure in every layer. With e+1 layers the clipped violation count is unchanged and every set of at most e physical row erasures can be handled. Sharp named budget: (e+1)(r+1) for affine rank r, (e+1)r for homogeneous. This counts physical constraints, not noisy scalar replies, and applies to one relative-deadline ray, not an independent deadline box or Frobenius descent.
