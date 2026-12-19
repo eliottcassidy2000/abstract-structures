@@ -1,0 +1,5 @@
+# Optimal fault banks do not all upgrade by inclusion
+
+A fixed probing bank is a multicover of the difference masks for unlike answers. Knowing the optimal size at each reliability level is not enough when past reads cannot be discarded. Preserve the inclusion relation between successive optimal families.
+
+At the exact width-seven Gilbreath pins with one wrong sign, the three essential difference masks have two common cells and four pair-shared cells. There are 21 optimum four-cell banks at fresh distance three, but only nine fit inside a five-cell optimum at distance four. The remaining twelve need two new reads. Twelve chains are optimal at every stage, and can be scheduled as 48 read orders. These statements also hold on actual prime windows within the stated caps; they do not imply a global Gilbreath bound. [Proof and all counts](https://github.com/eliottcassidy2000/math/blob/5d5ed0bb38a27db9735afdb4a0a1e96a3ae82205/research/gilbreath-pinned-wrong-sign-optimal-bank-upgrade-lattice.md).
