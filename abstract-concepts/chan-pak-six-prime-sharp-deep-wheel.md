@@ -69,3 +69,53 @@ for(const [p,k,L,d,j,t,s,N] of cert){
  for(const [p2,,L2,d2,,t2] of cert)if(p2!==p&&(t-d-t2+d2)%gcd(L,L2)!==0)throw Error("CRT");
 }
 ```
+
+## Exactly 1432 maximal bad runs per common period, at all these depths
+
+At base precision every zero phase has only one label. At 3,31,37,67 all occupied phases have the unit normalized slope used above. At 5 there are 15 regular phases and two parent classes modulo L/5 giving five phases each; the parents are 4648 and 10910. At 7 there are nine regular phases and two parent classes modulo L/7 giving seven phases each: 176 and 416. At each parent, normalize C^(L/p) by its scalar coordinate. It is the identity modulo p^(k−1); the actual read at the parent and its linear coefficient along this stride are both divisible by p^k, with normalized linear coefficient a unit. The higher binomial terms are divisible by p^(k+1), since k≥4 in these two cases. Thus each parent has exactly one simple p-adic root in the shorter-stride parameter, and supplies exactly p residues per stated full period at every higher depth. The shared CRT digits are already fixed by the parent (31 at 5, 49 at 7). Consequently every clock's count in each relevant shared residue stays constant.
+
+In a six-slot bad run every prime covers exactly one slot and the six occupied slots are distinct. After choosing the 67 root and its slot, the five other phases can be counted independently, subject to their different slots: every other shared label of those clocks also divides 67's period, and is therefore already fixed. Sum over the leaf slot assignments. By the slot occupied by 67, the counts are 188,412,130,86,182,434, totaling 1432. No start is counted twice because the assigning permutation is unique. This count is per common period, not per arbitrary padded multiple.
+
+```js
+// Append to the preceding replay.
+const banks=cert.map(([p,k])=>supports(p,k).at(-1)), middle=banks[0];
+const residues=(x,m)=>(x%m+m)%m;
+const leaves=banks.slice(1).map(a=>{
+ const m=gcd(a.L,middle.L),f=Array(m).fill(0);
+ for(const r of a.roots) f[r.i%m]++;
+ return {m,f};
+});
+const parentExpect={7:"176,416",5:"4648,10910"};
+for(const [a,[p,k,L]] of cert.entries()){
+ const P=BigInt(p),Q=P**BigInt(k),q=P*Q,seen=new Set();
+ const {roots}=banks[a], marks=new Map(roots.map(r=>[r.i,r.mask]));
+ function slope(h,i,j){
+  const A=pw(h,q), X=mul(pw(i,q),V,q), c=A[0][0];
+  return ((mul(A,X,q)[0][j]-c*X[0][j])%q+q)%q;
+ }
+ for(const {i,mask} of roots){
+  const j=Math.log2(mask);
+  if(!Number.isInteger(j))throw Error("overlap");
+  if(slope(L,i,j))continue;
+  if(!parentExpect[p])throw Error("unexpected singular root");
+  const H=L/p, z=i%H; seen.add(z);
+  const d=slope(H,z,j);
+  if(d===0n||d%Q)throw Error("parent slope");
+  for(let h=0;h<p;h++)if(marks.get(z+h*H)!==mask)throw Error("parent fibre");
+ }
+ if([...seen].sort((a,b)=>a-b).join()!==(parentExpect[p]??""))throw Error("parents");
+}
+const count=Array(6).fill(0);
+for(let center=0;center<6;center++)for(const {i} of middle.roots){
+ function go(j,used,n){
+  if(j===leaves.length){count[center]+=n;return;}
+  const {m,f}=leaves[j];
+  for(let slot=0;slot<6;slot++)if(!(used>>slot&1)){
+   const c=f[residues(i-center+slot,m)];
+   if(c)go(j+1,used|1<<slot,n*c);
+  }
+ }
+ go(0,1<<center,1);
+}
+if(count.join()!=="188,412,130,86,182,434")throw Error(count);
+```
