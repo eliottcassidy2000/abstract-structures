@@ -20,3 +20,13 @@ for(const p of [7,13,19,31,37,127,151]){
  if(!roots)throw Error(p);
 }
 ```
+
+## Exact density of the simultaneous local obstruction
+
+Let S be the allowed center primes and M the prescribed split modulus. Use *both* classes with v₃(a)=1, keep a odd, and at every p≥5 in S∪supp(M) require a,F_T(a),F_O(a) to be units. At primes in M also impose the requested lift of f=0. The resulting set of original centers has exact density equal to 1/9 times the following independent factors:
+
+- If p^e exactly divides M: r_p/p^e, where r_p=1 at 7,31,37,151 and r_p=2 at all other split primes.
+- If p∈S, p∤M, p=5 or 7: 1/5 or 5/7 respectively.
+- If p∈S, p∤M, p≥11: 1−(3+χ_p(−899)+χ_p(−941)−1[p=73])/p, with χ_p(0)=0.
+
+For the last line the two discriminants are −4·899 and −16·941. The root sets of F_T and F_O are disjoint because F_O−2F_T=3. The root 0 coincides with one of them only at 73 in this range. The exact counts for p|M use the linear conditions already proved above: at 31 and 37 the sole bad root is tetrahedral; at 151 it is octahedral. Simple roots lift uniquely. The factor 1/9 comes from odd parity (1/2) and v₃(a)=1 (2/9). This is the density of this explicit sufficient obstruction, not the density of all failures. [A complementary counting argument](https://github.com/eliottcassidy2000/math/blob/916763d1291601a7b76702cf367aaecfa8d9d65f/research/littlewood-pollock-fixed-center-bank-polylogarithmic.md) bounds all successful starts for a fixed bank by a polylogarithm.
