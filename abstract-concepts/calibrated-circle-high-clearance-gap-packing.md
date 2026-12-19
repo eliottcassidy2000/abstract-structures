@@ -1,0 +1,5 @@
+# An antipodal clearance optimum is a cyclic gap packing
+
+With N anchors, l=k−1 and N−l odd, q=(N−l+1)/2. The minimum spacing η bounds the objective above by a−qη on circumference 2a. Attaining it is equivalent to putting the excess above η into gaps at cyclic distance at least 2q from each other, with at most η excess per gap. The final branch therefore starts at η=2a/(N+floor(N/(2q))); the first equality layouts come from deleting spaced vertices of a regular larger polygon.
+
+The two tests play different roles: antipodal counts separate the enlarged gaps, while complementary short arcs bound each enlargement. The local packing constraint is exact because these two tests explain both directions. The resemblance to packing separated hot marks in a Gilbreath tape supplies no prime restriction by itself. [Proof and equality layouts](https://github.com/eliottcassidy2000/math/blob/0edee2a04600ab806c2ecf1d98787ed02ec7f2c2/research/tournament-clock-high-clearance-tail-and-all-extremizers.md).
