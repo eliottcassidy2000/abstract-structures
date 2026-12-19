@@ -88,3 +88,17 @@ The local results correspond to these exact counts for completed patterns, colum
 | 4 | 3,4,3,4,4,4,4,3 | 0,0,0 |
 
 For a minimal independent replay, generate all length r+1 words with entries 1..C, and filter to left first positive hit r and the residue test `admiss` above. Replace the initial `starts` by prefix sums of the spacing pattern, including 0; now use all these single windows as H in the same `join` and omit `extra`. There are 10,40,79 single words at r=4 and 13,68,159 at r=5. Each correct overlap is imposed exactly, and every nongluable prefix stays impossible. With spacings 3 and 4 all joins overlap for these two depths.
+
+## Depth-five cap 14: local sharpness of the counting argument
+
+The [longer-window results](https://github.com/eliottcassidy2000/math/blob/e9f735b80dc3f9dc514b6d26e76e931b38e1c9fb/research/gilbreath-first-hit-spatial-density-longer-wheel-blocks.md) give stronger bounds in five other cells of the table. For the remaining cap-14 depth-five case, the minimum possible sum of k successive mark spacings is exactly 11,15,20,24,28 for k=3,4,5,6,7, respectively. In particular using independent blocks with 5, 6, or 7 spacings cannot improve the density bound 1/4. This does not imply that arbitrarily long blocks reach density 1/4.
+
+| k | Minimum | Witness spacings | Witness half-gaps |
+|---:|---:|---|---|
+| 3 | 11 | 3,5,3 | 2,3,1,5,4,3,2,1,6,5,3,7,6,5,3,1,6 |
+| 4 | 15 | 3,5,4,3 | 2,3,1,5,4,3,2,1,6,5,3,7,6,5,7,3,2,3,4,3,6 |
+| 5 | 20 | 3,5,3,6,3 | 6,5,7,3,2,3,4,3,6,5,7,3,2,3,4,5,1,6,5,3,7,6,5,4,3,6 |
+| 6 | 24 | 3,5,3,5,5,3 | 2,3,1,5,4,3,2,1,6,5,3,7,6,5,3,1,6,5,4,5,6,3,4,2,6,7,6,6,6,2 |
+| 7 | 28 | 3,5,4,3,5,4,4 | 3,4,6,2,3,4,3,2,6,7,5,1,6,5,3,7,6,5,4,3,6,5,7,3,2,3,1,5,6,7,6,5,6,1 |
+
+The replay enumerates all ordered compositions into k parts >=3 up to the target sum. Discard any with a spacing 3 immediately followed by 3 or 4 (proved above). Use the prefix sums of each remaining composition as starts in the `join` replay, with the 159 admissible individual windows for depth 5 and cap 14. Test totals in increasing order. Single-window and multi-window admissibility apply at the entrance of each new block, so absence below the displayed minima is exhaustive. Extra unmarked hits would not invalidate the lower bound: it holds for any chosen k+1 first-hit columns, and the witness spacings 3,4,5,6 cannot contain an additional hit unless a spacing 6 splits as 3+3 (already forbidden).
