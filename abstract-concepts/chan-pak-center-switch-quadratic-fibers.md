@@ -1,0 +1,28 @@
+# Chan–Pak center switches: exact quadratic law and mod-eight fibers
+
+**Proved; not exact target coverage.** Fix an even tournament core with a reversing involution, add one fixed center z, and let x_i switch the two center arcs at mirror pair i. All core arcs, including the internal seams, are held fixed. Write H(x) for the full Hamiltonian-path count, not the mirror-fixed one.
+
+Every permutation is a directed path or not according to its unchanged core edges and at most two edges incident to z. Its indicator on the switch cube is a product of at most two Boolean literals. If they use the same coordinate, on the Boolean cube the product is either zero or a single literal. Thus
+```
+H(x) = h + Σ_i a_i x_i + Σ_{i<j} d_ij x_i x_j   over Z,
+h=H(0), a_i=H(e_i)-h, d_ij=H(e_i+e_j)-h-a_i-a_j.
+```
+All settings are determined by the baseline, singles and doubles, even at full integer precision. Equivalently the mixed coefficient is a signed count of ordered two-path covers of the core with one terminal and one initial vertex at the two specified mirror pairs. Remove z from a spanning path and these are precisely the two paths that remain. Every third mixed derivative is zero. This differs from varying core seams, where full paths may use arbitrarily many switched arcs.
+
+By [the owner-path parity formula](https://github.com/eliottcassidy2000/math/blob/0e646c6928c2535bd28371a2dcffe45bd2169715/research/hardy-chan-pak-odd-middle-residue-owner-paths.md), a_i/2 mod 2 is the parity p_i of the directed simple paths starting at i in the owner tournament, including the singleton. The sum of p_i is odd by Rédei applied on each nonempty subset. Also 4 divides each d_ij, since the mod-four law is affine. The factor four is sharp: with mirror pairs (0,1),(2,3), core out-neighbor masks (2,12,1,5), center pointing to 0,2 at baseline, the four counts in mask order are (9,13,15,15), giving d_01=-4.
+
+Put (h-1)/2=c+2v with c a bit and a_i/2=p_i+2u_i. The two nonconstant low bits of H are the low two bits of (H-1)/2. Explicitly they are
+```
+L(x) = c + Σ_i p_i x_i,
+Q(x) = v + Σ_i (u_i+c p_i)x_i + Σ_{i<j}(d_ij/4 + p_i p_j)x_i x_j,
+```
+all over F_2. The p_i p_j term is the carry: the second bit of a sum of Boolean bits is the parity of its unordered pairs of ones. Thus the eight-residue split on a single fixed core is exactly a quadratic-form count on each of the two affine hyperplanes L=b.
+
+Let d=m-1 and let r be the rank of the polar form restricted to the direction space ker(p). In each fiber L=b, choose an origin and regard Q as a quadratic with constant on the d-dimensional space. If Q takes a nonzero directional difference along any vector in the radical, translation by that vector pairs opposite values of Q and both counts are 2^(d-1). Otherwise Q descends, up to its constant, to the nondegenerate r-dimensional quotient. Its signed sum has magnitude 2^(d-r/2): squaring the sum and setting the second input equal to the first plus t kills all t except radical vectors, and the remaining terms are positive in the descending case. The counts are therefore (2^d ± 2^(d-r/2))/2 in some order. For m=1 the same signed formula gives the single assignment on each hyperplane. In particular all four residues occur iff Q is nonconstant on both slices, and if r>0 they always do. The two slices can have different radical linear terms, so rank alone does not always determine coverage.
+
+**Symmetry.** Complementing all center bits switches the residue mod four while preserving any core automorphism that extends fixing z on the baseline lift: whether a vertex is an out-neighbor of z is simply negated. On two Paley shores on Z/7, orient the plus shore by differences {1,2,4}, the minus shore oppositely, and put i+ → j− iff j−i lies in {0,±1}. Direct subset path DP gives 160045907 and 197950921 on the two translation-invariant center signings. Both are multiples of seven because translation acts freely on linear spanning paths, and dividing leaves opposite residues mod four. The 128 signings of just this core have residues (1,3,5,7) in counts (36,36,28,28). Over the 16 symmetric cross masks and two constant center signings, the only distinct prime quotient after dividing by seven is 11532043 ≡ 3 mod 8 (trial division). Reproduce by using the four mask bits for classes 0,±1,±2,±3 and standard DP d(S∪{v},v)+=d(S,u) for u→v. This is a fixed 15-vertex catalogue only, not an obstruction to larger families.
+
+Archive transfers:
+- [Ghost cycles and projection defect](https://github.com/eliottcassidy2000/math/blob/142f030619ff8b5e7fd1b2bfea764928e168ecb6/07-reflections/projection-defect-as-common-residue.md): retaining a through-vertex incidence is decisive there. Here deleting z leaves the core but loses the two marked endpoints needed for the mixed derivative.
+- [Factorial-conjecture discriminant vs. the full leak ideal](https://github.com/eliottcassidy2000/math/blob/8398f3b48a8329d7194d19e05ce00efcdd5e49a0/07-reflections/FC3-discriminant-and-exact-no-counterexample-at-D2-groebner-kps-S161.md): a rank check and an exact fiber-emptiness test differ. In the Boolean quadratic count the extra needed datum at rank zero is the linear difference on the radical of each slice.
+- [The Collatz word and Paley heptagon](https://github.com/eliottcassidy2000/math/blob/2d1b063bfb14b17b564d7b421e28325329e2e6e6/05-knowledge/results/collatz_paley_bridge_20261001.md): translation does not preserve the marked Collatz cycle code. Here a constant center sign does preserve all seven translations; the factor seven comes from that free action, not from the parity-word identification.
