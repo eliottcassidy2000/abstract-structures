@@ -25,6 +25,8 @@ A card is a transferable operation with a scope limit, not a conjecture renamed 
 
 **Open-leg Smith transport.** [Exact fixed-margin chunk theorem](https://github.com/eliottcassidy2000/math/blob/b018c57fe9d14b2ee18018de404ca1b42c4ee8d7/research/moonshine-general-open-leg-smith-via-chunk-transport.md) packs the maximum row/column p-power chunks at every scale in one named matrix. It gives all polarization surcharges; a separately optimal chart at each prime need not be globally cheapest. Scope: unrestricted allocation support and formal coefficients, not field-valued queries or a VOA reconstruction.
 
+**Wired tensor limits.** [Single-cycle digit repair](https://github.com/eliottcassidy2000/math/blob/330c78fad82890eb3f2026e0e567236eaae27b73/research/moonshine-wired-open-leg-cycle-digit-dp-and-hexagon-obstruction.md) distinguishes a benign square from a hexagon with incompatible digit minima. [Two-row seam hardness](https://github.com/eliottcassidy2000/math/blob/d16f2f0c97567668572ef6fc54f545d434eddb1d/research/moonshine-wired-polarization-treewidth-two-subset-sum.md) shows a pair of shared names can keep a global exact-sum choice even at treewidth two; one cut vertex only records forced volume and its leg split charge.
+
 ## Tournaments and circuits
 
 | Card | Operator to preserve | Scope or next test |
