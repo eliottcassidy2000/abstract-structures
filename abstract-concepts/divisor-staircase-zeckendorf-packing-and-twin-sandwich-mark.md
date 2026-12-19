@@ -1,0 +1,5 @@
+# Adjacent finite differences compete only when reads cannot be reused
+
+A compressed powered zero-product board is the zeta of a product of chains. Removing the physical zero erases an endpoint type on a side iff it has no duplicate; the proper rank drops by the number of sides where this happens and its surviving Smith factors are units. Chain jumps use adjacent pairs of raw zeta reads. With no reuse, allowed jump sets are exactly no-adjacent-ones words; tensor jumps use unit blocks and have a sharp disjoint packing bound.
+
+At centers 2,4,8 the full dyadic chains give 2,3,5 legal packs, while the proper ranks are 0,1,2. The central board sees both flanks as units at all powers. A named outside residue such as mod 3 cannot be supplied by any finite dyadic word. [Proof and exact controls](https://github.com/eliottcassidy2000/math/blob/e78173e3e7bcbc625bf643de4c8f9dbb74a32a78/research/fermat-divisor-staircase-origin-erasure-zeckendorf-sandwich.md). This is a read model, not a twin-prime proof.
