@@ -1,0 +1,3 @@
+# Encoder side information versus decoder full mark
+
+**Carrier:** a quotient tag with partially visible side information and a decoder that sees the whole trusted mark. Two carrier encodings identical conditional on the full mark may differ when the tag encoder sees only a subset. Resolve by grouping report constraints only at the encoder, retaining the full mark for decoder intersections. [Exact raw/compressed span example](https://github.com/eliottcassidy2000/math/blob/e0f7c6295effab97682bc9ca006cf43e0c8e735b/research/heraclitus-gilbreath-erasure-span-tag-minimum-parity-mask.md).
