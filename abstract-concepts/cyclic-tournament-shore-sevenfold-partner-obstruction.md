@@ -1,0 +1,5 @@
+# Cyclic shores: prime counts without sevenfold partners
+
+The [paired-count obstruction](https://github.com/eliottcassidy2000/math/blob/42c31626d16242f615b57b24359ed878ee3cfbe7/research/chan-pak-cyclic-shores-no-sevenfold-partner.md) concerns a strong cyclic three-shore tournament with one singleton. Once one shore core is fixed, varying the remaining transitive shore gives an affine sequence in powers of two; no two terms can have an integer ratio 7 mod 8. If both non-singleton shores are transitive, even varying both sizes does not allow a pair N and 7N in the family. Its classes 1 and 7 are two explicit powers-of-two rails; their sevenfold equations have incompatible valuations.
+
+Compare the [one-fixed-middle mirror obstruction](./chan-pak-one-fixed-middle-classification-and-prime-obstruction.md): its mechanism is ternary divisibility under preservation of a mirror count. The cyclic-shore obstruction has no mirror premise and is dyadic. Neither excludes witnesses in unrestricted tournaments.
