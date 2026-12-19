@@ -1,0 +1,3 @@
+# Commuting Smith updates for zero-centered depth cosets
+
+[Proof and exact example](https://github.com/eliottcassidy2000/math/blob/4b7b1291797bf15dad1e6605b2e52dab566ccb19/research/absolute-shtuka-nested-smith-mixed-depth-zero-coset-recursion.md). Uniform residuals in π^bM push to uniform residuals in π^bQ for every evolving quotient Q. The abstract Smith type is therefore a sufficient state, and different depth transitions commute. One-column determinantal minima give the explicit transition. A nonzero marked center is not preserved by the type compression: equal-type quotients can kill different named directions. This is a lattice repair result, not global Frobenius descent.
