@@ -1,0 +1,7 @@
+# Marked floor staircases and first factor seams
+
+**Reusable construction.** For a finite table of integer values with a residue-negating involution modulo n, the floor total is the unreduced total divided by n minus half the number of nonzero residues. For a monotone staircase, counting from the two axes counts the rectangle once and its integer boundary an extra time. Thus a marked zero-residue set is exactly the correction carrier for both symmetrization and transpose counting. The scalar boundary count forgets almost all of its structure.
+
+**Keep height before projecting.** For ij=nt with 1≤i,j<n, the height-one slice is the graph of d↔n/d on the proper nontrivial divisor labels. Color endpoints squarefree / nonsquarefree, and separately mark primes. Then the arithmetic balance F=U+S compares nonsquarefree endpoints with prime endpoints; it does not identify the complement matching with an arithmetic matching. For p³ those two coincide. For p²qr, their distance is exactly two commuting four-label switches: repair the p versus qr substitution, then restore q/r partner names (either order). In the three-input product tensor, the cubic curve is the main diagonal; a first-height hit distinguishes the p³ chart from the p²qr chart.
+
+[Proof, older sources, and exact replay](https://github.com/eliottcassidy2000/math/blob/db2050da6143cc3b73acea3112169e0425a1d015/research/erdos-floor-staircase-factor-seam-two-matching-switches.md).
