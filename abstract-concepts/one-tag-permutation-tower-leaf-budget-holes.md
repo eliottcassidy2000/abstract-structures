@@ -81,3 +81,33 @@ for(let r=1;r<=8;r++)for(const h of [2,9]){
  if(cost!==wanted[r-1]||ways!==1)throw Error([h,r,cost,ways]);
 }
 ~~~
+
+
+## Weight-compressed recursion and the large-pack scale
+
+To minimize total first-step weight at given founder count, retain a cost vector at each arity-list subtree. If no founder starts at its root, convolve the child cost vectors by minimum-plus convolution. If one starts there, choose its first child, charge that child's weight and one founder, and convolve the vectors of the branches **off** the rest of its parked path. This exhausts the alternatives by disjointness. For a fixed top cost B, discard lists of weight >B, since no such list can be a seed and no conflict can first occur there without one seed having weight >B/2. Subtrees of the same root weight have identical relative structure, even if their arity lists are distinct. Memoize one cost vector per weight, but convolve each distinct child position separately.
+
+With B=2,000 the exact h=2 and h=20 vectors agree through all **65** feasible positive founder counts. The last minimum is **1,994·2^(h−1)** for 65 founders. Since the h=2 vector is a lower bound and the h=20 witnesses extend indefinitely (the next reserved weights exceed B, so cannot reach a second seed), these minima hold for every h≥2. The recursion tests equality of the minimum values, not equality of minimizer sets. [Cauchy's independent count](https://github.com/eliottcassidy2000/math/blob/fd40c5644578f5a4bcc4b5bfe852891c0da9b733/research/cauchy-marked-tower-three-to-ten-live-founders.md) also counts minimizers for nine and ten.
+
+For large r the minimum has order **2^(h−1) r^(1+1/σ)** uniformly in h≥2, where ζ(σ)=2 and σ≈1.72865. In detail let A(x) count ordered arity lists of weight ≤x; the [Kalmár asymptotic as discussed by Hwang](https://www.sciencedirect.com/science/article/pii/S0022314X99924678) gives A(x)~a x^σ for a>0. Any r founders use r distinct seeds, and their first-step weights are at least twice their seed weights. For a uniform upper bound take the r lightest seeds **not** beginning with 2, including the empty seed, and use a twofold merger at each. Their parked rays are disjoint indefinitely and miss every seed. Those core types have counting function A(x)−A(x/2)~a(1−2^(−σ))x^σ. By summing the corresponding weight quantiles, the scaled mass M_r(h) lies between
+
+    (c+o(1)) r^(1+1/σ) and (c(1−2^(−σ))^(−1/σ)+o(1)) r^(1+1/σ),
+    c=2σ/((σ+1)a^(1/σ)).
+
+This extremal pack scale is distinct from the square-root-logarithmic height of a random bank.
+
+~~~js
+const solve=(B,R)=>{
+const Ch=Array.from({length:B+1},(_,i)=>i?Array.from({length:Math.floor(B/i)-1},(_,m)=>(m+2)*i):[]);
+const comb=(P,Q)=>{const Z=new Array(Math.min(R+1,P.length+Q.length-1)).fill(Infinity);for(let i=0;i<P.length;i++)for(let j=0;j<Q.length&&i+j<Z.length;j++){const z=P[i]+Q[j];if(z<Z[i+j]&&z<=B)Z[i+j]=z;}while(Z.length>1&&!Number.isFinite(Z.at(-1)))Z.pop();return Z;};
+const f=h=>{const dp=[];for(let i=B;i>=1;i--){let p=[0],C=Ch[i],k=C.length;
+const left=[[0]],right=new Array(k+1);right[k]=[0];
+for(let j=0;j<k;j++)left.push(comb(left[j],dp[C[j]]));
+for(let j=k-1;j>=0;j--)right[j]=comb(dp[C[j]],right[j+1]);p=[...left[k]];
+for(let j0=0;j0<k;j0++){let v=C[j0],a=comb([0,v],comb(left[j0],right[j0+1]));for(let j=1,x=v;j<h&&x!==undefined;j++){const y=j+1<h?Ch[x][0]:undefined;for(let u of Ch[x])if(u!==y)a=comb(a,dp[u]);x=y;}for(let j=1;j<a.length;j++)if(a[j]<(p[j]??Infinity))p[j]=a[j];}dp[i]=p;}return dp[1];};
+return {two:f(2),long:f(20)};
+};
+const {two,long}=solve(2000,120);
+if(two.length!==66||long.length!==66||long[65]!==1994||
+   two.some((x,i)=>x!==long[i]))throw Error("all-depth table");
+~~~
