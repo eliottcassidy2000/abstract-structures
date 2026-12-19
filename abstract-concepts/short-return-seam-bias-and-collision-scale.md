@@ -1,0 +1,7 @@
+# Short-return seam bias survives macroscopic uniformity
+
+**Objects.** A random cyclic block word, its long-block start set, and ordered pairs of starts at distance within a fixed offset of the minimum allowed gap.
+
+**Source and map.** [Rule 180 collision law](https://github.com/eliottcassidy2000/math/blob/43a0b422faf6b75a5cf872c4579a64d8c73d38fc/research/rule180-minimum-seam-collision-poisson.md) uses the exact gap kernel from the marked-start law. The kernel splits into a constant far-field term and an alternating mode. The macroscopic location process uses the constant term; a collision test one site from the hard exclusion wall still reads the alternating mode. When the mean start count is of order the square root of the ring size, counts at finitely many specified close gaps are asymptotically independent Poissons, but their means are not those obtained by multiplying the marginal start intensities.
+
+**Archive comparison.** [Quartic two-palette handoffs](https://github.com/eliottcassidy2000/math/blob/9baf3d72017a7e7287d52b5380a2f14748ee7c66/research/gilbreath-quartic-two-palette-sharp-handoff-gap-law.md) also count after locating a mandatory seam, rather than replacing it by a phase-average: a gap of length g gives exactly g−w positions for a guard of width w, or none. Those are deterministic projected stop sets, not the random Rule 180 block process. A Gilbreath transfer would need actual joint short-return estimates for consecutive-prime arrays; neither block model supplies them.
