@@ -11,3 +11,18 @@ For possibly different common vertex probabilities x,y, put W_x(s)=x^s(1−x)^(n
 **Sharp six-vertex witness.** Outgoing-neighbor row masks (52,17,2,7,12,30) and (42,16,3,6,13,30) both have sorted scores (1,2,2,3,3,4). Both are prime and have respectively 29 and 31 Hamiltonian paths. Both have fair two-view bias 78/4096. An exhaustive census of all labeled tournaments at n=3,4,5 found respectively 2,0,264 prime boards; for each size no two prime boards of the same score had different path counts. Verification: enumerate the decisions on each pair i<j; for every mask 1<S<V of size at least two check whether all outside rows meet it in either zero or the whole mask (exclude if so). Count paths by end-vertex DP on subsets. For the two witnesses, independently sort the lists of mask cardinalities within each exact outgoing-cut fiber; the multisets agree.
 
 This explains the difference between a joint edge-alignment measurement and the number of Hamiltonian paths in the [minimal-bank augmentation](https://github.com/eliottcassidy2000/math/blob/7a3fa3b03b9db04c59264c7c14d5c7f0982ae603/research/erdos-tournament-private-carry-minimum-banks-chan-pak.md): equal-cut collisions measure intervals of the modular decomposition, not directed spanning paths. The model has no prime-gap assumption and does not settle Chan–Pak.
+
+## Stronger finite blind spot: arbitrarily many fair views, even for XOR
+
+[Shannon](https://github.com/eliottcassidy2000/math/blob/729eebd82b3bc00e40b411e7f6b95066f3757e34/research/shannon-tournament-shared-carry-module-identity.md) independently derived the module identity. [Hadamard](https://github.com/eliottcassidy2000/math/blob/e2f197c1934aa53ddbef9988da03df9d816c8fbd/research/tournament-shared-carry-module-profile-and-rank-three-separation.md) also obtained the profile and reports a three-view separation with a tuned bias.
+
+For the two exact boards above, fair vertex masks stay blind even for arbitrarily many XOR views. Fix a fair edge panel y and let A(y)=Σ_S (−1)^{y·δ⁺(S)}. This is 64 times the conditional mean signed output. Across all 2^15 edge panels, the exact histogram in **both** cases is
+
+    A(y): −32  −16   −8      0      8    16   32  64
+    count:  16 1761 5480  12806   8408  4171  125   1
+
+Conditional on y, the signed outputs of independent fair vertex masks are iid Bernoulli signs with mean A(y)/64, so equality of this histogram gives equality of their full joint law at every sample count, without any all-equal-cut restriction. This stronger equality is specific to the witness boards, not a theorem about all prime tournaments.
+
+Keeping the mask sizes does repair it at three views. For fixed mask sizes (1,3,4) the first board has exactly one triple with zero XOR of outgoing cuts, namely (4,21,23) in vertex-mask integers. The second board has none. These give signed means 1/1800 and 0. There is no two-view repair by sizes, by the module identity already proved.
+
+Replay: enumerate the outgoing edges by increasing tail and then increasing head; encode each cut as an edge bitmask. Fill c[z] with the number of masks having cut z and take the unsigned-input, signed-output Walsh transform F(y)=Σ_z c[z](−1)^{popcount(y AND z)}. This is A(y); ordinary XOR butterflies suffice. For the size-three readout enumerate the 6·20·15 triples with the stated sizes. The same ordered edge enumeration gives cuts 32,1060,1028 for the surviving triple.
