@@ -1,0 +1,5 @@
+# Surviving quotient in a finite abstract automorphism loop
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/dba15a45dc45fea169709c107fa4a13ae70e5571/research/finite-automorphism-loop-common-surviving-core-collatz-obstruction.md): if finite group types repeat, each stage splits as a characteristic nilpotent eventual kernel times a complement isomorphic to the same surviving quotient. The inner maps themselves need not be isomorphisms on whole groups. On their stable images they are isomorphisms. The usual D₈ abstract fixed point already forgets its rotation subgroup through the canonical maps.
+
+A proposed Collatz correspondence should say whether the state is a group type, a marked element, or a canonical arrow. Order-marking fails because a homomorphism cannot send order 3 to order 5. Eliminating all nontrivial cycles of the accelerated odd map would not in itself eliminate escape, and the quotient theorem does not show that any finite automorphism loop of length greater than one exists. The marked arity-list class is more restrictive: strict stages grow in order, so it cannot serve as evidence of such a loop.
