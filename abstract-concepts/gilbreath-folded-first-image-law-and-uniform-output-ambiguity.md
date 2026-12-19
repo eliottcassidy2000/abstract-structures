@@ -1,0 +1,5 @@
+# Counting outputs and pricing hidden inputs use different measures
+
+A paired transfer quotient can preserve exact word counts yet hide the physical orientation. Left and right eigenvectors give the bulk law, not the right eigenvector alone. The odd-cap folded height is uniform in the interior of a long word; the even cap has a lower-weight central singleton. Put the transition mark for two antecedents back on that bulk law: the large-cap expected log₂ lift count is 1/log 2−1 per slot for uniform outputs. This differs from the log of the input/output count ratio.
+
+[Full spectrum and exact prefactor](https://github.com/eliottcassidy2000/math/blob/5c111e87d24e3f9f6349cd5089d02816d6d014a4/research/gilbreath-first-image-full-spectrum-prefactor-folded-height-law.md) · [Marked lift rate](https://github.com/eliottcassidy2000/math/blob/0948e4643a5e50062403731ebe671489b64083bf/research/gilbreath-first-image-uniform-output-lift-entropy-rate.md). This is a synthetic first-push language, not an actual-prime cooling estimate.
