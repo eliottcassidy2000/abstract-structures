@@ -41,3 +41,25 @@ For continuous f:[0,1]→R, the theorem gives
 Summing the generations up to n proves the normalization, since Σ_(2≤j≤n) 1/ln(j) ~ n/ln(n). Summing only through floor(tn), for fixed 0<t≤1, yields t times the same limiting mass after normalization. Consequently the birth fraction j/n and the projective coordinate a/(a+b) converge jointly to independent uniforms.
 
 The matrices in the distance count are multiplied in emission order, from the least significant bit of the cell address to the most significant. A zero on the most significant end multiplies the terminal vector (1,0) by the shear that fixes it, leaving the pair unchanged. The first 1 from the most significant end instead starts the pair (1,1), after which every remaining bit is one genuine tree step. Thus a birth-j pair in a depth-n address has exactly n−j leading zero bits before its first 1. The midpoint obeys n−j≤−log₂(x_n)≤n−j+1. The omitted all-zero cell's normalized probability tends to zero. This translates the independent birth/projective limit into the claimed spatial law. This is an application of the cited equidistribution theorem, not a new theorem about Stern–Brocot equidistribution.
+
+## Critical weighting is stable under order perturbations of size 1/n
+
+Let S_n(q)=3^(nq) Z_q(n)=Σ k^q be the moment of the integer mass numerators. Let P(θ) be the ordinary Stern–Brocot interval-length pressure, with natural logarithms, as in [Kesseböhmer–Stratmann, Theorem 1.1](https://arxiv.org/abs/math/0509603). For every real q,
+
+    lim_(n→∞) ln S_n(q)/n = P(−q/2).
+
+Under the exactly critical law (q=−2), log(k)/n tends to zero in probability, with exponentially small tails above each positive fixed threshold. Consequently for any fixed L,
+
+    S_n(−2+λ/n) / S_n(−2) → 1     uniformly for |λ|≤L.
+
+The critically weighted cell law, including both marks above, is unchanged in total variation under the same perturbations. The statement concerns perturbations of order 1/n; it does not identify a larger crossover scale.
+
+To prove the pressure identity, group pairs by birth generation as before. The Stern–Brocot intervals one level earlier have adjacent endpoint denominators (a,b) ranging over those same pairs, with lengths 1/(ab). At generation j the ratio max(a,b)/min(a,b) is at most j by induction on additions. Therefore (a+b)/sqrt(ab) lies between 2 and O(sqrt(j)), and the sums of (a+b)^q and (ab)^(q/2) differ by at most polynomial factors in j for fixed q. Their exponential rates agree. Summing j≤n leaves this rate unchanged because P is nonnegative. This gives the identity, including the all-zero address's contribution of one.
+
+The cited pressure is differentiable at θ=1 and is zero on [1,∞), so P(1−η/2)=o(η) for η↓0. For ε>0, apply the exponential Markov bound with a sufficiently small fixed η>0 under the critical law:
+
+    Prob(log(k) ≥ εn) ≤ e^(−ηεn) S_n(−2+η)/S_n(−2).
+
+The pressure identity and critical normalization make the right side exponentially small. The finite Fibonacci maximum shows log(k)/n is uniformly bounded, so the density factor exp(λ log(k)/n) converges to one in mean, uniformly for bounded λ. This proves both the partition ratio and the total-variation claim.
+
+It also distinguishes the three birth-age regimes. For fixed q<−2 the birth generation divided by n tends to zero by the finite-mass totient law. At q=−2 it tends to uniform. For fixed q>−2 the cited pressure is positive at −q/2, and the fraction of mass born by (1−ε)n is exponentially small for every ε>0, so the ratio tends to one.
