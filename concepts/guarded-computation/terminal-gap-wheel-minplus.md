@@ -1,0 +1,9 @@
+# Retain the terminal gap in a prime-wheel state
+
+**Operation.** A first-hit seam is a constrained drop. Its two interior increments are written P=B−x and Q=P+z with x≥0 and x+|z|≤D−1. Keep both the marked gap residue and the marked prime residue; minimize the drop over compatible next states.
+
+**What survives.** The terminal site's first physical gap must still reach a nonzero residue, even though there is no further seam. On the 3-wheel, two consecutive unit drops return to the same prime phase and the final first gap is the third consecutive value, forcing a zero residue. On the 15-wheel the whole minimum-height vector repeats after a uniform cost translation, giving distinct exact slopes. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/497943c7a3c8d18920387aa82158768edc30b8e8/research/gilbreath-shift-three-mod15-exact-minplus-clock.md).
+
+**Scope.** The result bounds actual prime cones from above. Exact attainment refers to the named wheel and is not an all-prime or prime-realization theorem.
+
+**Archive links.** [Fermat's full conic sieve](https://github.com/eliottcassidy2000/math/blob/8d44898f106102cd86e6182cb3c512c2b16e121f/research/fermat-offset-conic-square-root-sieve-and-bott-rows.md) demonstrates the difference between a whole local condition and two neighbor tests. [Collatz ordered gap widths](https://github.com/eliottcassidy2000/math/blob/8d44898f106102cd86e6182cb3c512c2b16e121f/research/collatz-ordered-gap-ratio-multiband-crossing-quota.md) likewise keeps both physical endpoints through the bound. [Mondrian's dyadic collision address](https://github.com/eliottcassidy2000/math/blob/8d44898f106102cd86e6182cb3c512c2b16e121f/research/mondrian-strip-collisions-unique-dyadic-address.md) is a nearby use of a small exact register instead of a broad continuous window. These are structural comparisons, not shared theorem claims.
