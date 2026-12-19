@@ -34,3 +34,22 @@ The shared clock analogy from earlier sessions therefore needs more than a size 
 ### One additional necessary condition for a finite abstract cycle
 
 If Hom(G,Z(G)) is trivial, then Aut(G) is centerless. For z central modulo Z(G), the commutator with z is a homomorphism from G to Z(G), so z∈Z(G) and G/Z(G) is centerless. The kernel of Aut(G)→Aut(G/Z(G)) is trivial for the same reason: a central automorphism has α(g)g^(−1) defining a homomorphism to Z(G). Its image contains Inn(G/Z(G)), whose centralizer in Aut(G/Z(G)) is trivial for a centerless quotient (commuting with every inner automorphism forces every element fixed). Hence all subsequent tower stages are centerless. In any nontrivial finite abstract cycle, every stage therefore has a nonzero Hom to its center and in particular its abelianization and center share a prime divisor. This eliminates a class of candidate groups; it is not a no-cycle proof.
+
+
+## Periodic wedge marks do not rescue the order encoding
+
+The polynomial obstruction strengthens to **every eventually quasipolynomial order law**. Fix any modulus M. Allow a different rational polynomial P_j(n) on each class j mod M, evaluated only for sufficiently large positive n in that class. If all ordinary Collatz steps are realized by taking actual automorphism groups, then **every P_j is constant**. Since only finitely many orders are then available, any such simulation identifies infinitely many different n. The argument also covers rational functions on the individual classes, by the same integer-valued remainder observation.
+
+**Root transport on the residue graph.** On a legal residue arrow j→j′, choose the progressions of input values n admitting that arrow (at worst specify n mod 2M). After writing n=Lx+r, apply the affine branch obstruction to P_j(Lx+r) and P_j′(T(Lx+r)). Its CRT uses x≡x₀ mod p−1 for any fixed x₀ with B(x₀)≠0, so it also applies to merely eventual positivity. If a root of P_j is not sent to a root of P_j′ by the arrow's affine formula, its irreducible polynomial gives the forbidden separating factor. Thus the arrow carries the whole finite root set of P_j into that of P_j′.
+
+**Halving cycles pin the roots to zero.** Write M=2^s m with m odd. On residues that are 0 mod 2^s, keep just the halving arrow whose target is also 0 mod 2^s. Such an arrow is legal and sends the residue mod m to its half, a permutation of Z/m. Each such state is on a halving cycle, and a finite subset of the complex numbers stable under x↦x/2^k contains no nonzero root. So every root on those states is 0. This includes s=0, for which every state is on such a cycle.
+
+**Every state reaches the halving states, and their zero root cannot survive.** On the shortcut map U(n)=n/2 if even and (3n+1)/2 if odd, prescribe a starting representative r mod 2^s. Its first s parities do not change when adding 2^s k. For that entire family
+
+    U^s(r+2^s k)=U^s(r)+3^a k,
+
+with a the number of odd shortcut steps. This follows by composing the affine branches or by induction on the fixed parity prefix. Given a full starting residue mod M, the admissible k run in one class mod the odd m. Since 3^a m is odd, k can be chosen so the displayed result is 0 mod 2^s. Replacing each odd shortcut step by its ordinary two steps yields a legal finite path in the residue graph. This construction only uses finite parity prefixes and assumes nothing about eventual Collatz convergence.
+
+Starting at a halving state when s>0, choose a lift with valuation exactly s, apply s halvings to an odd state, then apply one odd step. From the resulting state reach a halving state by the preceding argument. For s=0, every start class contains odd lifts, and the odd step itself goes to a halving state. Along either path the affine formula carries 0 to a strictly positive number, because at least one map is 3x+1 and every evaluation at nonnegative x stays nonnegative. But the terminal root set was confined to {0}. Thus a halving state's root set is empty. Every other state reaches one and its affine transports have nonzero slopes, so those root sets are empty as well.
+
+The point is stronger than a comparison of finite modular walks: the graph is used only to force consistency of all the exact integer branches on the proposed group-order laws. It neither replaces integer Collatz by a quotient nor excludes arbitrary non-size-based reductions.
