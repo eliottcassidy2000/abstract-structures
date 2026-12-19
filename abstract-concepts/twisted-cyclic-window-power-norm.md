@@ -1,0 +1,5 @@
+# Twisted cycle seams: separate power closure from the norm
+
+[Exact integral proof and replay](https://github.com/eliottcassidy2000/math/blob/60150c910a99b91f99d6af0414cc51d4428b06f0/research/gauss-koizumi-twisted-cycle-power-and-norm.md). A cyclic-window presentation with m slots, n reads, and matrix-valued wrap H has d=gcd(m,n) orbit representatives. After taking consecutive differences their coefficient module is coker(H^(n/d)−I). The one remaining relation is the norm of H. An integral shear concentrates that shared relation into one of the d slots; it is not legitimate to divide by the number of slots.
+
+Transfers: [ordered comparisons, cycle-space readouts and determinant baselines](../gauss-atlas.md). The two-register shear has the same eigenvalues as identity but different free rank and torsion. As in the marked shtuka reconstruction, a spectrum is a useful necessary read, not a faithful descent datum; the finite local-system result does not produce an arithmetic global object.
