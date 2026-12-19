@@ -1,0 +1,5 @@
+# Keep complete pitch blocks by choosing omitted residues
+
+The [polynomial-span construction](https://github.com/eliottcassidy2000/math/blob/6b1e90dfe31d2438db542c2c9f924298b5029eba/research/gilbreath-prime-pitch-lane-floor-polynomial-admissible-span.md) replaces a common all-small-prime wheel by two layers: freeze the internal block against the primes up to twice its size K, then let every remaining prime select an omitted residue and discard the whole blocks touching it. Averaging costs at most K/p of the current block bank. Unlike deleting individual marked slots, discarding whole blocks keeps the exact per-lane run length and makes the pitch-error floor sharp.
+
+The method certifies admissibility in polynomial span for K=O(log L/log log L), not prime realizations. At K of order log L it currently yields only quasipolynomial span. Compare the opposite direction in the [fixed-slot sieve](https://github.com/eliottcassidy2000/math/blob/9b94f0d30407991e519891bbac66882ff21f90bd/research/gilbreath-prime-wheel-periodic-template-with-deletions.md): there the addresses already are fixed, and the aim is to upper-bound the proportion that are actual primes.
