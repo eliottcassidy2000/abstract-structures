@@ -77,3 +77,32 @@ for(let k=1;k<=48;k++){
 if(result.length)throw Error(JSON.stringify(result));
 console.log(Array.from({length:6},(_,i)=>[18+i,count(18+i,23),count(18+i,47)]));
 ~~~
+
+## Closed formula in the wide-window regime
+
+For T≥1, write T=P+j with P dyadic and 0≤j<P. For every k≥4T+1,
+
+    C(k,T) = (T+1)k + (P²−3P+5)/3 + j(j+1).
+
+The T=0 formula is C(k,0)=k+1.
+
+Each row through T has a one at either end of its support and exact support width 2t+1. A window at width k≥4T+1 shows a whole support or clips it at just one end. A whole support contributes all placements of its nonzero core; these cores are distinct across rows by width, so increasing k adds exactly T+1 full placements. Each clipped realization is a nonzero core whose offset from its clipped end is fixed as k varies. That offset plus the core width is at most 2T. Clipped realizations anchored at the same end have coincidences independent of k. Opposite-end clips cannot coincide, since the two offsets plus their common core width would have to sum to k and that sum is less than 4T+1. A clipped core coincides with a full placement iff it is one of the full cores, independent of k. So C(k,T)=(T+1)k+b(T) in this range.
+
+For fixed T use large even k in the count recurrence, so both coarse inventories are already affine and the repeating-110 term is zero. (A nonzero three-cycle word in any fixed row must fit inside the occupied support plus at most one exterior zero on each side.) Comparing intercepts yields
+
+    b(0)=1,
+    b(T)=2b(floor(T/2))+2b(floor((T−1)/2))+2(floor((T−1)/2)+1)−5.
+
+For Δ(T)=b(T)−b(T−1), subtraction gives Δ(1)=0, Δ(2u)=2Δ(u), and Δ(2u+1)=2Δ(u)+2 for u≥1. Hence Δ(P+j)=2j. Summing within the dyadic block gives b(P+j)=b(P)+j(j+1); summing over the earlier complete blocks gives b(P)=(P²−3P+5)/3.
+
+To verify against the cumulative recurrence, append:
+
+~~~js
+
+for(let t=1;t<=128;t++){
+ let P=1;while(2*P<=t)P*=2;
+ const j=t-P,b=(P*P-3*P+5)/3+j*(j+1);
+ for(const k of [4*t+1,4*t+2,8*t+10])
+  if(count(k,t)!==(t+1)*k+b)throw Error([k,t,count(k,t),(t+1)*k+b]);
+}
+~~~
