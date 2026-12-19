@@ -55,3 +55,58 @@ for(const [q,D,peak] of [[38,g=>1,210],[125,g=>g+1,651]]){
  if(Math.max(...P)!==peak||!G.every((row,a)=>row.every((b,i)=>b<0||P[b]>=P[a]+W(i+1))))throw Error("potential");
 }
 ~~~
+
+
+## Follow-up: three more forbidden prefixes improve both bounds
+
+The counter-model optimizer above does not lift. Its repeated 38-gap word passes every phase at width 23 (the repeating reachable set has size 490), but at width 24 the 23rd complete gap fails at zero-phase sample 74, after 22 complete gaps at sample 70. This is a different word from the original 14-gap optimizer; its first forbidden prefix begins `11341113414134111341413`.
+
+Add a prefix-matching automaton to ban that word **anywhere**, not just in a particular graph state. The relaxation then has 6,599 states and admits extremizers `4141341113` (gap share 1/5) and `111341411134113411134141341134` (elapsed share 1/4). Both particular extremizers fail at width 24: their 25th gaps fail respectively at samples 84 and 78, the preceding marks being at 80 and 74. Thus ban the first 25 letters of each repeated word as well. The resulting 6,648-state relaxation gives
+
+    5K−m ≤ 28,       129K−8L ≤ 679,
+    limsup K/m ≤ 1/5, limsup 4K/L ≤ 32/129.
+
+These are sharp in this **relaxation** (new witnesses below), not purported to be sharp in the exact width-24 strip. The same method can alternate between a short exact replay and a cheap potential update without enumerating the full width-24 subset graph.
+
+~~~js
+// Append to the first counter construction. Prefix tracker always keeps
+// the longest suffix that is a prefix of the forbidden word.
+let H=G;
+function forbid(E,w){
+ const D=Array.from({length:w.length},(_,i)=>[1,2,3,4].map(g=>{
+  const x=w.slice(0,i)+g;
+  for(let j=Math.min(w.length,x.length);j>=0;j--)
+   if(x.endsWith(w.slice(0,j)))return j;
+ }));
+ const Q=[[0,0]], S=new Map([["0,0",0]]), B=[];
+ for(let k=0;k<Q.length;k++){
+  const [a,i]=Q[k];
+  B[k]=E[a].map((b,g)=>{
+   const j=D[i][g];if(b<0||j===w.length)return -1;
+   const key=b+","+j;if(!S.has(key)){S.set(key,Q.length);Q.push([b,j]);}
+   return S.get(key);
+  });
+ }
+ return B;
+}
+const checks=[
+ ["11341113414134111341413",6599],
+ ["4141341113414134111341413",6620],
+ ["1113414111341134111341413",6648],
+];
+for(const [w,n] of checks){H=forbid(H,w);if(H.length!==n)throw Error("prefix graph");}
+for(const [q,p,D,peak,v,w] of [
+ [30,6,g=>1,168,6263,"113411342441413411341113414134"],
+ [129,8,g=>g+1,679,4656,"3414134113411134141341134111341411134111"],
+]){
+ const W=g=>q*(g===3)-p*D(g), P=new Int32Array(H.length);
+ if([...w].reduce((a,g)=>H[a][+g-1],v)!==v||[...w].reduce((s,g)=>s+W(+g),0)!==0)throw Error("cycle");
+ for(let i=0;i<H.length;i++){let dirty=false;
+  for(let a=0;a<H.length;a++)for(let g=1;g<=4;g++){
+   const b=H[a][g-1];if(b>=0&&P[b]<P[a]+W(g)){P[b]=P[a]+W(g);dirty=true;}
+  }
+  if(!dirty)break;
+ }
+ if(Math.max(...P)!==peak||!H.every((row,a)=>row.every((b,i)=>b<0||P[b]>=P[a]+W(i+1))))throw Error("potential");
+}
+~~~
