@@ -28,6 +28,6 @@ On p³ match the repeated proper label p² with p. On p²qr match (p²,p²q,p²r
 ```
 (p−2)(q−1)(r−1)+(p(p−1)−1)(q+r−2)>0.
 ```
-On a prime modulus there are no nontrivial labels. For n=132=2²·3·11 the checked values are C=566248, M=558021, R=1664683, Z=2, W=840. The prime-label and repeated-label sides have 57 and 32 physical rows respectively but three labels each.
+On a prime modulus there are no nontrivial labels. For n=132=2²·3·11 the checked values are C=566248, M=558021, R=1664683, Z=2, W=840. The prime-label and repeated-label sides have 44 and 32 physical rows respectively but three labels each.
 
 Archive links: [F=U+S and its balanced exponent shapes](https://github.com/eliottcassidy2000/math/blob/56f8a14a941a45e863d58b1a79ad7a06f50e39b9/05-knowledge/results/duck_primes_20260925.md); [the named p²qr K₅ star](https://github.com/eliottcassidy2000/math/blob/56f8a14a941a45e863d58b1a79ad7a06f50e39b9/05-knowledge/results/four_against_one_cubic_aliquot_200_20261208.md); [the coprimality wheel that cannot see repeated-prime depth](https://github.com/eliottcassidy2000/math/blob/56f8a14a941a45e863d58b1a79ad7a06f50e39b9/05-knowledge/results/prime_gap_pisano_memory_20261209/ABSORPTION_RULE.md). The last comparison is particularly useful: the quotient table needs the complementary row correction, whereas merely checking coprimality throws away the repeated mark.
