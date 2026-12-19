@@ -1,0 +1,5 @@
+# Next-mark decoding and comparison with a growing vacuum boundary
+
+Under an alternating Rule 30 center, the two right-hand sites have a four-state transition table. Between sampled marks the hidden state toggles, and its last state before a mark is fixed. The successor mark decodes all odd-tick right-neighbor bits back to the preceding mark. This transfers a sample period to the full neighbor column but does not give the center a period.
+
+[Exact proof and separated-copy test](https://github.com/eliottcassidy2000/math/blob/ac0dd6c6e31fa8c0f62af7a2e998e8af93693d43/research/rule30-alternating-center-all-periodic-gap-tails-excluded.md): if two sampled blocks agree and the later starts at tick T, their last matching mark must have offset j with 2j+1<T in the singleton orbit. Otherwise decoding then applying the left inverse reaches site −T and forces a vacuum value to equal the live edge. The windows can be disjoint; no periodic interpolation is needed. The four-state decoder itself does not use the singleton, but the final vacuum test does.
