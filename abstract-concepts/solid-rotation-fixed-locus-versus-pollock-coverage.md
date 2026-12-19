@@ -1,0 +1,5 @@
+# A symmetry-fixed locus can pass every congruence and still be too small
+
+For Pollock, a rotating triple of coordinate slots is fixed only when its three indices coincide. The common FCC/BCC restriction on that tetrahedral triple forces its common shifted index even. With two other free slots the fixed family covers every residue modulo every modulus, but has upper density 0.740586. Two independent rotations on seven octahedral slots give a fixed family with all congruences and upper density 0.256747. A mod-3 fixed-point argument for these slot actions therefore cannot certify every target. Count actual free-orbit representations or add an exact height argument; a larger modular wheel alone does not repair it.
+
+[Proof, bounds, and Moore/Pollock archive context](https://github.com/eliottcassidy2000/math/blob/f3df1ec0d5e572e2ab2a7fa77bf67184a729d08e/research/fermat-pollock-solid-rotation-fixed-locus-density-obstruction.md). No conclusion about unrestricted Pollock or the number of Fermat primes.
