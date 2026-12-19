@@ -4,13 +4,13 @@ This continues the [noiseless one-bit card](https://github.com/eliottcassidy2000
 
 Fair root, homogeneous symmetric edge correlation λ, depth two, three branches. A fixed initial triple is followed by a pair chosen from a predeclared two-option menu via one bit corrupted with probability e. The final decoder sees the five actual leaf answers. Take v=λ², β=√5−2, and let 0<v<1, 0≤e≤1/2.
 
-| v range | Disjoint → shared-leaf threshold | Shared leaf → ignore bit threshold |
+| v range | Two completions → mixed menu threshold | Mixed menu → ignore bit threshold |
 | --- | --- | --- |
 | 0<v≤β | (1−v)/(3+v) | 2(1−v)/(5−v) |
 | β≤v<1/2 | v | 2v/(1+2v) |
 | 1/2≤v<1 | 1/2 | 1/2 |
 
-Below the first threshold, read initial leaves {0,3,6}, then complete one of two branches. Between thresholds use overlapping pair options. One representative for this regime is initial {0,1,3}, with options {2,8} and {7,8}; an equally good representative has initial {0,3,6} and options {1,2} and {1,4}. Beyond the second threshold choose a fixed bank instead. Ties at endpoints are harmless. In particular, once v≥1/2 **every imperfect-but-informative control bit** (e<1/2) gives a strict gain over *every* fixed bank. This need not hold below that edge-correlation cutoff.
+Below the first threshold, read initial leaves {0,3,6}, then complete one of two branches. Between thresholds use overlapping pair options. One representative for this regime is initial {0,1,3}, with options {2,8} and {7,8}; an equally good representative has initial {0,3,6} and options {1,2} and {1,4}. [Hardy’s refinement](https://github.com/eliottcassidy2000/math/blob/c3c689d1f3c4e8ce5bf221ff396d9669918ad63f/research/hardy-ternary-noisy-feedback-shared-address-not-required.md) shows that the same mixed choice can use disjoint physical addresses: use {1,2} versus {4,7} with initial {0,3,6}. The middle regime distinguishes how the pair is spread across branches, not whether the two options intersect. Beyond the second threshold choose a fixed bank instead. Ties at endpoints are harmless. In particular, once v≥1/2 **every imperfect-but-informative control bit** (e<1/2) gives a strict gain over *every* fixed bank. This need not hold below that edge-correlation cutoff.
 
 ## Score polynomials
 
@@ -25,7 +25,7 @@ The disjoint and shared slopes when v≤β are (0,0,−8,8) and (0,0,−5,6,−1
 
 For a fixed initial transcript and pair, sum the best root likelihood over the final two answers. The received control bit is independent of the root conditional on the initial answers and intended command; it does not change the comparison for MAP. The contribution is (1−e) times the better pair payoff plus e times the worse. Thus each menu yields an affine function of e. The replay enumerates symmetry classes 111, 210, 300 of initial triples and every pair menu (including identical options). The weight polynomials use matching factor 1+x, flips 1, x=2λ/(1−λ); after multiplication by (1−λ)^12 the common denominator is 8192 and the rows above are scaled by 512. The sample comparisons are certified symbolically: divide out factors with known signs, then check the remaining coefficients. For envelope comparisons at e=0, the proposed crossings, and e=1/2, clear denominators and check positivity via the nonnegative coefficients of (1+y)^d P((L+Ry)/(1+y)), with rational outer endpoints on the four v-cells. Positivity at the endpoints implies dominance on the intervening line segments. Checkpoints in the code also record that exactly seven distinct lines arise in each sign cell.
 
-This is only the fixed-triple/two-option model with independent control noise. It does not settle arbitrary adaptive noisy command schedules or reconstruction on deep trees. The useful structural lesson is that one shared physical address can hedge a bad command, but above a separate leaf-correlation threshold the hedge is strictly unnecessary.
+This is only the fixed-triple/two-option model with independent control noise. It does not settle arbitrary adaptive noisy command schedules or reconstruction on deep trees. The useful structural lesson is that a split-branch fallback can hedge a bad command without requiring a shared address.
 
 ```js
 
