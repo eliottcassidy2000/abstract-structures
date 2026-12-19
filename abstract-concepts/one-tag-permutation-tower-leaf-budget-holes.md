@@ -1,0 +1,27 @@
+# The exact height holes in the one-tag permutation tower
+
+The [parallel arity-list carry rule](https://github.com/eliottcassidy2000/math/blob/39d1e9c17872de704eccb446199cf4c3a93c5fcc/research/marked-permutation-towers-exact-binary-after-first-step.md) applies to the canonical full automorphism tower of the marked tree family with one common symmetric tag S_k, k≥7. [The minimum-leaf theorem](https://github.com/eliottcassidy2000/math/blob/21cf7fd88a98ac4e7b59056b585d78b5c12dae8c/research/marked-permutation-tower-exact-height-spectrum-and-extremizers.md) showed that 2^h is the sharp least leaf count for h strict steps, and that a second tag can pad every excess. The exact result without a second tag is:
+
+- Height 0 occurs for all L≥1, and height 1 for all L≥2.
+- For h≥2, height h occurs at L≥2^h except at L=2^h+1, and except at L=2^h+2 when h≥3.
+- In particular the one-tag height-2 spectrum starts 4,6,7,8,…, whereas height 3 starts 8,11,12,13,… .
+
+These are exact holes in the marked construction, not obstructions to general finite automorphism towers.
+
+## A criterion in the original marks
+
+Let w(t) be the leaf weight of an arity list t, i.e. the product of its entries, with w(∅)=1. For each initially repeated type t of multiplicity m≥2, form the list u=(m,t). Its first-step merger can persist through h steps **if and only if** u,(2,u),…,(2,…,2,u) with h−2 leading twos are all initially present as singletons. For h=1 that test is empty. Taking the maximum over the repeated types gives the exact final height.
+
+To prove necessity, every merger after the first is binary, and at least one input was created in the preceding step. The other must be parked from time zero: an arity type has one productive source, its unique suffix, and that source can fire at most once. The latter follows by induction on list length: a repeated initial type entirely merges immediately and can later be supplied at most once, whereas an initial singleton can fire only upon joining that unique later input. Conversely each of the parked types remains until its one possible source arrives, so the listed chain really runs. A chain requires at least 2^(h−1)m w(t) leaves in its marked supports.
+
+## Why one and two spare leaves are different
+
+If L<3·2^(h−1), necessarily m w(t)=2 for a height-h chain. Its initial marks are exactly the familiar binary spine: two empty lists, one (2), one (2,2), through (2,…,2) of length h−1, plus padding. Padding cannot add any copy of a spine type. One spare leaf forces another empty list. Two spare leaves force either two empty lists or a copy of (2). Both spoil the only possible spine. The height-2 exceptional case L=6 reaches the boundary 3·2^(h−1): three singleton marks and one (3) make a two-step tower. Every excess E≥3 is instead handled by appending the single type (E), which never meets the all-binary spine. Heights 0 and 1 have direct witnesses: one full L-leaf block or L singleton blocks.
+
+More finely, for 0≤E<2^(h−1), every height-h multiset at L=2^h+E is the binary spine plus arbitrary padding not using a spine type. No padding in this band can raise the height to h+1, by the leaf bound. If a_n is the number of ordered factorizations of n into factors at least 2 (a_1=1), the number is the coefficient of z^E in the product of (1−z^n)^−(a_n−1{n is a power of two}) over 1≤n≤E. This counts named arity-type multisets, not isomorphism classes of all groups. At the next threshold 3·2^(h−1) a leading ternary carry becomes possible with no spare leaves: three singleton marks and one copy of each (3),(2,3),…,(2,…,2,3).
+
+## Relation to the tournament and Collatz marks
+
+The information that decides a carry is its complete ordered arity-list suffix and whether the destination starts parked. Leaf count alone does not retain either. Also a finite tournament's automorphism group contains no involution: a nontrivial permutation of order two exchanges the two ends of some directed edge, reversing it. Thus its automorphism group has odd order. The binary block-swaps driving this marked tower cannot literally occur as tournament automorphisms; a tournament analogy has to keep relabelings, external marks, or moves of a family separate from automorphisms of one board. The Collatz comparison is a test of what information a mark retains, not a conjugacy or a Collatz height bound. In this canonical marked model every strict stage increases finite group order, so it cannot loop.
+
+The direct parallel carry and the initial-mark criterion agree on all 1,488 type multisets with at most 15 leaves. Their height spectra at L=4,…,11 are 0–2, 0–1, 0–2, 0–2, 0–3, 0–2, 0–2, 0–3.
