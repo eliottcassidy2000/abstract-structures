@@ -30,3 +30,9 @@ Use the matrix
 0 3 0
 ```
 with the first basis vector as its mark. Its first four positive moments are 0,1,0,10, so its cumulants through degree four are 0,1,0,7. On indices 0,1,2 the merged Hankel block after the unit pivot is exactly diagonal with entries q and 7q+2q². Thus for q=7 the nonunit valuations at 7 are (1,2); for q=21 they are (1,3). Both have t=1 and one low layer in common. The critical valuation 2 appears for the first and disappears for the second, precisely because 1+2(q/7) changes from nonzero to zero modulo 7. The example concerns a finite integral walk record, not an identification with a VOA or a global shtuka.
+
+## Unbounded jump at fixed v_p(q), with an unweighted graph
+
+The unit effect is not just a one-layer discrepancy. Choose any odd prime p and t≥1, and use the unweighted star of degree D=p^t+3, marked at a leaf. The one-axis odd moments vanish, m_2=1 and m_4=D: the first two steps reach any one of D leaves, and the last two return to the mark. Thus k_4=D−3=p^t and the post-pivot entries on the same three-by-three Hankel truncation are q and q(p^t+2q).
+
+For q=p^t the two nonunit valuations are (t,2t) if p≠3 (at p=3 choose q=2p^t instead, since 1+4=5). For any N>t choose the positive integer q=(p^N−p^t)/2; then v_p(q)=t but p^t+2q=p^N. The two nonunit valuations are (t,t+N). This arbitrarily delays one factor while holding the clock, p and t fixed. The rank never changes at these positive q; only the surviving precision does. For example, the seven-vertex star at p=3,t=1 gives an unweighted witness for arbitrarily large N.
