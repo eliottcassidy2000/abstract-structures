@@ -1,0 +1,3 @@
+# Delayed prime refinement of a forced continuation
+
+**Carrier:** even marked offsets under a fixed guard phase. **Operation:** at first terminal failure add one odd prime, preserving the whole accepted prefix. The new phase must remove the failed mark. **Preserves:** every old mark and old guard. **Forgets:** no actual prime realization is supplied. **Finite test:** if the tape with only the failed mark removed fails next at c, primes above (c−b)/2 all induce that same local tape. The offset-84 example has one exceptional prime buying 46 steps and every other eligible prime buying four. [Proof](https://github.com/eliottcassidy2000/math/blob/e2b9733b501bd736faa6e106ef59c64351026f12/research/heraclitus-gilbreath-expired-wheel-single-prime-refinement.md).
