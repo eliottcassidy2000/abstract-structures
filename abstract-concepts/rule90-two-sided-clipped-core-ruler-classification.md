@@ -72,3 +72,49 @@ for(let T=0;T<=128;T++){
 }
 
 ~~~
+
+## A single column per dyadic scale in the wide boundary
+
+The whole deficit for k≥2T needs no core enumeration. Write T=P+j with P dyadic, δ=2P−T, and Z=4P−k. Then
+
+    deficit = Σ_(r a power of two, r≤P/2) (J_r+1)(Z−J_r)
+    J_r = min(r−δ, floor((Z−1)/2)),
+
+where terms with J_r<0 are omitted. This sharpens the partition used in the [independent logarithmic evaluator](https://github.com/eliottcassidy2000/math/blob/c3e9ebaae28d0fa4d086d0afe8ea8c8b4f9923ef/research/hardy-rule90-entire-affine-deficit-logarithmic-evaluator.md): for k≥2T there is only one possibly contributing progression column per dyadic scale.
+
+A nonfull palindromic core with m occupied sites and b=floor(log₂(m−1)) has a unique earliest proper-prefix time u, obtained by keeping the lowest b+1 occupied time digits. These digits are uniquely recovered from the observed levels g_0,…,g_b via 2^p_i=g_i+Σ_(h<i)2^p_h. The prefix is already proper at u because m<2^(b+1). Therefore each core has one pair (u,m).
+
+Put Q=2^p_b, a=v₂(m), r=2^p_a, and let l be the sum of all the selected digits below p_a. Our palindrome condition forces all digits from p_a through p_b to be consecutive, so u=2Q−r+l. The span to the last occupied site in half-lattice coordinates is (m/rank−1)r+l where rank=2^a, since the low a digits of the counter m−1 are all one. Together with g_a=r−l, the clipping threshold is 2[(m/rank+1)r−l], with (m/rank+1)r a multiple of 2r no greater than 2Q. Thus Q<P cannot contribute at k≥2T, as its threshold is at most 4Q≤2P.
+
+For Q=P the possible thresholds at fixed (r,l) are 4P−2l−4rh for h=0,…,P/(2r)−1; each corresponds to exactly one m. Being seen by T requires r≥δ and 0≤l≤r−δ. If h≥1 the threshold is at most 4P−4r≤4P−4δ≤2T, so only h=0 survives. Summing (Z−2l)_+ over the allowed l gives the formula.
+
+In the [continuum normalization](https://github.com/eliottcassidy2000/abstract-structures/blob/602f041c53ce8a4a63af4f539861027964a97ec3/abstract-concepts/rule90-rule150-dyadic-inventory-comparison.md), for 1≤y<2 and x≥2y, put a_s=min(s+y−2,(4−x)/2) for s=1/2,1/4,…. The exact deficit from the affine Rule 90 surface is
+
+    Σ_(s : a_s>0) [(4−x)a_s−a_s²].
+
+For fixed y<2 this is a finite sum. Each new scale enters exactly at y=2−s; there is no hidden contribution from deeper progression columns.
+
+### Replay
+
+Append to the direct census above:
+
+~~~js
+
+function fastDeficit(T,k){
+ let P=1;while(2*P<=T)P*=2;
+ const Z=4*P-k, D=2*P-T;let c=0;
+ for(let r=1;r<=P/2;r*=2){
+  const j=Math.min(r-D,Math.floor((Z-1)/2));
+  if(j>=0)c+=(j+1)*(Z-j);
+ }
+ return c;
+}
+for(let T=1;T<=192;T++){
+ const z=boundary(T);
+ for(let k=2*T;k<=4*T+1;k++){
+  let d=0;for(const c of z.profiles)if(!c.full)d+=Math.max(0,c.w+c.L+c.R+1-k);
+  if(fastDeficit(T,k)!==d)throw Error([T,k]);
+ }
+}
+
+~~~
