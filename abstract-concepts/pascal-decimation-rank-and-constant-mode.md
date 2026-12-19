@@ -1,0 +1,9 @@
+# Pascal decimation: keep the constant mode with the rank
+
+[Finite clipped-seam proof](https://github.com/eliottcassidy2000/math/blob/d9cd3a27b4aa7af5b449f240cd8cde1a6ddbbf35/research/gilbreath-mixed-depth-seam-logarithmic-exact-rank.md). For an interval of free bits, even XOR depth factors into even- and odd-address children. An extra odd step removes one rank exactly when both images contain the all-one word; the output contains all ones when either child does. A pulse-by-pulse lifetime test does not measure this shared cancellation. Compare [Hardy's arbitrary-support recurrence](https://github.com/eliottcassidy2000/math/blob/fd8789cb4e6e65e6b23eda0a0747f3ef77841989/research/hardy-gilbreath-seam-rank-binary-decimation.md) and the older cyclic phase split: this is a nonperiodic physical rank, and the remaining explicit query bank still needs as many entries as its rank.
+
+## Bounded-hole extension
+
+If the free set is a union of J intervals instead of one, the same recurrence has at most 2J+2 distinct subproblems per scale. Indeed at layer j the descendant on residue r (mod 2^j) has every interval endpoint E transformed to ceil((E−r)/2^j), including the outer length N. Each of the 2J+1 endpoints can change at most once while r ranges from 0 to 2^j−1, so their entire vector has at most 2J+2 signatures. Empty intervals can be retained as two equal endpoints or coalesced. Updating and comparing O(J)-length signatures by memoization gives O(J² log(s+1)) elementary arithmetic work for s≥1 and O(J) for s=0, assuming constant-size arithmetic on input integers and a standard hashed dictionary. A single interval gives the logarithmic calculation even though the actual certificate can be long.
+
+This is exact for binary tapes or certified {0,2} rows. It does not assert that an actual prime front has the required alphabet or clip reports.
