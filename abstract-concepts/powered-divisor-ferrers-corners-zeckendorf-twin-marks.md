@@ -28,3 +28,9 @@ In fact F_j/phi=F_(j-1)+(-1)^(j-1) phi^(-j). Nonadjacent digits make the remaini
 ## What survives at the sandwich flanks
 
 At centers 2,4,8 the flank moduli are (1,3), (3,5), and (7,9). For a=b=2 the full compressed rank sees both 7 and 9 as rank 2. Delete just zero and it sees rank 0 at prime 7 but rank 2 at square 9: nonzero multiples of 3 in the 9-board still produce the zero-type row and column. At 4 both prime flanks have rank zero after deleting zero; at 2 the modulus-one flank has no nonzero residue at all, not a hidden prime. These are checks of the three specified flanks, not a twin-prime test beyond the small examples. The literal transfer is the difference between a rank shadow and a marked staircase or boundary.
+
+### All dyadic centers
+
+At center 2^k, the flank 2^k-(-1)^k has 3-adic depth exactly 1+v_3(k). This follows from LTE on (-2)^k-1, since (-2)-1=-3. Thus for a,b>=2 its local 3-primary zero-deleted board has rank 0 if 3 does not divide k, and 1+ceil((1+v_3(k))/max(a,b)) otherwise, by the corner rule. The distinction is between a single hit at 3 and a surviving nonzero 3-primary class; it is not a test that the opposite flank is prime.
+
+It does prove the complete dyadic two-prime cutoff: at k=1 the other flank is 1; at k=2 the flanks are 3 and 5; at k>=3 the indicated multiple of 3 exceeds 3 and is composite. Hence 4 is the only power of two that is the center of a twin-prime pair. No conclusion about centers that are multiples of 6 follows.
