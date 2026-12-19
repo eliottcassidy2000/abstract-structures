@@ -1,0 +1,3 @@
+# New names, new depth, new periods
+
+Record least-divisor names, valuation increases, and observed clock periods separately. In the [verified six-hole wheel and Zsigmondy comparison](https://github.com/eliottcassidy2000/math/blob/5637e43e6438c3d2eff23c336374bc613766d173/research/fermat-zsigmondy-six-wheel-lifts-and-outer-clock.md), four new holes produce two fresh names and two deeper valuations without changing the winner. In 2⁶−1 the sixth cyclotomic layer adds valuation at 3 and no fresh name. Mod 9 the lifted clock is a single six-cycle; the separate mod-7 and mod-3 clocks plus a fixed marker give outer-twisted type (3)(2)(1). Don't infer actual arithmetic symmetry, tower periodicity, or a second Fermat factor from these comparisons.
