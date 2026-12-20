@@ -1,0 +1,5 @@
+# Terminal one-sided slack and query stars
+
+Carrier: a sequence of coordinates all sitting at the lower endpoints of two-point bands. Raising one coordinate translates the accumulated positions after it by the same amount. A residue-blind observer can see exactly the same coarse transcript for a center and arbitrarily many single-coordinate alternatives. If an output is sensitive to every such alternative, a named-coordinate decision tree must read every arm on the center transcript.
+
+An exact endpoint at the center collapses the entire one-sided product, because all allowed height increments are nonnegative. A different supplied endpoint can instead cut out the one-hot slice: exactly one coordinate is raised, so locating it takes all but one named reads in the worst case. This endpoint distinction separates arithmetic path anchoring from the observation cost of a folding map. [Gilbreath example on real prime prefixes and a separate artificial endpoint experiment](https://github.com/eliottcassidy2000/math/blob/9e11947fedf4e20133a7655bf578afff8ee525ef/research/heraclitus-gilbreath-fixed-wheel-terminal-query-obstruction.md).
