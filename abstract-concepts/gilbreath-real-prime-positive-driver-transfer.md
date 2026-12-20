@@ -12,3 +12,18 @@ The driver transfer moves exactly two units from the middle coordinate to the la
 The folds are 4 → 4 → 3 → 1 and 4 → 4 → 1 → 3. At either *fixed* anchor there is a simple prime-history veto for the rival tape in this same sign chamber: exchanging the interior prime at the lower anchor requires 2587=13·199, while the reverse transfer at the upper anchor requires 23171=17·1363. Thus same coarse wheel phase and same historical comparison signs do not suffice without the actual anchor or the interior lift. This does not claim no non-arithmetic certificate exists: the append comparison against the last driver already distinguishes this pair.
 
 These are windows starting far above prime 2. Neither is a counterexample to Gilbreath's conjecture, and no extrapolation to the prime-2 wall is made.
+
+## The signs can match even across the append
+
+The initial pair changes a sign during the append. This is not necessary. Two independently replayed strengthening pairs are:
+
+| transfer quantum | actual consecutive primes | driver | append half-gap | fold |
+| --- | --- | --- | --- | --- |
+| 2 | 312841,312857,312863,312887,312899 | 12,9,4 | 6 | 1 |
+| 2 | 752581,752593,752603,752627,752639 | 12,7,6 | 6 | 5 |
+| 6 | 555491,555521,555523,555557,555589 | 17,16,2 | 16 | 13 |
+| 6 | 2933531,2933549,2933563,2933597,2933629 | 17,10,8 | 16 | 1 |
+
+Within each pair the comparison word for the historical triangle is (-,+,+), and the append comparison words (current height minus driver) are respectively (-,-,-) and (-,-,+). All comparisons are strict and the sign words together cover every comparison of the enlarged triangle. The folds are 6→6→3→1 versus 6→6→1→5 in the first pair, and 16→1→15→13 versus 16→1→9→1 in the second. Each pair has a common raw historical cap, common start mod 210, and matching driver sums, parities and last raw gap. In the quantum-six pair the raw gaps as well as the driver entries and every prime position are respectively congruent modulo 6, 6 and 12. So even the entire signed fold chamber together with that congruence register does not determine whether the local fold is 1.
+
+The mechanism is affine within the chamber. If the old half-gaps are a>b>0 with third c>a, then d=(c,c-b,c-a). Replace (a,b) by (a-k,b+k), retaining a-k>b+k. The two interior drivers move by -k,+k. When the append signs are (-,-,+), the final value is d1-d0+x-d2, indexing d from zero, and so falls by 2k while staying in the same sign chamber when positive on both sides. For (-,-,-) it rises by 2k. The chamber therefore controls the calculation's signs, not the height budget.
