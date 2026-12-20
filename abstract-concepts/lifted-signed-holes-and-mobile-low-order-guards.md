@@ -1,0 +1,7 @@
+# A low-order translated guard can replace two higher-order guards
+
+[Exact signed-board proof and replay](https://github.com/eliottcassidy2000/math/blob/2132d6c87268197fc92961df5ad21bfcab64834f/research/lagrange-brier240-mobile-order40-eighteen-guard-optimum.md). For a clock of period N, a named guard of order d | N is a congruence cylinder. It can pay for both lifts of a point in the quotient from N to N/2 exactly when d divides N/2 and the cylinder hits that point. This is a statement about one guard, not about aggregate occupancy.
+
+At N=240, the lifted plus holes 78 and 198 share their residue mod 40. They do not share a class mod 80 or 240. Moving the redundant order-40 guard to plus phase 38 pays both holes; the old three-prime minus kit also pays all four additional minus cells exposed by the move. Keeping all other old phases fixed when used gives a sharp minimum of 18, with four assignments. No 17 survives the full deletion test. The full-coverage mask alone forgets all of this; the named signed mask keeps it. Joint erasure and worst signed-cell loss still differ. This is not a general bound for Brier numbers.
+
+The analogue for a Young or rectangular seam is to retain which pieces own both lifts, not just whether the seam is currently filled. A refinement may expose a residue class that can be reused when a different lane carries the old load. A next discriminating test is to weight the holes remaining at budget 17 and see whether fractional capacity alone certifies the sharp bound.
