@@ -1,0 +1,5 @@
+# Backward max-plus observation quotas
+
+Aliases: reverse threshold cones; min-plus safety budgets; sparse read bank.
+
+Carrier: a finite directed layered graph with floors and real edge tolls. State update is max of a local floor and predecessor heights minus tolls. If the permissible output quota meets the floor, the preimage of the rectangular safe set is exactly rectangular: each predecessor gets the minimum of all successor quotas plus the connecting tolls. Initial boxes can therefore be repaired at minimum cost by resolving precisely the entries that exceed their quotas. Unlike optimizing a nested collar, this can skip an interior pair that costs nothing to leave unknown. It forgets dependencies carried by shared measurements; the result is exact for the stated max-plus update, not automatically for a nonmonotone fold it bounds. [Gilbreath example and replay](https://github.com/eliottcassidy2000/math/blob/8b2d7a1bd8cea9e1744d3b7b4ed0655457a0d5b7/research/heraclitus-gilbreath-backward-wall-quotas-optimal-sparse-reads.md).
