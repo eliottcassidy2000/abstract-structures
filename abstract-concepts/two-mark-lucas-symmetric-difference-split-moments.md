@@ -1,0 +1,3 @@
+# Two marks: the carry in +3 counts all placements
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/5956fda5476ec2903fa8955379d11a03e8d028b5/research/lagrange-gilbreath-triangular-ramp-split-moments.md). Two Lucas markers give a symmetric difference of a submask set and its translate. The count loses both boundary tails and twice the common submask pairs. For translate by 3, the bottom two bits determine whether the upper word has to add one. Its trailing ones count the possible carry stops. This recovers exact split multiplicities and two dyadic moments from an endpoint-optimum chart. Not a count of shared starts or prime runs.
