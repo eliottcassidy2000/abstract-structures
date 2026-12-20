@@ -1,0 +1,3 @@
+# Exact: disjoint supports do not guarantee clock compatibility
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/233700a10d485e10a007c3f15e15c5c336401a5e/research/lagrange-erdos367-fixed-offset-pell-clock-routing.md). Set the even clock s=A·2^j and odd clock m=2s+c for fixed odd A,c. The order restrictions eventually clear every overlap between the even Pell seed and the odd clock length. What remains is gcd(A,mL_m²). The affine clock labels tolerate one shared factor three and no other excess. A=c=3 gives genuine sharing, A=c=9 fails, and A=5,c=1 alternates between success and failure as j changes parity. This is local routing of named valuation demands, not a new bound on the full Erdős statistic.
