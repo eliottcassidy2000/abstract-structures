@@ -1,0 +1,3 @@
+# Named-prime phase exchange bottleneck
+
+**Exact.** [All 47 phase graphs](https://github.com/eliottcassidy2000/math/blob/59e68060d2c69312acb768d5bd644ff53b537ec8/research/shannon-gilbreath-cap-seven-all-guard-reconfiguration-thresholds.md). Complete guard phases at each shape's minimal cutoff form a Hamming graph. The maximum connection threshold is six prime coordinates, attained by the eight-run shape 76515451567 (six guards, two triples joined by a unique cross-edge at distance six). The fourteen-run shape instead needs five. Histogram for thresholds 0,2,3,4,5,6: 2,18,14,6,6,1 shapes. The 96-phase nine-run has threshold four. This is finite phase geometry, not prime occurrence or an unrestricted result.
