@@ -1,0 +1,3 @@
+# Trimmed paths reduce the wheel matching to parity and remainder
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/84a914b58f3da5be5ff6363929463968e0660a08/research/shannon-gilbreath-upper-selector-wheel-remainder-law.md). In a nonwrapping selector wheel, owners form paths along the displacement, and holes form the contiguous trimmed subpaths. A matching always exists on a path with at least one trimmed endpoint (shift all holes toward it); otherwise the full path must have even length. For symmetric endpoint trims this turns the entire matching into two quotient/remainder inequalities. Scope: the upper wheel with p>2r, not arbitrary wrapped components or actual consecutive prime realization.
