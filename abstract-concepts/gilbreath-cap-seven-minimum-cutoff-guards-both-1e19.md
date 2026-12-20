@@ -1,0 +1,3 @@
+# Cheapest cap-seven guards: exact exclusion through 10^19
+
+**Finite-exact.** [Replay](https://github.com/eliottcassidy2000/math/blob/61de85a15b210817add7bc481a519aa9cda64c5b/research/shannon-gilbreath-cap-seven-guarded-both-1e19.md). For the unique observed nine-run shape, all 96 minimal-cutoff phases per orientation were searched through 10^19: 129367182 forward and 129367180 reverse starts. Six selected-safe candidates remain after screening through 10^6, all have explicit base-two Fermat compositeness witnesses at marked sites. Lift-index sieving precedes integer construction. This does not exclude other phase choices, including the existing actual nine-run.
