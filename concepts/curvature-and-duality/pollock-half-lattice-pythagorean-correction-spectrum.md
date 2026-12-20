@@ -20,7 +20,7 @@ At \(T=1\) and center 4, the decrease 6 is literal:
 \[
   (8,4,3,1)\longrightarrow(7,6,1,2).
 \]
-The first and second power sums match; the tetrahedral totals are \(151\to145\), and the octahedral totals \(421\to397\). Distinctness is within each tuple, not across their union.
+The first and second power sums match; the tetrahedral totals are \(151\to145\), and the octahedral totals \(408\to384\). Distinctness is within each tuple, not across their union.
 
 ## The cycle sees the coset
 
