@@ -33,3 +33,41 @@ Overall sign reversal preserves the score magnitude, so allowing choice of openi
 An attaining rule begins with an active read at each of two locations. On agreement read a second active in the first location, two sites from its first active. On unanimous agreement read another active; otherwise read the common intervening inactive (h=H). The two raw outcomes averaged over the last sign are 3 and H. On disagreement read the inactive neighbor of the first active. Then read the active on the other side of that inactive, giving conditional payoff 1 or 1+H. These are genuine local stencils, so none of the relaxed choices is needed for attainability.
 
 The next test is to price the **one short reciprocal** across two physical windows instead of silently replacing the staircase score by a direct sum. This is exactly the atlas distinction between labelling a cut and proving that its interaction disappears.
+
+
+## Physical cross-region upper bound
+
+**Even after restoring the surviving cross-region terms, forced splitting is strictly suboptimal.** At a common sublinear bulk point, assume all distances between regions tend uniformly to infinity. Write C=4/π². When an AAI triple straddles the regions, its limiting coefficient is zero if neither active is in the inactive's region, and lies in [0,C] if exactly one is. In the latter case it equals C times the inverse squared distance to that one active, up to a uniform error tending to zero. Keep the bound 4C for triples wholly within one region.
+
+On each read complete all newly formed triples together. Relax their coefficients to be independently anywhere in the specified intervals. For a fixed continuation the value is convex jointly in those coefficients; maximizing over continuations preserves convexity. Thus it suffices to allow endpoints, chosen before the read's sign is revealed. This gives a finite upper-bound game on region/type/sign histories with integral coefficient bounds at rational C. Its value is convex in C: each deterministic endpoint policy has leaf scores affine in C and the objective is the maximum of the resulting absolute-value averages.
+
+The executable recurrence below gives numerators 3600 and 3640, with common denominator 1600, at C=40/100 and 41/100. Interpolation bounds the raw payoff by 5/4+(5/2)C. Thus *the physical forced-split TV slope is at most 5/8+5/π²*, strictly below the unrestricted slope by 41/(15π²)−1/4 > 0. This is an upper bound, not an attainability claim. The independent-split value above is not substituted into the physical model.
+
+```js
+function bound(P,Q) {
+  function V(S,t,d) {
+    const n=new Set(S.map(x=>x[0])).size;
+    if (!d) return n<2 ? -Infinity : Math.abs(t);
+    let best=-Infinity;
+    for(let g=0;g<=n;g++) for(const k of [0,1]) {
+      if(d===1 && n===1 && g===0) continue;
+      const weights=[];
+      for(let i=0;i<S.length;i++) for(let j=0;j<i;j++) {
+        const u=[S[i],S[j],[g,k,0]];
+        const a=u.filter(x=>x[1]), b=u.find(x=>!x[1]);
+        if(a.length!==2) continue;
+        const c=a.filter(x=>x[0]===b[0]).length;
+        if(c) weights.push((c===2?4:1)*P*S[i][2]*S[j][2]);
+      }
+      for(let m=0;m<1<<weights.length;m++) {
+        const h=weights.reduce((a,z,i)=>a+((m>>i&1)?z:0),0);
+        best=Math.max(best,V([...S,[g,k,1]],t+k*Q-h,d-1)
+                          +V([...S,[g,k,-1]],t-k*Q+h,d-1));
+      }
+    }
+    return best;
+  }
+  return V([],0,4);  // raw payoff times 16Q
+}
+console.assert(bound(40,100)===3600 && bound(41,100)===3640);
+```
