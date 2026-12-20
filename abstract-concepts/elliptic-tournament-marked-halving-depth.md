@@ -1,0 +1,3 @@
+# A marked halving identity need not lift one more step
+
+[The paired elliptic tournament calculation](https://github.com/eliottcassidy2000/math/blob/02e8014357e3533a05c40662a3268570f7b73fe8/research/shannon-elliptic-tournament-marked-halving-fibers.md) uses 2-isogenous models with one named rational 2-torsion point each. A triple-angle factorization identifies their whole first halving fibers over the ground field. Over F29 the two curves have equal point-count traces and both have four rational halves, but their next fibers contain zero and eight rational points. Keep the marked predecessor fiber separate from the unmarked Euler-factor read. No global rank claim follows.
