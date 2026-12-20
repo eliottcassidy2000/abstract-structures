@@ -1,0 +1,5 @@
+# A joint clean/adversarial decision tree composes
+
+In the [elliptic optimum read problem](https://github.com/eliottcassidy2000/math/blob/e349408a4b522e23e926294784a92ae090fd0355/research/lagrange-elliptic-one-lie-product-exact-97-299.md), a sector has both a clean bound and a one-lie bound. Attaining them with different trees does not suffice for product composition. A **single** tree has a discernible boundary: a path longer than its clean maximum has spent the lie. All subsequent factors can be decoded noiselessly. The order of factors is arbitrary when all can carry the same joint certificate.
+
+Keep the compatible sets for zero and one mismatches separate. Do not infer that a short path was truthful or that a lying path is always long. The one-way implication from a long path to a spent error is all the product argument uses. For the 60-word sector the exact joint bounds are 11 (clean) and 12 (total). This closes the last two finite read budgets at 97 and 299. It does not identify the named doubling/tripling generators under a sign isometry.
