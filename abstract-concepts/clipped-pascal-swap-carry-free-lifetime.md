@@ -1,0 +1,3 @@
+# Exact: clipped swap lifespan is a maximal carry-free sum
+
+[Proof and cap-seven censuses](https://github.com/eliottcassidy2000/math/blob/c011548b4ba823e05e1960b3f5ea4fc6b4dce40b/research/lagrange-gilbreath-adjacent-swap-exact-clipped-lifetime.md). For a swap at the seam between blocks of lengths a and b, the last nonzero Pascal row is the largest carry-free sum k+l with k≤a and l≤b, minus one. Scan the two bounds down to their highest common 1-bit, then put ones into all lower positions. This gives the exact first invisible depth, including cases that remain visible until the empty row. The formula is about binary parity and clipping; even a fully specified seam need not preserve actual consecutive primes.
