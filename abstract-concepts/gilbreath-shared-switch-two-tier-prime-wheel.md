@@ -1,0 +1,5 @@
+# Shared switches reuse the anchor residues past the first wheel
+
+[Sharp exponent](https://github.com/eliottcassidy2000/math/blob/8fc9057563be5177093c60a4a9b086e9501a3996/research/lagrange-gilbreath-shared-switch-optimal-wheel-exponent.md). In the shared-gap r-switch construction, rescaling modulo p makes the common anchors two cyclic intervals. The larger gap forces essentially every prime up to 3r/2 into the common spacing m. For the remaining primes up to 3r+2, place each optional site beside one of its neighboring anchors at a common offset divisible by those primes. They add no new residues on that second wheel. The interval gap and the cardinality cutoff are distinct readouts.
+
+This gives a matching local span exp((3/2+o(1))r). [The original two-switch result](https://github.com/eliottcassidy2000/math/blob/36131bb43ba8fceb4acd766a76dfb5c3647d0257/research/littlewood-gilbreath-two-independent-selector-minimum-span.md) gives actual finite prime windows. At arbitrary r the upper bound for actual consecutive primes still requires Dickson, after separately forcing the unwanted offsets composite. Neither conclusion controls Gilbreath's prime-2 wall.
