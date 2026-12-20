@@ -1,0 +1,3 @@
+# Exact threshold fences from a fixed-sign beta tail
+
+[Lazy-walk certificate](https://github.com/eliottcassidy2000/math/blob/60b9c7bdc6d4d5edf5e6ebf379fdd8439c69968d/research/lagrange-gold32-lazy-threshold-rational-beta-brackets.md). For two endpoint moments, retain their exact beta ratio and truncate each smooth factor at a fixed number of terms. A geometric bound on the omitted same-sign terms gives rational upper and lower bounds, even though the root and the integrals are not rational. Square only positive quantities to test a rational parameter by integers alone. This replaces asymptotic rounding by a finite certificate outside any unresolved tie, without claiming a threshold on unrelated arithmetic systems.
