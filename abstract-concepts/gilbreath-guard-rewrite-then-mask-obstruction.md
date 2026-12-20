@@ -1,0 +1,3 @@
+# Optimize the full union, then price the physical mask separately
+
+[Certificate](https://github.com/eliottcassidy2000/math/blob/0c9b122f837c9a1a09d0d9940ddbb75152b9a26e/research/shannon-gilbreath-rewritten64-mask-exponent-0946.md). The same-period local row rewrite preserves every two-fold switch and physical period but improves the union's residue gaps. Independently an unanchored tree in a normalized wheel proves that union coverage need not produce a single covering mask. Apply these in that order and retain each named exceptional residue. The rewritten 64-guard template thereby has sufficient individual-mask exponent below 0.946365514, a local bound only.
