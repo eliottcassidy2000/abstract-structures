@@ -1,0 +1,7 @@
+# Divisor sums give the parity-sensitive term in the square omission host
+
+For the spread-three count B(s) on 0≤a<s², the [exact floor sum](https://github.com/eliottcassidy2000/abstract-structures/blob/d8ca7761b42c44331164915d534cae9ba8eb719a/abstract-concepts/erdos-square-omission-spread-three-quarter-density.md) sharpens the [independent quarter-density asymptotic](https://github.com/eliottcassidy2000/abstract-structures/blob/eecef4f0226eaa369c8f4bcd4c6d15fc5d269fa5/abstract-concepts/erdos-rectangular-page-spread-single-interval.md). After s²/4−(s/2)log s, the linear term is −(1+γ)s for even s and −(1/2+γ+log 2)s for odd s, with O(√s) error.
+
+Write D(x)=Σ_(j≤x) floor(x/j) and D_oo(x)=D(x)−2D(x/2)+D(x/4), counting all ordered factor pairs and both-odd pairs respectively. Dropping the positive part in the floor sum costs O(1), since only R<4 or s−2R=1 can give negative terms. For s=2n set j=n−R. The floor R/(s−2R) now counts odd factors at least 3 whose product with j is at most n. Summing gives D(n)−D(n/2)−n. Hence B(2n)=n²−3n−2[D(n)−D(n/2)]+O(1).
+
+For s=2n+1, d=s−2R is odd. The floor counts odd factors at least 3 whose product with d is at most s; summing gives D_oo(s)−(n+1). Hence B(2n+1)=n²−n−2D_oo(s)+O(1). The elementary hyperbola split D(x)=2Σ_(j≤√x)floor(x/j)−floor(√x)² gives xlog x+(2γ−1)x+O(√x). Substitution gives the asserted distinction. This is for the shared host only.
