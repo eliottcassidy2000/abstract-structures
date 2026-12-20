@@ -32,3 +32,28 @@ C_(i+d),     C_i = product_{0≤t<n/d} s_(i+td).
 Indeed the selected gap sites start at offset d; Lucas's parity criterion gives blocks of d consecutive selected gaps alternating with blocks of d unselected gaps. Telescoping within each selected block leaves the endpoints at relative positions d,2d,…,n. Since C_(i+d)=E_i C_i, summing over opposite-endpoint windows and telescoping on each of the d start residue classes gives imbalance at most d. In particular the third read (d=2) also balances individually to within two over any consecutive run of starts.
 
 **The two individually balanced bits can be maximally dependent.** For n=4, repeat the period-three sign word (−,+,+). Its opposite endpoint windows occur at two of the three starts. The second and third raw reads are (+,−) and (−,+) in those two phases, respectively. Their pooled joint law is at TV 1/2 from the uniform two-bit slice, attaining the maximum possible with two fair marginals. This illustrates why the exact *joint* three-read fairness in [the symmetric Markov model](https://github.com/eliottcassidy2000/math/blob/97c3264e3b58f9e129d1707c2c74e4acda563d95/research/weil-terminal-gilbreath-markov-bridge-exact-rates.md) does not transfer by any model-free argument based on these single-read balances.
+
+## Complete conservation laws for a full dyadic bank
+
+Let B be dyadic and divide the dyadic window length n. Form the B products P of prime colors in each residue lane of the first n sites. The B terminal bits invert to adjacent products of P, with the wrapped product carrying E, the apex sign. This is the ordinary invertible B-by-B Pascal transform after pooling by submasks. In particular on E=−1, the other B−1 observed bits identify P up to global sign and nothing finer.
+
+On a positive-apex step P rotates by R. On a negative-apex step P rotates by S, the same rotation with the wrapped sign reversed. An arbitrary starting P can be realized by making the initial sign products accordingly. Then any finite word in R,S can be realized by choosing each new sign to give the prescribed E. This makes the state graph exact, not just a necessary relaxation.
+
+Let F be any real test on the observable negative-apex bank, viewed as an even function F(P)=F(−P). The following are equivalent:
+1. Its unnormalized sum on all negative-apex steps stays bounded, uniformly over all finite sign tapes.
+2. F(P)=h(P)−h(SP) for some even rotation-invariant potential h.
+
+For the forward implication, assign cost zero to R edges and F(P) to S edges. Uniform boundedness implies every directed cycle has zero cost, since one can replay it arbitrarily often. The graph is strongly connected: the rotations and one-coordinate sign flip generate all coordinate flips. Thus path integration gives a potential h, invariant under R. Averaging h(P) and h(−P) preserves the cost and gives an even potential. Conversely all such costs telescope, even on steps that are not counted. The kernel of this map on even rotation-invariant potentials consists exactly of constants, again by connectivity. So the dimension is the number of binary necklaces modulo complementation minus one. By Burnside it is
+```
+[ sum_(j=0..B−1) 2^g · (1 + 1[B/g even]) ] / (2B) − 1,
+where g=gcd(B,j).
+```
+The complement-rotation term vanishes unless all coordinate cycles have even length; otherwise each cycle has two alternating assignments. The dimensions at B=2,4,8,16 are 1,3,19,2067.
+
+### A new four-read balance on a named sub-slice
+
+For B=4 write U,V,W for the three non-apex reads at offsets 1,2,3. With E=−1 and normalized P=(p0,p1,p2,p3), their signs are U=−p0p1p2p3, V=−p0p2, W=−p0p3. The individual sums of U and V already telescope. Let h be the indicator that all four pool signs agree. Its difference h(P)−h(SP) is
+```
+−(U+V+W+UVW)/4.
+```
+This is checked by expanding the two all-agree indicators, or on the eight sign vectors with p0=1. Hence W(1+UV) also telescopes: the fourth raw read balances on the negative-apex windows where the second and third reads agree. Its signed imbalance on this subslice is at most three: the two old imbalances contribute at most one and two, and the all-agree potential contributes at most four before dividing by two. This is a joint linear constraint, not fairness of the entire negative-apex law.
