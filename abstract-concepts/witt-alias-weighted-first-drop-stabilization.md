@@ -1,0 +1,5 @@
+# Weighted first drops in Witt alias graphs
+
+Two finite-field alias relations generate a graph of coefficient indices. At a weighted cutoff the question is whether every common-field class remains connected. The [sharp threshold](https://github.com/eliottcassidy2000/absolute-shtuka/blob/91940219eba9de051ef808a59a79fd46a05dc148/research/lagrange-witt-alias-exact-weighted-stabilization.md) compiles it from the one-coordinate height needed to reach any smaller index, not the height needed to reach zero. Before a path first lowers any coordinate, the other coordinates cannot have freed space. Conversely, once enough room exists for one downward move, the total weight falls and the test can be repeated. The worst deadlock gives the last strict cutoff with excess operators.
+
+This is a product-graph version of the first-crossing versus eventual meeting distinction from the Collatz/Gilbreath boundary models. It preserves a named coordinate's first drop and the available weight, not an integer orbit trajectory or a mixed-characteristic lift. For the F4/F8 pair with m equal unit weights the threshold is 3m+7, not the one-coordinate threshold multiplied by m.
