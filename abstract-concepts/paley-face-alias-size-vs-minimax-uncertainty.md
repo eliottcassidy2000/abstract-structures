@@ -1,0 +1,7 @@
+# More hidden values need not make face-only prediction harder
+
+The arcs and four triple marginals of a four-anchor Paley histogram fix every Walsh coordinate except the fourth. Thus the exact minimax TV error over any candidate list is half its diameter, attained by the midpoint of the two extreme histograms. Extension degrees then turn the minimax problem into the expected range of a collection of Frobenius cosine clocks.
+
+[First five-way aliases and exact replay](https://github.com/eliottcassidy2000/math/blob/02ab5f3a2249f7628973a004c126b1ac584f71fa/research/lagrange-paley-five-way-face-alias-and-minimax-radius.md). At p=1039 five signed quartic trace values already share one signature; at p=1163 five magnitudes share one and yield independent cosine clocks. At p=599 the four values come as two sign-paired clocks, so its asymptotic mean normalized minimax radius is **8/π²**, greater than **20/π²−120/π⁴** for the five independent clocks at 1163. This comparison uses the displayed candidate lists, not an assertion of their exhaustiveness. Four magnitudes first occur at p=683.
+
+The reusable distinction is between the number of compatible completions and joint geometry of their extremes. It complements the [phase-block closure](https://github.com/eliottcassidy2000/math/blob/e6f1f1547da257f5a61eecc7503b7fd90d4dbd95/research/euler-paley-frobenius-phase-locked-blocks.md) and does not transfer a local point-count obstruction into a BSD assertion.
