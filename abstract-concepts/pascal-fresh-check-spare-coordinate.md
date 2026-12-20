@@ -1,0 +1,5 @@
+# Fresh check versus repeated equation
+
+**Carrier:** four named coordinates of a reference word, with alternatives of total weight at most three. **Lost mark:** the first five honest coordinate-only checks form the even-weight code. A wrong last report then forces any sixth check to repeat that report’s equation. **Repair:** after four honest singleton replies, the only remaining bad words are one deletion with every outside coordinate zero. A fifth discrepancy can be checked by adding one outside coordinate, making a fresh physical pool without changing the answers on those surviving alternatives. After an early singleton mismatch, two different pair parities avoid the need for any spare. **Failure test:** if outside coordinates may be set by a surviving bad alternative, the spare need not be truthful. This is a finite centered parity certificate, not an infinite prime-gap result.
+
+[Proof and full finite replay](https://github.com/eliottcassidy2000/math/blob/eb6fd29fba7dce72c152b9f3b389d0a7b0bfdef8/research/fermat-gilbreath-pascal-six-distinct-pooled-one-lie.md).
