@@ -1,0 +1,3 @@
+# Permanent blockers and exact chamber clocks
+
+[Rule 172 proof and count](https://github.com/eliottcassidy2000/math/blob/ca73c160405aea526d26459d14002f0c8195a4ef/research/fermat-rule172-exact-chamber-stopping-time.md). A pair of zeroes is a permanent separator. Each chamber contributes its exact finite stopping time independently, and the system takes the maximum. The last but one bit can shift a chamber's clock without changing its width. An abstract line clock can coexist with freezing at every fixed column from every finite perturbation of a homogeneous row. This holds for four conjugate rules, not for Rule 30 by analogy. For a Gilbreath transfer first prove permanence of the chosen separator; a pair of zeros does not give it for the absolute-difference update.
