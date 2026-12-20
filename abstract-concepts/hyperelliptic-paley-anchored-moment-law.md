@@ -4,7 +4,7 @@ Extend the [elliptic projective Paley Gram](https://github.com/eliottcassidy2000
      
     A = (−1)^s · binom((q−1)/2,s) / binom(q,d).
      
-Then **E S=1+qA** and **E S²=L(1+qA)**. In genus one d=4 this gives the earlier q−3/(q−2) second moment; in genus two d=6 it simplifies to q−5−15/[(q−2)(q−4)]. For trace convention a_q=q+1−#C, negate the first moment.
+Then **E S=1+qA** and **E S²=L(1+qA)**. In genus one d=4 this gives the earlier q−3/(q−2) second moment; in genus two d=6 it simplifies to (q−5)·(1−15/[(q−2)(q−4)]). For trace convention a_q=q+1−#C, negate the first moment.
 
 **Paley read and first two moments.** For x not branched read the quadratic character of ∏_{r∈D} det(x,r)/det(u,r), and count a branch vertex as zero. The even branch degree makes rescaling vertex lifts invisible, and the anchor selects the twist. Summing gives S since a nonbranched fiber has 1 plus its character many rational points. In tournament fields odd arrow signs give this product; in graph fields use the signed quadratic-character relation.
 
