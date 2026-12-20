@@ -1,0 +1,3 @@
+# Typed Euler defect voltage versus integer cooling
+
+Carrier: a finite directed walk observed by a coarse Euler label bank, its XOR voltages, and independent integer gap registers. Preserve the multiplicity type of repeated labels, not just how many labels are missing. At deficit two one triple remains detectable by five XOR checks; two doubled labels erase that distinction. [Actual prime witness with one lane mask and two integer heat outcomes](https://github.com/eliottcassidy2000/math/blob/bc89d841ac20fb7d7dd611b9e40fac25d45eaf17/research/heraclitus-gilbreath-two-missed-euler-repeat-shapes.md). Scope is finite local windows, not the original wall.
