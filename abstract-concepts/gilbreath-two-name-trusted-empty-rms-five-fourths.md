@@ -35,3 +35,18 @@ On a triangle rooted at r, attach k star centers directly to r and distribute th
 Take k≈√n. The triangle energies count only the k centers and at most two other cycle vertices, because every depth-two leaf has the same sign as r. The largest singleton standard deviation is at most (n−2−p)√M+√n, and the pair portion has squared norm O(n²). A directly measured pair has coefficient norm O(√n) after ignoring the empty report, including the case incident to r where the eliminated singleton is replaced by the sum of the others. Combining gives the claimed upper bound. At p=1/2 the scaled unread standard deviation divided by n^(5/4) is about 1.0843, 1.0527 and 1.0288 at n=100,400,1600 for k=10,20,40 respectively.
 
 **Dictionary.** The odd cycle controls the sign of every attached tree; the bridge tests control the size of each branch. Adversarial conditioning balances two worst bridges, while variance conditioning balances the *number* of branches against their *sizes*. Both use the same triangle and incidence inverse, but the change of noise model changes the optimal scale.
+
+## The transition when the empty report is slightly noisy
+
+Give the empty moment independent noise of standard deviation σ_n, still using unit standard deviation for the other reported moments. If σ_n n^(3/4)→c with 0≤c<∞, the sharp largest reconstruction standard deviation is
+```
+p^(−2) n^(5/4) (sqrt(L(c)) + o(1)),
+a = c²/4,    L(c) = (a + sqrt(a²+4))/2.
+```
+The optimal leading number of root stars is √n/L(c). If σ_n n^(3/4)→∞, the sharp leading standard deviation is instead σ_n n²/(2p²).
+
+Here are the matching bounds. The scaled coefficient of the empty moment in an unread inverse row is q_e n²+O(n), uniformly over the design, from the marked inverse formula above. If the root is on the cycle, let C be the largest cycle energy in the root component, and B the largest bridge energy (zero if there are no bridges). The same two adjacent cycle rows give at most 4C vertices away from the attached root tree, at most C children of r, and at most B vertices in each child subtree. Thus n≤1+CB+4C. For any sequence of designs with standard deviation O(n^(5/4)/p²), write κ=C/√n and β=B/√n. These two parameters are bounded, κβ≥1−o(1), and the scaled variance divided by n^(5/2) is at least
+`max(c²/4+κ, β)−o(1)`:
+the cycle row has |q_e|=1/2, and the bridge row has q_e=0. Minimizing gives κ=1/L(c), β=L(c). The balanced star forest realizes these two values and all other contributions are lower order.
+
+If the root is off its cycle, let C be the energy of the bridge immediately above it, and B the largest child-bridge energy. There are at most C outside vertices and at most C/4 children at the root, so n≤1+C+CB/4. The same normalized lower bound now has c²+κ in place of c²/4+κ because the chosen bridge has |q_e|=1, and κβ≥4−o(1). Its optimum is (c²+sqrt(c⁴+16))/2, strictly larger than L(c). Thus the off-cycle root cannot win the crossover. In the regime σ_n n^(3/4)→∞ a root-component cycle row always pays the stated half factor, and the balanced on-cycle construction matches it since the complete nonempty-report cost is lower order.
