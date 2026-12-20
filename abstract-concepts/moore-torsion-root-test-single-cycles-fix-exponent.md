@@ -1,0 +1,5 @@
+# Single forbidden cycles fix the Moore root-test exponent
+
+[Proof and exact checks](https://github.com/eliottcassidy2000/math/blob/d5bad9ed07da223a3934557e3b070266bf837de8/research/lagrange-moore-torsion-root-test-sharp-error.md) sharpen [the retained-return reconstruction](https://github.com/eliottcassidy2000/math/blob/0f342e29fced4546904b9aede74a3551b0a17081/research/shannon-moore-palette-full-return-torsion-index-identification.md). If a proposed root index k asks for more p-adic depth than the true m, all input lengths divisible by p^(v_p(m)+1) fail individually. Avoiding this union of progressions supplies the power-law exponent. Several unsafe cycles can repair each other, but only within the same output-length packet. Their generating product has summable coefficients of order n^-2; it changes the leading constant rather than the exponent.
+
+The 2→4 and 6→12 false acceptances both have exponent 1/4 and different constants. This concerns a support test on one finite-group return, not the optimum use of every report or arithmetic descent.
