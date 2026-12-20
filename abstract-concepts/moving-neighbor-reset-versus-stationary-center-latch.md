@@ -1,0 +1,5 @@
+# Moving-neighbor agreement is a reset test, not a stationary-center test
+
+[Rule 118's exact two-pulse comparison](https://github.com/eliottcassidy2000/math/blob/88298fc1da467caa2b57dcfb3d0f49f6ed119de7/research/lagrange-rule118-universal-right-half-and-one-site-latch.md) has a universal right half: the two known neighboring lanes set the new bit without reading the lane's old bit. Yet the next stationary site can have two persistent clocks. Sampling once per three ticks leaves a single OR latch driven by a named left neighbor.
+
+Rule 30 keeps the old right-lane bit by XOR, so two tapes differing only at that lane cannot synchronize there. This is an exact distinction between moving-lane reset and invertibility. It neither describes the stationary Rule 30 center nor transfers a prime-wall bound. Compare [cofinite self-embeddings of the Rule 30 codec](https://github.com/eliottcassidy2000/abstract-structures/blob/c451d4bb7e543806584879764359419ddd290f70/rule-30/optimal-tower-self-embeddings.md), where eventual periodicity of the moving payload does not imply erasure of its starting phase.
