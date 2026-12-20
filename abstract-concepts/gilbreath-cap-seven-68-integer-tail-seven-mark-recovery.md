@@ -57,3 +57,15 @@ if(receipts!==928)throw Error("total receipts");
 ```
 
 The [named bridge erasure model](https://github.com/eliottcassidy2000/math/blob/5319e8950e7b0be6469996bea07daed1ea9efdd5/research/heraclitus-gold32-bridge-erasure-hamming-face-law.md) is a useful comparison: the overlapping test constraints save fixed bits only where a common *named* address is retained. Here that gives the overlap at 13 and 54. No admissible 68-gap tape is claimed to occur on actual primes.
+
+## If e side reports can be wrong
+
+A report now means one value of one named original gap; rereads are allowed. The phase and full integer depth-four row are trusted. A **universal fixed panel** correcting e errors costs exactly **7(2e+1)**. A fixed panel chosen once the phase is known costs k(2e+1), where k=2 or 3 as in the table. The optimal adaptive worst-case budget within that phase is instead
+```
+k(e+1)+e.
+```
+In particular one wrong report costs 21 reads in a universal fixed panel, but at most 7 with adaptation. To avoid a possible ambiguity, universal fixed means the same gap addresses and multiplicities for every phase and receipt; the decoder nevertheless knows both.
+
+For the fixed claims, every minimal conflict support in the table must receive total multiplicity at least 2e+1, and that is sufficient for the corresponding Hamming error balls to be disjoint. The overlapping paths of two constraints through 13 and 54 each have cheapest total 2e+1 at their common center. All of the other constraints are independent. Repeating an optimal noiseless bank 2e+1 times realizes the bounds.
+
+For the adaptive claim, within one receipt each informative gap address reads just one marked hidden switch (or the hidden last-gap bit), possibly with its labels exchanged. These switches have the disjoint supports in the phase table. Read each of the k chosen symbols e+1 times. Unanimous reports are already certified. For a nonunanimous symbol keep reading it until one value has e+1 votes, which must be the truth. Its additional reads are no more than its total wrong reports; globally this costs at most e additions. The lower bound uses a receipt containing a central word and a word differing from it in just one marked bit for each of the k bits. Short phases have a full four- or eight-word fiber; in each long phase the three-word fiber has that central word too. On the transcript of truthful-looking central replies each marked bit must receive e+1 reads before termination. Immediately before the last bit reaches that count, it has received e central replies. Now give the opposite value for up to e reads of that same bit, continuing central replies elsewhere. The central word and its one-bit neighbor are both still possible until a further read. This forces k(e+1)+e in the worst case. The result is error correction on named admissible tapes, not evidence for prime adjacency.
