@@ -1,0 +1,3 @@
+# Ordered quotient keeps the Young contents above one initial row
+
+[Proof and checks](https://github.com/eliottcassidy2000/math/blob/88a15fdf7270a6586c8839dc1f8be468fcc5389b/research/lagrange-forbidden-slot-ordered-quotient-young-spectrum.md). Functions on ordered observed slots are exactly those fixed under permutations of unobserved slots. A swap that affects the quotient is charged to its larger observed position. Simultaneous diagonalization retains tableaux whose unobserved positions form one row; their later contents give each marked spectral factor. The unordered quotient forgets swaps between observed slots.
