@@ -29,3 +29,20 @@ At **full activity q=1**, the optimal banks have no constant columns and exactly
 To prove this, for simple symmetric walk g₁(2r−1)=g₁(2r)=2r binom(2r,r)/4^r. As a function h(r) this is strictly increasing and discretely strictly concave. The pair distances sum to 2M, and either zero or two are odd, so Σr_i≤M+1≤m+1. Any use of a constant column, or the all-even profile, leaves Σr_i≤m, and has strictly smaller kernel sum than the balanced attainable sum at m+1. A profile with the latter sum reaches its unique balanced optimum by concavity. Every displayed distance triple is realized by n_i=m−d_i, the three minority counts (with d_i the distance of the pair excluding gate i).
 
 This is the expected-detour law for an abstract gate model. It does not assert the existence of larger Gold32 charts or say that the balanced bank minimizes all tails.
+
+## The exact universal balance range is q≤2/3
+
+The Fourier proof stops at 1/2, but return probabilities remain nonincreasing all the way to 2/3. Write c=1−q and P_j=P(S_j=0). The generating function
+`Σ P_j z^j = (1−2cz+(2c−1)z²)^(−1/2)`
+follows by taking the constant term of `1/(1−z[c+(q/2)(u+u^−1)])`. Differentiating gives
+```
+(n+1)P_(n+1) = (2n+1)c P_n + n(1−2c) P_(n−1).
+```
+For c≥1/2 use the earlier Fourier proof. For c in [1/3,1/2], the first two inequalities P₀≥P₁≥P₂ follow from P₀=1, P₁=c, P₂=c²+(1−c)²/2. Inductively, P_(n−2)≥P_(n−1) implies
+`nP_n ≥ (n−1+c)P_(n−1)`.
+Using this inequality in the recurrence for P_(n+1), the upper bound is at most P_n because
+```
+[n+1−(2n+1)c](n−1+c) − n²(1−2c)
+  = (1−c)[2cn−(1−c)] ≥ 0.
+```
+For n≥2 the difference is positive, so the later inequalities are strict. Therefore g_q remains concave on integers through q=2/3. At the endpoint only its increments between arguments 1, 2 and 3 are tied. This gives the balanced optimizer in every dimension (and also the balanced-under-cap optimizer in the mean/worst frontier). At q=2/3 the only size where a distinct nonbalanced no-cap profile can tie is m=3: the only zero-loss balancing move exchanges pair distances (1,3) for (2,2), and then a third distance outside [1,3] would admit a strictly improving move. For q>2/3 the three-bit example rules out universal balance. Thus 2/3 is the sharp uniform activity boundary, not just a small-size crossing.
