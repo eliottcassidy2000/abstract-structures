@@ -1,0 +1,5 @@
+# Adjacency guards have a phase-exchange geometry
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/ea37c4e0f2cbc60fce9152ef7d122ea98695e273/research/lagrange-cap-seven-guard-phase-exchange-geometry.md). For the cap-seven nine-run shape, the 96 small-prime guard phases are split into components of sizes 9 and 87 under moves changing at most three prime-coordinate residues. Four-coordinate moves connect them. [Erdős independently obtained the same graph threshold](https://github.com/eliottcassidy2000/math/commit/fcc1e08dc5f576702700743c2564fcac08451d82). Private holes explain why a single-coordinate move cannot work when each prime is indispensable: distinct residues at that prime cover disjoint holes.
+
+The observed prime start is different from all cheap guards. Its nearest phase needs six residue changes, whereas the closest integer representative lies 5,070,332,160 away and changes eight coordinates. These distances are from a known hit to *guard classes*, and do not make the resulting marked integers prime.
