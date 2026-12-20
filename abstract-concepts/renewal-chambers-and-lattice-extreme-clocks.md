@@ -1,0 +1,3 @@
+# Renewal chambers and lattice extreme clocks
+
+[Rule 172 probability proof](https://github.com/eliottcassidy2000/math/blob/40e92f5cd1af04a6b282fc8f08004cd9f6b049c0/research/fermat-rule172-random-chamber-lattice-extreme-law.md). Permanent separators give iid full chambers on an iid seed. Their physical durations retain a penultimate bit, changing the intensity of the maximum but not its exponential tail rate. An observation window clips the last chamber and makes chamber count depend on durations; sandwich by deterministic counts rather than asserting independence. The maximum grows logarithmically and has phased, rounded extreme statistics. Transfer to a prime or nonlinear automaton setting requires a proved separator and a replacement for independent renewal.
