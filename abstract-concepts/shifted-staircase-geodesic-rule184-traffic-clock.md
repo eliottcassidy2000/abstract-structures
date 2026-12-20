@@ -1,0 +1,3 @@
+# A shifted geodesic staircase runs as Rule 184
+
+[Proof and exact clock](https://github.com/eliottcassidy2000/math/blob/38e3bafbaa54b9a2b8c4e998ba4120166e0bb82d/research/lagrange-opposite-star-geodesics-rule184-traffic-clock.md). Encode distinct row lengths as particles. Diagonal insertion injects at the left; moving a row length one step right adds an off-diagonal cell. Parallel updates are Rule 184 with a source and blocked sink. Read the remaining time from the holes' exit queue; a uniform checkpoint has a half-normal centered and scaled limit. Neither a prime-run result nor an assertion about Rule 30.
