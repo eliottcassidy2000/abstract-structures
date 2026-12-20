@@ -1,0 +1,5 @@
+# A smaller guard modulus can select a disjoint family
+
+[Replay](https://github.com/eliottcassidy2000/math/blob/fce14ae8cb8daae43e04edfe8657dd671fa96e98/research/lagrange-cap-seven-minimum-modulus-guards-height-1e19.md). For the cap-seven nine-transition record shape, Gauss's minimum-modulus bank has two guard classes. [Littlewood independently counts both](https://github.com/eliottcassidy2000/math/commit/009599c3288c0b98bfa8a8be2143aca790498171). Neither can intersect the 96 minimum-prime-cutoff classes: the shared primes miss offset 84 in both classes. The minimum-modulus bank uses 41 there, while the competing primes 7 and 23 cannot cover 84 without covering another mark.
+
+Thus minimizing the modulus of one progression, minimizing the largest prime, and maximizing the combined density of all progressions are distinct criteria. The two nine-transition minimum-modulus classes and the two fourteen-transition ones have no hit through starts at 10^19 in either orientation; the marked sieve does not exclude other phases.
