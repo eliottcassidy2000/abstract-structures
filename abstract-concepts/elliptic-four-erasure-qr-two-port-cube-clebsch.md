@@ -1,0 +1,17 @@
+# The two-port QR condition is a cube-to-complement-of-Clebsch graph read
+
+Extend the [coupled low-port census](https://github.com/eliottcassidy2000/math/blob/78a451c9a999edb31951dbb46ea0527582838760/research/elliptic-four-erasure-23-qr-zero-port-joint-cap.md) and [three-neighbor cap](https://github.com/eliottcassidy2000/math/blob/a618cb5cb56b8fd939738e63940c1171c702d1bc/research/euler-elliptic-four-erasure-23-four-combined-low-ports-excluded.md) into the dense two-port layer. These are exact local constraints; this does not settle whether 23 lanes exist.
+
+Pin a weight-seven CM row R, with the length-16 rank-eight QR code outside its support, using selector basis [313,626,1252,2504,5008,10016,20032,40064]. A second weight-seven row with two inside sites has QR outside mask A of weight five, with selector t. For its own trace condition, consider both lifts of each outside word, differing by R. On the five inside sites not in the second row they are complements. Whenever an outside word has exactly three bits outside A, both lifts need at least two additional bits on those five sites. Their inside pair must therefore have weights two and three. The quotient by the complement is F₂⁴, in which the allowed values are exactly the ten masks of weight two or three (take the fifth bit zero). The resulting graph is the Cayley graph of these ten differences, the complement of the Clebsch graph: its own complementary graph has connection set consisting of the four unit vectors and their sum.
+
+The twelve tight selectors modulo t are exactly the twelve edges of a 3-cube, written as differences of eight labels. Those labels, with label zero pinned, form an affine basis of the seven-dimensional quotient. Consequently the necessary local test is **exactly a rooted graph homomorphism from the cube into the complement of the Clebsch graph**. It is not a coincidence of counts. The three QR orbits of A have representatives 313,626,2504; the following rows give the cube labels as actual selectors. Use ordinary cube edges between indices differing in one bit.
+
+| A | t | Selector labels at cube vertices 0 through 7 |
+|---:|---:|---|
+| 313 | 1 | 0,208,8,96,2,76,24,64 |
+| 626 | 2 | 0,77,9,13,1,157,25,45 |
+| 2504 | 8 | 0,177,3,149,1,209,17,145 |
+
+For each row take the smaller integer of u and u XOR t as quotient representative. XOR along the cube edges reproduces precisely the twelve tight classes, which can be checked by reading all 256 QR words; the seven nonzero labels are independent modulo t by elimination. The eight multiplication symmetries in [the QR-frame replay](https://github.com/eliottcassidy2000/math/blob/ea3d602e67cbd3cd54fb3dffea2d0ef12dedc1aa/research/elliptic-four-erasure-23-qr-residual-pivot-orbits.md) extend this to all 24 masks.
+
+There are **1,115,200** rooted local maps out of 16^7 candidates. The rank counts for ranks 1–4 are respectively 10, 8490, 418140, 688560. For the total, use the cube as K₄,₄ minus the four antipodal pairs. Write N(a)=a+{x:wt(x)∈{2,3}}. Fix the first even vertex color 0; loop over the other three even colors. The four odd colors are independent once those even colors are fixed, with choices given by four triple intersections of the neighbor sets. Hence the exact total is the sum over a,b,c∈F₂⁴ of the product of the four triple-intersection sizes for (0,a,b,c). Direct rooted color enumeration also gives the rank counts. This is a local lift condition before fitting all named rows or enforcing non-tight outside comparisons.
