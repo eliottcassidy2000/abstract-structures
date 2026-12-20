@@ -1,0 +1,3 @@
+# Nested wheel ceiling versus actual consecutive-prime coverage
+
+**Finite exact.** [Cap-six replay](https://github.com/eliottcassidy2000/math/blob/087df022d5c6a67d379e9527f73b91d9a0b009e0/research/shannon-gilbreath-cap-six-sharp-seven-trillion.md). The cap-six wheel permits ten positive third-row multiples of three, but through start height 10^12 the actual maximum is seven, unchanged from cap five. All three length-eight words are enumerated; two all-prime tapes each have a skipped prime and the third has none. Length-nine and length-ten catalogs have no all-prime tape. Preservation of named coverage, not merely selected occupancy, is the key. This proves no unbounded cap-six or unrestricted Gilbreath assertion.
