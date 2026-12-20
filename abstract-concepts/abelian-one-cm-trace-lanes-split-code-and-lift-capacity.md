@@ -1,0 +1,5 @@
+# A one-CM abelian erasure bank splits into a code and witness lanes
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/33410159b154ba331cbd26c92b8bac20b9d8a91a/research/lagrange-abelian-single-cm-sharp-erasure-budgets.md) uses [the abelian binary-quotient criterion](https://github.com/eliottcassidy2000/math/blob/e6b7aade723f12e8645337e671cfcc4d9fec81a3/research/riemann-abelian-elliptic-trace-binary-stabilizers.md). With one rational CM subfield, e erasures require e+1 nonsplit lanes, plus a split-side binary code of distance e+1. The physical capacity per binary column is the number of distinct lifts of that class. It cannot be ignored at rank one, where only one nonzero split direction exists.
+
+For split rank k≥3 the distance-three and distance-four minima are attained even when every split column must be distinct. The check columns occupy either the nonzero projective points or an affine half; bounding their intersections with hyperplanes separately prevents repeated generator columns. This one-stabilizer separation is distinct from the simultaneous nine-CM bank and predicts no finite rank test.
