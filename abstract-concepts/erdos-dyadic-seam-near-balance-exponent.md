@@ -1,0 +1,26 @@
+# Near-balance on the dyadic seam has a sharp power-law exponent
+
+Start at the marked row (0,1,1), i.e. (integer part, first bit)=(0,1) in the [exact balanced-language classification](https://github.com/eliottcassidy2000/math/blob/e915bf231cf9c5942b243a721bf99d82848d2654/research/erdos-omission-four-label-exactly-balanced-dyadic-seams.md). Use its repeat A and switch B row maps, and normalize its scalar discrepancy by the middle coordinate:
+[
+D(u,v,w)=|2u-3v+2w|/v.
+]
+This is a quantitative statement about the scalar test, not a claim about total variation of the full reflected laws.
+
+**Claim.** Every word with (0<D<2/5) ends in (BA^jB) with (jge1). On every such suffix, whether its discrepancy is small or not,
+[
+(3/8)(2/3)^jle Dle9(2/3)^j.
+]
+The threshold (2/5) is sharp for this suffix criterion: the word (AB^4) attains (2/5) and lacks that suffix.
+
+**Proof.** With (t=u/v,s=w/v), use the invariant (0le tle3/2,0le sle1,t+sge1/6) from the exact classification. An A ending gives (D=|8t-16|/6ge2/3), with (t) taken before the last letter. For a trailing B run after the last A, its input has (s=1/6). For runs of length 2,3,4,5 the signed ratio is linear-fractional in (t), with positive denominator and no interior zero. Evaluating at (0,3/2) gives minimum absolute ratios (2/3,7/16,2/5,20/13), respectively. For any B run of length at least 6, apply six switches last: its signed numerator and denominator on the remaining input row have coefficient columns ((-640,-576,-896)) and ((768,320,512)), hence (Dge5/6). A word with only B letters and length under 6 has discrepancy (1,5/2,1,7/4,9/5,5/6) for lengths 0 through 5. Thus a small discrepancy must end in one B immediately after a maximal A run.
+
+If no B precedes that run, (t=0) all along it and the discrepancy is exactly zero. Otherwise (t_0), just after the preceding B, belongs to ([1/10,3/2]), since the switch sends (t) to (1/[4(t+s)]). Just before the last B we have (s=1/6, t=t_0(2/3)^j); just after it the signed numerator is (-4u), so (D=t/(t+1/6)). This gives both bounds.
+
+**Counting consequence.** For a uniform (L)-letter word the suffix (BA^jB) has probability (2^{-j-2}) for (1le jle L-2); these suffix events are disjoint. Let (alpha=log 2/log(3/2)). There are absolute constants in
+[
+Pr(0<Dlearepsilon)asymp arepsilon^alpha
+quad	ext{for }9(2/3)^{L-2}learepsilon<2/5.
+]
+The lower bound uses the single suffix with (j=lceillog(9/arepsilon)/log(3/2)ceil); the upper bound sums the geometric series for (jgelog((3/8)/arepsilon)/log(3/2)). Exact equality is separate: only (A^{L-1}B) (for (Lge2)). This extends the zero-language result from exact matches to approximate scalar matches. The rates come from the reset to (s=1/6) and the contraction (tmapsto(2/3)t), not from any assumption of independence among page counts.
+
+Scope: reference omission-host model only. Neither unrestricted Erdős problem is resolved.
