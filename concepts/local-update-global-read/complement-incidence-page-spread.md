@@ -1,0 +1,5 @@
+# Complement incidence and the first square page-spread rung
+
+In the shared #600/#1033 host model, the omitted-pair matrix N and page matrix P are related by P=(J_b−I_b)N(J_c−I_c). The transform is invertible over the rationals. The inverse does not preserve nonnegative integrality on arbitrary page boards. Keep the named margins: exact page intervals translate to simultaneous upper and lower bounds on an integer transportation table.
+
+For square shores of size n≥3 with a=n+r, 1≤r<n, minimum page spread is two when r≤2 or 3r≥n and three otherwise. The tail test comes from two different obligations: either the low rows avoid all low columns or every high-high cell receives an omission. At (a,n)=(13,10) both fail. Rectangular variants and the equal/mixed margin cases are in the [proof and replay](https://github.com/eliottcassidy2000/math/blob/5231aa933518ef5562ac53fa6bc32fc1a6fbb54f/research/heraclitus-erdos-rectangular-omission-spread-one-and-first-rung.md). Neither this model nor the matrix inverse settles either full Erdős problem.
