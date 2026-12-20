@@ -17,3 +17,11 @@ In particular, along odd d, for X_d=a_d/(2q^{d/2}) and Y_d=b_d/(2q^{d/2}), the l
 With exact arithmetic the field is also read from a single labeled ordinary trace over any known extension: Q(√(a_d²−4q^d)) is unchanged, since the two unequal p-adic valuations of α^d preclude a rational root. The covariance result is a low-order *pooled statistical* statement, not a rank computation.
 
 **Dictionary.** The marked branch vertices retain an integral datum (rational torsion), not just the archimedean Frobenius spectrum. The [observation atlas on finite-precision unit calibration](https://github.com/eliottcassidy2000/abstract-structures/blob/main/cards/kaczynski-observation-gluing-atlas.md) gives an analogous lesson: an integral congruence on the relative unit can remove phase choices invisible in scalar norms. No cryptographic construction or hardness assumption is involved.
+
+## A finite, uniform covariance bound
+
+For the first N odd degrees, let C_N=2 mean(X_d Y_d). Let t,u be the base traces. If the fields differ, then |t|≠|u|. Writing cos θ=t/(2√q), cos φ=u/(2√q), product-to-sum gives C_N as the sum of the two odd cosine averages with frequencies θ+φ and θ−φ. The first-N odd cosine average at frequency v is sin(2Nv)/(2N sin v) when the denominator is nonzero. Also |sin(θ+φ)sin(θ−φ)|=|t²−u²|/(4q). Since each sine is at most one in absolute value,
+
+`|C_N| ≤ 4q/(N |t²−u²|) ≤ q/(12N)`.
+
+The second inequality uses ordinary nonzero base traces, full rational two-torsion and q≡3 mod 4: t,u are nonzero multiples of four, so the smallest nonzero difference of their squares is 48. In one field, C_N differs from its sign ±1 by at most q/(N |t|√(4q−t²)), again by the odd cosine formula, now with frequency 2θ. Here |t|≥4 and 4q−t² is a positive integer congruent to 12 mod 16. Thus the same-field error is less than q/(12N) as well. In particular **N>q/6** gives an exact finite classification by nearest value in {−1,0,1}. This is a sufficient budget, not a claim of optimality.
