@@ -1,0 +1,5 @@
+# Diagonal reversal does not commute with adding optimal path costs
+
+**Exact finite model.** In a product of weighted move graphs with one simultaneous involution R, the quotient path metric is the minimum of the two *total* costs d(x,y), d(x,Ry). It is not the sum of independently folded factors. In the level-11 elliptic orientation board, the two sixty-state factors are isometric necklaces of diamonds. Each factor has one exceptional pair type, removed by individual folding. Global folding retains a sharp excess of 0, 6, 12, 12 normalized arc units across the four symmetry levels.
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/cd0e37cd0cbce821ac2b227286f3dd479e8e16f4/research/shannon-elliptic-optima-corner-interval-metric-isometry.md). Mark which copies may be reversed independently. A same-shore capacity or shortest-cut result transports only if one chosen lift realizes the relevant cuts together. This is a finite combinatorial statement, not a rational-rank inference.
