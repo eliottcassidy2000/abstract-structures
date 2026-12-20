@@ -1,0 +1,5 @@
+# A full isolated ternary fold across all phases
+
+**Carrier:** a depth-eight interior window of ten consecutive primes. Keep its pointwise mod-9 word, the linear and no-carry residue ledgers, and eight of nine valuation-one fold trits. **Operation:** vary the remaining fold trit without changing any retained data. For the same three span-80 shapes this works at all allowed start phases 2,5,8. The exact apices are 1,4,7 within each key. Trial division verifies all nine windows.
+
+**What is not interchangeable:** if only the output residue is required to vary, the [minimum is 64](https://github.com/eliottcassidy2000/math/blob/e1260c42a57fa7de94eab413e4c68d3c65dd64ac/research/lagrange-gilbreath-ternary-all-apex-residues-global-span64.md). If a single input fold must vary through all trits while the other eight are pinned, the minimum is 80. Those are actual consecutive-prime windows in both cases but neither lies on Gilbreath's left wall. [Proof and phase replay](https://github.com/eliottcassidy2000/math/blob/2ffae080b28e210c73176c9a7ef3a48c9acfec03/research/heraclitus-gilbreath-ternary-full-isolated-trit-global-span80.md).
