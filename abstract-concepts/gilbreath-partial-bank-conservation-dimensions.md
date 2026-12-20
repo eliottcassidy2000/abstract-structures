@@ -48,3 +48,11 @@ dyadic n   V-sum on E=+, U=−    V-sum on E=−, U=+
 524288     −229                 −230
 ```
 To replay, E uses the first and last colors, U is the product of all colors except the first, and V is the product of the even-indexed relative colors 2,4,…,n. The sums are finite illustrations of the deterministic identity, not evidence of independence or a test of the Gaussian tangent-tail cutoff.
+
+### Sliding cutoffs retain the signed boundary
+
+This cross-slice observable also has an exact weighted form. Write L_i=h(P_i)∈{−1,+1}. For weights w_i on starts a,…,b, the weighted difference of the two signed phase sums is
+```
+( w_a L_a − w_b L_(b+1) + sum_(i=a+1..b) (w_i−w_(i−1)) L_i ) / 2.
+```
+Consequently any nonnegative monotone weights give discrepancy at most max(w_a,w_b), for example an exponential or power weight in the numerical starting prime. For arbitrary weights the bound is half the sum of the absolute endpoint weights and their total variation. Unlike replacing a cutoff cell with its average, this ledger explicitly retains the two boundary terms. It is a different signed statistic from the Gaussian tangent-tail measure.
