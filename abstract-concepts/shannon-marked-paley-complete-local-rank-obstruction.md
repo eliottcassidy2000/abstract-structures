@@ -1,0 +1,7 @@
+# Exact local read, even with the whole marked chart
+
+**Exact, scoped.** A Paley tournament with three marked split cubic roots recovers one elliptic Euler factor: four times the common-source minus common-sink count is the local trace. The root triple shape fixes the trace residue mod 8. This extends an existing sign-read dictionary without identifying local and global rank.
+
+[Proof and counterexamples](https://github.com/eliottcassidy2000/math/blob/aa5eebc22549793039b1d5b3fae94607897665f5/research/shannon-paley-elliptic-full-card-rank-blindness.md). The curves with d=1 and d=5 in y²=x³−d²x have different rational ranks but abstract isomorphic Paley cards at *every* prime p≡3 mod 4, including all odd extension levels with the unordered root triple and distinguished central mark. Adding the signs of the two outer roots can separate this particular pair. More strongly, at any prescribed finite bank of primes one can choose another positive-rank twist whose full local models match the ordered chart of the rank-zero curve. The false inference is not merely caused by discarding triangle counts or choosing too small a graph.
+
+**Transfer test.** Specify which marks and field embeddings the card preserves, then construct local isomorphisms *before* any proposed invariant is collapsed. If they can be chosen independently, ask which global condition forces a common rational transport. A tournament on genuine global rational points is a different construction from these reduction cards.
