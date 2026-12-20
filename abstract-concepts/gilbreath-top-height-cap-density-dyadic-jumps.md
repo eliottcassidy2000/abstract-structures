@@ -1,0 +1,16 @@
+# The top-height cutoff has an exact density law over caps
+
+Let D(H) be the largest depth attainable by an all-prime-admissible top-height template with positive integer cap H divisible by 3. This is not a distribution of actual prime runs. The [one-defect cutoff](https://github.com/eliottcassidy2000/math/blob/82e094bfde915b01dcee44c0c3f242aa1fa53225/research/littlewood-gilbreath-top-height-one-defect-exact-cutoff.md) for fixed H and the [least-missing-prime ceiling](https://github.com/eliottcassidy2000/abstract-structures/blob/206e426510780118311e0c6d4dd290f54bad66ab/abstract-concepts/gilbreath-top-height-sharp-least-missing-prime-clock.md) give a closed natural density among multiples of 3.
+
+For n≥2 set x=2^floor(log₂ n). Then the density of D(H)≥n is exactly
+```
+        product_{5≤q≤x+1 prime} 1/q
+      × product_{x+1<q≤n+2 prime} min(q−1,2q−2−n)/q.
+```
+All the factors come from explicit allowed residue classes for H. Thus counts over multiples of 3 in arbitrary intervals also have a bounded additive error for fixed n: the condition is periodic in H/3 modulo the product of the primes in the formula.
+
+**Proof.** The sole short gap splits n into nonnegative a,b with a&b=0 and a,b≤p−2, where p is the first odd prime not dividing H. Such a disjoint split exists iff p−2≥x: put the leading bit of n in one summand and the rest in the other. So every prime through x+1 must divide H. Once this holds, the remaining per-prime restrictions depend only on n, not on which disjoint split is chosen. At q>x+1, residue H=0 always passes. For nonzero H the inverse residue 1 passes iff n≤q−3, and inverse residue t≥2 passes iff t≤2q−2−n. In the displayed second range inverse 1 fails, leaving exactly min(q−1,2q−2−n) choices after adding back the zero residue. Primes beyond n+2 always pass. Multiplication of the finite factors is then exact CRT, before any prime-tuple conjecture.
+
+For n=15, only 5 and 7 are forced after conditioning on 3|H. The other primes 11,13,17 allow respectively 5,9,16 residue choices. At n=16 those same three primes become forced while no new prime enters. The tail density drops by the exact factor **5·9·16=720**, from 144/17017 to 1/85085. These constants come from the switch of the leading binary bit, not from a run-length heuristic.
+
+**Large-scale phase.** Write θ(x)=Σ_{q≤x prime}log q. Uniformly for x≤n<2x, the log-density is −θ(x+1)+O(x log log x/log x), with harmless constants for small x. The magnitude of the second product's log is bounded as follows. In the strip q−x≤x/(log x)^2 there are at most O(x/(log x)^2) integers and each log factor has magnitude O(log x). Outside it every factor is at least c/(log x)^2; use the usual O(x/log x) prime upper count. Consequently, using the prime number theorem, normalized log-density/n tends to −1/u along fixed phases n/x→u∈[1,2], with u=2 understood from below. Dyadic powers have rate −1, but approaches immediately below the next power have rate −1/2. The density is over formal caps; nothing here treats actual prime adjacency or the infinite leading-one wall.
