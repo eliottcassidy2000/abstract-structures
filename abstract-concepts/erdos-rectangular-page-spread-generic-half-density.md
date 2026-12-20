@@ -15,3 +15,22 @@ These phase criteria are rigorous finite-limit tests: on any compact subset of a
 The second has equal volume by (t,x,y)↦(1−t,1−x,1−y). They are disjoint in the limit. Therefore half admit spread at most two, and the universal upper bound three identifies the other half. The square case does not satisfy phase independence because x=y exactly.
 
 This is only about the shared #600/#1033 omission host, not a solution to either unrestricted problem.
+
+## Exact near-square resonance: offsets 0, 1, 2, and all larger offsets
+
+If c=b+d for a fixed integer d>=0, the limits for the fraction needing spread three are respectively
+
+    d=0: 1/4;   d=1: 2/3;   d=2: 11/24;   d>=3: 1/2.
+
+Thus consecutive shore sizes are *more* obstructed than generic irrational-ratio shores even though their ratios tend to 1. Three or more fixed units of separation restore the half limit exactly.
+
+Here t and y become independent uniform coordinates by the finite character sum, and x={y+dt}. For d>=1 the boundary equalities in the phase test have measure zero in (t,y). At fixed t put u={dt}. Split according to wrap or no wrap. The y-length of the first feasible band is h(u,t)+h(1-u,t), where h(w,t)=[w−max(t,w/2)]_+=(w−t)_+−(w/2−t)_+. The second band's area is identical by (t,x,y)↦(1−t,1−x,1−y). Therefore it suffices to calculate F_d(1)−F_d(1/2), with
+
+    F_d(c)= ∫_0^1 [(c{dt}−t)_+ + (c(1−{dt})−t)_+] dt.
+
+For d>=1, put D=cd and split t=(j+v)/d, 0<=j<d, 0<=v<1. If D>1 the two linear positive-part integrals give
+
+    F_d(c) = [ S(D−1)/(D−1) + S(D)/(D+1) ]/(2d²),
+    S(z)=Σ_(j>=0) (z−j)_+².
+
+Since c is 1 or 1/2, D is integral or half-integral, and in either case the finite square sum is S(D)=D(D+1)(2D+1)/6. Also S(D−1)=S(D)−D². So F_d(c)=c²/3 whenever D>1. For 0<D<=1 the first linear positive part vanishes a.e., yielding F_d(c)=D²/[2d²(D+1)]. The first-band areas are therefore 1/6 at d=1, 13/48 at d=2, and 1/4 for every d>=3. The square case follows from the preceding link, or by x=y directly in the phase conditions. Subtract twice each area from one.
