@@ -26,3 +26,19 @@ Empty blocks have both bounds zero and may remain in the formula. Necessity is a
 To see both, average within the two types and transpose. The two distinct degree equations are lA+rB'=q and lB'+rC=q+1. In the first band A=0, B'∈[0,1], C∈[0,2]; in the second A∈[0,1], B'∈[0,2], C∈[1,3]. Eliminating A,C gives the displayed tests. In the first band q≤r gives q+1≤2r, so only the nonnegativity of C remains beyond q≤r. As before, fractional feasibility suffices by integer transportation.
 
 These are exact results for the stipulated #600/#1033 common host only; neither open problem is settled.
+## How often the sharp spread three is needed in the first square block
+
+Restrict to 0<=a<s², so q=floor(a/s), r=a mod s. The exact number of a requiring spread three is
+
+    s²/4 − (s/2) log s + O(s)    (natural logarithm).
+
+In particular one quarter of these instances are asymptotically sharp, and the first correction is logarithmic rather than a generic perimeter error. This statement counts just the first square block; it does not assume converse invariance under deleting uniform layers.
+
+For r>0 the two bands above simplify to the tests
+
+    F: q<=r and (s−2r)q<=r,
+    G: q+1>=r and (s−2r)(q−s)<=r.
+
+In the second interval, 0 must lie below the upper minimum, forcing q+1>=r. The only further effective comparison is (q−l)/r<=(q+1−r)/l. Indeed (q−l)/r<=min(2,q/r), and (q+1−3r)/l<=min(2,(q+1−r)/l). For the remaining comparison against q/r, if r<=s/2 then (2r−s)q<=3r²−r, and if r>s/2 the lower term (q+1−3r)/l is already nonpositive. Clearing that one effective comparison yields G.
+
+For r<s/2, G gives q>=r−1 (the second condition is automatic), and F additionally gives q<=floor(r/(s−2r)), capped at r−2 to avoid overlap. For r>s/2, F gives q<=r, and G adds q>=s−floor(r/(2r−s)) with q>r. The two base triangular regions count 3s²/4+O(s); r=0 and r=s/2 (when integral) contribute only O(s). Put d=|s−2r|. On each side, except O(1) values of d near zero where the cap binds, the added count is r/d+O(1); the cap-affected slices contribute only O(s) in all. Write r/d=s/(2d)±1/2. The d run with step two, so each side contributes (s/4) log s+O(s). This gives s²·3/4+(s/2)log s+O(s) instances of spread at most two, and subtracting proves the formula.
