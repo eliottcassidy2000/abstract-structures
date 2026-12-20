@@ -1,0 +1,3 @@
+# Sierpiński geometry of successful ramp splits
+
+[Proof and enumeration](https://github.com/eliottcassidy2000/math/blob/fe768712c8eebcf048621bebe9654edf48da4a87/research/lagrange-gilbreath-triangular-ramp-sierpinski-split-law.md). An active Lucas marker decomposes the depth into disjoint binary arms. The three per-digit choices are left, right, or unused, giving a translated Sierpiński measure. The +3 carry gate only affects low digits except with exponentially small spill probability. The near-balance fraction at dyadic scale 2^(-r) tends to 1/(2·3^r). The sampling unit is a successful oriented split, not a prime start or a uniform depth.
