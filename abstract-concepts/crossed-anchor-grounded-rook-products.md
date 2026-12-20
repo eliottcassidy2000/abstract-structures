@@ -1,0 +1,3 @@
+# Exact: preserve cuts by rerouting through shared ground
+
+[Proof and cut replays](https://github.com/eliottcassidy2000/math/blob/5bed05cfa2127fecee34b3f5acf4097fb6a89189/research/lagrange-bsd-grounded-rook-repair-prisms-and-products.md). Keep the old crossed-anchor bank fixed. For a hidden rook board with degree Δ<d, complete each hidden degree to d using parallel ground incidences: the lower bound dN−NΔ/2 is attained. When a regular d-edge-connected product fits, reroute selected old edges through a shared ground vertex, obtaining the degree lower bound ceil(d(N+1)/2). On the 5×5 board a snake plus perfect matching works at distance three, giving 39 extra reports and 207 total for the fixed 8×8 case. This is distinct from changing the base, which allows 168.
