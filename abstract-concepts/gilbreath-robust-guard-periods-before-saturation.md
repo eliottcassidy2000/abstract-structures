@@ -1,0 +1,14 @@
+# Cheapest robust CRT periods before head saturation
+
+[The saturated-head period lemma](https://github.com/eliottcassidy2000/math/blob/0e2a4d063aed7c00732dc7f2e0da54e546e46f81/research/heraclitus-gilbreath-robust-guard-minimum-crt-product.md) assumes that every head prime attains its individual capacity. Saturation is not necessary: equality of the **two capped deficits**, one for cutoff and one for bank size, suffices when all odd head primes are useful.
+
+Let D be the span, H be the set of all odd primes through D/2, d the sum of the per-hole guard requirements, and U the sum of the individual head capacities. Suppose the best capped head credit is U−δ, and the best net credit after charging one per prime is U−|H|−δ, for the same δ. Suppose T=d−U+δ>0. Write p<q for the T-th and (T+1)-th tail primes. Then the unique minimum odd guard bank by product consists of **all odd primes through p**. The unique runner-up replaces only p by q. The two banks realize the same number of CRT phases. If both periods include a fixed parity bit, multiply the products by 2; the runner-up ratio remains q/p.
+
+Indeed the cutoff result implies feasibility using the full head and the first T tail primes. The count result implies every bank has at least |H|+T primes. The feasible bank is exactly the first |H|+T positive odd primes, hence minimizes product without any further feasibility calculation. Among equal-sized sets the next smallest product replaces the largest by its successor. Larger sets have product at least the minimum times q, which is higher than the runner-up. To see equality of phase counts, fix the head. In either bank all T tail draws must give credited hits because the capped head cannot give more than U−δ. Thus p hits a named hole, and replacing it by q choosing that same named hole defines a bijection of phases. For p,q>D/2, the chosen hole determines the residue uniquely and no other even offset of the template can collide.
+
+## Applications
+
+- [All 47 long cap-seven shapes, one erasure](https://github.com/eliottcassidy2000/math/blob/6c41959d7034bc4866cb5c302afe999c58206029/research/nemenyi-gilbreath-cap-seven-all-47-one-erasure-exact-optima.md): this applies to all 47, even the 44 unsaturated heads. For the record shape the successor ratio is 137/131, and for the fourteen-transition shape it is 167/163.
+- [Cap-eleven equality shape](https://github.com/eliottcassidy2000/abstract-structures/blob/c15cd752bf3024708e6a44d94856870718b522d3/abstract-concepts/gilbreath-cap-eleven-guard-load-five-and-exact-four-deficit.md): at fourfold coverage the losses are both two; the exact least period is 13807# with parity included and runner-up price 13829/13807. At fivefold it is 21407# and runner-up price 21419/21407. The same rule holds for every higher coverage multiplicity.
+
+These are free CRT guard banks, not divisor reports at a specified prime start.
