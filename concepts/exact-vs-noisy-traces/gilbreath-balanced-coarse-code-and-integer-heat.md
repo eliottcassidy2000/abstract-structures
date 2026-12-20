@@ -6,7 +6,7 @@ Odd-prime index starts at 0 for 3. Take the first and last eight entries of a bl
 
 **Exact support.** z has even weight on H and no constraint off H. Each mixed pair is unaffected in weight; the homogeneous pairs split equally into 00 and 11, and flipping a selected group preserves weight iff it contains equal numbers of each. Conversely, any even-sized selected subset of H can be assigned half 00 and half 11, and the complement can be balanced independently. The sieve attains every allowed z in each of eight rank phases and every possible q: 576 cells, completed at terminal prime 4,459,739. Thus three distinct noiseless pair-coordinate reads are necessary and sufficient when H is nonempty, four otherwise. Every mixed coordinate has a singleton rival to zero; on H every two-element support occurs, so at most one may be left unread. The all-zero branch proves the same lower bound for feedback.
 
-**Integer obstruction with the entire endpoint marks fixed.** At rank phase 5 and A=B=150 (binary written most significant first: 10010110), the actual prime block 975581–976127 finishes its integer half-gap difference triangle at 2, while 1121509–1122139 finishes at 0. The final rows of the first are [0,0,0,2], [0,0,2], [0,2], [2]; the second has all zeroes there. Each row is the absolute adjacent difference of the previous row. An all-binary row stays binary, so the first block never cooled. These agree even on the full two endpoint words, not just the counts or the coarse label. Across the scan through 12 million there are 71 hot blocks among 1286 with balanced identical endpoint words, spread over 39 of the 64 (phase,q) fibers. These are interior blocks, not tests of the prime-2 wall. The remaining proof question is which constraint on actual prime adjacency or signed/magnitude data can control that wall.
+**Integer obstruction with the entire endpoint marks fixed.** At rank phase 5 and A=B=150 (binary written most significant first: 10010110), the actual prime block 975581–976127 finishes its integer half-gap difference triangle at 2, while 1121509–1122139 finishes at 0. The final rows of the first are [0,0,0,2], [0,0,2], [0,2], [2]; the second has all zeroes there. Each row is the absolute adjacent difference of the previous row. An all-binary row stays binary, so the first block never cooled. These agree even on the full two endpoint words, not just the counts or the coarse label. Across the scan through 12 million there are 72 hot blocks among 1287 with balanced identical endpoint words, spread over 39 of the 64 (phase,q) fibers. These are interior blocks, not tests of the prime-2 wall. The remaining proof question is which constraint on actual prime adjacency or signed/magnitude data can control that wall.
 
 ```python
 from math import isqrt
@@ -43,7 +43,7 @@ expected={(p,q,z) for p in range(8) for q in range(16)
           if q.bit_count()%2==0 for z in range(16)
           if (z&(15^q)).bit_count()%2==0}
 assert set(first)==expected and len(first)==576 and max(first.values())==4459739
-assert sum(heat.values())==1286 and heat[0]==1215 and len(split)==39
+assert sum(heat.values())==1287 and heat[0]==1215 and len(split)==39
 ```
 
 ## Three archive transfers worth testing
