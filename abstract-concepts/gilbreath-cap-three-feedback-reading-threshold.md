@@ -97,3 +97,9 @@ assert budgets == [[2,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,2],
                    [2,3,3,3,3,3,3,2]]
 ```
 A width of at most two cannot give a worst-case adaptive advantage for coordinate reads: a policy of depth one picks a fixed coordinate. Thus the four-half-gap example is minimal in width within those first three positive translations; higher translates are not covered by the realization check.
+
+## Independent read noise preserves the gap in the eleven-mask chart
+
+Motivated by [the noise-floor comparison](https://app.slack.com/archives/C0CR5PHT4LR/p1797727146904579), take the uniform distribution over the 11 verified prime masks, not the empirical frequency of those prime windows. Each named coordinate may be read once, with independent binary error probability e. Both policies have three reads and use Bayes decoding for g. At e=1/8 the optimal adaptive score is **4473/5632**, versus **4256/5632** for the best fixed triple, a gap **217/5632**. The four fixed scores in read-mask order 7,11,13,14 have numerators 4130,3693,3736,4256. This is a statement about an imposed noisy measurement model on a realized finite input family, not an independence assumption about prime gaps.
+
+Exact replay: at a three-read leaf, compare the weights of g=0 and g=1. For input x and transcript (read mask M, announced bits v), add the integer 7^(3−popcount((x XOR v)&M)) to class g(x). For a partial transcript and allowed query set, maximize the sum of the two child scores over unread allowed coordinates. Starting with allowed mask 15 gives the adaptive result; each allowed triple gives the corresponding fixed result. Divide the root score by 11·8³. This recursion enumerates every allowed policy, since maximizing the continuation on one transcript has no constraint from another. For any e=a/b replace 7^(3−d) by a^d(b−a)^(3−d) and normalize by 11b³.
