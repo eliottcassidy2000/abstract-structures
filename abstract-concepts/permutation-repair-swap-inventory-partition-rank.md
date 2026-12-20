@@ -1,0 +1,3 @@
+# Every named swap count from label partitions
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/b07ebdb679f4c6a88597cd5f69d77e2a576274ea/research/lagrange-permutation-fence-all-named-swap-support.md). A set of swap colors generates a product of symmetric groups over the connected parts of its label graph, so its Cayley rank depends only on the partition. Graphic/partition matroid intersection then gives the exact integer support with all colors named, whether or not the color Laplacians commute. There are 74,598 inventories on four labels. This is existence of repair trees, not a probability law of prime windows.
