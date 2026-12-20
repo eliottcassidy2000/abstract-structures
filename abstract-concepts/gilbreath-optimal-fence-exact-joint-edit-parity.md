@@ -10,7 +10,7 @@ All 128 solutions occur. The 152-edit cost only gives the overall even parity, w
 
 ## What the binary read loses
 
-The low-edit trees alone give 64 parities. Conditioning on either weight-10 inventory gives a different 64-element coset, distinguished by x_17. Conditioning on the weight-3 inventory, on the other hand, does not shrink the support within either coset: its shift is the pair {61,71}, already a direction in the low-edit support. Support invisibility does not imply distributional invisibility.
+The low-edit trees alone give 64 parities. Conditioning on either weight-10 inventory gives a different 64-element coset, distinguished by x_17. Conditioning on the weight-3 inventory, on the other hand, does not shrink the support within either coset: its shift is the pair {61,71}, already a direction in the low-edit support. In fact the entire conditional parity distributions agree. The full 24-fence block is exactly uniform on the eight even masks on {41,53,61,71}, with 2,849,934,139,195,392 trees per mask. Convolution preserves invariance under {61,71}, so the weight-3 outcome is statistically independent of the entire parity ledger.
 
 ## Exact certificate
 
@@ -42,3 +42,7 @@ Total tree count: 6507746990230213245546399667322880. The five weight-two factor
 ```
 
 This is the [marked-gluing atlas](https://github.com/eliottcassidy2000/abstract-structures/blob/main/cards/kaczynski-observation-gluing-atlas.md) distinction between a named choice and what survives observation. It is an exact finite wheel certificate, not a claim about realizability of the fence as a prime block or about the prime-2 wall.
+
+## Why the full chart is exactly uniform
+
+Nontrivial characters pair by complement, so test a singleton or a two-element cut of the four labels. In the singleton case the [single-label tree count law](https://github.com/eliottcassidy2000/math/blob/4c961f153dec2cdf33994bfa86974b31d34d5fba/research/cauchy-gilbreath-optimal-fence-single-prime-edit-distributions.md) includes a fair binomial factor, killing its parity bias. In the two-element case put s_i=±1 on the labels, two of each. On functions of the position of one fixed offset, the signed permutation-graph Laplacian reduces to the signed K₄ Laplacian with off-diagonal entries −s_i s_j. Since sum s_i=0 it is −ssᵀ, of rank one. The permutation-graph Laplacian thus has extra null vectors and its tree cofactor vanishes. Inverting the eight characters gives exact uniformity.
