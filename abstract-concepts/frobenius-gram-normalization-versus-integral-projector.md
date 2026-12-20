@@ -1,0 +1,5 @@
+# Positive Gram, phase visibility, and integral gluing are different tests
+
+The [elliptic Frobenius comparison](https://github.com/eliottcassidy2000/math/blob/b01dd16e92e0953c8363628ba4082b7d0681c249/research/gauss-bsd-frobenius-gram-and-integral-seam.md) computes three invariants of the same marked input. The Gram of centered graphs measures independence over the reals. Per-chart normalization can identify distinct named charts with the same phase. The integral comparison can retain torsion even before normalization and with full real rank. For quadratic charts a resultant gives the full comparison determinant, but the quotient by the gcd of two coefficients gives the sharp scalar budget for lifting an isolated coordinate.
+
+Use this alongside the [Newton gluing hierarchy](k-local-newton-gluing-loss-hierarchy.md): first keep the names and the unscaled form, then choose the statistic appropriate to the requested recovery. A local Gram calculation is not the global arithmetic height estimate used in BSD point extraction.
