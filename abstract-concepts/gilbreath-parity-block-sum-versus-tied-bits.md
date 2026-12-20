@@ -1,0 +1,5 @@
+# Block sum versus tied bits in the Pascal kernel
+
+A measured sum in an aligned dyadic block allows any even switch inside it, not only an all-bits switch. Taking the sum over the low address bits is a Boolean projection: it selects exactly those monomials containing all the low bits and forces their coefficients to vanish. Conversely demanding all bits tie eliminates monomials involving *any* low bit. These constraints coincide only for width two. The former preserves the block total and the latter preserves uniformity of the difference in the block.
+
+[All-depth theorem and row-110 census](https://github.com/eliottcassidy2000/math/blob/d7ade0cb17ebd8780b38d64bd57e77e6e499157d/research/lagrange-gilbreath-aligned-block-sum-parity-kernel.md) · [Parity-free pair sum and Pascal obstruction](gilbreath-wheel-inferred-pair-parity-and-pascal-obstruction.md). The scope is parity collision, or unrestricted integer tapes realizing its raw switches. It does not force the integer apex or a prime pattern.
