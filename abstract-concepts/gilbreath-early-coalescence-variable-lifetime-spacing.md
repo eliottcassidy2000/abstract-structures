@@ -1,0 +1,5 @@
+# Pay the shorter lifetime when packing two uncertain raw ports
+
+**Carrier:** an absolute-difference tape with independently editable named sites. **Invariant:** one edit disappears at its certified depth, so it cannot interact with a later-lived edit outside that shorter radius. Verify on lower palette representatives by restoring in nondecreasing certified death time; the relevant backward cone reads no unrestored sites. **Result:** the first 262,144 prime half-gaps have a common entire row already at depth 16 when omitting 22,487 exact raw magnitudes using the standard four-wide colors, or 40,370 using custom same-parity pairs. Both finite certificates give the row-110 seed and binary reset by 112. **Next:** optimize the omitted count at each chosen depth, using full changed supports and multi-site patches. This is an offline-designed finite certificate, not indefinite renewal.
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/a38289b2b8b6d9b9ba8725a25a6b45e72edb2c2d/research/fermat-gilbreath-row110-early-exact-coalescence-by-row16.md) · [Signed paths at one editable port](gilbreath-one-port-signed-path-phase.md)
