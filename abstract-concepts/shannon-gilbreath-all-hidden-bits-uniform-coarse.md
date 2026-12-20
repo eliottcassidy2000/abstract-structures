@@ -1,0 +1,23 @@
+# Every extra terminal bit can be hidden under a uniform coarse bank
+
+[Euclid proved the sharp one-hidden-bit obstruction](https://github.com/eliottcassidy2000/abstract-structures/blob/50aa99956fb677f00e5ef9f0ed31ff77911f2969/abstract-concepts/gilbreath-terminal-bank-flow-polytope.md#at-every-level-a-uniform-smaller-bank-can-hide-a-deterministic-last-bit). For **any k>j≥2**, the exact worst limiting full-bank TV under uniform first j reads is
+```
+1 − 2^(j−k).
+```
+The entire k−j-bit suffix can be a deterministic function of the coarse word in the limiting flow polytope. Periodic tapes with exact uniform coarse bank approach the bound; no claim of exact attainment by a single periodic tape for all k,j is needed.
+
+## The filtered de Bruijn coordinate
+
+Use binary bits for the residue signs and write D=1+shift. Let n be the dyadic gap count, n≥k, B a power of two between k and n, and P_a the parity of sites in lane a in the first n residue positions. In the fine k-read bank choose X_i to be the pool character with mask (1+x)^(B−k+1) at start i. The k−1 consecutive X values X_i,…,X_(i+k−2) have no wrap in their masks, and form a basis of the fine state characters. The apex bit is D^(k−1)X_i: multiplying the mask by (1+x)^(k−1) gives (1+x)^B, and multiplying also by Σ_(b<n/B)x^(bB) then gives 1+x^n on the physical tape. Thus the k visible bits are invertible linear coordinates on X_i,…,X_(i+k−1). This identifies the full named edge graph with the binary de Bruijn graph (with a linear change of edge labels).
+
+For the coarse j bank the corresponding filtered word is Y=D^(k−j)X. Its state and edge are the j−1 and j consecutive Y values at the same start. The physical filter defining X is nonzero and has 1 as its maximal coefficient, so every finite desired X is realizable by successively choosing the entering residue bits. Periodic filtered words can also be realized periodically: the filter additionally has constant coefficient 1, so recording its finite memory and the phase of the prescribed word gives an invertible finite-state evolution. This is the same distinction as the [weighted stride filter](https://github.com/eliottcassidy2000/abstract-structures/blob/114342f2d1cb2f79ca8365424427b6a441f3f1b5/abstract-concepts/shannon-gilbreath-stride-weighted-sharpness.md), now applied to the full read graph.
+
+## Two cycles give the limiting extremizer
+
+Choose a primitive element γ in F_(2^j) and a nonzero F₂-linear functional L. On the odd period N=2^j−1, Y_i=L(γ^i) visits each nonzero j-bit window once: the j functionals L(γ^a·), 0≤a<j, are independent, since any nontrivial polynomial of degree <j is nonzero at γ and multiplication by it is invertible. The word has 2^(j−1) ones, hence even parity for j≥2. On an odd cyclic period, D is an automorphism of the even-parity subspace: its only kernel vectors are constants, and the nonzero constant is not even. Therefore the word has a unique even periodic preimage under D^(k−j). It is this fine filtered tape X that realizes the coarse nonzero words, each once with a unique fine word. For the missing zero word use the all-zero fine loop.
+
+Give the odd cycle mass (2^j−1)/2^j and the zero loop mass 1/2^j. The resulting stationary flow has uniform coarse edge frequencies but one fine word per coarse word, so its TV is 1−2^(j−k). No law with uniform coarse marginal can do worse: on each coarse fiber the largest TV from its uniform law is attained by a point mass.
+
+To approximate with periodic tapes **and preserve exact coarse uniformity**, take any closed fine walk visiting both cycles; strong connectivity supplies one. Its coarse counts form an integer circulation c. Choose M>max c_e and take an Euler tour of the positive residual circulation M−c_e, starting at the coarse base vertex. Append the tour to the initial closed fine walk. Its lift ends above the same coarse vertex and acts by a permutation of the fine fiber (each prescribed step is invertible). Repeating this input word enough times closes the fine walk, with uniform coarse counts. Now insert N' copies of each of the two extremal cycles at their visited fine states, for any N'. Each pair of insertions adds one to every coarse edge count. Their limiting proportions give the extremizer. The finite-period physical tape follows by the invertible filter argument above.
+
+Archive lenses: the rooted tournament fiber keeps the identity of a lift, the signed circle-fiber pairing keeps both sheets on one base, and marked dyadic rung transport distinguishes a projected register from the actual entered one. This is a synthetic frequency obstruction, not a claim about consecutive-prime residues.
