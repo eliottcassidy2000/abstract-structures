@@ -1,0 +1,3 @@
+# Dyadic phase tuning inside a long admissible tape
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/2593a9b1f29a893d8f7ac362ee8cf46c4f4a80dc/research/lagrange-gilbreath-balanced-superlinear-dyadic-cycles.md). Keep the common wheel for r+1 cycles and adjust the cap within its CRT progression so a power-of-two depth is rH−δ with r odd. The full Lucas row measures parity of all wraps. Active starts are exactly a>δ and the score is floor((H−δ)/2). A larger multiplier makes the loss from H/2 subpower in H while retaining the H log log H depth scale. This controls an admissible tape, not prime realization.
