@@ -26,3 +26,25 @@ There is no nonzero bounded statistic on the agreeing slice using just two or th
 W · 1[U≠V] = h(P)−h(RP),
 ```
 where h is minus the indicator of the signed-rotation orbit of the all-plus vector. This identity follows on the eight normalized vectors P_0=+1 using U=p0p1p2p3, V=p0p2, W=p0p3. The range of h is one; the state graph is strongly connected, so a path between its two values realizes the bound. Compare the opposite slice, where the fourth read balances on U=V with sharp bound two. Both identities apply to prime residue signs, but neither controls all agreeing-endpoint windows or the integer prime-2 wall.
+
+## Cancellation across slices: a third-read law that neither slice has alone
+
+Allow a pair of scores (F_+,F_−) with success judged by their *combined* sum, each score depending only on its own k-read slice. Uniformly bounded combined sums again correspond exactly to graph potentials, but now neither family of edges needs zero score. The potential can be any function with visible Fourier support, modulo constants. Indeed both differences h−h∘R and h−h∘S must be visible. An invisible Fourier component would therefore be invariant under both generators, hence constant, which is impossible for a nonzero invisible component. Conversely the two operations preserve the code-support subspace. The dimension is 2^(k−1)−1. After accounting for D_++D_− laws that already work on their separate slices, there are 2^(k−1)−1−D_+−D_− genuinely cross-slice laws.
+
+The first is at **three reads**, with B=4, where there is exactly one extra law. Write E,U,V for the three raw signs. For a lane state P define h(P)=p0p2. On either transition its value at the next state is p1p3, so
+```
+(h(P)−h(P_next))/2 = E V · 1[U ≠ E].
+```
+Here U=E·p0p1p2p3 and V=E·p0p2. Therefore the signed V sum on agreeing endpoints with U negative and the signed V sum on opposite endpoints with U positive **differ by at most one**, even though neither sum is bounded separately. The period-three tape (−,+,+) with n=4 gives −1 per period on both sides, so separate boundedness really fails.
+
+An actual-prime check using all odd primes through 30,000,000:
+```
+dyadic n   V-sum on E=+, U=−    V-sum on E=−, U=+
+4          −16335               −16335
+8          704                  705
+32         −396                 −396
+512        596                  595
+8192       −352                 −352
+524288     −229                 −230
+```
+To replay, E uses the first and last colors, U is the product of all colors except the first, and V is the product of the even-indexed relative colors 2,4,…,n. The sums are finite illustrations of the deterministic identity, not evidence of independence or a test of the Gaussian tangent-tail cutoff.
