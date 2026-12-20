@@ -1,0 +1,3 @@
+# Group the swap colors before or after contracting?
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/07c0c670a80fcbc722a7395fb372cfb512440f0d/research/lagrange-gilbreath-four-mark-full-joint-tree-law.md). The six named S4 swap weights factor through the natural tetrahedron, its sign twist, and the triangle on opposite pairs. For arbitrary full permutation charts, within-disjoint-block colors and the pooled cross color commute, which gives independent spectral draws. At minimum cross count, contraction gives a Johnson graph with named parallel lifts and independent interior spanning trees. The 24-chart's conditional internal law is six independent square choices. This is a repair law, not a prime-realization statement.
