@@ -1,0 +1,16 @@
+# Exact physical period behind the Gilbreath terminal-bank Euler lift
+
+The [flow-polytope and Euler-lift card](https://github.com/eliottcassidy2000/abstract-structures/blob/50aa99956fb677f00e5ef9f0ed31ff77911f2969/abstract-concepts/gilbreath-terminal-bank-flow-polytope.md) shows that a uniform smaller terminal bank can hide a deterministic last bit on a periodic artificial residue tape. Its quotient cycle need not be the physical tape period. This is another distinction between a projected optimum and its marked realizations, as in the [elliptic orientation pair-distance law](https://github.com/eliottcassidy2000/math/blob/7330e544adb53c81c18d47bf2e7ff004198156d8/research/elliptic-level11-optimal-orientation-pair-distance.md).
+
+Let n be the dyadic gap count, and repeat a smaller-bank Euler tour of length L=2^(k−1), where the full bank has k>=3 bits. Write e_i for the binary endpoint difference in that tour. The physical tape x satisfies x_(i+n)=x_i XOR e_i. Put Q=max(n,L). The exact tape period is:
+
+* If n>=L, it is 2n.
+* If n<L, it is L when every residue lane j modulo n has even parity of e_j,e_(j+n),...,e_(j+L−n), and 2L otherwise.
+
+**Proof.** Both n and L divide Q. Iterating the physical recurrence shows x_(i+Q) XOR x_i equals the lane parity over the Q/n steps. This correction repeats after Q, so the tape is 2Q-periodic. If n>=L it equals e_i, nonzero somewhere because the Euler tour uses the negative steps, so Q (and therefore every proper divisor of 2Q) is excluded. If n<L and all parities vanish, the tape is Q=L periodic and cannot have smaller period: its smaller-bank observation lists L distinct named edges. If one parity is odd, Q is excluded and the same power-of-two divisor argument applies. The parity criterion works for every physical lift of the selected tour, not just one starting state.
+
+**Finite Euler census.** In each case fix the zero coarse state and its positive self-loop as the first edge, anchoring cyclic rotations. For (k,n)=(3,4),(4,4),(5,8),(6,8),(6,16), the counts of tours are 1,2,16,2048,2048. Only (6,8) gives some period-L lifts: 352 of 2048 tours, exactly 11/64. For example the endpoint word 01000010000100011111110010101111 has even parity in each lane modulo 8; the word 01000010000100011100111110101111 does not. Their physical periods are 32 and 64. For n=16 both words cost 64.
+
+**Replay rule.** Write a candidate window as u=(x_i,...,x_(i+n−1)) and append x_i XOR e for step e. For state labeling append x_i (the e=0 convention); for r=1,...,k−2 take the XOR at offsets r+j, over all submasks j of n−r. The (k−2)-bit label is the coarse state. Record the two transitions from a representative window per label. Depth-first search takes each directed labeled edge once, starts at zero with e=0 and ends at zero; XOR e into lane depth mod n. Independently checked the exact-period arithmetic for all 1,270 nonzero endpoint words of least period L at L=2,4,8 and n=2,4,8,16,32 with a zero starting window. The actual prime sign stream is not being asserted to realize any of these periodic tours.
+
+Next question: is there a structural threshold for zero lane parity in a coarse Euler tour, beyond the exact cutoff n>=L and these finite cases?
