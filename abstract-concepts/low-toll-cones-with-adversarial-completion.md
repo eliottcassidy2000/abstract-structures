@@ -1,0 +1,5 @@
+# Low-toll cones with adversarial completion
+
+Carrier: a specified small bad language of binary words. If the estimator must survive every alteration on at most s sites, enlarge the language by a Hamming neighborhood; for a fixed erasure pattern the enlargement factor is at most 2^s instead. A lower bound on min-entropy of the original word converts the enlarged cardinality into an upper bound on failure, even if the final completion was chosen from the observed word. Union bounds need no independence between overlapping windows.
+
+Application: compressed paths in a Pascal XOR cone give a small language of low-toll gate words. A sufficiently long cone remains high-toll even under adversarial completion, so a bounded opposing lane cools. The claim starts from a supplied binary gate, not a derivation of such a lane on primes. [Proof and constants](https://github.com/eliottcassidy2000/math/blob/44aa7c4d405a7a7f8f5f107f3962b7421a3b45af/research/heraclitus-gilbreath-binary-gate-cooling-with-adversarial-erasure.md).
