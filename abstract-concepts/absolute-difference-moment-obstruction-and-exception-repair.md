@@ -1,0 +1,7 @@
+# Moment obstruction and sparse repair in an absolute-difference chamber
+
+**Exact.** If all differences inside a finite absolute-difference board are nonzero, fix their signs in a neighborhood of the initial values. Every comparison of two entries is then a signed linear form in the original values. If its first nonzero moment on the selected indices is at order d, the coincident entries cannot be separated by a sufficiently small polynomial perturbation of degree <d. A perturbation of degree d separates this particular pair.
+
+**Repair pattern.** For integer baseline values, the gap between distinct entries is at least one. After multiplying the baseline by M, perturb an entry at order j by at most 2^j G when the input perturbation has sup norm G. Take M above the sum of the two largest relevant error budgets. Good boards stay good, so only the old failing boards need to be replayed. A scaled Chebyshev polynomial reduces sup-norm cost for a fixed leading term.
+
+**Example.** The 41-site sextic has a collision stencil with vanishing moments through order two. A bounded cubic repairs all 624 previously failing boards out of 95,548,245. [Exact proof and replay](https://github.com/eliottcassidy2000/math/blob/eed88eb38b9e7a3a3e9f3f5be88222a60d7cad29/research/weil-gilbreath-sextic-minimum-degree-local-perturbation.md). This does not make the corrected shape admissible as a prime template, much less a sequence of consecutive primes.
