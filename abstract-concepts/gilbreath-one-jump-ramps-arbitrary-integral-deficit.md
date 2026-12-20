@@ -15,3 +15,31 @@ For odd prime q≥7 these two full images always miss at least one residue: for 
 For a nested version, fix B a power of two, choose H>2(2B+d) in either allowed residue class, and take i=B. Every depth B+1≤n≤2B then passes the same decoder and has score min(B,d+n−B−1). All prefixes use the *same marked legal start phases* for any finite wheel: take the common misses of the two full quadratic images, which do not depend on n. This gives the [nested dyadic ramp](https://github.com/eliottcassidy2000/math/blob/0efe1370c095259a69cad966dd1493d540bbc1f0/research/lagrange-gilbreath-primorial-nested-dyadic-ramps.md) for every d and with a cap only linear in B+d, rather than a primorial. At a dyadic depth n all i≤n−1 are available, and the maximum score in the chart is min(n−1,floor((n+d−1)/2)).
 
 These are actual difference identities and all-prime-admissible templates, not a claim that the gaps occur on consecutive primes or that the ramp is optimal outside its chart.
+## Exact minimum cap for the whole nested block
+
+For B≥4 the smallest cap retaining every endpoint score of the large-cap nested chart is the first H≥2B+d−1 for which
+```
+    (H−d+1)(H+d)=0 mod 3,
+    (H−d+1)(H+d) is 0 or a square mod 5.
+```
+The size threshold is necessary: the final right gap is d+B−1, and its distance to the far endpoint H must still be at least B. At and above that threshold the left endpoint has distance B, and the right endpoint at every earlier prefix has distance min(d+n−B−1,H−d−n+B+1), so all the stated scores hold. The Lucas calculation only needs H−d>1, which also follows. At the longest prefix both arms fill the quadratic images mod 3 and mod 5 because B≥4. Hence the two finite tests are necessary as well as sufficient, and that one admissible word covers all its prefixes.
+
+The extra over 2B+d−1 is at most **8**, and this is sharp (d=11 mod 15 and B=8 mod 15). In column order B mod 15 = 1,2,4,8, the extras by d mod 15 are
+```
+ 0   1 2 2 0
+ 1   0 1 1 1
+ 2   4 2 4 5
+ 3   1 0 1 0
+ 4   1 1 0 2
+ 5   1 2 7 2
+ 6   2 0 1 3
+ 7   0 1 3 1
+ 8   1 2 1 2
+ 9   1 0 1 2
+10   1 1 0 2
+11   7 5 1 8
+12   4 2 2 0
+13   0 1 0 1
+14   1 5 1 2
+```
+For replay take the least nonnegative e such that H=2B+d−1+e passes the two displayed tests.
