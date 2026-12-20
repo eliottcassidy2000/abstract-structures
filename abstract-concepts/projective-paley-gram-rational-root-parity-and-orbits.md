@@ -1,0 +1,5 @@
+# The hyperelliptic Paley Gram sees rational-branch parity and full orbit types
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/da4127cb6cedf799039de43d5b957e20a4bf2fed/research/lagrange-projective-paley-gram-by-arbitrary-branch-pattern.md). Conditional on exactly r rational branches at any even branch degree, the two-site signed Gram correction vanishes for odd r (and for the degenerate no-unramified-site case). Thus the moment equals the number q+1−r of unramified sites and the split-anchored mean is −1. Even r gives an explicit alternating correction.
+
+For the whole splitting type the signed coefficient is a product over orbit degrees; each factor uses the imbalance of positive and negative norm characters on closed points. Möbius inversion over subfields supplies that imbalance. This refines [the all-orbit genus anchor gap](https://github.com/eliottcassidy2000/math/blob/e5182fb2ad3d76d3e5ecd84355db9f45ecc30ba8/research/hadamard-projective-paley-all-orbit-genus-anchor-gap.md) and recovers the five elliptic strata. It is a local count, not a global rank test.
