@@ -6,7 +6,7 @@ Use the same fixed-depth two-name panel model as [Hadamard's exact result for n�
 n = 18      : H + min(0, −2+16p−p²)
 n ≥ 19      : H.
 ```
-The uniform threshold is **19**, and is sharp: at n=18 the smaller construction wins for p<8−sqrt(62). At half-deletion the formula begins one size earlier, n=18. No claim is made for smaller sizes or for reconstruction of all inclusion layers.
+The uniform threshold is **19**, and is sharp: at n=18 the smaller construction wins for p<8−sqrt(62). At half-deletion the formula begins one size earlier, n=18. Hadamard's [concurrent threshold proof](https://github.com/eliottcassidy2000/math/blob/17c2166804aef03d69b5be3f5b240f7160a8a999/research/hadamard-gilbreath-two-name-inverse-exact-threshold-nineteen.md) independently gives 19 and the same 18-name construction. The additional step here is the exact optimum at 18 and at sizes 15–17. No claim is made for smaller sizes or for reconstruction of all inclusion layers.
 
 ## Sharpening the root-cycle argument
 
@@ -22,9 +22,9 @@ The center bridge costs `4n−8−2p + t(2n−6−2p)`. At t=n−10 its excess o
 
 ## The three small rows and the transition
 
-For n=18, t≥9 would already make the center bridge cost exceed H. The only candidate below H is thus t=8 and A=B=3. Its maximum is the center-bridge row, of excess `−2+16p−p²`; the two positive edge rows have excess `2p−2), the negative edge excess −4, and all leaf and measured-pair rows are smaller. Compare with the two-center construction.
+For n=18, t≥9 would already make the center bridge cost exceed H. The only candidate below H is thus t=8 and A=B=3. Its maximum is the center-bridge row, of excess `−2+16p−p²`; the two positive edge rows have excess `2p−2`, the negative edge excess −4, and all leaf and measured-pair rows are smaller. Compare with the two-center construction.
 
-For 15≤n≤17, a candidate below H with A,B≤2 has t≥n−8. Its center-bridge excess is then at least `n²−17n+40+12p−p²>0`. Thus at least one of A,B equals three; its corresponding positive incident edge costs `H+2p−2`. The graph with A=B=3 and t=n−10 attains it: the bridge excess is at most its n=17 value `−16+16p−p²`, which is less than `2p−2), and all other rows are smaller. The leaf bridge and read-pair costs in these comparisons have the same upper bounds as in the earlier proof.
+For 15≤n≤17, a candidate below H with A,B≤2 has t≥n−8. Its center-bridge excess is then at least `n²−17n+40+12p−p²>0`. Thus at least one of A,B equals three; its corresponding positive incident edge costs `H+2p−2`. The graph with A=B=3 and t=n−10 attains it: the bridge excess is at most its n=17 value `−16+16p−p²`, which is less than `2p−2`, and all other rows are smaller. The leaf bridge and read-pair costs in these comparisons have the same upper bounds as in the earlier proof.
 
 These are exact synthetic inclusion-moment inverse norms, not prime-distribution claims.
 
