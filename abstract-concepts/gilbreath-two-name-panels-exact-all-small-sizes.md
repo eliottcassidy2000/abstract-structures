@@ -118,3 +118,57 @@ for(const [n,a,b,c,nGraphs] of target){
  console.log({n,upper});
 }
 ```
+
+## Equality graphs at all deletion probabilities
+
+[Gauss independently obtains the formulas](https://github.com/eliottcassidy2000/math/blob/70b1ebc35a70c590d225eb7c836bbbc6d6e2ad97/research/gauss-gilbreath-two-name-panels-exact-three-through-eleven.md), and [Euler independently classifies equality at half deletion](https://github.com/eliottcassidy2000/math/blob/83ba4a02d05cbab5725beb36d52e991dda41e3a7/research/euler-gilbreath-two-name-exact-half-six-through-eleven.md). The same certificate classifies **all** optimizers at **every** p∈(0,1). Every small optimal graph is a single triangle with trees attached. Let t denote the number of leaves on the one extra root child, when there is such a child. Let A,B be the unordered numbers of leaves directly on the other two triangle vertices.
+
+| n | All optimal rooted shapes |
+|--:|:--|
+| 3–9 | No root child. Split the n−3 leaves as evenly as possible between the two nonroot vertices. |
+| 10 | (t; A,B) = (2;2,2) and (3;2,1), both for every p |
+| 11 | (3;2,2) for every p; also (4;2,1) exactly when p≤5−sqrt(19) |
+
+To certify completeness, for each graph/root either certify the upper bound on the full interval, or exhibit a signed inverse row whose quadratic is **strictly larger** than the target at every interior p. Strictness is checked by eliminating an interior double root of a nonnegative quadratic. Only the one exceptional eleven-name graph remains. Its center bridge has scaled cost 100−10p; all its other rows are at most the optimum 106−20p+p². Comparing the two quadratics gives the inclusive threshold in the table. Thus there are no extra shapes that tie at an isolated interior probability, other than the endpoint of the displayed additional regime.
+
+Append to the preceding replay:
+
+```js
+function signature(C,r){
+ const n=C.length,deg=C.map(A=>A.length),peel=[];
+ for(let i=0;i<n;i++)if(deg[i]===1)peel.push(i);
+ for(let k=0;k<peel.length;k++)for(const v of C[peel[k]])if(--deg[v]===1)peel.push(v);
+ let used=new Set();const out=[];
+ function tree(x,par){return (x===r?"[":"(")+C[x].filter(j=>j!==par&&deg[j]<2).map(j=>tree(j,x)).sort().join("")+(x===r?"]":")");}
+ for(let i=0;i<n;i++)if(deg[i]>=2&&!used.has(i)){
+  let T=[],v=i,prev=-1;
+  do{used.add(v);T.push(tree(v,-1));const w=C[v].find(j=>deg[j]>=2&&j!==prev);prev=v;v=w;}while(v!==i);
+  const opt=[];
+  for(const A of [T,T.slice().reverse()])for(let j=0;j<A.length;j++)opt.push(A.slice(j).concat(A.slice(0,j)).join("|"));
+  out.push(opt.sort()[0]);
+ }
+ return out.sort().join(";");
+}
+function strict(p){
+ if(!nonneg(p,0,1,1))return false;
+ const [a,b,c]=p;if(a===0&&b===0&&c===0)return false;
+ return !(c>0&&0<-b&&-b<2*c&&4*a*c===b*b);
+}
+for(const [n,a,b,c] of target){
+ const w=[a,b,c],all=new Set(),exception=new Set();
+ for(const X of forest(n)){const G=graph(X);for(let r=0;r<n;r++){
+   const R=rows(G,r);
+   if(certHigh(R,w)===1)all.add(signature(G,r));
+   else if(!R.some(x=>[.25,.5,.75].some(p=>strict(sums(x,p).map((v,i)=>v-w[i]))))){
+     exception.add(signature(G,r));
+   }
+ }}
+ if(all.size!==(n===10?2:1) || exception.size!==(n===11?1:0))throw Error(n);
+ if(n===11&&!exception.has("(()())|(())|[(()()()())]"))throw Error("threshold graph");
+ console.log(n,Array.from(all),Array.from(exception));
+}
+const GX=graph([["((()()()()))","(()())","(())"]]),RX=rows(GX,0);
+if(certHigh(RX.filter((_,i)=>i!==2),[212,-40,2])!==1 ||
+   certHigh([RX[2]],[200,-20,0])!==1 || sums(RX[2],.5).join()!=="200,-20,0")
+ throw Error("bridge row");
+```
