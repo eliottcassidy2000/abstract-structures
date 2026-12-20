@@ -25,3 +25,28 @@ n [2+|x−1|+|1−2x|+|x|]+O_p(1) ≥3n−O_p(1).
 The minimum is attained at x=1/2. This also gives a standalone matching construction: a spanning star with q=1/(2n) in each unread-edge row has all costs at most 3n+O_p(1); directly read pairs cost at most 2n+O_p(1). Euler's bounded root star plus triangles gives the sharper explicit upper bound above.
 
 The shape conclusion is asymptotic: sufficiently near the leading optimum, all unread components are triangles except a star at the omitted singleton. It does not pick out the best finite star size. The [independent-noise panel](https://github.com/eliottcassidy2000/abstract-structures/blob/233d4a65aed724c58262b9ed63fb95262837f8a4) is a genuinely separate objective.
+
+## Exact optimum for sufficiently large n
+
+For every fixed 0<p<1, **the spanning star rooted at the omitted singleton is uniquely optimal up to relabeling once n is sufficiently large**. The exact minimum scaled by p² is
+```
+3n−8−2p − [(1−p)(n−2)+p²]/(n−2−p).
+```
+The correction tends to −(1−p), so it separates the spanning star from the capped star-plus-triangles even though both match the leading constant.
+
+Write a=n−2−p. On the spanning star all target rows are equivalent. Let t=α_r and define A=(n−2p)a−(1−p)(n−2). The exact scaled row cost for small nonnegative t is
+```
+|−a+A t| + (a+n−2)(1−2t)
+ + (n−2)|1−2a t| + (n−2)(n−3)t.
+```
+The empty term comes from T=1−(n−2)t; the other terms sum the target singleton, other singletons and read pairs between leaves. At t=1/(2a) the absolute singleton term vanishes. For fixed p and large n the slopes just below and above this point have opposite strict signs (leading terms −2n² and +2n²), and the row norm is convex in t. Thus this is the exact global minimizer. Substitution gives the displayed value. All read pairs join leaves, so their cost is 4, below the displayed value for large n.
+
+To rule out any other graph, the leading proof already reduced every contender to a root star and disjoint triangles. Suppose the star has k leaves and choose a target edge of a triangle. Put t=α_r and write f0=(3−p)/2 and A_k=(n−2p)a+(1−p)(1−k). Near t=0 the exact row cost is
+```
+(3n−8−2p)−f0 + |f0 + A_k t| + L t + B |t|,
+L=−a+1−k,
+B=a(n+k−4)+k(k−1)+(k+1)(n−k−4).
+```
+The triangle coordinates are ±1/2 as before; the star coordinates are t on the root and −t on its k leaves; all other coordinates vanish. The left derivative at zero is
+`A_k+L−B = 2(1−p−k)n + (6+2p)k+2p²`.
+For k≥1 this is negative for all sufficiently large n, uniformly in k, since the expression decreases in k there. The right derivative is positive, so by convexity t=0 is optimal and the triangle costs 3n−8−2p. For k=0 the left derivative is positive, but the nearby break t=−f0/A_0 is the convex minimum; this saves only `f0(A_0+L−B)/A_0=O_p(1/n)`. The spanning star saves 1−p+O_p(1/n), strictly more for fixed p<1. This establishes the exact eventual optimum without a search over finite graphs. It does not assert a uniform starting n as p approaches one.
