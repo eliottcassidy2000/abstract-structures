@@ -1,0 +1,3 @@
+# The same recurrent language need not have the same history weights
+
+[Rule 172 ring classification](https://github.com/eliottcassidy2000/math/blob/101b54ecc8606715ec1459143c717b00ae80cb94/research/fermat-rule172-ring-attractor-gap-fibers.md). A permanent 00 gives a fixed chamber sector; with no 00 the rule deletes zeroes with a gap of two behind them and then rotates the retained zeros. Up to complement the target languages are the same spacing constraint, but their history weights per gap are Fibonacci-minus-one versus a linear floor. Möbius inversion classifies periods from the common language, not the basin probabilities. Distinguish marked phase fibers, entire orbit basins, and reachability from finite line perturbations.
