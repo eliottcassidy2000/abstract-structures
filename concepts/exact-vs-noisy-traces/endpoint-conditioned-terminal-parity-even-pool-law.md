@@ -1,0 +1,9 @@
+# Conditional dyadic residue mixing starts at even pool order
+
+Combine the [prime-residue path boundary](https://github.com/eliottcassidy2000/math/blob/f172a63b341e628880e77daf6f4808f323cc4607/research/riemann-gilbreath-dyadic-prime-parity-character-boundaries.md) with [Cauchy's even-parity mixing](https://github.com/eliottcassidy2000/math/blob/cf1f4a1752950a658d344969dcf7a1393f25e90f/research/cauchy-gilbreath-prime-residue-terminal-even-parity-mixing.md). There is an exact conditional Fourier law for n=BL dyadic and any k≤B where B is k rounded up to a power of two.
+
+Fix both endpoint residue signs. On the interior, the path boundary of a repeated pool mask v is the cyclic derivative of v, repeated along the interior sites. The derivative has even weight and kernel the constant masks. The sole nonzero constant character is the known apex. All remaining characters, viewed on the endpoint slice, therefore correspond injectively to even sets of interior residue pools. With the full B-read bank, every even set occurs.
+
+In the independent interior-residue model let b_i be the sign mean of the product in residue class i mod B. Its bound is ρ^L except class 0, where it is ρ^(L−1). An output character with even marked set w has absolute Fourier value ∏_{i∈w}|b_i|; its sign can include the fixed endpoint phase. The exact chi-square distance for the full bank, and an upper bound for any subbank as above, is
+`(∏(1+b_i²)+∏(1−b_i²))/2−1.`
+By Cauchy–Schwarz TV is at most half its square root. In the weak-bias regime for fixed 0<ρ<1 this is O_ρ(Bρ^(2L)), versus a linear-in-pool-bias bound of order Bρ^L. The exact even-set reduction still holds on actual primes, but this estimate assumes independence of the interior residue coordinates conditional on the endpoints. It neither prices exact integer-fringe reads nor proves real prime mixing.
