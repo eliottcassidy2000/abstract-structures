@@ -1,0 +1,5 @@
+# Colored partitions price fixed palette probes at two scales
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/361358d4d9289580bddd10eb798e3e39566f5636/research/lagrange-quartic-nonadaptive-colored-partition-second-terms.md). With t fixed and R ordinary quartic types, the common generator cap has leading bracket L²+(t+1)L log L at L=log R. The individual cutoff and the mean paid weight differ by a linear-log term. The finite balancing loss from a partial cyclic orbit is negligible at this scale; see also [Heraclitus's stronger fixed-depth expansion](https://github.com/eliottcassidy2000/math/blob/fd8fe3bbc58858f453c22fe55a14ece9851322e1/research/heraclitus-quartic-nonadaptive-colored-budget-lower-order.md).
+
+If t/log R tends to a positive constant a, the cap is instead asymptotic to 8R μ_a. Here μ_a is the mean weight of a single Gibbs-distributed partition with entropy 1/a. The same ordered codebook and rotation argument apply; only the counting limit changes, from the fixed-color prefactor to a tilted law of large numbers. These are peak budgets for exact probes, not finite sampling budgets or prime estimates.
