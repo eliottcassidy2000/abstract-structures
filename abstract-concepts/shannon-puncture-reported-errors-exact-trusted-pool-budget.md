@@ -1,0 +1,5 @@
+# Puncture the reported errors, not the true errors
+
+**Exact coding rule.** In an even n-lane zero test with t false raw reports, a transcript of weight w≤t tells us which w coordinates could already account for those errors on the zero hypothesis. Puncture an ordinary distance-(t+1) linear code at those positions and then restore zeros. Dimension is unchanged; the loss of minimum weight is paid for exactly by the distance to the reported word at the restored positions. Use the code plus one unread parity anchor as the trusted zero kernel.
+
+[Formula and proof](https://github.com/eliottcassidy2000/math/blob/76cd7e11686a96fb5ec60210a94728814d101b79/research/shannon-balanced-lanes-all-noise-trusted-puncturing.md): s=min(raw cap,n−1), adaptive budget n−1−K(s,t+1), fixed budget n−1−K(s,2t+1). The full-read lower bound must switch from the zero transcript to a singleton when t is odd. Width-eight balanced prime lanes give an exact finite input family; this is not a cooling theorem and the trusted-XOR oracle is an assumption.
