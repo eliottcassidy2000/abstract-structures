@@ -53,3 +53,39 @@ console.log(replay(8,23,"101"));
 ```
 
 This improves the finite deterministic collar ledger. It proves no recurrence or frequency claim at the physical Rule 30 center. In particular the [genuine dyadic collar](https://github.com/eliottcassidy2000/abstract-structures/blob/4ba496f0870a124e2b06dd5fa3c5a4750866093e/abstract-concepts/rule30-inverse-collar-reset-grammar.md) can be non-resetting in a manner no artificial synchronizing word addresses.
+
+## Depth ten: the exact minimum is 28
+
+The upper witness `0100101010110000011010101011` sends all 1,048,576 entering states to the packed state 838860. It is the seven-layer splice with the three-layer reset `10101010100` (the three initial outputs at the seam are already known). At length 27, all 134,217,728 words fail. The following replay groups into three-bit chunks and uses a cascade of exact necessary tests: four states, then sixteen, then the full stack. It leaves 1,319,202 after four, 1,600 after sixteen, and zero universal resets. This is not a sampling inference. As above a shorter reset would extend to length 27. The complete length-25 depth-nine census also gives just six words, with common bottom suffix either `10` or `11`, so none directly returns the known two-symbol entrance `01`.
+
+```js
+const r=10,N=4**r,L=27,T=[new Uint32Array(N),new Uint32Array(N)];
+for(let u=0;u<N;u++)for(let a=0;a<2;a++){
+  let v=0,b=a;
+  for(let j=0;j<r;j++){
+    const w=(u>>(2*j))&3;b^=+(w!==0);v|=((w&1)*2+b)<<(2*j);
+  }
+  T[a][u]=v;
+}
+const A=Array.from({length:8},()=>new Uint32Array(N));
+for(let k=0;k<8;k++)for(let u=0;u<N;u++)
+  A[k][u]=T[k&1][T[(k>>1)&1][T[k>>2][u]]];
+let V=[],seed=703;
+for(let j=0;j<16;j++){
+  seed=(Math.imul(seed,1664525)+1013904223)>>>0;
+  V.push((seed>>>12)&(N-1));
+}
+const indices=[0,3,8,13],rest=V.filter((_,i)=>!indices.includes(i));
+let c4=0,c16=0,full=0;
+function apply(s,w){for(let k=L-3;k>=0;k-=3)s=A[(w>>k)&7][s];return s;}
+function walk(d,w,x,y,z,u){
+  if(d===9){
+    if(x!==y||x!==z||x!==u)return;c4++;
+    for(const a of rest)if(apply(a,w)!==x)return;c16++;
+    for(let a=0;a<N;a++)if(apply(a,w)!==x)return;full++;return;
+  }
+  for(let k=0;k<8;k++){const a=A[k];walk(d+1,8*w+k,a[x],a[y],a[z],a[u]);}
+}
+walk(0,0,...indices.map(j=>V[j]));
+console.log(c4,c16,full);
+```
