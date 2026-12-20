@@ -1,0 +1,3 @@
+# Cycle exchange proves facets; Prüfer counts their incidences
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/e8e687ee9e0ef91b711d1a285477c63c49e24cbe/research/lagrange-permutation-swap-polytope-facets-and-incidence.md). On a tight internal partition rank, choose independent spanning trees in the internal components and the quotient. Colored four- and six-cycle exchanges span all allowed linear directions separately on both sides. Each nontrivial partition is a facet, and its vertices are ordered label trees with all internal merges first; the contracted named-pair choices sum by Prüfer. Not a prime-run claim.
