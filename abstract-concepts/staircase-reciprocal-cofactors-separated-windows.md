@@ -1,0 +1,10 @@
+# Which staircase cofactors survive a split into far-apart windows?
+Use the local [squared cofactor rule](https://github.com/eliottcassidy2000/math/blob/24c9cd701acfa5ad54de183bcd17aaf34a46df5b/research/euler-staircase-five-read-reciprocal-area.md). Split r active and r−1 inactive sites into bounded-width windows whose mutual distances diverge. In the augmented matrix [1|B], each reciprocal column is supported on its own window in the limit, but the 1 column is still global.
+
+Write a_i,b_i for the active/inactive counts in window i. The limiting cofactor is zero unless each window is balanced except one with a_i=b_i+1. Indeed if some b_i>a_i then that window's columns are already dependent. If none is excessive the one-unit total excess forces exactly one surplus window. In that case expansion of the global 1 column leaves only rows from that surplus window. The determinant, up to sign, is the augmented reciprocal determinant there times the ordinary square reciprocal determinants in the balanced windows. Distinct sites ensure all factors are nonzero by the Cauchy determinant identities. This is an exact support criterion; far separation is not independence.
+
+For five sites (3A,2I), requiring at least two windows leaves exactly the following occupancy patterns up to permutation:
+- (2A,1I)+(1A,1I);
+- (1A,0I)+(2A,2I);
+- (1A,0I)+(1A,1I)+(1A,1I).
+In raw reciprocal units a pair has magnitude at most 1, an augmented triple at most 2, and a square two-by-two determinant at most 2 by the triangle inequality. Thus the largest absolute five-point *coefficient* under a forced split is exactly 4C², C=4/π². It is attained by a consecutive active–inactive–active triple and a distant consecutive active–inactive pair. Compared with the consecutive five-site coefficient (32/9)²C², the split maximum is a factor 81/256. This sharp comparison is of a single coefficient only, not a five-read adaptive optimum. It extends the [four-read split test](https://github.com/eliottcassidy2000/abstract-structures/blob/3f418986c8e1338a934add51351143ff054f2289/abstract-concepts/gilbreath-four-adaptive-reads-forced-two-location-split.md).
