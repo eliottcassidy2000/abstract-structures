@@ -10,3 +10,7 @@ Here “subset” means submask of the binary digits. Indeed |z|≡z+2[negative 
 Now take two lists with pointwise equal residues mod 4 and equal span. At d=2^k−1 their linear contributions agree mod 4: write the list difference as 4z and use D^(2^k)=shift^(2^k)+1 mod 2, with equal z at the two endpoints. Also the two triangles have identical parity everywhere. Thus at these depths their apices differ by 2 mod 4 **iff an odd number of the named, odd-valued folds reverse comparison sign**. Sign reversals at even differences and reversals outside the Lucas cone do not count. A zero comparison cannot occur at an odd-valued site.
 
 This does not assume that the two lists inhabit a common chamber. It applies to actual consecutive-prime windows above 2 as well as synthetic odd lists, but does not control which comparison reversals actual prime adjacency permits, or the prime-2 wall.
+
+## Consecutive-prime witness at depth three
+
+The windows (23,29,31,37,41) and (179,181,191,193,197) both span 18 and have mod-4 marks (3,1,3,1,1). Their half-gap apices are 1 and 3, respectively. In the first window the marked negative-odd differences have addresses (0,2),(1,1), in the second only (1,1), indexing both coordinates from zero. There is therefore exactly one changed sign in the marked cone. These windows can be certified as consecutive by trial division of the intervening odd numbers by primes through 13.
