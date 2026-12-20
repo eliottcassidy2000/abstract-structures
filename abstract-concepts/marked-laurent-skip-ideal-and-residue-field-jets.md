@@ -1,0 +1,3 @@
+# Marked skip ideals / residue-field jets
+
+Carrier: an upper triangular presentation with constant diagonal and fixed adjacent links. Aliases: three-level marked ray, off-diagonal extension register. Operation: independent upper unitriangular changes of rows and columns. It preserves the skip mod (p,a,b); rational point profiles can forget every non-rational irreducible factor. Over each residue field, jet multiplicity is independently necessary. Example T²+T+1 over F₂ is missed by all rational-centered scalar jets. [Exact proof and scope](https://github.com/eliottcassidy2000/math/blob/77c4815173b141888295b44ebde4e21e48d9c874/research/heraclitus-project11-marked-skip-ideal-extension-jets.md). This is not a geometric descent datum.
