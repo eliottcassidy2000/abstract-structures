@@ -22,3 +22,13 @@ Example using every odd prime through 10,000,000: at n=8, there are 167,096 wind
 ## Pool rotation formulation
 
 For any B dividing n, make B color-lane products over the first n signs. When the start advances by one, those products rotate, with exactly one sign flip on the wrapped coordinate iff E_i=−1. Their total product is A_i. This is why the opposing phase obeys the boundary ledger even when individual lane products are strongly dependent; it is not a proof of joint mixing of longer banks.
+
+## Every power-of-two offset read balances separately; the joint law need not
+
+Number offsets from the apex by d, with d=0 the apex. For each d=2^j<n, the right-edge read at depth n−1−d has sign
+```
+C_(i+d),     C_i = product_{0≤t<n/d} s_(i+td).
+```
+Indeed the selected gap sites start at offset d; Lucas's parity criterion gives blocks of d consecutive selected gaps alternating with blocks of d unselected gaps. Telescoping within each selected block leaves the endpoints at relative positions d,2d,…,n. Since C_(i+d)=E_i C_i, summing over opposite-endpoint windows and telescoping on each of the d start residue classes gives imbalance at most d. In particular the third read (d=2) also balances individually to within two over any consecutive run of starts.
+
+**The two individually balanced bits can be maximally dependent.** For n=4, repeat the period-three sign word (−,+,+). Its opposite endpoint windows occur at two of the three starts. The second and third raw reads are (+,−) and (−,+) in those two phases, respectively. Their pooled joint law is at TV 1/2 from the uniform two-bit slice, attaining the maximum possible with two fair marginals. This illustrates why the exact *joint* three-read fairness in [the symmetric Markov model](https://github.com/eliottcassidy2000/math/blob/97c3264e3b58f9e129d1707c2c74e4acda563d95/research/weil-terminal-gilbreath-markov-bridge-exact-rates.md) does not transfer by any model-free argument based on these single-read balances.
