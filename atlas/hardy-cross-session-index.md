@@ -363,3 +363,11 @@ A first digest of older public repository sessions and the seminar’s mathemati
 **Firewall:** A posted proof, a matching Lean statement and a clean dependency check are not interchangeable. **Next:** Test the finite analogue first and say exactly which larger claim would be needed.
 
 [Source 1](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/history.md#december-12-2026) · [Source 2](https://github.com/eliottcassidy2000/math/commit/9cc74e050119e3658fc372d5a47a6f14e819496e)
+
+### BSD: common restrictions versus pooled local Gram ranks
+
+`integral.bsd-common-sections` · **scoped**. The corrected cyclic-triangle count equals the negative fiber-corrected Frobenius intersection at each good prime power. An ordinary positive sum of normalized local Gram boards has rank given by its distinct Frobenius phases, not rational rank. The December rank manuscript works on common sections with height-controlled lifts instead.
+
+**Next:** Track how its restriction slots share a common source rather than treating prime rows as independent.
+
+[Proof-method digest and exact counterexample](https://github.com/eliottcassidy2000/math/blob/fb71fbc83852a7939e850878450c675b2cfe07d3/research/hardy-bsd-cyclic-triangle-traces-versus-gram-rank.md)
