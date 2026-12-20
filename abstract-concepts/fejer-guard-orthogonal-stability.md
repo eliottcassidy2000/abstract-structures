@@ -1,0 +1,3 @@
+# Exact: near-optimal positive guards differ by an orthogonal factor
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/2022ffc4b7556cea1500b71b98e1152ee90548f4/research/lagrange-bsd-moving-band-positive-guard-stability.md). Once P(0)=1 is fixed, split the spectral factor into its minimal vector plus an orthogonal residual. The squared residual norm is excess central weight. Project the Fourier evaluation vector off the known constraints to bound pointwise square-root leakage, and use Parseval for the integrated bound. This works for the Fejér guard and prescribed notches. An even degree-two perturbation shows the square-root exponent is sharp off the roots-of-unity grid. It controls a designed test, not elliptic zero locations.
