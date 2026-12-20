@@ -1,0 +1,3 @@
+# Exact: a mixed triangle bank is a colored rook graph
+
+[Proof and six-vertex census](https://github.com/eliottcassidy2000/math/blob/6c5f6c9f3fc89846c3684928c788ec38832e1e1d/research/lagrange-bsd-mixed-rook-cycle-criterion-distance-two.md). Put a vertex at each cross edge. A mixed query is a rook edge colored by its remaining same-shore edge. The color sum of a rook cycle projects into the two same-shore cycle spaces. Recovery is equivalent to rook connectivity plus surjectivity of that cycle map. Requiring both after every smaller erasure set characterizes distance. A bank can survive a deletion in the rook graph and cover every color twice yet miss a same-shore cycle direction. This is a finite local-vs-joint gluing test, not an arithmetic proof.
