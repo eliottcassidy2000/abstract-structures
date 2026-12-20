@@ -1,6 +1,6 @@
 # Near-balance on the dyadic seam has a sharp power-law exponent
 
-Start at the marked row (0,1,1), i.e. (integer part, first bit)=(0,1) in the [exact balanced-language classification](https://github.com/eliottcassidy2000/math/blob/e915bf231cf9c5942b243a721bf99d82848d2654/research/erdos-omission-four-label-exactly-balanced-dyadic-seams.md). Use its repeat A and switch B row maps, and normalize its scalar discrepancy by the midd ≤ coordinate:
+Start at the marked row (0,1,1), i.e. (integer part, first bit)=(0,1) in the [exact balanced-language classification](https://github.com/eliottcassidy2000/math/blob/e915bf231cf9c5942b243a721bf99d82848d2654/research/erdos-omission-four-label-exactly-balanced-dyadic-seams.md). Use its repeat A and switch B row maps, and normalize its scalar discrepancy by the middle coordinate:
 
     D(u,v,w)=|2u-3v+2w|/v.
 
