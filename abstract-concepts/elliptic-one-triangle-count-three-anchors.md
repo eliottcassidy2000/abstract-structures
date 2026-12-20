@@ -1,0 +1,16 @@
+# One triangle count, three anchors for an elliptic trace
+
+[Weil's apex](https://github.com/eliottcassidy2000/math/blob/fef2c12a1ea6b9a276f308b1d7efe54c243e3472/research/weil-one-apex-one-triangle-elliptic-trace.md) reads a trace on two field shores. The [one-edge-flip card](https://github.com/eliottcassidy2000/abstract-structures/blob/434801bf70a9aa40e0aed7bdf0892080f7afba65/abstract-concepts/elliptic-frobenius-tournament-edge-flip.md) uses just one shore but two observations. Here asymmetry between anchor types uses **one count on one shore**.
+
+Let any regular tournament on q odd vertices carry a sign word, with k positives. Attach u anchors of type A and v of type B. An A beats precisely the positives; a B beats precisely the negatives. Give the anchors any fixed internal tournament. Let c be the number of cross-type arcs B→A and d the number A→B. Then
+```
+total cyclic triangles = C_base + C_anchors
+                      + (u+v) k(q−k)/2 + c k + d(q−k).
+```
+With one anchor, half the cut between the two signs goes each way by score regularity. With two anchors of the same type there is no triangle through a base vertex. Across types, B→A counts positives, A→B counts negatives. These cases exhaust triangles. The base count is q(q²−1)/24.
+
+**Three anchors.** Take u=2,v=1 and both cross arcs B→A. The variable part is 3k(q−k)/2+2k. Equality at unequal k,l would give 3(q−k−l)+4=0, impossible. Recover k from one unlabeled triangle count and known q. On y²=f(x), assign positives to squares and roots, so a_q=q+r−2k for r rational roots. A root-free curve needs no auxiliary read. If board size may vary, append r sink vertices in a transitive order, with every core vertex beating every sink; no triangles are added, and total board size q+3+r supplies r, at most q+6 vertices.
+
+Within the restricted regular-base, complementary-anchor template, two anchors do not identify every sign count: like types leave the symmetry k↔q−k; opposite types give k↔q+1−k or k↔q−1−k. One anchor is symmetric too. Thus three is sharp for **all binary words in this template**, not a lower bound for arbitrary elliptic encodings or just Hasse-admissible k. Direct triple enumeration exhausts 10,920 binary words for q=3,5,7,9,11,13.
+
+**A fixed q+13 board, no root-count side information.** Set u=2,v=7, and choose c=10,d=4 across their anchor cut. After subtracting the known base and anchor count and 4q, the output is 9k(q−k)/2+6k. This is injective by the same factorization and divisible by three. Add a four-vertex block dominated by the whole core. Choose its cyclic-triangle count to be 0,1,2 for r=0,1,3, respectively. Such a block is respectively transitive, a cyclic triple plus a universal sink, or a directed four-cycle with either orientation of its two diagonals. Those are all possible root counts for a separable cubic. The single triangle count first gives r modulo 3 after known constants are removed (decode 0,1,2 as 0,1,3), then k. In contrast to a per-coordinate block expansion, e.g. [Euler's root-and-trace encoder](https://github.com/eliottcassidy2000/math/blob/704af7b3a9fede1aa479baf7b04321f0b8fbc0fc/research/euler-elliptic-single-triangle-root-and-trace.md), this pays a fixed 13-vertex overhead. No claim of optimality for recovering both pieces at fixed size, or of recovering global rank from one field.
