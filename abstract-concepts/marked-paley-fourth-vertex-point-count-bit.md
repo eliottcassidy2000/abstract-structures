@@ -1,0 +1,5 @@
+# One marked fourth vertex reads the next local curve bit
+
+**Exact.** Carrier: a split cubic with three marked roots in a Paley tournament over F_q, q≡3 mod 4; orient x→y by χ(x−y)=1. Cyclic versus transitive reads the point count mod 8. With a the source and h the square root of (a−b)(a−c) chosen to be itself square, the single named edge (a+h)→b tells whether the count is 0 or 8 mod 16. It is independent of the order of the two nonsource roots.
+
+**What is retained.** The field-labeled triangle permits the construction of a distinguished fourth vertex. An unmarked triangle, even its full directed three-edge tensor, cannot recover this bit: at q=11 the same named orientations have point counts 8 and 16. This is the next-bit companion to the [K4 XOR card](./marked-k4-xor-and-gilbreath-even-block-restart.md), not a replacement for the full common-neighbor histogram. Nothing here controls global rational rank. [Proof, exact census, and replay](https://github.com/eliottcassidy2000/math/blob/cff690407b3b3de788216e0c8f0991b3c6d41249/research/weil-paley-source-and-marked-fourth-vertex-point-count.md).
