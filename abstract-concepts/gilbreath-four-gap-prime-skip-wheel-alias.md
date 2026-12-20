@@ -34,3 +34,25 @@ modulus   true phase classes   some one-omission alias   final-arc alias
 2310      312                  294                       181
 ```
 These frequencies are finite, not estimates for arbitrarily large starts. The displayed matched windows suffice for the exact lower bounds. They show why a feedback mark must carry genuine interior arithmetic information rather than just a refined gap diagram.
+
+## A sharp six-slot class at mod 2310, and the arbitrary-wheel conditional statement
+
+[Riemann extended single-skip matching through the 19-wheel](https://github.com/eliottcassidy2000/math/blob/1f1d7ff6effdcba6b1afeed4ea812f4bb26ad60f/research/riemann-gilbreath-all-eleven-skip-aliases-through-wheel-19.md). Here is a different quantifier: **one common phase with six distinct possible omission sites**. Take A={0,6,18,24,36}, H={4,10,16,28,30,34}, and phase 1003 mod 2310. The no-skip start is 1,950,643. The unique-skip starts in H order are 525,373; 1,541,773; 5,378,683; 742,513; 6,981,823; 298,993. Trial division on each closed interval of length 36 verifies the exact pattern. The full class needs six named interior checks. Six is also an upper bound over the chart for any wheel containing 210, by the short finite check below; therefore it is sharp at 2310.
+
+```python
+from math import gcd
+best = 0
+for x in (3,4,5,6,8,9,10,11,12,13,14):
+    A = [0]
+    for j in range(4):
+        A.append(A[-1]+2*(3+(j%2)+2*((x>>j)&1)))
+    for r in range(210):
+        if not all(gcd(r+d,210)==1 for d in A): continue
+        best = max(best,sum(d not in A and gcd(r+d,210)==1
+                            for d in range(2,A[-1],2)))
+assert best == 6
+```
+
+**Conditional on Dickson's conjecture on simultaneous primes for admissible linear forms**, the six-check obstruction persists at every prescribed finite wheel containing 2310. In fact, all 64 subsets of H can be realized at one common phase of that wheel; the empty subset and six singletons suffice for the query bound.
+
+To prove the conditional claim, first extend phase 1003 to the requested modulus, if necessary to its lcm with 2310. For primes through 11 the displayed phase already avoids all A∪H. Any new prime ℓ≥13 has more residues than the eleven offsets, so choose a residue avoiding all eleven. Lift to the required prime powers and combine by CRT. For a desired subset J⊆H, prescribe every remaining even offset in [0,36] to be composite using distinct new primes larger than 36, one per undesired offset, not dividing the wheel. Each new prime is imposed at just its own offset, so it cannot divide another selected shift. The resulting linear forms for A∪J in the progression variable have no fixed prime divisor: at primes dividing the progression modulus this was imposed, and each other prime omits at least one root by admissibility. Dickson then supplies infinitely many positive realizations at that phase. All odd offsets are automatically composite. Thus neither wheel size nor full knowledge of the wheel flags implies adjacency *under this conjecture*. The statement for the explicit 2310 phase and starts is unconditional. The prime-tuple conjecture is the missing existence input, not a premise in the finite replay.
