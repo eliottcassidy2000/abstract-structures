@@ -26,3 +26,5 @@ For D≥1, the scalar first vanishes modulo p^D somewhere in [ceil(D/u), ceil(D/
 - [Rule 150 aligned-window discrepancy](https://github.com/eliottcassidy2000/math/blob/af5883368905d7d43530cb9224b5b6d4546f53dc/research/rule150-all-aligned-window-lengths-exact-discrepancy.md): parity recursion replaces a large search over starts by a small state recurrence for the exact extremum. Here the cutoff likewise needs an extremum plus a reconstructible witness, not an average digit frequency.
 
 The next manuscript check remains external to this calculation: identify the same source and the named endpoint, then test the actual operator on them.
+
+**Coupled ordinary three-divisor stencil.** The two-monomial form reduces the nested valuations to one four-summand multinomial carry. A third borrow and the preceding digit of the high term track the actual degree in the third coordinate. [Digit algorithm and checks](https://github.com/eliottcassidy2000/math/blob/81192fc60c29412e6d4e4e844b35346a732d65d0/research/bsd-three-divisor-ordinary-cutoff-multinomial-digit-register.md); still ordinary, not the mixed-family transfer.
