@@ -1,0 +1,3 @@
+# Exact: open ternary extinction by two Newton rails
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/2e78c9ccd4440512ceb63a6827eccc395c5ff29e/research/lagrange-gilbreath-open-ternary-tail-extinction-recursion.md). For a finite clipped {0,1,2} input, a nonzero parity row and the integer row first vanish together. To count at any width, split even and odd positions in the binary Newton basis. At even degree cutoff the rails are free and their top bits XOR; at odd cutoff they share their top bit. This gives a two-entry recursion. At the last nonempty row the uniform ternary extinction probability tends to 1/2 at widths 2^k, but to 5/9 at widths 2^k+1. This is a synthetic probability, not an actual prime statistic.
