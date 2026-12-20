@@ -1,0 +1,3 @@
+# Read a chosen mask, not the bank behind it
+
+The six period-240 protection masks have effective coordinates (b,x,y), xy=0, with physical support sizes 8,2,2. Three disjoint one-flip neighbors of the zero mask force the adaptive budget 4t+e+3 with repeats; tolerate t silent wrong replies and e announced erasures. Fresh physical reports work only when 2t+e≤1. The four masks of the mobile 18-guard repair have two coordinates with supports of size 8 each, exact adaptive 3t+e+2, and fresh correction through 2t+e≤7. Fixed XOR pools are a different instrument, with a dimension-three distance law for the six-mask family. [Proof](https://github.com/eliottcassidy2000/math/blob/c23a51c8f0e2bba6c7ba618dcb74c90819cb357a/research/fermat-brier240-six-masks-adaptive-mixed-faults.md).
