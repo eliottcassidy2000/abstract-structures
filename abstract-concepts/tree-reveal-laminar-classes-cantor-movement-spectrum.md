@@ -1,0 +1,3 @@
+# Laminar clock classes give a Cantor movement spectrum
+
+[Exact classification](https://github.com/eliottcassidy2000/math/blob/c1386a851be9aa54ca76d0d8a2548e3749c111e9/research/lagrange-tree-reveal-cantor-movement-spectrum.md). In a minimum-total tree reveal each depth contributes one change residue class. A new class is disjoint from or nested in an earlier class. Its base-d digit records whether it saves its entire multi-move weight. The allowed peak is controlled by the length of a nesting chain. At d=3 the normalized savings converge to a scaled middle-third Cantor set. The model keeps the original finite-window optimality and does not determine a noisy reconstruction threshold.
