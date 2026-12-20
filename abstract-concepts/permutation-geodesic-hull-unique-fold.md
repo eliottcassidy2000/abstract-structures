@@ -1,0 +1,5 @@
+# Exact: fold a geodesic interval back onto its metric register
+
+[Gold32 certificate](https://github.com/eliottcassidy2000/math/blob/731045af4e86fb922bb1f1d46cbe5e364cfea77b/research/lagrange-gold32-unique-geodesic-hull-fold.md). The 42-order core has a 72-order convex hull. One optimal pair already exposes every hull vertex: fix the six comparison bits on which they agree. All graph distances survive the unique nonexpansive retraction onto the register. For the exposing pair, 471 ambient shortest routes collapse onto 140 retained possibilities. The free binary tail doubles the vertex counts and factors out of the fold.
+
+**Transfer test.** Fix the desired image of each retained order. For each adjacent input swap, delete image choices with no equal or adjacent image on the other end. If domains become singleton and every edge checks, the fold is unique. A surviving nonsingleton domain is not an existence proof. An unchanged endpoint metric, an ambient convex hull, and the median completion of comparison bits are distinct constructions. The latter can add cyclic tournaments. This is a finite graph transfer, not an arithmetic or descent theorem.
