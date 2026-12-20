@@ -6,7 +6,7 @@ At size four the only nonconstant joint Fourier coefficients are the 16 characte
 ```
 Pr(U=u,W=w) = [1 − 2^(−25)(4−2|u|)(4−2|w|)] / 64
 ```
-on even masks. Its distance from independent uniform ledgers is 2⁻²⁶. At size five the two full ledgers *are* exactly independent. This is a finite computation; it does not assert joint uniformity above five.
+on even masks. Its distance from independent uniform ledgers is 2⁻²⁶. At sizes five **and six** the two full ledgers are exactly independent. This is a finite calculation; joint uniformity at higher sizes is not asserted.
 
 This is relevant when taking [fixed contingency-table repairs](https://github.com/eliottcassidy2000/math/blob/e98a165944d46b20fe975d773947052843726a9a/research/cauchy-gilbreath-permutation-repairs-fixed-contingency-table.md) to their maximum internal count: the tree in each cell acts both on named rows and on named slots. A marginal uniformity argument alone is not valid for the double read.
 
@@ -57,4 +57,30 @@ function test(n){
   }
 }
 test(4);test(5);
+```
+
+## Integer null-vector certificates for size six
+
+For each mixed cut size below, the reduced signed matrix has a nonzero integer kernel vector. Finding candidates modulo 101 is just a shortcut: the final check is the exact dot product with every original row, over the integers. Up to swapping and complementing the cuts, the six types and the maximum absolute witness entries are:
+
+| cut sizes | max entry modulus |
+|---|---:|
+| 1, 1 | 1 |
+| 1, 2 | 2 |
+| 1, 3 | 1 |
+| 2, 2 | 1 |
+| 2, 3 | 2 |
+| 3, 3 | 1 |
+
+```js
+const perms=x=>!x.length?[[]]:x.flatMap(i=>perms(x.filter(j=>i!==j)).map(p=>[i,...p]));
+const n=6,P=perms(Array.from({length:n},(_,i)=>i)),I=new Map(P.map((q,i)=>[q.join(),i]));const N=P.length-1;
+function mat(a,b){return P.slice(0,N).map((p,i)=>{let A=new Int32Array(N);for(let j=0;j<n;j++)for(let k=0;k<j;k++){let q=p.slice(),s=(((j<a)!==(k<a))!==((q[j]<b)!==(q[k]<b)))?-1:1;[q[j],q[k]]=[q[k],q[j]];let l=I.get(q.join());A[i]+=s;if(l<N)A[l]-=s;}return A;})}
+function kernel(a,b,pr){let B=mat(a,b).map(R=>R.map(v=>(v+pr)%pr)),inv=new Int32Array(pr);inv[1]=1;for(let i=2;i<pr;i++)inv[i]=(pr-Math.floor(pr/i)*inv[pr%i]%pr)%pr;let piv=[],free=[],r=0;
+for(let c=0;c<N;c++){let i=r;while(i<N&&!B[i][c])i++;if(i===N){free.push(c);continue} [B[r],B[i]]=[B[i],B[r]];let u=B[r],iv=inv[u[c]];for(let i=r+1;i<N;i++){let v=B[i],h=v[c]*iv%pr;if(!h)continue;v[c]=0;for(let j=c+1;j<N;j++)v[j]=(v[j]+(pr-h)*u[j])%pr}piv.push(c);r++}
+let success=[];const orig=mat(a,b);for(let f of free){let z=new Int32Array(N);z[f]=1;for(let i=piv.length-1;i>=0;i--){let k=piv[i],t=0,u=B[i];for(let j=k+1;j<N;j++)t=(t+u[j]*z[j])%pr;z[k]=(pr-t)*inv[u[k]]%pr;}
+for(let k=1;k<=8;k++){let x=z.map(v=>{let w=v*k%pr;return w>pr/2?w-pr:w;});if(orig.every(row=>!row.reduce((s,v,j)=>s+v*x[j],0))){success.push([...x]);break}}}
+return {a,b,pr,nullity:free.length,exact:success.length,witness:success[0]};}
+for(let a=1;a<=3;a++)for(let b=a;b<=3;b++)
+  if(!kernel(a,b,101).exact)throw Error([a,b]);
 ```
