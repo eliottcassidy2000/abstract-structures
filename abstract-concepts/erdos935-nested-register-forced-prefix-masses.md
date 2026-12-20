@@ -1,0 +1,11 @@
+# Sharp nested diamond registers force exact prefix masses
+
+[Euler's sharp nested construction and half-cell example](https://github.com/eliottcassidy2000/math/blob/a61a9947eb0c5daed3033d0d88eeb8b30881cf8b/research/euler-erdos935-diamond-nested-dyadic-register.md) separate optimal leading loss from microscopic phase at one depth. Requiring sharp loss along a single persistent binary address imposes an additional exact constraint at every earlier depth.
+
+Use normalized metric mass dy on [0,1]. At depth B let m_w be the metric mass of the cell for bit string w, including any unused labels with mass zero. For a sharp sequence, [Hadamard's length stability](https://github.com/eliottcassidy2000/math/blob/6a55efaaf47ffdf4dee46c5afedaee5d6db20a7f/research/erdos935-diamond-high-resolution-interval-rigidity.md) yields 2^B ∑_{|w|=B}(m_w−2^(−B))²=o(1). In particular the total absolute mass discrepancy of the depth-B cells tends to zero by Cauchy–Schwarz.
+
+For any fixed earlier depth b, the discrepancy of a parent is the sum of the discrepancies of its 2^(B−b) children. Thus the total absolute mass discrepancy at depth b is bounded above by the depth-B discrepancy for every B≥b. Let B increase along the sharp subsequence. At *every* fixed depth b each prefix has exactly mass 2^(−b). The same proof applies to consistent randomized registers, by taking label masses under the joint law. The pushforward of metric mass to full addresses is the fair Bernoulli bit law.
+
+**Interval uniqueness.** If the cells of the deterministic register are intervals, equal mass forces their cuts to be the unshifted dyadic grid at each depth. Labels can still swap within a subtree. In particular the half-cell shifted bank with a short first cell and long default cell cannot be retained at even one depth in an eventually sharp nested register. This does not contradict its individual-depth asymptotic optimality. For arbitrary cells, equal mass alone does not force interval shape or fix the microscopic phase.
+
+**Archive comparison.** Familiar dyadic subdivision is not an assumption here; it follows from a refinement identity and a limiting mass-stability bound. This is the same structural distinction as a fixed named support versus reoptimizing the support at every cutoff. The conclusion is for the limiting readout model, not a pointwise Erdős #935 bound.
