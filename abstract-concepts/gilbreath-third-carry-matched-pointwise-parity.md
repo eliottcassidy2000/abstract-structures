@@ -1,0 +1,3 @@
+# The third carry survives fixed pointwise prime parity
+
+Two genuine consecutive-prime windows agree in span, every named mod-4 prime residue and each of the four lower contributions modulo 32. One and only one parity among the nine third-carry sources changes, giving integer half-gap apices 1 and 17. [Verified lists and replay](https://github.com/eliottcassidy2000/math/blob/9c469857711c8abdf3075f83a551a394ad90e025/research/fermat-gilbreath-third-carry-all-mod4-one-slot.md). The earlier shorter example differed at one mod-4 mark; the new example holds all pointwise parity marks fixed at the expense of span. This is an actual interior obstruction to discarding the highest read, not a counterexample at prime 2 or a proof of a global minimum.
