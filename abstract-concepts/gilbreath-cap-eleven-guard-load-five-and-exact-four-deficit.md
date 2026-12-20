@@ -53,3 +53,32 @@ for(const [k,G,expect] of [[4,guards4,2],[5,guards5,0]]){
  console.log({k,holes,guards:Head.size+tail,cutoff:P.filter(p=>p>913)[tail-1]});
 }
 ```
+
+## What every optimal fourfold head has in common
+
+In every optimal solution for either objective, all 155 useful head primes are used at their own maximum. At prime 61 the start must be **−2 modulo 61**. In fact the marked-safe options at 61 are exactly classes 2 and 21; class 21 overfills *two* distinct holes, +204 and +1302, on top of +334 (the additional forced group at +1302 is 11, 19, 23, 37). These conflicts would exceed the optimal loss of two. Class 2 fixes the two losses at **+124 and +334**. The argument in the proof above then leaves no budget for dropping a useful prime or taking any nonmaximal mask; the smallest head capacity is two, so dropping a head prime costs even under the count objective.
+
+This rigid coordinate does not make the rest rigid. There are **at least 79,884,208,115,712 distinct optimal head phases**. Starting from the explicit `guards4` witness above, the following 14 primes admit independent choices with the listed multiplicities. Protect the original loads pessimistically: when varying one prime, charge an extra unit at *every* hole that any of its choices could hit newly, without crediting any removed hit. Keep the load at most four except at +124 and +334 (at most five there). This verifies the entire Cartesian product rather than merely individual one-prime moves. Every phase in it admits a tail completion and has the same optimal two-unit loss. This is a lower bound on the number of phases, not an exact count, and not prime occurrence. Compare [Neményi's minimum-period result](https://github.com/eliottcassidy2000/abstract-structures/blob/3ac2ff042018955eb5dc9bfd638ec6cd11699ad2/abstract-concepts/gilbreath-robust-guard-periods-before-saturation.md) for the identical guard-prime set underlying the cheapest periods.
+
+Append this exact check to the preceding replay:
+
+```js
+const phase61=Array.from({length:61},(_,r)=>r).filter(r=>Z.every(z=>z%61!==r));
+if(phase61.join()!=="2,21" || !forced(1302,[11,19,23,37]) ||
+   !Head.get(61)[1][1].includes(1302) ||
+   [...Head.values()].some(q=>q[0][1].length<2))throw Error("rigidity");
+const selected=new Map(guards4);
+const baseMasks=new Map([...Head].map(([p,Q])=>[p,new Set(Q.find(([r])=>r===selected.get(p))[1])]));
+const loads=new Map(B.map(b=>[b,[...baseMasks.values()].filter(M=>M.has(b)).length]));
+let card=1n;
+for(const [p,k] of [[457,297],[467,197],[463,64],[461,37],[479,14],[491,13],[487,11],[499,2],[503,3],[509,2],[523,2],[541,3],[547,2],[571,2]]){
+ const M=baseMasks.get(p);
+ const Q=Head.get(p).filter(([r,J])=>J.every(b=>M.has(b)||loads.get(b)<(b===124||b===334?5:4)));
+ if(Q.length!==k)throw Error("box length");
+ const add=new Set(Q.flatMap(([r,J])=>J.filter(b=>!M.has(b))));
+ for(const b of add)loads.set(b,loads.get(b)+1);
+ card*=BigInt(k);
+}
+if(card!==79884208115712n)throw Error("box volume");
+console.log(String(card));
+```
