@@ -1,0 +1,5 @@
+# Replace a separate count register by disjoint value bands
+
+**Exact finite construction.** A regular tournament shore turns each attached cut into a quadratic triangle contribution. To encode two counts in one output, use an arithmetic bound on the first count to keep the second count's possible output bands disjoint, rather than adding a separate read. For an elliptic cubic the Hasse interval supplies the bound, and full split 2-torsion removes the final sign ambiguity in the one-anchor split band.
+
+[Construction and replay](https://github.com/eliottcassidy2000/math/blob/e5ad8a5fd48525d4fe42301ebf751056ed58b2fb/research/shannon-one-triangle-elliptic-four-and-seven-anchors.md): four extra vertices when wiring can depend on the root count; seven if every edge uses only the fixed anchor type and individual field-endpoint color. The small-size routing table covers the former rule before its bands separate. These are upper bounds, not minimality claims or statements about arbitrary sign tapes.
