@@ -55,3 +55,8 @@ if(possible(4,3,4))throw Error("H=4");
 ```
 
 This is a residue-dependent bound for capped half-gap cones, not a leading-one result.
+## Structural explanation for every ambient cap H=1 mod 3
+
+[Lagrange's attained-cap case](https://github.com/eliottcassidy2000/math/blob/3a33d3f41895cab2fd0fbd53559d8b8e3b4ebb2b/research/lagrange-gilbreath-near-top-cycle-walk-mod-three.md) and the [one-defect top-height classification](https://github.com/eliottcassidy2000/math/blob/82e094bfde915b01dcee44c0c3f242aa1fa53225/research/littlewood-gilbreath-top-height-one-defect-exact-cutoff.md) together give an exact general reduction. For H=1 mod 3 at depth n≥2, a wheel-admissible cone of apex H−2 cannot actually use H: a positive extremal cone would force all adjacent differences to be 0 or H−2, hence all raw gaps in {2,H}. The two nonzero gap residues then must alternate, and the second difference row is zero. If raw gaps stay at most H−2, positivity rules out apex H−2 too. Therefore **every** such cone has attained cap exactly H−1. Its height H−2 is the top height for that smaller cap.
+
+In particular all admissible cones in this entire ambient-cap class have word (H−1)^a,1,(H−1)^b and are governed by the exact top-height cutoff at H−1. Every positive-gap endpoint score against {0,H} equals 1 whenever a cone exists. The residue cutoffs above are the short modulo-15 instances, and are stronger than a conclusion that assumes the supplied cap H must actually be attained in the base. For a claim about primes rather than all-prime admissibility, apply the smaller-cap wheel with prime sites above its tested primes (or handle small starts separately).
