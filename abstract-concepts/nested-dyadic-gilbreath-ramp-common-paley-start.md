@@ -1,0 +1,3 @@
+# A shared start for an entire dyadic block
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/0efe1370c095259a69cad966dd1493d540bbc1f0/research/lagrange-gilbreath-primorial-nested-dyadic-ramps.md). With a primorial-divisible cap H, keep the ramp H−B,…,H fixed and append 1,2,…,n−B for B<n≤2B, where B is a power of two. A single named Lucas seam gives H−2 at every depth. The offset set on each common wheel prime is the same full triangular image for every prefix, so the same center residues 1−8z nonsquare work throughout. At tournament primes this is a marked Paley neighborhood. This recovers local phase coherence, not the primality of the sites.
