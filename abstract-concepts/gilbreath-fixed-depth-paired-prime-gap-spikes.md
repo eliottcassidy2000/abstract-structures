@@ -1,0 +1,23 @@
+# Every fixed Gilbreath row has arbitrarily large paired spikes on consecutive primes
+
+Let D(a)_j=|a_{j+1}-a_j|, and let G be the prime half-gap tape after prime 3. For each fixed d>=1 there is a fixed finite block B of consecutive half-gaps, of length at least 2d, with the following property: for every H there are infinitely many occurrences of B with a half-gap on each side exceeding H. The two inward-pointing depth-d cones at those end gaps have disjoint raw supports, and for either cone its apex equals the end half-gap minus a fixed toll depending only on B, once H is large enough. Thus every fixed row is unbounded arbitrarily far to the right, even with the neighboring short-gap data held fixed. This is not a statement about the leftmost cell of a row.
+
+## Actual consecutive primes, not admissible toy tapes
+
+Fix m=2d+1. Take k at least the Maynard–Tao threshold for m, set K=product of primes at most k, and use offsets b_j=jK for 0<=j<k. Put W=(k-1)K. This tuple is admissible: for p<=k all offsets agree mod p, and for p>k there are fewer offsets than residues.
+
+For an arbitrarily large integer L, choose distinct primes q_u>W+L+k for every offset u in [-L,-1] or [W+1,W+L]. By CRT choose a (mod Q), Q=product q_u, with a=-u mod q_u. The forms Qx+a+b_j are admissible. If p divides Q, its one chosen u is distinct from every b_j modulo p, since 0<|b_j-u|<=W+L<p. If p does not divide Q, admissibility follows by changing variables from x to Qx+a. The slopes are positive and the forms are pairwise nonproportional. Apply the Maynard–Tao theorem in the form stated in [Banks, Freiberg and Turnage-Butterbaugh, p. 261](https://www.impan.pl/shop/en/publication/transaction/download/product/83188#page=1).
+
+Infinitely many x have at least m primes among these forms. For sufficiently large x all offsets in the two flanks give composites, since they are multiples of their assigned prime larger than that prime. Take **all** primes in [Qx+a,Qx+a+W], including any at offsets not among the b_j. They form a consecutive cluster with q>=m primes; both outer gaps exceed L. Only finitely many cluster offset patterns are possible inside this fixed W. For each L some one pattern occurs infinitely often; a single pattern therefore occurs for infinitely many unbounded L. The same block B of q-1 internal half-gaps works for all thresholds H by taking such an L>2H.
+
+## Exact transport of the large gap
+
+Start at the left end, with tape (A,B_1,...,B_d). Let t_r be the first entry in D^r(B_1,...,B_d) for 0<=r<d. Each t_r is at most W/2, since the absolute difference of two nonnegative heights does not exceed their maximum. If A>dW/2 then for each j<=d, the leftmost height is exactly A-sum_{r<j}t_r: at every step the incoming endpoint exceeds its one neighboring height, so no sign flips. At the right end use the reversed block. The two cones are disjoint because B has at least 2d positions. In the half-gap table these are arbitrarily high orange cells even if one fixes the internal block and both transport sign words. In particular a single finite binary-reset depth can never work for all prefix lengths, no matter how accurately the tape is read.
+
+What remains: a *moving* deadline may work, or an estimate confined to the rooted causal cone may avoid those spikes. The result gives no counterexample to Gilbreath; the coordinate j here tends to infinity for fixed d. In the two-staircase picture this is an obstruction to erasing all orange cells by a fixed horizontal cutoff, not an obstruction to forcing their distance from the wall.
+
+## Three archived comparisons
+
+- [Horned-sphere complement and tournament incidence](https://github.com/eliottcassidy2000/math/blob/cbf378d6d3f9fe18e105252dc29967977ae9ffb4/05-knowledge/results/shannon_alexander_horned_sphere_tournament_complement_20261213.md): retaining the interior abstract object does not pin down the surrounding geometry. Here the same consecutive internal tape admits both long external gaps.
+- [Berggren non-backtracking walk](https://github.com/eliottcassidy2000/math/blob/4950589d056a64f8807774cf7da893dcafcd63a0/01-canon/theorems/THM-4808-berggren-tree-is-non-backtracking-branch-character-pole-frame-every-modulus-obstruction-cusp-pairing.md): a fixed residue quotient loses a named sign. Here the two transport sign words can instead be fixed, yet still do not bound endpoint height.
+- [Bott-backbone experiment](https://github.com/eliottcassidy2000/math/blob/869e09776e381f9b20e9105558a556dd0e158a46/05-knowledge/results/bott_periodic_backbone_s199.out): a finite ladder of snapshots is not a uniform bound; here the obstruction is realized for arbitrary depth, with the rank allowed to change.
