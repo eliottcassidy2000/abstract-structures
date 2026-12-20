@@ -1,0 +1,5 @@
+# Two Paley Gram entries distinguish all five elliptic branch types
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/ae17f4a97d28ac86fb96123b9097420cb66f6393/research/lagrange-elliptic-paley-five-branch-type-moment-dictionary.md). For a uniform rational degree-four reduced branch divisor of a fixed Frobenius splitting type, the mean trace square has three possible values across five types. The projective Gram diagonal remembers the number of rational branch points; together with the off-diagonal it separates all five. Averaging all types instead gives the aggregate in [Kaczynski's all-orbit computation](https://github.com/eliottcassidy2000/math/commit/8ec7a665a434ce495cdad6d317ddfbbd3f3415cd).
+
+Choosing the twist split at a named rational fiber multiplies the symmetric trace law by 1−a/(q+1−r), where r is the number of rational branch points. This extends the [even split-branch tilt](https://github.com/eliottcassidy2000/abstract-structures/commit/f24dd5f0720ed51e36b0c45a33f623c57d3b5b5d) to the five fixed splitting strata. These are local trace statistics, not rational rank.
