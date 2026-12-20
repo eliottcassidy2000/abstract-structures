@@ -1,0 +1,5 @@
+# Shared reports carry all the dependence in fixed-window erasures
+
+Once the erased shared reports B are fixed, each hole's private defenders belong to a disjoint group. Mark erasures by x and unresolved holes by y; the group on r private reports contributes (1+x)^r, plus (y−1)x^r exactly when all shared defenders of that hole lie in B. Sum products over B to get exact uniform fixed-size erasure laws. For worst-case feasibility the same conditioning reduces the k-hole cost to |B| plus the k smallest eligible private group sizes.
+
+[Proof and six actual prime-window replays](https://github.com/eliottcassidy2000/math/blob/3848e779aa2b324808df774bb2dab6b3b27d36da/research/lagrange-gilbreath-fixed-window-exact-erasure-laws-and-cutoffs.md). On the nine-run at 591,027,781,433 exactly one of 176,851 three-erasure sets hides two holes. The minimum cutoff at three erasures and five waivers is 334,177. This is a useful bridge between the hard named guarantee and the erasure probability, not a probability law for prime runs.
