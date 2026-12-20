@@ -1,0 +1,3 @@
+# Two whole-lane erasures: sharp 16 via affine plane
+
+**Exact.** [Proof and 512-word replay](https://github.com/eliottcassidy2000/math/blob/e39b351425036b5448fe0de39c423c1eb3dc76b8/research/shannon-elliptic-two-erasure-sharp-affine-plane-16.md). Nine full CM coordinates require at least 16 lanes under two erasures: a 15-or-fewer lane dual forces every row to be a disjoint triangle. Upper bound uses AG(2,4), 16 points, rank-nine binary line code. The only weight-four words are its 20 lines; two distinct lines intersect in at most one point, so each CM kernel projected distance is at least three. Density 1/32. Exact infinite trace identification, not BSD or a finite rank test.
