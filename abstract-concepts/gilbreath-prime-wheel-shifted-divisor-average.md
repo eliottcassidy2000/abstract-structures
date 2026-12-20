@@ -1,0 +1,3 @@
+# A formal divisor mean changes under true prime conditioning
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/f20ce552d8256c601e9bfcb3f294b692d43540f2/research/shannon-gilbreath-upper-wheel-prime-average-titchmarsh.md). When a remainder law decomposes a wheel into finitely many divisor lists, restricting the wheel size to primes turns those lists into shifted-prime divisor sums. Keep the fixed normalization factor six inside the congruence rather than importing an unrestricted integer divisor mean. Bombieri–Vinogradov and Brun–Titchmarsh then give distinct shift-dependent Euler product constants. This is local arithmetic for fixed trim size; no assertion about consecutive-prime realization.
