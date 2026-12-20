@@ -1,0 +1,7 @@
+# A persistent arithmetic clock can lose its divisor mark under conjugacy
+
+For one six-prime Riesel wheel, reflecting the exponent converts the multiplicative cover into an additive cover. Proper-divisor checks remain a separate obligation. In this wheel all 48 CRT rays pass: the least distance to a power of two is 15,085, exceeding every cover prime.
+
+The 24-phase clock embeds as rotations in the dihedral polygon group inside a centerless symmetric subgroup of the linked divergent tower. The rotation and a reflection persist under the conjugation maps, but an ambient character cannot distinguish inverse phases. The lost datum is not the Boolean fact of coverage: it is the labeled guard. All symmetric-power traces retain just the reflection orbit; prime-label bits 5 and 7 are the unique minimal fixed repair on the 509203 marking. One bit chosen after the trace is sufficient.
+
+[Proof, source crosswalk, witnesses, limitations](https://github.com/eliottcassidy2000/math/blob/777243bdfcdba38ee94f17ed971a56794b7bb218/research/lagrange-obstinate-riesel-tower-symmetric-clock.md). This links an exact finite spectral readout to the form of a local Frobenius trace, not to a global height inequality or zero-free statement. A related [archive control](https://github.com/eliottcassidy2000/math/blob/a196f94b405882f82ff5aecc3a862e33f25376f7/05-knowledge/results/harmonic_reader_residual_20261116/WHEELS.md) has two wheel types sharing all Fourier magnitudes while differing in phase. It uses a different quotient from the inversion symmetry here.
