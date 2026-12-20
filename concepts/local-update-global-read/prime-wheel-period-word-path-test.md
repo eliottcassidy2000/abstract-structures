@@ -1,0 +1,3 @@
+# Testing a short parity period as a path in a prime wheel
+
+[Exact cap-six replay](https://github.com/eliottcassidy2000/math/blob/a298b2682a4571a43a9da91085b936a69c22d98d/research/lagrange-gilbreath-cap-six-excludes-parity-periods-through-eight.md): a prescribed parity pattern and a wheel residue are joint state variables. The allowed prime-gap steps are 4,8,12 at a zero bit and 2,6,10 at a one bit. Cutting at a wheel gap larger than the cap turns the cyclic problem into longest paths in an ordered finite graph. Every interior skip is retained. This eliminates all periods through eight for 53-site cap-six blocks on the wheel through 19; it does not eliminate the full period-64 code or prove Gilbreath.
