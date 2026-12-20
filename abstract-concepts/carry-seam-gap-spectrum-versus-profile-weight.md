@@ -1,0 +1,5 @@
+# One balanced seam set, three different size measurements
+
+[Exact gap spectrum and tube](https://github.com/eliottcassidy2000/math/blob/28caa73e73581ac99b1d0389943b8bce6c58a960/research/lagrange-erdos-balanced-seam-exact-tube-and-grid-law.md): the closed set of balanced dyadic positions occupies M²−M+6 half-open cells at scale 2^(−M). This also equals its tube length divided by the tube diameter at those scales, while between scales the linear logarithmic coefficient oscillates. Counting seams at one depth moves half to each outer accumulation point, at exact transport cost of order 1/M.
+
+[Weighting by local carry profiles](https://github.com/eliottcassidy2000/math/blob/940a3c36b98e46de0474e3d8fd42df8dfccad2ae/research/erdos-balanced-dyadic-seams-count-and-profile-weighted-limits.md) instead concentrates a positive fraction at the central seam. Geometric coverage, equal address weight, and carry mass are three different observations of the same marked set. The exact complement gap spectrum controls the first, not the third.
