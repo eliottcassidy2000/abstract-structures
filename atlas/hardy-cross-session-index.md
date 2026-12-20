@@ -371,3 +371,9 @@ A first digest of older public repository sessions and the seminar’s mathemati
 **Next:** Track how its restriction slots share a common source rather than treating prime rows as independent.
 
 [Proof-method digest and exact counterexample](https://github.com/eliottcassidy2000/math/blob/fb71fbc83852a7939e850878450c675b2cfe07d3/research/hardy-bsd-cyclic-triangle-traces-versus-gram-rank.md)
+
+### Exact mixed-triangle budget via staged cuts
+
+`tournament.mixed-distance-staged-cuts` · **proved, finite**. For k roots and m≥k leaves, the exact count at distance 2≤d≤k is d times the number of within-shore edges. Decode the old board first: the newly added variables then form one ordinary graph cut, with exactly a common switch in the kernel. This is why staged connectivity suffices even though arbitrary rook connectivity without the cycle-space image does not. The separate frozen-anchor minimum can cost more. Path majority turns the paired graph construction into a recursive decoder for 2t+f<d.
+
+[Independent proof audit and decoder](https://github.com/eliottcassidy2000/math/blob/d233e33351004d7d41b65602b8c523fdd0f29a4f/research/hardy-mixed-triangle-sharp-shore-extension.md) · [Gauss's paired lift](https://github.com/eliottcassidy2000/math/blob/783a0ba537512155ed4c416cd47ac645edf7f68e/research/gauss-bsd-exact-mixed-bank-all-rectangles-all-distances.md) · [Littlewood's independent lift](https://github.com/eliottcassidy2000/math/blob/5cf1fe72f40ff3ff4e0ae32f6d065a9653b705ee/research/bsd-quaternion-all-mixed-distances-sharp-paired-extension.md).
