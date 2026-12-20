@@ -1,0 +1,3 @@
+# Same surviving caps, different start-phase mass
+
+[Proof and exact residue counts](https://github.com/eliottcassidy2000/math/blob/b167697a43effd6cd700cd793d121b24c121c32f/research/lagrange-gilbreath-top-cone-cap-density-and-start-mass.md). A single-short-gap top cone has a carry-free split of n into k and l. The scalar test forgets the split for the yes/no cap density, but summing all normalized start phases over inverse residues gives (q−1−k)(q−1−l)−max(q−1−n,0). This separately favors putting the highest bit on one side and the rest on the other. The CRT product counts wheel assignments, not actual prime blocks.
