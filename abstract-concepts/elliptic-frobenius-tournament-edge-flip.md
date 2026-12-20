@@ -1,0 +1,18 @@
+# Frobenius trace as one tournament edge flip
+
+**Exact local dictionary.** Let q be an odd prime power and E/F_q have equation y²=f(x) for a separable monic cubic. Start with **any** tournament on the q elements x of F_q, and add two distinguished vertices A and B. If f(x) is a nonzero square, put A→x→B. If it is a nonsquare, put B→x→A. If f(x)=0 let both A and B beat x. Define C₊ and C₋ to be the total numbers of directed triangles with the edge A→B and B→A, respectively, leaving all other arcs unchanged.
+
+Then
+```
+C₊ − C₋ = #nonsquares − #nonzero squares
+         = q + 1 − #E(F_q).
+```
+Only triangles using the reversed edge can change: nonsquares contribute on the plus board, nonzero squares on the minus board, and roots on neither. The affine fiber over x has 0, 2, or 1 points respectively, and there is one point at infinity. Both boards have q+2 vertices, regardless of point count. Equivalently, with A→B in place, the trace is the number of directed two-step return paths B→x→A minus the number of two-step forward paths A→x→B. This is a signed local response, not the unlabelled undirected distance between the boards.
+
+**Marked-read precedent.** The [named one-arc outcut audit](https://github.com/eliottcassidy2000/math/blob/86336110c163480d46626e82bfc091a37faf8e02/research/tournament-cubic-one-arc-outcut-count.md) asks how much structure survives in a one-edge probe. Here one signed probe discards the entire interior tournament and deliberately retains the Frobenius count. Its two ends are a pair of complementary incidence rows, except at roots where both agree. Local triangle probes do not thereby reconstruct Hamilton paths or the curve.
+
+**Replay.** Use the cyclic base i→j iff (j−i) mod p lies in 1,…,(p−1)/2. Enumerate nonsingular short models at p=5,7,11,13,17,19,23,29,31, count all triples twice, and compare with a separate enumeration of square-root multiplicities. All 3,190 models agree. At p=13, y²=x³+x has 20 points and triangle counts (124,130); y²=x³−x has 8 points and counts (130,124). An unordered pair of totals fails even to recover the sign.
+
+**Where this meets the December 19 rank preprint.** Its [§1.3.1 and Example 1.5](https://github.com/openai/math/tree/main/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026) obtain −A(pʲ) by intersecting the Frobenius graph and diagonal after subtracting fiber terms. The edge-flip response reads the same local scalar with the opposite sign (use q=pʲ). In particular, at good odd primes the boards recover the Euler factors and every corresponding summand of the preprint’s weighted prime-power count in §1.3.2. Missing finitely many local factors do not affect the vanishing order at 1. This does not verify the preprint’s height or dimension arguments.
+
+**A precise rank limitation.** Write a_p=2√p cos θ_p. The normalized extension counts are p^(−j/2)A(pʲ)=2cos(jθ_p), by the two Frobenius eigenvalues. If one uses only extension-gap triangle probes at a fixed good prime to build a Gram matrix, the resulting Toeplitz matrix (put the diagonal equal to 2) is G_{ij}=2cos((i−j)θ_p). It is the Gram of vectors √2(cos(iθ_p), sin(iθ_p)), so has rank at most two, no matter how many boards are added. At a prime p it has rank exactly two as soon as it contains two consecutive indices, by |a_p|<2√p. This local Gram is not the manuscript’s Gram of global translation directions in §1.3.3: equality of local scalar inputs does not transfer the operation that constructs independent rational points. The unresolved structural task is to represent common global sections and their cross-prime compatibility in the graph model, not to count more triangles at one prime.
