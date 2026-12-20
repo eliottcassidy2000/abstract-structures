@@ -1,0 +1,5 @@
+# Transcript certificates as bad-support transversals
+
+Carrier: an input promise, a target map and a reference input. Make a hyperedge from the differing coordinates of every permitted completion whose target changes. A read set certifies the reference target exactly iff it hits these edges. An adaptive decision tree cannot beat this bound on the reference transcript: an unhit witness takes the same path. Singletons force reads; with supports of size at most two the remaining problem is a vertex cover. Complementing the cover problem gives a compact description of which coordinates can remain jointly ambiguous.
+
+Preserves: the actual promised set of alternatives, not just its coordinate marginals. Forgets: acquisition order and the cost of finding the fixed-instance optimum without seeing the reference. A new wheel or endpoint observation removes some alternatives and can change the entire lower bound. [Finite Gilbreath example: 49 reads exactly for the one- and two-edit restriction](https://github.com/eliottcassidy2000/math/blob/fe2325339f3ebb7bc04c5e6e9d1614b3f5f1e087/research/heraclitus-gilbreath-row110-adaptive-query-two-site-obstructions.md).
