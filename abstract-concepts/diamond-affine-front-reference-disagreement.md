@@ -1,0 +1,3 @@
+# Boundary reference fixes the disagreement baseline
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/6a4e8d01523b2bc41930cb84aa6d65d5ea78368e/research/shannon-erdos935-diamond-free-front-disagreement-envelope.md). Compare a compact optimal half-cell front to the no-default uniform metric grid. Subtracting affine endpoint drift for the energy and folding phase modulo whole cells for matching are distinct operations. The folded mismatch of the zero-energy affine profile is one half. The constrained Dirichlet solution has a parabolic middle regime, breaks at disagreement 1/3 and 2/3, and has a one-sided plateau beyond either break. This is for compact consecutive entropy banks, not a prime-block or unbounded-tail claim.
