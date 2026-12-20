@@ -1,0 +1,3 @@
+# Period pruning and a deterministic multiplier phase
+
+[The overlap proof](https://github.com/eliottcassidy2000/math/blob/375b2702ff04e75cdcd442d091ba7db49e4d9a6d/research/shannon-erdos935-overlap-sublinear-and-macroscopic-profile.md) discards rare large prime-square hits before Fourier analysis, changing maximum relevant denominators from k² to k. At macroscopic width the actual integer-multiplier boundaries must instead be retained, giving a nonconstant floor-integral correction to the separate-residue mean. The two methods cover all sublinear widths. This concerns the exact singleton-overlap statistic, not an announced height bound or resolution of Erdős 935.
