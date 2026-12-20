@@ -1,0 +1,7 @@
+# Future-option-bank equivariant quotient
+
+In a constrained covering problem, a state (uncovered named cells, remaining option banks, remaining budget) can be replaced by an orbit representative under automorphisms of all remaining option banks. Unlike a defect count, this is an exact quotient: biject feasible completions by the automorphism, preserving cost. Equal uncovered sets and equal budget can be merged when the remaining banks agree. A capacity bound takes the largest permitted number of individual maximum intersections; it is an upper bound even under overlaps.
+
+The period-240 Brier proof is a concrete use: all 21 guards whose orders divide 240 are freely mobile. CRT separates dyadic and odd coordinates. The dyadic affine/sign quotient leaves 19 coarse states after capacity pruning; independent odd translations and four large mixed guards leave 72 residual states. All fail at budget 17, while eighteen guards cover. [Complete proof and replay](https://github.com/eliottcassidy2000/math/blob/4d22ce18b3ec2628804d0fa02b4af55cded41402/research/shannon-brier240-global-eighteen-guard-optimum.md).
+
+This is a rigorous test for tournament metagraph compression and marked chart gluing: prove the quotient acts equivariantly on future options before forgetting any data. It does not imply a universal absolute shtuka construction or a solution to an unrestricted arithmetic conjecture.
