@@ -17,3 +17,13 @@ Take an Euler circuit from the marked entrance. Use any two different constant v
 Thus the first ℓ time weights can land on distinct edges, with the whole remaining tail avoiding those edges and with no repeats before the final loop. For q≤1/A, the mass of that tail is q^ℓ≤u. Consequently every later edge stays within cap, and the exact individual excess is the total distance. At q=1/A the first ℓ weights are each at least u and the tail has mass u, giving the stated formula, including the tied last heavy weight when A=2.
 
 This is for arbitrary symbol tapes under the overlap model. In particular it gives a lower bound for filtered prime residues but does not assert that those residues can follow the attaining Euler itinerary.
+
+## A wider exact range, with no alignment or loop hypothesis
+
+The unused-Euler-suffix argument from [Riemann's half-ratio result](https://github.com/eliottcassidy2000/abstract-structures/blob/03201a3637c77a99f4bd0aeaa6f9c94b1ad2def3/abstract-concepts/discounted-euler-prefix-half-ratio-exact.md) gives a stronger threshold. In any finite strongly connected Eulerian graph with M>V edges versus vertices, from any marked entrance the exact uniform-target gap is
+```
+sum_{j≥0} ((1−q)q^j − 1/M)_+
+```
+at least throughout **q≤M^(−1/(M−V))**.
+
+Use the first M−V edges of an Euler circuit, keeping them distinct. The unused suffix has V edges, hence repeats a vertex. Follow the suffix up to the first repeated vertex and then repeat the intervening closed walk forever, without using any initial edge. The entire tail after the first M−V edges weighs at most 1/M by the stated threshold. Thus the early individual excesses are precisely the excesses of the final histogram. In a nonaligned binary word graph with word length d and stride m<d, one can take M=2^d and V=2^(d−m); the threshold approaches one with d. This is not a matching claim up to the eventual near-flat deterministic-attainment range, and a loop at the entrance can improve the threshold further.
