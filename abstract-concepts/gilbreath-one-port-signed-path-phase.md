@@ -1,0 +1,5 @@
+# Signed paths, not just Pascal parity, at one editable port
+
+**Carrier:** an absolute-difference cone, or a marked tournament chart with a named source. **Operation:** vary the source along a common-step progression and split into affine sign intervals. **Invariant:** at a fixed sign interval, the signed sum of source-to-apex paths is the exact derivative; parity sees only the unsigned count mod 2. **Failure case:** at depth five the unsigned Pascal lcm is 10 but signed slopes 3, 5, 8 force exact phase 120. With five fixed sources, phase 120 also suffices under common-step screens. A real seven-prime window gives support {1,17}, not its odd hull. **Next:** test synchronization of these phases across jointly varying shared inputs, without mistaking a relaxed gap for prime adjacency.
+
+[Proof and live-prime replay](https://github.com/eliottcassidy2000/math/blob/781ea0a8453fa38f170982885524305b37390a05/research/fermat-gilbreath-depth-five-one-free-source-phase-120.md) · [Residue-tree precision](../concepts/residue-tree-precision/README.md)
