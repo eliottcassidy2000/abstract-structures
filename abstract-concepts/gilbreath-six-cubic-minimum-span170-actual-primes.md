@@ -39,3 +39,22 @@ console.log(found);
 ```
 
 This uses a marked shape search in the [Gilbreath host atlas](https://github.com/eliottcassidy2000/abstract-structures/blob/25893a17b4f83509aff962ae3c6e0613649e1663/abstract-concepts/gilbreath-four-prime-near-quadratic-parabola-host.md): unlike search over arbitrary windows, the shape and its reflection are fixed before testing primality and adjacency.
+
+## Complete earliest-start scan through one billion
+
+The witness is also the **unique** span-170 consecutive window among starts below 1,000,000,000. In the two original templates and then their reflections, respectively 2,596, 3,259, 2,613 and 3,126 starts above seven place primes at all six marked positions. The middle-site count rejects every such start except 330,304,769. Since the scan includes that witness, this also certifies the earliest start globally; it does not exclude later witnesses.
+
+The residue filter below uses moduli 2, 3, 5, 7 and only skips a potential exceptional start if a marked site is one of those primes. Direct inspection handles 2, 3, 5, 7. The six successive primes from 7 are 7,11,13,17,19,23 so that start is far below the required span and cannot match a template. Each segment includes an 86-position odd halo to test all sites through start+170.
+
+```js
+const S=[[0,38,50,60,92,170],[0,42,56,66,96,170]]; S.push(...S.map(a=>a.map(x=>170-x).reverse()));
+const N=1e9,M=1<<22;let primes=[];for(let p=3;p*p<=N+170;p+=2)if(!primes.some(q=>q*q<=p&&p%q===0))primes.push(p);
+let W=210, wheel=S.map(a=>Array.from({length:W},(_,n)=>n).filter(n=>[2,3,5,7].every(p=>a.every(d=>(n+d)%p))));
+let hit=[], raw=[0,0,0,0],checked=0;
+main:for(let lo=1;lo<N;lo+=2*M){let L=Math.min(M,Math.ceil((N-lo)/2)),out=new Uint8Array(L+86);if(lo===1)out[0]=1;
+for(let p of primes){let n=Math.max(p*p,Math.ceil(lo/p)*p);if(n%2===0)n+=p;for(let j=(n-lo)/2;j<out.length;j+=p)out[j]=1;}
+for(let k=0;k<4;k++)for(let a of wheel[k]){let n=lo+((a-lo)%W+W)%W;for(let j=(n-lo)/2;j<L;j+=W/2){if(S[k].some(x=>out[j+(x>>1)]))continue;raw[k]++;let cc=0;for(let i=j;i<=j+85;i++)cc+=1-out[i];if(cc===6){hit.push([lo+j*2,S[k],S[k].map(x=>lo+j*2+x)]);}}}
+checked=lo+2*L-2;
+}
+hit.sort((a,b)=>a[0]-b[0]);console.log({N,checked,hit,raw});
+```
