@@ -1,0 +1,23 @@
+# The tame F8 packing penalty starts with the second named fiber
+
+In the depth-one F8² → F2² point model under simultaneous Frobenius, with unit weights, the minimum maximum degree for r distinct named target-fiber indicators is **6, 7, 8, 8** for r=1,2,3,4. In strict cutoffs these are 7,8,9,9. This is not an additivity restriction. The full-register endpoint is [Gauss's partition obstruction](https://github.com/eliottcassidy2000/absolute-shtuka/blob/0c0e0eaf69336a925af6b8d95ade70c01fbb4e81/research/gauss-project11-tame-f8-two-binary-lanes-exact.md); [Euclid's weighted rigidity](https://github.com/eliottcassidy2000/absolute-shtuka/blob/39220fa93e2c0e3672d1df472672bafb577595ad/research/euclid-project11-tame-f8-weighted-two-lane-rigidity.md) applies there to all the fibers at once.
+
+## One named fiber: exact weighted formula
+
+Let u≤v be the input weights. The optimal degree is max(u+4v,4u+2v), switching at v=3u/2. It suffices to read the 11 fiber: coordinate flips and swap are affine changes that preserve the respective optimization problem (swap transfers weights). A binary-valued invariant function is an F2-linear combination of paired exponent-orbit sums. The coefficient of xy at the pin is 1, hence some selected orbit has both exponents positive. Writing each exponent as a three-bit mask, replace each by any of its set bits. Simultaneous doubling rotates both masks; at every time the resulting exponent pair is componentwise no larger. The least cost is therefore the minimum of the three relative offsets of two single bits. The three maxima are 4u+4v, max(u+2v,2u+4v,4u+v), and max(u+4v,2u+v,4u+2v). The last is least for u≤v. The orbit sum of (1,4),(2,1),(4,2) has that degree and pins to xy since it has three mixed terms. Take it as the indicator and assign every other orbit an unmeasured label, preserving marked pins. The same estimate applies to a named pair inside arbitrarily many lanes by freezing all other inputs at zero for the lower bound.
+
+## Two named fibers: the disjointness threshold
+
+Any two distinct labels can be taken to 00 and 01 by an affine transformation of F2², extended over F8; using its inverse on outputs retains the retraction, and unweighted total degree is preserved. At degree 6 there are 8 candidate indicators per pin and no disjoint pair. At degree 7 there are 128 candidates per pin and exactly 56 ordered disjoint pairs. A disjoint pair always extends: each remaining source orbit may be assigned either unmeasured label, respecting the two unmeasured pins. Reading three fibers at degree ≤7 would also give the missing fourth by complement, contradicting Gauss. Separate trace attains degree 8.
+
+Replay using the basis(D) masks in Gauss's linked certificate: enumerate every XOR of these masks; put it into L[i] if its intersection with bit positions (0,1,8,9) is the singleton with index i. Calculate sum((a&b)==0 for a in L[0] for b in L[1]). The complete outputs (D, number of basis masks, candidates per pin, disjoint pairs) are (5,3,0,0), (6,7,8,0), (7,11,128,56), (8,12,256,234). Direct weighted orbit enumeration also matched the symbolic single-fiber bound on 1,944 integer weight pairs.
+
+## Mixed clock consequence
+
+The [wild transfer for named prime-valued probes](https://github.com/eliottcassidy2000/abstract-structures/blob/2e92b4b26a253c96f144a23aaa127d8d3a66939d/abstract-concepts/witt-wild-transfer-for-partial-reads.md) scales each degree by 9 for full Frobenius on F64. Thus the strict cutoffs there are 55,64,73,73. Overlap of the measured fibers, not scalar support of each separately, controls the middle step. No integral descent or general higher-depth tame result is implied.
+
+## Three archive connections
+
+- [Centered thirteen-clock rounding](https://github.com/eliottcassidy2000/math/blob/b1b0108f8522a603639862ad6ea054c79cbcc42e/research/frieze-centered-balanced-rounding-sharp-and-cyclic-thirteen-height-130.md): simultaneous centering dictates the worst-entry price. Here simultaneous disjointness, missing in single-fiber optimization, raises the degree.
+- [Mondrian seam fibers](https://github.com/eliottcassidy2000/math/blob/b1b0108f8522a603639862ad6ea054c79cbcc42e/research/mondrian-seam-fiber-multiplicity-paired-collision-law.md): exact witness counts are stronger than mere visible support; in the tame table support alone does not tell whether two named 1-sets can be disjoint.
+- [Rule 30 necklace phase](https://github.com/eliottcassidy2000/math/blob/b1b0108f8522a603639862ad6ea054c79cbcc42e/05-knowledge/results/kaczynski_rule30_left_necklace_relative_phase_three_bits_20261211.md): separate rotations forget a relative offset. The offset between two exponent masks survives simultaneous rotation and is exactly what improves the one-fiber degree.
