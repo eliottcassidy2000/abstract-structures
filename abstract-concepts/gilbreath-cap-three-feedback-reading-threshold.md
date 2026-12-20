@@ -45,3 +45,55 @@ There is nevertheless a genuine consecutive-prime feedback example using **four*
 Replay: form offsets (0,2h_0,2(h_0+h_1),…) for each mask. Keep masks whose offsets do not fill the mod-3 or mod-5 wheel. For a listed start, enumerate the primes in the closed interval from that start through its last offset by trial division, and check that the result is exactly the five marked sites. Apply three rounds of absolute differences to h, and divide the apex by two: it is 0 or 2 before the division. The parity is already known, so reading g is equivalent to reading the full apex.
 
 A fixed set needs all four entrance bits: the pairs (10,11), (4,6), (8,12), (3,11) isolate coordinates 0,1,2,3 respectively, with opposite outcomes. An adaptive policy reads u_0 and u_1; if both are 1 it returns u_3, otherwise it returns 1 XOR u_1 XOR u_2. This needs three reads. Two cannot suffice: for each choice of first coordinate 0,1,2,3 respectively, fixing its value to 0,1,0,0 leaves a branch on which no single remaining coordinate determines g (check the displayed table). Thus the gap is exact on the *entire* specified prime domain, not just on the observed distribution. This is an interior odd-prime cone, not the anchored Gilbreath leading-one statement.
+
+## Minimum width within the first three positive translations
+
+For s=1,2,3, consider any prescribed parity template p on three sites with half-gaps s+p_i+2u_i. No template gives a worst-case feedback advantage on consecutive primes above 5. The exact budgets (fixed and adaptive agree) in little-endian parity-mask order 0,…,7 are:
+```
+s=1: 2,0,0,0,0,0,0,0
+s=2: 0,0,0,0,0,0,0,2
+s=3: 2,3,3,3,3,3,3,2
+```
+For four marked primes only the mod-3 wheel constrains the offsets above 5. Every mask that passes it in these 24 charts has an actual witness, with largest needed start 111,497. The following finite certificate replays both claims, using endpoint classification rather than assuming prime tuples realize every admissible shape.
+
+```python
+from functools import lru_cache
+from math import isqrt
+
+bound = 112000
+prime = bytearray([1]) * (bound + 1)
+prime[0:2] = b'\0\0'
+for p in range(2, isqrt(bound)+1):
+    if prime[p]:
+        prime[p*p:bound+1:p] = b'\0' * ((bound-p*p)//p+1)
+P = [i for i in range(7, bound+1) if prime[i]]
+seen = {tuple((P[j+k+1]-P[j+k])//2 for k in range(3))
+        for j in range(len(P)-3)}
+budgets = []
+for s in range(1,4):
+    row = []
+    for p in range(8):
+        f = {}
+        for u in range(8):
+            a,b,c = h = tuple(s+((p>>i)&1)+2*((u>>i)&1)
+                             for i in range(3))
+            if len({0,a%3,(a+b)%3,(a+b+c)%3}) == 3:
+                continue
+            assert h in seen
+            f[u] = abs(abs(a-b)-abs(b-c))
+        def fixed(m):
+            return all((x^y)&m or f[x]==f[y] for x in f for y in f)
+        @lru_cache(None)
+        def adapt(m, v):
+            U = [u for u in f if u&m == v]
+            if len({f[u] for u in U}) <= 1: return 0
+            return 1 + min(max(adapt(m|q,v), adapt(m|q,v|q))
+                           for q in (1,2,4) if not m&q)
+        val = min(m.bit_count() for m in range(8) if fixed(m))
+        assert val == adapt(0,0)
+        row.append(val)
+    budgets.append(row)
+assert budgets == [[2,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,2],
+                   [2,3,3,3,3,3,3,2]]
+```
+A width of at most two cannot give a worst-case adaptive advantage for coordinate reads: a policy of depth one picks a fixed coordinate. Thus the four-half-gap example is minimal in width within those first three positive translations; higher translates are not covered by the realization check.
