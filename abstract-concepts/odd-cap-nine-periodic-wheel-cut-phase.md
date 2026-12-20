@@ -1,0 +1,3 @@
+# Exact: adding 18 revives a wheel cycle but not indefinitely
+
+[Wheel bounds and prime scan](https://github.com/eliottcassidy2000/math/blob/05b8b0d9444001f7d77716ac4e27552a4c3cdd9d/research/lagrange-gilbreath-odd-cap-nine-uniform-wheel-367.md). On the half-gap line the extra step 9 crosses the old barriers: through prime 11 the wheel has a repeatable 165-step cycle, while through 13 there is a periodic nine-index blocked interval no step can cross. Keeping the full tuple of omitted residues through 23 gives 7,429 finite phase checks and maximum length 367. This is an actual-prime upper bound but is sharp only for the finite wheel. The first 5 million starts have maximum 14 and three witnesses. Integer cooling is a different question.
