@@ -1,0 +1,5 @@
+# An anchored mean separates the five quartic branch types
+
+**Exact, finite fields of odd size q>3.** A norm cut reads the sign of a fiber after choosing an unramified reference. Averaging over a symmetric branch-divisor family of fixed rational branch count r, force that reference to split. If V is the unanchored trace second moment, the normalized first moment is −V/(q+1−r); the second moment stays V. The negative sign uses the Frobenius trace, not the point-count excess.
+
+The five means, in orbit types 1111,112,13,4,22, are strictly increasing: −(q+1)/(q−2), −(q+1)/q, −1, −(q−1)/q, −(q−3)/(q−2). In particular some types that alias on the trace square alone separate on the anchored mean. The cubic sample fixes a branch at infinity as well as an unramified reference; its pooled mean is a different conditioning from the full projective sample. [Proofs and exact replay](https://github.com/eliottcassidy2000/math/blob/533e6ef746dff30f26ef7f8ab50b7507514dc4fa/research/weil-elliptic-paley-nonsplit-anchored-moments-by-orbit-type.md). These are vertical moments of local reductions, not an algorithm for rational rank.
