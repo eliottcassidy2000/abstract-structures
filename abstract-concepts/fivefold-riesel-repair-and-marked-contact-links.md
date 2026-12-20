@@ -1,0 +1,7 @@
+# Fivefold Riesel repair and marked contact links
+
+**Exact finite obstruction.** Refine the traditional 24-period CRT covering to the 120-period board and insist that replacement clocks have periods dividing 120 and divisible by 5. Retain the phases at all old primes except one deleted guard. Removing prime 7 costs exactly five new guards (least prime ceiling 151); removing prime 5 costs exactly seven (least ceiling 1321). Removing prime 3 cannot be repaired: all nine eligible primes can cover at most 35 of the 40 holes, sharply. Count named holes on the sheets, not just dimensions or period.
+
+**Geometric retrieval.** Five-phase two-schedule graph → Petersen. Residue observers → partition topologies ordered by least common multiple; sampling on (8,3) and (5,24) torus knots retains the full phase mark. Mondrian four-way vertex → cyclic link C4 by edge contact, K4 by point contact; every cyclic tournament completion has the same unmarked class. A mark of opposite pairs or a rotation system is necessary. Compare [Paley marked extensions](paley-marked-extension-elliptic-euler-factor-and-gram-obstruction.md). Elliptic finite monodromies of orders 4 and 6 see only mod 12 jointly; order 5 on labels is not an origin-preserving elliptic symmetry.
+
+[Proof, exact certificates, and source geometry](https://github.com/eliottcassidy2000/math/blob/d66c1a00f9b04bd8777558b1b50aedf2749ff349/research/littlewood-riesel-fivefold-repair-mondrian-rotation-links.md).
