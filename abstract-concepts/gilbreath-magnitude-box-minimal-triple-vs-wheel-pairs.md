@@ -1,0 +1,5 @@
+# Pair selectors can miss a minimal cubic obstruction
+
+**Carrier:** standard four-wide gap bands and parity on the actual 262,144-gap Gilbreath prefix. **Named witness:** edits at indices 149674,149681,149686 (5,5,3)→(3,3,5). **Failure test:** all proper subsets preserve the exact full row 110, while the triple changes the odd cell 149627 from 0 to 2. The missing feature is the mixed cubic on the observation cube. **Different promise:** this triple shifts the endpoint and creates a multiple of 3; the linked 47-wheel model rejects it and can have a genuinely complete four-pair selector. **Next:** use minimal bad supports rather than pair marginals when working with independent products, and retest after arithmetic constraints are added.
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/f57ec75d873a02ee19cd5aa2dcdbd50d31c87fc0/research/fermat-gilbreath-row110-genuine-three-gap-product-obstruction.md) · [First-overlap penalty](fixed-quota-selector-first-overlap-penalty.md)
