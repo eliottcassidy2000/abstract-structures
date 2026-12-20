@@ -1,0 +1,23 @@
+# A typical fixed-mass prime tail witnesses both cross-order exponents
+
+[Shannon's cross-order dictionary](https://github.com/eliottcassidy2000/math/blob/d6ff0ecd35e77681359cb7613d0f6ab523f3c5aa/research/shannon-gilbreath-crt-sharp-cross-order-holder-dictionary.md) uses a nearby pair of sibling primes to show global sharpness. **At almost every fixed base tail, its own chosen primes have nearby siblings at all sufficiently late levels.** Every base tail also has far siblings at all levels. Together these give exact pointwise lower and upper logarithmic exponents of the moment correspondence, rather than different pairs potentially drifting among unrelated base tails.
+
+## Setup and pointwise statement
+
+Use uniform child choices on the full annulus tree a s^α≤s−x≤b s^α, for fixed 0<a<b, where s is remaining mass and x is the selected prime weight 1/(p−28). Take α=4/3 for cube spacing, or more generally 1<α<17/12 in the range α(k−1+α)>k+1. For order j∈{k,l}, 2≤k<l, set β_j=j−1+α. The pointwise ratio is log D_l/log D_k as another path approaches the base path. The limsup is β_l/β_k **at every base path**. The liminf is (l+1)/(k+1) **at almost every base path** for the stated branching measure. In the cube case this gives (l+1/3)/(k+1/3) and (l+1)/(k+1).
+
+## Proof: only isolated choices are exceptional
+
+At a common prefix let Y=1/s and t=log Y. By [Huxley's short-interval prime count](https://gdz.sub.uni-goettingen.de/download/pdf/PPN356556735_0015/PPN356556735_0015.pdf#page=173), the permitted prime denominators lie in a band of length O(Y^(2−α)) near Y and number ≍Y^(2−α)/t; the same estimate holds in two fixed separated subbands. The first-split metric from Shannon is D_j≍s^(j−1)|x−y|, also for the indicated general α: the collapsed-remainder error is O(s^(αβ_j)), below s^(j+1) by hypothesis. Write Δ for the absolute difference of the first two different denominators. Thus D_j≍s^(j+1)Δ, with 1≤Δ≲Y^(2−α) (the common shift 28 cancels). Those bounds already enclose all limit values. At every node every chosen prime has some sibling in a far subband at distance ≍Y^(2−α), proving the limsup statement.
+
+At most 1+O(Y^(2−α)/L) primes in the band can have **no** sibling within distance L: those isolated primes are themselves L-separated. With L=t(log t)² the conditional failure probability at any node is O((log t)^−2 + tY^(α−2)). Along every path t_(n+1)=αt_n+O(1) uniformly, so log t_n grows linearly in n and the bounds are summable. Borel–Cantelli, requiring no independence between failures, yields a sibling at distance ≤t(log t)² at every sufficiently late node of almost every path. For such comparisons D_j lies between constants times s^(j+1) and s^(j+1)t(log t)². This proves the exact liminf at the same base point as the limsup. The elementary isolated-choice count was also exhaustively checked on 90,036 finite bitmask/threshold cases.
+
+**An exceptional-set bound.** Fix 0<ε<2−α. Restrict to bases whose selected primes at every sufficiently late level have no sibling within Y^ε. In the order-k readout this exceptional set has Hausdorff dimension at most (2−α−ε)/[(α−1)β_k]. Indeed there are O(s^(−(2−α−ε))) surviving children per parent. For d exceeding that claimed bound, their summed d-dimensional cylinder costs, using budget s^(β_k d) at a parent and s_child^(β_k d) at a child, contract by O(s^((α−1)β_k d−(2−α−ε))). Taking the countable union over the start level preserves the bound.
+
+## Archive translations
+
+- [Pell–Berggren return conductor](https://github.com/eliottcassidy2000/math/blob/f6999f909328b03326ec8e8de68731f20bd7dd75/07-reflections/incoming-agent-signals-cube-packet-pell-return-and-nodal-closures-20260823.md): retain a named prefix while varying the choice at one live node, rather than comparing branches with different ancestors.
+- [A000568 marked readouts](https://github.com/eliottcassidy2000/math/blob/f6999f909328b03326ec8e8de68731f20bd7dd75/05-knowledge/results/hardy_a000568_verified_frontier_20261211.md): an extra named arc changes which moments can distinguish histories. Here the named base is the additional mark; the range of possible moment ratios must still be witnessed beside it.
+- [Ternary movement spectrum](https://github.com/eliottcassidy2000/math/blob/f6999f909328b03326ec8e8de68731f20bd7dd75/research/lagrange-tree-reveal-cantor-movement-spectrum.md): count eligible choices by their laminar classes without expanding the full leaf order. Here isolation is counted locally in each cylinder, which is enough for summability across the infinite path.
+
+These are metric facts about the annulus subfamily before imposing optimizer score or consecutive-prime adjacency; they do not resolve Gilbreath.
