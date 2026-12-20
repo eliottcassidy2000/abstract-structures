@@ -1,0 +1,9 @@
+# Native digit weight is not sufficient for additive Witt packing
+
+Equal-length Witt lanes can share a field coordinate to reduce the weighted degree of a full point retraction. But additive maps carry a second filtration: a length-s input maps into the p^(d−s) subgroup of each longer length-d output when d>s. In particular the current digit of a longer target cannot depend on the same native digit in a shorter input. Order presented blocks by increasing digit, and by decreasing whole lane depth inside each digit.
+
+The [mixed-depth cutoff proof and binary replay](https://github.com/eliottcassidy2000/math/blob/56d5980132e75d11756a7fc83b83209c6ee63a7f/research/littlewood-project11-witt-packed-unequal-depths.md) use this ordering to bound every kernel fiber of a present block, then successively extract nonzero polynomial coefficients in reverse order. Thus each equal-depth cohort pays its own sharp degree at each digit; mixing entire cohorts cannot improve the additive cutoff. The degree is exact by independent optimal packing of each cohort.
+
+The smallest nonlinear counterpoint uses F2 inside F4 with one depth-one lane and one depth-two lane. The additive strict cutoff is 9; the unrestricted point cutoff is 8. Packing the two first digits is legal as a map of finite sets. A matching lower bound counts, slice by slice, the parities of the fibers and then the supports of the z² coefficient functions. This is a distinction between geometry of a finite marked register and its additive law, not a failure of the equal-depth construction or an obstruction to integral descent by itself.
+
+Transfer test: whenever a packed transport appears to save degree, check which subgroup comes from annihilation by p^s, not just which variables share a formal degree. A comparison of operator spans alone will not see this mixed-length constraint.
