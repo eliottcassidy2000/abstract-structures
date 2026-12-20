@@ -1,0 +1,3 @@
+# Sign-factorized covering bank
+
+In the fixed-base period-240 Brier repair, the unique inclusion-minimal minus core has seven guards, while the unique plus core has thirteen. Their only shared guard is 3, with the same coefficient congruence. The four minus profiles combine with each of the six plus profiles, exactly reproducing all 24 minimum banks. Each core is recovered from the guards owning an exclusive phase of that sign, not from pooled counts. The split is not claimed outside these fixed-base assignments. [Replay and multiplicity profiles](https://github.com/eliottcassidy2000/math/blob/fc047ab0b00f49585f051733a9bafff1066fa4d7/research/fermat-brier240-sign-split-seven-thirteen.md).
