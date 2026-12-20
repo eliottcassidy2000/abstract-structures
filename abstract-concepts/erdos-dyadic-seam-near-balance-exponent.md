@@ -24,3 +24,13 @@ If no B precedes that run, (t=0) all along it and the discrepancy is exactly zer
 The lower bound uses the single suffix with (j=⌈log(9/ε)/log(3/2)⌉); the upper bound sums the geometric series for (j ≥ log((3/8)/ε)/log(3/2)). Exact equality is separate: only (A^{L-1}B) (for (L ≥ 2)). This extends the zero-language result from exact matches to approximate scalar matches. The rates come from the reset to (s=1/6) and the contraction (t ↦ (2/3)t), not from any assumption of independence among page counts.
 
 Scope: reference omission-host model only. Neither unrestricted Erdős problem is resolved.
+
+## Conditional total variation inherits the same exponent
+
+The [two-profile law](https://github.com/eliottcassidy2000/math/blob/9dd1d10ebd3c842040a67e31a7ad8c93de9b3cb9/research/erdos-omission-four-label-all-dyadic-seam-two-profile-law.md) and [marked coefficient columns](https://github.com/eliottcassidy2000/math/blob/c2552af547cebac480b055e5250694243b73d0bb/research/hadamard-erdos-balanced-seam-common-zoom-and-mass-spectrum.md) give common F coefficient b=16u+4v and G coefficients a₁=6v, a₂=4(u+w), up to interchanging sides. Put λ=(27/13)(2/3)^k at relative zoom k≥2 and τ=TV(F,G). After normalization the two mixture weights of G are λaᵢ/(b+λaᵢ). Therefore the *conditional* TV distance between reflected sides is exactly
+
+    τ λ b · 2vD / [(b+λa₁)(b+λa₂)].
+
+In the invariant region, b/v lies between 4 and 28 and the aᵢ/v are bounded by 10. Since τ≥1/4 (the first half-cell test), the distance is comparable to (2/3)^k D with absolute two-sided constants independent of L and k. Thus the fair-digit TV tail has the same exponent α for the rescaled conditional distance (3/2)^k TV, uniformly in k, wherever the corresponding thresholds are above the finite-depth cutoff and below a fixed positive constant. This concerns differences of probability profiles, not unnormalized mass.
+
+[Gauss's refinement](https://github.com/eliottcassidy2000/math/blob/195f475cc8e6a47f960860f3db180f6efb43bc00/research/gauss-erdos-omission-rescaled-seam-defect-spectrum.md) gives the corresponding scalar atoms when L is sent to infinity at the smallest nonzero scale.
