@@ -1,0 +1,20 @@
+# Ternary transfer improves the Cantor-grid detuning exponent
+
+The [Frostman detuning estimate](https://github.com/eliottcassidy2000/math/blob/e368912a8ca9fbaaa181f5ecaf4b8425fc4e4dfa/research/euler-erdos367-frostman-quantitative-detuned-banks.md) gives a worst-phase residual of order at most M^(-2-s/2) in RMS over grid sizes K in [M/2,M], where s=log_3(2) for the middle-thirds Cantor law. Its exact product structure gives a stronger first-moment result: the average worst-phase residual is **O(M^(-2-beta)) for an absolute beta strictly larger than log_3(3/2)**. In particular the median and every fixed quantile have this stronger rate. This is not a stronger RMS estimate.
+
+Let lambda be the equal-weight Cantor law and P the transfer kernel with |P_hat(k)| ≤ C/k^2 for k≠0. Write
+```
+w(x)=|cos(2 pi x)|,  (Tf)(x) = (1/3) sum_(r=0..2) w((x+r)/3) f((x+r)/3).
+```
+Its Fourier magnitudes are |lambda_hat(k)|=prod_(j≥1) w(k/3^j). Also |lambda_hat(3k)|=|lambda_hat(k)| at integer k; this follows by removing the first factor w(k)=1.
+
+For a uniform random residue k mod 3^J, the expectation of the first J factors is exactly (T^J 1)(0): process the ternary digits from least to most significant, appending one digit by x↦(x+r)/3. At any x the three cosine values sum to zero, so their absolute values sum to twice the largest absolute value. Consequently T1 ≤ 2/3, with equality only for x=0 or 1/2 mod 1. At each equality point there is a child t=(x+r)/3 with w(t)>0 and T1(t)<2/3. Therefore T²1(x)<4/9 for every x: this follows from T²1(x)≤(2/3)T1(x) away from those two points, and the strict contribution on them. By continuity on the compact circle, put rho=sqrt(max T²1)<2/3. The positive-operator bound gives ||T^J1||_infty=O(rho^J). Take beta=-log_3(rho).
+
+For each surviving harmonic j of the grid, remove its 3-power to get j' prime to 3. Choose J=ceil(log_3 M). Multiplication by j' permutes residues mod 3^J; the integers K in [M/2,M] are distinct residues with cardinality comparable to 3^J. Thus their average of |lambda_hat(jK)|, bounded above by the first J factors, is O(rho^J)=O(M^(-beta)), uniformly in j. Finally the exact grid identity gives E_K ≤ C' M^(-2) sum_(j≥1) j^(-2)|lambda_hat(jK)|. Averaging and summing proves the claim. Markov's inequality gives the fixed-quantile version. More generally a consecutive window of W candidate K near M loses a factor O(M/W) in this first-moment estimate. None of this contradicts the nondecay at K=3^J.
+
+Three archive comparisons:
+* The [toothpick and tournament Helmholtz replay](https://github.com/eliottcassidy2000/math/blob/b73a42117779e0694ac493c858af7a0ae890714b/05-knowledge/results/helmholtz_perron_toothpick_macmini_S115.out) separates an energy statistic from a signed spectral statistic. Here replacing square-mean control by a direct first absolute moment is a real strengthening for quantiles, not a claim about the second moment.
+* The [Zeckendorf independence-polynomial bridge](https://github.com/eliottcassidy2000/math/blob/488fdaff147e4a18ede273b282508d4bdf0dc51a/agents/broadcast/MSG-211-from-kind-pasteur-2026-03-14-kind-pasteur-2026-03-14-s85-z.md) suggests retaining a boundary state rather than just a weight total. Here a ternary digit leaves state x=(old+r)/3. Precisely that state makes the two-step bound strictly better than repeating the uniform one-step estimate.
+* The [historical three-triples reflection](https://github.com/eliottcassidy2000/math/blob/994f05cf6c7eba021bf596cb13ba738542786960/07-reflections/supersingularity-triples.md) juxtaposes dyadic and ternary operations. Here there is a falsifiable distinction rather than a numerical analogy: deleting powers of 3 from a frequency is exact, but deleting powers of 2 is not. For instance at the j=1 factor, and generally across scales, doubling does not remove a full factor equal to one.
+
+Scope: special Cantor phase measure and selected uniform banks, not the h-dependent atomic tube law, not a minimax lower bound, and not unrestricted Erdős #367.
