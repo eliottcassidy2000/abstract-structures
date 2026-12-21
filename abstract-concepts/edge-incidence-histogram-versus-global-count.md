@@ -1,0 +1,5 @@
+# Edge incidence can classify when totals and towers do not
+
+In the [49-vertex seven-torsion tournament family](https://github.com/eliottcassidy2000/math/blob/ce4868f15e440779228389ab8c2300f386290366/research/lagrange-elliptic-seven-torsion-four-bit-triangle-type-code.md), each type gives the same total 4,900 directed triangles. Ten types even share the same ordinary automorphism tower. The directed closure tensor nevertheless distinguishes all twelve if one keeps the histogram of slice support sizes. Counting per directed edge needs no axis mark. Three bins, combined into one residue mod 16, give an optimal four-bit type report; every choice of two exact bins fails.
+
+When a local comparison statistic has the same sum in every candidate, test how that sum is distributed across incidences before increasing coefficient precision. Bits needed to report the answer are not the distributed wire price to compute it. Compare [cut rank versus reachable transcripts](reachable-transcripts-versus-linear-cut-rank.md) and [intrinsic torsion axes](elliptic-torsion-unmarked-tournament-axes-and-wire-cut.md).
