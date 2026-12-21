@@ -1,0 +1,5 @@
+# Reflected end seams: a common wheel doubles the interval constraint
+
+At the left and right unit-shift end pulses, keep the same slope and sign. The union of the mark positions on each color is a full interval of length one less than the width. After dividing by a unit slope, the two complementary arcs are separated by 1+sign/slope; their intersection is the exact number of common phases. Every odd prime at most the interval length must divide the common slope. This is stronger than intersecting the individually feasible slope classes without also matching the phase.
+
+For nine sites both literal end pulses have actual slope-six prime witnesses, but those cannot share a phase even mod 5. The least slopes for common-wheel admissibility are 105 and 315 according to the sign. [Proof, finite replay and exact distinction](https://github.com/eliottcassidy2000/math/blob/bd4f721dd0ec0fb33605b92bb3933768f60ecad3/research/fermat-gilbreath-reflected-end-pulses-common-wheel.md). Dickson can be used only for the conditional consecutive-prime lift at a shared phase.
