@@ -1,0 +1,3 @@
+# Quantize after the affine offset
+
+Carrier: positive integral accuracy, the affine quadratic grid n=K(t+1)^2+2, and the logarithmic square clock. Operation: scale full dimension and round on its grid. Preserves: exact square clock displacement. Forgets: small perturbations within the cell. Counterexample: j=9 mod 18 in the pinned replay, where the accuracy multiplier is integral but rounding accuracy before restoring +2 falls one clock tick short. [Proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/820dc84747d7649a3508702e07e5c9df01a7a402/research/heraclitus-project11-roth-square-resonance-exact-rounding.md).
