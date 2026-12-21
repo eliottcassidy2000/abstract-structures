@@ -1,0 +1,5 @@
+# When a parity flag becomes one exact positive height
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/fc7244ef482d990135df7d1a2593d13e237f9638/research/weil-gilbreath-two-shore-literal-runs-all-depths.md). On offsets 2Mi+2c b_i with binary b and M>c, the affine background disappears after two absolute differences. The palette stays {0,c,2c}; thereafter odd normalized parity is *equivalent* to height c, whereas even normalized parity cannot distinguish 0 and 2c. For any finite parity lane at depth d>=2 exactly 2^d binary preimages exist. On a cyclic board of displayed period P, the all-c lane exists iff the 2-part of P exceeds d, again with 2^d named lifts.
+
+This is a literal-height refinement of the [prime chord fibre](gilbreath-prime-two-shore-fibre-and-phase-distance.md), on a narrower carrier. Two residue shores and CRT guards make the offsets admissible and omit all skipped sites, but obtaining consecutive primes requires Dickson. No scale relation between a guaranteed run and its starting prime follows.
