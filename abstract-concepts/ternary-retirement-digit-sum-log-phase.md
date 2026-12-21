@@ -1,0 +1,5 @@
+# Guarded product retirement and exact digitwise entropy loss
+
+At the first nonempty legal retirement in H(d,3), retire the binary cube of k=2^d sites and double k survivors. For d>=6 the two fixed guard digits 22 isolate a sector of full old degree large enough to contain the lexicographic optimum. Lindsey's edge-isoperimetric theorem then gives exact gain dk/2+sum_{i<k}s_3(i). The normalized difference from (1/2+log_3 2)dk is a continuous nonconstant log-periodic function of d log_3 2. Thus the entropy bound's remainder is a deterministic marked phase, not independent noise. Digit-layer inversion gives exact O(d) arithmetic evaluation.
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/7273505cb4246624f4792ef5f5cf0c2087639d4c/research/shannon-erdos600-ternary-retirement-exact-lex-digit-rebate.md). Sparse Hamming host only. This joins the [weighted Ferrers log phase](gilbreath-ferrers-weighted-wrap-log-phase-survives.md), [Zeckendorf staircase](divisor-staircase-zeckendorf-packing-and-twin-sandwich-mark.md), and [cap-two wall](cap-two-wall-fibers-constant-stack-entropy.md) concepts.
