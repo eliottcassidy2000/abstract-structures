@@ -1,0 +1,5 @@
+# A zero transcript costs a slot that rank cannot see
+
+When a two-party deterministic protocol computes a numerical readout, a leaf contributes a rank-one rectangle matrix (or zero), even if only the receiver outputs. If the answer matrix has an all-zero row, at least one leaf that this input reaches has zero contribution. Thus the protocol needs at least rank+1 leaves rather than merely rank. [Tournament proof and replay](https://github.com/eliottcassidy2000/math/blob/70edb39fba04ed19306d966289a4fdfe4fbb7840/research/weil-chan-pak-tate-exact-target-count-communication.md).
+
+In the split-triangle count H=3^|x∩y|, the overlap readout g diagonalizes by a subset zeta congruence with diagonal entries Δ^|S|g(0). For testing H=3^j with j≥1, each subset of size ≥j needs a rank direction, and all smaller subsets share the forced zero leaf. Whole-block ownership removes this local two-shore constraint. Compare [the Tate exchange vs tournament splice dictionary](tate-exchange-and-tournament-splice-bit-cost.md): an ordinary classical transcript rank is not a lower bound for the arithmetic paper's linear-block model with relative-rank error.
