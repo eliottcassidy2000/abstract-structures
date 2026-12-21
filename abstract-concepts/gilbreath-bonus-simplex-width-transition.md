@@ -26,6 +26,14 @@ For v/L bounded away from zero, divide numerator and denominator by the correspo
 
 For d=2 the crossing is (3−sqrt(5))/2 = 0.381966..., and the normalized threshold is (5 sqrt(5)−11)/2 = 0.0901699.... For d=3, the four-color simplex dimension, the crossing is 0.456310987... at normalized threshold 0.018193828.... As the bonus rises through the critical value, it does not gradually pull the optimum toward the concentrated shore: the last tied positive shore still holds a fixed fraction of the width. This is an asymptotic statement about the finite product model, not about prime gaps.
 
+## Consequence for the actual disconnected rectangle bound
+
+[Euler's all-palette bound](https://github.com/eliottcassidy2000/math/blob/7f57f95001046afba0dd8e3e6cc433640b357755/research/euler-gilbreath-crown-disconnected-palette-constant-gap.md) uses Q=q−2 extras, 3<=q<=m, and L=K−2(q−1). It reduces the upper bound to (X+e)(Y+f) with X=T(w)>=Y=T(v), w+v=L, e+f<=Q. If w>v, then X−Y>=T(1)−T(0)=m−1>Q. Hence ef−e(X−Y)<=0 and the upper bound at that split is already X(Y+Q). There are no exceptional small unequal widths. In particular the all-palette lower construction is **exact for every odd L**. At even L=2s, writing B=max T(w)(T(v)+Q), the only possible excess comes from equal adjusted widths, and
+```
+B <= M <= max(B,T(s)(T(s)+Q)+floor(Q^2/4)).
+```
+Thus if the unbalanced construction beats the equal-width construction by at least floor(Q^2/4), it is already exact. The separate optimization for arbitrary c above allows c beyond this palette range; its macroscopic transition is in that enlarged model.
+
 ## Standalone exact check
 
 The move condition follows by taking the two consecutive binomial ratios T(v+1)/T(v)=1+d/(v+1) and T(w)/T(w−1)=1+d/w. The following direct check compares the sign and candidate maximum in 26,640 finite cases.
