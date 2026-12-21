@@ -1,0 +1,7 @@
+# A non-plane dual test separates scale from gluing
+
+**Exact.** For the cube map from the complex Fermat sextic fourfold to the smooth quadric, plane pushforwards give nine times a ruling, while the affine Pham cycle pushes to the difference of the rulings. The hyperplane pullback forces the sum of output coordinates to be divisible by nine. These two named tests generate the full image, rather than just bounding it: Smith factors 1,9. In cohomology the saturated ruling pullback has basis hyperplane square and one pulled-back ruling; splitting those into the hyperplane and primitive orthogonal lines introduces a *different* index of two. The primitive class pairs to two with the Pham sphere, a witness all standard plane pairings miss.
+
+**Transfer.** When a rational projector or a period computation identifies a subspace, seek a geometrically distinct dual test so the image lattice, primitive scale and orthogonal gluing can be checked separately. Here it also explains why the diagonal invariant projector preserves only the three-sign product of the eight planes on the Fermat reduction. No inference about a broader integral cycle inventory or the unresolved characteristic-zero eight-plane residue.
+
+[Proof, source comparison and exact denominator](https://github.com/eliottcassidy2000/math/blob/a85e61be1d1e0db54fbe1430a88bf157a159c5ae/research/littlewood-hodge-fermat-cube-ruling-eight-plane-projection.md).
