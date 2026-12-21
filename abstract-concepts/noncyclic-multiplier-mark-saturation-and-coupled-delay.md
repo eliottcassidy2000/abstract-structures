@@ -1,0 +1,5 @@
+# Noncyclic multiplier mark saturation at a complete simple terminal
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/main/research/shannon-complete-simple-terminal-noncyclic-multiplier-mark-saturation.md).
+
+For an abelian p-center A and marked derived center D, the pointwise stabilizer contains a square-zero bank Hom(A/(D+pA),D[p]) of rank d(A/D)d(D). If d(D)≥2 and A>D, it is noncyclic, so cannot reach the trivial terminal. Thus repeated primary marks must equal their whole center primary component. In directly indecomposable accepting central products, nonzero cyclic primary marks require cyclic primary center as well (otherwise another square-zero bank of rank2, or a split). Remaining arithmetic is the cyclic unit kernel product, and only a cyclic ternary mark permits unbounded initial delay for a fixed multiplier. For multiplier with no 3, all directly indecomposable accepting seeds have uniformly bounded first-hit depth. The first Aut still splits away a counter. Links in proof: cyclic mark classification, Ferrers bank, Recamán visited-set gate, invariant norm corrections.
