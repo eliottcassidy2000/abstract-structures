@@ -1,0 +1,5 @@
+# Outgoing Pascal pulses and non-clock transient
+
+The sparse overlap state has at most one successor when H>2s. For even H and strict-half cap s=H/2−1, the longest terminal chain of a single raw pulse consists of H−2^(v₂(H)−1)−1 nonzero Pascal columns. The exact cutoff is the last binary submask column whose weight is still H/2. At width94 cap46 this is 92 steps, distinct from the 7-endpoint survival of the expanded 93-cycle. A two-pulse chain reaches 93 steps. An explicit reverse boundary-choice word gives 110 distinct nonzero states before zero; no first-93 projection can lie on a nonzero cycle. This is a certified lower bound on global transient length, not an upper bound or prime-side height statement.
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/2278b45b8d8b4765569da1fe99443898ec4f0014/research/shannon-gilbreath-width94-nonclock-110-step-transient.md).
