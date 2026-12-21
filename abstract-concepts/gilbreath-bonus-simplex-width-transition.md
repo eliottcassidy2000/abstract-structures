@@ -34,6 +34,8 @@ B <= M <= max(B,T(s)(T(s)+Q)+floor(Q^2/4)).
 ```
 Thus if the unbalanced construction beats the equal-width construction by at least floor(Q^2/4), it is already exact. The separate optimization for arbitrary c above allows c beyond this palette range; its macroscopic transition is in that enlarged model.
 
+[Cauchy's subsequent full palette proof](https://github.com/eliottcassidy2000/math/blob/7922045b8872d73238f35caeec8ff45896056a1e/research/cauchy-gilbreath-crown-both-disconnected-arbitrary-palette.md) identifies M=B also at even widths. The optimal split now has a particularly short classification for L>=5: compare only v=0 and v=floor(L/2). Indeed for v=1 the correction Q(v+1)/T(v)<2, and for v>=2 it is bounded by 6(m−2)/(m(m+1))<1. Every legal move after v=0 is therefore strictly improving. For these palettes the exact concentration threshold for L>=5 is simply the displayed C_L evaluated at v=floor(L/2). The arbitrary-bonus threshold above is more general and need not be attained at the balanced split.
+
 ## Standalone exact check
 
 The move condition follows by taking the two consecutive binomial ratios T(v+1)/T(v)=1+d/(v+1) and T(w)/T(w−1)=1+d/w. The following direct check compares the sign and candidate maximum in 26,640 finite cases.
