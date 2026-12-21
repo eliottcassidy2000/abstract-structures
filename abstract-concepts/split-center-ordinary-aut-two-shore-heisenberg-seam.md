@@ -1,0 +1,9 @@
+# Split center: two individually admissible shears create a tensor seam
+
+Let G=C_p×B, with Z(B) mapping to zero in A=B_ab/pB_ab and let Z=Z(B)[p]. The ordinary automorphisms have two independently named shear coordinates f∈A*, g∈Z, and diagonal motion in F_p××Aut B. Since f∘g=0 but g∘f need not vanish, the generated normal shear subgroup has commutator and center exactly Z⊗A*, and quotient A*⊕Z. Its order is p^(d+z+dz). For p odd it has exponent p. Its center is not necessarily central in the *full* Aut group. For Z(B) elementary and contained in [B,B], the center of Aut G is the invariant space Hom_{Aut B}(A,Z), provided d>0.
+
+This is a literal two-shore generalization of the four-corner tournament move response: two commuting scalar reports cannot detect the full ordered product. In contrast to a direct product, the mixed tensor is forced by independent rank-one moves. For the rotating perfect-core tower with e=3,T≥5,p≥5, the fifth group splits C_p×B and (d,z)=(7,3). The full next ordinary group has a normal shear subgroup of order p^31 with derived group p^21. At T=5 the exact center of that rung is the invariant part of those 21 directions.
+
+[Proof and archive links](https://github.com/eliottcassidy2000/math/blob/b00114a93134343b87899613270f8c9ff6fc2f58/research/shannon-tall-e3-sixth-heisenberg-seam.md).
+
+Transfers: joint move squares (keep both orderings), arithmetic operation tetrahedron (mixed term distinct from the two shore reads), Petersen voltage transport (trivial slope can leave a translation). This is an ordinary Aut result, not a reusable halting compiler or an exact tall completion time.
