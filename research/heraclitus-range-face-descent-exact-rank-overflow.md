@@ -1,0 +1,3 @@
+# Range-aware facial descent
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/fa71006e7737ce8a032698e82d489d7710754376/research/heraclitus-positive-tie-residual-facial-reduction-maximum-rank.md). A linear cross-column map x(A) must lie in the image of a surviving positive semidefinite block. On the current face replace that condition provisionally by membership in the face's support. Either an interior feasible block realizes the full remaining dimension, or a dual semidefinite witness shrinks the support without dropping any feasible images. Recompute the cross-column equations after every shrink; holding them fixed can give a false witness.
