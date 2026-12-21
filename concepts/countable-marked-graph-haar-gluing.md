@@ -1,0 +1,5 @@
+# Countable marked graph gluing (A06 / C06 / C10)
+
+**Exact.** Finite coherent laws for a countable bank of abstract binary characters invisible on the dense finite-support carrier determine product Haar in the ambient rectangle. They need not determine an extension on the original carrier. For an onto linear report, such an invariant extension exists iff the actual marked graph has full product-Haar outer measure; density only forces the outer measure into {0,1}. A named even-lane carry supported finitely gives an onto counterexample with correct finite laws, while a back-and-forth construction succeeds with countable full fibers. Record which report belongs to which input, not the two ranges or the finite projections.
+
+[Proof and examples](https://github.com/eliottcassidy2000/math/blob/4bb5d9861cf5ae3a202c99df613eab1aa4d8bedb/research/countable-hidden-frobenius-graph-extension-dichotomy.md). This is a measure-theoretic coherence/realization separation, not a halting reduction or an ordinary automorphism-group computation.
