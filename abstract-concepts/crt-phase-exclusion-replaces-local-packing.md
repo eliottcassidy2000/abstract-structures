@@ -1,0 +1,5 @@
+# A rational phase can replace a local packing assumption
+
+In the [marked Pell calibration](https://github.com/eliottcassidy2000/math/blob/f1c531dd35ff1339f7ea7b9d522c18bc0bf59cda/research/lagrange-erdos367-pell-menu-residue-nonreturn.md), all target clusters lie near the same rational phase a/d=7/10. Under a doubling time change, the only correlation error not controlled by the average density comes from clipped clusters. But a short return demands that (2^ℓ−1)a/d be within the rescaled cluster width of an integer. With d even and a odd, the distance is at least 1/d for all positive ℓ. This eliminates early clipped-cluster interactions before their geometry matters. At longer lags even the full cluster cardinality contributes only a summable error.
+
+The method cleanly separates global menu entropy (covering number at the tolerance scale), stage lacunarity for conditioning, and within-stage nonreturn. It works with clustered and depth-dependent menus. It fails as stated for rational phases periodic under the multiplying map, or for clipping widths too large to fit the nonreturn scale. It is a marked-search theorem, not an upper bound for Erdős #367.
