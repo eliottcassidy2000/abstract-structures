@@ -1,0 +1,9 @@
+# Pairwise Gram data fixes the first topology radius, not its first defect
+
+A tournament's out-neighborhoods generate a one-sided finite topology. Its specialization comparison a<b is the name-sensitive condition a→b with no directed triangle carrying that arc. The least perturbation creating a comparison is **triangle removal at an arc**, with a second option that reverses the marked arc itself. For a doubly regular tournament on q=4t+3 vertices this edit radius is always t+1.
+
+At orders q≥19, disjoint pair edits cannot overlap enough to attain that radius together. Two simultaneous comparisons are possible at the minimum radius **exactly** when a directed triangle in the original tournament has an empty common-in or common-out flank. Thus the entire pairwise Gram matrix does not determine the first nondiscrete topology. Paley's split elliptic cubics, via Hasse's bound, force those flanks nonempty; the doubled order-31 skew Hadamard model keeps the Gram matrix but empties one flank. Paley(31) gives one comparison and homeomorphism group S₂₉; a doubled-model eight-edge edit gives two comparisons and S₂×S₂₈.
+
+Compare the [Riesel coverage topology](riesel-guard-coverage-one-sided-topology-and-towers.md): there a single guard addition changes the topology without changing the homeomorphism group. Here topology and group both change, and the identity of the first change depends on a third-order mark. It is still a finite topology result, not a global elliptic rank formula or a statement about all automorphism towers.
+
+[Paley distance and Hasse proof](https://github.com/eliottcassidy2000/math/blob/5ca65af16db09710f488a9cbd33dc60b340ec067/research/littlewood-paley-first-topological-defect-hasse.md) · [Exact converse and doubled control](https://github.com/eliottcassidy2000/math/blob/2b615127fd90249fddce6349b557fa71dcf9fe40/research/littlewood-drt-multiple-first-topological-defects-empty-cyclic-flanks.md).
