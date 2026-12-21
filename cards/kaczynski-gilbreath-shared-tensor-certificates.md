@@ -18,6 +18,9 @@ Open alongside the older [ordinary-Aut compiler atlas](kaczynski-ordinary-aut-ch
 
 | G10. Odd-distance dual contour | Minimum T-join fixes the face parity; injective Gray-contour labels with private subdivision bits and matched short midpoints give exact odd dL+tau physical cost. | [Million-depth dual compiler](https://github.com/eliottcassidy2000/math/blob/a6ca9008d019a5f4c85775cd405454f2199a6772/research/gilbreath-odd-distance-tjoin-sharp-dual-label-compiler-million-depth.md). Cut-invariant formal model; first length-three zero run handled without a fan hypothesis. |
 
+| G11. Compact contour code | Shortened Gray cycle, closed-interval marker reuse and shared scratch coordinates. For isolated loops use triangular weight-three shortened Hamming generators. | [42-bit auxiliary bank](https://github.com/eliottcassidy2000/math/blob/5d9469d35693b065f8bdfb8913c454caa018684c/research/gilbreath-optimal-odd-cost-logarithmic-shared-labels-and-shortened-hamming-loops.md); exact physical optimum, near-rank query-count upper bound. |
+| G12. Short binary driver witness | With cap and binary reset fixed, pay the incoming bound by exact Pascal-diagonal one count. A zero dyadic band means two adjacent top-parity blocks coincide. | [Million-gap 368/219 certificate](https://github.com/eliottcassidy2000/math/blob/bd026b61d6a485373be562ff4578b88e357f26df/research/gilbreath-million-gap-coarse-parity-renewal-368-and-219-driver-certificates.md). Actual finite cap/reset required; no infinite result. |
+
 ## Cross-problem use
 - Relay network: a local ideal gives an endpoint marginal; a polynomial overlap or exact pair tensor tracks the *same* comparison gate, and a virtual filling identifies nonlocal dependence.
 - Absolute shtuka: the difference between equal reduction charts and a nonzero integral gauge is concrete and robust. An additional arithmetic constraint can fix the required read without recovering the full integer object.
