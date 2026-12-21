@@ -104,3 +104,5 @@ Open alongside the older [ordinary-Aut compiler atlas](kaczynski-ordinary-aut-ch
 - Recamán: early crossing and later recombination/reset are distinct; a prefix-shift witness survives every later row.
 - Tournament matrix halves: rectangular patch L-boundary and shared corner give rank, but three-divisor overlap can produce a relation not seen in pairwise counts.
 - Promotion to Gilbreath: the residue chart and absolute cap must be generated or bounded from consecutive-prime information across arbitrarily long horizons. Fixed wheels, parity data, and bounded synthetic tapes do not yield the infinite theorem.
+
+| G64. Common marked cap contraction | Invert binary right edge to a prefix; k ones place a single 1 in every output cone, forcing cap drop. | [Linear reserve, sharp dyadic horizons](https://github.com/eliottcassidy2000/math/blob/bda5b795780084f20e66e0c79316de1bf2ba3eab/research/gilbreath-linear-binary-reserve-sharp-dyadic-and-cap-three.md): (G−2)h+1≤R≤(G−2)k+1; exact G=3 all k. Prime replenishment separate. |
