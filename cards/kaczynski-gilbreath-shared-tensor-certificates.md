@@ -94,6 +94,8 @@ Open alongside the older [ordinary-Aut compiler atlas](kaczynski-ordinary-aut-ch
 | G60. Two-step uniform matching rectangle | Old driver inequality d_i<=1+M_(i+2) pays new overload for every first aperture input; cap1+M0 for second. Million prefix check width209, moving front146, prime29 exception only zero. | [Proof](https://github.com/eliottcassidy2000/math/blob/002fee8d6e7b83c2783ce7e81042fd02d5616d78/research/gilbreath-two-step-uniform-right-edge-matching.md) |
 | G61. Exact coarse ten-mark two-step budget | 67 parity-deficit old edges, 85 requirements; ten fixed thresholds suffice and 23 necessary gain inequalities rule out nine by solver-free search. | [Proof](https://github.com/eliottcassidy2000/math/blob/de406dc984d7351884d0a2ba5dd4df46b6f528eb/research/gilbreath-two-step-ten-mark-exact-payment-bank.md) |
 
+| G62. Exact two-step suffix tau criterion | Uniform no-overload iff d_i<=1+tau(suffix i+2); rising branch constructs adversarial first gap. Matching handles all but15 of million prefixes; exact min-plus pays residuals at width163. | [Proof](https://github.com/eliottcassidy2000/math/blob/176ba63d130f83617a0c02bdde8c8f3930c0b87f/research/gilbreath-exact-tau-uniform-two-step-suffix-minimum.md) |
+
 ## Cross-problem use
 - Relay network: a local ideal gives an endpoint marginal; a polynomial overlap or exact pair tensor tracks the *same* comparison gate, and a virtual filling identifies nonlocal dependence.
 - Absolute shtuka: the difference between equal reduction charts and a nonzero integral gauge is concrete and robust. An additional arithmetic constraint can fix the required read without recovering the full integer object.
