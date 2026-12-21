@@ -1,0 +1,5 @@
+# Twenty safe second shores for hidden-pair feedback
+
+Tighten the [two-read feedback argument](https://github.com/eliottcassidy2000/abstract-structures/blob/1d7cbe3e09a26d8c647264d0215517411e841012/concepts/marked-path-jet-comparison/moore-hidden-pair-feedback-two-reads.md). If the first report is a distinct pair of labels a,b, their fibers U,V each contain one vertex from every bank shore. The eight same-shore pairs in U×V share their original branch center, so none can also have a common neighbor in another exterior shore. Thus the sum of the overlaps of the two image fibers over the 48 possible second queries is at most 64-8=56, not merely 64. A bad second shore needs an overlap of at least two. At most 28 are bad and at least 20 are safe. If the first report repeats one label then every other shore is safe.
+
+Therefore feedback needs exactly s+2 distinct queries with up to s announced erasures, for 0≤s≤19 and no lies. Acknowledged preliminary erasures count toward the same budget. The lower bound follows by erasing the first s queries and noting that one faithful report never suffices. This is conditional, and leaves the noisy feedback question open.
