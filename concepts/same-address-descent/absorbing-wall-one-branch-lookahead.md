@@ -1,0 +1,9 @@
+# Patch only the surviving branch at an absorbing wall
+
+A scalar affine envelope has two jobs: retain height and additive charge at the same address, and remember which child has actually crossed the boundary. For the shortcut Collatz envelope the children are at most w/2 and g(w)=3w/2+d. Kill at w≤1. On 1<w≤2 the even child is absent, so a potential can pay the exact discounted odd continuation g(w) instead of strengthening the potential at every height.
+
+For the test rate ρ and a shifted power f, the patch is max(f(w), f(g(w))/(2ρ)) on survivors. When the odd child always lands outside the patch, the low-zone test follows directly. The high-zone test then has only two expressions: raw even child and patched even child. In the Collatz case concavity handles the raw expression globally; the patched expression has increasing slack and is settled at w=2. This gives the exact Haar exponent with height intercept 25/16 and three inequalities. The [eleven-step 5/4 certificate](https://github.com/eliottcassidy2000/math/blob/6df20eb939fad32ebe76cba8f2b9840f7d265c3e/research/lagrange-collatz-eleven-step-envelope-height-five-fourths.md) improves the number, but the one-child method avoids enumerating a block of words.
+
+Compare the [Gilbreath address/survival card](../../abstract-concepts/gilbreath-staircase-address-survival.md): an odd apex on a cap-three strip follows one odd-parent strand, and the separate even-sibling zero marks decide survival. There is no corresponding unmarked one-branch law at an even apex. Likewise the Collatz proof depends on exact killing of the even child at the wall; removing that hypothesis invalidates the patch. An exponential Haar tail is not a descent proof for all positive integers.
+
+[Proof and constants](https://github.com/eliottcassidy2000/math/blob/199e5ad631048bfeaa33bb5c3716083a3c94696e/research/littlewood-collatz-envelope-one-branch-patch.md).
