@@ -1,0 +1,5 @@
+# Tournament cycle insertion reads a divisor state
+
+In [the A000568 recursion](https://github.com/eliottcassidy2000/math/blob/0d2dfb3720f8e512a32f282f7a9ca1ac02ab1633/research/lagrange-a000568-divisor-receipts-dynkin-level11.md), the state of an odd-cycle profile is the divisor-count vector b_d. An inserted j-cycle changes only divisor slots d|j and reads the same slots with weights φ(d), plus its internal (j−1)/2 bits. The bounded append interface is invertible by Möbius inversion, so all those slots are necessary for any exact linear summary.
+
+This gives two precise crossovers. Along a prime-power rail the inverse gcd kernel is a tridiagonal weighted type-A path. Dropping weights entirely, the odd-cycle inventory O(q) gives the sign-shift ratio of the level-11 eta product through O(q), O(q²), O(q¹¹), O(q²²). The modular ratio does not retain the quadratic fixing weights and is not an evaluation of A000568. Compare [edge incidence versus total counts](edge-incidence-histogram-versus-global-count.md).
