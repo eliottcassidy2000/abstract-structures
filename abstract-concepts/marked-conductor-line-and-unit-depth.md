@@ -1,0 +1,5 @@
+# Marked conductor lines and unit depth
+
+**Exact finite coefficient model.** Neither the additive quotient, nor the two conductor rings, nor their common filtration dimensions determine how the crossed conductor ring is embedded. Keep the cubing operation and the uniformizer-depth filtration as separate tests.
+
+In the [wild exponent-four example](https://github.com/eliottcassidy2000/math/blob/d08cebcc9760b49ad73e3ac2cb36b1f2a40f5834/research/gauss-hodge-wild-d4-marked-embedding-two-lines.md), both cubic ambient rings are (Z/9)[t]/(t³+3,t⁵). The two inclusions kill 3(t−1) and 3(t+1). Both lines are individually fixed by every ambient ring automorphism. Cubing 1+t detects which line was killed. In the [general wild filtration](https://github.com/eliottcassidy2000/math/blob/449cef6ed331d965a52e26dcab4fb8642fbd8753/research/gauss-hodge-wild-cubic-filtered-relative-units.md), the logarithm after the first depth reduces the remaining calculation to trace duality with the different. These are coefficients of a spectral comparison, not the Betti or Chow cycle-image lattice.
