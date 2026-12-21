@@ -44,6 +44,8 @@ Open alongside the older [ordinary-Aut compiler atlas](kaczynski-ordinary-aut-ch
 | G27. Lower wheel bound | With exact indexed mod4 tape and two endpoints, 2803 suffices for common reset by168; 113 fails the first wall, so necessary cutoff≥127. Finite only. | [Proof](https://github.com/eliottcassidy2000/math/blob/a8e32b4b745db5aa237c94e986f2be4a87985219/research/gilbreath-wheel-2803-all-completions-and-sharp-early-wall-obstruction.md) |
 | G28. Uniform menu reflection rigidity | Long seams have Boolean rank ceil(|S|/2) for symmetric menus and |S| for asymmetric menus, via two-reflection alternating-path fooling sets; full split fails for |S|≥3. | [Proof](https://github.com/eliottcassidy2000/math/blob/cc14e3a700ce0e9f11a404e107211aa368245572/research/gilbreath-uniform-menu-semantic-seam-reflection-rigidity.md) |
 
+| G29. Private three-letter port and central-hole restoration | A 3×2 seam of any asymmetric uniform menu has full rank; for odd D≥7 deleting central (D−1)/2, 2×2 rank=(D+3)/2 versus 3×2 rank D. | [All-height proof](https://github.com/eliottcassidy2000/math/blob/382a061fe688853107278c1a8f0695d02ba43d7a/research/gilbreath-three-letter-private-ports-and-two-letter-rank-drop.md) |
+
 ## Cross-problem use
 - Relay network: a local ideal gives an endpoint marginal; a polynomial overlap or exact pair tensor tracks the *same* comparison gate, and a virtual filling identifies nonlocal dependence.
 - Absolute shtuka: the difference between equal reduction charts and a nonzero integral gauge is concrete and robust. An additional arithmetic constraint can fix the required read without recovering the full integer object.
