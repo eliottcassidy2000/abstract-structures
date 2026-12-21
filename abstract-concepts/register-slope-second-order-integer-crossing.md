@@ -1,0 +1,5 @@
+# Register slope and actual integer crossing
+
+[Exact fixed-degree Roth recovery and second-order law](https://github.com/eliottcassidy2000/absolute-shtuka/blob/c0c142a09253c86659528bb247b3a81153029f46/research/shannon-project11-roth-actual-integer-crossing-recovery.md).
+
+Keep the *post-jump exact* cubic slope V and the common logarithmic selector baseline B. For dyadic index k, actual integer crossing count is τ/[6e ln2 (V+B) 2^j] times 1+O(log k/k²). Dropping B incurs the asymptotic −1092/k width correction. Relative to the old radius plateau the correction changes by only O(m^-3), resolving the count tie through second order: fractional deficit (2+a)/m−(4+a+a²)/m²+O(m^-3), a=1/182. First recovery is b_m+floor((m+1)/182). Integer rounding is negligible; the error-strip argument requires no monotonic switch within it. Transfers: Collatz mask584 radius cliff; Gilbreath laminar quota cutoff; Habiro fixed-field jump. This optimizes an explicit public proof height, not an absolute shtuka construction.
