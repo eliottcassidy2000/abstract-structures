@@ -1,0 +1,3 @@
+# Intermediate feasibility prunes translation labels
+
+[Case: 24-cell to tesseract](https://github.com/eliottcassidy2000/math/blob/311a3347b5aa0d5146b3158623331a3245f08767/research/heraclitus-mondrian-24-cell-240-translations.md). An additive register of net shifts forgets whether a trajectory passed through every required chamber. Attach each partial sum to its original-position window and intersect these pullbacks. In this example they are axis boxes against an ℓ¹ ball, so feasibility reduces to summed distances to an interval. This is an exact necessary geometric filter; it does not by itself recover actual fold cells.
