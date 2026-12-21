@@ -1,0 +1,24 @@
+# A rank-six seven-probe tensor could have no symmetry of order three or five
+
+**Scope.** Simultaneous linear symmetries of the three tensor legs, preserving the legs individually. The unrestricted rank-six existence question remains open.
+
+The [three kernel matchings](https://github.com/eliottcassidy2000/math/blob/ae1b4f12469980589fc959d729bd2af9e642e33c/research/euclid-tower-rank-six-probes-bilinear-kernel-permutations.md) and [DDHO interpretation](https://github.com/eliottcassidy2000/math/blob/0835309e0201e64684c1b7d83c411c88c3211230/research/shannon-tower-maximal-uniform-bank-ddho-and-cyclic-symmetry-obstruction.md) give three six-dimensional binary spaces V,X,Y and a trilinear scalar tensor. Contracting in any nonzero vector on any one leg gives corank one on the other two legs. For each pair of legs there is a bijection between their nonzero vectors obtained by taking the unique nonzero kernel partner. These bijections commute with every leg-preserving symmetry.
+
+## Fixed-space descent
+
+For a symmetry of odd order, the kernel bijections imply equal fixed-space dimensions f on all three legs. In a contraction at a fixed nonzero vector, decompose each remaining leg into its fixed and moving spaces. Since the pairing is invariant, mixed blocks vanish: averaging the moving argument over its cyclic orbit is zero. The only radical on each side is the one-dimensional kernel partner, which is fixed by equivariance. Consequently the fixed-to-fixed contraction has precisely corank one. The kernel matchings also restrict to bijections on the fixed spaces. In particular when f>0 the fixed tensor satisfies the same corank-one and kernel-bijection conditions in dimension f.
+
+For f=2 this is impossible: each kernel matching on the three nonzero binary vectors extends linearly, since their sum is zero. Identify two legs by the matching. Then contracting on the third leg produces alternating forms on the identified four-element space, hence even rank, not rank one.
+
+For f=4, the graphs of the fixed pencil would be a rank-four doubly dual hyperoval in dimension eight. Differences are slices at the difference of the two parameter vectors, hence corank one. The two kernel bijections exclude triple intersections of the graphs and of their transposed graphs, respectively. Two distinct slice images are distinct hyperplanes, so the graphs span the full dimension eight. This contradicts [Dempwolff and Reifart's rank-four classification, Theorem 1.1(b) and Remark 4.1(f)](https://www.researchgate.net/publication/299276812_On_dual_hyperovals_of_rank_4_over_F2). This step uses the published rank-four census, not a rank-six classification.
+
+## Order restrictions
+
+- Nontrivial order three leaves common fixed dimension 0, 2, or 4: the only nontrivial simple binary block has dimension two. Dimensions 2 and 4 are excluded as above. For dimension zero each leg is independently conjugate to multiplication by a primitive cube root on F_64, since each is a sum of three copies of the same simple module. The [scalar order-three obstruction](https://github.com/eliottcassidy2000/math/blob/fd74c40db460044baa1fb3f0e315548abe2a31d1/research/hadamard-rank-six-probes-no-three-cycle-covariant-pencil.md) applies in those charts, converting the third leg to the dual output space as necessary.
+- Nontrivial order five leaves exactly two fixed dimensions: the only nontrivial simple block has dimension four. Fixed-space descent rules it out.
+- Since a symmetry trivial on any one leg is trivial on all (kernel equivariance), the symmetry group embeds in GL_6(2) on each leg. Cauchy's theorem shows its order has no prime divisors other than 2, 7, and 31. This does not assert that symmetries of order seven or 31 exist.
+
+## Three archive inputs
+- [Pell-conic factor compiler](https://github.com/eliottcassidy2000/math/blob/3c1ee9154789dc4175cc0abc2360771e465308ec/01-canon/theorems/THM-3570-universal-pell-conic-target-graph-factor-compiler.md): an invariant reduction leaves a smaller object that still has to meet the full original incidence test; restricting to fixed vectors is useful only because the kernel bijections descend.
+- [Metacyclic Schur defects](https://github.com/eliottcassidy2000/math/blob/ed2aad71466e31b9c7cc421dd2121a771c797615/research/scalar-metacyclic-inversion-power-two-complement-schur-spectrum.md): different primary components can carry different obstructions even while scalar ranks agree. Here irreducible block sizes force a specific fixed rank to inspect.
+- [Fano incidence board](https://github.com/eliottcassidy2000/math/blob/eaad1ba816c75d9b7e173a196e0fb7edc8f614e8/05-knowledge/results/fano_hamming_forbidden.out): the three nonzero vectors of a binary two-space are a projective line; all point permutations are linear there. This is exactly why the rank-two restriction loses immediately.
