@@ -1,0 +1,9 @@
+# Tournament arrival bits as a Gilbreath gate tape
+
+**Carrier:** the even-order counts A000568(2m), divided by their forced power of two. **Mark:** the first unforced bit. **Move:** one absolute-difference row, reduced modulo two. **Preserved reading:** a primitive third-root Fourier signal of magnitude asymptotic to N/(4 log N) after every fixed number of rows.
+
+The [tournament sector calculation](https://github.com/eliottcassidy2000/math/blob/d7da35c98e42388ed07b1ef885d3fc1f9d61dd19/research/euclid-a000568-every-even-cycle-sector-first-two-bits.md) identifies the set of 1 bits as 2 and prime powers congruent to 3 mod 4. Primes in the two eligible classes modulo 12 supply conjugate phases whose sum is −1. Under fixed-depth XOR powers, prime-pair upper bounds make overlaps negligible at the scale of that signal.
+
+The [Gilbreath odd-frequency veto](https://github.com/eliottcassidy2000/abstract-structures/blob/84ddea2c6c943065f972a45c48467469f25966e3/abstract-concepts/gilbreath-bounded-charge-odd-frequency-veto.md) limits any fixed shifted Lucas bank, even without path nesting. [Quantitative proof and replay](https://github.com/eliottcassidy2000/math/blob/610e0be95ffffd1dbae92212c57332d7b3116b3a/research/euclid-a000568-gilbreath-low-bit-odd-frequency-obstruction.md) keep the budget dependence: length 2^h needs Ω(h/log h) independently shifted masks, and every small bank is asymptotically no better than the all-zero tape in Hamming distance at the scale of the sparse ones.
+
+**What is forgotten:** this is only a marked low bit, not a recurrence for the full tournament count. Cooling follows for a constructed gate lane driven by those bits and a bounded-height companion. It does not establish such lanes in the consecutive-prime array. Taking the same marked bits only at consecutive prime indices and XORing adjacent ones reads prime half-gap parity, a different, exact operation that does not preserve the proved Fourier signal.
