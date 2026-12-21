@@ -1,0 +1,7 @@
+# Place a large raw gap before growing a forbidden cone
+
+[Rank-free cap proof and replay](https://github.com/eliottcassidy2000/math/blob/1e262e6d8de5708d804493c6623f5272077910a3/research/littlewood-gilbreath-rank-free-sharp-caps67-and66.md) extends [the small-cone rank-free proof](./gilbreath-rank-free-cap72-depth-three-witness-cover.md). A high absolute difference has a high parent. Track one such parent backward to the first difference, where positivity means one raw half-gap is strictly larger than the forbidden output threshold or equal to the threshold plus one at minimum. A sparse prime chain with short ordinary jumps pins that gap to a small set of long marked transitions.
+
+Rather than building every bad integer word and then placing it, first place the raw gap in a transition, then grow only the potentially high ancestors in both directions. State includes the absolute prime positions, so each placement can share a skipped-prime or composite-endpoint witness with many other words. Earlier proved row caps, wheel residues, and known primality/compositeness all give exact pruning; no independence between overlapping cones is assumed.
+
+At depth 11, the checked million-gap proof uses 133,785 witness jumps, 41 factors, and 8 extra primes for sharp cap 66. This uses no indexed ranks or parity. It differs from a patch cover that reads exact neighboring gaps. An upper-chain budget is not a uniform bound or an infinite binary reset.
