@@ -1,0 +1,7 @@
+# Deleted tensor cell versus its projected curvature
+
+A product board and its projected index histogram carry different information. For two shores the rank-one indicator pushes forward to `(1+z^d) A(z)`. With one missing cell the observed interval polynomial is repaired by **one monomial**. Reduction modulo `1+z^d` is a signed residue-chain test: the interval contributes ±1 on exactly the chains with odd length, so exactly one chain can be odd. In particular `d divides n−1 or n+1` for an odd observed length n (write n=qd+r; the number of odd chains is r if q is even and d−r if q is odd).
+
+The monomial tells which projected index had an extra cell, but at an internal collision it does not identify the occurrence retained. Carry that binary mark separately. It shifts the location of a single repeated column label by one place; after absolute differencing, the row records two pulses two positions apart, clipped by the endpoints. A larger integral shore separation quantizes the curvatures and forbids a nonzero binary trace even though the projection may still overlap.
+
+See the [all-width proof, prime witnesses, and conditional prime realization](https://github.com/eliottcassidy2000/math/blob/603039abd00091da0975e721c871649c5956da3c/research/nemenyi-gilbreath-one-cell-tensor-defect-all-two-shore-widths.md). This is a two-column product phenomenon, not a classification of three-column grids or a general prime gap bound.
