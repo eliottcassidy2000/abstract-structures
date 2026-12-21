@@ -5,3 +5,9 @@
 ## Exact multiplicity has a separate area law
 
 [Rank-saturation area law and projective constructions](https://github.com/eliottcassidy2000/math/blob/1a8086e97455da442f5f3ebd1ba52a013fc11782/research/littlewood-gilbreath-crown-port-area-and-projective-restriction.md). For exact q copies and exactly n ports, the two list sizes of every port have product q(n-1). If n-1 is prime and q>=2, disjoint lists cannot realize that product. This closes the 14-label exact-two case at 15 with two independent upper constructions, and applies to composite q as well. Projective-plane line/complement ports give saturated q-fold crowns; deleting a point gives exact n+1 when the remaining n has prime predecessor. For a nonsaturated cut, the diagonal of the complementary projection records each port's signed area defect. These are formal cut statements, not prime-side recurrences.
+
+## Odd cyclic and twisted generators
+
+[All-dimensional odd abelian rigidity](https://github.com/eliottcassidy2000/math/blob/9079faa648b93f32bbd09ad1e8388dcb25648008/research/littlewood-gilbreath-odd-crown-cube-all-rail-rigidity-and-stabilizers.md) forces the named factors of a hypercube seed to be independent. Peeling an odd cyclic factor makes its overlap a period of a signed register of total mass one; hence the overlap is trivial. Difference multiplicities distinguish signed generators, translated seed sets, and affine stabilizers.
+
+[The noncommuting ordered factorization](https://github.com/eliottcassidy2000/math/blob/f1fe14f586e565bd2a8e2bcb9fa2f7dddd69a503/research/littlewood-gilbreath-noncommuting-crown-rails-order21.md) replaces independence by an exact ordered product for two cyclic subgroups of an odd group. On the order-21 semidirect product, swapping rails changes the relative directions in the two quotient layers, giving inequivalent affine seed orbits and 42 translation classes. These are count-preserving arithmetic charts, not claims about prime realization.
