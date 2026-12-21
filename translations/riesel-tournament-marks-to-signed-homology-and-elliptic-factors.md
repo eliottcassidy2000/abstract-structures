@@ -1,0 +1,7 @@
+# From Riesel tournament marks to signed homology and elliptic factors
+
+[Proof on math/main](https://github.com/eliottcassidy2000/math/blob/6155f0695a3d535921374e8887f8be8ddf583fb3/research/heraclitus-riesel-petersen-five-clock-simple-jacobian-and-24-phase-prym.md) · [Finite phase topologies](https://github.com/eliottcassidy2000/math/commit/feb9f874cb8f169a2e747e59ecec24b7e24fdcb2) · [24-phase rotation census](https://github.com/eliottcassidy2000/math/commit/f717485f397ee42fd9c0811b4d3b70a12337300f)
+
+- **Exact geometric transfer:** disjoint tournament arcs in the five-phase chart give Petersen. An orientable rotation that retains the full fivefold clock forces genus two and a triple branch pattern. Its curve has simple Jacobian. The 24-phase opposite-port rotation instead gives a free triple cover; two reflection quotients produce the same elliptic factor twice in its Prym up to isogeny.
+- **What symmetry forgets:** the signed and orientation-preserving deck groups collapse to the same abstract automorphism group, but the rational first-homology invariant dimensions are two and four. The 15-phase topology spectrum is a separate example of forgetting named guard reads; the lattice of point partitions is not a lattice of surface coverings.
+- **What geometry does not transfer:** the square-grid torus gives knot slope (5,24) only after an ambient frame is specified. A Mondrian equal-area layout needs its own metric certificate, and a Frobenius or BSD comparison would need a specified arithmetic curve. Neither is supplied by the surface construction.
