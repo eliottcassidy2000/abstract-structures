@@ -14,6 +14,8 @@ Open alongside the older [ordinary-Aut compiler atlas](kaczynski-ordinary-aut-ch
 
 | G08. All-order tensor stabilizer | On the previous-precision kernel divide the translation discrepancy by the corresponding power of two. Its top Boolean coefficient is linear; kill it and descend. The full integer kernel is one potential per live run and arbitrary signs on dead gates. | [All-order rank and live-run gauge](https://github.com/eliottcassidy2000/math/blob/e1b630ef55cde0fab37278c07ff76eff9ddd6672/research/gilbreath-all-order-signed-tensor-stabilizer-and-live-run-gauge.md). Formal independent sign model; depth24 complete wall mod16 already equals integer rank296. |
 
+| G09. Planar gauge code and physical locality | The live-run potential is the cut space of a planar multigraph; optimal physical fixed bank decomposes into loops, parallel cycles and a terminal MST. A full face bank realizes distance two at exact physical cost 2L and query count r+1. | [Planar cycle bank](https://github.com/eliottcassidy2000/math/blob/4e966012f53cc5cc84969041dc0cec06c16e6df2/research/gilbreath-integer-live-run-planar-cycle-bank-optimal-physical-cost.md). Formal signed model only. |
+
 ## Cross-problem use
 - Relay network: a local ideal gives an endpoint marginal; a polynomial overlap or exact pair tensor tracks the *same* comparison gate, and a virtual filling identifies nonlocal dependence.
 - Absolute shtuka: the difference between equal reduction charts and a nonzero integral gauge is concrete and robust. An additional arithmetic constraint can fix the required read without recovering the full integer object.
