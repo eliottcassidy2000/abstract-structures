@@ -1,0 +1,9 @@
+# Rank-six border: relative matching and field compression
+
+**Two distinct matchings.** For a constant-corank-one trilinear form, k(v) and l(v) are the two null partners of one address. The cofactor sum constrains the relative permutation l∘k⁻¹. It does not automatically constrain the intrinsic matching from the other contraction. A tested rank-three example separates them. Thus a cyclic leg permutation cannot be ruled out by labeling the third intrinsic edge with the relative map's degree. A passing rank-six bank does rule out every transposition; a cyclic permutation, if present, straightens by chart transport. [Corrected proof](https://github.com/eliottcassidy2000/math/blob/5af7a3d6956be3850ba7fac4dc84e037f1180f78/research/littlewood-rank-six-seven-probe-no-leg-permuting-symmetry.md).
+
+**Compression read.** A 5×5 compression reads the product of two specific binary null coordinates. Both are balanced off the common zero and their product is a degree-five minor, so the count of invertible addresses is even, nonzero, and at most 32. This converts an invariant of the marked rank-one seam into a quick filter on asymmetric candidates.
+
+**Sharp application to a seed family.** If a five-dimensional address hyperplane carries multiplication by F₃₂ in the compression, it already consumes 31 invertible addresses. The other half must contribute exactly one. Hence the extra slice must have distinct ratios R(x)/x on the 31 nonzero x. The four normal forms in this finite field then contradict the outer border receipt by Boolean degree. The whole corner need not share any symmetry. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/f6cf950a48317b87d544ee26e5c4020bba44581b/research/littlewood-rank-six-asymmetric-search-no-field-compression-hyperplane.md).
+
+**Scope.** Ordinary cyclic and fully asymmetric witnesses remain open. These are finite tensor tests, not a reduction from machine halting.
