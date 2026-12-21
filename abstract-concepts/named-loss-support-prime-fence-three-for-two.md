@@ -1,0 +1,5 @@
+# Named loss support for finite multi-row exchanges
+
+**Exact finite.** In a cover with one choice per prime, label each hole by the set of prime names covering it. For a deleted block D, the loss set is precisely uncovered holes together with labels contained in D. Replacement rows need only cover this loss set up to the singleton budget. Any class covering at least two loss sites uses a divisor of their difference; the unrestricted replacement-prime search therefore reduces to a finite bank plus generic singletons. The three-for-two union test is a genuine integral-choice test, not a fractional capacity argument.
+
+On the Gilbreath row-238 rephased fence, two two-for-one exchanges and one three-for-two exchange attain 109 paid prime classes. Scope: composite fence for the 515 rigid holes, not actual simultaneous primality of the 240 marks. [Proof and verifier](https://github.com/eliottcassidy2000/math/blob/1436eeb8247a950a5bcb06fe78124cc1eb88cbeb/research/shannon-gilbreath-row238-109-prime-three-for-two.md).
