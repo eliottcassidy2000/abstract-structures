@@ -1,0 +1,5 @@
+# The odd part controls the shape of a gapped Pascal carrier
+
+For even retained width S=gQ with g its lowest set bit, an exchange strip splits by residue modulo g and delegates each residue to a short strip at odd width Q. The physical gap cannot exceed S, so each representative block has at most Q columns. Four rounding cuts form at most five interval types per exchange strip. Base membership requires extra rounding cuts from paired first crossings; it is not inferred from exchange ranks alone. The crossings are indexed by the submasks of S and there are exactly as many base marks, regardless of the gaps.
+
+This is a marked direct-sum compression: residue multiplicities count equal block shapes, while the independently transported primitive decides whether to add the base direction. It extends the dyadic crossing rule and preserves only parity, not the integer omission height. [Proof and literal replay](https://github.com/eliottcassidy2000/math/blob/c5bcd781e1b4a29045a8e6c58aac5bc41228aba6/research/lagrange-gilbreath-gapped-even-retained-residue-strip-compression.md).
