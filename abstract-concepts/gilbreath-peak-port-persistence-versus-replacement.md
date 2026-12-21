@@ -1,0 +1,5 @@
+# Named state loss is not reconstructed cut width
+
+[Proof and checked replay](https://github.com/eliottcassidy2000/math/blob/8b84f716ce392f85a38b047dc5a44b031ac5b135/research/fermat-gilbreath-peak-no-single-port-can-be-deleted.md). A single accepted pair with intersection {s} forces a named port s against deletion. At the first width-2359 cut in row 19 of the 2909-wheel window 967754..968226, every old port has such a pair. Obtain these witnesses by starting at the rare named states and rereading each resulting prefix through the whole NFA; enumerate the short right shore exactly. A root-started sample grossly underrepresents the addresses.
+
+This is consistent with identifying compatible old ports or replacing cut states altogether. On the smaller actual 14-port seam the costs are 13 by deletion only, 11 by merging or deleting then merging, 9 by arbitrary replacement. A separate positive synthetic seam gives 3 deleting only, 3 merging only, and 2 by combining them, repeated as 3t versus 2t on disjoint copies. The full wheel cutoff is a different task; no global conjecture is proved.
