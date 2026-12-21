@@ -1,0 +1,5 @@
+# Exact rotating e=2 ordinary first complete rung
+
+[Proof and 100,000-case replay](https://github.com/eliottcassidy2000/math/blob/main/research/shannon-perfect-rotation-e2-first-complete-rung-exact.md).
+
+First centerless is T+2 but last scalar block L1 is not the full affine group F. At T+3 the actual bank is J×(F^T⋊P_T). Its orbit counts indexed by size 2^i are c_i=max(0,floor((T−i)/2^i))−2max(0,floor((T−i−1)/2^(i+1))). Subsequent normalizers carry in parallel without depositing. Each initial 2 emits once; successive original 1 digits transmit that carry, while 0 and 2 stop it. If δ is the maximum 1+run of consecutive 1 digits above a 2 (zero if none), the first complete rung is exactly T+3+δ. Final permutation group is product of Sylow-2 groups on distinct binary place-value blocks of T. The delay is maximal on powers of two, absent on one less than a power of two. Corrects the last-block delay in the earlier timer. p≥5, e=2 only. This is a complete ordinary timer, not halting universality.
