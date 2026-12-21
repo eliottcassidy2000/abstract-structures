@@ -1,0 +1,5 @@
+# Arbitrary invariant marks and cyclic norm lifting
+
+**Exact in characteristic p.** For q=p^a, nilpotent action D on B and output Jordan block of length r, the cyclic norm image consists precisely of module maps killing ker D^(q−r). An invariant marked submodule S may be nonsemisimple. The extra norm payoff from freeing a correction on S while requiring its q-th power to vanish there is canonically dual to (S∩D^(q−r)B)/D^(q−r)S. The snake lemma identifies the quotient of the two observation kernels. Sum over output blocks; the dimension depends on the Jordan shapes B,S,B/S, but membership of a named obstruction depends on the actual submodule.
+
+This recovers the socle fixed-mark rule q−l<r<q and gives exact solution counts without any simultaneous Jordan basis assumption. [Proof, 10,822 binary checks, archive bridges](https://github.com/eliottcassidy2000/math/blob/5f135c9938706fc8d8c1e2c3baf902892dbebb61/research/shannon-tower-arbitrary-invariant-mark-norm-defect-snake-lemma.md). Scope: finite linear lifts, not the existence of a nontrivial automorphism-tower cycle.
