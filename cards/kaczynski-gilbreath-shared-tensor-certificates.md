@@ -73,6 +73,9 @@ Open alongside the older [ordinary-Aut compiler atlas](kaczynski-ordinary-aut-ch
 
 | G49. Wheel-compatible marked difference lattice | Exact raw gap difference module is the incidence chain with rank-specific gcd weights. At wheel2203 next-bit affine rank61511, not97324; complete prime valuation census. | [Proof](https://github.com/eliottcassidy2000/math/blob/53885a4235cb74e732d5e58f9fb12d5d6ce06669/research/gilbreath-wheel-compatible-marked-difference-lattice.md) |
 
+| G50. Conditional precision spectrum | All physical pairwise valuation levels (not just gcd) determine same-lower-chart differences; actual mod256 reconstruction after 86604 fixed-stage bit reads. | [Proof](https://github.com/eliottcassidy2000/math/blob/5878d0f7b0a47651c77547f8f0050a4dc87b3574/research/gilbreath-wheel-conditional-raw-precision-optimal-bit-bank.md) |
+| G51. Folded NFA affine-coboundary transfer | One suffix potential per state generates the exact feasible difference hull. Actual joint bit rank156→228→0 across hard 518-gap window; cross-plane constraints counted. | [Proof](https://github.com/eliottcassidy2000/math/blob/355e7aeedd5b479b85a4d43716bc384004fd27d9/research/gilbreath-wheel-folded-nfa-exact-affine-rank.md) |
+
 ## Cross-problem use
 - Relay network: a local ideal gives an endpoint marginal; a polynomial overlap or exact pair tensor tracks the *same* comparison gate, and a virtual filling identifies nonlocal dependence.
 - Absolute shtuka: the difference between equal reduction charts and a nonzero integral gauge is concrete and robust. An additional arithmetic constraint can fix the required read without recovering the full integer object.
