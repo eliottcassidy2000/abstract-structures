@@ -1,0 +1,7 @@
+# Repeated Pascal seams: balance pays for the worst boundary
+
+**Carrier.** Local binary Pascal difference at distance M−c, M dyadic, with physical Hamming weight. Differentiate c times to retain step-M paths, then group paths by the same signature mod the least dyadic d≥c. Preserve the path lengths, not just the set of signatures.
+
+**Exact transfer.** When M≥2d, at least two representatives per occupied class exist once the window reaches M. Their unit-cost imbalances cannot improve the worst syndrome: in the exceptional even/odd pair, min(2e,1+2f)≤e+f for integral deficits. Thus the radius is the sum of the smaller balanced path weights plus the covering radius of the folded 0/1 seam. A class with an even path is free. If all paths are odd and c=d−1, the seam contributes d/2. [Proof and 693 window checks](https://github.com/eliottcassidy2000/math/blob/0446195325e1c4ffb19b74d50440d2237b30daf3/research/weil-gilbreath-repeated-seam-exact-covering-radius.md).
+
+**Comparison.** The [repeated-window crossing](pascal-repeated-window-pair-covering-radius.md) trades a mismatch against a constraint. [One-sided Riesel guards](riesel-guard-coverage-one-sided-topology-and-towers.md) show why identical signatures alone are not the whole story: the representative options can alter the retained structure. In the Pascal case the added even path changes a common signature from paid to free. The formula describes an optimistic local charge; transferring it to the actual prime tape requires a separate argument.
