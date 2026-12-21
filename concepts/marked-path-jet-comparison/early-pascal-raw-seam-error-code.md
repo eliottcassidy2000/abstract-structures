@@ -1,0 +1,3 @@
+# Early Pascal probes distinguish the hidden raw word
+
+The output shadow is a quotient, whereas an early probe family can be a fault-correcting code for the full source. Singletons and pairs amount to a grounded cut metric; at depth three a wider Pascal mask bypasses the grounded graph budget. Carrier: six independent realized prime-residue bits and independently faultable named cells. Exact budget ten with one wrong report; a systematic ten-read bank first needs depth five. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/d53668f4d3d8d6da364f4656059f16f2c6d78391/research/heraclitus-gilbreath-full-raw-seam-ten-read-early-depth-code.md). No claim about prime magnitudes or infinite leading ones.
