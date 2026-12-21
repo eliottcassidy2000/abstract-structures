@@ -1,0 +1,7 @@
+# Exact communication from Ferrers thresholds
+
+A public-output deterministic protocol partitions its split input space into monochromatic rectangles. A bit of output therefore need not cost a bit to compute. When each row is a suffix step function, the sum of the ranks of the one-indicator and zero-indicator matrices is exactly the leaf count: a mixed cut contributes two leaves, a constant cut one. Distinct nonzero nested suffixes and prefixes are independently triangular over any field.
+
+For a vector of independent comparisons, the indicator matrices tensor and the rank sums multiply. The matching protocol encodes the tuple of row types with a prefix length shortened by the number of mixed cuts, then sends one answer per mixed cut. This is an exact public-output statement, not a lower bound for randomized, one-sided, or XOR-only protocols.
+
+[Chan–Pak example and replay](https://github.com/eliottcassidy2000/math/blob/82af9a5bca2e1778c401b3b9bd23a8c5131e1617/research/nemenyi-chan-pak-threshold-communication-rank-product.md): an endpoint-gap threshold on the one-apex chart requires 25 communicated bits at the checked width despite having one output bit. Compare the separate [rank-approximate linear exchange](https://github.com/openai/math/blob/main/preprints/The-Tate-conjecture-for-divisors-in-positive-characteristic-December-19-2026/build/main.tex) in the proposed proof of Tate for divisors. There the forbidden resource is asymptotic tensor cost, not a classical rectangle budget.
