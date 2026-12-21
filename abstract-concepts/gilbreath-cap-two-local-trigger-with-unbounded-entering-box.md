@@ -1,0 +1,5 @@
+# A binary phase can start on the old side only
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/c391276b9a148f8a2c66727678c9d2063afc2f11/research/fermat-gilbreath-cap-two-223-ending-hybrid.md). Preserve two independent marks: the old-side cap 2, and an upper bound U on the newly entering cell, which need not be 2. The first observed odd driver proves a strict seed in the nested old-side support and makes all later drivers binary. A total of max(1,U−1) observed ones certifies entry and persistence. Measure the shared source labels once, not once per logical register.
+
+The million-gap box cut at row 144 and a dyadic stride-32 tail use exactly 82 tail labels and 223 combined labels (146+82−5), compared with 225 at row 146. Contiguous costs 221 including the entering parity. If the new cell independently has cap 2, one odd driver suffices; the converse does not follow from an old-side slice. This remains a finite benchmark, not a proof of cap-two recurrence on prime gaps.
