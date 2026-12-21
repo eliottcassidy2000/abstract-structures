@@ -21,3 +21,13 @@ Why not simply allow a low-rank error in that argument? Take Ω=Σ e_i⊗f_i and
 A restricted robust version is elementary. If the candidate operator preserves a *single* direct-sum decomposition of A into blocks of dimension at most d, choose a union U of blocks of dimension within d of N/2 and its complementary union V. Restrict the input to U⊗V (identifying the second copy with A) and project the output to V⊗U. The block-preserving operator is zero there and exchange is an isomorphism. Their ordinary rank distance is at least dim(U)dim(V)/N², approaching 1/4 if d=o(N). This does not handle compositions with differing decompositions, arbitrary local interleavings, or Zariski closure, all allowed in the manuscript.
 
 In the tournament research, exact continuation rank is a useful upper bound on the size of a linear register, not a bound on exact bits, and not by itself an obstruction to the existence of a tournament. A Tate-style proof would need a specific counterexample to force a forbidden compression for a specified decoder with a specified error model.
+
+## Sharp ordinary-rank distance for one common decomposition
+
+The previous 1/4 bound for a single preserved decomposition can be improved to an exact formula. Let A=⊕V_i, let B be the identified copy of A, put d_i=dim V_i and N=Σd_i, and let S be exchange. Among *all* operators P preserving every V_i⊗B,
+
+    min rank(S−P) = Σ_(i<j) d_i d_j = (N²−Σ_i d_i²)/2.
+
+This is valid over every field. Restrict the input to U=⊕_(i<j) V_i⊗V_j and project the output onto W=⊕_(i>j) V_i⊗V_j. With W identified back with U via S, the S part becomes the identity. Any P term surviving the projection sends source (i,j) into (i,k) with k<i, which exchange identifies with (k,i). The first index strictly drops. Thus the projected P term is nilpotent, so the projected difference is invertible on U. This gives the lower bound. For equality choose P to agree with S on all V_i⊗V_i and to act as the identity on the off-diagonal ordered pairs. Each unordered pair then contributes exactly d_i d_j to the rank, including in characteristic two.
+
+In particular the minimum relative-rank error approaches **1/2**, not merely 1/4, when max d_i=o(N). This is still a *common invariant decomposition* result; it does not allow interleaved local maps that change that decomposition or the general successive block model of the Tate paper. For the complementary transcript-rectangle argument on classical permutation maps, see the [classical swap audit](https://github.com/eliottcassidy2000/math/blob/b66796d70b3b6eda6341f4fd6635c143d775ef8c/research/erdos-tate-swap-classical-rectangle-rank-distance.md).
