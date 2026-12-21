@@ -1,0 +1,5 @@
+# Noncommuting primitive anchor scalar address
+
+[Proof and construction](https://github.com/eliottcassidy2000/math/blob/c4a70ce80ecde1e508bafcdbfda15406fee4197b/research/shannon-chan-pak-primitive-anchor-binary-address-finite-prime-avoidance.md).
+
+Nine empty gaps followed by an even positive gap t gives M_t=[[193,230],[2^t·230,2^t·274]], determinant −18·2^t. Mod 3 it is rank one with nonzero trace; the state from an odd initial gap stays on the (1,2) line. At 2 the first coordinate is odd and for all p>=5 matrices invertible. Thus arbitrary sequences preserve gcd(A,P)=1. One final empty gap reads Y=A+2P and removes determinant primes 2,3 from the scalar. Designated binary choices t=L_j or L_j+R at increasing even L_j give the exact address law v2(Y−Y′)=L_j+2 at first differing j. Common baseline superblocks synchronize modulo arbitrary finite prime banks without erasing this address. Constructively 2^J distinct rough strong-tournament counts of height exp(O(J²)); not full coverage. Contrasts with commutative terminal padding and rational rank-one divisor resets. Transfers: Fermat first-difference clocks, Nim39 edit mass, Gilbreath Lucas checksum.
