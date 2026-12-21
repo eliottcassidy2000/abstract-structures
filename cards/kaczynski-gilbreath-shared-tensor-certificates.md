@@ -82,6 +82,8 @@ Open alongside the older [ordinary-Aut compiler atlas](kaczynski-ordinary-aut-ch
 
 | G54. Complementary-plane code obstruction | Two independent triangles force a linear four-space; Fourier inversion classifies all 35 marked [12,4,6] codes, residual clique9 forces extra width. Exact two-lie late costs12,12,9,5. | [Proof](https://github.com/eliottcassidy2000/math/blob/2351e6bc1c8a26da74b8804a181f9db67a8dcf45/research/gilbreath-two-lie-banks-complementary-plane-obstruction.md) |
 
+| G55. 3→5 column grammar and four-lie bank | Even dimension4 length4m codes classified by weighted zero-XOR multisets; m3 triangle, m5 triangle+two on/off or rank4 five-circuit. Exact four-lie costs19,16,9 at155/160/165. | [Proof](https://github.com/eliottcassidy2000/math/blob/08cf01e5d0d14acb12597f4eeb0961eb2cee9f92/research/gilbreath-four-lie-five-circuit-column-grammar.md) |
+
 ## Cross-problem use
 - Relay network: a local ideal gives an endpoint marginal; a polynomial overlap or exact pair tensor tracks the *same* comparison gate, and a virtual filling identifies nonlocal dependence.
 - Absolute shtuka: the difference between equal reduction charts and a nonzero integral gauge is concrete and robust. An additional arithmetic constraint can fix the required read without recovering the full integer object.
