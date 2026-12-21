@@ -16,6 +16,8 @@ Open alongside the older [ordinary-Aut compiler atlas](kaczynski-ordinary-aut-ch
 
 | G09. Planar gauge code and physical locality | The live-run potential is the cut space of a planar multigraph; optimal physical fixed bank decomposes into loops, parallel cycles and a terminal MST. A full face bank realizes distance two at exact physical cost 2L and query count r+1. | [Planar cycle bank](https://github.com/eliottcassidy2000/math/blob/4e966012f53cc5cc84969041dc0cec06c16e6df2/research/gilbreath-integer-live-run-planar-cycle-bank-optimal-physical-cost.md). Formal signed model only. |
 
+| G10. Odd-distance dual contour | Minimum T-join fixes the face parity; injective Gray-contour labels with private subdivision bits and matched short midpoints give exact odd dL+tau physical cost. | [Million-depth dual compiler](https://github.com/eliottcassidy2000/math/blob/a6ca9008d019a5f4c85775cd405454f2199a6772/research/gilbreath-odd-distance-tjoin-sharp-dual-label-compiler-million-depth.md). Cut-invariant formal model; first length-three zero run handled without a fan hypothesis. |
+
 ## Cross-problem use
 - Relay network: a local ideal gives an endpoint marginal; a polynomial overlap or exact pair tensor tracks the *same* comparison gate, and a virtual filling identifies nonlocal dependence.
 - Absolute shtuka: the difference between equal reduction charts and a nonzero integral gauge is concrete and robust. An additional arithmetic constraint can fix the required read without recovering the full integer object.
