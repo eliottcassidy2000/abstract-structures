@@ -1,0 +1,5 @@
+# Named star charge at first width
+
+[Proof and classification](https://github.com/eliottcassidy2000/math/blob/d93eea220cdb34458e3fdadfda4b625f6065292f/research/littlewood-gilbreath-disconnected-all-palettes-star-charge.md). Query terms: Gilbreath, arithmetic tensor, Ferrers staircase, K3,3, component tree, disconnected closure, pure guard, forbidden palette.
+
+In a both-disconnected crown, first width K=2(q−1) leaves no slack. Every forbidden-color class is a star; an off-tree edge with nonpure center consumes one new named coordinate at its leaf. Thus all repeated stars have pure centers on one shore. At maximum the component graph is K_(2,q−1), one pure row and one live row, and the only degrees of freedom are transposition and named color selection. Exact maximum q−1, with 2q binomial(m,q) ordered boards. At m=5, K=8: ten boards with rank 1×4 or its transpose (independent census across 18,884 closures). Beyond first width the same charge absorbs the live extras on one shore. This is a support-table result; it does not guarantee realization by actual primes.
