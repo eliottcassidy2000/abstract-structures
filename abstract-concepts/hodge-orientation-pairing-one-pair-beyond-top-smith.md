@@ -1,0 +1,7 @@
+# One extra tensor pair creates a quarter carry
+
+**Exact.** On an even unimodular lattice of even rank n containing a hyperbolic plane, take tensor degree N=n+2. Pairing products have one Smith factor 2. Orientation times one pairing has coefficient carrier the complete-graph cycle lattice, and its evaluation row lattice is the even-length sublattice; thus it also has one Smith factor 2. The two half-sums are related modulo two by expansion of a zero Pfaffian modulo four. Every saturated orientation-pair reduction is already in the saturated pairing reduction. Reflection separates the two rational spaces but gives one more mixed half-step.
+
+The combined saturation quotient is (Z/2)^o⊕Z/4, o=(N−1)(N−2)/2. At the marked K3 lattice n=12, there are 78 order-two factors and one order-four factor, index 2^80. Direct exact Smith checks in split ranks 2 and 4 give respectively (1,1,2,2,2,4) and fourteen units, ten twos, one four.
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/6376a1d9ea7bc12d5dc88a56a550a166d5060657/research/shannon-hodge-orientation-plus-pairing-degree-fourteen-smith.md). This is Betti tensor saturation; finding an algebraic orientation cycle and saturating its actual integral cycle image are independent geometric questions.
