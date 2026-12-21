@@ -1,0 +1,7 @@
+# Tournament count bits, Gilbreath Pascal, MRB coherent transport
+
+[Exact Walsh dictionary](https://github.com/eliottcassidy2000/math/blob/5a929caa6446ed2bcad65a2c8f5d80629827c6bc/research/shannon-a000568-gilbreath-mrb-coherent-walsh-bank.md): odd-prime v2(T(p))=(p−1)/2, recovering half-gaps by successive differences; normalized second bit gives prime residue mod4. Half-gap parity rows are Pascal powers of XOR, and powers of two reduce to endpoint comparisons. Coherent MRB even radical phase shifts supply corresponding Walsh probes. Fixed higher unsigned correlations rely on prime-pattern conjectures.
+
+[Unconditional signed transport](https://github.com/eliottcassidy2000/math/blob/2814a5bd0b1e9ad748481e1f859d37a428ab1f5b/research/shannon-a000568-signed-gilbreath-mrb-uniform-compact-bank.md): difference of consecutive Pascal parity states yields signed change in {-1,0,1}; one initial bit plus unsigned XOR suffices to reconstruct it. Summation by parts gives uniform reciprocal-prime tail bound at every depth, hence compact parameter image. This is distinct from unsigned correlations.
+
+[Even series transcendence](https://github.com/eliottcassidy2000/math/blob/6b85cdda83da374ce47eeb45f5b0025a445e9a22/research/shannon-a000568-even-bit-formal-transcendence-pascal-invariance.md): leading normalized even-count bit supported on 2 and powers of primes 3 mod4, density ~1/(2log X) obstructs every finite automaton; Christol gives formal F2 transcendence and fixed Pascal-difference invariance. No implication of Gilbreath itself or MRB irrationality.
