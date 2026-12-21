@@ -1,0 +1,22 @@
+# The Moore-57 projective seam canonically determines its completion
+
+This is conditional on the mass-57 equality case in the nearer endpoint, not an existence result. The [doubly resolvable design](https://github.com/eliottcassidy2000/math/blob/8a85ce03fc439e5b88e43846f45e4c27c0673376/research/moore57-projective-plane-seam-resolvable-steiner-343.md) and [seam spectral split](https://github.com/eliottcassidy2000/math/blob/8a85ce03fc439e5b88e43846f45e4c27c0673376/research/moore57-projective-seam-exact-spectrum-and-six-cycles.md) are inputs.
+
+Let C denote adjacency on the 2793 anti-flags, with all labels forgotten. Let E0, E1, Et be its orthogonal spectral projectors onto constants, the -1 eigenspace, and the sum of the two -1 ± sqrt(7) eigenspaces. Let B have rows indexed by the 343 outside sites, columns by anti-flags; let P,L have rows indexed by anti-flags and columns by plane points and lines.
+
+**Recover all intersection tables.** Both right sides below depend only on C and can be evaluated over the rationals by polynomial interpolation (the conjugate plane eigenvalues have the same prescribed projector value):
+    
+    B^T B = 399 E0 + 56 E1.
+    PP^T + LL^T = 98 E0 + (50 I + C) Et.
+
+For the first identity, BB^T = 56I+J on sites, B1 = 57·1, and B^T1 = 7·1. Its centered image is exactly the -1 eigenspace by the spectral split. For the second identity put W=[P L]. On the centered coefficient space the Gram W^TW has blocks 49I and cross blocks -M and -M^T, for plane incidence M; C acts on its image via blocks -I and the same cross blocks. Thus WW^T acts as 50I+C on that plane sector. On constants the row sum is 98; W has no remaining image.
+
+**Recover actual vertices, not just pair counts.** Use off-diagonal ones of the first table to form the line-intersection graph of the residual Steiner design. Its cliques of size at least 44 are concurrent. Indeed for a pairwise-intersecting family of distinct blocks with no common point, each point a lies on at most seven family blocks: take one family block not through a, and each block through a meets it at a different point by pair uniqueness. Fix one family block; all other members meet it, so the total is at most 1+7·6=43. Thus the maximal cliques of size 57 are precisely the full site stars, and membership recovers B up to row permutation.
+
+Off-diagonal ones of the second table form the line graph of the bipartite anti-incidence graph. Its maximal cliques of size 49 are precisely its point and line stars (three pairwise-intersecting edges in a bipartite graph share an endpoint). Reconstruct the anti-incidence graph using one node per star and one edge per anti-flag. It is connected: any two points have a common nonincident line. Its bipartition is determined up to exchange; complementing between shores recovers the missing projective plane incidences. Star membership gives the seam-to-plane edges. The residual sites form an independent set with no edges to the plane. This now recovers all vertices and edges. In particular any automorphism of C extends uniquely to an automorphism of the completion preserving the marked seam set. No claim is made that such C exists; a candidate whose forced clique banks fail immediately has no such completion.
+
+## Archive comparisons
+
+* [Binary Golay centroid](https://github.com/eliottcassidy2000/math/blob/8a85ce03fc439e5b88e43846f45e4c27c0673376/05-knowledge/results/littlewood_golay_centroid_stabilizer_and_paley_tetrahedral_seams_20261212.md): XOR of a cell reconstructs a distinguished coordinate. Here the analogous exact decoder is a maximal intersection clique; no coding-theoretic security claim is involved.
+* [Cubic parity and solid lattices](https://github.com/eliottcassidy2000/math/blob/8a85ce03fc439e5b88e43846f45e4c27c0673376/research/riemann-cubic-parity-petersen-odd-even-metagraph.md): two opposite integral actions survive a common parity stencil. Likewise multiplicities alone do not supply the two projectors; the actual matrix operates in named block coordinates.
+* [Golden-norm Ferrers fibers](https://github.com/eliottcassidy2000/math/blob/999bdb2143261fe24be08d259e186205524ac282/05-knowledge/results/zeckendorf_ferrers_three_carries_and_golden_norm_fibers_20261208.md): conjugate choices survive a common norm. The corresponding precise seam question is which data collapse the exchange of its two shores. The anti-incidence connectedness leaves only global exchange, not a separate swap in each patch.
