@@ -1,0 +1,7 @@
+# A mixed tensor commutator joins quotient factors
+
+Suppose a finite centerless group has two distinct nonabelian simple composition factors, each once, and no nontrivial solvable direct factor. A split into two nontrivial direct factors would send the two corresponding perfect residuals to disjoint factors. The elementwise identity [c,[d,m]]=1 would then hold for every m whenever c and d are from opposite residuals. This is a test, not an assumption about the full group law.
+
+If an abelian normal section carries their tensor action, that double commutator reads the product of the two differences (c−1)⊗(d−1). A pure tensor with both factors moved makes it nonzero. Thus the quotient actions can separate while the full group cannot. A small centralizer of the perfect residual may rule out a solvable direct factor; in the shortest tall example it is either trivial or abelian, and any direct factor inside it would be abelian and therefore central.
+
+[Actual tall ordinary Aut proof and factor check](https://github.com/eliottcassidy2000/math/blob/6033e53ac354bb9b908a40e109375a6650b12c80/research/littlewood-shortest-tall-factor-separation-by-mixed-commutator.md). [First complete rung seven](https://github.com/eliottcassidy2000/math/blob/21d1a77774443c354e5d104d36eafcb9e0107de9/research/hardy-shortest-tall-rotation-first-complete-rung-seven.md). Compare the [Cayley fourth-mark readout](cayley-chart-versus-named-leg-fiber.md): separate two independent labels from two commuting actions, and demand the actual mixed test before declaring a split.
