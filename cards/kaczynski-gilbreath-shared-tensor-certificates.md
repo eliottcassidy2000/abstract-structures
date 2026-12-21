@@ -46,6 +46,8 @@ Open alongside the older [ordinary-Aut compiler atlas](kaczynski-ordinary-aut-ch
 
 | G29. Private three-letter port and central-hole restoration | A 3×2 seam of any asymmetric uniform menu has full rank; for odd D≥7 deleting central (D−1)/2, 2×2 rank=(D+3)/2 versus 3×2 rank D. | [All-height proof](https://github.com/eliottcassidy2000/math/blob/382a061fe688853107278c1a8f0695d02ba43d7a/research/gilbreath-three-letter-private-ports-and-two-letter-rank-drop.md) |
 
+| G30. Min-plus rank-mask witness transport | Optional/include-only/skip-only transitions on compatible count-mask pairs give exact Pareto and multiplicity of unindexed witness banks. | [Forced 25-rank block](https://github.com/eliottcassidy2000/math/blob/e14ed001c047a0daa62bd212d4193297b8717b64/research/gilbreath-unindexed-witness-min-plus-subset-compiler.md): exact rank recognition frontier (12,0),(6,1),(2,2),(0,3); entire block requires ≥8 total; four optimal banks. |
+
 ## Cross-problem use
 - Relay network: a local ideal gives an endpoint marginal; a polynomial overlap or exact pair tensor tracks the *same* comparison gate, and a virtual filling identifies nonlocal dependence.
 - Absolute shtuka: the difference between equal reduction charts and a nonzero integral gauge is concrete and robust. An additional arithmetic constraint can fix the required read without recovering the full integer object.
