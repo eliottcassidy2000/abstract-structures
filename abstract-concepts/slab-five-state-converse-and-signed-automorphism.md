@@ -1,0 +1,9 @@
+# A fixed slab and two exchanged pairs
+
+The [curvature atlas](https://github.com/eliottcassidy2000/abstract-structures/blob/main/concepts/curvature-and-duality/README.md) has a fixed label and one dual pair on the plane, versus a fixed label and two pairs for Platonic solids. The same involution diagram has a concrete geometric refinement and an intrinsic tournament witness; the operations on those carriers are not the same isometry.
+
+- **Geometry.** Cut two reflected strict tetrahedral corners from an odd-site cube. Split each corner into its final triangular layer and its strict interior. Reflection fixes the central slab as a set and swaps the two layer labels and the two interior labels. The coarsening has fiber counts 2,1,2. Centered coordinates transformed by I−J give the slab as an octahedral ball on FCC sites; polarity leads to the cube in reciprocal BCC coordinates. Rhombic dodecahedron and truncated octahedron are the two Voronoi cells, not the shapes of the slab and caps.
+- **Tournament.** Take the five nonstrong, nontransitive five-vertex tournaments. Converse reverses the ordered SCC path. The directed triangle goes at either end or in the middle, and a strong four-core goes at either end. Forget the core type to get the same 2,1,2 placement fibers.
+- **Tower.** The ordinary Aut iterations of all three triangle placements start C3→C2→1, so they do not remember the self-converse mark. Allow all arcs to reverse and the middle placement instead has signed group S3, already complete. The path count gives a different read, 3 vs 5 for the triangle and four-core respectively.
+
+[Proof and archived comparison](https://github.com/eliottcassidy2000/math/blob/a39d43cb4d9d6190bbe3b1801f2f1f6cfd5b9062/research/euclid-slab-fcc-polar-and-five-tournament-converse-towers.md).
