@@ -1,0 +1,3 @@
+# Center-bit collisions require changing marked shores
+
+Carrier: the complete one-apex Ferrers endpoint chart, with retained x and y and a free center bit. A full fiber can be large after forgetting both shore masks, while fixing either shore practically kills cross-center ambiguity. Preserving y reduces exactly to the integer line x+2y=N−2 and yields at most one hit per scale. The smooth position of that line's hit is a dyadic square-root address. Scope: exact finite matching condition; density across scales is conditional on base-two normality. [Pinned derivation and replay](https://github.com/eliottcassidy2000/math/blob/0a99760d98a227b9e86d7c59c0a8705fdd11848a/research/heraclitus-chan-pak-one-apex-center-bit-same-shore-collisions.md).
