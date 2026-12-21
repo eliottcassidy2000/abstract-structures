@@ -1,0 +1,13 @@
+# Sharp mixed-fault depth for the dyadic bank retaining the base phases
+
+The [shifted bank](https://github.com/eliottcassidy2000/abstract-structures/blob/a177b0447e5bef57eac3c17a2a0fc200b778a54e/concepts/marked-path-jet-comparison/gilbreath-dyadic-one-lie-one-erasure-optimal-shifted-bank.md) attains the optimal h+k+1 reports for h=2^k and mixed one-lie/one-erasure repair at relative depth h−2. **That depth is necessary for every fixed bank of that optimal size retaining all h base phases**, not just at h=8. This combines the cyclic transition method in [Euler's one-lie depth theorem](https://github.com/eliottcassidy2000/math/blob/c2b96dbd163d132962f9a3efed35c3e6a03d155b/research/euler-gilbreath-optimal-uniform-dyadic-parity-depth.md) with the extra parity constraint.
+
+The k+1 additional rows must give the h phase addresses minimum Hamming distance two. They therefore fill a maximum independent set of the (k+1)-cube, which must be one parity class: regularity forces the complement to be independent; connectedness fixes the bipartition. In particular all columns are balanced, and all addresses have the same parity.
+
+Any balanced Pascal support on h phases below relative depth h−2 is a translate of a digit-j stripe with j>=1 (the allowed masks have exactly k−1 one-bits, eliminating one digit j via Lucas). A type-j stripe has period 2^(j+1) and exactly h/2^j cyclic transitions. Let n_i count extra probes of type i. Fix a residue class of phases mod 2^j for 1<=j<=k−1. All types i<j are constant on that class, so the 2^(k−j) phases in it must be distinguished by the types i>=j alone, and the latter addresses still have constant parity. A constant-parity binary address with m bits has at most 2^(m−1) possibilities. Consequently
+```
+sum_(i>=j) n_i >= k−j+1   (1<=j<=k−1).
+```
+The total number of stripes is k+1 and n_0=0. Under these tail bounds the maximum transition count is obtained by placing all available probes as low as possible. For k>=3 this means two at type 1, one each at types 2 through k−2, and two at type k−1; for k=2 all three probes are type 1. The count in both cases is 3h/2. Formally one can also obtain this extremum by summing the cumulative lower-index bounds against the successive positive differences in stripe transition counts. But successive phase addresses, including the seam from h−1 back to 0, must differ in at least two columns. Thus the transition count would have to be at least 2h, a contradiction.
+
+The depth conclusion is limited to optimal-size fixed banks with all base reads. It says nothing about the shallowest adaptive bank, banks omitting base positions, or exact integer-height recovery.
