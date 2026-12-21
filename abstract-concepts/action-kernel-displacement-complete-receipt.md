@@ -1,0 +1,7 @@
+# Complete displacement receipts from a joint action kernel
+
+**Exact.** For a marked module extension, compare the *named* maps from the common action kernel into the elementary shears Hom(E,Z), not just their ranks. After the two diagonal actions match, this comparison kills the obstruction on the kernel; any remaining obstruction comes from the joint action quotient.
+
+**When it is complete.** In the repeated-rank automorphism-tower model, the joint quotient is a split product of a center parabolic and the old linear group. An odd Singer cycle and elementary transvection relations show the quotient obstruction vanishes. The full kernel comparison then decides liftability. A two-dimensional linear block retains a sign-character counterexample. [Proof and limitations](https://github.com/eliottcassidy2000/math/blob/dc4d63ff71e3fb7d3cf46bedd73a910edecf57ed/research/lagrange-automorphism-tower-displacement-kernel-complete-lift-test.md).
+
+**Source-first connection.** See [the observation atlas](../cards/kaczynski-observation-gluing-atlas.md), especially the distinction between a rank statistic and named boundary maps. For Rule 90 or marked tournament tiling seams the analogue is to retain the full induced difference map rather than its rank, and then prove a separate theorem eliminating the additional quotient obstruction. No such transfer, Gilbreath proof, or tower recurrence is asserted.
