@@ -80,6 +80,8 @@ Open alongside the older [ordinary-Aut compiler atlas](kaczynski-ordinary-aut-ch
 
 | G53. Nonlinear optimal code as linear physical bank | 20 actual words have four additive circuits, embedded into an optimal (8,20,3) code; depth155 needs8 reads, depth150 needs9. | [Proof](https://github.com/eliottcassidy2000/math/blob/29bb2d6e4fa4749b72d4746ff9d20e94285be6bc/research/gilbreath-folded-fault-bank-eight-nine-exact.md) |
 
+| G54. Complementary-plane code obstruction | Two independent triangles force a linear four-space; Fourier inversion classifies all 35 marked [12,4,6] codes, residual clique9 forces extra width. Exact two-lie late costs12,12,9,5. | [Proof](https://github.com/eliottcassidy2000/math/blob/2351e6bc1c8a26da74b8804a181f9db67a8dcf45/research/gilbreath-two-lie-banks-complementary-plane-obstruction.md) |
+
 ## Cross-problem use
 - Relay network: a local ideal gives an endpoint marginal; a polynomial overlap or exact pair tensor tracks the *same* comparison gate, and a virtual filling identifies nonlocal dependence.
 - Absolute shtuka: the difference between equal reduction charts and a nonzero integral gauge is concrete and robust. An additional arithmetic constraint can fix the required read without recovering the full integer object.
