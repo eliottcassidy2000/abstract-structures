@@ -1,0 +1,7 @@
+# Middle-base rarity and the binary invertibility product
+
+[Exact parity-order banks](https://github.com/eliottcassidy2000/math/blob/1ccde6d4a1f8c3912f5d31b29cd27e5a48c83940/research/lagrange-gilbreath-optimal-parity-banks-base-frequency.md) add a middle base on rare final-order choices. In a dyadic shell choose an odd width uniformly, then choose an optimal bank uniformly at that width. The scaled probability of needing the base tends to C = −Σ log(1−2⁻ʲ). A term comes from the width interval on which one residual power of two is available.
+
+The same factors appear in [the maximal-bank tournament/flag dictionary](https://github.com/eliottcassidy2000/math/blob/88ef55bd5689f51cecd0ff72f699862c42dba011/research/hadamard-gilbreath-maximal-order-bank-tournament-flags.md): filling a binary square matrix one column at a time contributes a factor 1−2⁻ʲ for avoiding the existing span. Thus C is exactly the negative logarithm of the limiting binary-matrix invertibility probability, not that probability itself. The mechanism is a dyadic interval length on one side and a codimension-j linear exclusion on the other. There is no asserted bijection between random banks requiring a base and singular matrices.
+
+Equivalently exp(C) is the Euler partition product at 1/2: expanding factor j as a geometric series chooses a multiplicity for part j. These are exact identities for the constant; none reconstructs the lost integer overflow.
