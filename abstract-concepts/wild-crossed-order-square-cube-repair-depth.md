@@ -1,0 +1,7 @@
+# A power test can enlarge an order in several exact rounds
+
+**Carrier.** A reduced order in a fixed product of normal local rings. Retain coordinate names. In one round adjoin every ambient element whose square and cube already belong to the order and take the generated ring.
+
+**Exact result.** For the wild ternary crossed order, different exponents 3, 4, 5 yield repair depth 2, 3, 3, with successive indices (9,3), (3,3,3), (9,3,3). The first round uses a trace-layer test and can require a mixed scalar sign witness; later rounds halve a valuation threshold, rounding up. The endpoint identifies the three residues but does not normalize away the seam. [Proof](https://github.com/eliottcassidy2000/math/blob/edfe54cc9ddd41538ddb62eb1e70b56774a3a41b/research/weil-hodge-wild-three-seminormalization-saturation-depth.md).
+
+**Distinction.** A conductor-ring nilpotence index tests powers *within a fixed quotient*. This ladder instead changes the order after each round. Relative unit return depth tests yet another mark, which can separate cyclic and noncyclic exponent-four fields even when their repair ladders agree. See the [conductor-seven split card](hodge-conductor-seven-projector-coefficient-seam.md) for a one-round case. No integral cycle-image claim is made.
