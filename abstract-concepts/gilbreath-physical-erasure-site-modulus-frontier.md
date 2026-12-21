@@ -1,0 +1,5 @@
+# Composite residue strength cannot replace a second physical site
+
+For the hundred-panel Gilbreath certificate with one erased location, exact largest moduli for 18, 19 and 20 sites are 244001, 1389 and 463. The 463 floor survives an unlimited number of locations: a concrete wrong tape is detectable below it at only one site. Factoring a composite veto turns it into a union of prime masks at the same site, but cannot turn that union into two independent locations.
+
+[Proof, witness, exact banks](https://github.com/eliottcassidy2000/math/blob/c4dedc3b209103cb6d05b69ce7afda05319842c1/research/shannon-gilbreath-hundred-panels-site-modulus-erasure-frontier.md). Compare [precision friezes](precision-simplex-cycle-frieze-gluing.md), [Petersen ports](petersen-weighted-degree-summary-and-marked-port.md), and [Brier masks](brier-erasure-mask-feedback-packing.md). Finite planted certificate only.
