@@ -1,0 +1,5 @@
+# Ternary 27 and quinary 125: carries are not coordinates
+
+**Graph marks.** The planar degree-two Moore cycle C27 has cyclic critical group. Its conductor-lattice glue separately has depths 3, 2, 2, 1×6 in base three, with the deepest digit read by global sum. Cubic Petersen's five-primary critical group has three depth-one coordinates, while conditional Moore-57 has a cyclic order-125 global-sum read in its eigenlattice quotient. These are different quotients.
+
+**Figurate ports.** The same three ternary input classes each represent every octahedral and shifted tetrahedral port residue mod 27 after one extra source digit. At 125 the two port images coincide, but the octahedral critical branch has a square carry that the tetrahedral branch does not. The 20 Fermat residue phases at this modulus see octahedral ordered pair counts 75, 175, or 300, versus tetrahedral count 25 throughout. [Proof and explicit residues](https://github.com/eliottcassidy2000/math/blob/fe7cfeaeee05b0e4267a89480d0be8b14f3ab49f/research/weil-moore-27-125-spectral-carries-and-pollock-fermat-fibres.md). Local counts are not positive bounded-index representations or primality certificates.
