@@ -1,0 +1,7 @@
+# Regular-circle obstruction to mixed Hodge gluing
+
+**Exact, rational.** In a proposed shared reductive factor, keep the action of the Hodge circle, not merely the names of its complex simple factors. If the circle is trivial on a nonabelian ideal on one side and has a simple spectrum in a faithful realization on the other, that ideal would have to sit inside a diagonal centralizer. So this purported shared rational factor cannot occur.
+
+For [Mumford H¹ versus Dwork invariant primitive cohomology](https://github.com/eliottcassidy2000/math/blob/b1350959c07223c34f7ae99576cff4a7ac913abf/research/gauss-hodge-mumford-dwork-regular-circle-independence.md), the Mumford circle is trivial on two of its three geometric A₁ factors, while the invariant Dwork variation has one Hodge line in each bidegree at all smooth periods. This proves block independence even at special smooth periods. Where both sector-wise algebraic-cycle results apply, external products give the mixed cycles. The rank-five Dwork sextic determinant paired with the two exceptional Mumford directions gives an exact two-dimensional mixed quotient. This does not test the non-invariant summands of arbitrary Dwork hypersurfaces or settle integral saturation.
+
+Compare [the seed atlas](../gauss-atlas.md), linked spectral reads, and the marked Prym comparison: an unordered list of labels cannot replace their linked action, and a split rational invariant space does not specify an integral gluing lattice.
