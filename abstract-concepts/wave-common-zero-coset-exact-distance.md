@@ -1,0 +1,5 @@
+# Common zero cosets dictate scalar fault distance
+
+A bank of m>=4 full-period probes on an even untwisted wave ring has exact scalar distance m if injective, except if it contains a full cyclic coset of size m-1, when the distance is m-1. The zero probes combine via Bezout into an annihilator with gcd g; minimum nonzero trace weight is N/g. The even-index case requires two same-parity marks in the base pattern; the odd-index case one. Multiplying this weight by active-probe count gives the lower bound, and a traveling singleton gives the upper bound.
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/5ff44b929dd97f0e2e596bb4d3f29b2e410ff3f9/research/shannon-untwisted-wave-exact-all-bank-scalar-distance.md). Bridges [torus packets](square-torus-shear-spectral-recovery-late-walks.md), [marked ports](petersen-weighted-degree-summary-and-marked-port.md), [frieze precision gluing](precision-simplex-cycle-frieze-gluing.md). Not a whole-probe fault statement or a prime-gap theorem.
