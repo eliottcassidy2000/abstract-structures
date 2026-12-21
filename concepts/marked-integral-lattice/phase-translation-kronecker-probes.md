@@ -1,0 +1,9 @@
+# Phase-translation unit probes
+
+**Exact mechanism.** On an integral lattice, a family of probes with evaluation matrix the identity forces the marked span to be primitive. A triangular unit matrix suffices as well. This is stronger than a nonzero determinant over a field or the existence of a rational projector.
+
+**Product construction.** If a translated one-coordinate test is a unit at one of the marked states and zero at every other marked state, take the product of those translates across the coordinates. It gives a named Kronecker probe on the full Cartesian block. The proof needs *integer* values and the named phases; orbit counts or reductions modulo only one prime do not suffice.
+
+**Geometric instance.** On the complex Fermat sextic, a rotated Pham cycle tests one of two antipodal ratios in each of three coordinate pairs, and its pairing vanishes on the hyperplane-square class. The eight product probes read the eight planes individually. An untranslated probe reads none of them but pairs by a unit with one pulled-back quadric ruling. The nine-class lattice transports primitively to the pinned smooth complex sextic; the ten-class lattice only transports in the ruling-preserving family. Replacing one ruling by the difference loses a single binary digit. This does not decide the residue lift. [Proof and Gram check](https://github.com/eliottcassidy2000/math/blob/7c2602f3b4744628337b18bbd18991ddb3ecf2a0/research/littlewood-hodge-eight-plane-pham-unit-probes-full-saturation.md).
+
+**Transfer test.** To compare with a tournament or binary tile observation bank, ask for such a diagonalizing certificate over the integers, not just over F₂. For the absolute-shtuka dictionary, an integral test at each local model does not itself construct a global compatible test; retain which transport keeps the observation local system fixed.
