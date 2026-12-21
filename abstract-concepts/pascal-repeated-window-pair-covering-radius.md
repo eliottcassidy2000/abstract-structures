@@ -1,0 +1,7 @@
+# A repeated lane can cost a mismatch without retaining a constraint
+
+**Carrier.** Degree-initial binary Pascal evaluation code, sampled on consecutive time slots. Monomial order and the period must be kept; observing only a time budget loses the fact that some lane reports are repeated.
+
+**Exact move.** Split the period into two halves, write the correction as (a,a⊕v), and pair lane observations. A single pair passes its XOR to v. A doubled report can be made to disagree, costing one mismatch but freeing that lower-dimensional constraint. Thus a period plus m≤h slots has radius m+r(j−h,h−m), where h is half the address period. [Proof, table, and replay](https://github.com/eliottcassidy2000/math/blob/beb562c53ea55abf5963e6a76ff15f88187674bb/research/fermat-gilbreath-pascal-repeated-window-covering-radius.md).
+
+**Failure and transfer.** Having j independent initial reads does not guarantee that subsequent reads buy new charges: the universal ceiling at half-gap cap 1024 drops from 2040 to 1870 for the sequential schedule. [Littlewood's layered cooling](https://github.com/eliottcassidy2000/math/blob/ebc5cf8be0be66e700b9ecfec3f3f38f648946fb/research/littlewood-gilbreath-2450-terminal-gaps-32-layers.md) deliberately avoids that schedule; do not transfer the ceiling to it. For a restart, test which constraints on the next front persist through a repeated seam rather than just counting time slots.
