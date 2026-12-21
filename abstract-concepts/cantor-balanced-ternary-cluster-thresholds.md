@@ -1,0 +1,5 @@
+# A parity mark controls rare ternary clusters
+
+In an individual Cantor Fourier coefficient, process the balanced ternary address of twice the frequency. A telescoping normalized potential assigns no cost to zeros, cost C to the first active digit, and at most R to the second. Isolated odd blocks have maximal magnitude C; even nonzero blocks have maximal magnitude CR. The global parity condition forces an even block precisely when the number of isolated clusters is odd. Thus the exact fixed-threshold logarithmic exponent is the largest k with δ≤C^kR^(k mod 2). Choosing signs opposite the current state attains the thresholds themselves. The same two constants control the rare-excursion correction to the high-moment Perron pressure.
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/a69b1ca6499c11346fe56f43f1c9aec7cb88dd49/research/shannon-erdos367-cantor-fourier-threshold-sharp-log-exponent.md). This is an individual Fourier coefficient, not unrestricted phase-bank minimax or Erdős #367.
