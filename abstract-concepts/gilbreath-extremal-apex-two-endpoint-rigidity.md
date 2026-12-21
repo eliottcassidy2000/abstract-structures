@@ -1,0 +1,21 @@
+# Extremal absolute-difference apex forces a two-endpoint tape
+
+Let (F(x)_i=|x_i-x_{i+1}|) and suppose a tape of (t+1) real entries lies in ([0,M]), (M>0). Then its depth-(t) apex equals (M) exactly when each entry is 0 or (M) and the Pascal XOR of their binary labels is 1. The forward implication is the nontrivial one: the extremal signal cannot hide even one interior entry. For (t\ge1) the same assertion holds for an arbitrary interval after translating the top row, taking (M) to be the width.
+
+Here is a quantitative version. If the apex is (M-\delta), every input is within (C_t\delta) of ({0,M}), with (C_0=C_1=C_2=1) and
+```
+C_t = product_{j=1}^{t-1} max(1, 2^j-1)  (t >= 1).
+```
+No optimality is asserted for this constant.
+
+Proof: At depth zero the claim follows by taking distance to (M). At greater depth, the high and low children have values (M-\delta_1,b), respectively, with (\delta=\delta_1+b). The high child gives distance at most (C_{t-1}\delta_1) on its entire interval by induction. At the actual choice of signs each low-child output is a signed integer linear combination of its inputs; each coefficient has absolute value at most the corresponding Pascal coefficient, and the coefficient of its one new endpoint has absolute value one. This follows by composing signed difference rows; the end path is unique (at zero choose either sign). The distance to (M\mathbb Z) obeys the triangle inequality and is unchanged by sign, so the new endpoint has distance at most (b+(2^{t-1}-1)C_{t-1}\delta_1\le C_t\delta). Inside ([0,M]), distance to (M\mathbb Z) is exactly distance to the two endpoints. At (\delta=0) the resulting binary fold is Pascal XOR. This also proves the forward implication when (M) is odd or real, without a parity argument.
+
+Sharp observability consequence: on any palette containing the extreme values (0,M) and an intermediate value, marginal distributions of order (n-1) can miss the event that the depth-((n-1)) apex is (M). Start with one endpoint tape of apex (M), then independently swap each of its (n) entries to the intermediate value. Every nonempty swap destroys the extremal event. The even- and odd-swap banks agree on all proper site marginals; only the former contains the unique extremal tape. Thus all (n) sites are necessary in this observation model. The relaxation permits arbitrary tapes and variable histograms.
+
+## Relation to actual consecutive primes and archive
+- [Actual three-switch prime bank](https://github.com/eliottcassidy2000/math/blob/2bd7c7f8d343a2f1d6addd5a1e388104e60bc966/research/cauchy-gilbreath-actual-prime-three-pair-marginal-bank.md): translating the palette ({12,18}) makes the reported apexes the two endpoints. A new witness for mask 2 in starting phase 29 mod 30 is 2,953,555,079. Trial division over the full interval gives offsets (0,12,30,48,60,72,90,102). This does not yet put the full cube in one common phase.
+- [Zeckendorf–Ferrers rank clock](https://github.com/eliottcassidy2000/math/blob/dc700506753730d075d64299898a3339fb475138/05-knowledge/results/squaresum_ferrers_routed_zeckendorf_fork_20261209.md): there a single strip refines a coarse model. Here the exact extremal event forces *every* slot into the binary model; for near-extremal events the signed-path bound quantifies loss of precision.
+- [Aliquot divisor lattice](https://github.com/eliottcassidy2000/math/blob/dc700506753730d075d64299898a3339fb475138/05-knowledge/results/session83_aliquot_divisor_grammar_20261028/check_lattices.py): prime-power coordinates tell you when residue data can be pooled; here arbitrary (M) supports a quotient-distance calculation, not just its 2-primary shadow.
+- [Marked pants cuffs](https://github.com/eliottcassidy2000/math/blob/dc700506753730d075d64299898a3339fb475138/05-knowledge/results/pants_boundary_holonomy_20261011b.md): the cuff counts do not give the gluing character. Likewise knowing one child interval leaves its sibling's new endpoint unmarked; the unique coefficient of absolute value one is the exact extra boundary constraint.
+
+Gilbreath's prime-2 wall is not solved by this result. To turn the stability bound into a useful infinite estimate one would need a prime-adjacency lower bound on the distance from a full ancestral window to an endpoint tape, strong enough compared with (C_t).
