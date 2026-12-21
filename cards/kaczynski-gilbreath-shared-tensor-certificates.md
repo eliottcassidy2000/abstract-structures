@@ -23,6 +23,9 @@ Open alongside the older [ordinary-Aut compiler atlas](kaczynski-ordinary-aut-ch
 
 | G13. Raw incidence fault tensor | Upper subset zeta gives all raw-offset incidence overlaps; Walsh transform handles all affine raw-address masks. | [Million-prefix fault bound](https://github.com/eliottcassidy2000/math/blob/85b7d7cc2eee73a6a7d45ae9bd6e61889c498c44/research/gilbreath-million-diagonal-raw-parity-affine-and-two-error-robustness.md). Arbitrary two raw errors leave >=100 drivers; affine mask min128. Finite cap and reset supplied. |
 
+| G14. Strict shell and raw-address ideals | Odd cap needs parity plus one chosen height bit per covering mark; even cap can drop by parity alone. Downward subset ideals identify chosen disjoint driver groups from only their source bits. | [Sparse reset and 160-bit lane certificates](https://github.com/eliottcassidy2000/math/blob/6537c92266c925ee951bf1a0ad6d105ed333c4f4/research/gilbreath-sparse-shell-height-reset-and-downset-lane-certificate-million.md). Distinct reset/endpoint frames. |
+| G15. Aligned recursive prefix certificate | Generate each sparse shell reset; pay the cap with its own postreset parity suffix; recurse on the uncovered initial prefix. | [Million-prefix aligned result](https://github.com/eliottcassidy2000/math/blob/dd0ba9656f39c6bb398e52155df850e3ef944ad5/research/gilbreath-aligned-recursive-sparse-height-and-parity-certificate-million-prefix.md). 14,537 marked higher row bits, full top parity, cap77 and direct 11,327-gap base; no supplied binary reset. |
+
 ## Cross-problem use
 - Relay network: a local ideal gives an endpoint marginal; a polynomial overlap or exact pair tensor tracks the *same* comparison gate, and a virtual filling identifies nonlocal dependence.
 - Absolute shtuka: the difference between equal reduction charts and a nonzero integral gauge is concrete and robust. An additional arithmetic constraint can fix the required read without recovering the full integer object.
