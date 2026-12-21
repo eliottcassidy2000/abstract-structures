@@ -1,0 +1,5 @@
+# Keep two path counts to lock one quotient and steer another
+
+The asymmetric tournament gluing carries a named triple of counts. A sink clears the endpoint coordinate without losing the path count, so a block of sinks followed by a strong extension acts by a two-by-two matrix on the surviving pair. Its determinant is a signed power of two. Taking a long enough sink block fixes the binary quotient, while two neighboring allowed block lengths still generate reversible shears in **any odd quotient**. The two moduli can therefore be steered independently even though the same positive tournament word realizes both.
+
+[Proof: every odd-compatible modular target](https://github.com/eliottcassidy2000/math/blob/0bfc6e1901c6428ae4ad631a5d9719ceecc3ba22/research/lagrange-chan-pak-marked-tower-all-moduli.md). The finite group has inverses but the physical lift strictly grows; this is the exact-count obstruction the analogy with an automorphism tower isolates. It does not settle Chan–Pak. See also [marked matrix halves](../concepts/marked-binary-matrix-halves) and [matrix–tournament gluing](../concepts/matrix-tournament-gluing).
