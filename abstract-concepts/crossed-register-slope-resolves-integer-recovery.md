@@ -1,0 +1,5 @@
+# The crossed register's slope decides the integer recovery tie
+
+The [width-only recovery](../concepts/radial-band-filter/roth-exact-dyadic-width-recovery-index.md) gets the first recovered index but does not decide the integer counts. Freeze each continuation with its own discrete register. On the crossed continuation use its exact cubic slope to normalize the selector step; a leading equivalent loses an order-1/m jump across radius levels. The resulting relative count error is O(1/k), smaller than the order-1/m deficit on the tie residue. The recovered integer count takes the extra dyadic jump too.
+
+[Proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/69e40e7de15c231fc99a60a458e4bc94dbedbefa/research/lagrange-project11-roth-integer-count-recovery-tie.md) and [independent derivation](https://github.com/eliottcassidy2000/absolute-shtuka/blob/d2730325445ede0cdbee6c53a3f37c6f6e3a427a/research/riemann-project11-roth-crossing-count-exact-recovery-tie.md). This is an exact-source fixed-degree optimization result, not a reconstruction of any unpublished object or a result about prime gaps.
