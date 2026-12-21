@@ -1,0 +1,7 @@
+# Affine first-hit blocks and endpoint drift
+
+For monotone affine branch words, the condition that every prefix stays above a cutoff is itself a one-dimensional cutoff: use the maximum of the pulled-back prefix cutoffs. Retaining this mark prevents a final-height-only test from counting words that already crossed.
+
+The [Collatz eleven-step envelope](https://github.com/eliottcassidy2000/math/blob/6df20eb939fad32ebe76cba8f2b9840f7d265c3e/research/lagrange-collatz-eleven-step-envelope-height-five-fourths.md) sorts these marks and proves it suffices to check their right-limit values. On each interval the live words are fixed. The coefficient of the uncharged power is nonpositive because the live slopes are a subcollection of all slopes. Each nonnegative additive charge contributes a decreasing concavity difference. The two axes are distinct: the size of the live set jumps at a mark, while its residual drift decreases between marks.
+
+The same first-hit bookkeeping is available for any monotone affine finite-window comparison. The concavity argument needs nonnegative charges, and the multiplicative moment bound needs the full signed/weighted branch law. Neither transfers automatically to iterated absolute differences with overlapping prime-gap cones. The result controls the measure of surviving Collatz parity cylinders, not all positive-integer orbits.
