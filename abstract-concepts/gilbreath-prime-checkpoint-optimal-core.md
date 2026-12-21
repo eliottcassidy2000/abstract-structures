@@ -1,0 +1,5 @@
+# Prime checkpoints: forced versus optimal-core labels
+
+Start from the [ordered endpoint tensor](gilbreath-endpoint-mask-tensor-span-slack.md). When the endpoints are all prime, complement the selected labels inside the interval. This takes every bad tape to a hyperedge of omitted primes. A checkpoint bank is exactly a transversal. A label is mandatory for all transversals iff its singleton is a hyperedge. But the intersection of *minimum* transversals can be larger.
+
+At slack 20 and for the eighth Gilbreath bottom only, 23 is mandatory and 211 belongs to all 1,120 optimum banks of size 14. Removing 211 from the allowed checkpoint alphabet raises the optimum to 15 (26,880 banks). For all eight bottoms the corresponding numbers are 16 and 17 (2,406 and 43,308 banks); the universal singleton core is then {5,7,11,23}. This is a finite deletion sensitivity, not an adjacency theorem. [Terminal frontier](https://github.com/eliottcassidy2000/math/blob/eab366df56737ade14c4c6ba81cb55aa8da4380e/research/lagrange-gilbreath-terminal-prime-checkpoint-slack-frontier.md).
