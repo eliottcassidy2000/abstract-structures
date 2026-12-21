@@ -86,6 +86,9 @@ Open alongside the older [ordinary-Aut compiler atlas](kaczynski-ordinary-aut-ch
 
 | G56. All-lie balanced cut period and integral modulus40 | 20-word actual language has asymptotic slope19/10, parity/marked 4-space forces periodic extra reads, explicit uniform21600 distance block gives eventual affine-periodicity. | [Proof](https://github.com/eliottcassidy2000/math/blob/8d5533c1e766c16aa4c079b907314ca8111f49f9/research/gilbreath-row155-all-lies-uniform-cut-period.md) |
 
+| G57. Minimal uniform distance40 by cyclic-subgroup integer design | Exact 76 balanced physical XORs, all190 pair distances40. Forced lower attained; eventual 20-lie period. | [Proof](https://github.com/eliottcassidy2000/math/blob/093e4a558ae30041fb5c7ab8b9cc1a9090c1ae0b/research/gilbreath-row155-uniform-period-40-exact-76-physical-reads.md) |
+| G58. Near-extremal marked column grammar | General length L<=2D extends Fourier classification; distance11 exact22 with cross doubled atom. Whole-orbit minimum9600 vs cyclic40. | [Proof](https://github.com/eliottcassidy2000/math/blob/29b02b157af0d06b942770bd50bd436d2ffd07ad/research/gilbreath-row155-near-extremal-column-grammar-distance11.md) |
+
 ## Cross-problem use
 - Relay network: a local ideal gives an endpoint marginal; a polynomial overlap or exact pair tensor tracks the *same* comparison gate, and a virtual filling identifies nonlocal dependence.
 - Absolute shtuka: the difference between equal reduction charts and a nonzero integral gauge is concrete and robust. An additional arithmetic constraint can fix the required read without recovering the full integer object.
