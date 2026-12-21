@@ -68,6 +68,9 @@ Open alongside the older [ordinary-Aut compiler atlas](kaczynski-ordinary-aut-ch
 | G45. Quantitative Fourier leakage and same-mark quotient gluing | Collision defect η≤2L/(N−2b), integral mass split threshold 2(m−1)/m²; quotient deficiencies add only on same positive defect. | [Proof](https://github.com/eliottcassidy2000/math/blob/044b3473e0e9ab9b147f541a23bc83e7b2cae7aa/research/arithmetic-tensor-fourier-leakage-integral-concentration.md) |
 | G46. Sharp all-mass leakage threshold | Exact minimum total leakage is one outlier (m−1,1) on a permitted difference; masses3/4 require direct Gram inequalities. | [Proof](https://github.com/eliottcassidy2000/math/blob/982aa4ff7dd88790aaad96ab0bf1cd4edc1aa95c/research/arithmetic-tensor-fourier-leakage-exact-one-outlier-threshold.md) |
 
+| G47. All-width three-wall Smith staircase | Eliminate two primitive blocks; residue-pair Ferrers overlap computes every 2-adic Smith valuation. At q=16,c=14, seven directions cost ten bits; one seam carries the entire log-height. | [Proof](https://github.com/eliottcassidy2000/math/blob/1efb8adb365729b234e687d3a865ca00949e4154/research/gilbreath-three-wall-dyadic-smith-staircase-all-widths.md) |
+| G48. All-prime unit-independent local staircase | For any height Q, v_p(Q)=a, shores fitting inside p^a have a Smith profile independent of Q/p^a; tensor exponents convolve. | [Proof](https://github.com/eliottcassidy2000/math/blob/e4fd3e2a77303abe28125dc8961c7a6776d14709/research/arithmetic-tensor-local-smith-staircase-all-primes.md) |
+
 ## Cross-problem use
 - Relay network: a local ideal gives an endpoint marginal; a polynomial overlap or exact pair tensor tracks the *same* comparison gate, and a virtual filling identifies nonlocal dependence.
 - Absolute shtuka: the difference between equal reduction charts and a nonzero integral gauge is concrete and robust. An additional arithmetic constraint can fix the required read without recovering the full integer object.
