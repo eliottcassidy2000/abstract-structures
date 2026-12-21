@@ -1,0 +1,5 @@
+# Marked tower: content survives when residues do not diagnose exact coverage
+
+[Proof and certificate](https://github.com/eliottcassidy2000/math/blob/5b66b7537fc27c9b7f25618f8e83a1946fba2793/research/littlewood-chan-pak-marked-tower-sparse-almost-prime-spectrum.md). In the Chan–Pak B,C,D tower the B reset synchronizes two registers but carries the previous count in the third. A following B or D locks the new common divisor into all three registers. C can avoid that lock by reading the third register. Treat the remaining words as a two-state growth system: a high marked-cover ratio makes the next transition cost more than a scalar count would suggest.
+
+Despite full admissible congruence coverage, the tower attains O_j(X^(99/100)) integers up to X with at most j prime factors (counted with multiplicity), for every fixed j. The same structural test distinguishes formal modular reachability from genuine integer lifting in Gilbreath-style certificate programs. It does not prove an obstruction for unrestricted tournaments or a bound on prime gaps.
