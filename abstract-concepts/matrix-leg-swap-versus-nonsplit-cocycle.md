@@ -1,0 +1,7 @@
+# When a square matrix register gets a leg swap
+
+[The binary matrix-register tower](https://github.com/eliottcassidy2000/math/blob/dbc16d681e7ad833f2077c393e53d1639c298180/research/lagrange-binary-matrix-register-tower-square-swap-law.md) distinguishes equal dimensions from equal module structure. Start with GL_d(2) acting on the first axis of a d×m binary matrix space, d,m≥3. Ordinary Aut gives the second leg its own basis group. If d=m≥4, the two modules now match, the swap is genuinely outer, and one final step absorbs it. Rectangles stop at the first step.
+
+The 3×3 square already stops at the first step because one genuine cocycle extends its first leg to a nonsplit four-dimensional module. The two abstract quotient groups still match but one leg has a three-dimensional coinvariant quotient of the matrix register, the other has none. This mechanism is visible at [the ninth rung of the ternary tournament](https://github.com/eliottcassidy2000/math/blob/cee0f5180014ca575e3cc53507d0659758234a72/research/lagrange-ternary-wreath-first-complete-ninth-rung.md). Compare [the smaller nonsplit model](nonsplit-module-stops-ordinary-automorphism-tower.md).
+
+In an ostensibly symmetric tensor or gluing problem, test the legs as modules, including extensions and coinvariants, before admitting a flip. Equal dimensions, equal simple quotients, and a formal swap of marks are weaker data than an actual interchange of all actions.
