@@ -1,0 +1,27 @@
+# Nested parity reports pay disjoint atoms, not just disjoint queried blocks
+
+[Euler's anytime dyadic lane](https://github.com/eliottcassidy2000/math/blob/a0e916e5cdcc4b69c105fa0f6e527af5bc16dba3/research/euler-gilbreath-sparse-height-anytime-lane-certificate.md) counts one odd driver per disjoint odd block. For the same raw inputs, subtraction of nested block reports can certify strictly more, without splitting through all intermediate branches.
+
+## Exact laminar theorem
+
+Let F be a laminar family of subsets of the allowed binary-driver band: two members are nested or disjoint. For each I in F, let its children be the maximal strict members J contained in I, and form the atom A_I=I minus the union of those children. Its parity is report(I) XOR all report(J). The nonempty atoms are disjoint. The number of odd atoms is the **exact minimum** possible driver weight consistent with those reports: every odd atom needs a one, and putting one at any point of each odd atom and no others attains the reports by induction from the smallest members. Empty atoms always have zero parity for compatible data. The exact lower bound is therefore not the maximum disjoint packing of odd *queried* intervals. This exactness concerns the stated reports, not arbitrary extra raw-bit constraints or constraints from prime adjacency.
+
+The same logic works adaptively: inserting any additional laminar report splits one existing atom (or separates a subset of the previously uncovered region), so the certified count cannot decrease. It can jump by two on a parent atom of even parity; an odd atom remains worth one after one insertion. A nested query need not be an immediate dyadic child.
+
+## Arbitrarily wide separation on the same raw bank
+
+For one allowed block [U,U+B), take B=2^r, U a positive power of two at least B and past the reset. Read only offsets 2^m−1 and U+2^m−1 for 0<=m<=r. The parity of [U,U+2^m) is their XOR by Euler's lane formula, as U/2^m is a power of two. These are the only aligned dyadic intervals in the allowed block whose parity is determined by this raw bank: the raw support of an interval [aS,(a+1)S) includes its endpoint offset (a+1)S−1, and for the given length S the only observed offset in the allowed block of that 2-adic lane is U+S−1. Thus all readable intervals are nested. Choose their reports alternating 1,0,1,0,... from shortest to longest. The disjoint odd queried-block count is one, whereas the r+1 successive difference atoms are all odd. This is a synthetic construction and makes no claim about frequencies on primes.
+
+## Consecutive-prime check
+
+Use 8,192 half-gaps from p_0=3 to p_8192=84,053. The finite cap 36 and binary reset at row 64 are supplied; the binary fold needs at least 35 ones to reduce every entering height to at most one. In the permitted post-reset depth band [1024,2048), split into 16 blocks of width 64. For each block starting at t, request its seven initial subblocks [t,t+2^m), m=0,...,6. At endpoint j, raw half-gap x_k denotes the parity of the gap from p_(j-1-k) to p_(j-k), divided by two, for 0<=k<j. The required raw offsets are exactly `a*64 + 2^m−1` for 0<=a<32 and 0<=m<=6, hence **224** physical gap parities per eligible endpoint. In each subblock query use the XOR of x_(b·2^m+2^m−1) over all b submasks of t/2^m. XOR successive reports in each chain (start with zero), then sum the resulting 112 bits as ordinary integers.
+
+All 6,144 endpoints j>=2048 in the finite panel pay the height. The minimum atom count is 36 at j=2417 (appended ending p_2418=21,563); a direct full parity triangle there independently gives 516 actual ones in the selected band and reproduces the 36 atom parities. Counting disjoint readable odd aligned blocks from the *same* raw bank gives at most 16: inside each width-64 block the readable subblocks are nested (test the terminal address and its 2-adic lane), and any readable coarser block consumes at least one whole width-64 block. So the original counting rule cannot reach 35 at any endpoint with these particular addresses.
+
+This is not a claim that 224 is optimal among other banks or improves the shortest known contiguous certificate. It demonstrates raw-observation reuse and covers only the eligible tail under the supplied height and reset. For application to an aligned sparse reset, the intervals and their atoms must all start after that prefix's own proved reset. No new uniform arithmetic cap follows.
+
+## Three older structural comparisons
+
+* [Two-apex tournament deletion](https://github.com/eliottcassidy2000/math/blob/03e5684d45c69867ab28738b3c9d6b5d6ebcbba1/session196/lowcycle/DELETION.md) keeps the exact states from deleting one marked base vertex, rather than treating two shown counts as independent. The analogous operation here removes a **known whole child report** and transports the remaining state exactly.
+* [Paley projective collars](https://github.com/eliottcassidy2000/math/commit/fcb2395559fbe694e7295a2700a6a76f188f401f) have a four-face product relation that allows one missing sign to be deduced from the rest; the parent/child parity relation is the binary sum analogue, not a new symmetry of Paley tournaments.
+* [Elliptic three-copy triangle removal](https://github.com/eliottcassidy2000/math/commit/4ab46bb423fd9dd41a1bbdcba6a3726e9cef70ab) obtains separate contributions only after proving the chosen triangles edge-disjoint. Here disjointness belongs to the derived atoms, not to the overlapping observations that recover them.
