@@ -1,0 +1,7 @@
+# Ambient cycle versus admissible Pascal clock
+
+**Carry.** A binary gate tape with a positive-integer height cap; an order-two context graph with a preferred successor. Keep the gate tape and the height-lift condition separate. A high-weight cycle in the context graph need not lift to a surviving height trajectory.
+
+**Exact witness.** [Cap-three preferred-cycle obstruction](https://github.com/eliottcassidy2000/math/blob/09dd03dadcc200f6c10b7d6569d4eb938aef6394/research/weil-gilbreath-order-two-markov-forbidden-optimal-cycle.md) excludes the four six-bit windows representing four consecutive successes for a source preferring the 001 loop. The obstruction is the lowest Lucas digit: occupied sites are either all of one parity or come in adjacent twins. A legal rotation of 0011 attains the best finite score. The exponent is (p^{3/4}(1-p)^{1/4}), strictly below the ambient cycle mean (p).
+
+**Cross-links and boundary.** [Gauss's dyadic near-period criterion](https://github.com/eliottcassidy2000/math/blob/deeedc83bbdbb52ad640e0a6554de02faf79c8f9/research/gauss-gilbreath-finite-cap-dyadic-near-period-markov-gap.md) discards every fixed non-dyadic period at any finite cap; [Euclid's nested-impulse test](https://github.com/eliottcassidy2000/math/blob/30bde7b662ea48e2a82f22d33428e51f5e8d832f/research/euclid-gilbreath-multiple-gate-nesting-and-sharp-polynomial.md) adds compatibility of shifts at larger cap. The prime means of gate overlaps and the existence of long binary lanes at the actual prime wall are not established by these model tests.
