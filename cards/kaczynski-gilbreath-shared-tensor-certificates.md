@@ -96,6 +96,8 @@ Open alongside the older [ordinary-Aut compiler atlas](kaczynski-ordinary-aut-ch
 
 | G62. Exact two-step suffix tau criterion | Uniform no-overload iff d_i<=1+tau(suffix i+2); rising branch constructs adversarial first gap. Matching handles all but15 of million prefixes; exact min-plus pays residuals at width163. | [Proof](https://github.com/eliottcassidy2000/math/blob/176ba63d130f83617a0c02bdde8c8f3930c0b87f/research/gilbreath-exact-tau-uniform-two-step-suffix-minimum.md) |
 
+| G63. Exact sigma and three-step Fibonacci / universal four-step barrier | Third-step uniform aperture iff adjacent driver sums bounded by sigma; vanishing detects support beyond two. First five lengths give Fibonacci, sixth gains three words. Maximal-aperture integration forces4th failure via terminal3,1,0; prime-scale cap excludes universal branch. | [Proof](https://github.com/eliottcassidy2000/math/blob/2ab2af69c64200eb5fa05046f568a1b9ce93cf9a/research/gilbreath-three-step-sigma-fibonacci-four-step-universal-barrier.md) |
+
 ## Cross-problem use
 - Relay network: a local ideal gives an endpoint marginal; a polynomial overlap or exact pair tensor tracks the *same* comparison gate, and a virtual filling identifies nonlocal dependence.
 - Absolute shtuka: the difference between equal reduction charts and a nonzero integral gauge is concrete and robust. An additional arithmetic constraint can fix the required read without recovering the full integer object.
