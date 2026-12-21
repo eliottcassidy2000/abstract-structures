@@ -1,0 +1,5 @@
+# Meet-closed decimated Pascal banks
+
+In each L=2^m dyadic driver block, a raw lane v after high-address Pascal transport gives the parity of all driver entries u⊆v. The inverse restricted zeta matrix gives an exact disjoint-group read iff the selected lanes J are closed under intersections. The worst-case minimum driver weight compatible with the syndrome equals |J| exactly in that case; otherwise it is at most |J|−1. Each group has a named representative, and one odd driver per odd group realizes the minimum. This is a Boolean incidence/Ferrers gluing criterion, not merely a rank statement.
+
+On the million-gap prime prefix with inherited cap77/reset146, the whole-block lane L=4 certifies all endpoints j≥840 using at most 261 actual raw parity reads, one every fourth position; the lookback grows to 1044. It reduces reads without ruling out genuine zero collars or deriving a uniform reset. Compare [proof and replay](https://github.com/eliottcassidy2000/math/blob/31d51e7bf382431de2a92999dd3eb9a213143cd3/research/shannon-gilbreath-meet-closed-decimated-driver-banks.md).
