@@ -1,0 +1,7 @@
+# Odd-group Fourier minimax: Fano rigidity
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/d1c8ebcae10f09673e98582fe9bf7a4602e65977/research/shannon-arithmetic-tensor-all-odd-groups-minimax-exact-fano-classification.md).
+
+For any odd finite abelian group and mass m≥2, maximize the minimum nontrivial squared Fourier magnitude among nonconcentrated integral measures. The smallest prime order q and one-outlier profile (m−1,1) give m²−2(m−1)(1+cos(π/q)), except m=3 when 7 divides group order but 3 does not, in which case the unique optimizer shape is a Fano triple and value 2. The 3-site Gram is 3I plus its six-difference adjacency; by Doob–Cvetković, a regular graph with least eigenvalue >−2 forces the complete K7 here. Weighted triples reduce to the Fano or ordinary 3-site case; Parseval excludes all other profiles. Fixed-mass prime-clock Helly obstruction follows at every m>=2: one cap per conjugate pair, cap at second-worst frequency; deleting any one admits a pair. Distinguish equal individual caps from arbitrary uneven orbit budgets.
+
+Transfers: HYP-3606 odd cycle Gram; two-harmonic Artin Fano clock; systematic Fano/Sidon fan-in. Not an assertion of actual arithmetic comparison realizability.
