@@ -1,0 +1,5 @@
+# Lift displacement-span constraints by a height difference
+
+In a solid made by extruding a polygon, first use a signed vertical-edge length flag to certify the required rank of the projected displacement span. If that rank saturates the full span bound, the common height vector cannot lie in the full span. Then weight signed vertical-edge endpoints by a cubic on the full quotient. Its finite difference across the height isolates the planar quadratic endpoint test: opposite sides cancel the lower terms, and variation of the linear form removes the nonzero height factor. This forces the horizontal constraints in the full span, not merely in projection.
+
+[Square–hexagon application](https://github.com/eliottcassidy2000/math/blob/ed95fcca3d6b22e73dea5c799baa47d80c7883bd/research/erdos-mondrian-four-prism-moves-must-be-horizontal.md): all optimal four-motion banks preserve height, although pieces may have oblique cuts. This is a rank-saturation test, not a general rigidity claim for redundant displacement banks.
