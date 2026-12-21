@@ -1,0 +1,5 @@
+# Graph adjacency Smith groups ↔ symmetric Boolean crown edits
+
+Carrier: a simple undirected graph, and the balanced hidden inventory bank of the repaired anonymous crown. Use the graph adjacency matrix as the edit mask. Every edge becomes a reciprocal pair of toggles; no self-loop is needed. The repaired visible core is unimodular and the hidden Smith factors are exactly those of the graph adjacency. Given a cyclic factor, a directed binary path-count chain and an integral Schur complement produce a logarithmic-size loopless presentation to feed into this map.
+
+Preserves integral torsion and symmetry, not the graph's spectrum, a Laplacian critical group, or prime adjacency. Odd factors require the two-border construction; a single loopless border to the bipartite unit block can only produce an even scalar. [Pinned proof and replay](https://github.com/eliottcassidy2000/math/blob/253125203306caebbe490279a7160a017d8c69b7/research/heraclitus-gilbreath-crown-symmetric-boolean-logarithmic-graph-presentations.md).
