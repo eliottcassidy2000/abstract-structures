@@ -1,0 +1,5 @@
+# Opposite residue kernels and hidden mixed commutator of an abelian group tower
+
+[Proof and 84-case replay](https://github.com/eliottcassidy2000/math/blob/main/research/shannon-aut-abelian-residue-dual-kernels-and-mixed-commutator.md).
+
+For mixed p-exponent A, inverse adjoint exchanges the top and socle reduction kernels, so neither separately is characteristic in Aut(A). Their joint quotient is P_+×_D P_- with both triangular shores independently present and common diagonal D. If s=Σ_{i<j}d_i d_j, joint coverage adds p^s to a single shore. The real automorphisms still have cross-shore commutators: for a<b and t=p^(b−a), the two elementary shears have commutator [[1+t+t²,−t],[t²,1−t]]. Both residue views miss it. Its order is p^a unless p=2,b=a+1, where it is 2^max(1,a−1). This names the exact mixed information behind a dyadic loss, not merely a determinant. The full common kernel's intrinsic recognition and genuine Aut update remain open. Links to Recamán, tournament joint squares and Ferrers register in the proof.
