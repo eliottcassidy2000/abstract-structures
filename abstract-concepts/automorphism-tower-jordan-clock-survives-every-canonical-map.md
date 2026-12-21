@@ -1,0 +1,9 @@
+# The incremented Jordan clock is never killed by a canonical map
+
+Extend the [ordinary automorphism increment](https://github.com/eliottcassidy2000/math/blob/4cae53558e5233a18c70789fb90a3e88cb544808/research/automorphism-tower-cyclic-exponent-increment-by-aut-and-compression.md). Fix an odd prime p and r≥1. Set d=p+1, R=Z/p^r and G=GL_d(R). The unipotent Jordan element J=I+N has order p^(r+1), and J^(p^r) is not scalar (its p-th superdiagonal is nonzero).
+
+**The second center is the first center.** If A commutes with every group element modulo scalars, then for each elementary transvection T=I+E_ij, ATA^(-1)=lambda T for a unit lambda in R. Taking traces gives d=lambda d. Since d is a unit in R, lambda=1. Thus A commutes with every E_ij, hence is scalar. The argument works whenever the dimension is a unit in the local ring in question. Therefore Z(G/Z(G))=1.
+
+**Every iterated canonical map has the same kernel.** Let j_k:G→Aut^k(G) be the composition of k canonical conjugation maps. Then ker(j_1)=Z(G). If ker(j_k)=Z(G) and j_(k+1)(g)=1, then j_k(g) is central in Aut^k(G), so it commutes with every j_k(h). Hence every [g,h] lies in Z(G), forcing g itself into Z(G) by the second-center result. Conversely the old kernel survives every composition. This proves ker(j_k)=Z(G) for all k≥1 and embeds the same G/Z(G) in every later ordinary rung along the marked canonical maps.
+
+In particular the image of J has exact order p^(r+1) at every rung, since its p^r-th power survives quotienting by this kernel. Determinant compression loses the clock, but ordinary conjugation does not. This gives persistent storage when the canonical embedding is retained. It does not show that the copy of G/Z(G) or the clock is intrinsically readable from the terminal group type, that its value increments again, or that this finite tower diverges.
