@@ -32,3 +32,27 @@ for(let t=0;t<1000;t++)for(const [start,word] of [[51+256*t,[1,3,3]],[49+256*t,[
  if(x!==11+54*t)throw Error('bad endpoint');
 }
 ```
+
+## All depths: exact first collision budget and classification
+
+At every r>=3 the smallest budget permitting distinct words at a common endpoint is r+4. At this budget there are exactly r-2 unordered colliding pairs of words (and no triple), each giving a predecessor gap of two. This upgrades the overlapping construction to all-word optimality. Riemann already documented attainability at every depth by appending ones; Weil independently documented the shifted triple. The lower bound and classification below allow arbitrary valuation words, not just those edits.
+
+Let u_l=A_l-l and v_l=B_l-l denote the cumulative extras in the two words, with endpoints u_0=v_0=0 and u_r=v_r=k. Starting with c=0, read positions l from r-1 to 0. At each position update c to (2c+2^u_l-2^v_l)/3, requiring divisibility by 3. This is exactly trailing-digit stripping of the original carry difference: just before the division, the last stripped carry has gained the factor two because the index has decreased by one. At the end c=(C-C')/3^r. A successful path must finish u=v=0 and must have read unequal u,v at least once. Given u_l nondecreasing in forward time, any backward path of precisely r such transitions is realized by a positive word. With fixed k, |c|<=2^k-1 is invariant; the graph is finite and exact, even for unbounded r.
+
+The exhaustive closure counts for k=0,1,2,3,4 are 1,2,7,14,29 states. At k<=3 no unequal path reaches u=v=0. For k=4, restrict to paths that can reach a successful terminal. One orientation of the live graph has these arrows and no others, writing states as (u,v,c):
+
+    (4,4,0) -> (4,4,0) or (2,4,-4)
+    (2,4,-4) -> (0,1,-3) or (2,3,-4)
+    (2,3,-4) -> (2,3,-4) or (0,1,-3)
+    (0,1,-3) -> (0,0,-2).
+
+The other orientation swaps u,v and negates c. Thus there is one unoriented route with base length three and a freely padded common suffix of ones. The other has base length four with both arbitrary common suffix and arbitrary internal run of ones. There are 1+(r-3) routes at length r>=3, counting the second family as zero at r=3. Both terminate at difference of magnitude two. No word has more than one rival: on this orientation one word begins (1,3), the other begins (2,4) in the first family and (2,3) in the second. Within either family a word uniquely determines the padding lengths. All endpoints in the associated odd residue class sufficiently large give actual realizations. This is an exact fixed-depth result, not control of the exposed minimum along every orbit.
+
+```js
+const close=k=>{const todo=[[k,k,0,false]],dist=new Map([[todo[0].join(),0]]);let hits=[];for(let p=0;p<todo.length;p++){let [u,v,c,d]=todo[p],a=dist.get(todo[p].join());if(u===0&&v===0&&d)hits.push([a,c]);for(let x=0;x<=u;x++)for(let y=0;y<=v;y++){let z=2*c+2**x-2**y;if(z%3)continue;let w=[x,y,z/3,d||x!==y],key=w.join();if(!dist.has(key)){dist.set(key,a+1);todo.push(w)}}}return {k,count:todo.length,hits,states:todo}};
+for(let k=0;k<=4;k++)console.log(close(k));
+const a=close(4).states, live=new Set(["0,0,-2,true","0,0,2,true"]);
+function edge([u,v,c,d],[x,y,e,f]){return x<=u&&y<=v&&3*e===2*c+2**x-2**y&&f===(d||x!==y);}
+let n;do{n=live.size;for(const x of a)if(a.some(y=>live.has(y.join())&&edge(x,y)))live.add(x.join());}while(live.size!==n);
+for(const x of a.filter(x=>live.has(x.join())))console.log(x,a.filter(y=>live.has(y.join())&&edge(x,y)));
+```
