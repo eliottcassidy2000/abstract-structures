@@ -1,0 +1,7 @@
+# Literal pattern queries give a dyadic search tree
+
+In the [Lucas charge-table fibers](https://github.com/eliottcassidy2000/math/blob/a25e2a413841964002236024294b8a73b1d3434a/research/lagrange-gilbreath-lucas-fiber-optimal-single-membership-reads.md), the lower address l determines a literal test for the next bit D: ask for support {0} ∪ (D−l+S_l). The final two compatible Lucas blocks witness the yes case. This uncovers one new bit per query and pays for the high bit only when its seam is visible.
+
+The [fixed-bank converse](https://github.com/eliottcassidy2000/math/blob/c71085cc6aaf2ab4dfe229ca0d62be8c78110305/research/lagrange-gilbreath-lucas-laminar-fixed-membership-bank.md) shows that any individual pattern's yes-set is a single residue cylinder. If its ones occupy one parity, decimate; if they occupy both, use the uniquely compatible alignment of doubled pairs (except for the all-one pattern, which uses the shorter alignment). The yes-sets are nested or disjoint. A fixed bank opens at most one extra class per query, so N−1 tests are mandatory, while a feedback path needs ceil(log₂N). At width 64 that is 120 versus seven.
+
+The unit here is a query about one named charge-one syndrome, neither a compound test over all pair separations nor an observation of a prime half-gap. The tree mechanism transfers to any family with single-cylinder membership queries and a way to implement low-prefix tests, not to arbitrary affine charge, signed comparisons, or the infinite prime wall.
