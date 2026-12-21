@@ -1,0 +1,23 @@
+# A half-weight-15 quintic cannot have transitive symmetry
+
+The [half-weight-seven witness](https://github.com/eliottcassidy2000/math/blob/3c6ca3c7760f5586f5b94131710d47a67780f85c/research/erdos-halfweight-seven-quintic-affine-witness.md) uses an affine group on thirteen names with a distinguished fourteenth. At half-weight fifteen the corresponding 29+1 affine group is impossible, and more generally **no transitive coordinate group can preserve a pure quintic Boolean sign**, even projectively. This excludes symmetry types, not the gauge itself.
+
+## Fixed-neighbor packet rule
+
+Let F be such a sign on J(30,15). The eigenvalue λ=5(31−5)=130 implies exactly 65 opposite neighbors at each vertex. If a p-element g (order a power of p) fixes a vertex A and preserves F, then the nonfixed opposite neighbors form packets of sizes divisible by p. The number of fixed opposite neighbors is therefore 65 modulo p. If the 15-set A is a union of nontrivial cycles and contains no fixed name, it has no fixed neighbor: a Johnson step preserves g-invariance only by exchanging two singleton names. For odd p the argument also applies to a projective stabilizer, since its sign character is trivial on p-elements.
+
+## The Sylow 3 obstruction
+
+An element of order 3 cannot have five or more 3-cycles: their union gives a fixed 15-set with no fixed neighbor, contradicting 65≠0 mod 3. For an arbitrary 3-element, a 27-cycle is impossible by taking the ninth power. Two 9-cycles are impossible by taking the cube. The remaining possibility with a 9-cycle and at least two 3-cycles is excluded by the fixed set of size 9+3+3. Thus every 3-element moves at most twelve names.
+
+Let P be a Sylow 3-subgroup of the entire (ordinary or projective) stabilizer. On each group orbit with size divisible by 3, P has no singleton orbit: the full P cannot lie in the stabilizer of any of those names by orbit-stabilizer. Each of its orbits there therefore has size at least 3. By Burnside, the average number of moved points there is at least two thirds of the number of such names. Since the average over P is strictly less than twelve whenever P is nontrivial (its identity moves none), the total size of the original group orbits divisible by 3 is at most fifteen. If P is trivial there are no such group orbits. In particular a transitive action on thirty names is impossible.
+
+## The 29+1 affine obstruction
+
+An element of order 7 cannot have two or more 7-cycles. Fix two whole 7-cycles and choose one singleton to make a slab vertex. Over these fourteen prescribed names the fixed neighbor graph is the complete graph on the remaining singleton names, whose number s equals 16, 9 or 2. The opposite degree at each vertex must be 65≡2 mod 7. This rules out constant signs. In a two-color complete graph the two class sizes equal the two distinct sides' opposite degrees, so s≡4 mod 7 would be necessary, whereas s≡2 mod 7. Thus all 7-elements move at most seven names. The full affine group on F29 contains multiplication by an element of order seven, which has four 7-cycles and two singleton names after adjoining the distinguished point. It cannot give a quintic sign. The same packet argument rules out an action 2-transitive on an orbit of 29 names: a point stabilizer would be transitive on the other 28, and its Sylow 7-subgroup would move at least 24 names on average, contradicting the seven-name bound.
+
+## Archive comparisons
+
+- [The 1+3 to transitive A4 lift](https://github.com/eliottcassidy2000/math/blob/692571daccca89cd0653e0e2f325fc9fbc6028fe/01-canon/theorems/THM-2746-c3-quotient-affine-v4-lifts-and-a4-projector-defect.md) changes a fixed-point count under an affine extension. Here exact orbit sizes of a Sylow subgroup, rather than the ambient dimension alone, detect when transitivity is incompatible with the local sign count.
+- [Fivefold integral reverse on an icosahedral tournament carrier](https://github.com/eliottcassidy2000/math/blob/692571daccca89cd0653e0e2f325fc9fbc6028fe/research/golden-geodesic-fivefold-integral-floor-reverse-all-factors.md) keeps an axis in every refinement. Here a single marked axis does not suffice to salvage the full affine action: a particular odd cycle decomposition still violates the packet law.
+- [Four-mark Paley traces](https://github.com/eliottcassidy2000/math/blob/692571daccca89cd0653e0e2f325fc9fbc6028fe/research/heraclitus-paley-four-mark-elliptic-trace-separation.md) distinguish data omitted by internal arc counts. Our fixed-neighbor graph is an analogous local read that detects information an unmarked orbit census would miss; it makes no elliptic trace claim.
