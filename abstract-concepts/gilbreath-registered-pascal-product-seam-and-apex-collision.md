@@ -6,6 +6,8 @@
 
 **Firewall:** even recovering every parity bit, every ordered prime residue modulo 8, and every comparison sign in the local integer triangle does not fix its integer apex. The actual consecutive-prime blocks beginning 63857 and 79153 have all these marks equal, but raw apices 10 and 2. This distinguishes a faithful binary contraction from a certificate of the absolute-difference wall.
 
-**Next test:** impose modulo-16 prime marks or a bound on the integer quotient left after reducing the half-gaps, and check which surviving collisions are relevant to the leading prime-2 wall.
+**Stronger witness:** prime blocks starting 70979 and 216899 have identical modulo-16 marks, identical comparison signs, and their first four integer half-gaps agree. The last gap alone changes, by 8 in half-gap units; raw apices are 2 and 18. Residue and tensor data cannot recover this integer quotient.
 
-[Proof and exact witnesses](https://github.com/eliottcassidy2000/math/blob/10c7c5065455f273b553009def20e44141917271/research/hardy-gilbreath-pascal-tensor-joint-fibres-and-prime-apex-collision.md)
+**Next test:** bring in a bound on the missing quotient tied to the leading prime-2 wall rather than relying on another reconstruction of the binary tape.
+
+[Proof and exact witnesses](https://github.com/eliottcassidy2000/math/blob/9019d5e3a619aec7570dbd43ee3aa2787013e9eb/research/hardy-gilbreath-pascal-tensor-joint-fibres-and-prime-apex-collision.md)
