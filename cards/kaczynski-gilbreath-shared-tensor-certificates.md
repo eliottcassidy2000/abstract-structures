@@ -71,6 +71,8 @@ Open alongside the older [ordinary-Aut compiler atlas](kaczynski-ordinary-aut-ch
 | G47. All-width three-wall Smith staircase | Eliminate two primitive blocks; residue-pair Ferrers overlap computes every 2-adic Smith valuation. At q=16,c=14, seven directions cost ten bits; one seam carries the entire log-height. | [Proof](https://github.com/eliottcassidy2000/math/blob/1efb8adb365729b234e687d3a865ca00949e4154/research/gilbreath-three-wall-dyadic-smith-staircase-all-widths.md) |
 | G48. All-prime unit-independent local staircase | For any height Q, v_p(Q)=a, shores fitting inside p^a have a Smith profile independent of Q/p^a; tensor exponents convolve. | [Proof](https://github.com/eliottcassidy2000/math/blob/e4fd3e2a77303abe28125dc8961c7a6776d14709/research/arithmetic-tensor-local-smith-staircase-all-primes.md) |
 
+| G49. Wheel-compatible marked difference lattice | Exact raw gap difference module is the incidence chain with rank-specific gcd weights. At wheel2203 next-bit affine rank61511, not97324; complete prime valuation census. | [Proof](https://github.com/eliottcassidy2000/math/blob/53885a4235cb74e732d5e58f9fb12d5d6ce06669/research/gilbreath-wheel-compatible-marked-difference-lattice.md) |
+
 ## Cross-problem use
 - Relay network: a local ideal gives an endpoint marginal; a polynomial overlap or exact pair tensor tracks the *same* comparison gate, and a virtual filling identifies nonlocal dependence.
 - Absolute shtuka: the difference between equal reduction charts and a nonzero integral gauge is concrete and robust. An additional arithmetic constraint can fix the required read without recovering the full integer object.
