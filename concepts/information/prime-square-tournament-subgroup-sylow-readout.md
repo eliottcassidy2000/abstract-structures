@@ -1,0 +1,15 @@
+# Prime-square tournament symmetry as recursive subgroup readout
+
+[Level-11 and normalizer Burnside proof](https://github.com/eliottcassidy2000/math/blob/a718a06b1473e7087a2d90db08c4257081c74e2b/research/shannon-level11-prime-31-translation-subgroup-normalizer-orbits.md).
+[Ordinary isomorphism upgrade](https://github.com/eliottcassidy2000/math/blob/840e8260ea76990bb6e6fcd3f4225e3bd4303bed/research/shannon-prime-p-square-cayley-sylow-unmarked-lift.md).
+
+Three layers: an odd-order regular translation group encodes all arcs as antipodal signs; its module-subgroup lattice is the exact recursive prime/nonprime decomposition; the linear automorphism classes give Burnside fixed counts, with a Sylow argument upgrading prime sectors to ordinary isomorphism. For p², the transitive Sylow itself contains an abelian regular subgroup, so these are exhaustive for vertex-transitive tournaments. The first entries at 9,25,49,121,169 vertices are 3,214,407856,10568447125574520,124730441706271329035484. This is a subsector of A000568, not the sequence itself.
+
+The level-11 curves at 31 give one newform coefficient a31=7, one point count 25, two group diagrams and disjoint ordinary prime classes (204,9). One decomposable class is shared. The unmarked isomorphism group cannot merge the prime diagrams, because the marked regular group is Sylow.
+
+Three unrelated archive routes:
+- [Collatz Bott marked periodicity](https://github.com/eliottcassidy2000/math/blob/be7ece965e0a794bd197a65303481d6e9bf62fe9/05-knowledge/results/collatz_bott_marked_periodicity_20261007d.md): equal rank does not imply equal lattice; the discriminant-form mark survives. Here equality of point count does not imply equality of subgroup geometry, and Sylow type is an intrinsic read.
+- [Ferrers two chains and marked corner](https://github.com/eliottcassidy2000/math/blob/be7ece965e0a794bd197a65303481d6e9bf62fe9/research/euler-ferrers-two-chains-marked-corner.md): choose exact fibre/footprint before optimizing a corner. Here a subgroup module's inner/quotient sign bits multiply, while the stabilizer links the two marks diagonally for cyclic p² but independently for elementary p².
+- [Mazur cusp overlap and polynomial boundary](https://github.com/eliottcassidy2000/math/blob/be7ece965e0a794bd197a65303481d6e9bf62fe9/05-knowledge/results/mazur_cusp_overlap_fueter_polya_boundary_20261209.md): cusp widths are computed by monodromy acting on sign-quotiented marks. Here antipodal direction orbits are the exact prime fixed-board read, with unipotent Jordan action serving as the module veto. The arithmetic distinction is over finite residue groups rather than rational torsion, so Mazur's list does not bound these groups.
+
+Numerical echoes are not independent proof; the structural bridge is a precise marked action from which the quotient can be reconstructed without searching all boards.
