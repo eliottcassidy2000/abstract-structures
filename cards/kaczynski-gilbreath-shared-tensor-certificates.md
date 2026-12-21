@@ -91,6 +91,9 @@ Open alongside the older [ordinary-Aut compiler atlas](kaczynski-ordinary-aut-ch
 
 | G59. Scarce-capacity repair | Old 22 distinct blocks exceed positive-score slack at56; all-rank affine shift freedom repairs wasted score152→24, preserving reserve, punctures, and Gram. | [Proof](https://github.com/eliottcassidy2000/math/blob/48dc69801ab0075481f0cdb80966be6ba63019b3/research/kaczynski-row155-repair-positive-capacity-waste.md) |
 
+| G60. Two-step uniform matching rectangle | Old driver inequality d_i<=1+M_(i+2) pays new overload for every first aperture input; cap1+M0 for second. Million prefix check width209, moving front146, prime29 exception only zero. | [Proof](https://github.com/eliottcassidy2000/math/blob/002fee8d6e7b83c2783ce7e81042fd02d5616d78/research/gilbreath-two-step-uniform-right-edge-matching.md) |
+| G61. Exact coarse ten-mark two-step budget | 67 parity-deficit old edges, 85 requirements; ten fixed thresholds suffice and 23 necessary gain inequalities rule out nine by solver-free search. | [Proof](https://github.com/eliottcassidy2000/math/blob/de406dc984d7351884d0a2ba5dd4df46b6f528eb/research/gilbreath-two-step-ten-mark-exact-payment-bank.md) |
+
 ## Cross-problem use
 - Relay network: a local ideal gives an endpoint marginal; a polynomial overlap or exact pair tensor tracks the *same* comparison gate, and a virtual filling identifies nonlocal dependence.
 - Absolute shtuka: the difference between equal reduction charts and a nonzero integral gauge is concrete and robust. An additional arithmetic constraint can fix the required read without recovering the full integer object.
