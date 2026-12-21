@@ -1,0 +1,7 @@
+# Price the comparison, not the report
+
+A finite output alphabet, fixed local marginals, and a tolerance do not specify the cost of a distributed mathematical readout. Record whose inputs are known, which overlap or alignment is named, the operating range, and whether the error guarantee is per input.
+
+[Split Hamilton-path gadgets](https://github.com/eliottcassidy2000/math/blob/bf59c6126920656ab387c28aa11a8ee191d04d67/research/weil-chan-pak-tate-randomized-tournament-count-precision.md) provide a reusable test. Exponents of 3 are overlap counts, and a complementary-pair encoding maps Hamming distance into overlap while fixing both local marginals. At resolution k, the central comparison costs Θ(min(n,n²/k²)) classical randomized bits, yet a zero-to-k gap costs Θ(n/k). If the protocol must never err, even resolution n/16 needs linear communication. Compare the [four-bit intrinsic type report](https://github.com/eliottcassidy2000/math/blob/ce4868f15e440779228389ab8c2300f386290366/research/lagrange-elliptic-seven-torsion-four-bit-triangle-type-code.md): reporting the type and assembling the histogram are different tasks.
+
+To move this pattern to parity towers or arithmetic tensor geometry, first prove that local inputs really induce the promised alphabet and that the error notion survives the reduction. A depthwise Hamming-mask bridge does not recover signed carries. The classical interactive lower bound is not a linear tensor-wire lower bound.
