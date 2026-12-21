@@ -1,0 +1,3 @@
+# Outside-neighborhood witness for a projector basis
+
+[Proof and Petersen explanation](https://github.com/eliottcassidy2000/math/blob/4bb7715b6c132a75400751622ab8afcfc7691116/research/heraclitus-moore-far-cycle-local-hall-and-incidence-obstruction.md). A chosen vertex set must span an adjacency projector's image. If an outside packet has a dependence in its neighbor columns into the set, apply the shifted adjacency to that packet: the result is an omitted image direction whenever the packet is too small to support a kernel vector. This gives a local Hall screen and a stronger unsigned-incidence screen detecting even cycles. In Moore-57 it tests the projected edge-cycle construction, not weighted trees or the graph's existence.
