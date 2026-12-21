@@ -1,0 +1,3 @@
+# Type-A Coxeter phase register
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/58d6d0817a809eeaf9a36494666eb00263b877a9/research/heraclitus-a000568-coxeter-phases-and-three-binary-digits.md). For each odd permutation cycle of length a, keep the cyclic quotient of the type-A root lattice by 1 minus its Coxeter shift; the tensor product for two cycles has exactly gcd(a,b) phases. It preserves cross-arrow choices and forgets a choice of origins. Low binary precision discards diagrams with too many cycles; in even order the first three normalized digits reduce to factorization and residues. Adding a five-torsion Frobenius mark makes the phase label arithmetic but does not replace the unmarked tournament count.
