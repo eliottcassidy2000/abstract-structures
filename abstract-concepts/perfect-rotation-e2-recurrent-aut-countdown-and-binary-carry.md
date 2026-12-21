@@ -1,0 +1,5 @@
+# Ordinary rotating e=2 timer and affine binary carry
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/main/research/shannon-perfect-rotation-e2-ordinary-countdown-affine-binary-carry.md).
+
+For p≥5 and the rotating e=2 seam G_(T,2), J is complete with p-abelianization C_p². Its third actual step is J×L_T, L_r=F_p²⋊U(p^r). For r≥2, actual Aut of the live companion with the genuine Hom rails is F×L_(r−1), F=AGL₂(F_p), while the accumulated bank Q_h(P)=F^h⋊P updates by P→N_S_h(P) then appends a fixed block. Rank-one operator images recover the 2D blocks intrinsically. The P action remains a 2-group; equal Sylow-2 orbits merge and append one singleton, giving exact binary carry. First centerless rung is T+2, full stabilization follows within floor(log₂ T) further rungs. A genuine repeated ordinary Aut countdown, not a universal halting compiler. The fourth-operation cross term (u−1)f enforces the scalar reduction; the deposited affine block stores the additional state. Archive links in proof.
