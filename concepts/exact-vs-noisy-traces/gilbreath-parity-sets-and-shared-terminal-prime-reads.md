@@ -1,0 +1,5 @@
+# Parity sets and shared terminal-prime reads
+
+When a certified cap M≤3 and a binary even lane are already available, use the odd heights' parity sets, not a guess at a single spike. Push each pair of sets through the exact double-step map and reduce the binary lane by XOR. The domains overapproximate realizable values because adjacent children share parents. Keep the last binary bit: a penultimate height 2 can give a cold last difference 1.
+
+In the original through-two-million consecutive-prime fixture this certifies all 9,424 eligible depth-16 panels. Combine it with charge and terminal-ladder tests at depth 10, then read three shared cells by (fold, terminal prime) to finish all seven remaining panels. Separate finite names from a uniform cap theorem or a prime-2 leading wall proof. [Proof, replay and named reads](https://github.com/eliottcassidy2000/math/blob/4d18a0bb1a898b31dbd9b23308ce104c9d978ee7/research/fermat-gilbreath-prime-gate-parity-sets-and-three-named-reads.md).
