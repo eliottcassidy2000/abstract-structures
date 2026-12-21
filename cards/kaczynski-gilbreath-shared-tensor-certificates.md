@@ -84,6 +84,8 @@ Open alongside the older [ordinary-Aut compiler atlas](kaczynski-ordinary-aut-ch
 
 | G55. 3→5 column grammar and four-lie bank | Even dimension4 length4m codes classified by weighted zero-XOR multisets; m3 triangle, m5 triangle+two on/off or rank4 five-circuit. Exact four-lie costs19,16,9 at155/160/165. | [Proof](https://github.com/eliottcassidy2000/math/blob/08cf01e5d0d14acb12597f4eeb0961eb2cee9f92/research/gilbreath-four-lie-five-circuit-column-grammar.md) |
 
+| G56. All-lie balanced cut period and integral modulus40 | 20-word actual language has asymptotic slope19/10, parity/marked 4-space forces periodic extra reads, explicit uniform21600 distance block gives eventual affine-periodicity. | [Proof](https://github.com/eliottcassidy2000/math/blob/8d5533c1e766c16aa4c079b907314ca8111f49f9/research/gilbreath-row155-all-lies-uniform-cut-period.md) |
+
 ## Cross-problem use
 - Relay network: a local ideal gives an endpoint marginal; a polynomial overlap or exact pair tensor tracks the *same* comparison gate, and a virtual filling identifies nonlocal dependence.
 - Absolute shtuka: the difference between equal reduction charts and a nonzero integral gauge is concrete and robust. An additional arithmetic constraint can fix the required read without recovering the full integer object.
