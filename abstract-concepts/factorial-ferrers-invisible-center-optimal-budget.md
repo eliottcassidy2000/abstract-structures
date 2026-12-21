@@ -1,0 +1,7 @@
+# Factorial Ferrers staircase minimizes invisible-center cost
+
+For Q=(E[p])^r⋊Aut(E) at odd p, descending heights gap g and cumulative multiplicity x, a center read of exponent at most D allows g≤D+1+v_p(x). With top height a, total rank m can carry exactly up to C(m)=(D+1)m+v_p(m!). The least rank is the first m with C(m)≥a. Filling the cheapest cut labels in order, each up to capacity, uniquely minimizes the actual |Q|, not only rank: every layer costs x² endomorphism directions, with the invertibility correction at least (1−1/p)^m. The minimum has multiplicities one and a final possibly partial gap. For h fixed distinct heights and total rank m, height capacity is (D+1)h+v_p(m)+Σ_{k≥1}min(h−1,⌊(m−1)/p^k⌋).
+
+Set κ=D+1+1/(p−1). Then log_p minimum |Q|=a³/(3κ²)+O(a² log a). The entirely derived-center case D=0 has coefficient (p−1)²/(3p²). This is a constructive optimal affine-group budget, not a first-complete-rung theorem. It ties Ferrers cut lengths to the exact factorial valuation, and counts relational second moments rather than only the additive height.
+
+[Full proof](https://github.com/eliottcassidy2000/math/blob/f409402c577dcf5b7c424db2a3deae9f8dcc2ad4/research/shannon-many-height-invisible-center-optimal-factorial-staircase.md).
