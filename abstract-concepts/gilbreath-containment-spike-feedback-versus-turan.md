@@ -1,0 +1,5 @@
+# Containment-spike feedback versus the tetrahedral fixed bank
+
+Carrier: a cap-three single-boundary-spike label at dyadic horizon, queried by named subset containment. Keep one known tiny exception. With two lies and no site reread, [the adaptive budget is 3h+O(1)](https://github.com/eliottcassidy2000/math/blob/72e716be2abd282e0cf5abf4ca389690980d76da/research/weil-gilbreath-cap-three-two-lie-linear-feedback.md); the [fixed bank is cubic and governed by the missing-tetrahedron Turán density](https://github.com/eliottcassidy2000/math/blob/f3ae4abc6df259c04516c91b931ebf3afc3f22a4/research/euclid-gilbreath-cap-three-two-lie-turan-density.md). The exact coefficient three comes from a truthful three-set transcript: different exterior names consume disjoint distinguishing reads. Feedback needs only a little extra because once anchors are proved, at most two three-vote transcripts disagree, and those alone need repair.
+
+Scope: not an unrestricted height model or a prime-gap proof. Next test: identify which portion of certified actual-prime folded-height ambiguity is expressible through anchor-style queries, rather than just a similar penalty for physical rereads.
