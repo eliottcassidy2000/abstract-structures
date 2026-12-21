@@ -1,0 +1,7 @@
+# Balanced matching refresh and Lucas parity
+
+**Carrier:** the m-of-2m slab. **Mark:** an ordered collection of disjoint pair contrasts or the named source set of a parity test. **Move:** match opposite shores and independently select one endpoint per pair. **Invariant:** the uniform balanced law, with exact Johnson-layer multipliers. Odd layers disappear; for layer 2r the remaining contribution is binom(2r,r) r!/[4^r (m)_r]. In a product expansion only whole matched pairs survive.
+
+**Transfer:** combine cube polynomial support with the sharp refresh norm 1/(2m). On Rule 90 the symmetric difference of two Lucas masks is one degree-one test over F2. Apart from empty and full differences, its two outcomes each have probability at least (m−1)/(2m−1) in the uniform balanced model, sharp at two names after orienting the bit. The full difference is constant because the total weight is fixed; it cannot be treated like a nontrivial read. Integer Gilbreath heights and consecutive-prime sampling need additional data, not more iterations of this parity operator.
+
+Start from the [slab opposition card](./slab-five-state-converse-and-signed-automorphism.md) and the [noisy Gilbreath read-bank card](./gilbreath-noisy-moments-turan-steiner-switch.md). [Derivation and finite replay](https://github.com/eliottcassidy2000/math/blob/338300f4235c805617df5ee52de8cde8bb67ca1e/research/euclid-balanced-slab-matching-exact-spectrum.md).
