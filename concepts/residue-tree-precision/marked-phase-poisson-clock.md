@@ -1,0 +1,7 @@
+# An even-denominator phase separates nearby binary reads
+
+A fixed rational phase r=u/v in lowest terms, with even v, has no positive doubling return: (2^ℓ−1)u is odd, so ||(2^ℓ−1)r||≥1/v. A target contained in a radius h arc around r has no double hit while (2^ℓ+1)h<1/v. This uses the phase, not merely the set's width or the number of its components.
+
+[Marked Pell clock](https://github.com/eliottcassidy2000/math/blob/01c23356a0bb11d9b74062e8b5e5f2bebcd400a9/research/littlewood-erdos367-pell-poisson-clock-arbitrary-menus.md): the phase is 7/10. A possibly irregular allocation menu thickens it at radius O(e/H), where H=6·5^(e+1). A binary read of O(log H) digits locates the target up to negligible error. For the rest of that dependency window, the pair overlap is controlled by complete and clipped dyadic periods. This yields Poisson counts and exponential first-hit times after normalizing by exact target length. It concerns the marked calibration, not the optimum in Erdős #367.
+
+**Hostile comparison.** Moving the same length to phase zero breaks the short-return argument: an interval [0,p] overlaps its first doubling preimage in length p/2. This pair term is of the same order as a single hit. As in the [Gilbreath carry card](../../abstract-concepts/figurate-four-zero-grid-curried-gilbreath-carry.md), keeping an ordered address is more informative than just counting the bits or cells. It does not transfer a random-phase theorem to actual prime gaps.
