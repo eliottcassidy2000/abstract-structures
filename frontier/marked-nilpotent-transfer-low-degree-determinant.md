@@ -1,0 +1,3 @@
+# Marked nilpotent transfer and compressed seam determinant
+
+[Proof and exact replay](https://github.com/eliottcassidy2000/math/commit/d491d47d059511eb0458d1e1540b001e5c340e17). If M^s=q^s·1π, removing a rank-d marked transition defect leaves a nonzero spectrum of degree at most ds+1. For one edge the determinant is (1-qz)(1+wz sum_{j<s} z^j(M^j)_{b,r})+wz(qz)^s π(r). Exact integer replay for odd-table seams at 3^s | 4n−1. Regenerative real-affine stationary tail constant is f1/[3 f0(log3-(4/3)log2)] in terms of tilted/unweighted mark frequencies. The depth-three determinant has a positive cubic coefficient, so the mod-nine sign test does not suffice. This is an exact finite-cylinder model calculation, not an absolute shtuka or universal integer Collatz theorem.
