@@ -1,0 +1,7 @@
+# Shifted Vieta exponent subgroup and common-unit filter
+
+[Exact 4096 catalogue](https://github.com/eliottcassidy2000/math/blob/939dfcb47f485c27ae7d8ddeca232efde45832cb/research/gauss-fermat-skew-quartic-complete-catalogue-4096.md). In a negative affine recurrence w'=Iw-w_previous-1, replacing w by (I-2)w−1 homogenizes the recurrence. Its initial gcd constrains the exponent of any dyadic value through a multiplicative subgroup. Thus the b1954 terminal (I,x,y)=(34,1,1) has 32w−1 divisible by31, so any 2^e must have 5|e. The shared mod64 index positions 63,66 both have residue7169 mod7681, outside <32>. Without the initial-gcd constraint the ordinary <2> read fails. This closes the hardest of 94 negative terminal pairs among 1024 new coefficients.
+
+The other positive survivor b1921 is resolved by a three-place rank-one unit lock at3,29,79 (or Riemann's stronger full shifted-Mersenne theorem): actual s=1 supplies a positive unit, and the *same* exponent mod13 must account for each residue chart. Both methods retain precisely the missing mark rather than demanding full reconstruction.
+
+Cumulative theorem: all 1364 coefficients 7≤b≤4096, b=1 mod3, pass all Fermat rungs n≥6; 1277 pass from n=2. This is a bounded coefficient family, not a resolution of Fermat primality. Compare [the preceding joint-index proof](https://github.com/eliottcassidy2000/math/blob/89b2be1925f37d29b71492b3c65cbfdf3eafc023/research/gauss-fermat-skew-quartic-complete-catalogue-1024.md).
