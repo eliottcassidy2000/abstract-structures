@@ -1,0 +1,3 @@
+# Joint Cartesian observer ceiling and marked leaf radius
+
+Combine the two-clean Cartesian count with weighted leaf charge on the actual deficit partition. Analytic no-hole criterion (4q−15)E<3q²−25q+46; retaining the mate-owner exclusion in the leaf-neighbor radius sum closes q57 exact-q through deficit49 (degree cap conditional). [Proof](https://github.com/eliottcassidy2000/math/blob/d0dd3fad39d56ce681c13a3eed3dd33043ca28eb/research/kaczynski-moore57-weighted-leaf-cartesian-bank-exact57-completion-through49.md). Extends the [weighted leaf and integral completion card](moore-exact-q-weighted-leaf-and-integral-completion.md).
