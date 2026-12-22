@@ -1,0 +1,3 @@
+# Exact-q weighted leaf transport
+
+The signed residual removes all multi-owner active vertices when the number of lows equals q. Nonnegative commutation splits pure K2 components from larger components. A leaf's ordinary leaf-neighbors charge distinct exceptional neighbors of its mate; the weighted row identity reads all deficit excesses on the same actual ports, so the equality case also fails. No holes for E=T−q≤floor((2q−9)/3) at q≥10; at q57 exact low count57, integral repair extends to r46 under the degree cap. [Proof](https://github.com/eliottcassidy2000/math/blob/65fe52003440b20986868ef7218b41137ced9d38/research/kaczynski-moore57-k57-weighted-leaf-obstruction-and-completion-through46.md). Transfer target: one-extra-port weighted row defects at k=q+1.
