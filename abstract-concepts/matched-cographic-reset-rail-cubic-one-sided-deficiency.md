@@ -1,0 +1,5 @@
+# Matched feedback reset allocation for actual #151 rails
+
+[Exact theorem and proofs](https://github.com/eliottcassidy2000/math/commit/e986913ff383d5eb6f81e7788c3398bba6a80ad9). A reset fixes an actual constant spoke port via a legal complementary pair. Cographic independence plus transversal receiver matching gives exact residual cycle defect max_X (beta(X)-|N(X)|). For subcubic center graph with each edge eligible somewhere, only whole one-sided cubic bipartite components have deficit, one each. All other components extend with frozen exterior colors under the proper-link / <=3-page assumptions. A single actual (possibly unpaired) constant on the opposite shore closes the exception. For connected exceptional physical Delta9 graph, triangle-free exterior and three pages, at most one exterior edge recolor needed. Exact 10,404,606 subset tests across 3,503 graph/eligibility instances.
+
+Dictionary: receiver capacity = transversal matroid rank, global cycle demand = cographic rank, one-sided 3-regular deficiency = single anchored reset. Independent actual signals are needed; mere availability is not a coloring. No proof of unrestricted Erdős #151.
