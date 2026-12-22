@@ -1,0 +1,11 @@
+# Signed Collatz range: aggregate window budget plus uniform ballot capacity
+
+**Carrier:** the actual positive accelerated 3x±1 orbit with cumulative valuation A_j, discrepancy D_j=A_j-j log2 3 and range R. **Mark:** integer starting state, valuation word, its endpoint and total A. **Move:** repeated word forces congruence modulo 2^(A+1); normalized carry bounds integer height divided by modulus. **Invariant:** sum of overlapping valuation totals equals beta*L times the number of windows plus only 2L discrepancy boundary terms. This avoids paying the worst range on every word. The weighted positive-composition deficit is exactly binom(S,L+1), not a loose count.
+
+**Elementary result:** fixed seed plus-rail discrepancy range ≥.0526808586 log2 M +.5263404293 log2 log M−O(1), independently derived in parallel with Hadamard and Hardy. [Proof](https://github.com/eliottcassidy2000/math/blob/549d7627d1e354ef00f45118f0b2087c3200fecc/research/euclid-collatz-moving-discrepancy-range-overlapping-window-entropy.md).
+
+**Stronger signed result:** the older uniform thin-orbit ballot estimate extends to the minus shortcut map because the affine error is nonpositive. For both signs, with H=h_2(log_3 2), kappa=log_3(alpha/(1-alpha)),
+R+log2(n0+1[b=+1]M/3) ≥ (1/H)log2 M + 1.0381649638 log2 log M − (1/H)log2 log log M − O(1).
+The constant is uniform on positive nonrepeating finite segments. Fixed-seed eventual cycles have linear range; the plus leading coefficient is .05268, minus 1.05268. This keeps all-prefix nondipping and distinguishes the signs of the carry. [Signed proof](https://github.com/eliottcassidy2000/math/blob/ddd6c5db29cb2d424c8594d27500e852b5cb200c/research/euclid-collatz-signed-ballot-stronger-loglog-range.md).
+
+**Not proved:** first descent, specific sign of the range, or convergence. A wide range can occur on nonconverging paths. Atlas neighbor [same-address descent](../concepts/same-address-descent/archive-notes.md). Principia remains read-only and provides the original affine/valuation formulation.
