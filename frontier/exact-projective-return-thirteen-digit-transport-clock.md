@@ -1,0 +1,3 @@
+# Exact projective horizon return for bounded-read odd-table transport
+
+[Proof and integer replay](https://github.com/eliottcassidy2000/math/commit/20c4b772e81c3404cc67f7e032752cfbbc5ba136). The 531,441-entry corrected half-table has terminal-unit V_173=V_69+223 and ordinary V_183=V_79+223. Every later horizon follows by operator translation invariance. Exact adversarial 13-digit average 223/104, sharp intercept budgets 430 and 370 in normalized charge 104 cost−223h. New ordinary bound floor((223h+370)/104) and unit bound floor((223h+430)/104). The matching lower rate concerns the fixed-digit reveal game only. Rate does not certify physical first-hit descent. The analogous full-state repeats at k=2..12 are recorded, including 44/19,9/4,20/9,11/5,13/6 at k=8..12.
