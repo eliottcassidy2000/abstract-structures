@@ -1,0 +1,7 @@
+# Saturated zero-sum overlap and product amplification
+
+Hardy's 14-column bank in C4^4 has exactly four zero masks (0,3854,12494,16320). The three nonempty supports are minimal, pairwise intersect, and XOR to zero. Their physical intersection blocks have sizes 3,4,4; three absent positions. This refutes [published EJC 2011 Conjecture16](https://www.combinatorics.org/ojs/index.php/eljc/article/download/v18i1p133/pdf/#page=8) as written: D=13; any order-two quotient has D=11; N0=4. Independent 81-case arithmetic table and 16384-mask replay. Priority among later work not established.
+
+Independent direct sums: j copies multiply equality count to 4^j while the number of minimal atoms adds to 3j, maximum disjoint packing j, predicted 2j. The intersection graph is j K3 components; zero-free extra coordinates preserve defect. Thus equality in a cardinality lower bound does not imply unique factorization or free Boolean collapse. [Proof](https://github.com/eliottcassidy2000/math/blob/2a7b96c6b515774af5e42507c7bdcb8eb6782e3c/research/gauss-davenport-conjecture16-independent-audit-and-amplification.md).
+
+Archive bridges: [snark-prime dictionary](https://github.com/eliottcassidy2000/math/commit/1e11f50c5c6ae8ec924da13c50053dddac44a6b4), [staircase decomposition](https://github.com/eliottcassidy2000/math/commit/ccec37f10f83a57e664b1c2067b16360631888fa), [Vitali disjoint-cycle census](https://github.com/eliottcassidy2000/math/commit/23adcad302fd32933ff0c48cd62713744713ddc7). Distinguish from an Erdős problem unless exact problem identification is checked.
