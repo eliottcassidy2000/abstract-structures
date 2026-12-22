@@ -1,0 +1,11 @@
+# Ferrers precedence tariffs, orbit saturation, independent insertion
+
+**Structure.** A cone over a triangle-free base has local no-directed-triangle constraints. Given endpoints, partition changed spokes into two signed sectors. Each unchanged base edge with two changing spokes in its sector determines a precedence arc. Exact legal distance is weighted Hamming plus twice minimum weighted feedback arc set in the two-sector precedence graph. [Euler's criterion](https://github.com/eliottcassidy2000/math/commit/2acea9bffc2ed2f0ad8323703374249dc9e2a495).
+
+**All-order weighted column tariff.** Let g_j=(4^j/binom(2j,j)-1)/(2j). The optimal expected normalized backward charge for row degree d>=2 is rho_d=(1-g_floor(d/2))/2 (rho_1=0). The hardest multiset of columns uses balanced shores with equal mass. [Full odd/even theorem](https://github.com/eliottcassidy2000/math/commit/4def38c4284a2e169c9217a4fe4198144eb50521). [Exact midpoint kink and independent verification through 2001](https://github.com/eliottcassidy2000/math/commit/dc908a4bfc76ad4b5a79048ac261560dc1c169a9).
+
+**Equality is an orbit, not a moment.** At d=2n, equality forces full columns of equal entry weights, n ones, and equal aggregate weight on all C(2n,n) n-subsets. The optimal-column cost spans the whole multiplicity-free Johnson representation. [Johnson proof and stability gap](https://github.com/eliottcassidy2000/math/commit/a93c430134b36f42b21a1c5112a55b0635ab40ba).
+
+**Transfer beyond bipartite.** Insert vertices of any independent set I at individual optimal cuts into a uniform order of the complement. For incident mass W_v, total W, FAS_w <= W/2 - sum_(v in I)(1/2-rho_(d_v))W_v. On a triangle-free graph average I=N(u): FAS_w <= W/2 - sum_v d_v(1/2-rho_(d_v))W_v/N. For at most nine events the unweighted bound is <6; Hardy's K4,5 realizes 5. Thus exact maximum excess 10 for all triangle-free bases. [Proof](https://github.com/eliottcassidy2000/math/commit/b99455abd62137cae9e1d2cc77129c4007affc3c).
+
+**Dictionary:** Ferrers nested rows -> temporal cuts; Johnson orbit -> labeled sharpness; triangle-free neighborhoods -> independent insertion; Petersen -> nonbipartite transfer; electrical receiver forest -> separate global selector question. This is local and does not solve Erdős 151.
