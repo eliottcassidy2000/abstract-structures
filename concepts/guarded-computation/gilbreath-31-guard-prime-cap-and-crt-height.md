@@ -1,0 +1,3 @@
+# Optimal 31-guard bank and CRT cap
+
+[Proof and complete replay](https://github.com/eliottcassidy2000/math/commit/b5d92480ed2efe9433707d8f9f18493437e445cf). For Euclid's 139 marks of the cap-eleven tape, with small phases through139 fixed, 66 slots remain. Gauss's exact 31-prime minimum has an exact minimum max prime 419; 409 fails. An optimal cap-419 bank uses five triples, 25 pairs and one singleton, minimizing sum 8081 and product among those cap banks. Exact search assigns disjoint subsets even when the actual safe classes overlap, retaining named prime colors. Actual consecutive-prime realization remains conditional on Dickson; admissibility bracket 135–144 from Shannon is separate.
