@@ -1,0 +1,5 @@
+# Cyclic distance-three guard, signed two-sheet return
+
+An actual two-state seam of inverse Rule30 is a named set of k cyclic gaps g>=3, with one bit per gap and odd parity. The input block is b 0^(g-3) 11. Every mask has 2^(k-1) swapping parents. Its doubled child carries disjoint antipodal supports, full one-run lengths {1,g-2}, exact weight n-k and repair distance n-k. Hence the next inverse return collapses, rather than doubling again. Primitive parent count at a fixed mask with stabilizer order h uses only odd divisors of h. This is the actual gluing geometry behind a marginal return count, not a proof of impulse Rule30.
+
+[Full theorem, proof and replay](https://github.com/eliottcassidy2000/math/blob/2388e50b82c5af8c8a43ed5a52b66dbbc69493b9/research/shannon-rule30-doubling-seam-gapped-mask-fibers-and-forced-collapse.md). Compare guarded Zeckendorf codec, Clebsch dihedral relative difference sets and signed endpoint pairing in that proof.
