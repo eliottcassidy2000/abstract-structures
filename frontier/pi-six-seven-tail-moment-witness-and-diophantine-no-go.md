@@ -24,7 +24,7 @@ There is also an unconditional finite-window lower bound on the number e of exce
 ```
 e ≥ (81 V+9δ−L/4)/42.
 ```
-Thus a bound limsup_N N^(-1) Σ_(0≤j<N) ({10^j π}−13/18)^2 > 1/324 would prove **positive upper density** of exceptions, much weaker than normality as an input. Alternatively liminf of the same moments below 1/484 rules out eventual restriction. The arithmetic step still missing is any π-specific proof of one of these strict inequalities. A simpler spectral target is a nonnegative limsup of the averages of sin(2π·10^j π): the restricted tail would keep every term ≤−√3/2. This is a one-frequency estimate, not a demand for full equidistribution.
+Thus a bound limsup_N N^(-1) Σ_(0≤j<N) ({10^j π}−13/18)^2 > 1/324 would prove **positive upper density** of exceptions, much weaker than normality as an input. Alternatively a liminf of the same moments below 1/484 rules out eventual restriction. Euler's exact gap test for late tail differences and the second identity above are complementary: his test excludes a single lag in a forbidden interval, while the moment test pools the signed nearest-neighbor lags through their actual physical fractional parts. The arithmetic step still missing is any π-specific proof of one of these strict inequalities. A simpler spectral target is a nonnegative limsup of the averages of sin(2π·10^j π): the restricted tail would keep every term ≤−√3/2. This is a one-frequency estimate, not a demand for full equidistribution.
 
 ## Why a Mahler or subword-complexity bound cannot settle this by itself
 
@@ -36,7 +36,7 @@ Finally, disjoint independent k-blocks almost surely realize all 2^k words, for 
 
 ## Archive routes
 
-- [Decimal Cantor plane flip geometry](../abstract-concepts/decimal-cantor-plane-flip-geometry.md) is the atlas input: a digit flip preserves its coordinate and time. Its local two-coloring does not impose a global obstruction on the π orbit; the moment test keeps two adjacent time coordinates.
+- [Decimal Cantor plane flip geometry](../concepts/marked-binary-matrix-halves/decimal-cantor-plane-flip-geometry.md) is the atlas input: a digit flip preserves its coordinate and time. Its local two-coloring does not impose a global obstruction on the π orbit; the moment test keeps two adjacent time coordinates.
 - [July's seven-clock circle partition](https://github.com/eliottcassidy2000/math/commit/36bb7d5078bf2ec211aba02d88656018f6cfa9f8) motivates testing a fixed signed arc rather than demanding all arcs have the right frequencies.
 - [Primitive reciprocal Pythagorean faces](https://github.com/eliottcassidy2000/math/commit/ff0b31074061d4e0ed2e75d5ff16009ae6a36ff2) retain the actual signed projections; the sum/difference identities similarly keep two names and a boundary term, so their sharp constants survive a shift.
 - [Entropy occupancy in translated height intervals](https://github.com/eliottcassidy2000/math/commit/f424d5cdf976e4ae06a9d949f4a7812c0aaeab7d) suggests pricing intervals by actual occupied cells. The smooth-denominator proof counts only the gridpoints meeting the Cantor cover, not all q numerators.
