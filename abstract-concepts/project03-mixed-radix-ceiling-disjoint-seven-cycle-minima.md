@@ -1,0 +1,5 @@
+# Mixed-radix ceiling and integer incidence-polytope capacity
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/726742f2e9daf76e0819dade49616dda9418a2bf/research/littlewood-project03-seven-cycle-exact-minimum-prime-and-roots.md). For a disjoint rank-seven three-clock fixture supporting intrinsic p-primary length 3, with pairwise coprime clock counts, nonblind ordinary cycles and q≥2, p≥182059122744415104337 and B≥3373232152 half-length units. Both minima attained. Six signed mixed-radix rows and a ceiling-digit final row give Smith (1,1,1,1,1,1,p³). The incidence-polytope determinant bound becomes the exact integer balanced product. Distinguish this from overlapping cycles, higher rank, and global shtuka reconstruction.
+
+Transfer: ceiling carries place all lower digits in the negative traversal bank; if their total fits the last positive digit, the final cycle costs only that digit. The unit minor certifies cyclic rather than split torsion. See original proof for three old archival routes.
