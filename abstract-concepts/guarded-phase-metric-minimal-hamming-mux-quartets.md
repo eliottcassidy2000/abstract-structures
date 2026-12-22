@@ -1,0 +1,3 @@
+# Guarded phase metric minimum lift
+
+Distance 14|x−y|+2|D(x−y)| on a cyclic binary phase space has exact binary embedding length 16n, by mean-distance lower bound. All optimal lifts replace single and adjacent-XOR characters by full 4×4 Hadamard mux quartets at centers; their multiplicities satisfy m_i+m_(i+1)≤2. Named architectures counted by tr([[1,1,1],[1,1,0],[1,0,0]]^n), real cyclotomic cubic shifted by one. [Proof](https://github.com/eliottcassidy2000/math/commit/2f0f329e6cc77dc6745266007d10dd554064f12d).
