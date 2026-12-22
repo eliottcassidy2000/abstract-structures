@@ -1,0 +1,11 @@
+# Periodic moving-tip synchronization chain
+
+**Carrier:** fixed-width reversed right tip of F^j(D) under the autonomous H_m update. **Mark:** actual phase j mod P in its finite eventual cycle, and absolute time origin at the left of the chosen tip window. **Move:** descend one inverse layer, decrease tip phase by one, move its left edge by two; advance common output frontier through a synchronizing substring. In the m-tip coordinate a frontier t at layer ell is at index t+2ell, and a successful endpoint e gives next frontier e-2ell. The 2ell correction prevents use of an unknown prefix. **Invariant:** lower terminal digits and common reference suffix are exactly synchronized.
+
+**Theorem:** if a width-m tip enters period P by mu and every phase clears at least s layers in the moving-chain test, then every birth depth b>=max(mu+s,ceil((m−56)/2)+1) clears at least s layers. This is an actual infinite-depth absolute contraction theorem from one finite periodic factor.
+
+**Exact evidence:** m262144 periodic by 393216 with P32, all phases clear ≥23966 layers, so for EVERY b>=417182 that many lower digits clear. Nested smaller tip certificates plus Hadamard's 4096 front give J(b)>=b/36 throughout 512..862776, without constructing rows of those widths. Exact all-subset earliest synchronization and last-output-disagreement DP agree with old substring front through4096. This is not evidence of linear contraction beyond the finite interval.
+
+**Failure/next:** safety from the reject basin is independent and not implied beyond tested depth4096; center-column prizes remain open. Prove uniform tip settling and positive chain density as m increases to get an all-depth fraction.
+
+[Proof, exact table, replay](https://github.com/eliottcassidy2000/math/blob/8b39f6a2bb116cbe506de0b84a3a4a9da6978061/research/euclid-rule30-periodic-moving-tip-all-depth-23966-synchronization-bound.md). Related [right tip universal veto](rule30-moving-right-tip-universal-run-veto.md), [two-edit safety](rule30-two-flip-phase-free-cleanup-depth512.md).
