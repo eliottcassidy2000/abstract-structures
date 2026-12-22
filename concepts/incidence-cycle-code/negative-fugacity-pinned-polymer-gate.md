@@ -1,0 +1,14 @@
+# Incidence cycle codes, negative fugacity and pinned boundaries
+
+**Mechanism.** Expand a binary NAE clause as its even Walsh monomials. On a triangle, the three quadratic coefficients normalized by its mean are all -1/3. Average the unmarked physical-edge signs; only even incidence degree survives. Marked signs survive precisely as the odd-boundary monomial. Split selected incidences into connected components, not just simple cycles: each component is an exclusion polymer with a signed weight. The hard-core deletion recurrence gives explicit zero-free criteria: for weight w_C>0 assign x_C between 0 and 1 such that w_C <= x_C product_(D meets C, D!=C)(1-x_D). Condition on positive components and apply this inequality to the negative components, uniformly over any pin assignments.
+
+**Concrete transfer, #151.** A K4-free host has odd incidence half-cycles of length at least five. With no pins, at most 18 connected negative Eulerian polymers per physical edge suffices. With arbitrary pins, at most 15 potentially negative connected polymers per edge and at least five triangle factors in each suffices to extend every assignment, regardless of variable degree. Weighted tests allow longer polymers to carry smaller cost. This is a sufficient certificate, not a general coloring or clique-transversal theorem.
+
+**Three dictionary links.**
+- March [Zeckendorf tournament](https://github.com/eliottcassidy2000/math/blob/f3ff4334091907c3ee5d933cfddffcee153afa69/04-computation/zeckendorf_tournament.py): exclusion polynomial at fugacity 1 for digits and 2 for tournament odd-cycle collections; the present incidence polynomial uses negative size-dependent activity.
+- July [even Walsh subneedles](https://github.com/eliottcassidy2000/math/blob/f3ff4334091907c3ee5d933cfddffcee153afa69/01-canon/theorems/THM-848-hamiltonian-path-walsh-needle-stalk.md): unpaired physical arc marks cancel by orientation/averaging.
+- December [three-character marked fourth slot](https://github.com/eliottcassidy2000/math/blob/002c86d9c16451c0dd3ccf6ea4c6c745ba62ae6a/05-knowledge/results/three_plus_one_marked_boundary_transfer_20261208.md): exact three-character quadratic polynomial on the simultaneous sign-reversal quotient, not mere cardinality.
+
+**Artifacts:** [cycle code, permanent mod 3 and 28,658 host checks](https://github.com/eliottcassidy2000/math/blob/f3ff4334091907c3ee5d933cfddffcee153afa69/research/littlewood-erdos151-odd-cycle-fugacity-parity-code-ternary-gate.md); [connected polymers and arbitrary pins](https://github.com/eliottcassidy2000/math/blob/002c86d9c16451c0dd3ccf6ea4c6c745ba62ae6a/research/littlewood-erdos151-connected-parity-polymers-unbounded-port-extension.md).
+
+**Guard:** Do not treat a zero-free sufficient condition as necessary. The exact counting identity works outside the certified class; counting the simple cycles alone can miss a connected union through a crowded variable. A failed palette certificate does not disprove #151.
