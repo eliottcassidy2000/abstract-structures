@@ -1,0 +1,5 @@
+# Affine Collatz packet symmetric-power Smith/height
+
+[Complete proof](https://github.com/eliottcassidy2000/math/commit/48413df9c9d466459ebcb275010632c450659521). For phi(x)=(Ax+C)/D, coprime positive A,D, A≠D, comparison on homogeneous degree d has local Smith exponents v_p(gcd(A−D,C))+v_p(U_j) when p∤D; D powers otherwise. Primitive cofactor line is the d-th power of the rational fixed-point homogeneous pair, and largest maximal minor / Smith product = exact height^d. For the stitched odd multiplication-table center 9x−2, dyadic denominator4 is retained by the normal line; d3 invariants (2,2,1820), ratio 4³. Positive Collatz word cycle integrality iff D>A and g=D−A; no exclusion of other words or proof of Schanuel/absolute shtuka.
+
+Archive: [stitched central odd tables](https://github.com/eliottcassidy2000/math/commit/28a8e9691c478b94510f88d8433c4e6e65bc0637), [prime-depth signed charts](https://github.com/eliottcassidy2000/math/commit/b5d5f65d564df51f95324674ae261d5570e7cf79), [cyclotomic Newton angular Smith](https://github.com/eliottcassidy2000/math/commit/c9f993b8f455947eb9e93b2d1c8d74897479fc0b).
