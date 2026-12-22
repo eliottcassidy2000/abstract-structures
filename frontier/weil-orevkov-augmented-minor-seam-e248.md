@@ -1,0 +1,7 @@
+# Named compatibility support and chart-free saturation
+
+A local inverse may fail on a component of an étale algebra. Instead of discarding that component, keep the augmented matrix of residuals; every consistent solution annihilates its maximal minors. A unit minor in the finite leading algebra excludes every component, not only the rational points. This is the same information-preservation pattern as the integer apex support vs Lucas mask distinction in the Gilbreath discussion, but does not establish an equivalence.
+
+[Ten exact additional finite Orevkov boundary exclusions](https://github.com/eliottcassidy2000/math/commit/d2bb0c0e2744fee101669dd256fdfc5d650340b9), e=221,224,...,248. Each of three tail minors is a unit, earlier pivots succeed, and thirteen dual checks agree. This is boundary S(e) only, not the unrestricted planar Jacobian conjecture.
+
+Related mechanisms: [signed Pascal selector](https://github.com/eliottcassidy2000/math/commit/4c89c5dd7da00c039fa397ce055a6806d85aea3a), [Prony named-node separation](https://github.com/eliottcassidy2000/math/commit/1135d7626e05825b8e76421acde7a7d49a39fab7), [Yagzhev special-row audit](https://github.com/eliottcassidy2000/math/commit/d57e38ae4d42571e78690f9426842f135acf7842).
