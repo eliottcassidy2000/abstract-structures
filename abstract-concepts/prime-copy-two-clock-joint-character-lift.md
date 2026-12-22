@@ -1,0 +1,5 @@
+# Cyclotomic norm versus a single marked two-clock lift
+
+The signed odd-table Collatz carry reads A/B=2^L3^(-r), not separately selected roots at its odd primes. For prime copy count t, every possible lost prime is 1 mod t and its t-primary projection is cyclic. Project both named generators once and solve the same two exponent congruences. The exact lifting test separates determinant norm, one root per prime, and joint realizability. The prime-to-t parts can be killed simultaneously with one common multiple. Exact maximum cancellation at t=17,19,23: 62459,1100899,171090791, versus restricted norm 83981,1100899,200108281. In particular at 17 the joint test prevents 137 and 613 from both cancelling for either maximal norm mask. [Full proof, algorithm, witnesses](https://github.com/eliottcassidy2000/math/blob/ecc4f4ef54bd3d18642786f2afcb8a39c7b640f6/research/littlewood-collatz-prime-copy-two-clock-rank-obstruction.md).
+
+Retrieve the marked cyclic-radix height classification, 343 ordered phase cross-terms, and cyclic Frobenius power-incidence Smith bank. This is a test in a finite explicitly generated character group, not a universal period theorem.
