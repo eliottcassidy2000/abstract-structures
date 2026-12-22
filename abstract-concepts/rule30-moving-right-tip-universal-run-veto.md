@@ -1,0 +1,9 @@
+# Moving right-tip factor: universal projected run veto
+
+**Carrier:** finite nonzero binary word under F(w)_t=w_t XOR (w_(t-1) OR w_(t-2)). **Mark:** highest 1 address L, which advances exactly two at every step. **Move:** reverse relative to that tip; r'[d]=r[d-2] XOR (r[d-1] OR r[d]) with negative subscripts zero. Every fixed-width tip is an autonomous factor, despite the globally growing row.
+
+**Exact theorem:** all 128 eight-bit tip states with first bit1 enter the 2-cycle 11001000/11011110 by step8. Both have a completed 1-run of length1 mod3. If initial word is legal, eight-bit tip is one of 30 allowable states and enters by step7. Thus any legal forward return lies among iterates1..6, for any finite word. For the established fixed cleanup pulse C, the reverse nine-bit initial tip 111000111 has 3 transient steps and a 4-cycle; every positive iterate has a completed forbidden run. Width8 misses the index8 terminating zero at its second iterate, so retain width9 for this C certificate.
+
+**Application:** exact first-mismatch four-state ordered-pair collapse implies strict tail-width shrink for C at every stack depth, closing one of the two all-depth obligations from Neményi's finite 384-bank result. Safety requires avoiding the reject basin and is not implied by shrinking. Open: prove a uniform bound on bad recurrent births and a common safe wait for arbitrary residuals.
+
+[Proof and short replay](https://github.com/eliottcassidy2000/math/blob/5ad19ce705bcfde56c880e354df6afbdca843fd8/research/euclid-rule30-moving-right-edge-universal-seven-step-run-veto.md). Related [phase-transient moving-prefix cleanup](rule30-phase-transient-bound-moving-prefix-tail-cleanup.md), [projected return veto](rule30-projected-level-forward-return-pulse-veto.md), [run language](rule30-recurrent-run-language-signed-pair-clock.md). This is not the center-column prize proof.
