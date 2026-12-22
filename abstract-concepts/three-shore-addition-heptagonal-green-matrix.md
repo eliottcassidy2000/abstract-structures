@@ -1,0 +1,7 @@
+# Three-shore addition growth is a heptagonal Green matrix
+
+[Proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/b7adcc0e88aaf7a4cc0cd165d84fc241f5f16dc7/research/weil-project03-three-clock-heptagonal-green-radix-compression.md): six fresh signed addition gates, each with at most one register per shore, implement M=[[2,2,1],[2,3,1],[1,1,1]] on a reusable positive register triple. After swapping the first two coordinates M^{-1} is the three-site path Laplacian with free left and grounded right boundary. Its least eigenvalue is 2−2cos(π/7), hence radix growth λ=5.048917… per six gates.
+
+Initialize with seven gates; take k cycles, append a precomputed radix digit and reset in three additional gates. On growing integer cap H, this yields limsup physical relation cost/log₂H≤6/log₂λ≈2.568522. Every relation defines a fresh variable by an integral unit pivot, so a terminal Ht=0 is the sole nonunit Smith factor. Embed the grounded tripartite incidence relations into three saturated CRT Teichmüller clocks as in the previous compiler; then H=p^b gives exactly the desired tame cyclic residual. One-time digit tables are charged as O(B_k), fixed before H→∞. No optimal leading constant claim.
+
+Dictionary: mixed Dirichlet/Neumann path spectrum; heptagon and 14th root half-angle modes; Fibonacci dual chronological/numeric indexing. This is an arithmetic-circuit optimization, not global absolute-shtuka descent.
