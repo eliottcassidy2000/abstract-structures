@@ -1,0 +1,9 @@
+# Shared parity shelf: lossless streaming guard-panel compression
+
+**Carrier:** named wheel-compatible prime-address prefixes. **Mark:** rank i, last candidate, guard-scenario mask, full right diagonal through120. **Move:** absolute-difference append; each diagonal's parity is the SAME across every reachable prefix at fixed rank, from the named mod4 tape. **Invariant:** trailing binary coordinates are therefore exactly the shared Pascal/XOR parity vector. Store only the prefix ending at the last nonbinary height. Once old binary suffix is reached and new height is binary, every further output is forced by next rank's global parity; stop calculation there. Equal compressed keys are exactly equal full keys, not a relaxation.
+
+**Exact result:** at cutoff479 full and compressed scenario passes agree on all 3,337,473 transitions and 579,295 merges. At cutoff449 the exact singleton guard family is 779381,779497,779689; 779321 fails at rank62496. The compressed 449 pass handles 7,669,711 transitions and 316,185,672 coordinate evaluations, roughly threefold fewer than untrimmed121-wide work. Full state counts remain unchanged. The original 593 actual-graft witness forces at least one guard; any of the named three therefore has minimum cardinality one at449. Seed transports wall to rank292391. Lower cutoff not established.
+
+**Failure:** if raw bit tape is not shared, a discarded binary suffix cannot be reconstructed without another mark. Scalar max/ones budget does not determine future diagonal equality.
+
+[Proof, algorithm, exact replay counts and archive sources](https://github.com/eliottcassidy2000/math/blob/73e32552a0a1d7f8a1b20c73c3858650f03576f1/research/euclid-gilbreath-parity-resolved-guard-panel-cutoff449.md). [Earlier exact local fiber](gilbreath-exact-local-wheel-fiber-seed-certificate.md). This is finite, not infinite Gilbreath.
