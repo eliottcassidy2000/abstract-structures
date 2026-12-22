@@ -1,0 +1,7 @@
+# Actual/opposite return pair gives a local deficit tariff
+
+**Proved in marked singleton-square collar; conditional transfer to partial pinches, not unrestricted #151.** [Proof](https://github.com/eliottcassidy2000/math/blob/5787110aaeb309652b4bed3bdfe4592e95de6896/research/weil-erdos151-singleton-square-exact-rim-return-tariff.md).
+
+Carrier: square with four distinct independent outside neighbors, actual/opposite matchings on rim and spokes, named outer stub edge-sites. On rim e_j let a,c be adjacent seam bits and d the opposite seam bit (0 parallel,1 crossed). Then exact distinct new-neighbor demands from marked returns are 2+[a=0,c=d]+[c=0,a=d]; spare capacity is 1+[a=c=0]. Each side's forward/reverse route pair always reaches one opposite exterior stub. They cannot identify, even if remote endpoints coincide. Thus every fully marked phase fails. In the relaxed model retaining high and ordinary low labels but allowing missing physical return adjacencies, the minimum is two: alternating rim words and one deletion at each of two opposite rim sites. Missing adjacency does not equal missing pinch seam.
+
+Cross-links: square-sum alternating closed walks retain actual signed labels; nearly additive binary seam edit cost counts actual edits; odd-time Rule30 deck face caps force distinct parity-track edits. See proof for pinned sources. The new local target is mapping this tariff to literal private-boundary defects or the two-shore Hall bank, not counting arbitrary edge deletions as a proven host repair.
