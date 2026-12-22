@@ -6,3 +6,10 @@
 - To retain all n socle directions of I^n/J^n, exact length (a+b)n²+ab n(n+1)/2; scaled cusp t^(an)=u^(bn) retains them independently. Colon by the common product powers forces the marked core; two outer strips give the resource lower bound. Base cusp alone would collapse adjacent directions.
 - At q=p^r, full minimum-family border twist t^q=u^q(c+A(t)+B(u)) has h-Frobenius rank (q/h)^2+2(q/h)+d_A+d_B−[both off-grid records present]. The full filtration is two shift progressions with only one joined initial vector. Intrinsic signatures count by an exact hidden-record quotient; binary r=1..7 gives 2,6,38,702,33662,3701351,963414928. Growth p^(r²+O(r log(r+2))).
 - This is a local model of the geometry around the determinant cut. No proof of Schanuel, absolute shtuka, or global arithmetic height inequality claimed. The rank-height tradeoff is a concrete interface for a future same-frame gluing law.
+
+
+## Superseding all-axis integral construction
+
+- [Sharp arbitrary-axis rank and one flat tower](https://github.com/eliottcassidy2000/math/commit/074953e12af92c48919f491b8b41cc9956663a43): for G=product x_i and X_i=x_i^a_i, C=(X_i-X_d), J=G(X_i), the rings Z[x]/(C^n+J^n) are Z-free, canonically nested on identical marks, and attain the universal joint socle dimension formula. The earlier pairwise annihilator model is distinct.
+- [Explicit basis and quotient norm](https://github.com/eliottcassidy2000/math/commit/d0c7f20ccf64a420405af51a3189d8af7f5ce2b5): coefficient-one core/strip monomial basis, linear-in-n log coordinate distortion, p-adic integral maps, intrinsic archimedean submultiplicative norm with contractive transitions.
+- [Exact integral marked Smith spectrum](https://github.com/eliottcassidy2000/math/commit/b7f1adf3acc7027abbe366ce01faa1eb79c44412): all images of powers of multiplication by G are saturated; integral Jordan lengths read all p-Smith factors of P+G. Bounded intrinsic operator norm (same marked element), multiplicity grows n^(d-1), average thickness n. Aggregate determinant P^rank still pays its product-formula charge. This is a concrete local model, not a global arithmetic positivity theorem.
