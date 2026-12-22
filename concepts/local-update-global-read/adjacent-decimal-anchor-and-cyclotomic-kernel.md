@@ -8,6 +8,8 @@
 
 - [Squared signed-multiplier integer energy](https://github.com/eliottcassidy2000/math/commit/44bc59aad31deac0f18197aeb0225a148aec1275): for integer P(1)=1 and carry-free P^k, k≥2, simultaneous binary input/output forces (P*P−1)u=0 eventually. Exact finite-support energy confines all defects to a finite boundary budget; integer recurrence gives a genuine periodic tail. For P=1−z^a+z^b, period divides lcm(a,b−a,2b), and every subsequent multiplier power preserves purity. This extends Euler’s 91² collapse to all lags without a carry graph. It does not choose π itself.
 
+- [Repunit-square particle compiler](https://github.com/eliottcassidy2000/math/commit/99d32b88c5373b67d1967966417d56572cc8f78c): frozen carry converts the square to a two-stage window band. Directed 01→10/10→01 ring swaps with ≥k spacing control one high/low window and give entropy ≥log2/(3k). Together with peer rigidity and spacing results, exact classification for every k not divisible by nine: only k=2,4 and (k,h)=(8,1) rigid (k≥2). Explicit k=9 renewal in band 33/34; other multiples of nine unclassified. Independent Sturmian construction and Farey interlacing criterion. Shannon’s cubed repunit theorem eliminates square renewal freedom at every length and spacing.
+
 **Hostile control:** KLW friendly measure gives w_d=d for a.e. missing-digit sample, Algom–Baker–Shmerkin gives independent-base normality, maximal binary complexity and first-repeat threshold exp(n log2/2) coexist. This is why proposed E-value polynomial measures / linear-position repetition arguments do not directly exclude π's two-symbol tail. Actual π period/height arithmetic still needed.
 
 [π problem docket](https://github.com/eliottcassidy2000/each-problem/blob/main/pi-digits/README.md).
