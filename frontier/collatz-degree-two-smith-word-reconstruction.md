@@ -1,0 +1,5 @@
+# Degree-two Smith/cofactor finite-word reconstruction
+
+[Proof](https://github.com/eliottcassidy2000/math/commit/29096781b4071792776ba7c0c85d9c15cced0657). The two nonzero degree-two Smith factors g and Dg(A+D) recover both multipliers for a shortcut Collatz word (D is a power of 2). The primitive cofactor line recovers its carry, and −A^−1 C mod D recovers every parity bit. On cyclic rotation the Smith spectrum remains fixed, cofactor line moves, and reduced denominator Q is the minimum positive generalized 3x+Q orbit scale. Four-prime opposite-height table pair aliases at every symmetric degree because order and lift valuation coincide. The complete marked comparison breaks those aliases, not the unresolved global descent assertion.
+
+Archive: [Farey/Mandelbrot free cycles](https://github.com/eliottcassidy2000/math/commit/836cb689df8f365bf6e0b9aca036501331c50cba), [first-entry cylinder](https://github.com/eliottcassidy2000/math/commit/43cee5b731a84e62169d9dbeaeb3bed7b2abd38c), [Lucas reciprocal marked clock](https://github.com/eliottcassidy2000/math/commit/0ad97ecb7af7f867b5785fdedea0c61ea12ad71b).
