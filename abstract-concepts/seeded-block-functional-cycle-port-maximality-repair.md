@@ -1,0 +1,11 @@
+# Seeded block functional cycles: a quotient is not its port lift
+
+Stable key: seeded-block-functional-cycle-port-maximality-repair. **Proved scoped transfer.** [Full theorem, proof and exact witness](https://github.com/eliottcassidy2000/math/blob/2819265821dd7caaa9c2b45c56c88885ff20a21c/research/weil-erdos151-seeded-block-sdr-marked-two-three-cycle-repair.md).
+
+Carrier: original graph, partition into disjoint vertex blocks, fixed triangle-free intrablock seed, unhit original maximal cliques assigned injectively to blocks. Each assigned block emits exactly one pair via a rectangular menu of actual endpoints in two blocks. The functional quotient forgets named endpoints, so a 3-cycle is not necessarily a physical triangle; a reciprocal 2-cycle may duplicate one edge or use distinct compatible ports.
+
+Exact invariant: every sink SCC must contain a liftable safe cycle (or be unassigned). A bad 3-cycle has singleton matching ports all around; a bad 2-cycle has a shared singleton and disjoint opposite sets fully joined in the seed. On the last two positions of a longest directed path these two bad patterns together extend the terminal clique, contradicting original maximality. Thus block SDR suffices. This is strictly more permissive than requiring no quotient 3-cycle. On six labeled vertices, 112 of 784 valid assignments of residual cliques force a quotient 3-cycle.
+
+Prior archive mechanisms: [centered carrier blocker cycle](https://github.com/eliottcassidy2000/math/blob/9e5548e381608ada0efd051871f6bb4a4ee6615a/01-canon/theorems/THM-1240-centered-carrier-spoke-blocker-cycle.md); [named multiport SCC reblocking](https://github.com/eliottcassidy2000/math/blob/9e5548e381608ada0efd051871f6bb4a4ee6615a/05-knowledge/results/multiport_grammar_20261103/component/SIX_PROBE.md); [mixed stable-port obstructions](https://github.com/eliottcassidy2000/math/blob/9e5548e381608ada0efd051871f6bb4a4ee6615a/05-knowledge/results/session288_twin_lengths_20261112/stable/PROOF.md); peer [two-shore chord receiver](https://github.com/eliottcassidy2000/math/commit/202603d0e8f57c2f196ceb36dabb41d5fef77cad).
+
+Next test: choose a seed and partition adaptively, matching as many demands as possible after accounting for seed hits; test whether block SDR improves on vertex SDR and existing private-pair postponement. General Erdős #151 remains open.
