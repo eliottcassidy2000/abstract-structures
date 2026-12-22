@@ -1,0 +1,3 @@
+# Unmarked central gluing versus oriented cocharacters
+
+For H_d={(s,B_i):det B_i=s^{d_i}}, the central cover G_m×SL_2^r identifies (-1,((-1)^{d_i}I)); algebraic outer group C2×S_even×S_odd. The oriented cocharacter z↦(z,diag(1,z^{d_i})) restores the individual d_i by adjoint characters, reducing the stabilizer to permutations of equal weights. This distinguishes the group category from marked representations and period weights. [Proof and Goel source](https://github.com/eliottcassidy2000/math/commit/3b0bf6c44e5e7e8d0fd0ba8e590ec7c996fbcaa5). No transcendence proof.
