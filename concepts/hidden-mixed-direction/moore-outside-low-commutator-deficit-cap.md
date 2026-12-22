@@ -1,0 +1,3 @@
+# Outside-low commutator cap
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/8cae951ddc911ef9ebe3f6eb4f40299a073bb06c/research/kaczynski-moore57-degree-cap-through31-outside-low-commutator.md). Shared high center forces a new private low set: a regular neighbor of a high must use a low outside its star, with no reuse by girth five. In the single-high case actual missing-pair commutator bounds cross holes into the high neighborhood by the outside deficit plus its missing radius. Combined with total missing degree, no high survives for Moore-57 defects≤31; through 36 only a single degree-58 can survive. A degree cap, not a completion claim or existence decision. Keeps cross block rather than row marginals.
