@@ -7,3 +7,5 @@
 
 
 **Test-bank compression:** Euler's first-million minimum count is 32 at cap461. [Exact nine-test supplement](https://github.com/eliottcassidy2000/math/commit/a1eed5510eef523b8d2b76365b72964ed41caf2c) extends that named original bank to ten million indices per progression at cap563; 98 surviving indices reduce to 19 obligations. [Irredundant 40-test replacement](https://github.com/eliottcassidy2000/math/commit/47f46076532c69418d837e5f0e3e912d0dca6487) drops old test449 after the extension and has 40 named private witnesses. Inclusion-minimality is not the unrestricted minimum.
+
+**162-transition fixed cap569 bank:** [Billion-index exact veto](https://github.com/eliottcassidy2000/math/commit/d0fc9c46c997cf0c8eb98c798de8a7b860cebc34). All starts x+Mk for k<10^9 are killed at unused prime cap487, exactly sharp with k345439261. First-million cap373, ten- and hundred-million caps463. Independent combined wheel 131·137·157 has 56202 live residues; 19946196 live indices checked. This applies to the cap569 bank only, not the cap809 minimum-product bank or other phases; eventual prime realization open.
