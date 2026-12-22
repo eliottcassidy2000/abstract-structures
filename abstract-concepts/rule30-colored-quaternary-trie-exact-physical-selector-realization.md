@@ -1,0 +1,7 @@
+# Exact colored quaternary trie of Rule30 physical histories
+
+[Proof, source and independent replay](https://github.com/eliottcassidy2000/math/blob/72c13ef1483fab3d878dee4609a98b191a33778c/research/weil-rule30-deficit-three-quaternary-dag-witnesses-depths-nine-through-twelve.md). Each reachable state is a low-to-high quaternary word. Hash-cons equal suffix sets, keeping each coordinate level. For input bit y and low digit a, t=G_y(a), recursively image the child under input t>>1 into bucket t, unioning only equal output buckets. Two separate diagrams carry selected physical guesses and every other guess. Any intersection is terminally inseparable; disjoint marked states and singleton zero unmarked support exactly certify realization. Search order is heuristic, membership proof exact.
+
+Family D works at k=9,10,11,12 with widths 59,67,76,97. Independent literal mass verification derives initialized digits from consecutive forward-shrunk 2k-bit prefixes. At k12, 16,777,216 histories collapse to 9,038 initial states in 1,934 trie nodes; final masses 16,777,213 accepted and 3 rejected. All-depth construction and sharp widths remain open.
+
+Pinned archive routes: Collatz tree hash-consing, shared-input Gilbreath staggered guard BDD, Zeckendorf inverse65 legal-emission compiler; peer Cauchy/Euclid all-depth wrong-selector pumping. Full references in proof. The same-color suffix DAG can compress arbitrarily many histories without collapsing their actual accept/reject labels. No Rule30 center-prize claim.
