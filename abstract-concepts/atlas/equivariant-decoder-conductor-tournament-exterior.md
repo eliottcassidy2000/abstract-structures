@@ -1,0 +1,9 @@
+# Equivariant decoder conductor on exterior simplex chains
+
+[Poveda, Lemmas 2.12 and 2.17](https://alejandropovedaruzafa.com/wp-content/uploads/2026/12/Arxiv.pdf): covering an object and recovering it by a genuine factor decoder are separate steps. The countable tower uses a stationary address rather than the full tower's order-type decoder. This card is a finite independent transfer of that distinction, not a set-theoretic result.
+
+For C_k=Λ^kR^n with augmented boundary ∂ and cycles Z_k, the sequence splits without symmetry. For S_n-equivariant maps C_k→Z_k restricting to c id, attainable scalars are exactly nR for each 1≤k<n. Compare two coefficients d,b adjacent in the face incidence graph: ∂P=0 forces d+(n−k)b=0; P∂=c∂ forces d−kb=c. The invariant-sum wedge attains n. This is valid even over rings with torsion. [Proof](https://github.com/eliottcassidy2000/math/commit/f5b30a099cb7d16204e8540649cee83a796b2ce4).
+
+For a fixed permutation group, the common all-degree conductor is gcd of vertex orbit sizes: a scaled degree-one retraction yields an invariant augmentation vector, and its wedge gives the scaled decoder in every degree. All tournament automorphism groups have odd order, so every tournament admits its own stabilizer-equivariant binary split (not a board-independent symmetric one). Every odd divisor of n occurs as a conductor at order n. At n=6 exactly three of 56 classes have conductor 3; at n=7 two of 456 have conductor 7. Canonical census through n=8, signed anchor height, and exact proof: [A000568 refinement](https://github.com/eliottcassidy2000/math/commit/6d52439f157b5c4750c81575d00c6ec3efb6b9ba).
+
+Guard: common all-degree ideal need not determine each individual degree of a subgroup, especially p-divisible face size. A compatible section does not follow merely from full rank or each local lift. No general absolute-shtuka construction.
