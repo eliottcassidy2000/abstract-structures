@@ -1,0 +1,5 @@
+# Cartesian spoke interaction and the first mixed odd cycle
+
+[Proof](https://github.com/eliottcassidy2000/math/commit/b0cef738f755577969def86e0a0cc5fcfea22135). Fix center and exterior internal colors, retain every actual incidence cell (c,w). The resulting pair-constraint graph is the induced subgraph of the Cartesian product on actual spoke cells. Raw pair constraints forbid equal words, so coordinate complement-to-mincut requires proper bipartition; minimum static branching bank is an OCT. No dependence on original palette. Independent agreement with [Gauss's compiler](https://github.com/eliottcassidy2000/math/commit/5d49764ef8c1de5ff10e3d58d52126808f3824b8).
+
+K4 forbids the mixed square; triangle-free centers disallow 3-step center projections. Mixed first even length 6, first odd length 7, exactly three projection types 2+5,5+2,4+3. Two adjacent stars over disjoint pentagon patches yield two disjoint C7s, Delta9/page4, OCT=2. This is a sharp static gauge compiler budget rather than a complexity lower bound. 2500 sampled hosts, 62 mixed C7, no shorter odd mixed cycles. Degree-two Moore / matrix rook geometry dictionary; no unrestricted #151 proof.
