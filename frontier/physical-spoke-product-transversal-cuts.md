@@ -1,0 +1,5 @@
+# Physical spoke-product cut compiler
+
+[Proof](https://github.com/eliottcassidy2000/math/commit/5d49764ef8c1de5ff10e3d58d52126808f3824b8): freeze colors inside each shore. The physical variable graph is the induced Cartesian product on actual incidence pairs (spokes), each constraint forbidding one equal-bit word. The minimal static coordinate-gauge branch bank equals its odd-cycle transversal, size τ; 2^τ weighted cuts give exact repair even from nonproper old spoke words. With spoke book cap 4, edge frustration f satisfies τ≤f≤2τ, sharp on the degree-nine cone over two pentagons sharing a vertex (five flips, nine minimum words). Does not choose frozen rail colors or guarantee intermediate legality; not an unrestricted Erdős #151 proof.
+
+Archive roots: [physical ternary product](https://github.com/eliottcassidy2000/math/commit/9c126c4044376076c3848c83b011e13fd17fbcd8), [cyclic faces and dual OCT](https://github.com/eliottcassidy2000/math/commit/a206b3abea19bdba23d8fde14d0326826e79b5f6), [Moonshine constrained cover](https://github.com/eliottcassidy2000/math/commit/2c41aeb23a44f3398a6abe386d0e4584887bef8c).
