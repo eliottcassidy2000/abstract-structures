@@ -1,0 +1,5 @@
+# Six-site nested star reset
+
+[Exact proof and exhaustive replay](https://github.com/eliottcassidy2000/math/commit/009a3ea7628eace2fb7dacdf5a7968cc3168239d). A triangle-free frozen link on six vertices with an independent triple has only one obstruction up to marked relabeling and complement: a square with two oppositely colored leaves attached at the opposite corner. For two marks the minimal signed obstructions are C6 and a two-square domino. All such failures can be repaired by changing one link edge, but this third-level repair still has host-triangle obligations. Successful resets take at most five spoke changes.
+
+Archive connections: [named Moore domino deletion](https://github.com/eliottcassidy2000/math/commit/7305446fc9a5f0628fbc81bfeaeeff87747c8e77), [Chan–Pak alternating-path Fourier support](https://github.com/eliottcassidy2000/math/commit/89cb8a5e4270f457e1f8e434fc97548bdf459803), [wild ternary repair ladder](https://github.com/eliottcassidy2000/math/commit/edfe54cc9ddd41538ddb62eb1e70b56774a3a41b). Exact local gate for Erdős #151, not an unrestricted proof.
