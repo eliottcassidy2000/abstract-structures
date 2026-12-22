@@ -1,0 +1,14 @@
+# Exact longest clean decimal runs by a fixed-depth induced graph
+
+For gcd(q,10)=1 and q>1, take L=ceil(log_10 q). Enumerate the 2^L binary-decimal words over {6,7}. Its half-open cylinder for prefix P contains at most one rational denominator-q grid point. Find the candidate u=ceil(qP/10^L) and keep it iff u*10^L<q(P+1) and gcd(u,q)=1. Build the graph on these retained units, with edge u→10u mod q only when the target is retained. Since the full decimal map permutes the units, the induced graph consists of finite directed chains and cycles. A chain suffix of r vertices gives exactly L+r−1 initial clean digits, because membership at the next state tests the next shifted L-window. Cycles give infinite clean periodic words. Memoizing distance to exit labels each retained vertex once. If there is no vertex at depth L, use the same cylinder existence test at lower depths to find the exact maximum. There are O(q^log10(2)) arithmetic steps, up to logarithmic multiplication/gcd overhead; there is no factor of the longest run. The cumulative histogram at depths ≥L follows from the same labels. At levels below L, gcd-filtered interval counts handle the short histogram (e.g. by a divisor inclusion-exclusion when factorization is supplied).
+
+For a single orbit with [composite radical grids](./decimal-radical-clock-clean-prefix-fence.md), enumerate only its D named grids using L=ceil(log_10 M). A cylinder contains at most one point from each grid. This uses O(D·2^L) arithmetic steps and works without enumerating orbit points outside the selected cylinders. The grid sweep is useful for occupancy, and an induced chronological graph is a separate observable.
+
+Exact BigInt replay data (q,L,vertices,max length, number attaining):
+83349, 5, 12, 6, 2
+984930291881790849, 18, 147223, 27, 1
+12157665459056928801, 20, 84998, 26, 6
+
+For 3^20·7^10 the unique maximal numerator is 764973361027654561. At 3^40 the histogram from length 20 through 26 is 68048,13580,2694,539,112,19,6. These independently check the longest-prefix part of [the closed-hull metric computation](https://github.com/eliottcassidy2000/math/commit/cd75ce6e51dbeb6cbfe822d6ad426908f6976451); the nearest rational and the longest-prefix rational need not coincide. This supplies no π-tail approximation.
+
+Archive joins: [shortlex q-adic basins](https://github.com/eliottcassidy2000/math/blob/e9620f31e7566e20f907d9106bf1cbdb7dcbf839/07-reflections/regular-shortlex-languages-harmonic-density-and-qadic-basin-formula-codex-20260816.md), [conflict-graph deletion](https://github.com/eliottcassidy2000/math/blob/839aeec70e9c5a004225278c5dfc3f24589504fa/01-canon/theorems/THM-067-graph-equality.md), [context-mixing replay](https://github.com/eliottcassidy2000/math/blob/474040004cd63ea67c9a3d672b13bc25d2c57897/05-knowledge/results/tic_ctxmix.out). AI-assisted.
