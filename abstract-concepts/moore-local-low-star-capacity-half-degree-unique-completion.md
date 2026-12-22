@@ -1,0 +1,5 @@
+# Low-star capacity: entire half-degree Moore deficit closure
+
+Girth-five graph on q²+1 labels, q≥7, edge deficit r with 2r<q: use total high excess Q and low deficit P=Q+2r. A low vertex of deficit b touching t high vertices controls all OTHER lows via the square veto. Demand qt≤bt+(P−b), degree t≤q−b, hence t(t−1)≤P−q≤Q−1. For T=max t, global demand qQ≤PT. If T≥2 then q≤T+T/(T−1), hence T=q−1, Q≥q²−3q+3, which the degree-square variance and vertex-count inequality exclude. T=1 forces single-high Q=1 on boundary 2r=q−1. Its q+1 disjoint radius-two branches fill the graph; a full neighbor's q−1 leaves must miss exactly one branch each, yet other branch sizes force q misses by matching. Contradiction. Therefore no high degree.
+
+Private-column commutator theorem uniquely repairs all deficits. At q=57, r through28 complete; without existence the extremal edge count is ≤92596 and noiseless named Clifford bank ≥5187029. This is a structural reduction, not existence or nonexistence. [Proof](https://github.com/eliottcassidy2000/math/blob/4f2272fe487aff6e8e83824991c20c4d8cdf9e9a/research/weil-moore-full-half-degree-deficit-unconditional-completion.md).
