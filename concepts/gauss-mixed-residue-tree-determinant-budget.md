@@ -1,0 +1,7 @@
+# Mixed residue-tree determinant budget
+
+Object: integral Cauchy Galois trace weight matrix, two finite point registers in a DVR. Operation: choose equal row/column sets, mark remaining original red labels even if inactive, partition at every valuation depth.
+
+Exact survival: k-minor valuation is the sum over all balls of C(a,2)+C(b,2)+(N-a)b, with a,b selected red/blue and N all red. Infinite for exact unselected-red/selected-blue coincidence. Minimum by two-color tree convolution gives all Smith exponents and precision requirements. In cross-unit regime, independent p-ordering incremental lists add; mixed cross collision changes the answer. The count is literally tournament edges within both shores plus unselected-red/selected-blue edges. No geometric descent is inferred from local rank alone.
+
+Source and replay: [proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/3d219b4663b49718ef5c724795162904814fb64f/research/gauss-project03-mixed-residue-tree-cauchy-smith-calculus.md). Archive connections: [scalar-puncture moat](https://github.com/eliottcassidy2000/math/commit/5c5056f3eef2f4f583e77bb55fae58a9537661f7), [central factorial hierarchy](https://github.com/eliottcassidy2000/math/commit/78f6558a2e28f92713d2bdb1ead76adbadcebcea), [Rule30 ultrametric innovation](https://github.com/eliottcassidy2000/math/commit/c44f1be09146f3f1d1cd20ef13596e215171fa93).
