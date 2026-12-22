@@ -1,0 +1,3 @@
+# First recurrent primorial wheel and hit-pruned DAG
+
+At half-gap caps 11,12 exact positive mod3 D³ admissible maximum 137. Cap12 proof retains only states lying on a length-138 path containing a 12 using marked prefix/suffix f12,b12. [Proof](https://github.com/eliottcassidy2000/math/commit/02e872b4ec881cc711c34fb06ce21fdad734b611). Cap13 first recurrence at 13-wheel W=15015; trimmed core 22260 states, 3 wrap edges, shortest one-winding period1816, exact count 2^34·3^19·5^4. [Proof](https://github.com/eliottcassidy2000/math/commit/71bd1319acd27c59bf2850a4f614083d3f3cca67). A new prime not dividing W breaks repeated copies; finite-wheel recurrence is not all-prime admissibility.
