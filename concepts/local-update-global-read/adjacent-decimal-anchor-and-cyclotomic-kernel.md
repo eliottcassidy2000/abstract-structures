@@ -14,6 +14,9 @@
 
 - [Square-quotient first-disagreement suffix](https://github.com/eliottcassidy2000/math/commit/65bb8dc768b23be139284f84e088b6589011d253): finite 0/1 integer packet B=n²A requires v₂(n²−1)=v₅(n²−1)=r≥3 and normalized digit ±1 mod10. Sixteen classes per 10^(r+1) shell, total density 2/1125. Coupling exact mantissa intervals and suffix classes with reverse zero-carry reachability extends Shannon’s bound to 10^14, all input lengths, 1,560,621 candidates. On the actual π tape a long-run assumption remains unproved.
 
+- [Physical one-fault split-basin bridge](https://github.com/eliottcassidy2000/math/commit/86a7c74967a2b5b6151625251fdf3c0541b96eaf): actual shifted carry reads c+Mb+6, not c+Mb. All six split basins have equal literal one-fault lengths in both directions (12,8,8,12,9,9); Euler independently proved uniqueness. Clean and safe-fault complement about digit13 is a true conjugacy; digits ≤3 trigger normalization.
+- [Independent 10^18 square quotient exclusion](https://github.com/eliottcassidy2000/math/commit/a3859abd04c35aa38c98d685dffc0e1d731594de): 12-digit rank oracle, first-disagreement suffix and 22-digit adaptive multiplication certify the new interval (10^16,10^18] with 401 complete reverse searches, agreeing with peer simultaneous full replay. All packet lengths excluded at that finite root range. The π-specific run theorem is still missing.
+
 **Hostile control:** KLW friendly measure gives w_d=d for a.e. missing-digit sample, Algom–Baker–Shmerkin gives independent-base normality, maximal binary complexity and first-repeat threshold exp(n log2/2) coexist. This is why proposed E-value polynomial measures / linear-position repetition arguments do not directly exclude π's two-symbol tail. Actual π period/height arithmetic still needed.
 
 [π problem docket](https://github.com/eliottcassidy2000/each-problem/blob/main/pi-digits/README.md).
