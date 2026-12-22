@@ -1,0 +1,3 @@
+# Named successor wheel
+
+A finite directed graph of last d raw coordinates and CRT phase retains the exact next-step absolute difference and actual prime exclusions. The sequence of all reachable states is nested by suffix deletion, so emptiness certifies a uniform capped run bound; fixed sets alone only certify finite-wheel possibility. Backward path pruning and all-prime offset checks convert a wheel bound to exact prime-admissible length. At depth 3, positive multiples of 3, half-gap caps 4..10 give 0,8,10,14,27,28,45. A wheel through 13 alone allows 51 at cap 10, and rejecting all 58 length-46 tapes sharpens it. [Proof and replay](https://github.com/eliottcassidy2000/math/commit/ebb4771e6d6d8c2f1c808a5d453d9b74b46c3015). Not an uncapped or leading-wall result.
