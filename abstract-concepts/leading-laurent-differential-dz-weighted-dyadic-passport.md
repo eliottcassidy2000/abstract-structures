@@ -1,0 +1,10 @@
+# Logarithmic Laurent obstruction as a weighted-tree passport
+
+Given a polynomial leading coefficient a and a positive integer r, the marked necessary Jacobian equation R'−(a'/ra)R=1 is equivalent to the logarithmic derivative F'/F=−r/R of F=a/R^r. When a has at least two distinct roots, deg a=rD, R has D simple roots, and their signed multiplicities ν consist of m_i−r at roots of a and −r at extra roots. They sum to zero. The positive and negative ν are two margin banks of total weight N.
+
+Normalize F(∞)=1. Its vanishing order at infinity is D−1, so its numerator and denominator are a maximal-cancellation Davenport–Zannier pair. Pakovich–Zvonkin's [weighted plane tree theorem](https://arxiv.org/abs/1306.4141) gives existence for some positions exactly when N/gcd(|ν|) ≥ D−1. The tree has D vertices, D−1 weighted edges and a marked outer branch. At fixed positions the logarithmic equation still has to hold. The roots lie in finitely many affine classes, algebraic up to affine coordinates.
+
+[Exact transfer to nonmonic Keller leading coefficients](https://github.com/eliottcassidy2000/math/blob/58f3a7b54207c4462bf6711341183686b9974734/research/heraclitus-keller-nonmonic-leading-differential-dz-weighted-tree-passport.md) yields the prime-u-degree monomial restriction, and candidate mixed leading coefficients from a weighted star. This is a complete multiplicity passport for one necessary gate, not a sufficient condition for full polynomial mates. The weighted edge is an exact signed-margin balance as in the archived [reversible transportation forest](https://github.com/eliottcassidy2000/math/blob/92d19808f6b332289c33127412b6c530745a7a26/research/bott-reversible-batch-arities-transportation-forest-census.md), not an analogy based on an equal numerical count.
+
+## Next transferable question
+Which lower Laurent-tail constraints eliminate the remaining weighted passports? A distinguished outer face provides finite algebraic coordinate candidates; the lower coefficient equations, not just the dessin, decide whether it is an actual polynomial mate.
