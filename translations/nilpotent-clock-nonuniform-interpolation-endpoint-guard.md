@@ -1,0 +1,3 @@
+# Nonuniform interpolation and rational endpoint guard
+
+[Proof with exact rational coefficients](https://github.com/eliottcassidy2000/math/commit/bce09ea82b29fedf06a7488f56e403e17f95b4d6). Sparse signed stencil lifts to real polynomial, followed by positive or signed quotient smoothing. Nonuniform interpolation samples pay the leading-difference budget before closing the phase clock. A finite denominator gap supplies strict no-wrap at signed mass 9. Depth 5–8 constants 15,34,50,122; qualified depth 9 constant 605D plus endpoint precision. Peer all-order compactness gives asymptotically stronger nonexplicit bounds. This is a transport-and-discreteness schema, not a proof of pi digit recurrence.
