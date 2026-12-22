@@ -1,0 +1,3 @@
+# Second antiperiodic carry shell
+
+[Public proof](https://github.com/eliottcassidy2000/math/commit/519ee3bf1a149a7636427769921ec8450f1ae154): all B>=3,r>=2 have a second Fourier orbit ±(B−1)B^s except B=3,r=3 (±7 mod28). The energy comparison retains the pairwise correlation of impulse responses, and three adjacent carries can win at the ternary exception. Exact residual harmonic bound supplements the eventual-extrema model; no pi or Lonely Runner resolution.
