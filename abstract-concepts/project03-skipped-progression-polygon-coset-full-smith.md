@@ -1,0 +1,21 @@
+# Regular polygon pivots with many skipped shifts: exact coset-max Smith law
+
+Extend [Riemann's one-skipped-shift polygon decoder](https://github.com/eliottcassidy2000/absolute-shtuka/blob/fee698b9826457f9bd4aab08a41d1dbd26368b28/research/riemann-project03-polygon-coset-skipped-shift-exact-smith.md). Work in its named local scalar cyclic module over an unramified DVR, with distinct prime-field Teichmüller roots, and with depths ordered descending. The q deepest roots comprise aμ_q, q divides p−1. Pivot using shifts 0,…,q−1 as in the parent theorem. Fix 0≤r<q and w≥1. Now supply **m distinct skipped shifts r+qw j, j=1,…,m**.
+
+Put g=gcd(qw,p−1). Partition the lower residual roots by cosets of μ_g. The coset aμ_g is blind: every lower depth on it is unchanged. For each other occupied coset retain its largest depth as the coset representative; all other depths within that coset stay unchanged. Then the exact residual Smith list is obtained by deleting the largest min(m,c) representative depths, where c is the number of visible occupied cosets. Equivalently add those many zeros to the complete list along with the original q pivot zeros. Thus this progression cannot eliminate a second independent depth in any one coset, even with arbitrarily many skipped shifts.
+
+## Proof
+
+Modulo X^q−a^q the jth skipped shift reduces to a^(qw j) X^r, so its residual relation has entries
+```
+z_i^r (Y_i^j − A^j),    Y_i=z_i^(qw), A=a^(qw).
+```
+All residual entries vanish on the blind coset. Elsewhere Y_i−A is a unit, since distinct Teich lifts with unequal residues differ by a unit. Divide each row by the unit z_i^r(Y_i−A). The columns are now the polynomials Σ_{u=0}^{j−1} A^(j−1−u)Y_i^u. Their degrees are successive and leading coefficients one, so an integral unitriangular column change yields the Vandermonde columns 1,Y_i,…,Y_i^(m−1).
+
+All rows in each μ_g coset coincide. Choose the deepest cyclic factor in each such coset; subtract its coordinate from all shallower coordinates to annihilate them in the relations. This is an automorphism of the direct sum of cyclic modules because a residue modulo a greater depth has a well-defined image at every lower depth, and the shear has inverse addition. The remaining quotient relations are therefore supported only on one deepest representative per visible coset.
+
+Those representatives have distinct Y residues. If m≥c a c-column Vandermonde minor is a unit and all representative depths are killed. If m<c, pivot on the m deepest representatives using the unit Vandermonde. After a column normalization their rows are the identity; subtract their coordinates from every shallower coordinate, which is again a valid automorphism of the direct sum. The original diagonal constraints of the removed factors give no new restriction on the others because those others have no greater depth. This yields the asserted full list, not only the total length.
+
+For example p=31,q=5,w=2: the progression sees the quotient by μ_10, with one blind coset and at most two visible cosets. Even infinitely many skipped shifts of the specified residue eliminate at most two additional depths, and two suffice if both visible cosets are occupied. With w=1 there are instead at most five visible cosets. This is the exact multiple-shift counterpart of the triangle/hexagon and pentagon/decagon blind-root distinction. Other residues r may break this degeneracy and need a new mixed-column test.
+
+Three archived mechanisms: [orbit-sheaf monodromy](https://github.com/eliottcassidy2000/math/blob/a18c2dee2aaa0a46a96f9e98b9e8b348dbc1131f/07-reflections/lrc-orbit-sheaf-monodromy-rigidity-s590.md) suggests separating the coset base from the named depths in its stalk; [the weighted-face visibility transform](https://github.com/eliottcassidy2000/math/blob/f24cff6e207952e0e4c664e7be54d98ed10e42a3/07-reflections/jc2-general-lambda-zero-wall-and-source-visibility-opus-20260831.md) suggests requiring an actual unitriangular carrier change; [twisted circle involutions](https://github.com/eliottcassidy2000/math/blob/14b2ae1f253c02246ffd9f05b5d2bdfa846cd41f/07-reflections/lrc-n14-twisted-involutions-s606.md) suggests testing which marked observations survive a symmetry rather than assuming a whole quotient is invisible. No ambient multi-packet decomposition or global shtuka descent is asserted.
