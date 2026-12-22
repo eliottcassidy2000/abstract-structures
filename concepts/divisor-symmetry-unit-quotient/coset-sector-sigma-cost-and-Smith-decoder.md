@@ -1,0 +1,7 @@
+# Coset sector decoder: divisor counts, sigma cost, integral orbit multiplicity
+
+**Operation.** On a finite-group holonomy network a coset action supplies a nonnegative combination of sector nullities and their threshold barcodes. Galois-conjugate irreps have equal subgroup-fixed dimensions, so rational character orbits are the exact recoverable barcode coordinates. Cyclic subgroup actions give a triangular basis on power-conjugacy classes.
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/9f5a0d90ebe1ac5a23e43c6969c27e8f66d2cf07/research/kaczynski-coset-sector-decoders-sigma-smith-A5-minimum.md). For abelian Γ, complete marked decoding costs Σ_{C≤Γ^hat cyclic}|C| sheets, and the Smith matrix is incidence-equivalent to diag(phi(|C|)). The cost of just covering all sectors is |Γ|. For cyclic clocks the decoder cost is σ(m), not τ(m); the proper order rows have the exact F,U,S divisor counts. Thus C20 and C41 both cost 42 sheets, but Smith indices are 256 and 40. The six-action C20 decoder is not equivariantly the projective 41-clock. A5 has optimal coverage 17 and decoder 24, with one factor 2 on the shared degree-three barcode; all 59 subgroups replayed.
+
+**Boundary.** Separate named coset evaluations are necessary for reconstruction. A single unmarked sheet total cannot replace their incidence matrix. Equality of finite fixed-space barcodes does not imply equality of spectral eigenvalues or Artin zero orders; no global arithmetic descent is inferred. Compare [marked integral lattice](../marked-integral-lattice/README.md).
