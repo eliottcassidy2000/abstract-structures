@@ -1,0 +1,3 @@
+# Pruned joint CRT lifts on a wheel DAG
+
+Exact normalized gap suffix/phase graph can be acyclic despite long transients. Compute longest prefix and suffix lengths f,b; a path of length ≥L lies entirely among f+b≥L. CRT lift only those states, then stream topological rows. At cap eleven depth-three positive multiples3, W through13 has 316061 states, 235270 arcs, no cycles; exact longest paths through13,17,19,23 are 1023,329,258,178. [Proof](https://github.com/eliottcassidy2000/math/commit/eb9e3d37f9eb55d43e052f8adfce0a65b10686ff).
