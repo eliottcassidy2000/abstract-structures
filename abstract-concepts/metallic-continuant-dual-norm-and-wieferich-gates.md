@@ -1,0 +1,9 @@
+# Metallic continuant dual norm and Wieferich gates
+
+[All-depth proof](https://github.com/eliottcassidy2000/math/blob/76fe80dea8c246124efed970cf31b3ec43b08506/research/gauss-metallic-spine-maximal-gluing-wallsunsun-gate.md), December 22 2026.
+
+Object: tridiagonal positive lattice T_k with diagonal a²+2, off-diagonal -1; adjoin a norm-one axis and take the sum-zero mod p kernel. The determinant D=U_(2k+2)/a preserves the metallic recurrence, but not the dual sum norm q=1+(k-2A/D)/a², A=(U_(2k+1)-1)/a². For odd p not dividing a(a²+4), the local maximum gluing index is p^(1+floor(v_p(D)/2)); number of maximal choices is 1,2,3 or p+1, selected by the Fibonacci sign, q and square class q/(D/p^d).
+
+Positive sign and q=0 enforce p∤(k+1). The geometric depth is therefore the entry-point Lucas valuation, not an artificial p-multiple of the recurrence index. A golden gate of depth≥2 exists precisely at a Wall–Sun–Sun prime. Pell controls (p,k)=(13,125),(31,119) both have depth2; each has two maximal repairs of index p². This is an equivalence, not resolution of the open golden question. Only golden a=1,k=3,p=3 is identified with the observed ten-guard graph.
+
+Provenance: [Erdős's literal repaired tournament spine](https://github.com/eliottcassidy2000/math/blob/e04cc23fe4e0fed0d72ad7f6ef14b55d26d6ebe7/research/erdos-ten-guard-fibonacci-tournament-spine-smith-gluing.md), [THM-4656 metallic orbit explosion](https://github.com/eliottcassidy2000/math/commit/448c0d367e6f68329d1a5986501b5a824730fcec), [Morgan–Voyce ladder](https://github.com/eliottcassidy2000/math/commit/263534b8dc4b9728f69f67995e7563af7032d562), [Chebyshev/Ising/anyon transfer exploration](https://github.com/eliottcassidy2000/math/commit/090b07982b56bde0f836dd974383d2c86681f1e6). Next test: mark the boundary-axis action on the several maximal glues instead of selecting an arbitrary isotropic subgroup.
