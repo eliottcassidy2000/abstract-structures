@@ -1,0 +1,17 @@
+# Mixed decimal annihilators and a repeated-exponent prime-tape obstruction
+
+Let X be the number with decimal digits 6+u_i where u_i=((p_{i+1}−p_i)/2) mod 2 for successive odd primes. For P nonnegative integral with a coefficient ≥2, P(10)X has infinitely many digits outside {6,7} if there exists a nonzero integer polynomial Q with Q(1)=0 and (‖QP‖₁+‖Q‖₁)/2<9. In particular this applies to products of at most three geometric sums in different strides and of arbitrary lengths, provided the exponent-sum map has a collision. Example: (1+S^a+S^{2a})(1+S^{2a}), any a≥1.
+
+## Proof
+
+[Shiu's consecutive-prime strings](https://doi.org/10.1112/S0024610799007863) give arbitrarily late arbitrarily long zero blocks of u; both odd residue classes mod 4 are infinite, so u has infinitely many ones. Write X_i for the binary fractional tails of X after subtracting 2/3. Assume the output also has an eventual 6/7 tail, with recentered binary fractional tails Y_i. If 3 divides P(1), a sufficiently long late zero block puts the fractional tail of P(10)X arbitrarily near an integer, since (2/3)P(1) is integral and the polynomial has finite support; this is impossible for a tail in [2/3,7/9].
+
+The same zero block rules out P(1)≡2 mod 3: the limiting fractional tail is 1/3, not in [2/3,7/9]. For P(1)≡1 mod 3, C=P(S)X−Y is integral at all late positions, since (2/3)(P(1)−1) is integral.
+
+Using the [mixed annihilator estimate](https://github.com/eliottcassidy2000/math/commit/e7cbb813620608a64632567a56d41805cd408dc6), the bound gives |QC|<1 because both QP and Q have coefficient sum zero, and X_i,Y_i lie in [0,1/9]. Thus QC=0 on the tail. Remove leading and trailing zero coefficients of Q. The newest value of C is determined by the preceding finite block since the last coefficient is nonzero. As C is bounded and integral, this deterministic orbit is eventually periodic. If P is a product of k≤3 geometric sums at strides h_j and lengths m_j, use Q=∏(1−S^{h_j}); QP=∏(1−S^{m_jh_j}). Their norms are each ≤2^k, so the bound holds. Period divides lcm(h_j) in this special case: Q divides (1−S^{lcm(h_j)})^k, and boundedness removes all nonconstant polynomial terms on each resulting stride.
+
+Write w=P(S)u and v for the output bits. In a zero window of w (arbitrarily long by finite support), C_{i+1}=10C_i+v_i, with C_i≥0 because its fractional-tail formula is ≥−1/9 and integral. If 10^L exceeds the maximum carry, the first carry is zero whenever the next L positions have w=0. A zero window extended by a full period forces every phase to zero. Consequently w_i=v_i≤1 eventually, impossible because a fixed coefficient ≥2 marks every sufficiently late one of u.
+
+This generalizes the [common-step triangular obstruction](./decimal-repunit-square-carry-freeze-and-prime-half-gap-obstruction.md). It retains the exponent collision but cannot reconstruct the absolute prime-gap magnitudes or select the decimal digits of π. Distinct-exponent support is not decided by this proof. AI-assisted.
+
+Archive: [Pell register](https://github.com/eliottcassidy2000/math/blob/c1e2ba433718c69f44d8b9aa54aa3839f26d1bb6/05-knowledge/results/golden_shadow_extended_s90p.out), [connected uniform hypergraph census](https://github.com/eliottcassidy2000/math/blob/b7d648bc10d6f4d5172a15f033797a18747524fc/04-computation/b_connected_4uniform.txt), [triangle signatures on the sphere](https://github.com/eliottcassidy2000/math/blob/8b64c968f423a3b237d78dce1e41edd9beb2ae1f/05-knowledge/results/riemann_sphere_triangle_signature_20261208/README.md).
