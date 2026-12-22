@@ -1,0 +1,11 @@
+# Ordered-pair torsion rigidity: two charts instead of full group recovery
+
+**Carrier:** distinguishable nonzero roots of an irreducible characteristic-zero polynomial, with Galois action. **Mark:** the exact multiplicative order of an ordered pair quotient. **Move:** commutator action fixes roots of unity; 2-transitivity propagates one quotient-order mark across all distinct ordered pairs. **Invariant:** multiplication by a marked root of unity is a free cyclic permutation on the root set.
+
+**Exact theorem:** at degree R>=3 with 2-transitive Galois group, any torsion ratio forces R prime and the polynomial to be a binomial. The commutator is transitive by primitivity, so if a ratio has order h then h divides R. All pair ratios have the same order h; the full cyclic orbit forces h prime and R<=h. Thus R=h. At composite R two factor charts (irreducible mod 2, factor lengths R-1 and 1 mod 5) suffice; a third transposition chart used to force symmetric group is not necessary. Failure without 2-transitivity: irreducible T^4-2 has torsion ratios at composite degree.
+
+**Actual application:** the local Hermite/ternary credit at R=3^A+3 survives unchanged, while the auxiliary CRT coefficient modulus falls from 70*3^A to 10*3^A. The source recurrence has exact order Rm and root-quotient period 1. Nonpositive coefficients retain the positive-walk compiler; an exhaustive restricted first-rung box finds max coefficient 8 instead of 196 in the previous explicit construction. This is not a general Skolem proof.
+
+**Atlas inputs:** [torsion quotient forks](../concepts/torsion-quotient-forks/archive-notes.md), [signed edge orbit defect](../concepts/signed-edge-orbit-defect/archive-notes.md), [residue alias vs exact return](../concepts/residue-alias-vs-exact-return/archive-notes.md). The common hinge is preserving the exact named action/read needed rather than recovering an unnecessarily rich global carrier.
+
+[Full proof, source crosswalk, fixture and replay](https://github.com/eliottcassidy2000/absolute-shtuka/blob/00db478c538c4b6d5ed17516dd73d83ed399861d/research/euclid-project03-two-chart-torsion-rigidity-positive-walk-budget.md). Next: optimize chosen factor charts and local polynomial coefficient residues jointly, without giving up the local credit or period-one theorem.
