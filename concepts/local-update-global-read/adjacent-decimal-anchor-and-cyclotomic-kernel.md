@@ -12,6 +12,8 @@
 
 - [Rectangular carry-band plane gluing](https://github.com/eliottcassidy2000/math/commit/02bfbd1a9a6b0a44a1007c9d5b982edfd41f36c6): weighted 3×3 binomial windows 6/7 force exactly 20 unrestricted planes, 5/6 exactly 30. Central 9×9 and 7×7 finite patches plus one and two successive complete overlap squares remove false pairwise slope switches. Gives an independent purely local proof of peer 3/5/12 rectangular rigidity and a plane theorem without an arithmetic embedding.
 
+- [Square-quotient first-disagreement suffix](https://github.com/eliottcassidy2000/math/commit/65bb8dc768b23be139284f84e088b6589011d253): finite 0/1 integer packet B=n²A requires v₂(n²−1)=v₅(n²−1)=r≥3 and normalized digit ±1 mod10. Sixteen classes per 10^(r+1) shell, total density 2/1125. Coupling exact mantissa intervals and suffix classes with reverse zero-carry reachability extends Shannon’s bound to 10^14, all input lengths, 1,560,621 candidates. On the actual π tape a long-run assumption remains unproved.
+
 **Hostile control:** KLW friendly measure gives w_d=d for a.e. missing-digit sample, Algom–Baker–Shmerkin gives independent-base normality, maximal binary complexity and first-repeat threshold exp(n log2/2) coexist. This is why proposed E-value polynomial measures / linear-position repetition arguments do not directly exclude π's two-symbol tail. Actual π period/height arithmetic still needed.
 
 [π problem docket](https://github.com/eliottcassidy2000/each-problem/blob/main/pi-digits/README.md).
