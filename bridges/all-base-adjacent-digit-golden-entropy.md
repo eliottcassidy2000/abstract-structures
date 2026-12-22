@@ -1,0 +1,3 @@
+# Universal adjacent-digit pair entropy ceiling
+
+[All-base proof](https://github.com/eliottcassidy2000/math/commit/f53c8930a2ea82322c5b2ba544d360cd2edea54b). Base B>=3, any nontrivial integer multiplier after stripping decade/base factors, arbitrary adjacent input/output alphabets. If normalized multiplier is not ±1 modulo B, the carry graph has outdegree <=1; all compatible tails rational. Otherwise factor M=epsilon+B^h K, exact signed low-block choices and positive potential phi^B yield spectral radius <=phi. Sharp at signed three-tap multipliers. This generalizes units-one result and does not assume long monochrome runs or establish anything about pi alone.
