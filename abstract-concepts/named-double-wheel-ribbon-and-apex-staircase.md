@@ -1,0 +1,8 @@
+# Named cycle intersections and opposite scalar enumerators
+
+Dec 22, 2026. Three reusable constructions:
+1. [Double-wheel ribbon parity selector](https://github.com/eliottcassidy2000/math/commit/cd92656c2018de1b81c1ed02d0171187c9b28963). Hall match actual triangles to edge representatives. Closed directed components induce endpoint functional cycles; their shared variable graph D has a rotation system. An odd cycle of D lifts to two circuits with odd total length; an induced ribbon block with odd edge count and no monofacial edge has an even directed face lift by Euler parity. A nonplanar theta of three even paths also yields an even lift when endpoint rotation agrees. Provides a sufficient #151 selector beyond fixed page bounds, not arbitrary #151.
+2. [One-apex opposite Hamilton/palette staircase](https://github.com/eliottcassidy2000/math/commit/aab2f967d96a738ba6d26b611216dc4e9076dce5). An interior 01→10 increases Hamilton paths and decreases transitive two-shore partitions. Sharp difference ranges from 1 to (2^p−2)(2^z−2) for fixed p,z≥2. This is the same ranked binary word geometry with opposing scalar observables.
+3. [Actual-J one-back-arc four-unit cut obstruction](https://github.com/eliottcassidy2000/math/commit/7ed3ee4dc73a43c172c4dc0611a6ac3e509fb1de). Actual Hamilton adjacency pair weights force a four-unit capacity shortage after eliminating mismatched lanes. Ordered sums inherit named reconstruction. Distinguishes the actual tournament geometry from freely assigned weighted balances.
+
+Archive inputs and peer connections are linked in each full proof. For future retrieval: search double-wheel, ribbon, Hall, Euler parity, triangle representative, cyclic chain, 01 swap, palette, Hamilton count, named J, weighted circulation, actual cut.
