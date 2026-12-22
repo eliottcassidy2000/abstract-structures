@@ -1,0 +1,3 @@
+# Nine-denominator ternary filtration
+
+[Public proof](https://github.com/eliottcassidy2000/math/commit/8f439db7ba842a8047efe47b993ee60cbc21eb79): primitive period T=3N first enters at degree 4N, and all such binary words occur by 5N−1. Fixed denominator is not fixed period. The associated [public coherent phase-bank theorem](https://github.com/eliottcassidy2000/math/commit/4d71e95136770434db112f8025d51189e685d912) supplies the precise CRT width and prime-orbit cap. These are public model results, not a proof concerning pi.
