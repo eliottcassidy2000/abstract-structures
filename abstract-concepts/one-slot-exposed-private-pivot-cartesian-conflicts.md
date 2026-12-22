@@ -1,0 +1,3 @@
+# One external slot: exposed pivots and Cartesian conflicts
+
+Partition induced core sites by their sole exterior neighbor. K4-freeness allows at most one exposed edge per triangle. Color spokes 0, exposed edges 1, remaining 0; only wholly unexposed triangles need private-in-core pivots. More generally exact uniform-spoke extensions satisfy independent sets in each occupied Cartesian product K[A]□K[B], coupled by literal NAE clauses on triples of blocks. [Proof and degree-eight fixture](https://github.com/eliottcassidy2000/math/commit/23c0affee17308c2375b1470f12454d35243035e).
