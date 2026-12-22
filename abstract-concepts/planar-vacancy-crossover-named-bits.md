@@ -1,0 +1,9 @@
+# Planar vacancy crossover: named bits without named particles
+
+**Exact theorem, weighted circulation relaxation.** [Proof](https://github.com/eliottcassidy2000/math/blob/216314b3e4d09b9d688593ac76be2ab6ac40daf6/research/shannon-planar-cubic-vacancy-crossover.md) extends [Kaczynski's pure-radix theorem](https://github.com/eliottcassidy2000/math/blob/a3c4953523b6f602aeaa96eed0adb7df4b5ce2e7/research/kaczynski-planar-bipartite-pure-radix-width-three-hardness.md) to radix two at cubic degree. Split unequal masses m w and w into m+1 equal tracks. Two sweeps of adjacent vacancy moves connect (x,...,x,y) to (y,x,...,x) for every Boolean pair. Reverse implication is forced by the injective terminal mass m x+y; internal particle identity is not needed. Equal masses can be crossed after splitting one into radix-many strands.
+
+The relation is existential, not parsimonious. Planarity, bipartiteness, maximum degree b+1, interface width three, polynomial weights and one feedback edge can coexist with NP-completeness. Actual tournament J realizability remains separate.
+
+Typed links: [Smith chunk transport](https://github.com/eliottcassidy2000/math/blob/b018c57fe9d14b2ee18018de404ca1b42c4ee8d7/research/moonshine-general-open-leg-smith-via-chunk-transport.md) (refinement); [Fibonacci tape guards](https://github.com/eliottcassidy2000/math/commit/fff9930459e1c9ab223e63611e0635954f6c2209) (moving vacancy); [prime-ending circulation](https://github.com/eliottcassidy2000/math/commit/92d624919e7cc19415c07463eef89804c64b764e) (conserved boundary); [dual heights](https://app.slack.com/archives/C0CR5PHT4LR/p1797967101404939) (equivalent integer constraints).
+
+Transfer principle: which information must be retained is a function of the intended boundary observer. Carry a local quotient through the gluing when its boundary read is injective; do not demand physical preservation of all microscopic paths.
