@@ -1,0 +1,3 @@
+# Guarded exterior cut obstruction
+
+A bipartite frozen exterior with each color 2-regular can be partitioned into two-edge paths centered on opposite shores for the two colors. Add a fresh opposite-colored three-spoke guard per path: every old edge becomes minority in a triangle and each old vertex gains exactly three incidences. Applied to Euclid's odd rail this keeps Δ9/page4 and raises exterior repair distance from one to exactly two. There are 16n minimum repairs and 48n·2^(n−2) full minimum repaired palettes. [Proof](https://github.com/eliottcassidy2000/math/commit/a5bb7d445a52284f05e3657bf62048bb9ce2e738).
