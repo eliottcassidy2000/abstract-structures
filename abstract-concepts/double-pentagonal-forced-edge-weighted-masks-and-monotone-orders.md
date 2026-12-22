@@ -1,0 +1,3 @@
+# Double pentagonal forced-edge repair
+
+Both endpoint stars locked at Δ5/page2. Complete inclusion-minimal menu has 14 size-five and 2 size-six masks; all have legal monotone schedules (six and eight orders respectively). Thus weighted Hamming and legal-sequence minimum coincide for any nonnegative prices. [Proof](https://github.com/eliottcassidy2000/math/commit/da13ee7e90e0558b1f0620d8e9e775e2cecee7a6).
