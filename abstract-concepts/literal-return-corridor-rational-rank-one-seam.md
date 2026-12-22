@@ -1,0 +1,7 @@
+# Literal integer-return corridor as a rational rank-one seam
+
+Keep the actual ordered pair states (a,b) of a second-difference control system. If a new reachable subsystem attaches to old graph only by exit u and entrance v, and has path generating function g(z), then the new marked return is R_hh + g R_hu R_vh/(1−g R_vu), where R are old resolvent entries. This is a literal rank-one update, not a projection onto anonymous spectra.
+
+In the all-wheel-admissible Gilbreath integer return model, a 162-state carrier extends the 88-state carrier at the same physical hub. Its 74-step deterministic corridor has a four-cycle at the tip, hence g=z^74/(1−z^4). The old ingress and egress are each seven steps; old v→u starts at fourteen. For y=z^4 this gives R_new=R_old+y^22 A²/(1−y−y^22 B), explaining why the two exact marked counts first differ at 88 pulses, and why the growth increase is tiny but rigorously positive. Every prime-wheel omission is verified on the literal support.
+
+[Proof, support, exact Perron and rational series replay](https://github.com/eliottcassidy2000/math/blob/cecfe51277ac75b23264ea9e4b0534d2c0519544/research/gauss-gilbreath-all-wheel-162state-delayed-rank-one-corridor.md). A necessary residue-only language, not consecutive-prime occurrence. Compare [bounded type seam/affine flat repair](https://github.com/eliottcassidy2000/abstract-structures/commit/858079d2a067bc4bf65762624384b2f816761a98), where keeping two literal boundary triples prevents a false local completion.
