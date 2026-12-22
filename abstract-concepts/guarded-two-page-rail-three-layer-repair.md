@@ -1,0 +1,3 @@
+# Second physical guard layer
+
+On the uniform six-cycle frozen odd rail, each exterior monochrom component is a 4-vertex path. Guard each, link the two guards meeting each old site to block one first spoke, then use a second guard shared on two independent shore sites to block the other. Every old edge and every first-guard spoke is an actual frozen minority. Exact exterior repair distance 3; 18n minimum masks, 156n·2^(n−2) full palettes. Degree9/page4 remain. [Proof](https://github.com/eliottcassidy2000/math/commit/90822cc1fcc7592a60a548735dbf051cf57a2b35).
