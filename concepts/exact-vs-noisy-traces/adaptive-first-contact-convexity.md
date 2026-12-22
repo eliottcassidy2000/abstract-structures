@@ -1,0 +1,9 @@
+# Adaptive first-contact convexity
+
+**Operation.** A hidden one-mark or two-mark experiment on disjoint named shores: compile an adaptive observer by separating the all-miss path, first mark contact, and exit. With arbitrary physical shore sizes, the number of previously missed sites on the other shore cancels against the remaining budget. The resulting negative transcript mass is a quadratic cross term plus two clipped affine-tail sums. The cross-term second difference pays both worst tail curvatures, forcing a concentrated no-hit path. Immediate switching after the first hit is optimal.
+
+**Proof:** [all-size and unequal-shore law, integer replay, joint fugacity design](https://github.com/eliottcassidy2000/math/blob/6cdf6c6a77f00cb11fbd52b8ae71158526292973/research/kaczynski-erdos600-adaptive-soft-root-budget-and-joint-fugacity.md). The static bank can favor a balanced split; feedback strictly exceeds its value in a nontrivial budget interval. In the symmetric equal-size limit the new threshold is read budget 1/2, rather than the fixed-bank switching value sqrt(2). At positive independent Poisson bulk, data processing bounds the difference and the next required state is the posterior ownership of the detected mark.
+
+**Cross-topic tests:** the proof contains exact unequal-size read-bank calculations with the archived Zeckendorf 21/13/22 cuts and 24/40 knight path partition, and a finite half-grid correction analogous to the integral tetrahedral frieze Pell gap. The new mechanism is convexity of *negative transcript mass*, not of graph spectra or whole-field arithmetic heights.
+
+**Failure boundary:** movement-constrained queries cannot jump to the other shore freely. Positive background makes a physical hit ambiguous. No transfer to actual Gilbreath prime adjacency, forest-edge readout or infinite Collatz termination is yet claimed. Compare [exact versus noisy traces](README.md).
