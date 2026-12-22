@@ -1,0 +1,5 @@
+# Private-corner budget from forced equality of two routes
+
+[Full proof](https://github.com/eliottcassidy2000/math/blob/ff213e726d820965983acb34c42677aded8ee4dc/research/erdos151-high-girth-private-corner-budget.md). In an actual degree-nine triangular pinch interface with girth at least six, doubly full adjacent edges i,v determine a route from i through v to the same extra center z_i. Two such routes from a single module force a cycle of length at most five; routes from opposite endpoints force one of length at most six. Thus the cubic induced core has maximum degree two, and at girth seven consists of P1/P2/P3. The private-corner budget is at least 5/11 of the number of modules, with equality in the abstract graph model constructed from K5,5.
+
+Dictionary: Recamán's absolute landing gate gives the exact terminal, the toothpick D2 result preserves marked opposite ports, and the hexagonal Farey maximum-ray certificate compares distinct continuations. See the linked proof for all three archived sources. This is a physical collar deduction conditional on the established minimum-counterexample framework, not an Erdős 151 proof.
