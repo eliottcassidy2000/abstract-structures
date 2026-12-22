@@ -1,3 +1,5 @@
+**Correction:** the diamond/wheel compilers here certify the explicitly listed literal high-site charts, not all actual high-face components. The distinction is that a triangle with two four-page edges may have a third edge of page three. [Corrected geometry](https://github.com/eliottcassidy2000/math/blob/69e543fd751f8f6ae269836fd18f48a13056949c/research/shannon-erdos151-degree-nine-four-page-platonic-surface-catalog.md) retains normalized strips and split pinch marks. Hadamard's three-chart wheel extension covers the additional rim chart; the wider diamond test is pending. Exact counts remain correct.
+
 # Platonic wheel and diamond joint-star compilers
 
 [Wheel analytic five-star extension](https://github.com/eliottcassidy2000/math/blob/c4397de5ce5fe016df462b0a9b6ec63986f077b6/research/shannon-erdos151-degree-nine-wheel-five-star-reinsertion.md): opposite rim vertices share their actual marked exterior triple and the optional extra edge. Equal/different special port cases force a compatible choice of global pair phase; two explicit palettes reinsert all five vertices regardless of the exterior coloring.
