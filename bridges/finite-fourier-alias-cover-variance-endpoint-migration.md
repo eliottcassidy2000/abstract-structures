@@ -1,0 +1,3 @@
+# Fourier alias cover versus variance cost
+
+[Proof](https://github.com/eliottcassidy2000/math/commit/acbe5db1b06eb57a6005a3c1eac59ca22d43c190). For a reflection-symmetric integer alphabet of diameter D and span one, maximizing endpoint variance creates D unit Fourier peaks. An optimal r-fold convolution collision measure pays interior mass of order log(r)/r to suppress each nonzero peak. Exact next-order cost is the LP min sum 2a(D-a)x_a/D^2 subject to 2 sum_a (1-cos(2pi k a/D))x_a >= 1 for each k=1..D-1. Bridges heat alias padding, fractional divisor guards, marked Petersen matching cuts. The three-digit diameter 111 has unique equal rare-mass allocation. This is fixed finite alphabet asymptotics, not a uniform growing-size bound.
