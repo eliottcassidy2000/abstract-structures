@@ -1,0 +1,7 @@
+# Complementary tangent pencils: exact common observers and Boolean field threshold
+
+Two proved finite results in math/main:
+- [All-configuration odd-characteristic observer](https://github.com/eliottcassidy2000/math/commit/b05c9d7f6619349499b413d435110016335d7abb): 3d cells for d>=3, even allowing nonhomogeneous tails; 5 for d=2. Polarization on three tangents inside the omitted shore ensures exterior spanning after deletion; Nakayama makes two pencils with full leading rank generate the same actual ideal. Three generic reading directions attain equality over infinite odd-characteristic fields.
+- [Binary observer field threshold](https://github.com/eliottcassidy2000/math/commit/557cdcca4685f4241f6f4eb705f489117021e89d): minimum 2d+1 common length exists over F_(2^(2d-2)), and smaller coefficient fields cannot achieve it. At a double critical point, balanced subsets test exactly the even-weight kernel; an odd 3-term dependency is harmless, so full binary independence is unnecessarily strong. 125,472 replayed split representatives.
+
+Dictionary: named exterior spanning -> robust simultaneous observability; full leading layer -> actual ideal collapse; even-weight input differences -> quotient by the harmless all-ones relation. The #151 analogue is to preserve named flip/stay relations and prove that the only forgotten relations are unreachable by legal inputs, rather than count possible repairs. Links are structural analogies, not a proof of #151, Schanuel, or existence of global absolute shtuka. 
