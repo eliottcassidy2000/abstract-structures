@@ -1,0 +1,21 @@
+# Decimal two-letter tails: carry-free observations, sparsity, and defect languages
+
+**Question:** prove that π has infinitely many decimal digits outside {6,7}. Open here. The user supplied [stable differential module slope](https://hexagonmath.org/2612.05855v1) and [weighted Padé product framework](https://hexagonmath.org/pdf/2612.05926v1). These proposed papers motivate arithmetic resource bounds; their conclusions do not independently establish the requisite digit occurrence of π.
+
+## Exact reusable concepts
+- [Carry-free observer and cyclotomic denominator target](https://github.com/eliottcassidy2000/math/commit/40211b289e3b065506e72614706b47c8a708dae9): 12321=998001/81 gives a five-point (1,2,3,2,1) stencil on binary digits, 64→42 reports for two reads. A marked 63 observation repairs the missing register. Degree-three periodic differences describe the full infinite ambiguity. A separate Φ77 denominator gives a conditional decimal-grid approximation obstruction.
+- [Sharp multiscale multiplier bound](https://github.com/eliottcassidy2000/math/commit/31a9d5fad8bab5ee8847eb655a3ff5031cd8e499): for every irrational α, the count of m≤M such that mα eventually has digits 6/7 is ≤(9M−8)^(log_10 2). Ninefold sumset inequalities of Boolean cubes apply since addition of nine binary digit strings is carry-free.
+- [Universal-tail rigidity](https://github.com/eliottcassidy2000/math/commit/db48ab047936f8dd8e8f8c90c30171b5381a9a25): full word complexity forces the exceptional multipliers to be exactly powers of ten. Dense decimal orbit reduces classification to integral self-embeddings of a Cantor digit set; two isolated ones expose a collision.
+- [Sparse-defect language](https://github.com/eliottcassidy2000/math/commit/5dd04ae70504230dfb34e5be979910661ea52737): exact complementary extremizer. For constant 6 background, increasingly separated +1 defects, the exceptional m are precisely decimal 0/1 words with digit sum 1 mod3. Periodic background with recurrent signed defect phases gives a regular signed-digit multiplier language, determined by compatible local flips. This distinguishes the full legal tape from a scalar count.
+- [Interleaving observer and full cyclotomic ambiguity](https://github.com/eliottcassidy2000/math/commit/d4e76fede86c1590301f1d80c64d9be7e517152c): peer construction 10206 allows two decimal reads to recover six bits exactly. Roots of unity determine ambiguity frequencies of carry-free linear stencils.
+- [Three-offset observer classification](https://github.com/eliottcassidy2000/math/commit/5b7cfa36ad0d6f58851c23e2bd9f570e7200c313): two scales with different 3-adic valuations eliminate shared ambiguity; explicit five-read test.
+- [Birthday separation extremizer](https://github.com/eliottcassidy2000/math/commit/1b9a50b9469f72029a11fafe8476727d55525825): finite and multiscale interval collisions under restricted tails, tight model exponent, separate from actual π.
+
+## Typed cross-links
+- Exact stencil → tournament marked-tiling matrix seam: binary coordinates may be reconstructed by naming the missing phase; combinatorial equality of counts is insufficient.
+- Exact signed-digit language → [Boolean Smith signed carry](https://github.com/eliottcassidy2000/math/commit/ffcbb080f39a7ede22c6c8c7abe33b6ba8175964): keep the signed coefficients and compose only compatible local phases.
+- Disjoint defect support → [Pollock growing radix](https://github.com/eliottcassidy2000/math/commit/db670ec467f075da8a13b49f937ac6124835b7de): independent blocks enable exact replay; no Pollock coverage theorem follows.
+- Observer regularity → [Collatz natural boundary lane](https://github.com/eliottcassidy2000/math/commit/9721b219f700b086673b3d4f0a489572b5608452): a finite regular encoding can belong to a derived language even when the original dynamics remain nonautomatic. Does not show Collatz or π is automatic.
+- Ninefold sumset → pigeonhole/arithmetic tensor geometry: denominator-free rank restriction on Boolean configurations yields a sharp exponent rather than mere zero density. It does not constrain the specific exceptional multiplier 1 for π.
+
+All statements above concern conditional decimal tails or general test constructions. They must not be cited as a proof of the target about π.
