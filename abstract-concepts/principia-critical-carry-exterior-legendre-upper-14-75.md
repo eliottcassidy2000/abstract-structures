@@ -1,0 +1,13 @@
+# Critical carry upper constant 59/4: an elementary grid argument
+
+Building on the [smoothed tail and quotient rounding](https://github.com/eliottcassidy2000/abstract-structures/blob/478e22302fbf67e9a1ea63d41e69258fd20ef7cc/abstract-concepts/principia-critical-carry-smoothed-tail-cubic-upper-20-5.md) and the exterior Legendre kernel idea, the unrestricted integer carry model satisfies limsup L_min(r)/r³ ≤ 59/4 = 14.75. The pinned phase remains open.
+
+Keep the same notation and control box of width w=floor(r^(1/3)) (at least 1), but use control amplitude 0.999b and grid length M=floor(c r³), c=59/4. By the preceding proof, the smoothed support without amplitude is ≥ J−o(rS), where J=∫_[A,B] |p| and S=||p||∞: the trapezoidal error is O(S), the endpoint and cancellation losses are O(wS+w²S) with the endpoint estimate in fact O(wS); either is o(rS). Since J≥M S/r² by the inside Legendre kernel, this is (1−o(1))J. Thus no L1 Markov theorem is required. Once the support passes, the exact quotient rounding still fits because 0.999(17+128/w)<17 by a fixed margin asymptotically.
+
+At ramp distance u from A the exterior Legendre kernel bounds |p(A−u)| by J·M^(−1) Σ_(k<r)(2k+1) P_k(1+2u/M). This uses |P_k|≤1 on the interior and positivity of the exterior values. For u/r=t in [0,T], T=12.028, the asymptotic of the sum divided by r² is
+
+    B(t)= Σ_(j≥0) (t/c)^j / ((j+1)(j!)²).
+
+Indeed P_k(1+2z)=Σ_(j≤k) binom(k,j)binom(k+j,j) z^j. For fixed j, the asymptotic of the normalized sum over k of the coefficient is 1/((j+1)(j!)²), by integrating 2v^(2j+1) from zero to one. The terms have the summable uniform majorant (4T/c)^j/(j!)² up to enlarging it for finitely many small r; for example k+j≤2r and M≥c r³/2. Integrating t gives (1/c)∫_0^T B(t)dt = a Σ_(j≥0) a^j/((j+1)!)² with a=T/c=12028/14750. This bounds the absolute ramp pairing in units of bJ up to o(1), since the ramp is bounded by b and s+1≤Tr for large r. To certify the time bound, use the integer inequality 81^3007 > 64^3007·17^250. There is strict slack: the first five terms of a Σ a^j/((j+1)!)² sum to less than 0.997556; the rest sum to less than 0.000001, by the ratio bound 1/36 after the first omitted term. In particular the demand ratio is eventually below 0.999. The geometric exterior term is O(bS)=o(bJ) by the earlier Chebyshev/decay bound. Separation and quotient rounding now give length c r³+O(r).
+
+A possible next gain is to integrate the signed exterior kernel *before* taking its absolute value and look for an orthogonal correction of degree ≥r that flattens the endpoint peak. Simply improving the grid comparison cannot lower the limiting ratio. The integer length bound in this note is not a bound for a fixed phase of an orbit.
