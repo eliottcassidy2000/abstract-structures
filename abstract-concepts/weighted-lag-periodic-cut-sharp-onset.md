@@ -1,0 +1,7 @@
+# Weighted lag cuts: exact residue quotient and sharp onset
+
+[Proof](https://github.com/eliottcassidy2000/math/commit/7f44c164ba4f9015fdaeb189ff4db3b4576bda0e): for coprime-as-a-family lag graph max H and positive lag weights normalized to [1,R], put K=ceil(R+1). The universal onset for mincut sum of weights is (r+1)H−1 if K=2r, (r+2)H−2 if K=2r+1, attained sharply by lags H−1,H of weights 1,R. A cut beating the endpoint must have silent lag, hence periodic word. Euclidean descent keeps the common gcd and any active period has at least two crossings per full cycle; the exact final partial cycle is essential at the sharp endpoint. Exact tests 15,036 bank/weight cases.
+
+For ANY fixed weights and n>H, mincut is the minimum of endpoint sum and the finitely many residue-quotient mincuts modulo each silent candidate lag. Modulo the lcm of lags, each quotient cut is affine in n and the optimum is a concave piecewise-affine minimum. Weighted Hamming signed-read distance inherits this exact mincut; arbitrary raw multiplication-digit noise does not.
+
+Connections: [Fermat weighted phase-lag separation](https://github.com/eliottcassidy2000/math/commit/ebf7dbdaa27a1f9e940650e2960170814560c986), [Collatz periodic cut corrections](https://github.com/eliottcassidy2000/math/commit/43b9c94a7bc2a618fe456def7a0302dfac0249f3), [periodic packed anchors](https://github.com/eliottcassidy2000/math/commit/b0e3909a382cce9326602ec8786134f304ff9043). Distinguish integer coherence, report repair, and raw digit correctness.
