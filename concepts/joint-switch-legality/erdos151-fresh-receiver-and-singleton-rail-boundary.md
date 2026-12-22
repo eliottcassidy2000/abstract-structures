@@ -1,0 +1,8 @@
+# Erdős #151: marked receiver charts and ordered rail repair
+
+**Exact finite and structural reductions, not the full proof.** Sources: [all 352 two-page rows](https://github.com/eliottcassidy2000/math/commit/d514e3a295e94993e6010082a8115d4ad0d8ebd0), [six one-high link shapes](https://github.com/eliottcassidy2000/math/commit/0bbedb130f3433511d8714fb9504104d9845dcd4), [closed rail cycles](https://github.com/eliottcassidy2000/math/commit/4addcd57571bf7e4a4c854983ff81524997cd789), [open-path terminal test](https://github.com/eliottcassidy2000/math/commit/f5df5d096aeb0da2538bef1c294073b2c728a4a7).
+
+- A propagated monotone read-twice NAE free bit can be forced only at the unique equal-pin seam of an isolated odd degree-two dual cycle. Physical triangle-free dual needs at least five sites.
+- Receiver forbidden banks complement-free; any bipartite link escapes. All 352 fresh two-page rows excluded (328 from unmarked counts, 24 from named independent three-mark constraint). At one high-page site exactly six abstract odd-wheel shapes survive; only 128/352 original rows pass the relaxed screen.
+- Complete singleton rails: order centers consecutively by actual successors, including wraps. All closed paths, arbitrary permitted center chords, can be reinserted regardless of outside coloring. For an open path, only terminal exterior paired split can obstruct the two-shore repair; if any of the last four shared marks lies on the path, it extends.
+- Remaining actual high-page receivers, physical attachments, multivalued split-pair exits; see concurrent Hadamard and Shannon results. Keep real chart labels rather than replacing the source bank by size.
