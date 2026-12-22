@@ -1,0 +1,3 @@
+# Private-guard FAS detour law
+
+If every two-changed-edge triangle has its own globally private unchanged guard and no triangle has three changed edges, legal distance equals weighted Hamming plus twice weighted min-FAS of the actual dependency graph. Balance each subcubic base vertex into a changed edge with incidences distributed over both ends; one physical diamond per arc realizes its directed subdivision at Δ6/page3. Exact shortest legal distance is NP-complete on this generated family, although legal endpoint existence is explicit. [Proof](https://github.com/eliottcassidy2000/math/commit/07e17ecc9d285fd7cce7a5e67acffe6dbb64f10a).
