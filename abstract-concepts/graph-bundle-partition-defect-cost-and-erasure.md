@@ -1,0 +1,9 @@
+# Grounded graph-bundle partition defect
+
+For chart slot j on A^r (dim A=g), label every difference x_i−x_j with an edge and every unary coordinate pull with an edge to ground 0. The graph is a menu, not an orientation quotient. A section of its symmetric very ample pullback tensor is usable away from its zero divisor.
+
+For a partition P of the r+1 vertices, B(P) counts entire chart menus internal to blocks. D=max_P[B(P)−g(r+1−|P|)] equals max_S(|S|−g rank(union of menus S)). D is the exact maximum guaranteed number of usable slots at every geometric point for generic sections. A bank tolerates e erased charts iff D>e. To minimize cost in a menu, try partitions and take the cheapest g(r+1−|P|)+e+1 internal slots. No sum of isolated chart ranks can replace this cut.
+
+Mechanism: direct sum of g graphic matroids and independent colored representative edges, with integer Cauchy–Binet of the grounded Laplacian to power g proving positivity of the mixed intersection. For necessity, an empty intersection would have zero intersection product. For sufficiency, overloaded subsets descend to lower-dimensional common quotient and generic sections have no common zero. Arithmetic rational section selection is separate.
+
+[Proof and deletion replay](https://github.com/eliottcassidy2000/absolute-shtuka/blob/e3450ab2c7748ca5c4ab9a80f02d4a81a63cd330/research/gauss-project03-graph-bundle-partition-defect-robust-chart-cover.md). [Unpowered four-input integer Gram version](https://github.com/eliottcassidy2000/absolute-shtuka/blob/4b5a81c83291d11f8cb59e5e3205385ef8a32c35/research/gauss-project03-four-input-original-embedding-egyptian-gram-certificate.md). Compare [graceful Rado ports](https://github.com/eliottcassidy2000/abstract-structures/commit/5455e9c8b864f42a126cdd96037e1b51bf5c1bad) and [multiveto erasure matroid union](https://github.com/eliottcassidy2000/abstract-structures/commit/7d60874b102c9dd14f322a73b84449c07c17a6bd).
