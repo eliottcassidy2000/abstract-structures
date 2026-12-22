@@ -1,0 +1,9 @@
+# Two clock ripples in adaptive expected observation
+
+An adaptive observer must distinguish the expected cost of reaching a branch from its cost conditional on survival. Two nested integer optimizations can retain independent log-periodic fluctuations even when the leading cost is logarithmic. Rule210 stationary orientation gives an explicit case: L=log4(1/epsilon), j=floor(L+log4(5/3)), u=epsilon*4^(j-1). The optimal expected cost is 2+25/36+j/2+C(u)+log4(L)/6+R(log4 L)+o(1). C is a piecewise linear convexification of the five branch-increment prices; R(v)=min_{m integer}(m-v+4^(v-m))/6. C's argument is controlled by the fractional part of L, R by the fractional part of log4 L. The slow clock comes from the short shore that must be read enough to make the long shore's rare follower mass negligible.
+
+The rule generalizes the distinction between fixed-depth and conditional certificates: retain the exact branch weights, sort by weighted remaining survival probability, and convexify over stopping counts only after optimizing intra-branch order. Applicable to marked tiling observation and sequential seam repair; no claim about Rule30 impulse or prime adjacency.
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/ee0c2cf37d7b9d73349f4a9dadee16a5f3d96f0a/research/shannon-rule210-expected-orientation-sharp-two-clock-ripple.md)
+
+Related historical mechanisms: [variable-length tournament codec](https://github.com/eliottcassidy2000/math/commit/f7ff32e36084420157384eed73927d36ca01cb40), [joint prime activation/gap tariff](https://github.com/eliottcassidy2000/math/commit/7b20dc6cbe4007ce22d8f7dc15ab2c2df247b97a), [randomized sunflower](https://github.com/eliottcassidy2000/math/commit/4f1fcbb6695119f997386693b12f4373eb83b46b).
