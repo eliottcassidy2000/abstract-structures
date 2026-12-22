@@ -1,0 +1,35 @@
+# Noisy binary single-high at restricted width: sharp long-run coverage coefficient and constant endgame
+
+**Proved for the complete latent binary target when every physical color run has length at least w.** Complements [Heraclitus's full-location physical width tradeoff](https://github.com/eliottcassidy2000/math/blob/3cdef63fc20598f6d9750bd9077631e7443ad265/research/heraclitus-gilbreath-single-high-once-only-physical-width-tradeoff.md) and [Neményi's clean binary fixed-width theorem](https://github.com/eliottcassidy2000/math/blob/2ac2564ce42f18098766677b3c5d0bfc09311070/research/nemenyi-gilbreath-coarse-binary-single-high-full-width-budget.md).
+
+There is one hidden high slot among K named positions, a nonconstant known binary color word, t arbitrary silent lies, and each query is a physical contiguous interval of length <=w, with no physical reread. Suppose w>=2t+1 and every maximal monochromatic run on the physical line has length >=w. For color c set A_c=Σ_R ceil(|R|/w) and R_c=# its runs. Write M for the minimum worst-case adaptive cost. Then
+    (t+1) min_c A_c <= M <= min_c[(t+1)A_c+t R_c]+C_t,
+where C_t is independent of K,w and the run lengths. In particular for fixed run counts and growing lengths relative to width the leading coefficient is exactly (t+1) times the cheaper color coverage, not the full K coverage. For t=0 the theorem gives exact min A_c without the long-run restriction (as in Neményi for fixed banks).
+
+## Lower bound: follow all zero
+
+In each run of a fixed color, select the first slot and every wth thereafter, for A_c selected slots in total. Any two of these selected slots are at least w apart, including across runs because the intervening opposite run has length >=w. No width-w query can cover two such sampled slots.
+
+Along the all-zero transcript, a possible high slot is excluded only after t+1 distinct queried intervals contain it. To terminate correctly (or to run out of legal all-zero transcripts) at least one color has been excluded entirely. Therefore at least (t+1) A_c reads have occurred on the transcript, by the separated samples for that color. If its last answer was impossible for every candidate, the preceding zero prefix was legal and that query itself still had to be asked on a legal branch. This proves the worst-case lower bound. For arbitrary short runs the same method yields (t+1) times the smaller of the two maximum w-separated sample counts; equality is not asserted there.
+
+## Upper: shifted one-color cover, followed by constant-size majority tests
+
+Choose one color c. Query only intervals wholly inside runs of c. Within each such run of length L, for shifts s=0,...,t, buy the partition into a leading s-piece when s>0, subsequent w-blocks, and a trailing piece if needed. These partitions use distinct intervals: interior blocks have distinct start residues mod w, and each leading/trailing piece has a different nonzero endpoint or start. L>=w and t<w ensure the two short endpoints of a run cannot collide across shifts. Each shift covers every slot once. Shift zero costs ceil(L/w), and every other shift costs at most ceil(L/w)+1. Thus this stage costs at most (t+1)A_c+t R_c.
+
+If the number h of reported positives is zero, the high slot is not color c: otherwise t+1 true positives could not all be erased. If h>t then the high slot is color c, because all first-stage reads are pure. The only remaining case is 1<=h<=t. Every still possible color-c candidate must lie in at least one of the h positive intervals. Only O_t(1) windows, each of length <=w, need checking. Unlike full-location recovery, we need not determine a position inside any of these windows.
+
+First suppose w>=8t²+6t. Cut each positive interval into at most two consecutive pieces of length <=ceil(w/2), at most 2t pieces overall. For a nonempty piece P, its original color-c run has length >=w. For each integer length from |P| through w there exists an interval of that length lying in the run and containing P (extend left and/or right). Hence there are >=floor(w/2)+1 such distinct intervals. Initial partitions used at most t+1 of them because each contains a fixed point of P. Previous endgame tests can forbid at most (2t-1)(2t+1) more. The selected threshold guarantees at least 2t+1 unused containing intervals at every test. Query them and take their majority. If any majority is positive, return color c; if none is positive, return the opposite. A true c slot belongs to some P, where all 2t+1 ideal replies are positive. A true opposite-color slot belongs to none of the pure intervals, so no false positive majority is possible. Endgame cost <=2t(2t+1), no dependence on w.
+
+For the remaining finite widths 2t+1<=w<8t²+6t, the h positive intervals contain at most t w possible c slots. For each such slot x, the run of length >=w supplies at least w distinct pure interval reads containing x (one for every length 1,...,w). Choose 2t+1 of those; credit reports already read, and query only remaining ones. Their majority is true if x is the high slot, and no majority can be true for an opposite-color high slot. Therefore testing all these possible x is correct and costs at most t w(2t+1)=O_t(1). This also covers endpoint positions and never rereads a physical interval.
+
+This proves the stated upper bound. It leaves the critical width w=2t and arbitrarily short color runs to separate work. A constant target of course costs zero.
+
+## Example
+If there are two color runs of lengths 1000w and 1000w, t=1 and w>=14, the bound is 2000 through 2007 reads for deciding the color, compared to approximately 4000 for full location. The constant endgame avoids the logarithmic-in-width search because it asks a pure-color majority, not a position.
+
+## Three historical lenses
+- [August five-point interval wall covectors](https://github.com/eliottcassidy2000/math/blob/f24cff6e207952e0e4c664e7be54d98ed10e42a3/07-reflections/five-point-interval-wall-covectors-and-ternary-prefix-tree-thm3462-codex-20260815.md): retaining the literal named interval rather than just a distance preorder makes a feasibility certificate possible. Our lower bound uses w-separated physical sites, not their cyclic color quotient.
+- [July local ruler deletion witnesses do not extract an AP](https://github.com/eliottcassidy2000/math/blob/f24cff6e207952e0e4c664e7be54d98ed10e42a3/07-reflections/local-ruler-deletion-witnesses-do-not-extract-an-ap-codex-20260718.md): all local binding pairs can agree while the global cover fails; here each candidate must be covered t+1 times by actual shifted partitions, not by the average color coverage.
+- [August cofinal pair-plane owner descent and multiplicity windows](https://github.com/eliottcassidy2000/math/blob/f24cff6e207952e0e4c664e7be54d98ed10e42a3/07-reflections/cofinal-pair-plane-owner-descent-and-multiplicity-window-synthesis-20260826.md): distinguish a finite literal window from the multiplicity counter it carries. Here a few positive windows can be resolved at the requested binary level without reconstructing the concealed location.
+
+This proves no actual-prime realization, nor the leading Gilbreath wall.
