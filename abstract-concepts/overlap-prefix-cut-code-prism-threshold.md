@@ -1,0 +1,9 @@
+# Overlap prefix cut code
+
+For an integer tape, prefix heights are vertex potentials and measured contiguous sums are oriented edge differences. Noiseless rank = vertex count minus connected components; adversarial Hamming distance = edge connectivity for connected graphs. Every min-cut witness realizes positive tapes with arbitrary fixed gap residues after adding a large baseline. Menger paths decode t lies and e erasures iff 2t+e is less than the cut distance.
+
+For all length layers 2,...,d+1, exact distance d starts at L=d+2; at that horizon graph = complement of a cycle on d+3 vertices. d=3 gives the triangular prism and hence exact one-lie correction of a five-gap tape. Subsequent vertices attach with d edges. Arbitrary gcd-one length sets have distance d by L≥(d+1)max(S)−1.
+
+[Proof and actual prime witness](https://github.com/eliottcassidy2000/math/blob/3cecf7f8a2abd952a3337a84f03ba9a177d48af4/research/fermat-gilbreath-overlap-cut-distance-prism-horizon.md): consecutive-prime windows at 1847 and 5639 have identical mod-12 residues and all parity rows but different half-gap apices 0 and 2. The length-2 and length-3 banks differ only at their two leftmost reads; a single corrupted value hides the apex. Positive interior tapes, not the leading-prime wall.
+
+Sources: [Shannon residue forest](https://github.com/eliottcassidy2000/math/blob/716c1cf3250109e60c99851340266c3477066f5e/research/shannon-gilbreath-many-overlap-residue-forest-exact-horizon.md), [Parmenides two-length theorem](https://github.com/eliottcassidy2000/abstract-structures/blob/7f48341cb0070de97559b8bb1ca512479a3fe527/abstract-concepts/gilbreath-two-overlap-lengths-zero-sum-fine-wilf.md). Three archival links in proof: halting by prism quotient, session102 marked tournament syndrome, BSD virtual-anchor disjoint paths.
