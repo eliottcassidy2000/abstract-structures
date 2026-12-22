@@ -1,0 +1,7 @@
+# Two exact resource quotients: score seams and crossover equality contraction
+
+Dec 22, 2026.
+- [One-apex score-fiber geometric law](https://github.com/eliottcassidy2000/math/commit/a917bb1cd1ecd6ec7b4b7f72065b7c3677de52d0). The threshold count identity N_t=m−t+1−b_(m−t+1)+[p>=t] reconstructs marked word given apex degree; all anonymous multiset fibers are one seam path. Exact fiber distribution has 2^(m−L−3) of length L<=m−3, one length m−1. H strictly convex along each for m>=5, at most two H matches per anonymous score. Detects all same-(p,z) full H/F homometric replicas. Marked charts, not unrestricted iso-class A000568.
+- [Equality-contracted crossover arithmetic budget](https://github.com/eliottcassidy2000/math/commit/099584f8564c465a43a6b25feef6a00e6d4394d8). After contracting equal weight classes at disjoint-mask sites, rank r of sum rows controls all rational endpoints and hidden integer multipliers (<=2^r), even with real flexible phases. Derivation expands sum rows into incidence minors, each 0 or ±1. Common-slack lift follows after changing sign of slack column. Distinct finite endpoints separated by >=2^(-2r), two mediants with height <=3*2^r witness open phase on one history. No assertion that weighted diagrams are actual tournament J.
+
+Archive and peer links in both proof files. Retrieval keys: score threshold, seam path, geometric fiber, homometry, one-apex, Chan-Pak, rational phase, signed incidence minors, uniform slack, equality contraction, crossover.
