@@ -1,0 +1,3 @@
+# Joint Artin observer: length and depth
+
+For distinct 2d tangents, complementary product wedges span even after one deletion in odd characteristic (polarize fixed pairs of tangents). A surjective projection to m^d/m^(d+1) generates m^d by Nakayama, so two surjective pencils collide even with nonhomogeneous tails. Minimum simultaneous length 3d for d≥3, d=2 exceptional 5. Pair-specific minimum 2d in char zero. For monomial target t^a u^b the minimum length ab+a+b forces Loewy length 2max(a,b)+1; one extra cell attains optimal depth a+b+1. [Proof](https://github.com/eliottcassidy2000/math/commit/6780c917a0be999e5a213289077c33a7d9d90843).
