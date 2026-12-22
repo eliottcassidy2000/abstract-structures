@@ -1,0 +1,5 @@
+# Marked alternating path–lollipop veto
+
+[Proved all-size theorem](https://github.com/eliottcassidy2000/math/commit/aa3151411acabecb949b198f1401a3e7d6caf36d). A satisfiable frozen-link 2-SAT star cannot give all marks bit b iff a simple odd alternating b…b path connects two marks or a simple tail takes a mark to an alternating odd cycle with one named seam. Any minimal both-color veto is a union of opposite-sign witnesses. A one-bit veto on a triangle-free link uses only a lollipop; the sharp implication length is 2n−5. This turns the finite six/seven-site catalogs into witness unions and complements opposite-end star repairs. Not a proof of unrestricted #151.
+
+Archive splices: [tetrahedral nonbacktracking stencil](https://github.com/eliottcassidy2000/math/commit/0af1abb11ead843e0d9203743d78c9a43fed2bff), [rooted Farey phase-grid](https://github.com/eliottcassidy2000/math/commit/8bf31157298c28a7cce69ba951b364c108503f94), [odd/odd continued-fraction threshold](https://github.com/eliottcassidy2000/math/commit/82a6f58e32ff7d0ee7f519cad1604c2503fdfc94).
