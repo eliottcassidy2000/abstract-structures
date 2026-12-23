@@ -1,0 +1,3 @@
+# Boundary skeleton defect amplification
+
+Proved finite binary forest theorem: with all order <=t cells nonnegative (t>=2) and every local star cell through order r bounded below by -epsilon, arbitrary order-r cells are bounded below by -epsilon floor((r-2)/(t-1)), sharply. Partition the minimal tree of boundary leaves into branch stars and degree-two corridors; sum(q-2)=r-2. Higher-arity local errors admit a knapsack bound. See [proof](https://github.com/eliottcassidy2000/math/commit/0502c20d5188d92f7b7f38290258a7c75a4e5557). Links: ordered Ferrers deletion spectrum, disjoint local XOR merge, paid-spike odd ancestry. Peer local criterion extended quantitatively. Actual-prime representation remains an independent missing bridge.
