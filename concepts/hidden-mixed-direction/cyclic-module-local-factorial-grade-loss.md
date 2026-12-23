@@ -1,0 +1,2 @@
+# Shared cyclic run clock versus independent ideals
+One-hole substitution ideals do not multiply under simultaneous gluing. The cyclic run tensor has three correlated surplus patterns and shared k; padding parity selects a mixed direction. Each module has local v3=3 but a mixed-parity triple gives exact combined v3=6, not9. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/7d65b257a1f834b68c81592f18929c83b60d99f9).
