@@ -2,7 +2,7 @@
 
 Pinned [source](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes), 223 directories 000–222. Random start 183; advance through 222, wrap to 000, finish after 182. Rows are dedicated completed sessions, separate from the earlier reading ledger. Full reading, partial reading, and safe scope assessments distinguished.
 
-Completed 207/223; next 167.
+Completed 208/223; next 168.
 
 | Session | Source | Reading and result |
 |---:|---|---|
@@ -419,3 +419,5 @@ Completed 207/223; next 167.
 | 206 | 000165-ram-nondeterministic-linear-time | Manifest-only scope; [independent optimal four-chart two-sided tournament Fourier theorem](https://github.com/eliottcassidy2000/math/commit/7b3e95033f9211cbf209e20085e7ec4170a51934). |
 
 | 207 | 000166-sakoda-sipser-one-way-liveness | Manifest-only scope; [independent exact square-triangle-line Fourier chart rank staircase](https://github.com/eliottcassidy2000/math/commit/3b3512a343f7d5ab9f1deaa2a43302a59d10c4dc). |
+
+| 208 | 000167-choiceless-cannot-solve-equations | Manifest-only scope; [independent optimal five-chart switching/converse recovery theorem](https://github.com/eliottcassidy2000/math/commit/fb19408e433a6605702350c0e85ccea49187e221). |
