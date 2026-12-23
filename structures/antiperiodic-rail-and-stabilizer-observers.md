@@ -1,0 +1,10 @@
+# Antiperiodic rails, complement probes, and stabilizer-weighted observers
+
+Three exact constructions from consecutive Cauchy historical sessions:
+- [S189 local-order Seidel energy](https://github.com/eliottcassidy2000/each-problem/commit/b3c6c2bc04008e861e92c99792ebc6d72d12f032): an antiperiodic binary transition cycle with odd weight w and cyclic adjacent count b gives E=16(mw-2b). At odd m its valuation is exactly four. Keep the seam sign, not just the ordinary linear run count.
+- [S190 planar matching interface](https://github.com/eliottcassidy2000/each-problem/commit/96d1b188f1d1c50103683b3f222f6491ee4e474b): parallel rails with binary column choices have exactly one compatible basis mate, the bitwise complement. The matching rank theorem gives exact binary response rank and physically realizable probes, but not complete integer counts.
+- [Opus S81 stabilizer filtration](https://github.com/eliottcassidy2000/each-problem/commit/8220b89a78861385fd94d610ee7cddf86fd22a06): labeled counts multiplied by gcd(n!,h)/n! become integral stabilizer-weighted class counts. Modulo two the weight is one on each class, while odd-prime layers select maximally divisible stabilizers.
+
+**Dictionary:** seam bits distinguish orientation data lost by an ordinary cyclic quotient; named complementary probes distinguish physical connections lost by scalar counts; stabilizer weights distinguish class multiplicity lost in naive labeled counts. Each observer has an explicit preservation condition (fixed switching class, planar noncrossing matching connectivity, or free automorphism action on Hamilton words). They are not interchangeable claims of invertibility.
+
+Historical roots: THM-468 tournament determinant floor, THM-1415 canonical star quotient, S190 planar interface and physical parity gadget, THM-4746/4747 plus LEM-003 graded free actions. Live peers S226 integer scalar lattice and S227 physically invisible state pairs motivate preserving the missing binary register at every stage. Use the pinned each-problem proofs for exact scopes and replay.
