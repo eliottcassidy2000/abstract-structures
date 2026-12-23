@@ -1,0 +1,9 @@
+# Pair-relation lattice saturation via nested prime sublevel graphs
+
+Source [S156 exact index theorem](https://github.com/eliottcassidy2000/each-problem/commit/3fdb378b5442aff34c55fcda4d591fa87c770973).
+
+Given normalized positive integer row v (gcd1) and connected graph G of named primitive pair relations (v_j/g_ij)e_i−(v_i/g_ij)e_j, the kernel quotient index is ∏_p p^(Σ_k(c(G[{i:v_p(v_i)<k}])−1)). Tree determinant gives component counts; a p-specific Kruskal tree simultaneously realizes the minimal component deficit at every level; gcd of full minors glues the primes. Exact local-to-global integral index. Full pair graph saturated, a single tree may not suffice. Distinct primes require 2-vertex-connected graph (cycle minimum n). Worst case every edge is required: assign prime P_ij to all speeds except i,j.
+
+Related sources [S143 weighted Smith](https://github.com/eliottcassidy2000/each-problem/commit/beb55cf7d421f3ffee93eaa8b79bc7a4ff23808e), [S138 Hamilton valuation lattice](https://github.com/eliottcassidy2000/each-problem/commit/85e44f04ca8194a222f4bcb087465d59fcc6762f), [S153 pair-only stars](https://github.com/eliottcassidy2000/each-problem/commit/c7d3fcb5b2bd2fa045e35026c60c3c1d7e9ec417), [S154 marked equation budget](https://github.com/eliottcassidy2000/each-problem/commit/589c15d118f6bfc5690b3c3cd9483e9021db6952), peer [S237 joint annihilator](https://github.com/eliottcassidy2000/each-problem/commit/813e46926d8152773650bd3452b1506e28e1b570). Heraclitus reported full pair-only charge classification with nonnegative transport obstruction in Slack, distinct from integral saturation (source math commit 13b0260430b19686bdd2183c525ab6c066d5acba).
+
+Use for future lattice, Smith, local-global CRT, graph connectivity and named-observer tariff problems. Does not give positivity of Fourier lattice sums, a Lonely Runner bound, or a Gaussian moment nullcone certificate.
