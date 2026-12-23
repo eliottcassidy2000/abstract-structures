@@ -1,0 +1,2 @@
+# Exact affine line vs parabola fixed-bank budget
+[Proof](https://github.com/eliottcassidy2000/math/commit/a061da8c49e6227f4d00aa3e6f98a5ca6a6b267b). Degree d target interpolation under e errors,a erasures: min d+1+2e+a, every minimal bank collinear through target. If each target ray contains ≤d sites, min 2d+1+2e+a via multipartite matching and hyperplane product; parabola attains with enough field points. 19376 direct quadratic triple rank checks. Links sparse Turan hyperplane, sliced cooling, Witt height, projective hyperoval gap. Fixed-bank only.
