@@ -1,0 +1,2 @@
+# Even crossing faces and short odd physical certificates
+[Proof](https://github.com/eliottcassidy2000/math/commit/ff36f70abec162505c8a060f3763c1ba6eae7dc2). m<n hyperplanes: every r-face r>m contains a cut of ≥r even-crossing edges by product/face parity orthogonality. Global ≥n·2^(n−m−1), if cover all are multiply sliced. Each such face admits odd collection ≤m+1 physical edges whose crossing masks XOR zero. 2800 checks. Two foliations, Steiner score-fiber cubes, hidden arc parity, odd/even gauges. No improved unrestricted plane bound.
