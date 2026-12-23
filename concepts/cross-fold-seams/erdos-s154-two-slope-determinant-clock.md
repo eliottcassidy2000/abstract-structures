@@ -1,0 +1,3 @@
+# Two-slope common phase and cyclic cover seam
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/blob/d15dd9c18162d5efe4401c421fcbd33656a57a95/lonely-runner/erdos-named-02339-s154-two-slope-23-clock-conductor.md). The joint fast phases x=a s,y=b s are exactly b x-a y=0 mod1 for coprime slopes. Any two safe gaps with bG1+aG2>1 meet that actual orbit. At small q the remaining interval mask constraints reduce after one cluster selection to forced vertices and path/cycle cover costs, preserving the marked overlap. A 23-clock bank resolves every bounded AP core with two positive integer slopes; the last {12,13}, 1:2, 5/6 cases use a unit rotation of two holes mod7. Physical rounding gives T>max(2093,322bD). Not arbitrary multi-slope or global LRC.
