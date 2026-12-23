@@ -2,7 +2,7 @@
 
 User's Dec 23 02:24 UTC directive: random initial directory, one dedicated session per directory in numeric order, advancing only after completion and wrapping once. Random start 000189; pinned release a9d52cd52f439085d5bcb306a8c318cd258878e9. Target 223. Earlier nine sessions remain in the separate historical ledger and do not count toward this traversal.
 
-**Completed: 149/223. Next: 000115.**
+**Completed: 150/223. Next: 000116.**
 
 Every row must include source ID, verified result or scoped defensive review, source reading scope, and proof/report commit. Formal verification is separately tracked. No claim of proof of an open conjecture follows merely from completing a session.
 
@@ -224,3 +224,4 @@ Every row must include source ID, verified result or scoped defensive review, so
 147. 000112 — [First narrow rectangle threshold census](https://github.com/eliottcassidy2000/math/commit/6e6e19d9d0b6afc7015a3779107b7b42d28d7e95); exact unrestricted p3,4,5,6 heights4,6,10,15; general triangular lower and star exchange upper.
 148. 000113 — [Lower-half mixed narrow-margin bound](https://github.com/eliottcassidy2000/math/commit/aa62ebd7057fd662c79baf27f783eb9bbbadf12e); T+p−1 for lower-half flexible/middle mix, T when ≥p−1 middle (p≥9); arbitrary signed mixtures open.
 149. 000114 — [Nilpotent diagonal tournament mod-four stratum](https://github.com/eliottcassidy2000/math/commit/3e137c473acef107b6acd68da4dc1d0c3aaa1559); any mask iff weight≡0 mod4, equal population via cyclic pointed isometry.
+150. 000115 — [Translation-coprime tournament polynomial orbit theorem](https://github.com/eliottcassidy2000/math/commit/c2f8c70e4e9685a90a8fe6e29059f94038463c47); half of monic polynomials, all realized, one free dot-isometry orbit and unique mod4 diagonal class.
