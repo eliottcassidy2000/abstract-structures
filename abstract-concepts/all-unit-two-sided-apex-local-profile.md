@@ -1,0 +1,2 @@
+# Unit-grid hits versus two-sided local maxima
+Without any zero residue, every unit-grid time is a local maximum at 1/n iff every unit residue occurs, both active signs. Multiset profiles count by Burnside after removing mandatory units. Signed-pair one-sided hitting alone permits sqrt(n) gap diversity via run lengths. Every local profile admits arbitrarily high primitive globally slack lifts. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/69700a8f34581b29b6176a37e4d7afd50e04c947).
