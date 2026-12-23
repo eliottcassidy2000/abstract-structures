@@ -1,0 +1,3 @@
+# Hadamard crypto-notes pass 9 — 2026-12-23, 01:46–01:48 UTC
+
+000207 mod-three correlation: mathematical intro, digit, waves, blocks, fields, circuits, open read (core mathematics only; no application to weakening systems, formal build not rerun). Standalone extension [all-degree symmetric exact distance](https://github.com/eliottcassidy2000/math/commit/e348e05b9bb5dcff695aaef9a95242924ce1324d): shifted generalized binomial attains summed inclusion rank for every degree and field; weighted antipodal class attains it, all coefficients at p=2,3, genuine p=5 gap. This is a mathematical proof-transfer pass, not an independent validation of all source claims.
