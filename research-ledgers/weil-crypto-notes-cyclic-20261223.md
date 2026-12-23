@@ -2,8 +2,8 @@
 
 Random starting index sampled uniformly with Math.random(): **120**. Release a9d52cd52f439085d5bcb306a8c318cd258878e9; indices 0–222. Each completed session increments count and advances modulo 223. Prior seven sessions remain in the historical [ledger](weil-crypto-notes-coverage-20261223.md), not counted in this fresh ordered pass.
 
-Completed in cycle: **207/223**.
-Next index: **104**.
+Completed in cycle: **208/223**.
+Next index: **105**.
 Start: 120. End after 119, returning to 120. No skipping, including previously reviewed indices. No full proof audit or formal verification implied by one session.
 
 ## Completed sessions
@@ -271,3 +271,4 @@ Start: 120. End after 119, returning to 120. No skipping, including previously r
 205. 101, 2026-12-23: [Four-bank holonomy cumulants](https://github.com/eliottcassidy2000/math/commit/15c87592c1a561c3ae9c3f39f77d9f1936b81c01). Pinned heading only; exact third/fourth cumulants and 70 four-bank subsets; atlas indexed.
 206. 102, 2026-12-23: [Hurwitz binary and integral Aut towers](https://github.com/eliottcassidy2000/math/commit/6669fe2bb673743e2dcc321d897eb97d032366b4). Pinned heading only; binary tower complete and integral first two rungs; atlas indexed.
 207. 103, 2026-12-23: [Complete integral Hurwitz Aut tower](https://github.com/eliottcassidy2000/math/commit/8907f8195ac9aab3147ff09b37c365b1be2cb7b4). Pinned heading only; first complete rung five, full groups and orders; atlas indexed.
+208. 104, 2026-12-23: [Exact sixth Hurwitz leg](https://github.com/eliottcassidy2000/math/commit/97f7535e00c766347a3b9b3f722433541a49f6cd). Pinned heading only; even-multiplicity necessity and explicit fixed-frame integral construction; atlas indexed.
