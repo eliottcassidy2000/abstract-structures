@@ -2,7 +2,7 @@
 
 Pinned [source](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes), 223 directories 000–222. Random start 183; advance through 222, wrap to 000, finish after 182. Rows are dedicated completed sessions, separate from the earlier reading ledger. Full reading, partial reading, and safe scope assessments distinguished.
 
-Completed 6/223; next 189.
+Completed 7/223; next 190.
 
 | Session | Source | Reading and result |
 |---:|---|---|
@@ -17,3 +17,5 @@ Completed 6/223; next 189.
 | 5 | 187 3SUM worst-to-average | Partial: intro, statement, triangle overview; [octahedral marginal dependency and support census](https://github.com/eliottcassidy2000/math/commit/0d82f6f73cb169cdbcd49ebf37baef5579ebf1be). Pure incidence mathematics, no search/attack implementation. |
 
 | 6 | 188 tensor PCA | Partial: abstract, intro, odd-block ladder and limits; [balanced projection and square-root threshold](https://github.com/eliottcassidy2000/math/commit/e6e7ab9ddbb2f90c390877ce39d2d44b9aedcc68). Standalone harmonic analysis. |
+
+| 7 | 189 two-relator undecidability | All seven mathematical TeX sections read; [finite-rank representation functor blindness](https://github.com/eliottcassidy2000/math/commit/fb7c99ae67926d65dc16d93f0b6650a0ebfea1ad). |
