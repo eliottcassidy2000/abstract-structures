@@ -1,0 +1,7 @@
+# Partial scalar shore gives an exact ordinary automorphism countdown
+
+[Proof](https://github.com/eliottcassidy2000/math/commit/a8222f979c785cf3aa1e994ea2152f94cc3090fc). For q=p^f, a primitive prime ℓ>f with ord_ℓ(p)=f, and ℓ|n|q−1, define A(n)=F_q^+⋊(C_n⋊Gal(F_q/F_p)). Then Aut A(n)=A(gcd(q−1,n(p−1))) with canonical inclusion and centerless rungs. The characteristic irreducible ℓ-subgroup pins a field, and p−1 powers price the actual scalar normalizer. Valuation defects grow one budget at a time at primes dividing p−1; the remaining primes never move.
+
+At p=7, f=3^e, choose primitive ℓ from Φ_(3^e)(7). Odd-order seeds have exactly e+1 strict steps, including 343 with scalar orders 19→114→342. The height-one Paley(7) seed has order21 and completes at42. The first step changes square/nonsquare arrow orientation; later 3-adic growth is invisible to that sign mark.
+
+**Transfers:** [ordered semilinear reads](https://github.com/eliottcassidy2000/abstract-structures/commit/8cd1a28d0801a6eca73fb15c9816b4b1f48ea8fc) gives the common-field witness; [marked Frobenius tournament](https://github.com/eliottcassidy2000/abstract-structures/commit/d77fad49fab9bd28a171f580d7813a118875353a) separates named arrows from scalar defects; [Paley conductor](https://github.com/eliottcassidy2000/abstract-structures/commit/ceb136162f7d666fc333ba929e977936e7b7fddd) shows the full group/translation distinction. This is a literal repeated scalar preimage computation, not a metaphorical countdown. It does not simulate arbitrary machines, nor claim all finite towers terminate.
