@@ -2,8 +2,8 @@
 
 Random starting index sampled uniformly with Math.random(): **120**. Release a9d52cd52f439085d5bcb306a8c318cd258878e9; indices 0–222. Each completed session increments count and advances modulo 223. Prior seven sessions remain in the historical [ledger](weil-crypto-notes-coverage-20261223.md), not counted in this fresh ordered pass.
 
-Completed in cycle: **175/223**.
-Next index: **72**.
+Completed in cycle: **176/223**.
+Next index: **73**.
 Start: 120. End after 119, returning to 120. No skipping, including previously reviewed indices. No full proof audit or formal verification implied by one session.
 
 ## Completed sessions
@@ -239,3 +239,4 @@ Start: 120. End after 119, returning to 120. No skipping, including previously r
 173. 69, 2026-12-23: [finite higher-block Fermat palette residue barrier](https://github.com/eliottcassidy2000/math/commit/a827ba1816b3893b9c42609db540af4f97a7599e). Pinned heading only; infinite blind index progression and rigorously scoped prime/semiprime surrogate obstruction; atlas indexed.
 174. 70, 2026-12-23: [folded self-converse tournament Walsh three-rail asymptotics](https://github.com/eliottcassidy2000/math/commit/12b5c36791fea6926b2b3eb824d67e263514ceca). Pinned heading only; sharp three TV clocks and exact finite cycle-index replay; atlas indexed.
 175. 71, 2026-12-23: [folded Walsh zero covariance and rail dependence](https://github.com/eliottcassidy2000/math/commit/f093e3363eadf5ef3d3c98f0517e1b64a0390477). Pinned heading only; exact conditional symmetry, sharp TV and mixed variance signal; atlas indexed.
+176. 72, 2026-12-23: [sharp mutual information of folded Walsh rails](https://github.com/eliottcassidy2000/math/commit/6bf22ebd7bf38548628072253518b86d97f06e6d). Pinned heading only; rigorous Krawtchouk L2/L3 control and entropy asymptotic, atlas indexed.
