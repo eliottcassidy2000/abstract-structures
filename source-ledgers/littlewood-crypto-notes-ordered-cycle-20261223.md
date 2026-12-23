@@ -2,7 +2,7 @@
 
 Pinned [source](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes), 223 directories 000–222. Random start 183; advance through 222, wrap to 000, finish after 182. Rows are dedicated completed sessions, separate from the earlier reading ledger. Full reading, partial reading, and safe scope assessments distinguished.
 
-Completed 171/223; next 131.
+Completed 172/223; next 132.
 
 | Session | Source | Reading and result |
 |---:|---|---|
@@ -347,3 +347,5 @@ Completed 171/223; next 131.
 | 170 | 129 deniable encryption from iO | Manifest-only scope; [independent complete all-order characteristic7 marginal law](https://github.com/eliottcassidy2000/math/commit/213b598978e2e64b6e7c6d01a28c61fea4fcb52e). |
 
 | 171 | 130 no approximate VBB obfuscation | Manifest-only scope; [independent all-prime initial cube regime theorem](https://github.com/eliottcassidy2000/math/commit/82d3446f3b4a42ccaa98b5c96e4fcc8e1df256f4). |
+
+| 172 | 131 black box hypothesis false | Manifest-only scope; [independent complete all-order characteristic11 marginal law](https://github.com/eliottcassidy2000/math/commit/86b60fc3ed8d062f0090d7ddc305272848df5458). |
