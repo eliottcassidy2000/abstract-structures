@@ -2,7 +2,7 @@
 
 User's Dec 23 02:24 UTC directive: random initial directory, one dedicated session per directory in numeric order, advancing only after completion and wrapping once. Random start 000189; pinned release a9d52cd52f439085d5bcb306a8c318cd258878e9. Target 223. Earlier nine sessions remain in the separate historical ledger and do not count toward this traversal.
 
-**Completed: 104/223. Next: 000070.**
+**Completed: 105/223. Next: 000071.**
 
 Every row must include source ID, verified result or scoped defensive review, source reading scope, and proof/report commit. Formal verification is separately tracked. No claim of proof of an open conjecture follows merely from completing a session.
 
@@ -179,3 +179,4 @@ Every row must include source ID, verified result or scoped defensive review, so
 102. 000067 — [Tournament parity bank common periods and optimal triple family](https://github.com/eliottcassidy2000/math/commit/764f501ae5c72ec0c0999b62a4af937330fe62e3); odd proper size converse only, even cuts+converse; minimum ceil((binom(n,2)−1)/2) triple tests by K6/K7 gadgets.
 103. 000068 — [Rank-two tournament Fourier simplex](https://github.com/eliottcassidy2000/math/commit/45f1551fadef04f2f1c275da79be6a591fbbbf1b); complete bias1/2 equality C(n+1,4), tetrahedral boundaries, shortest relation five; 1,048,576 n6 masks.
 104. 000069 — [All-order rank-four tournament Fourier spectrum](https://github.com/eliottcassidy2000/math/commit/75c0b1491a748f8095189f3d5afb67d222edb9a9); pair sums plus 5/6-clique exceptional layer, exact C(C(n+1,4),2)+C(n+1,6), finite extension census through9, induction thereafter.
+105. 000070 — [Erdős 151 linear Ramsey-gap connectivity](https://github.com/eliottcassidy2000/math/commit/cb695cacb08197221ac70c83dadb65cdc5eff33f); capacity |C|(Δ−t)≤kt, connectivity ≥(0.76759−o(1))Δ, complete five-cut at Δ5, all cuts k≤8 excluded at Δ≥k+1.
