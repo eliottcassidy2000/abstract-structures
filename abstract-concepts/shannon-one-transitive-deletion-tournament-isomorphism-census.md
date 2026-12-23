@@ -1,0 +1,3 @@
+# One-deletion tournament isomorphism and converse census
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/f0433d341dd52423ce5470e0d65edd360ff8498a/research/shannon-crypto-notes-178-one-deletion-tournament-isomorphism-census.md). For n>=3, tournaments admitting a transitive vertex deletion have exact unlabeled type count 2^(n−1)−1−C(n−1,2). Let k=n−2. Self-converse count 1+ceil(k/2)+1[n odd](2^((n−1)/2)−2). Intrinsic marks are intersection of all directed triangles (size 1,2,3), and rigid except a single triangle block with C3 automorphisms. A canonical minimum root word over these at most three marks is complete. Extends safe-chain two-exterior-site census and one-mark Hamilton carrier with exact converse multiplicities; not all tournaments.
