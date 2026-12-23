@@ -1,0 +1,2 @@
+# Binary lamp moment kernel as cyclic Ferrers register
+[Proof](https://github.com/eliottcassidy2000/math/commit/c2418d84dbbb37b1db1ff5fc6bba46613b203833). q=2^m,k=2^(m−r), binary mask annihilating degree<2k−1 moment space: exact dimension counts circular exponent words of weight≤r−1 or no run r−1 ones. r2 m+1 affine hyperplanes, r3 Lucas+m. Minimum support 2k. Local repair bound min(s,2k−s). Links cyclic Zeckendorf, clipped Pascal rank, snub-cube Golay clock, Rule30 prefix support. No global group conclusion.
