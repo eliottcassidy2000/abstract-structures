@@ -1,0 +1,2 @@
+# Double placement: half-wedge three-root family
+Alternating half-interval Hamilton cycles arise from roots (T,R,S)=(12+7k,15+8k,16+9k), with 2(S²−T²)−R²=-1. The gcd conditions k multiple6 and k not2 mod5 force full mechanical occupation of both halves. The first doubled word overall is order36 by exact bipartite necessary tests. Fixed t>=2 crossing mask connects by (8t+1)² via four real reflections. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/683976e06b6a3db0f2f1528f14fb67e42ffdb640).
