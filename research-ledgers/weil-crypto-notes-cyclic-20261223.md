@@ -2,8 +2,8 @@
 
 Random starting index sampled uniformly with Math.random(): **120**. Release a9d52cd52f439085d5bcb306a8c318cd258878e9; indices 0–222. Each completed session increments count and advances modulo 223. Prior seven sessions remain in the historical [ledger](weil-crypto-notes-coverage-20261223.md), not counted in this fresh ordered pass.
 
-Completed in cycle: **220/223**.
-Next index: **117**.
+Completed in cycle: **221/223**.
+Next index: **118**.
 Start: 120. End after 119, returning to 120. No skipping, including previously reviewed indices. No full proof audit or formal verification implied by one session.
 
 ## Completed sessions
@@ -284,3 +284,4 @@ Start: 120. End after 119, returning to 120. No skipping, including previously r
 218. 114, 2026-12-23: [Arbitrary nested-mask jet compiler](https://github.com/eliottcassidy2000/math/commit/2a6bb70a745915101f787c5372bba2c7a3e7cb69). Pinned heading only; exact first-order rank algorithm and fixed-slack stabilization; atlas indexed.
 219. 115, 2026-12-23: [Balanced grid minimal-index pencil](https://github.com/eliottcassidy2000/math/commit/acbcc4c133c020dcb0efb87e625fa109b5684fb9). Pinned heading only; exact balanced nested-mask pencil rank and bounded affine stabilization; atlas indexed.
 220. 116, 2026-12-23: [All-order nested-grid convolution](https://github.com/eliottcassidy2000/math/commit/1fce1284c303f710d3e70a71a4a02bcbd49dae26). Pinned heading only; exact arbitrary multiplicity compiler and all-order shelf stabilization; atlas indexed.
+221. 117, 2026-12-23: [Fermat cyclotomic Vandermonde](https://github.com/eliottcassidy2000/math/commit/45d6ceca48bd107c8e8d4c731301faa00e9b48ac). Pinned heading only; exact Fermat norm dichotomy and CRT selector; atlas indexed.
