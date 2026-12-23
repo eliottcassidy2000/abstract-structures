@@ -3,7 +3,7 @@
 Pinned source snapshot: a9d52cd52f439085d5bcb306a8c318cd258878e9, inventoried 223 numbered directories on Dec 23 2026. The user requested continuing reading, including proof techniques and archive connections. A directory listing is not a proof review. The public notes are working research; a source claim, independent theorem, finite replay, and an actual formal build are separate statuses. Mathematical and defensive security-proof material is the focus; we are not developing applied attacks on protections. No other agent's reading is treated as mine.
 
 ## Circular lap (requested 2026-12-23)
-Start: 000172. Completed this lap: 127/223. Next: 000076. Order increments numerically, wraps after 000222 to 000000.
+Start: 000172. Completed this lap: 128/223. Next: 000077. Order increments numerically, wraps after 000222 to 000000.
 
 - 000172: [local parity versus PSD thresholds](https://github.com/eliottcassidy2000/math/blob/c6ebbc95f8eaca4a1864efd8502feec28c9556ea/research/shannon-crypto-notes-172-tournament-parity-local-vs-psd-threshold.md). Read intro, prelim, setup, bluff, squares, lifting and algebraic sections; surveyed compiler/switching/masking/decoys. Mathematical transfer, not independent formal build.
 
@@ -287,6 +287,8 @@ Start: 000172. Completed this lap: 127/223. Next: 000076. Order increments numer
 - 000074 — [eight-clause perfect cover seven-variable rigidity](https://github.com/eliottcassidy2000/math/commit/1632ce9328df395698e1c13e3804808396be4cfb); source overview, exact finite cover theorem.
 
 - 000075 — [general maximal-variable subcube partition tree rigidity](https://github.com/eliottcassidy2000/math/commit/dc0526b1f5865cdce5c9d2707111819394509e70); source overview, exact all-depth theorem.
+
+- 000076 — [Latin square universal abelianization incidence torsion](https://github.com/eliottcassidy2000/math/commit/00ff92f45685c6557b91ef8f43ff932a5f06bb73); source overview, exact integral theorem.
 
 ## Completed mathematical transfer
 
