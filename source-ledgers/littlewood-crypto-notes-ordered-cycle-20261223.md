@@ -2,7 +2,7 @@
 
 Pinned [source](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes), 223 directories 000–222. Random start 183; advance through 222, wrap to 000, finish after 182. Rows are dedicated completed sessions, separate from the earlier reading ledger. Full reading, partial reading, and safe scope assessments distinguished.
 
-Completed 61/223; next 021.
+Completed 62/223; next 022.
 
 | Session | Source | Reading and result |
 |---:|---|---|
@@ -127,3 +127,5 @@ Completed 61/223; next 021.
 | 60 | 019 walking out of minicrypt | Manifest-only scope; [independent prime-power critical torsion law](https://github.com/eliottcassidy2000/math/commit/b5f87ea0c23e6c95d835a2c618714b13958a94ce). |
 
 | 61 | 020 unconditional PKE | Manifest-only scope; [independent three-wise label support and affine four-circuit law](https://github.com/eliottcassidy2000/math/commit/79f169e01d779e58f75f0d2d8bc7e50fe0bb4950). |
+
+| 62 | 021 ShannonKEM | Manifest-only scope; [eventual prime-power critical Smith-height shift](https://github.com/eliottcassidy2000/math/commit/b58f195e5f73b499a6bc78225031c52a8c41c844). |
