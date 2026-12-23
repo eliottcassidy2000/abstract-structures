@@ -1,0 +1,3 @@
+# Mixed-radix comparator coefficient barrier
+
+[Proof](https://github.com/eliottcassidy2000/math/commit/42ecf5914968dcd082a53bce8d95f3a42d2d7984). A single sound threshold comparing mixed-radix difference digits needs cap product of earlier radices; any OR of sound thresholds needs cap (first radix−1) times remaining earlier radices, achieved with two. Named prefix states escape this specific restriction. Bridges: metric-lift transitive scoring, Chan–Pak reversed carry selector, lexicographic C3/Paley7 substitution; Littlewood balance radius is a separate edge-edit measure. No general proof-complexity conclusion.
