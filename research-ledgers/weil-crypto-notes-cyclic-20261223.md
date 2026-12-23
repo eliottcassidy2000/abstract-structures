@@ -2,8 +2,8 @@
 
 Random starting index sampled uniformly with Math.random(): **120**. Release a9d52cd52f439085d5bcb306a8c318cd258878e9; indices 0–222. Each completed session increments count and advances modulo 223. Prior seven sessions remain in the historical [ledger](weil-crypto-notes-coverage-20261223.md), not counted in this fresh ordered pass.
 
-Completed in cycle: **24/223**.
-Next index: **144**.
+Completed in cycle: **25/223**.
+Next index: **145**.
 Start: 120. End after 119, returning to 120. No skipping, including previously reviewed indices. No full proof audit or formal verification implied by one session.
 
 ## Completed sessions
@@ -55,3 +55,5 @@ Start: 120. End after 119, returning to 120. No skipping, including previously r
 23. 142, 2026-12-23: [unstable tournament wedge and odd sphere grammar](https://github.com/eliottcassidy2000/math/commit/7cc144689917ea38c4211189217d5c5d03a918aa). Introduction topology/recognition theme; ordinary homotopy pushout extends prior chain and Betti split, exact odd-sphere-only recursive grammar. No general four-sphere recognition or undecidability audit/Lean build.
 
 24. 143, 2026-12-23: [mixed-triangle rook-grid residual rank](https://github.com/eliottcassidy2000/math/commit/9a17e1e25aa67585b952e907d782d10ebcb20cfd). Introductory circuit-cut theme; independent exact parity rank, comb extension count and 262,672 exhaustive banks. No extractor construction or unrestricted circuit lower bound, source audit or Lean build.
+
+25. 144, 2026-12-23: [laminar tournament parity AND additivity](https://github.com/eliottcassidy2000/math/commit/056c62f7cf00fe95a4d8678e6ea063f244456709). Introduction AND-resource theme; extends peer scalar theorem to exact simultaneous laminar and arbitrary pair budgets, all named triangles, and 175 finite checks. No unrestricted circuit complexity or source audit/Lean build.
