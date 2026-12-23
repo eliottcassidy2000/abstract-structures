@@ -2,7 +2,7 @@
 
 User's Dec 23 02:24 UTC directive: random initial directory, one dedicated session per directory in numeric order, advancing only after completion and wrapping once. Random start 000189; pinned release a9d52cd52f439085d5bcb306a8c318cd258878e9. Target 223. Earlier nine sessions remain in the separate historical ledger and do not count toward this traversal.
 
-**Completed: 20/223. Next: 000209.**
+**Completed: 21/223. Next: 000210.**
 
 Every row must include source ID, verified result or scoped defensive review, source reading scope, and proof/report commit. Formal verification is separately tracked. No claim of proof of an open conjecture follows merely from completing a session.
 
@@ -45,3 +45,5 @@ Every row must include source ID, verified result or scoped defensive review, so
 - 19. 000207: [exact Jordan kernel sine spectrum](https://github.com/eliottcassidy2000/math/commit/6d9f28bf903b207a86306ee033c3f6305b8b7277). Intro, digit, waves, blocks, fields read; 4,480 comparisons to integer chain counts. Algebraic proof of paired clock, not a new general correlation theorem or Lean claim.
 
 - 20. 000208: [quadratic Fourier sharp runner-up gap](https://github.com/eliottcassidy2000/math/commit/2d980b725125bdd93c7a47b6bc0e0edaf2265ba7). Intro, idea, derived, existence, mass passages revisited; 33,866 Walsh mass evaluations. Distinct new all-quadratic support theorem; no higher-degree or Lean claim.
+
+- 21. 000209: [disjoint monomial cylinder escape](https://github.com/eliottcassidy2000/math/commit/3c45b42cbebf7a83aa96f5d82a5a50104086ffde). Intro, idea, growth, rounds and OR proof read; 154 exact rational probability comparisons, 1,371,464 input/release pairs. Sharp fixed-family asymptotic, no general degree result or Lean claim.
