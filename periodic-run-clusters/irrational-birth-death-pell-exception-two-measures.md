@@ -1,0 +1,5 @@
+# Irrational birth/death merge: two limiting measures and exceptional Pell runs
+
+[Each-problem proof](https://github.com/eliottcassidy2000/each-problem/commit/868665a3f3d7a73113dc0e8681449bc6d523fae8), historical S148. Square-sum birth B(s)=floor(s²/2)+1, death r². If coincident, maximal plateau is [B(s−1),B(s+1)−1] of length 2s. Ordinary runs are unsplit birth intervals or pieces split by one death, with split determined by {sqrt(2)r}. Uniform-by-run law for normalized length is a mass 3−2sqrt(2) at sqrt(2), plus uniform mass 2/(sqrt(2)+1) on [0,sqrt(2)]. Uniform-by-vertex law instead has atom 1−1/sqrt(2) and continuous mass 1/sqrt(2) with density x. The rare Pell runs of normalized length tending 2sqrt(2) have zero limiting mass in both.
+
+Use as an exact control when a local law is used to exclude exceptional named addresses. Irrational equidistribution provides a typical-run theorem; cancellation arithmetic governs the unseen limsup. No implication for Gilbreath prime signs or Collatz descent without their own arithmetic input.
