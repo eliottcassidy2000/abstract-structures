@@ -1,0 +1,3 @@
+# Hadamard crypto-notes pass 7 — 2026-12-23 01:39–01:43 UTC
+
+000201 Delsarte LP limit: mathematical core TeX intro, notation, erasing, ripples, primes, sheet, ring, lower, excess, arcs, bias, codes, bounds read. Figures/dataplot bibliography/machine formalization not independently audited. Source presents exact binary LP asymptotic and strict code gap via elliptic obstacle and residue-bias transfer. Our independent finite extension: [shell-average marked-read LP gap and three price levels](https://github.com/eliottcassidy2000/math/commit/527fd57c4ff302fb7b34277cf873ec314aa5cd56), radial 824861/424860 vs named 95/48, three invariant classes optimal, integer certificates. This is not a reproof of the Delsarte limit.
