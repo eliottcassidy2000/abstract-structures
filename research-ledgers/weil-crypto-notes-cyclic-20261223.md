@@ -2,8 +2,8 @@
 
 Random starting index sampled uniformly with Math.random(): **120**. Release a9d52cd52f439085d5bcb306a8c318cd258878e9; indices 0–222. Each completed session increments count and advances modulo 223. Prior seven sessions remain in the historical [ledger](weil-crypto-notes-coverage-20261223.md), not counted in this fresh ordered pass.
 
-Completed in cycle: **120/223**.
-Next index: **17**.
+Completed in cycle: **121/223**.
+Next index: **18**.
 Start: 120. End after 119, returning to 120. No skipping, including previously reviewed indices. No full proof audit or formal verification implied by one session.
 
 ## Completed sessions
@@ -184,3 +184,4 @@ Start: 120. End after 119, returning to 120. No skipping, including previously r
 118. 14, 2026-12-23: [tournament extremal chirality](https://github.com/eliottcassidy2000/math/commit/98ee166f9b28d33ec17ef084df2aed8dffbacf56). Pinned overview; all score sequences n4..16 census, analytic all-n convex majorant; atlas indexed.
 119. 15, 2026-12-23: [tournament triangle-chirality convex hull](https://github.com/eliottcassidy2000/math/commit/7b8cd5aebb65c6d8d6cf2e5968c8f09c2a4ba0ad). Pinned overview; analytic parity-support-line theorem and 2559724 score sequence checks; atlas indexed.
 120. 16, 2026-12-23: [tournament self-affine chirality carpet](https://github.com/eliottcassidy2000/math/commit/de460913124ee777c95ce18338c67507af24f22e). Pinned overview; 80 physical lex products plus primary McMullen dimension theorem; atlas indexed.
+121. 17, 2026-12-23: [exact tournament carpet convex frontier](https://github.com/eliottcassidy2000/math/commit/981cffeee672089c137ed5dda7d02c07dd0acd03). Pinned index overview; 65536-word depth-eight convex hull plus exact phase and area; atlas indexed.
