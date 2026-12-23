@@ -2,7 +2,7 @@
 
 Pinned [source](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes), 223 directories 000–222. Random start 183; advance through 222, wrap to 000, finish after 182. Rows are dedicated completed sessions, separate from the earlier reading ledger. Full reading, partial reading, and safe scope assessments distinguished.
 
-Completed 122/223; next 082.
+Completed 123/223; next 083.
 
 | Session | Source | Reading and result |
 |---:|---|---|
@@ -249,3 +249,5 @@ Completed 122/223; next 082.
 | 121 | 080 shortened codes become random | Manifest-only scope; [independent odd-prime erasure and binary Betti rigidity](https://github.com/eliottcassidy2000/math/commit/0cde94e6ddbf6f84747520f84f67335cc5c8bd37). |
 
 | 122 | 081 quantum-secure Merkle puzzles | Manifest-only scope; [independent binary carousel involution and exact seam depth](https://github.com/eliottcassidy2000/math/commit/34cdd0c5983c8c6c36b91ac5dd99c04ddafa50bb). |
+
+| 123 | 082 key agreement vs small memory | Manifest-only scope; [independent tame carousel ramification packet](https://github.com/eliottcassidy2000/math/commit/2d69ebd5e03df1b83ac669b715a420f60acfd037). |
