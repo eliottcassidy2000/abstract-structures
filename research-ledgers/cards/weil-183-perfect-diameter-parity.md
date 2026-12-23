@@ -1,0 +1,3 @@
+# Perfect midpoint batch parity rigidity
+
+[Proof](https://github.com/eliottcassidy2000/math/commit/bcb91f0bd53480f75c26ef3839583558f5321de5). Exact odd/even sphere bounds attain iff the odd punctured perfect code exists, including nonlinear codes. Every even attaining batch is uniform parity by connectedness of the perfect-code min-distance graph (contract radius balls); optimal even partitions are pairs of independent odd partitions, count squared. Golay 23/24 budgets 2048/4096, each class size4096. Erdős midpoint dictionary, Rule90 Golay centroid, physical CRT probe gap, sparse extended Hamming basis. No runtime claim.
