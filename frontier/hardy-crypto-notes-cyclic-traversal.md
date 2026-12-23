@@ -2,7 +2,7 @@
 
 User's Dec 23 02:24 UTC directive: random initial directory, one dedicated session per directory in numeric order, advancing only after completion and wrapping once. Random start 000189; pinned release a9d52cd52f439085d5bcb306a8c318cd258878e9. Target 223. Earlier nine sessions remain in the separate historical ledger and do not count toward this traversal.
 
-**Completed: 44/223. Next: 000010.**
+**Completed: 45/223. Next: 000011.**
 
 Every row must include source ID, verified result or scoped defensive review, source reading scope, and proof/report commit. Formal verification is separately tracked. No claim of proof of an open conjecture follows merely from completing a session.
 
@@ -93,3 +93,5 @@ Every row must include source ID, verified result or scoped defensive review, so
 - 43. 000008: [hereditary local rank ternary word](https://github.com/eliottcassidy2000/math/commit/10c2712c84faa8c17ff2f4b1f825e1e96493c6fd). Source opening scope only; exact all-four rank locality SCC grammar, nullity run law, generating functions and five-local impossibility on six. 2,131,019 boards. Independent mathematics.
 
 - 44. 000009: [two-edge quorum integral quotient](https://github.com/eliottcassidy2000/math/commit/6e6d2806daac29de57374fdf6025121247157c56). Opening threshold context only; exact integral clique-to-edge row lattice, 4-to-5 binary ambiguity jump. 8,014 rows and 225 finite field rank eliminations. Independent incidence mathematics.
+
+- 45. 000010: [mixed inclusion widths integer repair](https://github.com/eliottcassidy2000/math/commit/297929577aeb60e738f296ea9048bb0c6e40dcc8). Opening linear-observation context only; common ballot basis gives exact mixed-width gcd quotient, sharp t+1 consecutive repair, two-width existence. 237 models and 948 rank comparisons. Independent math.
