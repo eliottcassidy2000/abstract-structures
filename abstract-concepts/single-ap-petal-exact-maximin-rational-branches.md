@@ -1,0 +1,2 @@
+# Single deleted AP petal → exact maximum
+Tail hole r≥n/2: core peaks 1/r and falls at inverse-residue owner j. If outsider w is not multiple of r it attains the peak; else M=max(1/n,(w/r)/(w+J)). Early hole: exact tent min(2rε,1/r-jε), and directional first crossing against the outsider at peak phase θ gives ρ−λ(ρ±|θ|)/(w+λ). Since w exceeds both slopes this is valid at all heights. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/47ebed7ac501b52bc526d026dc36f6ba4164981f).
