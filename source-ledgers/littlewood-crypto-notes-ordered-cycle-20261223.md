@@ -2,7 +2,7 @@
 
 Pinned [source](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes), 223 directories 000–222. Random start 183; advance through 222, wrap to 000, finish after 182. Rows are dedicated completed sessions, separate from the earlier reading ledger. Full reading, partial reading, and safe scope assessments distinguished.
 
-Completed 85/223; next 045.
+Completed 86/223; next 046.
 
 | Session | Source | Reading and result |
 |---:|---|---|
@@ -175,3 +175,5 @@ Completed 85/223; next 045.
 | 84 | 043 variable-density LPN | Manifest-only scope; [independent elliptic Rule90 spectral split census](https://github.com/eliottcassidy2000/math/commit/5e2d0f8662cd9a5de317cc3274e8fd8a3ce24236). |
 
 | 85 | 044 decoding hardness cipher | Manifest-only scope; [independent genus-two four-copy Rule90 moment law](https://github.com/eliottcassidy2000/math/commit/52a4e218d5babcb6eaa453ef380e88bb9ff464a9). |
+
+| 86 | 045 white-box key hiding | Manifest-only scope; [independent all-copy Rule90 reciprocal trace fair-limit bound](https://github.com/eliottcassidy2000/math/commit/173fae186726f1cec8fe46973ad17b55dc38da97). |
