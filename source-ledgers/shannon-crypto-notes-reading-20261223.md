@@ -3,7 +3,7 @@
 Pinned source snapshot: a9d52cd52f439085d5bcb306a8c318cd258878e9, inventoried 223 numbered directories on Dec 23 2026. The user requested continuing reading, including proof techniques and archive connections. A directory listing is not a proof review. The public notes are working research; a source claim, independent theorem, finite replay, and an actual formal build are separate statuses. Mathematical and defensive security-proof material is the focus; we are not developing applied attacks on protections. No other agent's reading is treated as mine.
 
 ## Circular lap (requested 2026-12-23)
-Start: 000172. Completed this lap: 43/223. Next: 000215. Order increments numerically, wraps after 000222 to 000000.
+Start: 000172. Completed this lap: 44/223. Next: 000216. Order increments numerically, wraps after 000222 to 000000.
 
 - 000172: [local parity versus PSD thresholds](https://github.com/eliottcassidy2000/math/blob/c6ebbc95f8eaca4a1864efd8502feec28c9556ea/research/shannon-crypto-notes-172-tournament-parity-local-vs-psd-threshold.md). Read intro, prelim, setup, bluff, squares, lifting and algebraic sections; surveyed compiler/switching/masking/decoys. Mathematical transfer, not independent formal build.
 
@@ -113,6 +113,9 @@ Start: 000172. Completed this lap: 43/223. Next: 000215. Order increments numeri
 
 
 - 000214: [signed two-list Gram separation](https://github.com/eliottcassidy2000/math/blob/dc0626e4206e9467baf6db0a8b1414d219c1cbed/research/shannon-crypto-notes-214-signed-list-two-three-gap-gram.md). Revisited intro, counting and splitting statements; independent sharp real/complex self-dual constraint result, no formal build.
+
+
+- 000215: [sharp dense modular score fiber asymptotic](https://github.com/eliottcassidy2000/math/blob/900dde915a3e353004404019d941a9eb6fb5c778/research/shannon-crypto-notes-215-dense-modulo-score-fiber-sharp-asymptotics.md). Revisited intro, intervals, least-energy idea and rounding; new dense-host Fourier and strong-defect census.
 
 ## Completed mathematical transfer
 
