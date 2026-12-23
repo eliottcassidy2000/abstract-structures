@@ -2,8 +2,8 @@
 
 Random starting index sampled uniformly with Math.random(): **120**. Release a9d52cd52f439085d5bcb306a8c318cd258878e9; indices 0–222. Each completed session increments count and advances modulo 223. Prior seven sessions remain in the historical [ledger](weil-crypto-notes-coverage-20261223.md), not counted in this fresh ordered pass.
 
-Completed in cycle: **88/223**.
-Next index: **208**.
+Completed in cycle: **89/223**.
+Next index: **209**.
 Start: 120. End after 119, returning to 120. No skipping, including previously reviewed indices. No full proof audit or formal verification implied by one session.
 
 ## Completed sessions
@@ -152,3 +152,4 @@ Start: 120. End after 119, returning to 120. No skipping, including previously r
 86. 205, 2026-12-23: [sharp affine line/parabola fault budgets](https://github.com/eliottcassidy2000/math/commit/a061da8c49e6227f4d00aa3e6f98a5ca6a6b267b). Read pinned README; sharp minimal collinear and target-ray-capped robust affine interpolation budgets, 19376 direct triple checks. Fixed-bank only, not general LCC result.
 87. 206, 2026-12-23: [robust single-axis triangle holonomy obstruction](https://github.com/eliottcassidy2000/math/commit/d9645f9c5516baa324c71322523cd98c1ab10691). Read pinned README; sharp Gallai axis bound and near-single-axis disjoint triangle budget, 15692 finite gauges. Restricted incidence model only.
 88. 207, 2026-12-23: [exact binomial residue Bayes profile](https://github.com/eliottcassidy2000/math/commit/fa60595569b012fd5667c440bba117f694270656). Read pinned README; finite optimal nearest-center modular prediction and critical Gaussian/Fourier profile, 15309 checks. Symmetric read only, not general polynomial bound.
+89. 208, 2026-12-23: [arbitrary quadratic-slice sharp weighted noise radius](https://github.com/eliottcassidy2000/math/commit/09ca5066b6fd186441e286638fcc4da313d46e14). Read pinned README; exact all-multiplexer anisotropic threshold extends older common gate, 4,210,960 exact control pairs and 530 algebraic expressions. Restricted polynomial family only.
