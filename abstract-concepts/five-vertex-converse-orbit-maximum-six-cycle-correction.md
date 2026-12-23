@@ -1,0 +1,5 @@
+# Five-vertex converse orbit maximum and six-cycle correction
+
+Exact: among n>=4, ordinary unlabeled tournament self-converse classes / pairwise-converse orbits uniquely maximal at five vertices: 8 fixed, 2 pairs, ratio4; ten merged nodes. Signed Burnside at z=-1 permits cycles of length2 mod4 with optional single fixed vertex. The matching chart dominates and one length6 cycle replacing three transpositions is the first asymptotic correction. Its relative correction is twice the ordinary3-cycle count correction. [Proof](https://github.com/eliottcassidy2000/math/commit/9097c20c435c10183be6a2f4e4bc5048fbcc216c).
+
+Companion [graded Cayley/Krawtchouk theorem](https://github.com/eliottcassidy2000/math/commit/824e53ca5fb0d6779927719da6759427e3e47d7c): odd moment deviations detect transpositions at scale2^-n; even deviations distinguish 3-cycle and double-transposition at scale4^-n. Named roots: Burnside symmetry clock, Pfaffian matching, hypergraph cycle ports, hidden fourth moments. No equivalence asserted between the ordinary class statistic and arbitrary marked tilings or Chan–Pak.
