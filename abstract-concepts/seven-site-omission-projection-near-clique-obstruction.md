@@ -1,0 +1,7 @@
+# Seven-site omission projection: exact near-clique obstruction
+
+[Proof and executable certificate](https://github.com/eliottcassidy2000/math/commit/c32df0bc8622ee024be90a6b81766809be86394c)
+
+For a seven-site triple palette of maximum incidence ten, the selector exists iff every six-site restriction omits at least two of its twenty triangles. All positive cases contain one of three four-mono witness orbits in their omission bank. Fix one omission link up to its six-label permutations and project every eligible witness to a forbidden two/three-triple tail. Only 138 links qualify; 3,684 branch nodes and 69 terminal charts, all supported on one almost-full omitted star. Three unrooted forbidden types: K6+isolated point, K6 minus a face+isolated point, or K6 minus a face+one triangle attaching the seventh site to two of its missing-face vertices. Labeled counts 7+140+420=567, unique low-incidence site. This independently advances the concurrent max-nine seven-site closure to exact max-ten classification, but not arbitrary pinned collars or unrestricted #151.
+
+Archive roots: [square-graceful transport](https://github.com/eliottcassidy2000/math/commit/9bc638d59439ffefc94d2b82cc8940a273c4bb94), [Dedekind E2 residual](https://github.com/eliottcassidy2000/math/commit/0f62a92fe91106e8a2e5cfcbacea22591cfc024f), [seven-point anticomplementary simplex sphere](https://github.com/eliottcassidy2000/math/commit/2c707d746b6638a3bdd973cc749ef05f585e1334).
