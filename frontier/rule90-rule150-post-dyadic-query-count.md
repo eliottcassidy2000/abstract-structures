@@ -1,0 +1,9 @@
+# Exact query count at the optimal Rule 90/150 radius just after a dyadic time
+
+On the infinite binary line let A=X+X^(-1), B=1+A and observe the two rows at the same time h+1, h=2^k. The optimal symmetric radius is h-1 in each row. Within those two windows the central recovery XOR is unique and needs exactly h Rule 90 sites and (4h-(-1)^k)/3 Rule 150 sites. Allowing larger windows may alter the optimal query count; this note does not assert a global sparse-query optimum.
+
+The inverse of (1+B)^(h+1) modulo B^(h+1) is sum_{j=0}^{h-1}B^j=(1+B)^(h-1)=A^(h-1), by the no-carry rule. The other coefficient is B^(h-1). The recovery equation is particularly simple: A^(2h)+B^(2h)=1. Any two Laurent coefficient pairs realizing the same target differ in the first row by B^(h+1)Q and in the second by A^(h+1)Q for a common Laurent polynomial Q, by coprimality. If Q is nonzero, the first difference has span at least 2(h+1), which cannot fit in radius h-1. Therefore no decoder using a strict subset of these support sites is possible: any exact decoder on linear observations yields an XOR decoder on the same sites.
+
+The first row has h sites because all binomial coefficients of (1+X^2)^(h-1) are odd. For the second row, after a shift its support is that of (1+X^h+X^(2h))/(1+X+X^2), of degree 2h-2. Write c_i=1 when i>=0 and i=0,1 mod 3, else 0, using (1+X)/(1+X^3). The coefficient is c_i+c_(i-h) for 0<=i<=2h-2. If h=3r+1, the first h coefficients have weight 2r+1 and the remaining h-1 weight 2r. If h=3r+2 the respective weights are 2r+2 and 2r+1. This proves the asserted formula. Any erasure of one of the listed sites prevents exact recovery with these same radius bounds, even if all the other sites are observed.
+
+The one-site XOR at time h thus jumps to exactly (7h-(-1)^k)/3 required sites at time h+1, within the respective optimal windows. This is a local additive CA result, not a prime-gap or integer absolute-difference result.
