@@ -212,7 +212,7 @@ Source pinned release: [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github
 - 000202-random-codes-optimal-list-decoding: inventory only; not read
 - 000203-tanner-codes-constant-rate: README, idea.tex, rate.tex, distance.tex main mathematical proof read, twists.tex mathematical overview; independent asymmetric bound and local overlap proved; appendices and Lean not rerun
 - 000204-testable-codes-log-redundancy: inventory only; not read
-- 000205-three-query-lcc-bound: inventory only; not read
+- 000205-three-query-lcc-bound: README, sums.tex, examples.tex and linear.tex mathematical finite-field entropy/potential proof read; projective short-bank blocking theorem; remaining proof branches and Lean pending
 - 000206-real-ldc-superpolynomial-length: inventory only; not read
 - 000207-mod-three-correlation-bound: inventory only; not read
 - 000208-polynomial-fourier-growth: inventory only; not read
@@ -254,3 +254,6 @@ Dedicated 203 pass: formal-translation series, excess slope control, cover inter
 
 ### 01:51 UTC update
 218 finite-field follow-up: [sharp p−2 exception bound](https://github.com/eliottcassidy2000/math/commit/a807cf2c9f576ee4d5d87aa64948342ab816d483) replaces peer's quadratic bound on long-core p-plane covers. Independent elementary squarefree-product span growth argument, with p≥5 sharp via shifted comb columns; p=3 no full-support exceptions. Exact p=7 multiset census 1,700,11739,11403,2856,189,0. This is a follow-up to already-read 218, not another distinct-directory pass.
+
+### 01:54 UTC update
+205 dedicated mathematical proof-level pass and extension: [linear order threshold q≥3d−3 and dual-hyperoval cubic exception](https://github.com/eliottcassidy2000/math/commit/4cdb7a00810339c2970da747be32100cefe10c3b). Improves concurrent quadratic cutoff, recovers q=5,d=3; F4,d=3 exception distinguishes short from global blocking. Nine newly covered mathematical directories this broader interval (141,168,203,205,210,212,214,217,218), with scope marked separately.
