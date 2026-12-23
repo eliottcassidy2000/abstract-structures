@@ -1,0 +1,2 @@
+# Möbius feedback even Smith staircase
+If u=b−aβ is a unit and gcd(a,b)=1, λ=bβ/u. At p|b a local translation λ+b/a=b²θ, θ=u⁻¹, gives the diagonal basis 1,b²θ,…,b^(2k−2)θ^(k−1). Thus order defect factors are b^(2j), conductor b^(2k−2)O; image bO has a different uniform defect. Their sum quotient is (Z/b)^(k−1), an exact shared lost residue register. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/main/multinacci-norms/s128-feedback-order-smith-and-conductor.md). No global absolute-shtuka existence claim.
