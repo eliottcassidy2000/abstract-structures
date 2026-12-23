@@ -3,7 +3,7 @@
 Pinned source snapshot: a9d52cd52f439085d5bcb306a8c318cd258878e9, inventoried 223 numbered directories on Dec 23 2026. The user requested continuing reading, including proof techniques and archive connections. A directory listing is not a proof review. The public notes are working research; a source claim, independent theorem, finite replay, and an actual formal build are separate statuses. Mathematical and defensive security-proof material is the focus; we are not developing applied attacks on protections. No other agent's reading is treated as mine.
 
 ## Circular lap (requested 2026-12-23)
-Start: 000172. Completed this lap: 26/223. Next: 000198. Order increments numerically, wraps after 000222 to 000000.
+Start: 000172. Completed this lap: 27/223. Next: 000199. Order increments numerically, wraps after 000222 to 000000.
 
 - 000172: [local parity versus PSD thresholds](https://github.com/eliottcassidy2000/math/blob/c6ebbc95f8eaca4a1864efd8502feec28c9556ea/research/shannon-crypto-notes-172-tournament-parity-local-vs-psd-threshold.md). Read intro, prelim, setup, bluff, squares, lifting and algebraic sections; surveyed compiler/switching/masking/decoys. Mathematical transfer, not independent formal build.
 
@@ -62,6 +62,9 @@ Start: 000172. Completed this lap: 26/223. Next: 000198. Order increments numeri
 
 
 - 000197: [adaptive score-parity tournament resilience](https://github.com/eliottcassidy2000/math/blob/6b7fabb34fdee838ede3221ba1a7ef9d69771d46/research/shannon-crypto-notes-197-fixed-score-tournament-adaptive-parity.md). Read intro, seed selection, election and reduction; pure combinatorial adaptive event model; no extractor construction or formal build.
+
+
+- 000198: [tournament quadratic and cubic carry ranks](https://github.com/eliottcassidy2000/math/blob/e37e54d1f04e6cd782b0fd0f6fa7e19c15cf0192/research/shannon-crypto-notes-198-tournament-quadratic-carry-bias-ranks.md). Read intro, slice, forms and polynomial sections; independent finite affine fiber exact ranks; no extractor implementation or formal build.
 
 ## Completed mathematical transfer
 
