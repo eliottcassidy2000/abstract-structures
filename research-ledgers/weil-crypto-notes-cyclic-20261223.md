@@ -2,8 +2,8 @@
 
 Random starting index sampled uniformly with Math.random(): **120**. Release a9d52cd52f439085d5bcb306a8c318cd258878e9; indices 0–222. Each completed session increments count and advances modulo 223. Prior seven sessions remain in the historical [ledger](weil-crypto-notes-coverage-20261223.md), not counted in this fresh ordered pass.
 
-Completed in cycle: **185/223**.
-Next index: **82**.
+Completed in cycle: **186/223**.
+Next index: **83**.
 Start: 120. End after 119, returning to 120. No skipping, including previously reviewed indices. No full proof audit or formal verification implied by one session.
 
 ## Completed sessions
@@ -249,3 +249,4 @@ Start: 120. End after 119, returning to 120. No skipping, including previously r
 183. 79, 2026-12-23: [OR robust pin-bank annealed and quenched entropy](https://github.com/eliottcassidy2000/math/commit/834f330aa6a84e2340be94321372ac7223d29b39). Pinned heading only; exact biased polynomial, uniform fair CLT and rigorous entropy separation; atlas indexed.
 184. 80, 2026-12-23: [rare-color robust pin-bank Poisson volume](https://github.com/eliottcassidy2000/math/commit/c3eb06e7900b611c30a7659176577bba3cf3cf7f). Pinned heading only; exact local golden ratio penalty, aggregate rare log CLT and joint capacity law; atlas indexed.
 185. 81, 2026-12-23: [conference rank-two exact deck distance and square Paley support](https://github.com/eliottcassidy2000/math/commit/3bcbb8b8ed4765271facf301175c3b2e34a54106). Pinned heading only; exact distance, one-vector finite tests, Reed–Muller support exclusion; atlas indexed.
+186. 82, 2026-12-23: [Paley square mixed moments and directional support bound](https://github.com/eliottcassidy2000/math/commit/52343a4aa53f0e3acc3789718566da8300529c88). Pinned heading only; exact Frobenius tensor coefficients and stronger support inequality; atlas indexed.
