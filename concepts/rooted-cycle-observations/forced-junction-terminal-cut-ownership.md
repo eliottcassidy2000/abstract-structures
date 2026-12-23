@@ -1,0 +1,3 @@
+# Forced junction vs terminal rooted path ownership
+
+In a cut-vertex 2-arc-strong tournament, terminal SCC feasibility equals all incoming/outgoing subset cuts plus the named root contacts >=2. A forced cross-component junction occurs iff consecutive middle SCCs are both singleton. Internal terminal path intersections are separate. Root census sizes3..6 finds one positive rooted type at6; order10 splits 40 junction classes +1 endpoint class, the latter with two cut vertices exchanged by converse. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/7cc3a7b813706b0d44819bd3116c7856158f10c7).
