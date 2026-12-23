@@ -3,7 +3,7 @@
 Pinned source snapshot: a9d52cd52f439085d5bcb306a8c318cd258878e9, inventoried 223 numbered directories on Dec 23 2026. The user requested continuing reading, including proof techniques and archive connections. A directory listing is not a proof review. The public notes are working research; a source claim, independent theorem, finite replay, and an actual formal build are separate statuses. Mathematical and defensive security-proof material is the focus; we are not developing applied attacks on protections. No other agent's reading is treated as mine.
 
 ## Circular lap (requested 2026-12-23)
-Start: 000172. Completed this lap: 208/223. Next: 000157. Order increments numerically, wraps after 000222 to 000000.
+Start: 000172. Completed this lap: 209/223. Next: 000158. Order increments numerically, wraps after 000222 to 000000.
 
 - 000172: [local parity versus PSD thresholds](https://github.com/eliottcassidy2000/math/blob/c6ebbc95f8eaca4a1864efd8502feec28c9556ea/research/shannon-crypto-notes-172-tournament-parity-local-vs-psd-threshold.md). Read intro, prelim, setup, bluff, squares, lifting and algebraic sections; surveyed compiler/switching/masking/decoys. Mathematical transfer, not independent formal build.
 
@@ -449,6 +449,8 @@ Start: 000172. Completed this lap: 208/223. Next: 000157. Order increments numer
 - 000155: [Ordered path union Ferrers capacity](https://github.com/eliottcassidy2000/math/commit/05f9e577449c6edfe82773d490541bf46b55c931).
 
 - 000156: [Mutual prediction tournament trees](https://github.com/eliottcassidy2000/math/commit/503bcde600762966f633a20f80cccc3ef3620b71).
+
+- 000157: [Norm code named error-span rank gap](https://github.com/eliottcassidy2000/math/commit/e33e0dde819d3b42ec5f22aee04615f607447be3).
 
 ## Completed mathematical transfer
 
