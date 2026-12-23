@@ -2,8 +2,8 @@
 
 Random starting index sampled uniformly with Math.random(): **120**. Release a9d52cd52f439085d5bcb306a8c318cd258878e9; indices 0–222. Each completed session increments count and advances modulo 223. Prior seven sessions remain in the historical [ledger](weil-crypto-notes-coverage-20261223.md), not counted in this fresh ordered pass.
 
-Completed in cycle: **19/223**.
-Next index: **139**.
+Completed in cycle: **20/223**.
+Next index: **140**.
 Start: 120. End after 119, returning to 120. No skipping, including previously reviewed indices. No full proof audit or formal verification implied by one session.
 
 ## Completed sessions
@@ -45,3 +45,5 @@ Start: 120. End after 119, returning to 120. No skipping, including previously r
 18. 137, 2026-12-23: [tournament transitivity exact Fourier degree](https://github.com/eliottcassidy2000/math/commit/48f902e7ae42a14cf9e3cdc8e4da4550a6cc1bf9). Introductory adaptivity theme only; independent Boolean tournament predicate, top matching complement support, positive face census and small query-depth replay. 33,866 exact Fourier checks. No hash-collision reduction or PH result, source audit or Lean build.
 
 19. 138, 2026-12-23: [graphic cut polynomial twins](https://github.com/eliottcassidy2000/math/commit/88f0fde58424d0eaad90d94f366a0b37d8b81fa6). Overview abstract coordinate-invariant idea only; independent smallest connected graph witness, different tree counts despite same degrees and cut/cycle polynomials, exact 6-vertex census and subdivision theorem. No cryptographic test or source audit/Lean build.
+
+20. 139, 2026-12-23: [joint star/triangle cancellation-free XOR cost](https://github.com/eliottcassidy2000/math/commit/88d802bf07b7b88b7f189a08da5c220897dae119). Introduction gate-resource theme; exact restricted circuit bound via global wedge packing and 24,450 checked assignments. No general circuit lower bound, PH result, source audit or Lean build.
