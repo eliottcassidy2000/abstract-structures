@@ -1,0 +1,2 @@
+# Crosscap versus handle signed transport capacity
+Modify the coordinate transports by diagonal coordinate bits to obtain a minimal generating basis of commuting involutive pairs. Full transport over wedges of either surface type and circles has exact mod2 rank threshold2n. On nonorientable surface total-space orientation is a separate linear character on index translations; either orientation achieved at threshold. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/fb544dcf1366ffe6a7c5a29dc1ccd64dafe51d28).
