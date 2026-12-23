@@ -2,7 +2,7 @@
 
 Pinned [source](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes), 223 directories 000–222. Random start 183; advance through 222, wrap to 000, finish after 182. Rows are dedicated completed sessions, separate from the earlier reading ledger. Full reading, partial reading, and safe scope assessments distinguished.
 
-Completed 19/223; next 202.
+Completed 20/223; next 203.
 
 | Session | Source | Reading and result |
 |---:|---|---|
@@ -43,3 +43,5 @@ Completed 19/223; next 202.
 | 18 | 200 adaptive coin flipping | Scope-limited posterior martingale mathematics, no attack development; [exact simplex monomial tariff](https://github.com/eliottcassidy2000/math/commit/5db3a41e4357357862e3c180c186dbdad05b1437). |
 
 | 19 | 201 Delsarte LP | Partial: notation, bounds, bias read; [exact affine-shore frequency transfer](https://github.com/eliottcassidy2000/math/commit/14bb628ef23f4809a62aa1b7993d6cd176ee6c77). |
+
+| 20 | 202 random codes | Partial: position and code read; [sharp flag-tree coincidence tariff](https://github.com/eliottcassidy2000/math/commit/6a9f292b079ac493574de61650922aa76e0ea1a6), abstract marked tree. |
