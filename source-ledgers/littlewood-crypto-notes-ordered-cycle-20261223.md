@@ -2,7 +2,7 @@
 
 Pinned [source](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes), 223 directories 000–222. Random start 183; advance through 222, wrap to 000, finish after 182. Rows are dedicated completed sessions, separate from the earlier reading ledger. Full reading, partial reading, and safe scope assessments distinguished.
 
-Completed 159/223; next 119.
+Completed 160/223; next 120.
 
 | Session | Source | Reading and result |
 |---:|---|---|
@@ -323,3 +323,5 @@ Completed 159/223; next 119.
 | 158 | 117 two weak make one strong | Manifest-only scope; [independent cyclic7 all-depth Smith law including ramified7 seam](https://github.com/eliottcassidy2000/math/commit/5798aae5a339397ed10424c80497a99e03640500). |
 
 | 159 | 118 secret sharing superlinear shares | Manifest-only scope; [independent prime-support separation and adjacent13 Smith seam](https://github.com/eliottcassidy2000/math/commit/d6304231a3f37c3d09f54407549b635909ffe405). |
+
+| 160 | 119 low degree dealers exponential shares | Manifest-only scope; [independent all-Paley no nontrivial tight cuts and odd-shore deficit](https://github.com/eliottcassidy2000/math/commit/529739766615e60ae3561de2c5e4d87af2153a5e). |
