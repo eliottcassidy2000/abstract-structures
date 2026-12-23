@@ -1,0 +1,3 @@
+# Tournament edge-shift primitive periods
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/722ca3aac644ff6a52768604ec97d02d9da1e165/research/shannon-crypto-notes-181-tournament-primitive-shift-periods.md). Strong tournaments on 3 vertices have only period 3; on 4 vertices have 3,4,6,7 and every >=9; on >=5 have every >=3. Strong four-vertex first-return words have lengths 3,3,4, and length 8 is forced square, while a 5-cycle supplies primitive 8 through concatenation with a triangle. To achieve every least period >=2, one added reverse arc suffices for n>=4, but n=3 requires two additions. This meets the source 181's stated sufficient hypothesis only after repair, not shift equivalence itself.
