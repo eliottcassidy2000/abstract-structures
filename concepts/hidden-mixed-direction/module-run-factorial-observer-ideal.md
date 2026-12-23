@@ -1,0 +1,2 @@
+# Module-run factorial observer ideal
+In any one-hole substitution, internal exterior blocks between j B-runs can be freely permuted. Thus every context coefficient is divisible by (j−1)!. A matched U/V shell attains that coefficient exactly and yields a unit-triangular complete observer. The exact integral context ideal is gcd (j−1)!F_B(j). This separates rational recovery from local integral divisibility; [proof](https://github.com/eliottcassidy2000/each-problem/commit/bda9ac7f2c1bb8a96fb3d5fab3d5524be30c496e).
