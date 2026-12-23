@@ -2,8 +2,8 @@
 
 Random starting index sampled uniformly with Math.random(): **120**. Release a9d52cd52f439085d5bcb306a8c318cd258878e9; indices 0–222. Each completed session increments count and advances modulo 223. Prior seven sessions remain in the historical [ledger](weil-crypto-notes-coverage-20261223.md), not counted in this fresh ordered pass.
 
-Completed in cycle: **40/223**.
-Next index: **160**.
+Completed in cycle: **41/223**.
+Next index: **161**.
 Start: 120. End after 119, returning to 120. No skipping, including previously reviewed indices. No full proof audit or formal verification implied by one session.
 
 ## Completed sessions
@@ -87,3 +87,5 @@ Start: 120. End after 119, returning to 120. No skipping, including previously r
 39. 158, 2026-12-23: [three-moment prime-power splitting range](https://github.com/eliottcassidy2000/math/commit/693334f1ead60b9f420b68a63768251e499b4352). Full README read; exact joint third checksum range at unit quadratic coefficient, with critical repeated-root square gate, 1,067,155 pairs and 2,488 unit slices checked. No general range avoidance or source proof/Lean audit.
 
 40. 159, 2026-12-23: [weighted skew rank repair and generic Smith depth](https://github.com/eliottcassidy2000/math/commit/9cb9f8428ab130ef0b91ef0040111a0787d70e0a). Full README read; exact complementary-Pfaffian matching tariff, 32,768-board census, 600 weighted tests (115,200 subsets); generic paired Smith depth. No general rank-method barrier proof or source Lean audit.
+
+41. 160, 2026-12-23: [optimal recycled scalar interpolation banks](https://github.com/eliottcassidy2000/math/commit/4b9fa825af6d812f56bedfa7d905020c0add894d). Full README read; exact degree-box support budget and reciprocal-affine equality classification, finite-field count and saturated-coordinate product rule; 701,981 supports and 8,472 linear systems. No actual circuit speedup, source theorem or Lean audit.
