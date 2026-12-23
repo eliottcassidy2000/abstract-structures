@@ -265,7 +265,7 @@ Dedicated 203 pass: formal-translation series, excess slope control, cover inter
 [Exact all-prime digit stripe and weighted ternary extension](https://github.com/eliottcassidy2000/math/commit/fe6b933084f8c7b8ffc7ff5a338428e5e2dbc506): rank telescoping and Lucas carry plus lower-digit construction; arbitrary integer weighted ternary unit normalization sharp, prime five weighted counterexample. Scope exact agreement not mixed-characteristic correlation.
 
 ## Random-start sequential cycle (owner correction, Dec 23)
-Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw: **000209**. Order: 209 → 210 → … → 222 → 000 → … → 208. Count: **146/223**; next: **000117**. Prior passes are retained above but do not count for this new traversal. Each completed pass gets a dated proof link and advances one slot.
+Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw: **000209**. Order: 209 → 210 → … → 222 → 000 → … → 208. Count: **147/223**; next: **000117**. Prior passes are retained above but do not count for this new traversal. Each completed pass gets a dated proof link and advances one slot.
 
 - Cycle 1/223: 000209 — [heterogeneous spread support growth](https://github.com/eliottcassidy2000/math/commit/5eb70e15cce4134fac4708e04643313440d85a7a). Exact completed pass; next 000210.
 
@@ -558,3 +558,5 @@ Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw:
 145. 000130 — Maximal Ducci orientation reverses at most at first step; sharp conjugate height law now unrestricted. [Proof](https://github.com/eliottcassidy2000/math/commit/79a417d8948269e31798ece953e782cfe8106b8a).
 
 146. 000131 — Mixed Ducci fixed separable sign height exact by compositum conjugate lattice; strict nonseparable gain at 5×9, equal-width no gain. [Proof](https://github.com/eliottcassidy2000/math/commit/00d42acac68cc9519d7fb18df6bd3aba0c7aefdb).
+
+147. 000132 — All shared-field semisimple tensor height via exact prime-cover, conjugate norm and conductor cleanup. [Proof](https://github.com/eliottcassidy2000/math/commit/c0f0d2ade0733ed1605aa13331bc3f6d9d6bbc7d).
