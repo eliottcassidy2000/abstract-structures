@@ -2,7 +2,7 @@
 
 Pinned [source](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes), 223 directories 000–222. Random start 183; advance through 222, wrap to 000, finish after 182. Rows are dedicated completed sessions, separate from the earlier reading ledger. Full reading, partial reading, and safe scope assessments distinguished.
 
-Completed 52/223; next 012.
+Completed 53/223; next 013.
 
 | Session | Source | Reading and result |
 |---:|---|---|
@@ -109,3 +109,5 @@ Completed 52/223; next 012.
 | 51 | 010 single framework | Manifest-only scope, 222 model cue; [sharp subprobability normalization gluing defect](https://github.com/eliottcassidy2000/math/commit/47d69192a7018febdb5271079f04ecb45d4b3c10). |
 
 | 52 | 011 Bitcoin upgrade | Manifest-only scope; [independent carousel activation core law](https://github.com/eliottcassidy2000/math/commit/3c639e769b7b214031254df57334d314f0e5052c). |
+
+| 53 | 012 PQ Zcash | Manifest-only scope; [independent Legendre/Paley marked-triangle moment law](https://github.com/eliottcassidy2000/math/commit/4e376f878e87e7f98057e6e7d4b184d2d02ab6db). |
