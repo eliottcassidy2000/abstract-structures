@@ -1,0 +1,7 @@
+# Finite subspace entropy Gram: Möbius and Grassmannian positivity
+
+For all subspaces of F_q^n, any overlap kernel F(dim intersection) has incidence congruence Z diag(a_dim W) Z^t for q-binomial coefficients F(d)=sum [d choose r]_q a_r. Hence positivity is equivalent to all a_r nonnegative. Linear entropy has coefficients product_{j=1}^{r-1}(1-q^j), alternating sign, and exactly one zero. Exponential kernels q^{s dim intersection} have positive parameter set discrete s=0,...,n-2 and continuous s>=n-1. Exact optimal absolute and relative approximate repair by scaled line incidence are given in [full proof](https://github.com/eliottcassidy2000/math/commit/5be13cda1c6d19e68d5fd44964ed652f03f08642).
+
+Even restricting to equal rank d does not remove the obstruction: harmonic incidence levels j<=min(d,n-d) have alternating eigenvalue signs (constant positive), multiplicities [n j]-[n j-1]. Positivity iff min(d,n-d)<=1 for d>=1. [Grassmannian sign theorem and complete eigenvalue formula](https://github.com/eliottcassidy2000/math/commit/e7ba70a3c6c369c22178602c7715350df75c6e6d).
+
+Compare [Gaussian rank inversion](common-gaussian-rank-trace-inversion.md), [balanced-clock spectral deletion](balanced-clock-spectral-compression-deletion-guarantee.md), [cyclic projective seams](cyclic-frobenius-marks-and-integral-projective-seams.md). This is an exact finite model of the distinction between a nonlinear entropy read and positive covariance; source absolute-shtuka existence or arithmetic positivity does not follow.
