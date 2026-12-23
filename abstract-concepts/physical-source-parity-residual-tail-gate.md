@@ -1,0 +1,3 @@
+# Physical-source parity / residual tail gate
+
+Carrier: actual tournament rooted state (L,W,e,J), with source H=L+J+W(2^k−1). Preserve named L,W and Hamilton parity; exact odd H,J imply L≡W, hence F=3L−W+J always odd. Transition 01 adds 2J to F; arbitrarily long compensation can never reach an even target. [Proof](https://github.com/eliottcassidy2000/math/commit/6b70cd6a2b352fdb1ab3a2a53693f5ba00c6f3d6). Low-state endpoint classifications further exclude all effective tails beyond two for the named TT3 return. Different from unconstrained integer states and periodic-word exclusion. No universal coverage claim.
