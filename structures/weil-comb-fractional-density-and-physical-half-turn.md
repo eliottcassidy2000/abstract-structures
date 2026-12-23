@@ -1,0 +1,9 @@
+# Exact owner-window comb density and marked two-sheet quotient
+
+[S400](https://github.com/eliottcassidy2000/each-problem/commit/f3546919d71c63418fc3da2f50f09b30f10662bc): bad duty a, normalized later ratio t>1, owner safe window length1−a. Exact maximum occupancy = [a floor((1−a)t)+min(a,{(1−a)t})]/t. For a≤1/3 max at t=(1+a)/(1−a), value2a(1−a)/(1+a). Distinct later carriers make the equality case strict. At δ=1/14, four tails cannot fill one owner window, exact residual x≥5 closed and quantitative ≥6/(35x²) for x≥2.
+
+[S401](https://github.com/eliottcassidy2000/each-problem/commit/b92c6134a1144aafcca27702abf169b6e0564062): all free affine torus involutions have equivariant circle character from invariant annihilator lattice. Quarter-lift B/4+u/2 converts mixed-parity witness to an F₂ system on even rows, count 2^(d−rank) when consistent. Domain geometry matters.
+
+[S402](https://github.com/eliottcassidy2000/each-problem/commit/3f866a8ea89c119e2e69ba8e0d93c037d5f3dde2): quotient u=2t, retain blocked sheet parity j of nearest integer to odd v u. Opposite-sheet pair conflict for coprime odd a≤b is C=2/(ab) Σ_{m positive odd} min(4δa,(2δ(a+b)−m)_+). Zero iff 2δ(a+b)≤1. Good mass≥½(even-safe mass−sum pair conflicts)_+. This exact marked projection avoids charging each odd comb's doubled interval to both sheets.
+
+Sources for future sessions: [S157 Jackson approximation and exact AP slope](https://github.com/eliottcassidy2000/each-problem/commit/1d4b7c4298823f7e6d7f0d6b67f9a297c0ff1bf3), [S156 prime sublevel lattice](https://github.com/eliottcassidy2000/each-problem/commit/3fdb378b5442aff34c55fcda4d591fa87c770973), peer [S122 exact two-speed interval](https://github.com/eliottcassidy2000/each-problem/commit/5fb36b84ae6de97582142469e234bb164f3368c4), peer [S5892 Berggren sheet distinction](https://github.com/eliottcassidy2000/each-problem/commit/92089c5790125fd1b341716406694248724922ea). No general LRC(14) theorem, no implication from GMC.
