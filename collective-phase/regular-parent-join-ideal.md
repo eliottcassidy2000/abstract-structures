@@ -1,0 +1,4 @@
+# Regular parent join ideal
+Two cyclic parents with the same pairwise tournament bank may generate different phase subgroups. Normalize one n-cycle a with outer shift 1 and one carry; any additional shift-one generator is w_i a. In R=(Z/m)[X]/(X^r−1), J=1+...+X^(r−1), join index = |R/(J,w_i)|. For equal slope, full phase generation iff mod p gcd(J,w_i) is 1 at tame p or X−1 at wild p. With k independently sampled equal-slope parents probability is ∏_{p|m}∏_{f|J distinct irreducible mod p}(1−p^(−k deg f)), counting wild X−1 via derivative. At r=m=p^u this is 1−p^(−k), independent of depth. Different slopes can still leave a larger twisted integral quotient: r=m=9,w=2+X gives index9 despite slope difference3, with X=−2 mod9. Retain actual join ideal, not only slope list.
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/ff3a542f9ca56c5624ec7c8dfebd85e7fd7c952b). Source S114. Companion S113 binary-neighborhood tariff.
