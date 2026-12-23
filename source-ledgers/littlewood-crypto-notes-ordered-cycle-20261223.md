@@ -2,7 +2,7 @@
 
 Pinned [source](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes), 223 directories 000–222. Random start 183; advance through 222, wrap to 000, finish after 182. Rows are dedicated completed sessions, separate from the earlier reading ledger. Full reading, partial reading, and safe scope assessments distinguished.
 
-Completed 49/223; next 009.
+Completed 50/223; next 010.
 
 | Session | Source | Reading and result |
 |---:|---|---|
@@ -103,3 +103,5 @@ Completed 49/223; next 009.
 | 48 | 007 verified ML-DSA | Manifest-only scope; [sharp rectangular polynomial two-erasure bank](https://github.com/eliottcassidy2000/math/commit/06e736f9f4ce4f4f4a651b534b65857a5637ecb1). |
 
 | 49 | 008 threshold MPC | Manifest-only scope; [pairwise-independent label carrier threshold](https://github.com/eliottcassidy2000/math/commit/ef0657726e8e19f925bdf511f4fdead8f48df46f). |
+
+| 50 | 009 hash-based PPSS | Manifest-only scope; [centered collision moment equals graph flow count](https://github.com/eliottcassidy2000/math/commit/5384602aaaf52693edbf8d3a3cac5c558c861b4a). |
