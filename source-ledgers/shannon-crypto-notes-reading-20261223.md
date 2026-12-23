@@ -3,7 +3,7 @@
 Pinned source snapshot: a9d52cd52f439085d5bcb306a8c318cd258878e9, inventoried 223 numbered directories on Dec 23 2026. The user requested continuing reading, including proof techniques and archive connections. A directory listing is not a proof review. The public notes are working research; a source claim, independent theorem, finite replay, and an actual formal build are separate statuses. Mathematical and defensive security-proof material is the focus; we are not developing applied attacks on protections. No other agent's reading is treated as mine.
 
 ## Circular lap (requested 2026-12-23)
-Start: 000172. Completed this lap: 87/223. Next: 000036. Order increments numerically, wraps after 000222 to 000000.
+Start: 000172. Completed this lap: 88/223. Next: 000037. Order increments numerically, wraps after 000222 to 000000.
 
 - 000172: [local parity versus PSD thresholds](https://github.com/eliottcassidy2000/math/blob/c6ebbc95f8eaca4a1864efd8502feec28c9556ea/research/shannon-crypto-notes-172-tournament-parity-local-vs-psd-threshold.md). Read intro, prelim, setup, bluff, squares, lifting and algebraic sections; surveyed compiler/switching/masking/decoys. Mathematical transfer, not independent formal build.
 
@@ -206,6 +206,8 @@ Start: 000172. Completed this lap: 87/223. Next: 000036. Order increments numeri
 - 000034: [registered endpoint bisection](https://github.com/eliottcassidy2000/math/commit/8bff754e99cf8b544eb7175621a73e50434d8f8b), source README overview, independent numerical witness-search theorem.
 
 - 000035: [four-triple even configuration Poisson](https://github.com/eliottcassidy2000/math/commit/14e6c2f409b43e50e077e3fc4945b663a6368160), source README overview, independent random-hypergraph theorem.
+
+- 000036: [rare Boolean affine-flat equality overlap](https://github.com/eliottcassidy2000/math/commit/5357e112472a2cbf288a213918fc0175ae8c7c16), source README overview, classical Boolean degree plus joint affine geometry.
 
 ## Completed mathematical transfer
 
