@@ -2,7 +2,7 @@
 
 Pinned [source](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes), 223 directories 000–222. Random start 183; advance through 222, wrap to 000, finish after 182. Rows are dedicated completed sessions, separate from the earlier reading ledger. Full reading, partial reading, and safe scope assessments distinguished.
 
-Completed 203/223; next 163.
+Completed 204/223; next 164.
 
 | Session | Source | Reading and result |
 |---:|---|---|
@@ -411,3 +411,5 @@ Completed 203/223; next 163.
 | 202 | 000161-shallow-functions-sums-of-products | Manifest-only scope; [independent optimal arbitrary-erasure round-robin chart budget](https://github.com/eliottcassidy2000/math/commit/43a18cd61a40d3726bfcd10f6bf36fdf224ab44e). |
 
 | 203 | 000162-ram-time-in-less-space | Manifest-only scope; [independent exact tournament round-robin whole-chart distance](https://github.com/eliottcassidy2000/math/commit/2469cb74e672638680cd80e443cd01339ef19f38). |
+
+| 204 | 000163-sat-time-space-lower-bound | Manifest-only scope; [independent exact two-sided tournament derivative square hole](https://github.com/eliottcassidy2000/math/commit/14f5577da484cd1ebf484fddfe1f2a0d159d22c9). |
