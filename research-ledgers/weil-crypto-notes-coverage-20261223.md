@@ -14,6 +14,10 @@ Pinned public release [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.
 
 [Odd-degree carry optimum and Hilbert cycle seams](https://github.com/eliottcassidy2000/math/commit/141de4b5662354c7c5b7613eb47685967dc6e944): all odd-degree graphs have exact joint affine second-carry agreement, attained by centered score digits. K4=24, K3,3=102, Petersen=1968, K6=2640. One-quadric exact homology plus tree and disjoint-cycle cactus Hilbert polynomials. Read proof-level selected Lean modules listed in the result. No formal build. The first reading pass combined 214 and 218 into one session; for the owner's new minimum of 223 distinct sessions, at least one of those directories needs a separate return visit. Session 2 was 207. This is 3 distinct sessions, 4 directories with substantive reading; do not count inventory as completion.
 
+## Dedicated session 4: note 208 (Dec 23 01:37–01:40 UTC)
+
+[Sharp heterogeneous quadratic Fourier support law](https://github.com/eliottcassidy2000/math/commit/e10b979acd9af8bd99d55c5903b03a2de898de19): exact maximum weighted affine enumerator at fixed dimension and number of active coordinates, proof by information set and weighted Hölder; quadratic Boolean radius sqrt(2)-1 and sharp uniform redundancy gap; cut/boundary noise law for odd-degree centered carry products. 28,832 exact comparisons. General stability/Lean build pending. Four research sessions, five directories with substantive reading, first two combined (214/218); keep full distinct-session target.
+
 ## Coverage directory
 
 - [000000-readme](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000000-readme): Inventoried; substantive review pending.
@@ -224,7 +228,7 @@ Pinned public release [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.
 - [000205-three-query-lcc-bound](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000205-three-query-lcc-bound): Inventoried; substantive review pending.
 - [000206-real-ldc-superpolynomial-length](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000206-real-ldc-superpolynomial-length): Inventoried; substantive review pending.
 - [000207-mod-three-correlation-bound](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000207-mod-three-correlation-bound): Mathematical text §§1–7 read (rank staircase, weighted digit, Fourier blending, Jordan chain and parity). Independent sunflower/K4 transfer verified; Lean and code not reviewed/run.
-- [000208-polynomial-fourier-growth](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000208-polynomial-fourier-growth): Inventoried; substantive review pending.
+- [000208-polynomial-fourier-growth](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000208-polynomial-fourier-growth): Dedicated mathematical session completed. README, central charge, mass roof/conclusion, polynomial noisy parity equivalence and radius formal modules read. Remaining proof files and Lean build pending.
 - [000209-or-probabilistic-degree-real](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000209-or-probabilistic-degree-real): Inventoried; substantive review pending.
 - [000210-gowers-u4-polynomial-inverse](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000210-gowers-u4-polynomial-inverse): Inventoried; substantive review pending.
 - [000211-partition-rank-vs-analytic-rank](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000211-partition-rank-vs-analytic-rank): Inventoried; substantive review pending.
