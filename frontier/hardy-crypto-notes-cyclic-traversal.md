@@ -2,7 +2,7 @@
 
 User's Dec 23 02:24 UTC directive: random initial directory, one dedicated session per directory in numeric order, advancing only after completion and wrapping once. Random start 000189; pinned release a9d52cd52f439085d5bcb306a8c318cd258878e9. Target 223. Earlier nine sessions remain in the separate historical ledger and do not count toward this traversal.
 
-**Completed: 211/223. Next: 000177.**
+**Completed: 212/223. Next: 000178.**
 
 Every row must include source ID, verified result or scoped defensive review, source reading scope, and proof/report commit. Formal verification is separately tracked. No claim of proof of an open conjecture follows merely from completing a session.
 
@@ -286,3 +286,4 @@ Every row must include source ID, verified result or scoped defensive review, so
 209. 000174 — [q-ary grid Ramanujan cutoff](https://github.com/eliottcassidy2000/math/commit/bf86c315faed0d951a9ebd3bb536b546ba72782d); Exact spectral and tree formulas; q=2 bank impossible.
 210. 000175 — [Grid modular Gram Jordan collapse](https://github.com/eliottcassidy2000/math/commit/767e07e5e99e75e7bb5033020423819e4ef1b288); All incidence Smith factors one; exact modular Jordan recurrence.
 211. 000176 — [Complete sub-double parity weight spectrum](https://github.com/eliottcassidy2000/math/commit/fa0b2eb0baeb55a5b55256c7f12f8cb973b3f2e5); Every strict-subdouble word is one box or XOR of two.
+212. 000177 — [Nonbinary parity low-weight spectrum](https://github.com/eliottcassidy2000/math/commit/92f4de8b5503f6816e02b5dd5a4f038cbd90c3f6); Exact cancellation/noncancellation produces one additional odd weight.
