@@ -2,7 +2,7 @@
 
 User's Dec 23 02:24 UTC directive: random initial directory, one dedicated session per directory in numeric order, advancing only after completion and wrapping once. Random start 000189; pinned release a9d52cd52f439085d5bcb306a8c318cd258878e9. Target 223. Earlier nine sessions remain in the separate historical ledger and do not count toward this traversal.
 
-**Completed: 184/223. Next: 000150.**
+**Completed: 185/223. Next: 000151.**
 
 Every row must include source ID, verified result or scoped defensive review, source reading scope, and proof/report commit. Formal verification is separately tracked. No claim of proof of an open conjecture follows merely from completing a session.
 
@@ -259,3 +259,4 @@ Every row must include source ID, verified result or scoped defensive review, so
 182. 000147 — [Andrica monotone cubic tent](https://github.com/eliottcassidy2000/math/commit/13671e23059bc6e9149b0ee044be962ef2214ac8); exact square derivative, tariff 4π/3, one-sided finite-band coefficient .23 conditionally suffices.
 183. 000148 — [Monotone cosine-autocorrelation Andrica kernel](https://github.com/eliottcassidy2000/math/commit/f288ac6dc7ad14640bf5c9587324c79dcaba8ad2); exact Si(π) tariff, one-sided finite-band coefficient .24 sufficient conditionally.
 184. 000149 — [Two-mode fractional Rayleigh Andrica](https://github.com/eliottcassidy2000/math/commit/64835c91890f2b7cc9f37961aaa133c7eae74f3b); exact Si/Ci energy matrix, rational b=1/24, conditional finite-band coefficient .242.
+185. 000150 — [Five-mode signed Rayleigh Andrica](https://github.com/eliottcassidy2000/math/commit/8841bebe93ef08a2bb29e4da01b1854a94b91f64); all-mode exact matrix, V<4.014, tail coefficient <6.5, conditional gate .2455.
