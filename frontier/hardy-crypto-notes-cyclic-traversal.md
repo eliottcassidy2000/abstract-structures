@@ -2,7 +2,7 @@
 
 User's Dec 23 02:24 UTC directive: random initial directory, one dedicated session per directory in numeric order, advancing only after completion and wrapping once. Random start 000189; pinned release a9d52cd52f439085d5bcb306a8c318cd258878e9. Target 223. Earlier nine sessions remain in the separate historical ledger and do not count toward this traversal.
 
-**Completed: 49/223. Next: 000015.**
+**Completed: 50/223. Next: 000016.**
 
 Every row must include source ID, verified result or scoped defensive review, source reading scope, and proof/report commit. Formal verification is separately tracked. No claim of proof of an open conjecture follows merely from completing a session.
 
@@ -103,3 +103,5 @@ Every row must include source ID, verified result or scoped defensive review, so
 - 48. 000013: [group cut-code critical-window law](https://github.com/eliottcassidy2000/math/commit/fbe45f14c88774ce4db8ef10aca74cd9efc0a970). Opening random-output context only; exact heterogeneous palette chi-square, weak-bias TV Gaussian limit and quadratic signal. 750 models and 84,870 translation orbits. Independent graph probability.
 
 - 49. 000014: [mixed-degree Boolean layer stride index](https://github.com/eliottcassidy2000/math/commit/21d393ad6baa808c0efc495543fc0301a9214075). Opening comparison context only; exact all-degree unimodular blocks, stride index and characteristic rank. 403 models, 1,209 rank comparisons. Independent polynomial algebra.
+
+- 50. 000015: [Jordan noisy time-read distance](https://github.com/eliottcassidy2000/math/commit/4638f467e88fdb04a1f13b943198cfbdb96a591f). Opening machine-observation context only; exact Lucas-digit support law, sharp binary distance and noisy threshold for unipotent Jordan chain. 47 models, 165,036 codewords. Independent dynamics.
