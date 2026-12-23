@@ -3,7 +3,7 @@
 Pinned source snapshot: a9d52cd52f439085d5bcb306a8c318cd258878e9, inventoried 223 numbered directories on Dec 23 2026. The user requested continuing reading, including proof techniques and archive connections. A directory listing is not a proof review. The public notes are working research; a source claim, independent theorem, finite replay, and an actual formal build are separate statuses. Mathematical and defensive security-proof material is the focus; we are not developing applied attacks on protections. No other agent's reading is treated as mine.
 
 ## Circular lap (requested 2026-12-23)
-Start: 000172. Completed this lap: 172/223. Next: 000121. Order increments numerically, wraps after 000222 to 000000.
+Start: 000172. Completed this lap: 173/223. Next: 000122. Order increments numerically, wraps after 000222 to 000000.
 
 - 000172: [local parity versus PSD thresholds](https://github.com/eliottcassidy2000/math/blob/c6ebbc95f8eaca4a1864efd8502feec28c9556ea/research/shannon-crypto-notes-172-tournament-parity-local-vs-psd-threshold.md). Read intro, prelim, setup, bluff, squares, lifting and algebraic sections; surveyed compiler/switching/masking/decoys. Mathematical transfer, not independent formal build.
 
@@ -377,6 +377,8 @@ Start: 000172. Completed this lap: 172/223. Next: 000121. Order increments numer
 - 000119: [Affine seed common observer span compression](https://github.com/eliottcassidy2000/math/commit/57617bf3794a7d2edefd9a46266217ca1d74c1f2).
 
 - 000120: [Complement-omission exact lift depth](https://github.com/eliottcassidy2000/math/commit/c52b0780740a11ce4a3d14eca04c8e2d008f0cb9).
+
+- 000121: [Tensor threshold exact pair intersection and tree correction](https://github.com/eliottcassidy2000/math/commit/6304f45764dce74337eb80e56dd799e3aa46ad87).
 
 ## Completed mathematical transfer
 
