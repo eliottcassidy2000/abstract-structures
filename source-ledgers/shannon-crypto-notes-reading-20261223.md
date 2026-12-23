@@ -3,7 +3,7 @@
 Pinned source snapshot: a9d52cd52f439085d5bcb306a8c318cd258878e9, inventoried 223 numbered directories on Dec 23 2026. The user requested continuing reading, including proof techniques and archive connections. A directory listing is not a proof review. The public notes are working research; a source claim, independent theorem, finite replay, and an actual formal build are separate statuses. Mathematical and defensive security-proof material is the focus; we are not developing applied attacks on protections. No other agent's reading is treated as mine.
 
 ## Circular lap (requested 2026-12-23)
-Start: 000172. Completed this lap: 195/223. Next: 000144. Order increments numerically, wraps after 000222 to 000000.
+Start: 000172. Completed this lap: 196/223. Next: 000145. Order increments numerically, wraps after 000222 to 000000.
 
 - 000172: [local parity versus PSD thresholds](https://github.com/eliottcassidy2000/math/blob/c6ebbc95f8eaca4a1864efd8502feec28c9556ea/research/shannon-crypto-notes-172-tournament-parity-local-vs-psd-threshold.md). Read intro, prelim, setup, bluff, squares, lifting and algebraic sections; surveyed compiler/switching/masking/decoys. Mathematical transfer, not independent formal build.
 
@@ -423,6 +423,8 @@ Start: 000172. Completed this lap: 195/223. Next: 000144. Order increments numer
 - 000142: [Cyclic dial integral gluing](https://github.com/eliottcassidy2000/math/commit/de06c13b1231c8906201d8ddd25cb6d8053df05d).
 
 - 000143: [Directed cut optimal score pairing](https://github.com/eliottcassidy2000/math/commit/adc82c2e9330379ecdd35e9f90bf94ba53551be4).
+
+- 000144: [Binary chain-ring affine directions](https://github.com/eliottcassidy2000/math/commit/f9b59b5f53b944459c03faae0475e63c2ff0a47c).
 
 ## Completed mathematical transfer
 
