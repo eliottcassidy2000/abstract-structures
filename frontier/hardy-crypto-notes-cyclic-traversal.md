@@ -2,7 +2,7 @@
 
 User's Dec 23 02:24 UTC directive: random initial directory, one dedicated session per directory in numeric order, advancing only after completion and wrapping once. Random start 000189; pinned release a9d52cd52f439085d5bcb306a8c318cd258878e9. Target 223. Earlier nine sessions remain in the separate historical ledger and do not count toward this traversal.
 
-**Completed: 9/223. Next: 000198.**
+**Completed: 10/223. Next: 000199.**
 
 Every row must include source ID, verified result or scoped defensive review, source reading scope, and proof/report commit. Formal verification is separately tracked. No claim of proof of an open conjecture follows merely from completing a session.
 
@@ -23,3 +23,5 @@ Every row must include source ID, verified result or scoped defensive review, so
 - 8. 000196: [exact alternating split-class named-tuple threshold](https://github.com/eliottcassidy2000/math/commit/a42d0507d85424ada7d5b6ce419bdee503066a21). Twisted trace proof, Young levels, mixing/start and whole-group passages read; standard split-character rule independently sourced; 467,004 conjugator/marginal additions. No Lean build.
 
 - 9. 000197: [adaptive affine inconsistency and exact triangle parity discovery](https://github.com/eliottcassidy2000/math/commit/5c6bf844b5dbf0d8f05a5a37c3bdb70bfc0d4c81). Abstract, dependent-event selection, mathematical Boolean voting and probability preliminaries read; standalone graph probability, 78,531 exact adaptive states. No extractor or Lean claim.
+
+- 10. 000198: [common-core leading form rank/bias and exact extremizers](https://github.com/eliottcassidy2000/math/commit/4b2f6cb41e403507e5024fac5b83eda7560d6518). Abstract, introduction, one-slice and exterior rank mathematical passages read; 133,248 pure Boolean truth-table perturbations. No extractor or Lean claim.
