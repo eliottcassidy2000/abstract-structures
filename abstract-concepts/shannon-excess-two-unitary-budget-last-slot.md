@@ -1,0 +1,7 @@
+# Excess-two unitary chart budget / final-slot monotone root
+
+[S141 archive](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session141_metric_aliquot_square_paths_20261102/aliquot_twenty/PROOFS.md) · [arity-144 classification](https://github.com/eliottcassidy2000/each-problem/commit/cc8f77067df1a95247de8d30c60bb0196aadaa80).
+
+If sigma(n)=2n+2 then every nontrivial proper unitary divisor is deficient. For an even source exactly one odd-prime exponent is odd, and both that exponent and prime are 1 mod4. Prefix (N,S) carries D=2N-S>0; adjoining p^e updates D'=D p^e-S sum_{j<e}p^j. Future prime bound S p^r>2N(p-1)^r and final monotone polynomial root D'=-2 give a complete finite search at every fixed tau cap, no integer-height cutoff.
+
+At tau<=144 the only >=3-prime source is 650; entire solution list consists of 650 and dyadic 2^a(2^(a+1)-3) for a=2,3,4,5,8,9,11,13,19,21,23,28. 3,183,794 prefix calls and exact Pratt/composite certificates. The cap 144 is a numerical exploration, not global cutoff. Typed links S114 continuation, S128 conductor, S135 Fermat-prefix code, S131 Ferrers addresses and peer S143 Sierpinski divisor deficit.
