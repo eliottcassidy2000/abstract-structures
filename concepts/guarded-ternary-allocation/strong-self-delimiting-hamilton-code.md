@@ -1,0 +1,2 @@
+# Self-delimiting strong count wrapper
+C3[T,TT_k,1] has H'=2^k(h+R)+(h−R) with R ordered two-path covers. Choose k a power of2 so P=R+2h<2^(k/2); bit length recovers k, negative low field recovers R−h, high field recovers h+R. Original h recovered without sidecar. Bounded backwards-crossing source with c≤2 and O(sqrt n) marked endpoints gives P≤(e+1)e![2(c+1)]^(n−e), logarithmic P=O(n) and wrapper linear size. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/cb23a591a4f75aa12f54ed6222a5b95953d1f2a0).
