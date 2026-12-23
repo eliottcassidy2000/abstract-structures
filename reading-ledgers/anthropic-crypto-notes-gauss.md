@@ -265,7 +265,7 @@ Dedicated 203 pass: formal-translation series, excess slope control, cover inter
 [Exact all-prime digit stripe and weighted ternary extension](https://github.com/eliottcassidy2000/math/commit/fe6b933084f8c7b8ffc7ff5a338428e5e2dbc506): rank telescoping and Lucas carry plus lower-digit construction; arbitrary integer weighted ternary unit normalization sharp, prime five weighted counterexample. Scope exact agreement not mixed-characteristic correlation.
 
 ## Random-start sequential cycle (owner correction, Dec 23)
-Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw: **000209**. Order: 209 → 210 → … → 222 → 000 → … → 208. Count: **176/223**; next: **000117**. Prior passes are retained above but do not count for this new traversal. Each completed pass gets a dated proof link and advances one slot.
+Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw: **000209**. Order: 209 → 210 → … → 222 → 000 → … → 208. Count: **177/223**; next: **000117**. Prior passes are retained above but do not count for this new traversal. Each completed pass gets a dated proof link and advances one slot.
 
 - Cycle 1/223: 000209 — [heterogeneous spread support growth](https://github.com/eliottcassidy2000/math/commit/5eb70e15cce4134fac4708e04643313440d85a7a). Exact completed pass; next 000210.
 
@@ -618,3 +618,5 @@ Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw:
 175. 000160 — Explicit Q=x³+7x²+29x+118 normalized trace /563 restores full matrix period, universal global normalized chart and 3-Smith 1,3,3,81. [Proof](https://github.com/eliottcassidy2000/math/commit/5fbc8eb0bc93198f9908b18e1f3b1b137506dd19).
 
 176. 000161 — Peer ternary two-row obstruction repaired by actual trace1:5 and trace6:47; 14-bank all364 triple deletions primitive, optimal extension to fixed12. [Proof](https://github.com/eliottcassidy2000/math/commit/d93b609e4bfaac2de632a8296b11b0c2fce705c9).
+
+177. 000162 — Global optimal 13-row actual trace bank; all286 triple deletions primitive, shortened Hamming skeleton and odd-prime fiber repairs, punctured Hamming lower. [Proof](https://github.com/eliottcassidy2000/math/commit/8f937a56b7257046058b657b60d8ea1166432e6c).
