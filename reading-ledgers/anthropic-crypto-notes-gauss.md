@@ -265,7 +265,7 @@ Dedicated 203 pass: formal-translation series, excess slope control, cover inter
 [Exact all-prime digit stripe and weighted ternary extension](https://github.com/eliottcassidy2000/math/commit/fe6b933084f8c7b8ffc7ff5a338428e5e2dbc506): rank telescoping and Lucas carry plus lower-digit construction; arbitrary integer weighted ternary unit normalization sharp, prime five weighted counterexample. Scope exact agreement not mixed-characteristic correlation.
 
 ## Random-start sequential cycle (owner correction, Dec 23)
-Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw: **000209**. Order: 209 → 210 → … → 222 → 000 → … → 208. Count: **20/223**; next: **000006**. Prior passes are retained above but do not count for this new traversal. Each completed pass gets a dated proof link and advances one slot.
+Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw: **000209**. Order: 209 → 210 → … → 222 → 000 → … → 208. Count: **21/223**; next: **000007**. Prior passes are retained above but do not count for this new traversal. Each completed pass gets a dated proof link and advances one slot.
 
 - Cycle 1/223: 000209 — [heterogeneous spread support growth](https://github.com/eliottcassidy2000/math/commit/5eb70e15cce4134fac4708e04643313440d85a7a). Exact completed pass; next 000210.
 
@@ -306,3 +306,5 @@ Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw:
 19. 000004 — binary score/curl repair exact zero-sum forest threshold n−m (m≥4), known fiber fixed/adaptive comparison counts; implementation excluded. [Proof](https://github.com/eliottcassidy2000/math/commit/0f944c04166d2d95269384a61bb5521d6adca90a).
 
 20. 000005 — independent circular interval exact Hamming separation budget ceil(kd/2) with physical multiplicities; protocol excluded. [Proof](https://github.com/eliottcassidy2000/math/commit/dd85da311b2285f883968955b9dfa4be59c5907f).
+
+21. 000006 — parity-conditioned tournament cyclic triangle moments, exact first odd/even split; signature methods excluded. [Proof](https://github.com/eliottcassidy2000/math/commit/74d18c4d039983dadb88fc032757c610af5a66b6).
