@@ -265,7 +265,7 @@ Dedicated 203 pass: formal-translation series, excess slope control, cover inter
 [Exact all-prime digit stripe and weighted ternary extension](https://github.com/eliottcassidy2000/math/commit/fe6b933084f8c7b8ffc7ff5a338428e5e2dbc506): rank telescoping and Lucas carry plus lower-digit construction; arbitrary integer weighted ternary unit normalization sharp, prime five weighted counterexample. Scope exact agreement not mixed-characteristic correlation.
 
 ## Random-start sequential cycle (owner correction, Dec 23)
-Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw: **000209**. Order: 209 → 210 → … → 222 → 000 → … → 208. Count: **44/223**; next: **000030**. Prior passes are retained above but do not count for this new traversal. Each completed pass gets a dated proof link and advances one slot.
+Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw: **000209**. Order: 209 → 210 → … → 222 → 000 → … → 208. Count: **45/223**; next: **000031**. Prior passes are retained above but do not count for this new traversal. Each completed pass gets a dated proof link and advances one slot.
 
 - Cycle 1/223: 000209 — [heterogeneous spread support growth](https://github.com/eliottcassidy2000/math/commit/5eb70e15cce4134fac4708e04643313440d85a7a). Exact completed pass; next 000210.
 
@@ -354,3 +354,5 @@ Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw:
 43. 000028 — independent complete characterization of all coherent integral adelic seam CMI profiles; constructive pulse/step/common slope and finite exceptional primes. [Proof](https://github.com/eliottcassidy2000/math/commit/f86167ad04cf3db6377def91cb97b42019cee4ec).
 
 44. 000029 — Coherent seam determinant budget and exact integrated-depth area law. [Proof](https://github.com/eliottcassidy2000/math/commit/b36101f14635469bab0503ed0addcb4d9a47fc04).
+
+45. 000030 — Sharp four-to-five phase graph threshold, full adelic profile language. [Proof](https://github.com/eliottcassidy2000/math/commit/12c80b2dc6bc420cde175ec3e3cb3428b8cf3691).
