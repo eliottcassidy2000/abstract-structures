@@ -1,0 +1,3 @@
+# Short-window exact-period projector repair
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/b38edd41340b430c99f7677aeb321f3261e01da2). At q=p² or p³ with danger window {0,±1}, primitive Ramanujan projection annihilates nonunit columns and leaves within-fiber histogram differences: pP D=p h−fiberSum. The unit total is independently visible at zero; kernel rank is φ(q/p)/2−1. At primes with window {0,±1,±2}, the loss is alternating along even doubling cycles, one mark per cycle. q=31 has no loss, q=41 has two. Physical CRT witnesses preserve every other clock while varying these directions. Scalar energy is strictly less informative than this full vector. Named histogram recovery does not imply LRC.
