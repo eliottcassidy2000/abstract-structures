@@ -2,7 +2,7 @@
 
 User's Dec 23 02:24 UTC directive: random initial directory, one dedicated session per directory in numeric order, advancing only after completion and wrapping once. Random start 000189; pinned release a9d52cd52f439085d5bcb306a8c318cd258878e9. Target 223. Earlier nine sessions remain in the separate historical ledger and do not count toward this traversal.
 
-**Completed: 98/223. Next: 000064.**
+**Completed: 99/223. Next: 000065.**
 
 Every row must include source ID, verified result or scoped defensive review, source reading scope, and proof/report commit. Formal verification is separately tracked. No claim of proof of an open conjecture follows merely from completing a session.
 
@@ -173,3 +173,4 @@ Every row must include source ID, verified result or scoped defensive review, so
 96. 000061 — [Moore cut-coset phase visibility](https://github.com/eliottcassidy2000/math/commit/dc16ae99eab1bc148b7535830971e0939d8d0012); exact condition ∂f∈im L, visible fraction2^-1728 at d57, all low-norm non-Eulerian stars/pendants blind, min nonzero boundary d+1, Petersen 32768 masks. Conditional existence/phase still open.
 97. 000062 — [Minimum visible Moore binary matching geometry](https://github.com/eliottcassidy2000/math/commit/9c2e9da2db8203882994e9a49751e4f4313d76c2); conditional d57 equality has 1653 pair sites and 1539 untouched 28-regular sites with nontrivial spectrum [-8,7]; all 750 HS equality 8-sets leave Heawood. Exact census, existence open.
 98. 000063 — [Moore even-set spectral transfer](https://github.com/eliottcassidy2000/math/commit/e6bd36f8cdd13c1587c4e89416d7e660e778207f); H eigenvalue +7 mult≥76 (independent simultaneous Fermat result), new 1102475≤C5(H)≤2056168. HS exact polynomial checked. Conditional only.
+99. 000064 — [Moore weighted moment body](https://github.com/eliottcassidy2000/math/commit/a3689afdcb4395b6dd860519a4f481c791564f5c); weighted mean−1/2,var d/4 exactly, joint C5/C6 curved moment region, Nemenyi stronger pentagon-only refinement acknowledged. Conditional.
