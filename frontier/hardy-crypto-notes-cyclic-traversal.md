@@ -2,7 +2,7 @@
 
 User's Dec 23 02:24 UTC directive: random initial directory, one dedicated session per directory in numeric order, advancing only after completion and wrapping once. Random start 000189; pinned release a9d52cd52f439085d5bcb306a8c318cd258878e9. Target 223. Earlier nine sessions remain in the separate historical ledger and do not count toward this traversal.
 
-**Completed: 130/223. Next: 000096.**
+**Completed: 131/223. Next: 000097.**
 
 Every row must include source ID, verified result or scoped defensive review, source reading scope, and proof/report commit. Formal verification is separately tracked. No claim of proof of an open conjecture follows merely from completing a session.
 
@@ -205,3 +205,4 @@ Every row must include source ID, verified result or scoped defensive review, so
 128. 000093 — [Logarithmic seam conservation penalty](https://github.com/eliottcassidy2000/math/commit/d2b09ddb9c1dea2edebfedccd0a872554c1ac9d8); sharp leading pi entropy has at least quarter-log deficit, PF diagnostics k≤22.
 129. 000094 — [Unlabelled tournament seam Burnside transfer](https://github.com/eliottcassidy2000/math/commit/70b96cdd5cec3129c93af2918d28f7dddf37cf89); all k orbit-state recurrence, k3 exact cubic cancellation, 200,1050,5600,...
 130. 000095 — [Universal Adams cancellation of tournament orbit states](https://github.com/eliottcassidy2000/math/commit/39652e0bc1eb9152174ba2f2e10989b4934075fe); same p(k) recurrence all unlabelled and labelled, k4 census 534656,4324942,...
+131. 000096 — [Tournament seam theta spectral traces](https://github.com/eliottcassidy2000/math/commit/72c6d8c64777e04ea42be9965866477a52bfa24d); all-power trace q-series, Euler pentagonal third trace, K5 lattice determinant125.
