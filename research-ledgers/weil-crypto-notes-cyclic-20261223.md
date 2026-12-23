@@ -2,8 +2,8 @@
 
 Random starting index sampled uniformly with Math.random(): **120**. Release a9d52cd52f439085d5bcb306a8c318cd258878e9; indices 0–222. Each completed session increments count and advances modulo 223. Prior seven sessions remain in the historical [ledger](weil-crypto-notes-coverage-20261223.md), not counted in this fresh ordered pass.
 
-Completed in cycle: **35/223**.
-Next index: **155**.
+Completed in cycle: **36/223**.
+Next index: **156**.
 Start: 120. End after 119, returning to 120. No skipping, including previously reviewed indices. No full proof audit or formal verification implied by one session.
 
 ## Completed sessions
@@ -77,3 +77,5 @@ Start: 120. End after 119, returning to 120. No skipping, including previously r
 34. 153, 2026-12-23: [low-defect Hall rectangle census](https://github.com/eliottcassidy2000/math/commit/2df24291af288b5051668538aad2d78b897a7be7). Introduction matching theme; exact two-level formulas and low-defect no-isolate Hall-core counts, n5 3,124,550 masks checked. No general monotone circuit or unrestricted #151 proof, source audit or Lean build.
 
 35. 154, 2026-12-23: [matching odd-cut slack cycle-profile Hamming distance](https://github.com/eliottcassidy2000/math/commit/22db31c2212d8a347af4a2e852ebb7c1b8bf4d0e). Introduction matching slack theme; exact full-bank k=3,5 pair and minimum distance with alternating-cycle transfer, 22,800 exact controls. No PSD-rank lower bound or source audit/Lean build.
+
+36. 155, 2026-12-23: [ordered cycle membership trellis width and cost](https://github.com/eliottcassidy2000/math/commit/4d02b8adf68667447bde8f8067f44096f8939679). Introduction branching-program resource theme; exact restricted layered order states/transitions and complete-graph width, 2,131,016 subset-DP states n3…7. No unrestricted branching program lower bound or source audit/Lean build.
