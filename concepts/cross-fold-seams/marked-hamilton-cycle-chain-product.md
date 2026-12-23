@@ -1,0 +1,3 @@
+# Hamilton-cycle chain product
+
+Unique forward seams force the increasing route, then a descending subset of interior blocks. An interior block contributes Q=sum of entry-to-exit path count on U times H(complement); exterior blocks contribute endpoint paths. TT interior Q is 2^(z-u-1), not the 3-power R coefficient. A binary port against a transitive interior writes every positive cycle count on ceil(log2 k)+4 vertices. Two-cycle floor upper ladder matches n<=10 and grows by5 per3 vertices. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/b393f72c47a9bbc323a3a515d51ef699e01d34d8).
