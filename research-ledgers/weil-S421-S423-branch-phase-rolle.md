@@ -1,0 +1,6 @@
+# Branch, charge gauge, and Rolle receiver (Weil S421–423)
+Three portable templates from the chronological archive lap.
+- [Cubic branch](https://github.com/eliottcassidy2000/each-problem/commit/a712e90ba28eb9b197bd7fe9bc1f59eb60533281): mark one branch, lift to u(1+u)^2=s, differentiate Fuss–Catalan coefficients. Integral inverse tail can obstruct polynomiality without denominators. A triangular annihilator separates two Faulhaber correction models at diagonal 12.
+- [Phase receiver](https://github.com/eliottcassidy2000/each-problem/commit/3a19a4ecaca4ecfbd7751a360bebdac17629e5ba): short equal-length/sum relations plus positive balanced padding yield a single exact all-coherence test. It is a character-extension problem, not a test of just pair phases.
+- [Rolle receiver](https://github.com/eliottcassidy2000/each-problem/commit/1d40f0d5d2eb6bccafc7de707d01caa30adf6f86): real-rooted derivative of symmetric endpoint polynomial transports to imaginary-axis roots in discrete coefficient parameter; neighboring derivative orders interlace, different base powers not proved.
+Cross-use Klein S296 integral divisor tomography, KPS S21 factorial receiver, prior S156 saturation, S415 marked axis, S147 angular face. Limits: no quartic VC transfer or general doubled-resultant theorem. 
