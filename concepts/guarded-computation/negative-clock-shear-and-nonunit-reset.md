@@ -1,0 +1,2 @@
+# Negative clock read, shear, nonunit reset
+Finite invertible clock powers allow negative arithmetic reads as positive physical guard words. Two such reads yield upper/lower elementary shears over every odd ring. The singular reset then reaches nonunit scalar registers excluded by the primitive orbit. Remaining states are exactly the cyclic orbit of the reset plane. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/f175e73a2266a69e05f63ab2d11637e050b414d7).
