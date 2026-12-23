@@ -1,0 +1,2 @@
+# Score-conditioned majority and constrained decoder
+Carrier: uniform labelled tournament, fixed two-star mixed-win register R. Exact E[x_ij|s]=(s_i−s_j)E[1/R|s]. Score ordering is free Hamming Bayes yet loses ~half arcs; constrained score flow improvement Θ(n) instead of Θ(n^(3/2)). Hamilton objective separate: H13 five-site plateau cannot reach H15 without H11; ordinal C3 padding yields exact barrier 2·3^k. [Proof and controls](https://github.com/eliottcassidy2000/each-problem/commit/4b497c60049de1f12e48236ae7d8cb17f65aedbb).
