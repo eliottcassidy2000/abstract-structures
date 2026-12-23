@@ -2,7 +2,7 @@
 
 Pinned [source](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes), 223 directories 000–222. Random start 183; advance through 222, wrap to 000, finish after 182. Rows are dedicated completed sessions, separate from the earlier reading ledger. Full reading, partial reading, and safe scope assessments distinguished.
 
-Completed 79/223; next 039.
+Completed 80/223; next 040.
 
 | Session | Source | Reading and result |
 |---:|---|---|
@@ -163,3 +163,5 @@ Completed 79/223; next 039.
 | 78 | 037 dual distance | Manifest-only scope; [independent exterior duality correction and 25-cycle torsion order profile](https://github.com/eliottcassidy2000/math/commit/1edb9f6f35495e672531cf631e9be7d8f22c0eff). Corrected the Tate degree assignments in sessions 76–77; see linked audit. |
 
 | 79 | 038 SPN key recovery | Manifest-only scope; [independent perfect Tate duality and nonsplit nine-cycle extension](https://github.com/eliottcassidy2000/math/commit/c52c158f193e78bc4eab7b33222bf1f80cf30639). |
+
+| 80 | 039 circular shallow cipher | Manifest-only scope; [independent Rule90 complementary trace spectra](https://github.com/eliottcassidy2000/math/commit/2bad734d1065ae416e44786b587c53398d94e93a). |
