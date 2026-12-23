@@ -2,8 +2,8 @@
 
 Random starting index sampled uniformly with Math.random(): **120**. Release a9d52cd52f439085d5bcb306a8c318cd258878e9; indices 0–222. Each completed session increments count and advances modulo 223. Prior seven sessions remain in the historical [ledger](weil-crypto-notes-coverage-20261223.md), not counted in this fresh ordered pass.
 
-Completed in cycle: **97/223**.
-Next index: **217**.
+Completed in cycle: **98/223**.
+Next index: **218**.
 Start: 120. End after 119, returning to 120. No skipping, including previously reviewed indices. No full proof audit or formal verification implied by one session.
 
 ## Completed sessions
@@ -161,3 +161,4 @@ Start: 120. End after 119, returning to 120. No skipping, including previously r
 95. 214, 2026-12-23: [unsigned cycle two-list holonomy](https://github.com/eliottcassidy2000/math/commit/38cbb37c9e985d8ff6577b5bee56380b75acd33f). Read pinned README; exact characteristic-zero/odd mod-four and characteristic-two twist criterion for cycles, 24000 checks. Not general unsigned list theorem.
 96. 215, 2026-12-23: [complete graph discrete modular charge energy radius](https://github.com/eliottcassidy2000/math/commit/5c34a64c994992899a79d137494f6d13b83ddccb). Read pinned README; exact worst min energy and continuous equality divisibility criterion, 138508 residue controls. K_n charge geometry, not general flows.
 97. 216, 2026-12-23: [multicolor coupling odd-transversal gap](https://github.com/eliottcassidy2000/math/commit/27c3f686abbf6b9a51ecb79e22d1ff859d3a3ffa). Read pinned README; exact joint endpoint-marginal disagreement via orientation mixed products, subcubic odd-transversal formula and Petersen case, 12910 graphs. Not cubic bisection bound.
+98. 217, 2026-12-23: [even-crossing face parity certificates](https://github.com/eliottcassidy2000/math/commit/ff36f70abec162505c8a060f3763c1ba6eae7dc2). Read pinned README; every high-dimension face has an entire even-crossing cut and short odd crossing-mask certificate, 2800 controls. No general slicing lower-bound improvement.
