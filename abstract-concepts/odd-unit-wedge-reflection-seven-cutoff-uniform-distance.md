@@ -1,0 +1,5 @@
+# Odd unit half-wedge: finite reflection cutoff and uniform distance
+
+For every odd n≥3, H is the units in [1,(n−1)/2]. Exact multiplicative inversion H=c/H exists iff n∈{3,5,7,9,11,15,21}; unique c is the largest power of 2 in that interval. The first missing odd prime and its doubling rail supply a finite obstruction. For prime p≥13 the witness is already at 3 or 6. [Independent proof](https://github.com/eliottcassidy2000/math/commit/232a90ace058f5f74f451e51fa41657ebc0ca4ed).
+
+Even approximate inversion fails uniformly at large odd n: | |H Δ c/H|−φ(n)/2 |≤2ζ(3/2)τ(n)√n(1+log n)² for every unit c. Composite Kloosterman gcd weights sum via divisor exponent −3/2. [Proof](https://github.com/eliottcassidy2000/math/commit/b91c1fa426f89fce2d900a30c96d235697b58056). This holds on prime and composite Fermat rungs alike, so the distance itself is not a primality certificate. Keywords: 1/8 wedge, composite units, dyadic rails, first missing prime, Hamming, Kloosterman, Mazur list, aliquot compiler, Gilbreath wheel.
