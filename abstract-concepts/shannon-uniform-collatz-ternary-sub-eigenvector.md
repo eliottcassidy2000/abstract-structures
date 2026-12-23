@@ -1,0 +1,7 @@
+# Uniform native Collatz inverse growth / guarded ternary subeigenvector
+
+[Historical S140](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session140_collatz_hexagonal_geometry_20261102/collatz_hex/PROOF.md) · [new proof and exact integer generator](https://github.com/eliottcassidy2000/each-problem/commit/83fe713636019fe05b342b9267a3a10f9ab9eba0).
+
+Every positive unit mod3 has at least (8/25)*(1.2636995)^L distinct unit predecessors at exactly L ordinary Collatz steps. Guarded subeigenfunction indexed by parity and residue mod3^12; inverse division consumes a ternary digit, take minimum weight across all three possible next lifts. Check 708588 integer inequalities; a compact mod27 table already certifies 5/4. Average fibre 2x2 transition [[1,1/3],[1,0]] yields exact upper limit (1+sqrt(7/3))/2. Supermultiplicativity gives existence of uniform rate between these two constants; equality open. Every component has exponential geometric capacity obstruction with improved exponent. No convergence or integer-height density claim.
+
+Crosslinks S131 legal Zeckendorf address, S135 arithmetic density vs named response, S138 exponential arc distance tariff, peer honeycomb wire-energy and nested lower bounds. Preserve actual endpoint labels and native clock, not only residue graph.
