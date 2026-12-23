@@ -2,7 +2,7 @@
 
 Pinned [source](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes), 223 directories 000–222. Random start 183; advance through 222, wrap to 000, finish after 182. Rows are dedicated completed sessions, separate from the earlier reading ledger. Full reading, partial reading, and safe scope assessments distinguished.
 
-Completed 5/223; next 188.
+Completed 6/223; next 189.
 
 | Session | Source | Reading and result |
 |---:|---|---|
@@ -15,3 +15,5 @@ Completed 5/223; next 188.
 | 4 | 186 decoding complexity | Partial, mathematical weight/affine-flat example only; [exact Grassmann opposition spectrum](https://github.com/eliottcassidy2000/math/commit/647c0ce8fb0d6f34f67cf187e1d80346e956e3ba). No attack/decoder development. |
 
 | 5 | 187 3SUM worst-to-average | Partial: intro, statement, triangle overview; [octahedral marginal dependency and support census](https://github.com/eliottcassidy2000/math/commit/0d82f6f73cb169cdbcd49ebf37baef5579ebf1be). Pure incidence mathematics, no search/attack implementation. |
+
+| 6 | 188 tensor PCA | Partial: abstract, intro, odd-block ladder and limits; [balanced projection and square-root threshold](https://github.com/eliottcassidy2000/math/commit/e6e7ab9ddbb2f90c390877ce39d2d44b9aedcc68). Standalone harmonic analysis. |
