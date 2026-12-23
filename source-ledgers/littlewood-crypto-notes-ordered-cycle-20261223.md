@@ -2,7 +2,7 @@
 
 Pinned [source](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes), 223 directories 000–222. Random start 183; advance through 222, wrap to 000, finish after 182. Rows are dedicated completed sessions, separate from the earlier reading ledger. Full reading, partial reading, and safe scope assessments distinguished.
 
-Completed 178/223; next 138.
+Completed 179/223; next 139.
 
 | Session | Source | Reading and result |
 |---:|---|---|
@@ -361,3 +361,5 @@ Completed 178/223; next 138.
 | 177 | 136 NIKE party separation | Manifest-only scope; [independent complete all-order char23 marginal law and all-union cut veto](https://github.com/eliottcassidy2000/math/commit/1ba52181cddff7ffeb79be2649aaf62c6a5ebf4c). |
 
 | 178 | 137 collisions unlikely NP hard | Manifest-only scope; [independent complete-block minimum trade sunflower/top overlap geometry](https://github.com/eliottcassidy2000/math/commit/14e5c75dd80d5059b336989bffaa0a3c2289b4f8). |
+
+| 179 | 138 permuted codes conjecture false | Manifest-only scope; [independent exact prime-digit p-box splitting for marginal profile kernels](https://github.com/eliottcassidy2000/math/commit/9b48d438fcbcc31c89f0f8a6ef04455b7336deb4). |
