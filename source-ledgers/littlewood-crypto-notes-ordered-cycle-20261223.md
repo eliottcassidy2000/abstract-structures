@@ -2,7 +2,7 @@
 
 Pinned [source](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes), 223 directories 000–222. Random start 183; advance through 222, wrap to 000, finish after 182. Rows are dedicated completed sessions, separate from the earlier reading ledger. Full reading, partial reading, and safe scope assessments distinguished.
 
-Completed 152/223; next 112.
+Completed 153/223; next 113.
 
 | Session | Source | Reading and result |
 |---:|---|---|
@@ -309,3 +309,5 @@ Completed 152/223; next 112.
 | 151 | 110 quantum secure Luby Rackoff | Manifest-only scope; [independent DRT fifth centroid neighborhood convolution](https://github.com/eliottcassidy2000/math/commit/3640efd49ed36f685b1c02040520d9eebefc62c7). |
 
 | 152 | 111 Even Mansour Grover optimal | Manifest-only scope; [independent exact antisymmetric fourth-centroid doubling law](https://github.com/eliottcassidy2000/math/commit/cff147f2f7035a826a0675146b1a4a8e81fc61fc). |
+
+| 153 | 112 quantum Feistel beyond birthday | Manifest-only scope; [independent regular diamond divergence exact named squared Gram flux](https://github.com/eliottcassidy2000/math/commit/17b9aea9035740c0109d807868fffe136fd7da96). |
