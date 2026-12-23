@@ -1,0 +1,26 @@
+# Fixed-partner Chan–Pak: modular coverage with large exact gaps
+
+**Scope.** Use the fixed partner 110 and variable shores generated from the zero-ended seed 10 by appending 0 or 10. This is the two-generator family of the [odd-modulus theorem](https://github.com/eliottcassidy2000/math/commit/a417d00ef1154ad7ccf0fbc46a78e00ad9a295a3), not all variable shores or arbitrary tournaments. The [earlier general buffered one-apex compiler](https://github.com/eliottcassidy2000/math/blob/edaa2855d6f58d0aa70d04634511379bd6b4532c/research/chan-pak-one-apex-all-modulus-buffered-bit-compiler.md) separates residue success from height success. Here there is a quantitative obstruction exactly on the fixed-partner register.
+
+The marked recurrence starts from (p,u)=(1,0), with A(p,u)=(2p,u), B(p,u)=(4p+1,u−p) and H=11+24p+10u. These follow from h=1+2(p+u), l=1+2p, H=5h+7l−1. In binary A appends 0 and B appends 01 to p. Every positive binary word without neighboring 1s is attained uniquely: remove the last 0 or last 01, as appropriate, until reaching 1. Thus the number of register addresses with p<2^m is exactly F_(m+2)−1 (exclude zero), where F_0=0,F_1=1.
+
+Inductively −p/3≤u≤0: A is immediate, and B gives u−p≥−4p/3≥−(4p+1)/3. In the band 2^m≤p<2^(m+1) the no-neighbor rule also gives p<(4/3)2^m. Hence
+  11+(62/3)2^m ≤ H < 11+32·2^m.
+No family value whatsoever lies between 11+32·2^m and 11+(124/3)2^m, endpoints excluded, for m≥0. The adjacent dyadic bands already exclude these values, and all other bands lie farther away. Both constants are sharp as limiting band extrema. For the lower endpoint choose p=2^m+Σ_(j=0)^(t−1)4^j, with t=floor(m/4). Then p/2^m→1, and each low one in position 2j contributes −floor(p/2^(2j+2)) to u, so u/2^m→−Σ_(j≥0)4^(−j−1)=−1/3. For the upper endpoint choose t=floor(m/4) alternating high ones followed by zeros; p/2^m→4/3 and the long A tail makes u/2^m→0.
+
+Let alpha=log_2(phi) for the golden ratio phi. The count of distinct H≤X is O(X^alpha), since H≥11+(62/3)p. In particular, if one representative per odd class modulo 2^k must be found in this family below a common height X, then X≥c·2^(k/alpha). This is a height obstruction despite modular surjectivity, not an obstruction to unrestricted exact Chan–Pak. For comparison, padding all states p<2^m by A^m makes the resulting H distinct: 24·2^m exceeds the full original spread in 10u. Thus the distinct-value count is at least a constant times X^(alpha/2), but its sharp exponent is not established here.
+
+Why use an address count rather than assume injectivity of H? The words AABABA and ABAAAB from 10 give (274,−38) and (289,−74), both H=6207. Yet every common nonempty suffix splits any such collision. The suffix acts by p↦Fp+c, u↦u−Rp+d, F≥2 and 0≤R≤(F−1)/3. The latter bound follows inductively by adding F_old to R for B, and leaving R fixed for A. For an initially colliding contrast, H changes by [24(F−1)−10R] Delta p, which is nonzero.
+
+## Gilbreath correction and compositional read
+
+The closing synthetic example in the [suffix-debt certificate](https://github.com/eliottcassidy2000/abstract-structures/blob/6d4bbb2bbc7587ae56b76bdaff193720e65a859f/frontier/gilbreath-upper-cold-interval-suffix-debt.md) misstated the result of the final append: (1,2,3,1) has apex 1. A correct positive witness is (1,2,3,4,1). The first four prefix apexes are 1,1,0,0. Their four-term right diagonal is (4,1,0,0), S=5 and debt 3. The appended 1 gives boundary (1,3,2,2,2), hence apex 2 even though 1≤S+1. The theorem and the genuine-prime census are unaffected.
+
+For concatenated diagonal blocks L,R, the exact retained summary is (sum, max suffix debt):
+  S(LR)=S(L)+S(R), D(LR)=max(D(R),D(L)−S(R)).
+This gives an associative directed block certificate; lower bounds on the right sum can pay the whole left debt. It complements the [coarse-span odd-boundary cut result](https://github.com/eliottcassidy2000/math/commit/a8fd0f61659310bca13578924534e702b5c94807), which controls parity, not these magnitudes.
+
+## Three archive connections
+- [July anti-golden Eisenstein counterpart](https://github.com/eliottcassidy2000/math/blob/dae8f82d2f6fa438f7e479733883bb50bc6e591c/07-reflections/fibonacci-is-the-covering-mins-foil-not-its-lever-the-anti-golden-eisenstein-sibling-klein-S124.md): the sign of one recurrence coefficient separates a six-cycle from Fibonacci growth. Here the Fibonacci exponent belongs to unreduced addresses, not modular states.
+- [October grounded exponential factories](https://github.com/eliottcassidy2000/math/blob/dc105046497186f9166eed7dfcbe2aace62d90b3/05-knowledge/results/collatz_amplitude_boundary_20261013c.md): a named population estimate bounds what an exact factory can contribute regardless of orbit phase. Compare full modular range versus sublinear integer population here.
+- [November shifted-simplex gaps](https://github.com/eliottcassidy2000/math/blob/db40fb28f653008c5ae7e92d72dc0b2c34f0f25c/05-knowledge/results/solved_conjectures_survey_and_simplex_gap_theorem_20261127/README.md): residue representatives with actual heights lead to a conductor only because this other system has a fixed additive padding move. No such padding follows from the marked tournament recurrence.
