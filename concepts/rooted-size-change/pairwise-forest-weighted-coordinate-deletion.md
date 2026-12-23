@@ -1,0 +1,9 @@
+# Coordinate deletion has a nonuniform inverse fiber
+Status: proved for sharp pairwise-forest families; also full-active binary below-capacity supports via Gauss's exact completion theorem.
+
+- Carrier: named-alphabet word families having pairwise forests, at capacity 1+sum(q_i−1). Their intrinsic graph is a tree of monochromatic cliques of distinct incident color.
+- Operation: forget one coordinate; every lift expands each projected word v into s_v slots, with sum(s_v−1)=new alphabet excess. Within each old clique B, lift its vertices into a local hypertree by a rooted weighted Prüfer string. The exact factor is product(s_v)*(1+sum(s_v−1))^(|B|−2). Multiply all clique factors, multiply q!/product(s_v!), and sum over slot sizes. No choice of spanning-tree presentation is charged as a new family.
+- Read: ordinary clique degree, not root positivity arity, controls binary insertion. Uniform sharp lifts induce a degree-moment tilted measure on the smaller space, proportional to sum_v 2^deg(v). For binary bases the star maximizes, path minimizes, for every appended alphabet size.
+- Repair: retain the local slot composition and use its actual weights for reverse sampling. For deficient binary supports also carry the branch-omission register. A split of a present degree-k vertex has 2^k lifts with no new omission and 2(2^k−k−1) with one new omission. A split of an absent vertex has 2^k−2k−2 with one new omission.
+- Related cards: marked Hamilton-spine presentations; simplex convolution; Kummer finite sign bit; coherence versus cost. Here forgetting coordinates commutes as a set map, but uniform sampling and forgetting do not commute. The tilt is computable, making this a concrete recursive transport test, not an assertion about arbitrary tournament or arithmetic gluing.
+- [Proof and independent exhaustive comparison](https://github.com/eliottcassidy2000/math/commit/2b180a2ec94308228e33f5ddf40d3894fe2395cf).
