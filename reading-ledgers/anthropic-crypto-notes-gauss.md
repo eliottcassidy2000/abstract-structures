@@ -265,7 +265,7 @@ Dedicated 203 pass: formal-translation series, excess slope control, cover inter
 [Exact all-prime digit stripe and weighted ternary extension](https://github.com/eliottcassidy2000/math/commit/fe6b933084f8c7b8ffc7ff5a338428e5e2dbc506): rank telescoping and Lucas carry plus lower-digit construction; arbitrary integer weighted ternary unit normalization sharp, prime five weighted counterexample. Scope exact agreement not mixed-characteristic correlation.
 
 ## Random-start sequential cycle (owner correction, Dec 23)
-Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw: **000209**. Order: 209 → 210 → … → 222 → 000 → … → 208. Count: **49/223**; next: **000035**. Prior passes are retained above but do not count for this new traversal. Each completed pass gets a dated proof link and advances one slot.
+Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw: **000209**. Order: 209 → 210 → … → 222 → 000 → … → 208. Count: **50/223**; next: **000036**. Prior passes are retained above but do not count for this new traversal. Each completed pass gets a dated proof link and advances one slot.
 
 - Cycle 1/223: 000209 — [heterogeneous spread support growth](https://github.com/eliottcassidy2000/math/commit/5eb70e15cce4134fac4708e04643313440d85a7a). Exact completed pass; next 000210.
 
@@ -364,3 +364,5 @@ Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw:
 48. 000033 — Curvature-efficient five-site trapezoid synthesis, square-plus-pendant carrier. [Proof](https://github.com/eliottcassidy2000/math/commit/f8f962ffc2daf87c0526b7b16f669e1a738fc76f).
 
 49. 000034 — Exact minimal trapezoid synthesis V−C, optimal cancellation forest. [Proof](https://github.com/eliottcassidy2000/math/commit/704e72e218392e8a12b8ad5a5c14f24bbb6960e6).
+
+50. 000035 — Strong NP-completeness of single-apex phase synthesis; 2 vs 3 item saturation. [Proof](https://github.com/eliottcassidy2000/math/commit/56be438ab7fcb9f5566de27b32a0fe3c9d0ec492).
