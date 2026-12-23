@@ -1,0 +1,3 @@
+# Affine rank and semilinear next-rung orbit census
+
+[Proof](https://github.com/eliottcassidy2000/math/commit/25de973654a7c178a4f9119e35e89c7654850a9a). AGL rank-r ordered tuple orbits extend via q^r−t single unused in-span points or a single outside-span orbit; recurrence A(t+1,r)=(q^r−t)A(t,r)+A(t,r−1). Signed Stirling/Möbius inversion gives the count of relation subspaces avoiding pair lines, stable log_q count ≈(t−1)^2/4. Semiaffine Frobenius quotient averages the subfield counts, via RREF descent. Uniform affine group attains minimum collision trace among measures on its support. Actual cycle-length trace bound uses Chernoff on short-cycle vertex mass rather than only the total cycle count. Does not identify affine orbit count with A000568 or imply tower halting.
