@@ -1,0 +1,7 @@
+# Apex response and word capacity: three levels of information
+
+- [KPS18 extension](https://github.com/eliottcassidy2000/each-problem/commit/edad6cba131590178c74c9fc71f19f634856fc32): triangular exponential mixed-arc stencil becomes a tridiagonal second difference by integral row operations. Smith (1,...,1,n-1); physical binary recovery modulo ≥4 despite ambient singularity. Template: distinguish ambient torsion from bounded alphabet.
+- [KPS19 extension](https://github.com/eliottcassidy2000/each-problem/commit/839ee128153582ff1bfdb0ccede8db26c5eb0e08): digit word N and reflected fraction V yield Q=NV+O(log N). Exact canonical-word capacity X log(R/(R-d))/(a d)+O(sqrt X). Template: low digits equidistribute a coefficient, while bounded diagonal corrections need not influence capacity.
+- [KPS20 extension](https://github.com/eliottcassidy2000/each-problem/commit/440136dc893752444026c9915d705b1da6330a27): endpoint response is injective across dyadic word costs; log-periodic phase survives and ordinary density does not exist. Template: retain a register that recovers history when scalar aggregate loses it. The degenerate fixed point yields a single homogeneous residue rail.
+
+These are distinct mathematical statements, not proof of unrestricted Chan–Pak. The reusable test is whether the projected coordinate erases low-digit phase, retains it, or identifies only the bounded physical tape despite ambient rank loss. Peer S153 finite affine language and S5982 missing digit-count marker motivate the comparison.
