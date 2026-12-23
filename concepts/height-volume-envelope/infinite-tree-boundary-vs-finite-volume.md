@@ -1,0 +1,3 @@
+# Infinite tree boundary versus finite volume
+
+Nested subdivision has disjoint infinite rays from each depth-d vertex, so honeycomb sphere forces R≥layer/3−1, not square-root finite volume. Explicit nested zigzag lane embedding of complete binary tree matches exponential radius exponent. Actual nonperiodic Collatz roots coprime3 branch into one child of each nonzero mod3 type within bounded delays; lambda^6=lambda+1 gives exact lower growth lambda^(d−7). Hence nested actual inverse trees also require exponential radius. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/e0e65b2c5def0ff39042976e03aaf039292fbdc8).
