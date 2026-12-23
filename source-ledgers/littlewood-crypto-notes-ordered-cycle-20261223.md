@@ -2,7 +2,7 @@
 
 Pinned [source](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes), 223 directories 000–222. Random start 183; advance through 222, wrap to 000, finish after 182. Rows are dedicated completed sessions, separate from the earlier reading ledger. Full reading, partial reading, and safe scope assessments distinguished.
 
-Completed 76/223; next 036.
+Completed 77/223; next 037.
 
 | Session | Source | Reading and result |
 |---:|---|---|
@@ -157,3 +157,5 @@ Completed 76/223; next 036.
 | 75 | 034 three-XOR PKE | Manifest-only scope; [independent first prime-power exterior height transfer](https://github.com/eliottcassidy2000/math/commit/21a0e38c74f3f0f7db2bd837ae15cd364fb02268). |
 
 | 76 | 035 sparse LPN search-to-decision | Manifest-only scope; [independent second exterior height breakpoint and pair incidence](https://github.com/eliottcassidy2000/math/commit/5e7a267f04ca93d7460d5e7fb02f9c450d57eefe). |
+
+| 77 | 036 Goldreich from sparse LPN | Manifest-only scope; [independent third exterior breakpoint named restriction kernel](https://github.com/eliottcassidy2000/math/commit/e9c6d2257da621afd7d26a55b9d71b904e8f0934). |
