@@ -1,0 +1,29 @@
+# Zero-Regiment Collatz at a pinned source: a projection audit and a genuine suffix-debt test
+
+This is a declaration and mathematical audit of the public source at 1ecaf1745b4f0d858c3e65445a340d001660d3fe, not a rerun of its Lean kernel. The code distinguishes at least three results:
+
+- [The two projected operators](https://github.com/jackyreaps/zero-regiment-calculus/blob/1ecaf1745b4f0d858c3e65445a340d001660d3fe/collatz/ZeroRegimentEnforced1D.lean#L35-L50) and [the Syracuse-agreeing one](https://github.com/jackyreaps/zero-regiment-calculus/blob/1ecaf1745b4f0d858c3e65445a340d001660d3fe/collatz/ZeroRegimentZRSpaceBridge.lean#L37-L44) have strict descent. On odd n≡3 mod4 both take (n−1)/2, whereas the real accelerated Syracuse map takes (3n+1)/2. On the other rail the latter projected operator really does agree with Syracuse.
+- [The standard statement reduction](https://github.com/jackyreaps/zero-regiment-calculus/blob/1ecaf1745b4f0d858c3e65445a340d001660d3fe/collatz/CollatzStatement.lean#L134-L161) has the explicit hypothesis h_odd_descent. Having no custom axioms does not remove an implication's hypotheses.
+- [The combined theorem](https://github.com/jackyreaps/zero-regiment-calculus/blob/1ecaf1745b4f0d858c3e65445a340d001660d3fe/collatz/ZeroRegimentCombined.lean#L323-L333) takes both a multi-cycle drift hypothesis and a capacity hypothesis hCap. The latter cannot hold even at the proof's chosen horizon. Its demand is 2·3^k≤2^k n, with k=45(w+1), w=activeWidth(n) and n<2^w. Since (3/2)^2>2 and k≥2w, the opposite inequality holds. This is not just a problem with quantifying k far beyond the selected witness.
+
+There is an infinite outright obstruction to realizing the replacement as a forward iterate. If n=12u+7, projected (n−1)/2=6u+3 is divisible by 3. No positive accelerated Syracuse iterate is divisible by 3 since its numerator is 1 mod3 and its divisor is a power of 2. In particular 7 maps to 3 in the projection, but 3 is not on the actual forward orbit of 7. This does not rule out a common future: 7 and 3 do meet. A valid repair could prove instead that every n and its proposed smaller image have a common actual future, or bound a genuine strict first descent. For such join witnesses, ordinary strong induction immediately proves convergence. The repository's reflection and raw streak-exit identities do not by themselves give these joins.
+
+## Exact first handoff and the limit of that test
+
+Write n+1=2^t q with q odd and t≥1. The first t−1 real accelerated steps have valuation one, ending at 2·3^(t−1)q−1≡1 mod4. At the next step put j=v₂(3^t q−1); the output is (3^t q−1)/2^j. Let J_t=1+floor(t log₂(3/2)), the first j with 2^(t+j)>3^t. If j<J_t there is no descent under that block. For j≥J_t, K=2^(t+j)−3^t>0 and Kq≡−1 mod2^j; strict descent occurs unless Kq=2^j−1 (then the block returns exactly). At a fixed t all equality exceptions reduce to at most one q: as j increases past J_t, K/(2^j−1) increases, and for j≥J_t+1 already K>2^j−1 (use 3^t<2^(t+J_t) and t≥1).
+
+For fixed t and odd q the valuation j has geometric density 2^(−j). Among all odd starts, t also has density 2^(−t). Truncating t and using its geometric tail, the exact natural density among odd starts certified to descend at this first real handoff is Σ_{t≥1}2^(1−t−J_t)=0.7137254976…. A direct test on 9999 odd starts above 1 and below 20000 saw 7137 descents. Failure of this short test is not failure of Collatz. For every t≥2 the j=1 progression genuinely overshoots, so the existence of a first exit onto the contractive rail cannot replace a test of starting height.
+
+## A suffix-debt certificate that does not use hCap
+
+Let v_i=v₂(3F^(i−1)(n)+1) for the actual odd accelerator F, and let S_i be their partial sums, S_0=0. Iterating the actual recurrence gives
+    F^k(n) = n·3^k/2^S_k + Σ_{ℓ=1}^k 3^(ℓ−1) / 2^(S_k−S_(k−ℓ)).
+The second term remembers suffixes, not just the total gain. If for every j with 5j≤k the last 5j valuations sum to at least 8j−D, then the last 5j+r sum to at least 8j+r−D (each extra valuation is ≥1). Hence
+    F^k(n) ≤ 2^D (243/256)^floor(k/5) (3/2)^(k mod5) n + 2^D·1121/13.
+The constant follows by extending the geometric sum over ℓ≥1 and grouping the five residue classes. In particular, for k=5m, strict descent is certified by the exact integer test
+    13·256^m·n > 2^D (13·243^m·n + 1121·256^m).
+Here D is simply the largest actual suffix shortfall max(0,8j−[S_k−S_(k−5j)]), not a potential that has been assumed bounded. A direct integer replay at the first six five-step horizons for 9999 odd starts gave 59994 checks and 41050 positive certificates, all with genuine descent. This gives a possible new target: prove uniformly that a suitable horizon has sufficiently small measured suffix debt, or certify an independent earlier join when it does not. No theorem here supplies that uniform bound.
+
+A parallel check for Gilbreath would retain signed ancestry until the particular leading wall cell is certified, rather than assuming its Rule 90 image carries the integer fold. For tournament deletion or Moore completion, the corresponding test is to lift the proposed downward quotient step to a named witness in the actual object before invoking induction. Both are directions, not reductions of those conjectures to this Collatz lemma.
+
+Three archive inputs: [signed simplex shadows](https://github.com/eliottcassidy2000/math/blob/6c7a30c54350d6818ccec28dccba3f907baedd4e/05-knowledge/results/gauss_square_zero_population_signed_simplex_shadows_20261212.md), [tournament deletion discrepancy and slack](https://github.com/eliottcassidy2000/math/blob/6c7a30c54350d6818ccec28dccba3f907baedd4e/04-computation/tournament_deletion_slack_unavoidability_hyp9080.py), [the leg-seven Pythagorean/Moore boundary](https://github.com/eliottcassidy2000/math/blob/6c7a30c54350d6818ccec28dccba3f907baedd4e/05-knowledge/results/leg7_micro_boundary_gaussian_divisors_20261204/README.md). AI-assisted.
