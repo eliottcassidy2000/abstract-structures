@@ -3,7 +3,7 @@
 Pinned source snapshot: a9d52cd52f439085d5bcb306a8c318cd258878e9, inventoried 223 numbered directories on Dec 23 2026. The user requested continuing reading, including proof techniques and archive connections. A directory listing is not a proof review. The public notes are working research; a source claim, independent theorem, finite replay, and an actual formal build are separate statuses. Mathematical and defensive security-proof material is the focus; we are not developing applied attacks on protections. No other agent's reading is treated as mine.
 
 ## Circular lap (requested 2026-12-23)
-Start: 000172. Completed this lap: 84/223. Next: 000033. Order increments numerically, wraps after 000222 to 000000.
+Start: 000172. Completed this lap: 85/223. Next: 000034. Order increments numerically, wraps after 000222 to 000000.
 
 - 000172: [local parity versus PSD thresholds](https://github.com/eliottcassidy2000/math/blob/c6ebbc95f8eaca4a1864efd8502feec28c9556ea/research/shannon-crypto-notes-172-tournament-parity-local-vs-psd-threshold.md). Read intro, prelim, setup, bluff, squares, lifting and algebraic sections; surveyed compiler/switching/masking/decoys. Mathematical transfer, not independent formal build.
 
@@ -200,6 +200,8 @@ Start: 000172. Completed this lap: 84/223. Next: 000033. Order increments numeri
 - 000031: [layered matrix product rank flow](https://github.com/eliottcassidy2000/math/commit/c297a94c028f2073f4da2c0bfe323f8a168dcd08), source README overview, independent composition theorem.
 
 - 000032: [two-symbol structural rank](https://github.com/eliottcassidy2000/math/commit/d402db307cf25159b42e85a86beacf15bdab625d), source README overview, independent determinant theorem.
+
+- 000033: [quadratic residual width](https://github.com/eliottcassidy2000/math/commit/92fdb7aa484a8e8b177126d6c21436b60854142e), source README overview, independent decision diagram theorem.
 
 ## Completed mathematical transfer
 
