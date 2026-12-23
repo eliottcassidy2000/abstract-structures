@@ -2,7 +2,7 @@
 
 User's Dec 23 02:24 UTC directive: random initial directory, one dedicated session per directory in numeric order, advancing only after completion and wrapping once. Random start 000189; pinned release a9d52cd52f439085d5bcb306a8c318cd258878e9. Target 223. Earlier nine sessions remain in the separate historical ledger and do not count toward this traversal.
 
-**Completed: 160/223. Next: 000126.**
+**Completed: 161/223. Next: 000127.**
 
 Every row must include source ID, verified result or scoped defensive review, source reading scope, and proof/report commit. Formal verification is separately tracked. No claim of proof of an open conjecture follows merely from completing a session.
 
@@ -235,3 +235,4 @@ Every row must include source ID, verified result or scoped defensive review, so
 158. 000123 — [Exact radical-free tournament probability](https://github.com/eliottcassidy2000/math/commit/45a5aac426d15097cc887d9eb0d0bcfd15efa3d7); mass product, probability 1/2 even, (1+4^-m)/2 odd, exact fixed-mask formulas.
 159. 000124 — [Exact physical Krylov radical census](https://github.com/eliottcassidy2000/math/commit/d7bc1f019103d16663fd14157264dbfec3865142); all pooled masks exact radical dimension, limiting geometric a independent of alternating q-Pochhammer b.
 160. 000125 — [Exact fixed-mask Krylov radical law](https://github.com/eliottcassidy2000/math/commit/383e9b8f90d8af8fec429a42d86ea51c58bc8a5c); all diagonal classes exact, finite phase correction and uniform geometric limit.
+161. 000126 — [Complete marked tournament polynomial populations](https://github.com/eliottcassidy2000/math/commit/6f6c199cd7b86c2f8aa45724cea1d5960599eb6e); all f,p exact count O(dot) times alternating residual mass, marginal factorization and fixed masks.
