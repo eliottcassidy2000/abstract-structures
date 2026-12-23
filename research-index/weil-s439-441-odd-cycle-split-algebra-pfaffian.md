@@ -1,0 +1,5 @@
+# Three tournament receivers, S439–441
+
+[Positive odd cycles](https://github.com/eliottcassidy2000/each-problem/commit/38b439a60a057f24d21c571587b811ee80b51842): insertion derivative prices marked odd cycles times complementary H; mixed derivatives cover marked vertices. Connect S158 signed triple packing, S156 saturation, KPS multi-mark divisibility. Unlike scalar counts, marks carry physical incidence.
+[Split-complex join](https://github.com/eliottcassidy2000/each-problem/commit/e231ad344a79abe662e4a657de6cb8e7b74a497c): ordered join has exact (p,q) multiplication, diagonalized by p±q. H-neutral insertions commute with this receiver but its scalar p may forget neutrality. Source/sink boundary is a two-coordinate arithmetic operation.
+[Four-face spectrum](https://github.com/eliottcassidy2000/each-problem/commit/7276b938d34587ac6c97a5ea76c1c8874996010f): variance defect 32A/n; parity classes of row products yield odd/even spectral price. S432 cross-ratio, S433 j-values, S434 switching. S309 Euclid resistance uses different incidence weighting. No global conjecture transfer.
