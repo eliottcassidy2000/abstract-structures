@@ -2,7 +2,7 @@
 
 Pinned [source](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes), 223 directories 000–222. Random start 183; advance through 222, wrap to 000, finish after 182. Rows are dedicated completed sessions, separate from the earlier reading ledger. Full reading, partial reading, and safe scope assessments distinguished.
 
-Completed 162/223; next 122.
+Completed 163/223; next 123.
 
 | Session | Source | Reading and result |
 |---:|---|---|
@@ -329,3 +329,5 @@ Completed 162/223; next 122.
 | 161 | 120 long secrets cheap sharing | Manifest-only scope; [independent Paley elliptic Hasse mixed-SCC cut fence](https://github.com/eliottcassidy2000/math/commit/296c2ecd73cedca6fd8f25c816fdc1c084a8be08). |
 
 | 162 | 121 perfect encodings beyond log depth | Manifest-only scope; [independent DRT exact universal trace second moment](https://github.com/eliottcassidy2000/math/commit/40238e9d8926291ea5a093793889cb7f38c20729). |
+
+| 163 | 122 private computation lower bounds | Manifest-only scope; [independent heterogeneous carousel necklace square-root asymptotics](https://github.com/eliottcassidy2000/math/commit/6fa2978bb1ac2acfbb1e3aa37ec4057cac40fd34). |
