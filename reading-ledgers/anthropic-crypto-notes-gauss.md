@@ -265,7 +265,7 @@ Dedicated 203 pass: formal-translation series, excess slope control, cover inter
 [Exact all-prime digit stripe and weighted ternary extension](https://github.com/eliottcassidy2000/math/commit/fe6b933084f8c7b8ffc7ff5a338428e5e2dbc506): rank telescoping and Lucas carry plus lower-digit construction; arbitrary integer weighted ternary unit normalization sharp, prime five weighted counterexample. Scope exact agreement not mixed-characteristic correlation.
 
 ## Random-start sequential cycle (owner correction, Dec 23)
-Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw: **000209**. Order: 209 → 210 → … → 222 → 000 → … → 208. Count: **97/223**; next: **000083**. Prior passes are retained above but do not count for this new traversal. Each completed pass gets a dated proof link and advances one slot.
+Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw: **000209**. Order: 209 → 210 → … → 222 → 000 → … → 208. Count: **98/223**; next: **000084**. Prior passes are retained above but do not count for this new traversal. Each completed pass gets a dated proof link and advances one slot.
 
 - Cycle 1/223: 000209 — [heterogeneous spread support growth](https://github.com/eliottcassidy2000/math/commit/5eb70e15cce4134fac4708e04643313440d85a7a). Exact completed pass; next 000210.
 
@@ -460,3 +460,5 @@ Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw:
 96. 000081 — Complete square-root Hamiltonian defect theta limit, total variation and all finite moments, Poisson dual and exact shift. [Proof](https://github.com/eliottcassidy2000/math/commit/d83163b3d43e51c50406836a96fa8e175b3384ee).
 
 97. 000082 — Erdős151 k10 conditional minimum-degree triangle law, exact small separator lower bounds 6/8 and first matching seam. [Proof](https://github.com/eliottcassidy2000/math/commit/b224e1402c7e248e2f39f0990bcd4f408d624f69).
+
+98. 000083 — Tight Ramsey critical safe-seed recursion and paired 35/27-vertex charts for first separator, exact two-bit degree constraints. [Proof](https://github.com/eliottcassidy2000/math/commit/972f1f0b4051049ac7e7bd1e88cf42ee8fd13fe5).
