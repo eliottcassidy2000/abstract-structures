@@ -1,0 +1,2 @@
+# Permutohedron parity shadow and minimal memory
+Odd-position label set projects adjacent transposition walk to Johnson adjacency, every fibre p!q! and uniform stationary one-step neighbor. Native two-step return 1/(n−1) differs from resampled 1/(pq). Exact coarsest strong Markov refinement is ordered adjacent path (reversal quotient only for odd n). Parity autocorrelation is explicit path cosine sum, with slow n^-3 tail rather than resampled n^-1. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/db87d7303169be53b98f3d0fc830b61a058cef22).
