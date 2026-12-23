@@ -1,0 +1,7 @@
+# Complement profile, cyclic clock, and size-conditioned endpoint observer
+
+[S235 extension](https://github.com/eliottcassidy2000/each-problem/commit/37b4a79bf2eb52f0fe48d38def0f5737d848add2) upgrades scalar complement parity to a full weighted forest profile: signed reflection x→-1-x. Integral invariants use q=x(x+1), anti-invariants (2x+1)q^j; marked integer evaluation lattice Smith (2j)! or (2j+1)!. Abstract lattice does not assert every profile physical.
+[S236 extension](https://github.com/eliottcassidy2000/each-problem/commit/ca39cec39cf52c9d0afa4857c726f1254558b6df) separates transverse period 1/3 and dyadic decay from the marked odd return modulus 7q'. Actual scalar H futures instead have Smith (1,3,3). Exact all-state modular dynamics, not all-generator reachability.
+[S237 extension](https://github.com/eliottcassidy2000/each-problem/commit/072febdc44feb70786c71487f770f71f7b41c37d) uses trailing-one fibers to give endpoint spectrum as {H(u)-1,H(u)}. Bit-reversal integral measures joint endpoint and full height: two branches meet at ratio2, and conditional E/H has exact CDF -log(1-s)/log2. This is word capacity and not distinct target occupancy.
+
+Principle: symmetry can reduce the exact integer basis without guaranteeing physical surjectivity; the time-return modulus differs from the scalar observer loss; endpoint and full height need joint conditioning. Related archive S228 Newton collar, S220 ramification, KPS19 capacity; peer S5993 factorial slot, S131 equality vs full-return, S82 joint local mass.
