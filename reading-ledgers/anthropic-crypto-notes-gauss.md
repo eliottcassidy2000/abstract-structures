@@ -265,7 +265,7 @@ Dedicated 203 pass: formal-translation series, excess slope control, cover inter
 [Exact all-prime digit stripe and weighted ternary extension](https://github.com/eliottcassidy2000/math/commit/fe6b933084f8c7b8ffc7ff5a338428e5e2dbc506): rank telescoping and Lucas carry plus lower-digit construction; arbitrary integer weighted ternary unit normalization sharp, prime five weighted counterexample. Scope exact agreement not mixed-characteristic correlation.
 
 ## Random-start sequential cycle (owner correction, Dec 23)
-Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw: **000209**. Order: 209 → 210 → … → 222 → 000 → … → 208. Count: **13/223**; next: **000222**. Prior passes are retained above but do not count for this new traversal. Each completed pass gets a dated proof link and advances one slot.
+Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw: **000209**. Order: 209 → 210 → … → 222 → 000 → … → 208. Count: **14/223**; next: **000000**. Prior passes are retained above but do not count for this new traversal. Each completed pass gets a dated proof link and advances one slot.
 
 - Cycle 1/223: 000209 — [heterogeneous spread support growth](https://github.com/eliottcassidy2000/math/commit/5eb70e15cce4134fac4708e04643313440d85a7a). Exact completed pass; next 000210.
 
@@ -292,3 +292,5 @@ Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw:
 12. 000220 — sparse quantum entropy penalty, minimum degree 3/4 control factors 2/1; 84 directed terms instead of 172. [Proof](https://github.com/eliottcassidy2000/math/commit/6e27af9aa620f451ca5c194983dbf33499b00fe6).
 
 13. 000221 — standalone tournament probability: exact score-tail variance and triangle covariance; mixed Poisson theorem. Cryptographic method excluded. [Proof](https://github.com/eliottcassidy2000/math/commit/5b53662140eb703a675a60f370da1b2f1dfd28fb).
+
+14. 000222 — independent named Condorcet winner query budget and exact functional negative certificates; security-game method excluded. [Proof](https://github.com/eliottcassidy2000/math/commit/0e81cb6ed20c523b853c56476000960b9d9a4c86).
