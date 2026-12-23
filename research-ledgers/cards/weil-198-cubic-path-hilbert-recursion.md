@@ -1,0 +1,2 @@
+# Cubic overlapping path exact homology
+[Proof](https://github.com/eliottcassidy2000/math/commit/97cc1ce14dcc7aff06edf9dd6599a96a22d5cbd0). Adjacent triple top-form multiplication on square-zero ring: H_n(t)=2t H_(n−2)+(t+t²)H_(n−3), actual algebra move. Dominant λ³=2λ+2, λ≈1.76929. Every lower-degree Boolean perturbation has sign bias ≤H_n(1)/2^n; cyclic example ≤H_(n−1)(1)/2^(n−1), <2^−211 at n1200. 136 graded checks. Links square-zero residual rank, higher scalar deformation, cubic Pascal wheel, peer Rule30 motif growth. Local polynomial only.
