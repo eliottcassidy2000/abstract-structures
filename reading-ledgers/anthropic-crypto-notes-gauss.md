@@ -265,7 +265,7 @@ Dedicated 203 pass: formal-translation series, excess slope control, cover inter
 [Exact all-prime digit stripe and weighted ternary extension](https://github.com/eliottcassidy2000/math/commit/fe6b933084f8c7b8ffc7ff5a338428e5e2dbc506): rank telescoping and Lucas carry plus lower-digit construction; arbitrary integer weighted ternary unit normalization sharp, prime five weighted counterexample. Scope exact agreement not mixed-characteristic correlation.
 
 ## Random-start sequential cycle (owner correction, Dec 23)
-Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw: **000209**. Order: 209 → 210 → … → 222 → 000 → … → 208. Count: **178/223**; next: **000117**. Prior passes are retained above but do not count for this new traversal. Each completed pass gets a dated proof link and advances one slot.
+Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw: **000209**. Order: 209 → 210 → … → 222 → 000 → … → 208. Count: **179/223**; next: **000117**. Prior passes are retained above but do not count for this new traversal. Each completed pass gets a dated proof link and advances one slot.
 
 - Cycle 1/223: 000209 — [heterogeneous spread support growth](https://github.com/eliottcassidy2000/math/commit/5eb70e15cce4134fac4708e04643313440d85a7a). Exact completed pass; next 000210.
 
@@ -622,3 +622,5 @@ Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw:
 177. 000162 — Global optimal 13-row actual trace bank; all286 triple deletions primitive, shortened Hamming skeleton and odd-prime fiber repairs, punctured Hamming lower. [Proof](https://github.com/eliottcassidy2000/math/commit/8f937a56b7257046058b657b60d8ea1166432e6c).
 
 178. 000163 — Global optimum16 universal integral distance5 actual trace bank, all1820 four-deletion subsets primitive; elementary Sidon Fourier proof rules out binary [15,8,5]. [Proof](https://github.com/eliottcassidy2000/math/commit/08e17e8c7ce99e3ffc3102549cdca429fe710d8e).
+
+179. 000164 — Global optimum17 actual trace distance6 bank, all6188 five-deletion subsets primitive; extended shortened QR skeleton and odd-prime repairs. [Proof](https://github.com/eliottcassidy2000/math/commit/966eff1775e31fcf239b7a8abb239173a6b2458a).
