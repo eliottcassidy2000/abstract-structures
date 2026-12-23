@@ -3,7 +3,7 @@
 Pinned source snapshot: a9d52cd52f439085d5bcb306a8c318cd258878e9, inventoried 223 numbered directories on Dec 23 2026. The user requested continuing reading, including proof techniques and archive connections. A directory listing is not a proof review. The public notes are working research; a source claim, independent theorem, finite replay, and an actual formal build are separate statuses. Mathematical and defensive security-proof material is the focus; we are not developing applied attacks on protections. No other agent's reading is treated as mine.
 
 ## Circular lap (requested 2026-12-23)
-Start: 000172. Completed this lap: 66/223. Next: 000015. Order increments numerically, wraps after 000222 to 000000.
+Start: 000172. Completed this lap: 67/223. Next: 000016. Order increments numerically, wraps after 000222 to 000000.
 
 - 000172: [local parity versus PSD thresholds](https://github.com/eliottcassidy2000/math/blob/c6ebbc95f8eaca4a1864efd8502feec28c9556ea/research/shannon-crypto-notes-172-tournament-parity-local-vs-psd-threshold.md). Read intro, prelim, setup, bluff, squares, lifting and algebraic sections; surveyed compiler/switching/masking/decoys. Mathematical transfer, not independent formal build.
 
@@ -164,6 +164,8 @@ Start: 000172. Completed this lap: 66/223. Next: 000015. Order increments numeri
 - 000013: [cyclic wreath free coloring](https://github.com/eliottcassidy2000/math/commit/bc55d9b14b14ac31857137cde3fe3a4cb254dd5a), source README overview, independent automorphism theorem.
 
 - 000014: [three-chart sidecar Clebsch geometry](https://github.com/eliottcassidy2000/math/commit/6f26038f74e7c88a5cbe0f36c6382dd5c823e71b), source README overview, independent graph coloring reduction.
+
+- 000015: [least-period exact mismatch](https://github.com/eliottcassidy2000/math/commit/41e19a6fb8cd2924e367d56b3a1a96d2fdb13c11), source README overview, independent periodic observer theorem.
 
 ## Completed mathematical transfer
 
