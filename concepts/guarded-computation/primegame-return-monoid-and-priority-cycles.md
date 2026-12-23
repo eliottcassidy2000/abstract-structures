@@ -1,0 +1,3 @@
+# Formal FRACTRAN return monoid vs actual priority cycles
+
+Conway PRIMEGAME's register relation cone is a free nonnegative integer monoid on JK, ABDEFG, ABE²F²LM and A²BCEFHKL, lengths 2,6,8,9. Its generating function records formal identity multisets. Actual division priority forbids the state-free and mixed generators within any flagged cycle, then a G-ready state analysis forces recurrence of the six-word GBDEFA; the only other native cycle is JK. This holds even with multiple flags and arbitrary outside prime exponents. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/88bbe94887336caadf1f7eac139f0b2f9afb343c). The all-start dynamics/halting question is not solved by classifying cycles.
