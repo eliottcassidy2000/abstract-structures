@@ -3,7 +3,7 @@
 Pinned source snapshot: a9d52cd52f439085d5bcb306a8c318cd258878e9, inventoried 223 numbered directories on Dec 23 2026. The user requested continuing reading, including proof techniques and archive connections. A directory listing is not a proof review. The public notes are working research; a source claim, independent theorem, finite replay, and an actual formal build are separate statuses. Mathematical and defensive security-proof material is the focus; we are not developing applied attacks on protections. No other agent's reading is treated as mine.
 
 ## Circular lap (requested 2026-12-23)
-Start: 000172. Completed this lap: 28/223. Next: 000200. Order increments numerically, wraps after 000222 to 000000.
+Start: 000172. Completed this lap: 29/223. Next: 000201. Order increments numerically, wraps after 000222 to 000000.
 
 - 000172: [local parity versus PSD thresholds](https://github.com/eliottcassidy2000/math/blob/c6ebbc95f8eaca4a1864efd8502feec28c9556ea/research/shannon-crypto-notes-172-tournament-parity-local-vs-psd-threshold.md). Read intro, prelim, setup, bluff, squares, lifting and algebraic sections; surveyed compiler/switching/masking/decoys. Mathematical transfer, not independent formal build.
 
@@ -68,6 +68,9 @@ Start: 000172. Completed this lap: 28/223. Next: 000200. Order increments numeri
 
 
 - 000199: [six-edge nonisotropic variation threshold](https://github.com/eliottcassidy2000/math/blob/20c6d7b05c700698e16b7d2f2aba4466965e85de/research/shannon-crypto-notes-199-six-arc-tournament-quadratic-teams.md). Read intro, teams, spectral and predictable-maps sections; independent constrained finite tournament subspace theorem; no formal build.
+
+
+- 000200: [isotropic unread graph extremal theorem](https://github.com/eliottcassidy2000/math/blob/1fd9f369b4254ba476c15fd747b07252f738c049/research/shannon-crypto-notes-200-isotropic-unread-graph-extremal.md). Read intro; independent sequential arc-read lower bound and exact n5 DP, not protocol analysis or formal build.
 
 ## Completed mathematical transfer
 
