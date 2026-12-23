@@ -1,0 +1,2 @@
+# Exact finite nearest-center residue predictor
+[Proof](https://github.com/eliottcassidy2000/math/commit/fa60595569b012fd5667c440bba117f694270656). W~Bin(n,1/2), observe mod D coprime odd ℓ: nearest integer to n/2 in that class is Bayes-optimal mod ℓ via cyclic convolution unimodality. Critical c=D/σ success sums Gaussian intervals centered ℓjc width c; exact Fourier profile, leading ℓ3 amplitude √3/π. 15309 decisions. Wrapped profile, second heat wave, binomial prime-power clock, peer sharp-cap arithmetic. Symmetric read only.
