@@ -1,0 +1,5 @@
+# Antipodal transport exponents
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/commit/2ad32cb0d7a7374bf1909ee8da777d83a13824de). Uniform literal Hamilton-framed tournaments, not class-uniform and not blue-conditioned. The direct off-path complement return has probability 2^(−n²/4+O(n log n)) at even n≥6, by a permutation of one 4-cycle and k paired interval transpositions (n=2k+4, exactly 2^(k²+k) named boards). The converse-path return has upper probability 2^(−5n²/16+O(n log n)); cross-cycle path incidences are even, and each transposition costs an internal path edge. Thus asymptotically almost all of the constructed family are black. Existing blue terrace theorem already gives the separate blue-conditioned exponent n²/4. No full Chan–Pak or class census claim.
+## Mechanism
+Signed comparison-orbit transport, with marked path orientations and parity on cycle contraction. One 4-cycle plus parallel ordered intervals realizes a sharp mass exponent. Forgetting path versus off-path flip conflates unlike transport types.
