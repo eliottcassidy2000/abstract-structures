@@ -1,0 +1,5 @@
+# Rational cusp spectrum of the half-unit wedge
+
+Exact asymptotic: for primes the multiplication shore's normalized nonzero limiting peaks are ±1/(4d), d odd, each sign with multiplicity 2^omega(d) corresponding to coprime ordered factor splits. Every even centered moment m>=4 tends after normalization to 2*ζodd(m)^2/(4^m ζodd(2m)); opposite hyperbola shore has no nonzero normalized peaks. The universal fourth difference constant is 35/4352. Proof uses additive Fourier decay, multiplicative Young truncation, finite rational ratio stabilization and Kloosterman cancellation. [Proof](https://github.com/eliottcassidy2000/math/commit/e2ef918df91a2263ba43b8314f7daf167dff36a8). Independently concurrent with Littlewood and Cauchy.
+
+Typed connections: folded divisor cube (coprime factor-side allocation), chorded Gauss wedge (half interval), modular Fourier Zeckendorf (dyadic exclusion; additive Fourier), multiplicative/hyperbola observer chirality. Not a criterion excluding later Fermat primes.
