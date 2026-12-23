@@ -2,7 +2,7 @@
 
 User's Dec 23 02:24 UTC directive: random initial directory, one dedicated session per directory in numeric order, advancing only after completion and wrapping once. Random start 000189; pinned release a9d52cd52f439085d5bcb306a8c318cd258878e9. Target 223. Earlier nine sessions remain in the separate historical ledger and do not count toward this traversal.
 
-**Completed: 166/223. Next: 000132.**
+**Completed: 167/223. Next: 000133.**
 
 Every row must include source ID, verified result or scoped defensive review, source reading scope, and proof/report commit. Formal verification is separately tracked. No claim of proof of an open conjecture follows merely from completing a session.
 
@@ -241,3 +241,4 @@ Every row must include source ID, verified result or scoped defensive review, so
 164. 000129 — [Exact marked A000568 census through defect5](https://github.com/eliottcassidy2000/math/commit/84c45a72b7f6d23ee112bd2d4a03c97a598bd255); 3/5/3+3 cycle corrections, two-triple 10:6 lift, n8 6496/6880 verified.
 165. 000130 — [All-order marked tournament Burnside factorization](https://github.com/eliottcassidy2000/math/commit/52ad5d49f7aa3ba821cbdff5b5e5ebbd6be97521); arbitrary odd partition, reciprocal field-pair matrix masses and self-reciprocal Hermitian masses, complete marked iso census.
 166. 000131 — [A000568 marked Burnside asymptotic correction](https://github.com/eliottcassidy2000/math/commit/dfb505cabe765938246a666a5ac93adfbb976183); all-event correction by odd cycles, uniform tail, exact triple law and asymmetry TV.
+167. 000132 — [Actual marked tournament automorphism groups](https://github.com/eliottcassidy2000/math/commit/06a3e93640dabca3c77d624f799142330724fb93); exact five-type census for defect≤5, 33,864 boards checked.
