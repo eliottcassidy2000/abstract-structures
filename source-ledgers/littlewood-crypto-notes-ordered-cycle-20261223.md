@@ -2,7 +2,7 @@
 
 Pinned [source](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes), 223 directories 000–222. Random start 183; advance through 222, wrap to 000, finish after 182. Rows are dedicated completed sessions, separate from the earlier reading ledger. Full reading, partial reading, and safe scope assessments distinguished.
 
-Completed 110/223; next 070.
+Completed 111/223; next 071.
 
 | Session | Source | Reading and result |
 |---:|---|---|
@@ -225,3 +225,5 @@ Completed 110/223; next 070.
 | 109 | 068 plain MinRank | Manifest-only scope; [independent symmetric tetrahedral square rail and unique prime19](https://github.com/eliottcassidy2000/math/commit/547ff5e199adfeb9b5de2bdb88e03e2b223bee32). |
 
 | 110 | 069 worst-case decoding | Manifest-only scope; [independent zero-density four-tetrahedral symmetric rail](https://github.com/eliottcassidy2000/math/commit/882931eb4ce62fed85bcce6d561e83f3e18e8e1f). |
+
+| 111 | 070 worst-case sparse LPN | Manifest-only scope; [independent adjacent centers four-tetrahedra local universality](https://github.com/eliottcassidy2000/math/commit/684f4e4208fcad5d1ef870b3a44ac846b4f311f9). |
