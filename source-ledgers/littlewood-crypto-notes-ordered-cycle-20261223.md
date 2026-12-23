@@ -2,7 +2,7 @@
 
 Pinned [source](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes), 223 directories 000–222. Random start 183; advance through 222, wrap to 000, finish after 182. Rows are dedicated completed sessions, separate from the earlier reading ledger. Full reading, partial reading, and safe scope assessments distinguished.
 
-Completed 192/223; next 152.
+Completed 193/223; next 153.
 
 | Session | Source | Reading and result |
 |---:|---|---|
@@ -389,3 +389,5 @@ Completed 192/223; next 152.
 | 191 | 000150-depth-three-lower-bound | Manifest-only scope; [independent unique signed split of first activated clock shore](https://github.com/eliottcassidy2000/math/commit/bdf0c2a35589d36260a89d5874f196fef42a7d36). |
 
 | 192 | 000151-majority-superquadratic-formulas | Manifest-only scope; [independent Fermat layer activation and no-cutoff theorem](https://github.com/eliottcassidy2000/math/commit/60323f3fb04a8f89068e3f9702079fae525d4526). |
+
+| 193 | 000152-tight-krw-conjecture-false | Manifest-only scope; [independent antiperiodic Fermat multiplication-necklace clock](https://github.com/eliottcassidy2000/math/commit/50e2aed3b5a1dbf9cac2132b5ee43e5cfc5f4b25). |
