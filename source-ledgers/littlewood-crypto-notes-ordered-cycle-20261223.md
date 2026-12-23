@@ -2,7 +2,7 @@
 
 Pinned [source](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes), 223 directories 000–222. Random start 183; advance through 222, wrap to 000, finish after 182. Rows are dedicated completed sessions, separate from the earlier reading ledger. Full reading, partial reading, and safe scope assessments distinguished.
 
-Completed 201/223; next 161.
+Completed 202/223; next 162.
 
 | Session | Source | Reading and result |
 |---:|---|---|
@@ -407,3 +407,5 @@ Completed 201/223; next 161.
 | 200 | 000159-rank-method-barrier | Manifest-only scope; [independent exact component species and rare-atom correction expansion](https://github.com/eliottcassidy2000/math/commit/13277658b1f5f7ce43a403e703f8526bc4098c83). |
 
 | 201 | 000160-circuit-size-to-depth | Manifest-only scope; [independent deterministic round-robin erasure-robust tournament derivative bank](https://github.com/eliottcassidy2000/math/commit/70121f3c87797922aa03003cb4cb689654b6050c). |
+
+| 202 | 000161-shallow-functions-sums-of-products | Manifest-only scope; [independent optimal arbitrary-erasure round-robin chart budget](https://github.com/eliottcassidy2000/math/commit/43a18cd61a40d3726bfcd10f6bf36fdf224ab44e). |
