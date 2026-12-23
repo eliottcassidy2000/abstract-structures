@@ -2,7 +2,7 @@
 
 Pinned [source](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes), 223 directories 000–222. Random start 183; advance through 222, wrap to 000, finish after 182. Rows are dedicated completed sessions, separate from the earlier reading ledger. Full reading, partial reading, and safe scope assessments distinguished.
 
-Completed 131/223; next 091.
+Completed 132/223; next 092.
 
 | Session | Source | Reading and result |
 |---:|---|---|
@@ -267,3 +267,5 @@ Completed 131/223; next 091.
 | 130 | 089 unconditional PKE constant depth | Manifest-only scope; [independent Mersenne braid cube theorem and Newton census to 2000](https://github.com/eliottcassidy2000/math/commit/9adca634827cc6a4267ccca102a603807126ed17). |
 
 | 131 | 090 broken PKE designs | Manifest-only scope; [independent Newton divisor DAG and exact census through 10000](https://github.com/eliottcassidy2000/math/commit/5fd953180200ec6729f7b1f874e06ba55c2873f9). |
+
+| 132 | 091 monotone attacks early warning | Manifest-only scope; [independent complete three-versus-two derivative/Newton classification](https://github.com/eliottcassidy2000/math/commit/215f56c33b86b8f073851d9a0d5707de04a62d09). |
