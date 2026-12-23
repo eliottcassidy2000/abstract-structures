@@ -3,7 +3,7 @@
 Pinned source snapshot: a9d52cd52f439085d5bcb306a8c318cd258878e9, inventoried 223 numbered directories on Dec 23 2026. The user requested continuing reading, including proof techniques and archive connections. A directory listing is not a proof review. The public notes are working research; a source claim, independent theorem, finite replay, and an actual formal build are separate statuses. Mathematical and defensive security-proof material is the focus; we are not developing applied attacks on protections. No other agent's reading is treated as mine.
 
 ## Circular lap (requested 2026-12-23)
-Start: 000172. Completed this lap: 79/223. Next: 000028. Order increments numerically, wraps after 000222 to 000000.
+Start: 000172. Completed this lap: 80/223. Next: 000029. Order increments numerically, wraps after 000222 to 000000.
 
 - 000172: [local parity versus PSD thresholds](https://github.com/eliottcassidy2000/math/blob/c6ebbc95f8eaca4a1864efd8502feec28c9556ea/research/shannon-crypto-notes-172-tournament-parity-local-vs-psd-threshold.md). Read intro, prelim, setup, bluff, squares, lifting and algebraic sections; surveyed compiler/switching/masking/decoys. Mathematical transfer, not independent formal build.
 
@@ -190,6 +190,8 @@ Start: 000172. Completed this lap: 79/223. Next: 000028. Order increments numeri
 - 000026: [doubly-even octal shadow census](https://github.com/eliottcassidy2000/math/commit/a192f238a15b7f505f05b765b20ac99d8a7b8755), source README overview, independent classical quadratic enumeration.
 
 - 000027: [transpose streaming memory](https://github.com/eliottcassidy2000/math/commit/bb79f4dd0814962f41b3d2fd368ef1b6d8c74da7), source README overview, independent public order buffer theorem.
+
+- 000028: [A000568 first three symmetry shells](https://github.com/eliottcassidy2000/math/commit/573a00dbc4f4c2968cf96250e5e71fd67bc1c239), source README overview, independent ordinary tournament asymptotic enumeration.
 
 ## Completed mathematical transfer
 
