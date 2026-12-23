@@ -2,7 +2,7 @@
 
 Pinned [source](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes), 223 directories 000–222. Random start 183; advance through 222, wrap to 000, finish after 182. Rows are dedicated completed sessions, separate from the earlier reading ledger. Full reading, partial reading, and safe scope assessments distinguished.
 
-Completed 219/223; next 179.
+Completed 220/223; next 180.
 
 | Session | Source | Reading and result |
 |---:|---|---|
@@ -443,3 +443,5 @@ Completed 219/223; next 179.
 | 218 | 000177-cutting-planes-need-large-coefficients | Manifest-only scope; [independent exact norm-one Fermat-circle chart cap](https://github.com/eliottcassidy2000/math/commit/cd3dd0b9ae1127f40befeddb7f5d6706ef96e203). |
 
 | 219 | 000178-graph-isomorphism-n-log-n | Manifest-only scope; [independent exact Mersenne/Fermat parabolic branch defect](https://github.com/eliottcassidy2000/math/commit/05bf63ba764ede30ac7c40ca8229efb27bba10f3). |
+
+| 220 | 000179-braid-conjugacy-polynomial-time | Manifest-only scope; [independent 23/89 subgroup parabolic defect census](https://github.com/eliottcassidy2000/math/commit/b0b5ede4f39e37d2d75abf5c48b9248785198076). |
