@@ -1,0 +1,2 @@
+# Mirror feedback ideal
+For ordered run-bank q_k of A, mirror A* and feedback Z, H=sum C_k(Z)[(q_(k−1)+q_k)²+q_k²+(q_k+q_(k+1))²]. Integral ideal exactly gcd k! times bracket; transitive feedback rows are unit triangular after factorial weights. A prime divides every feedback iff the entire integer slot profile vanishes modulo p, proved by last two moments and reversal parity. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/2c5368482e56b9f9aa7ab7294a93874743af013a).
