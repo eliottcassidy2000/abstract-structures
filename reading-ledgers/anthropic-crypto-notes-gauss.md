@@ -265,7 +265,7 @@ Dedicated 203 pass: formal-translation series, excess slope control, cover inter
 [Exact all-prime digit stripe and weighted ternary extension](https://github.com/eliottcassidy2000/math/commit/fe6b933084f8c7b8ffc7ff5a338428e5e2dbc506): rank telescoping and Lucas carry plus lower-digit construction; arbitrary integer weighted ternary unit normalization sharp, prime five weighted counterexample. Scope exact agreement not mixed-characteristic correlation.
 
 ## Random-start sequential cycle (owner correction, Dec 23)
-Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw: **000209**. Order: 209 → 210 → … → 222 → 000 → … → 208. Count: **34/223**; next: **000020**. Prior passes are retained above but do not count for this new traversal. Each completed pass gets a dated proof link and advances one slot.
+Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw: **000209**. Order: 209 → 210 → … → 222 → 000 → … → 208. Count: **35/223**; next: **000021**. Prior passes are retained above but do not count for this new traversal. Each completed pass gets a dated proof link and advances one slot.
 
 - Cycle 1/223: 000209 — [heterogeneous spread support growth](https://github.com/eliottcassidy2000/math/commit/5eb70e15cce4134fac4708e04643313440d85a7a). Exact completed pass; next 000210.
 
@@ -334,3 +334,5 @@ Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw:
 33. 000018 — independent Rule90 finite-seed stationary-column exact dyadic burst compiler, Stern counts and reflection criterion; encryption excluded. [Proof](https://github.com/eliottcassidy2000/math/commit/bfa29efd0a8d5ccf612f62b03609d021133d1b34).
 
 34. 000019 — independent Rule90→150 Pascal involution transfer, exact stationary density and late decoder; known mirror criterion credited, encryption excluded. [Proof](https://github.com/eliottcassidy2000/math/commit/dd43017e8dc00a7425b9503ef37839ea01144539).
+
+35. 000020 — independent nonlinear Rule210 exact sharp moving-edge zero wave and Pascal period; local Rule30 obstruction, encryption excluded. [Proof](https://github.com/eliottcassidy2000/math/commit/e41119894a55ecf9fb7e8528b1e8a22a65c962e0).
