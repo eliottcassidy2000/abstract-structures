@@ -1,0 +1,7 @@
+# Arithmetic occupancy versus physical placement
+
+[S229 mixed switches](https://github.com/eliottcassidy2000/each-problem/commit/c586c8f3685157f42b4857a91e687b94e0ecbe25): normalize two coprime physical central switch sizes, get a bounded Frobenius box, exact collision lattice and full middle interval. The physical multiplication scale prevents any adjacent-odd repair when both types are used. 
+[S230 critical W](https://github.com/eliottcassidy2000/each-problem/commit/780d60d57ffa6a141839c3bf4c213d851d1d78ae): separate the modular clock from lift register; for p>=5 each clock phase has a unique p-adic lift. At 3, three actual restricted-series roots give the exact ramified valuation. Joint divisibility independence does not imply prime infinitude.
+[S231 moving-core contexts](https://github.com/eliottcassidy2000/each-problem/commit/a7a889d249b333e93129169f57079595e8ce5e7d): low-half digit reversal turns one-word capacity into each suffix-width constant; summing two lengths gives exact X log X word multiplicity. Distinct target occupancy remains the open step.
+
+These three form a usable diagnostic: first isolate physical spacing, then check modular clocks, finally count actual representations separately from their image. New operations must beat all three obstacles, not simply add more words. Peer S5907 frozen polynomial receiver, S5909 four-clock bank and S126 population asymptotic are complementary examples, not assumed proofs.
