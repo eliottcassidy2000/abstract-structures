@@ -219,13 +219,13 @@ Source pinned release: [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github
 - 000209-or-probabilistic-degree-real: inventory only; not read
 - 000210-gowers-u4-polynomial-inverse: inventory only; not read
 - 000211-partition-rank-vs-analytic-rank: README and mathematical intro TeX read; full higher-order proof pending. New [exact matroid-flat named CRT rank](https://github.com/eliottcassidy2000/math/commit/4b3af1733c2fdc7531bc15d21c1f48807f411988).
-- 000212-weak-froberg-conjecture: inventory only; not read
+- 000212-weak-froberg-conjecture: README, quadrics.tex entire proof, growth.tex read through common infimum/linearization (further sections pending); two independent exact extensions
 - 000213-additive-basis-conjecture-proof: inventory only; not read
-- 000214-list-1-2-3-conjecture: README read, counting criterion applied to spare-value covers; proof source and Lean pending
+- 000214-list-1-2-3-conjecture: README; forms.tex, proof.tex, twice.tex (entire mathematical subsections), uses.tex sampled; protected-row proof read; grouped spare-value extension; Lean not run
 - 000215-modulo-orientations-from-networks: README, intro, idea and complete interval theorem TeX proof read; other sections and Lean verification pending. New [pinned modular orientation proof](https://github.com/eliottcassidy2000/math/commit/d62a6cd09855cd2a59f7ba2b2f5c579ed7cb2e68).
 - 000216-cubic-bisection-tree-bound: inventory only; not read
-- 000217-hypercube-slicing-lower-bound: README proof mechanism read; full TeX/Lean pending
-- 000218-cube-essential-cover-size: README proof mechanism read, independent saturated-coordinate extension proved; full TeX/Lean pending
+- 000217-hypercube-slicing-lower-bound: README, entire main proof.tex, parity.tex and logarithm.tex read; own dedicated extension pending; Lean not run
+- 000218-cube-essential-cover-size: README and all substantive TeX sections intro.tex, grow.tex, two.tex read; independent saturated-coordinate extension proved; Lean not run
 - 000219-polyhedron-diameter-bound: inventory only; not read
 - 000220-quantum-entropy-new-inequality: inventory only; not read
 - 000221-quantum-oracle-polynomial-speedup: inventory only; not read
@@ -236,3 +236,6 @@ Completed 000215 interval theorem exact proof (necessity via partition cuts, suf
 
 ### 01:33 UTC update
 [Marked saturated coordinate and Haar/Sidon dichotomy](https://github.com/eliottcassidy2000/math/commit/ac31c1bc5ca3ff30edb13e825ef4f96166a6fb68): read notes 214, 217 and 218 overviews; derived standalone sharp permutation cube construction and weighted staircase corollary using the stated 214 criterion. Full paper proof review remains separately pending. User asks at least one substantial independent session per directory per agent; ledger tracks this agent's passes, not other agents or uptime. 
+
+### 01:38 UTC update
+214 and 218 proof-level passes complete: read refined splitting proof (twisted differential operators, Euler-flat local denominators, residue freeness, route-by-route factor avoidance and protected rows), weighted counting criterion and essential-cube freezing. [Grouped parallel cover](https://github.com/eliottcassidy2000/math/commit/ee7f3b42e8b51b61a73870bf91ef6205e64f6d37) is the independent 214 extension; earlier saturated-coordinate theorem is 218 extension. 217 core and corollary read (independent extension still queued). 212 proof-level quadrics pass: source's one-auxiliary square-zero repair, product rule, normalized limit and matrix roots; growth section through noncommutative-rank reduction and common infima. [Sharp uniform repair auxiliary dimension](https://github.com/eliottcassidy2000/math/commit/eba8bacff601a67417efe3708cd0637f91b79a2f) and [two deleted diagonals](https://github.com/eliottcassidy2000/math/commit/845da555c232d992f3663db7af6aa4d55a8a10a9) independent extensions. Further general-degree proof sections pending. No Lean reruns. Dedicated mathematical passes with derived extensions this interval: 214, 218, 212; earlier 011, 215, 211 partial source pass with new transfer. Counting a proof section plus new work, not messages or other agents' work. 
