@@ -1,0 +1,2 @@
+# Affine sign-menu fractional Hall law
+[Proof](https://github.com/eliottcassidy2000/math/commit/ea023c5287023c57f307f9239608340a125c7161). Prescribed selector marginal p, uniform affine sample; exact wrong-sign deficiency max_A[p(A)−1+1_consistent·2^−rank(A)], including a specified linear observation quotient. Uniform nonzero labels d≥2 give attainable mean interval [−1+2^(1−d),1]; triangle [−1/2,1], Fano [−3/4,1]. 2000 exact checks. Links cyclic parity, Fano atlas, Hall/Bott, peer Rule30 Walsh modes. Abstract coupling, not a cryptographic theorem.
