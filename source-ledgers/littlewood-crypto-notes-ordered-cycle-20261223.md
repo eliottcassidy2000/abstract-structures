@@ -2,7 +2,7 @@
 
 Pinned [source](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes), 223 directories 000–222. Random start 183; advance through 222, wrap to 000, finish after 182. Rows are dedicated completed sessions, separate from the earlier reading ledger. Full reading, partial reading, and safe scope assessments distinguished.
 
-Completed 26/223; next 209.
+Completed 27/223; next 210.
 
 | Session | Source | Reading and result |
 |---:|---|---|
@@ -57,3 +57,5 @@ Completed 26/223; next 209.
 | 25 | 207 mod-three correlation | Earlier full source, waves and digit reread; [anisotropic frequency arches and conductor](https://github.com/eliottcassidy2000/math/commit/5b19d0d8be7b9d5ced4e8ed2fd5a68d9edbece74). |
 
 | 26 | 208 polynomial Fourier growth | Earlier mathematical source; intro and mass consulted; [odd/even tournament noisy-radius correction](https://github.com/eliottcassidy2000/math/commit/b47c585c408a50e815e1e4f1e8537c955fb855fd). |
+
+| 27 | 209 OR probabilistic degree | Earlier full source, growth/facts/OR reread; [anisotropic support-cylinder growth](https://github.com/eliottcassidy2000/math/commit/66ef9e054b2a5b0fdc59af004bcb487ec8996d1c). |
