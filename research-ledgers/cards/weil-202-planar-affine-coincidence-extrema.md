@@ -1,0 +1,2 @@
+# Planar affine coincidence sharp extremizers
+[Proof](https://github.com/eliottcassidy2000/math/commit/181ebd4d53117de4e82a3dd474acf398ee015411). All moments of random affine-functional agreement via augmented-point rank; extension-field observations recover subset rank populations. For spanning affine planar L≤q+1, #lines hitting = L(q+1)−C(L,2) to L(q+1)−2L+3, exact arcs and near-pencils, with identical first two moments. 244902 spanning-set checks. Plücker Kakeya, Moore anti-flag, BSD pencil, peer margin duality. Finite geometry only.
