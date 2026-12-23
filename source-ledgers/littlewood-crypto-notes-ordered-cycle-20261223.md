@@ -2,7 +2,7 @@
 
 Pinned [source](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes), 223 directories 000–222. Random start 183; advance through 222, wrap to 000, finish after 182. Rows are dedicated completed sessions, separate from the earlier reading ledger. Full reading, partial reading, and safe scope assessments distinguished.
 
-Completed 154/223; next 114.
+Completed 155/223; next 115.
 
 | Session | Source | Reading and result |
 |---:|---|---|
@@ -313,3 +313,5 @@ Completed 154/223; next 114.
 | 153 | 112 quantum Feistel beyond birthday | Manifest-only scope; [independent regular diamond divergence exact named squared Gram flux](https://github.com/eliottcassidy2000/math/commit/17b9aea9035740c0109d807868fffe136fd7da96). |
 
 | 154 | 113 AES like t-wise independence | Manifest-only scope; [independent all-order centered Gram flux eigenbasis under doubling](https://github.com/eliottcassidy2000/math/commit/e5ccae91fa61abd729ce92559e1da111bf34d830). |
+
+| 155 | 114 t-wise independence linear rounds | Manifest-only scope; [independent regular tournament doubling integral Smith reduction](https://github.com/eliottcassidy2000/math/commit/c72e49e036da4f9cd75781861d2ab32d40fc3678). |
