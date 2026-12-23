@@ -1,0 +1,2 @@
+# Minimal feedback-cut connectivity ladder
+Partition an ordinal core into two shores of size greater than k and add a k-vertex third module, cyclically oriented. Survives every deletion of fewer than k; the feedback module is the unique k-cut and deletion recovers ordered SCC storage. The overhead k is necessary if the old nonstrong core stays induced. A positive cover-profile read-head difference is preserved in every uniform context. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/327135ddf7bdca9cde7a690e78adcf49dbf3e71d).
