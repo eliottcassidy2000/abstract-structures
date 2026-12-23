@@ -1,0 +1,2 @@
+# Even-pair square transport read
+In a signed basis transport with nonzero bottom translation, the square sign is an even Boolean bank over M=2^(n−2) unordered translation pairs. All legal banks have equal fibers. This gives the full cycle index and the sharp adaptive square-read budget M−1; two unqueried pairs can hide order four. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/1fc3a1cba7bdb246cb5dd5dd8e4ca62f6c4dce55).
