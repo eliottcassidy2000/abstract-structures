@@ -2,7 +2,7 @@
 
 User's Dec 23 02:24 UTC directive: random initial directory, one dedicated session per directory in numeric order, advancing only after completion and wrapping once. Random start 000189; pinned release a9d52cd52f439085d5bcb306a8c318cd258878e9. Target 223. Earlier nine sessions remain in the separate historical ledger and do not count toward this traversal.
 
-**Completed: 207/223. Next: 000173.**
+**Completed: 208/223. Next: 000174.**
 
 Every row must include source ID, verified result or scoped defensive review, source reading scope, and proof/report commit. Formal verification is separately tracked. No claim of proof of an open conjecture follows merely from completing a session.
 
@@ -282,3 +282,4 @@ Every row must include source ID, verified result or scoped defensive review, so
 205. 000170 — [Skew cube B3 denominator](https://github.com/eliottcassidy2000/math/commit/efae42bfe25fd631430aab448e078d543c1da7fd); Exact third moment and sharp integer minimum 38880.
 206. 000171 — [Sharp local skew-cube valuation density](https://github.com/eliottcassidy2000/math/commit/1453e3787e5b3d487b5609fa7e96f2a4fb68d5ce); Exact CRT fraction 8/945 among admissible coordinates.
 207. 000172 — [All-prime affine root arrangement](https://github.com/eliottcassidy2000/math/commit/a48682cd0b4b6a28572ee7c4f7533811edd7daef); Closed local counting polynomials for skew cube factors.
+208. 000173 — [81-edge saturated ternary carrier](https://github.com/eliottcassidy2000/math/commit/d7b662e762c253f92fe176c22a7dfdf0fb58d4b3); Four separating colorings, girth eight, intrinsic shore asymmetry.
