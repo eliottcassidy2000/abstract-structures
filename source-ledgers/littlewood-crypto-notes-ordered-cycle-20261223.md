@@ -2,7 +2,7 @@
 
 Pinned [source](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes), 223 directories 000–222. Random start 183; advance through 222, wrap to 000, finish after 182. Rows are dedicated completed sessions, separate from the earlier reading ledger. Full reading, partial reading, and safe scope assessments distinguished.
 
-Completed 38/223; next 221.
+Completed 39/223; next 222.
 
 | Session | Source | Reading and result |
 |---:|---|---|
@@ -81,3 +81,5 @@ Completed 38/223; next 221.
 | 37 | 219 polyhedron diameter | Partial: layers and colors; [persistent-face exact matching-clock classification](https://github.com/eliottcassidy2000/math/commit/c9a12cbe7d53abf093452b653a62c23eff3432f5). |
 
 | 38 | 220 quantum entropy | Partial: gluing and equality excerpts; [hidden-basis tree/cycle Potts posterior](https://github.com/eliottcassidy2000/math/commit/efe13d29f3c08a9c47a4d91f34ea8499f74da431). |
+
+| 39 | 221 quantum oracle | Scope-limited generic rare-event probability (intro only); [sharp Shannon selection price](https://github.com/eliottcassidy2000/math/commit/6ca3a0aeb58d6350c5b07121f2f0f52953a9f781). No attack or oracle procedure. |
