@@ -1,0 +1,3 @@
+# Actual circular arc chain complex and winding lattice
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/7584471f2b28e83da02d56c0436ed6e987247807). Arc indicator columns A have ∂A=B, the signed contact-graph incidence. A spanning forest splits B integrally. On cycles A returns a constant equal to integer winding, so the only possible nonunit Smith factor is gcd of all windings. For even n, no two distinct speeds yield a contact cycle; three speeds h(nt−1),h(nt+1),h((nt)^2−1) yield h literal four-edge partition relations. At n14 speeds≤194 are forest; the complete basis through1000 has sixteen zero-winding zippers. This is an actual integral complex, not the separate overlap-cover graph.
