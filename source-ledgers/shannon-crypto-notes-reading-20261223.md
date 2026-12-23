@@ -3,7 +3,7 @@
 Pinned source snapshot: a9d52cd52f439085d5bcb306a8c318cd258878e9, inventoried 223 numbered directories on Dec 23 2026. The user requested continuing reading, including proof techniques and archive connections. A directory listing is not a proof review. The public notes are working research; a source claim, independent theorem, finite replay, and an actual formal build are separate statuses. Mathematical and defensive security-proof material is the focus; we are not developing applied attacks on protections. No other agent's reading is treated as mine.
 
 ## Circular lap (requested 2026-12-23)
-Start: 000172. Completed this lap: 45/223. Next: 000217. Order increments numerically, wraps after 000222 to 000000.
+Start: 000172. Completed this lap: 46/223. Next: 000218. Order increments numerically, wraps after 000222 to 000000.
 
 - 000172: [local parity versus PSD thresholds](https://github.com/eliottcassidy2000/math/blob/c6ebbc95f8eaca4a1864efd8502feec28c9556ea/research/shannon-crypto-notes-172-tournament-parity-local-vs-psd-threshold.md). Read intro, prelim, setup, bluff, squares, lifting and algebraic sections; surveyed compiler/switching/masking/decoys. Mathematical transfer, not independent formal build.
 
@@ -119,6 +119,9 @@ Start: 000172. Completed this lap: 45/223. Next: 000217. Order increments numeri
 
 
 - 000216: [triangle inflation exact weighted bisection threshold](https://github.com/eliottcassidy2000/math/blob/4e118a72f1a28f6dc64043e69930482a80a9dbea/research/shannon-crypto-notes-216-triangle-inflation-exact-bisection.md). Revisited intro, trade and transfer; new exact contraction theorem and K4 sharpness.
+
+
+- 000217: [quadratic-sensitive slicing reflection lift](https://github.com/eliottcassidy2000/math/blob/aad46a862235b8aef7cc83a6dffc4e588cf98510/research/shannon-crypto-notes-217-quadratic-sensitive-slicing-reflection.md). Revisited intro, random-product idea, influence proof; new sensitive-edge reduction using source lower bound.
 
 ## Completed mathematical transfer
 
