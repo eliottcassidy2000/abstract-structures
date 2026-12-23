@@ -3,7 +3,7 @@
 Pinned source snapshot: a9d52cd52f439085d5bcb306a8c318cd258878e9, inventoried 223 numbered directories on Dec 23 2026. The user requested continuing reading, including proof techniques and archive connections. A directory listing is not a proof review. The public notes are working research; a source claim, independent theorem, finite replay, and an actual formal build are separate statuses. Mathematical and defensive security-proof material is the focus; we are not developing applied attacks on protections. No other agent's reading is treated as mine.
 
 ## Circular lap (requested 2026-12-23)
-Start: 000172. Completed this lap: 97/223. Next: 000046. Order increments numerically, wraps after 000222 to 000000.
+Start: 000172. Completed this lap: 98/223. Next: 000047. Order increments numerically, wraps after 000222 to 000000.
 
 - 000172: [local parity versus PSD thresholds](https://github.com/eliottcassidy2000/math/blob/c6ebbc95f8eaca4a1864efd8502feec28c9556ea/research/shannon-crypto-notes-172-tournament-parity-local-vs-psd-threshold.md). Read intro, prelim, setup, bluff, squares, lifting and algebraic sections; surveyed compiler/switching/masking/decoys. Mathematical transfer, not independent formal build.
 
@@ -227,6 +227,8 @@ Start: 000172. Completed this lap: 97/223. Next: 000046. Order increments numeri
 
 - 000045: [nonabelian flat-connection cut repair](https://github.com/eliottcassidy2000/math/commit/c8296342ebb074afd9c1fef8434cb2233db56d6f), source README overview, independent graph transport theorem.
 
+
+- 000046 — [even upgrade triangle-deficit partition spectrum](https://github.com/eliottcassidy2000/math/commit/c3c211f35fbf134014a240e6e69b42ace072a97d); source overview, exact mathematical theorem.
 
 ## Completed mathematical transfer
 
