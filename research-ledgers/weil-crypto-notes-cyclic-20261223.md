@@ -2,8 +2,8 @@
 
 Random starting index sampled uniformly with Math.random(): **120**. Release a9d52cd52f439085d5bcb306a8c318cd258878e9; indices 0–222. Each completed session increments count and advances modulo 223. Prior seven sessions remain in the historical [ledger](weil-crypto-notes-coverage-20261223.md), not counted in this fresh ordered pass.
 
-Completed in cycle: **21/223**.
-Next index: **141**.
+Completed in cycle: **22/223**.
+Next index: **142**.
 Start: 120. End after 119, returning to 120. No skipping, including previously reviewed indices. No full proof audit or formal verification implied by one session.
 
 ## Completed sessions
@@ -49,3 +49,5 @@ Start: 120. End after 119, returning to 120. No skipping, including previously r
 20. 139, 2026-12-23: [joint star/triangle cancellation-free XOR cost](https://github.com/eliottcassidy2000/math/commit/88d802bf07b7b88b7f189a08da5c220897dae119). Introduction gate-resource theme; exact restricted circuit bound via global wedge packing and 24,450 checked assignments. No general circuit lower bound, PH result, source audit or Lean build.
 
 21. 140, 2026-12-23: [adaptive triangle-score variance](https://github.com/eliottcassidy2000/math/commit/3874a4053be4af9c7906434b3b5aa3b47ce0d165). Introduction query/influence theme; independent quadratic tournament observable, exact four-query decision table and recurrence n=4…8. No quantum simulation or source theorem audit/Lean build.
+
+22. 141, 2026-12-23: [linearized affine holonomy rank obstruction](https://github.com/eliottcassidy2000/math/commit/afa7d132f552db163e81acc6e78b569dc331f604). Introduction local-consistency theme; explicit square-zero group action, exact subgroup fixed-point counts, dimension-four minimality and general bounds. Subgroup census F4/F8/F16. No counterexample to full elimination, source audit or Lean build.
