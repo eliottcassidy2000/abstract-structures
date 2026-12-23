@@ -2,7 +2,7 @@
 
 User's Dec 23 02:24 UTC directive: random initial directory, one dedicated session per directory in numeric order, advancing only after completion and wrapping once. Random start 000189; pinned release a9d52cd52f439085d5bcb306a8c318cd258878e9. Target 223. Earlier nine sessions remain in the separate historical ledger and do not count toward this traversal.
 
-**Completed: 120/223. Next: 000086.**
+**Completed: 121/223. Next: 000087.**
 
 Every row must include source ID, verified result or scoped defensive review, source reading scope, and proof/report commit. Formal verification is separately tracked. No claim of proof of an open conjecture follows merely from completing a session.
 
@@ -195,3 +195,4 @@ Every row must include source ID, verified result or scoped defensive review, so
 118. 000083 — [Quaternary prism fractional-only averaging](https://github.com/eliottcassidy2000/math/commit/afc8838bd6698bad0a67af899434a4f431b50f58); K4 prism 16 perfect matchings, eight star covers, zH resolvable iff z even; lifted to all b≡4 mod8.
 119. 000084 — [Exact flexible target near-regular flow and all-size radius](https://github.com/eliottcassidy2000/math/commit/20fdc02c5c9062375d0e748277e6009d22324c6d); concurrent independent Littlewood flow, new sharp max m(m−1)/2 even, m(m+1)/2 odd, 32832 BFS controls.
 120. 000085 — [Edge-strong tournament radius half-shore threshold](https://github.com/eliottcassidy2000/math/commit/bcad6212644b9fac8dc935034ba0666cc12b2b49); exact R_n−k for k≤floor(m/2), strict extra gap above, all shell named backward-arc formula.
+121. 000086 — [High edge-connectivity tournament radius block flow](https://github.com/eliottcassidy2000/math/commit/841c2fb9e3cc10e82fb9b245fa0989c500bf0b16); exact all-order aggregate optimization, shared odd/even closed form conjectural.
