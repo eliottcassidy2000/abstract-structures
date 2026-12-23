@@ -2,7 +2,7 @@
 
 User's Dec 23 02:24 UTC directive: random initial directory, one dedicated session per directory in numeric order, advancing only after completion and wrapping once. Random start 000189; pinned release a9d52cd52f439085d5bcb306a8c318cd258878e9. Target 223. Earlier nine sessions remain in the separate historical ledger and do not count toward this traversal.
 
-**Completed: 90/223. Next: 000056.**
+**Completed: 91/223. Next: 000057.**
 
 Every row must include source ID, verified result or scoped defensive review, source reading scope, and proof/report commit. Formal verification is separately tracked. No claim of proof of an open conjecture follows merely from completing a session.
 
@@ -165,3 +165,4 @@ Every row must include source ID, verified result or scoped defensive review, so
 88. 000053 — [Mersenne Rule90 partial-time error horizon](https://github.com/eliottcassidy2000/math/commit/459143f84a794bd8c5015f3f5ed7ac481d6c3476); detection at 3·2^(h−2)−1, correction at 7·2^(h−3)−1; Sidon tap proof, exact column checks h2..12. Linear code scope.
 89. 000054 — [Equivariant switching Nash support dictionary](https://github.com/eliottcassidy2000/math/commit/f6f1981409a01d45cfb1b26b375d0d4006f31afa); odd subset bijection and stabilizer, transitive switching necklaces, explicit payoff-preserving converse switch, 50,250 checks. Classical random size law credited Fisher–Reeves.
 90. 000055 — [Single-switch Nash jump and round parity clock](https://github.com/eliottcassidy2000/math/commit/8c1cd02b1d5828749074e8cebfc16bad396b433b); exact two-anchor thirds, random size jump doubled Bin(n−2,1/4) odd vs transitive antiperiodic derivative toggles adjacent bits. 6,940 exact equilibrium tests.
+91. 000056 — [Pure-source switching path kernel](https://github.com/eliottcassidy2000/math/commit/e867329cd4b7d26635adf6521da214b720e341d6); all Nash jumps Hamming2 iff round, unique path core with >=4 vertices, exact named switching recurrence; B4=2,B5=0,B6=304,B7=10880. All normalized boards through n7 checked.
