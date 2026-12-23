@@ -2,7 +2,7 @@
 
 Pinned [source](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes), 223 directories 000–222. Random start 183; advance through 222, wrap to 000, finish after 182. Rows are dedicated completed sessions, separate from the earlier reading ledger. Full reading, partial reading, and safe scope assessments distinguished.
 
-Completed 63/223; next 023.
+Completed 64/223; next 024.
 
 | Session | Source | Reading and result |
 |---:|---|---|
@@ -131,3 +131,5 @@ Completed 63/223; next 023.
 | 62 | 021 ShannonKEM | Manifest-only scope; [eventual prime-power critical Smith-height shift](https://github.com/eliottcassidy2000/math/commit/b58f195e5f73b499a6bc78225031c52a8c41c844). |
 
 | 63 | 022 IO from LPN | Manifest-only scope; [independent two-parity overlap TV law](https://github.com/eliottcassidy2000/math/commit/2e862274a8aacfdd319e7bd6f46dcd804558f9d7). |
+
+| 64 | 023 shallow ciphers | Manifest-only scope; [independent left-permutive automata extreme-right influence law](https://github.com/eliottcassidy2000/math/commit/630ff237da830980c3e9fd177d4d5613fc95e860). |
