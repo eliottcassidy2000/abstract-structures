@@ -3,7 +3,7 @@
 Pinned source snapshot: a9d52cd52f439085d5bcb306a8c318cd258878e9, inventoried 223 numbered directories on Dec 23 2026. The user requested continuing reading, including proof techniques and archive connections. A directory listing is not a proof review. The public notes are working research; a source claim, independent theorem, finite replay, and an actual formal build are separate statuses. Mathematical and defensive security-proof material is the focus; we are not developing applied attacks on protections. No other agent's reading is treated as mine.
 
 ## Circular lap (requested 2026-12-23)
-Start: 000172. Completed this lap: 136/223. Next: 000085. Order increments numerically, wraps after 000222 to 000000.
+Start: 000172. Completed this lap: 137/223. Next: 000086. Order increments numerically, wraps after 000222 to 000000.
 
 - 000172: [local parity versus PSD thresholds](https://github.com/eliottcassidy2000/math/blob/c6ebbc95f8eaca4a1864efd8502feec28c9556ea/research/shannon-crypto-notes-172-tournament-parity-local-vs-psd-threshold.md). Read intro, prelim, setup, bluff, squares, lifting and algebraic sections; surveyed compiler/switching/masking/decoys. Mathematical transfer, not independent formal build.
 
@@ -305,6 +305,8 @@ Start: 000172. Completed this lap: 136/223. Next: 000085. Order increments numer
 - 000083 — [permutation forward-inverse exact common entropy](https://github.com/eliottcassidy2000/math/commit/316c6af10d061fe3debcf3d9ed2eceecf6a02f1c); source overview, exact probability and entropy theorem.
 
 - 000084 — [relative offset fixed-bit and prefix-rounding frontier](https://github.com/eliottcassidy2000/math/commit/87606aa2d407c81bd763eda7947d001a0b81930f); source overview, exact finite bit-resource theorem.
+
+- 000085 — [Walsh sign correlation reconstruction budget](https://github.com/eliottcassidy2000/math/commit/undefined); source overview, exact finite harmonic analysis theorem.
 
 ## Completed mathematical transfer
 
