@@ -1,0 +1,5 @@
+# High-girth donor separation (Erdős 151)
+
+[Complete proof](https://github.com/eliottcassidy2000/math/commit/1ed2a586d6ff5f7db5fd12f22dc5f8f40b591a13). For arbitrary c≥2 and R≥1, a random linear 3-uniform hypergraph without Berge triangles has M≥Rn donors on n vertices and no weak c-coloring. Attach two private page vertices per shadow edge. Every core pair belongs to three literal maximal triangles; all donors have empty single-share lists. The binary triangle-boundary quotient on core candidates has rank 2M, graphic rank ≤n−1. A global cocycle marking exactly two edges of every triangle certifies the required selector although every fixed c-color palette fails. This is a proved family, not a resolution of arbitrary Erdős 151.
+## Concept
+A sparse-in-incidence but arbitrarily high-chromatic triple system lifts to an actual graph without introducing unwanted core triangles. Private page attachments enforce multiplicity without altering core quotient relations. Cut, cycle and triangle-boundary ranks are distinct resources.
