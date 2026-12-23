@@ -2,7 +2,7 @@
 
 Pinned [source](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes), 223 directories 000–222. Random start 183; advance through 222, wrap to 000, finish after 182. Rows are dedicated completed sessions, separate from the earlier reading ledger. Full reading, partial reading, and safe scope assessments distinguished.
 
-Completed 99/223; next 059.
+Completed 100/223; next 060.
 
 | Session | Source | Reading and result |
 |---:|---|---|
@@ -203,3 +203,5 @@ Completed 99/223; next 059.
 | 98 | 057 one hard code suffices | Manifest-only scope; [independent Pfaffian fourth-power product sieve for tournament Gram defects](https://github.com/eliottcassidy2000/math/commit/4a7cae3b4c4b2410c28b2a75ff2adef50c4087bb). |
 
 | 99 | 058 MinRank to LPN | Manifest-only scope; [independent forced four-clique Gram defect classification](https://github.com/eliottcassidy2000/math/commit/8f5350d6a8d7cd8669ec8b8cb6391524ad17e65a). |
+
+| 100 | 059 LWE KEM one instance | Manifest-only scope; [independent n17 exclusion of all regular-component simple Gram defects](https://github.com/eliottcassidy2000/math/commit/9ad6abc7d231493983af08b3f7fc2faccc505c39). |
