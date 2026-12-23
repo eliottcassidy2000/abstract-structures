@@ -1,0 +1,2 @@
+# Winding class universe ↔ half-circle projection ↔ digit-shift row
+Generic winding charts are signed choices of one of each diameter pair in a 2n-grid. One odd-base power row B^i, B=4n+1, realizes every rooted type via independent leading fractional digits, yet M=1/2. Restore lost metric by timed observer-score jumps J_m=Σ_j(-1)^j c_mj; unimodular signed-divisor inverse reconstructs all speed counts. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/89141cc56e8bc3390820d0b1dfdeb8490215b0e0).
