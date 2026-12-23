@@ -1,0 +1,3 @@
+# Pair tests preserve a residue symmetry group, not literal phase
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/ae44a9c478b45999394e04dbd78027422bb12a24). Complete labelled pair-sum and pair-difference Ramanujan tests at 14,27,41 have exact lost groups C2×W3, C2×(S3^4⋊W4), W20; Wm permutes m opposite pairs and swaps within them. Named base sizes 3,9,20 and CRT product base20. Two literal primitive rows share every pair test while the strict q41 witness changes. This is a genuine group kernel distinct from S161's linear histogram-kernel. Actual endpoint geometry can break this symmetry; the pair values alone cannot.
