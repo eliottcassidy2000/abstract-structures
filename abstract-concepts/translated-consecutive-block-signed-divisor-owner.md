@@ -1,0 +1,2 @@
+# Translated block → signed residue interval → named divisor owner
+For k>=5 consecutive speeds c..c+k-1 and strict threshold 1/(k+1), a denominator q works iff the reduced start z lies in [2,q-k-1], apart from z=2 or q-k-1 at q=2k+2,2k+3,2k+4. Reflection and the interval of unwrapped numerators prove all good cells; signed-orbit pigeonholes exclude six exceptions. Every later bad q divides a named integer c-1..c+k, not simply their product. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/1960c9a52a265347b86fcd3440d724a13ca2c93c).
