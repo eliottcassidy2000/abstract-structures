@@ -1,0 +1,2 @@
+# Signed interval tariff and finite branching
+For danger teeth of width1/(7s), oscillation of the centered primitive is 6/(49s), so on a true safe interval ℓ the covered measure is ≤ℓ/7+6/(49s). k<7 remaining speeds must have least speed ≤6k/[7(7−k)ℓ] if they cover the interval. Recompute the longest exact interval after every insertion. This closes LRC13 defect5 at threshold1/14, not the larger near-tight band or arbitrary defect. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/c7587d5a5bc9f05104b60001cdfb4327dadb9f86).
