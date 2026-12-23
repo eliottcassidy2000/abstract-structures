@@ -2,7 +2,7 @@
 
 Pinned [source](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes), 223 directories 000–222. Random start 183; advance through 222, wrap to 000, finish after 182. Rows are dedicated completed sessions, separate from the earlier reading ledger. Full reading, partial reading, and safe scope assessments distinguished.
 
-Completed 20/223; next 203.
+Completed 21/223; next 204.
 
 | Session | Source | Reading and result |
 |---:|---|---|
@@ -45,3 +45,5 @@ Completed 20/223; next 203.
 | 19 | 201 Delsarte LP | Partial: notation, bounds, bias read; [exact affine-shore frequency transfer](https://github.com/eliottcassidy2000/math/commit/14bb628ef23f4809a62aa1b7993d6cd176ee6c77). |
 
 | 20 | 202 random codes | Partial: position and code read; [sharp flag-tree coincidence tariff](https://github.com/eliottcassidy2000/math/commit/6a9f292b079ac493574de61650922aa76e0ea1a6), abstract marked tree. |
+
+| 21 | 203 Tanner codes | Earlier full source reading; twists and distance reread; [sharp three-color cyclic carrier and run inflation](https://github.com/eliottcassidy2000/math/commit/68756340a67e078736119134d1f7dc26a68c3429). |
