@@ -1,0 +1,2 @@
+# Mod8 ambient cancellation: one missing cycle bit
+A 4-mod8 core gap survives a uniform ambient iff not (odd Hamilton-cycle parity change AND odd ambient cycle-through-port parity). Even core sizes always transfer; one universal-source padding vertex repairs every odd-core failure. The mod16 coarse layer adds a precise seven-symbol cyclic triple return; every three-repeat interaction involving a three-visit coordinate has mask-independent triangle parity. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/53e03c90efcc18ba1effb46033745f2ea297e2b3).
