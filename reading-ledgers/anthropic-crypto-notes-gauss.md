@@ -265,7 +265,7 @@ Dedicated 203 pass: formal-translation series, excess slope control, cover inter
 [Exact all-prime digit stripe and weighted ternary extension](https://github.com/eliottcassidy2000/math/commit/fe6b933084f8c7b8ffc7ff5a338428e5e2dbc506): rank telescoping and Lucas carry plus lower-digit construction; arbitrary integer weighted ternary unit normalization sharp, prime five weighted counterexample. Scope exact agreement not mixed-characteristic correlation.
 
 ## Random-start sequential cycle (owner correction, Dec 23)
-Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw: **000209**. Order: 209 → 210 → … → 222 → 000 → … → 208. Count: **184/223**; next: **000117**. Prior passes are retained above but do not count for this new traversal. Each completed pass gets a dated proof link and advances one slot.
+Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw: **000209**. Order: 209 → 210 → … → 222 → 000 → … → 208. Count: **185/223**; next: **000117**. Prior passes are retained above but do not count for this new traversal. Each completed pass gets a dated proof link and advances one slot.
 
 - Cycle 1/223: 000209 — [heterogeneous spread support growth](https://github.com/eliottcassidy2000/math/commit/5eb70e15cce4134fac4708e04643313440d85a7a). Exact completed pass; next 000210.
 
@@ -634,3 +634,5 @@ Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw:
 183. 000168 — Codifferent marked comparisons exactly ideal sum; constructive global two-mark lift with determinant-priced CRT height and same-prime 563 example. [Proof](https://github.com/eliottcassidy2000/math/commit/f1647134dc611e631aa9ec5575d5a336d36dcf4b).
 
 184. 000169 — Optimal universal tensor-generating mark compression D=1+Σ(r_i−1), Segre lower bound, robust coefficient scheme equivalent to raw primitive code. [Proof](https://github.com/eliottcassidy2000/math/commit/408a39419e128c31c7b4ceb167e8cad983ff175a).
+
+185. 000170 — Named factor fibers are contingency tables; squarefree factor allocation recovered by optimal binary derivative marks. [Proof](https://github.com/eliottcassidy2000/math/commit/e329f4ab3a57a0561e45f07e3595eb64e7226fb4).
