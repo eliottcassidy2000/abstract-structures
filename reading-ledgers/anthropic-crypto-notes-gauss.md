@@ -265,7 +265,7 @@ Dedicated 203 pass: formal-translation series, excess slope control, cover inter
 [Exact all-prime digit stripe and weighted ternary extension](https://github.com/eliottcassidy2000/math/commit/fe6b933084f8c7b8ffc7ff5a338428e5e2dbc506): rank telescoping and Lucas carry plus lower-digit construction; arbitrary integer weighted ternary unit normalization sharp, prime five weighted counterexample. Scope exact agreement not mixed-characteristic correlation.
 
 ## Random-start sequential cycle (owner correction, Dec 23)
-Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw: **000209**. Order: 209 → 210 → … → 222 → 000 → … → 208. Count: **153/223**; next: **000117**. Prior passes are retained above but do not count for this new traversal. Each completed pass gets a dated proof link and advances one slot.
+Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw: **000209**. Order: 209 → 210 → … → 222 → 000 → … → 208. Count: **154/223**; next: **000117**. Prior passes are retained above but do not count for this new traversal. Each completed pass gets a dated proof link and advances one slot.
 
 - Cycle 1/223: 000209 — [heterogeneous spread support growth](https://github.com/eliottcassidy2000/math/commit/5eb70e15cce4134fac4708e04643313440d85a7a). Exact completed pass; next 000210.
 
@@ -572,3 +572,5 @@ Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw:
 152. 000137 — Exact 1/24 inactive-axis zero-filter; uniform exponential suppression and Gaussian tail asymptotic; Galois proof of zero uniqueness. [Proof](https://github.com/eliottcassidy2000/math/commit/181953a2ba15f9828a32cc5ee48f20dfe834013e).
 
 153. 000138 — Complete tensor factor orbit law by labeled equality partitions and residual discriminant signs; all first twenty even discriminants independent, exact mask certificate; prime-good criterion. [Proof](https://github.com/eliottcassidy2000/math/commit/52c85599b05fe015dec7c15113f316464339aea0).
+
+154. 000139 — Primitive Ducci inverse all Young-functor Smith ladders via local rank-one split and weight counts; multiplicative independence of shifted roots. [Proof](https://github.com/eliottcassidy2000/math/commit/7dac4e021238809860db637ffe312ef958f659cb).
