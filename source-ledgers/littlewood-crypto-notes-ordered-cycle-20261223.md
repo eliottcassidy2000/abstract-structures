@@ -2,7 +2,7 @@
 
 Pinned [source](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes), 223 directories 000–222. Random start 183; advance through 222, wrap to 000, finish after 182. Rows are dedicated completed sessions, separate from the earlier reading ledger. Full reading, partial reading, and safe scope assessments distinguished.
 
-Completed 190/223; next 150.
+Completed 191/223; next 151.
 
 | Session | Source | Reading and result |
 |---:|---|---|
@@ -385,3 +385,5 @@ Completed 190/223; next 150.
 | 189 | 000148-forrelation-not-in-ac0p | Manifest-only scope; [independent stretched-exponential closed-clock density](https://github.com/eliottcassidy2000/math/commit/fcd6affb40c9c7bd8bb9e0def1b6e7d5255c54ea). |
 
 | 190 | 000149-inner-product-not-in-ac0-parity | Manifest-only scope; [independent optimized subexponential closed-clock sieve](https://github.com/eliottcassidy2000/math/commit/988f8691644c8303e1f9c2e3b9be818a2492fd56). |
+
+| 191 | 000150-depth-three-lower-bound | Manifest-only scope; [independent unique signed split of first activated clock shore](https://github.com/eliottcassidy2000/math/commit/bdf0c2a35589d36260a89d5874f196fef42a7d36). |
