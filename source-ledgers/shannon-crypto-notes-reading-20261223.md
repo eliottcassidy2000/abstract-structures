@@ -22,6 +22,8 @@ Pinned source snapshot: a9d52cd52f439085d5bcb306a8c318cd258878e9, inventoried 22
 
 [000219: polyhedron diameter](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000219-polyhedron-diameter-bound): all mathematical proof TeX read; dedicated session complete. [Independent result](https://github.com/eliottcassidy2000/math/commit/1505217d89dc54d29a9d03a8dd402ed2048e6d9c): exact cap-sensitive two-terminal score fiber geodesic distance and common-facet test by threshold token-graph matching. Formal build not run.
 
+[000220: quantum entropy inequality](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000220-quantum-entropy-new-inequality): all mathematical TeX proof sections read; dedicated session complete. [Derived corollary](https://github.com/eliottcassidy2000/math/commit/2894abd1b2634106b4a9b0d07a61c137b1452f60): sparse graph comparison penalty using three internally disjoint paths replaces 172 source terms with 84 at coefficient 43424, conditional on the source's established epsilon bound; same 28 systems. Direct entropy-transport lemma proved independently. Formal build not run.
+
 Next proof-source priorities: 214 permanent split and essential covers; 212 Fröberg series; 217 hypercube slicing, 216 cubic bisection, 215 electrical flow; 139 and 150 complexity bounds; 178–181 graph/braid/group conjugacy and 189–196 undecidability/group structure. Inventory covers the whole directory; proof reading is incremental.
 
 | Note | My reading status |
@@ -246,6 +248,6 @@ Next proof-source priorities: 214 permanent split and essential covers; 212 Frö
 | [000217-hypercube-slicing-lower-bound](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000217-hypercube-slicing-lower-bound) | substantive research pass complete; all mathematical TeX read; formal build not run |
 | [000218-cube-essential-cover-size](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000218-cube-essential-cover-size) | substantive research pass complete; all mathematical TeX read; formal build not run |
 | [000219-polyhedron-diameter-bound](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000219-polyhedron-diameter-bound) | substantive research pass complete; all mathematical proof TeX read; formal build not run |
-| [000220-quantum-entropy-new-inequality](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000220-quantum-entropy-new-inequality) | directory inventoried; reading pending |
+| [000220-quantum-entropy-new-inequality](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000220-quantum-entropy-new-inequality) | substantive research pass complete; all mathematical TeX read; formal build not run |
 | [000221-quantum-oracle-polynomial-speedup](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000221-quantum-oracle-polynomial-speedup) | directory inventoried; reading pending |
 | [000222-security-games-against-vcvio](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000222-security-games-against-vcvio) | directory inventoried; reading pending |
