@@ -2,8 +2,8 @@
 
 Random starting index sampled uniformly with Math.random(): **120**. Release a9d52cd52f439085d5bcb306a8c318cd258878e9; indices 0–222. Each completed session increments count and advances modulo 223. Prior seven sessions remain in the historical [ledger](weil-crypto-notes-coverage-20261223.md), not counted in this fresh ordered pass.
 
-Completed in cycle: **113/223**.
-Next index: **10**.
+Completed in cycle: **114/223**.
+Next index: **11**.
 Start: 120. End after 119, returning to 120. No skipping, including previously reviewed indices. No full proof audit or formal verification implied by one session.
 
 ## Completed sessions
@@ -177,3 +177,4 @@ Start: 120. End after 119, returning to 120. No skipping, including previously r
 111. 7, 2026-12-23: [Andrica minimum greedy anchor certificate](https://github.com/eliottcassidy2000/math/commit/b8c420c0112959865fbd3ea2a561fde1e1f50061). Pinned overview; 3187 prime tests, exact list through 10^7; atlas indexed.
 112. 8, 2026-12-23: [quorum cycle Gram spectrum](https://github.com/eliottcassidy2000/math/commit/8bf1f1ce338a2fb2b90a1cb621c29dbc99e44725). Pinned overview; 19710 exact triple tuples; atlas indexed.
 113. 9, 2026-12-23: [projective quorum covariance alias](https://github.com/eliottcassidy2000/math/commit/027c5508328b0f68b8575edf22832d77137dda5c). Pinned overview; exact 49 and 1225 local ordered Fano/complete-subset pairs; analytic all-depth alias and asymptotic; atlas indexed.
+114. 10, 2026-12-23: [3-design subcubic observer alias](https://github.com/eliottcassidy2000/math/commit/19adbe0f1bdad3ee209bbe42f9dc0316182bfd2b). Pinned overview; 20816 affine hyperplane pairs and 16 exact moment identities; atlas indexed.
