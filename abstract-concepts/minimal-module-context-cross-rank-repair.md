@@ -1,0 +1,7 @@
+# Minimal module context: cross-shore rank detector and edit distance
+
+[Problem-first proof](https://github.com/eliottcassidy2000/each-problem/blob/bd9b8b99c18cd413fd3b8632a38dcdda449d690a/chan-pak/2026-12-23-s136-random-minimal-context-rank-and-repair.md); [archived S136 context tomography](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session136_full_tournament_spectrum_20261102/gluing/PROOF.md); [S197 weighted modular register](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/session197/modular-contexts/PROOF.md).
+
+Source: first surviving binary digit of weighted path-cover profile difference at c, with all earlier coordinates equal modulo the tested power of two. Target: a physical context on 2(c-1) external sites. The actual oriented cross matrix of two balanced shores is the top-coefficient permanent; at the first binary digit it is determinant. A uniform balanced bank detects with probability product(1−2^-j); without enforcing balance multiply by binomial central mass. Every failed balanced board is exactly nullity cross-arc reversals from a detector, by a rank corner and Schur-complement repair. Retains named endpoints, exact digit and real physical arc edits. Loses odd-prime permanents, higher digits and exact H. No claim of general Chan–Pak coverage.
+
+Transfer: compare named basis/frame, modular path-cover, and noisy physical read budgets; when prices differ, nullity alone need not solve the weighted repair problem.
