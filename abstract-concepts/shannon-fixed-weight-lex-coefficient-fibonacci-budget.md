@@ -1,0 +1,3 @@
+# Fixed-weight lex coefficient budget
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/0856cad8ceadb0e2431eb410bbad9dbbd921c565/research/shannon-crypto-notes-177-fixed-weight-lex-coefficient-budget.md). Exact minimum spread W_(k−1) for a single integer linear score preserving numeric order on k-bit strings of weight r. W_0=0; t_i=min(r,k−r,floor((i+1)/2)); W_i=1+Σ top t_i earlier W−Σ lowest t_i−1 earlier W. Rewriting into gap inequalities shows simultaneous optimality. At weight two W_i=F_(i+2)−1; centered absolute coefficient budget ceil(W_(k−1)/2). Physical fixed-reversal tournament chart, not a general cutting-planes bound.
