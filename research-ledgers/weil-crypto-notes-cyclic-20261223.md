@@ -2,8 +2,8 @@
 
 Random starting index sampled uniformly with Math.random(): **120**. Release a9d52cd52f439085d5bcb306a8c318cd258878e9; indices 0–222. Each completed session increments count and advances modulo 223. Prior seven sessions remain in the historical [ledger](weil-crypto-notes-coverage-20261223.md), not counted in this fresh ordered pass.
 
-Completed in cycle: **124/223**.
-Next index: **21**.
+Completed in cycle: **125/223**.
+Next index: **22**.
 Start: 120. End after 119, returning to 120. No skipping, including previously reviewed indices. No full proof audit or formal verification implied by one session.
 
 ## Completed sessions
@@ -188,3 +188,4 @@ Start: 120. End after 119, returning to 120. No skipping, including previously r
 122. 18, 2026-12-23: [lex rational characteristic composition](https://github.com/eliottcassidy2000/math/commit/28f3018972d85fa174e706520617a626a013b95c). Pinned title, pure adjacency algebra; 64 labeled starting boards and 16 physical products; atlas indexed.
 123. 19, 2026-12-23: [two-shore lex Krylov compiler](https://github.com/eliottcassidy2000/math/commit/a15fd1b01ab42304e631a52773e6d6df399f1f08). Pinned title; 84 actual binary lex matrices, both Krylov sequences; atlas indexed.
 124. 20, 2026-12-23: [full binary lex similarity](https://github.com/eliottcassidy2000/math/commit/3878e66dcfac2d05341e00d3ff19578e86916acb). Pinned title; 84 physical words, 834 exact rank checks and full primary splitting proof; atlas indexed.
+125. 21, 2026-12-23: [full tournament Aut wreath words](https://github.com/eliottcassidy2000/math/commit/bd80094399f1e46c74032f96d330388161f89b60). Pinned title; exact module proof, 16 independent physical automorphism counts; atlas indexed.
