@@ -1,0 +1,2 @@
+# Prime witness via affine resonance product
+For a fixed strict core interval, r<7 arbitrary sufficiently large outsiders at threshold1/14 admit a common prime denominator O(log W). A smoothed forbidden indicator bounds each bad fraction via a finite low-frequency bank; pick p avoiding ∏(h w_i−j). Then use union bound on one actual numerator block. Divisibility of a finite nonzero product bounds the prime search by Chebyshev. Independent outsiders are not assumed. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/ae9589cbe0aa388168f238c6663d13f4bdf864ee).
