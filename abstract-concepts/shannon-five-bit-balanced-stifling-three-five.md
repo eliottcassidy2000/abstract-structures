@@ -1,0 +1,3 @@
+# Minimal balanced one-mark Boolean gadget
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/8e230ab21bdf37fce5be73d75d462db22aee1f93/research/shannon-crypto-notes-174-optimal-five-bit-balanced-gadget.md). Positive balance requires both monochromatic directional edge fibers to span affinely; <=4 input bits impossible. Five-bit majority achieves 1/5 and is globally optimal at that width: balance >1/5 forces six monochrom edges of each output in every direction; the variance lower bound and first Fourier level yields total influence >=25/16 against <=5/4. Majority of seven improves raw balance to 2/7 but not κ/b². This is a genuine 3→5 finite boundary for a named freedom register, not a proof of Pollock or Fermat primes.
