@@ -2,7 +2,7 @@
 
 User's Dec 23 02:24 UTC directive: random initial directory, one dedicated session per directory in numeric order, advancing only after completion and wrapping once. Random start 000189; pinned release a9d52cd52f439085d5bcb306a8c318cd258878e9. Target 223. Earlier nine sessions remain in the separate historical ledger and do not count toward this traversal.
 
-**Completed: 217/223. Next: 000183.**
+**Completed: 218/223. Next: 000184.**
 
 Every row must include source ID, verified result or scoped defensive review, source reading scope, and proof/report commit. Formal verification is separately tracked. No claim of proof of an open conjecture follows merely from completing a session.
 
@@ -292,3 +292,4 @@ Every row must include source ID, verified result or scoped defensive review, so
 215. 000180 — [Closed binary-order Ferrers support law](https://github.com/eliottcassidy2000/math/commit/ab18ff2987680d431ba40d00676d579ac7ab18bc); All q3 generalized weights read directly from binary digit sums.
 216. 000181 — [Exact first radix-order failure](https://github.com/eliottcassidy2000/math/commit/e4244bc9a2dee65322286d73a27791fe4373307c); All q≥4 fail first at reflected complement size 2q−3.
 217. 000182 — [Two-dimensional square-root support law](https://github.com/eliottcassidy2000/math/commit/c9333f5d97f69bbd4e39392078a4273b9cd76966); Exact every-rank formula and nested near-square supports.
+218. 000183 — [Parity support entropy isoperimetry](https://github.com/eliottcassidy2000/math/commit/b6e990bbaf6f11eb202662d44db938c3b682f006); Sharp perfect-power equality and general surface asymptotic.
