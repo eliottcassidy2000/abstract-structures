@@ -1,0 +1,2 @@
+# Intact-block displacement charge
+Equal-size strong SCC blocks left intact by a global alignment remain entire target blocks. Position change i→j forces at least b²|i−j| interblock discrepancies, counted at most twice. This proves binary/ternary alphabet Hamming isometry in the full quotient metric, not merely the displayed induced graph. Triangle wrap preserves it with two added vertices. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/737552b97aaf612ba1a091e67398b895a9292ffd).
