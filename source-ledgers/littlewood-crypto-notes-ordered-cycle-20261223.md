@@ -2,7 +2,7 @@
 
 Pinned [source](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes), 223 directories 000–222. Random start 183; advance through 222, wrap to 000, finish after 182. Rows are dedicated completed sessions, separate from the earlier reading ledger. Full reading, partial reading, and safe scope assessments distinguished.
 
-Completed 71/223; next 031.
+Completed 72/223; next 032.
 
 | Session | Source | Reading and result |
 |---:|---|---|
@@ -147,3 +147,5 @@ Completed 71/223; next 031.
 | 70 | 029 noisy 3XOR PKE | Manifest-only scope; [independent odd-modulus switching absence of odd torsion](https://github.com/eliottcassidy2000/math/commit/b0521aff9435d8af84da28b257a635748d888210). |
 
 | 71 | 030 sparse LPN FHE | Manifest-only scope; [independent complete integral switching lattice Smith torsion](https://github.com/eliottcassidy2000/math/commit/962198c00716a581e7f3960f6cbcd6c1238aeb1d). |
+
+| 72 | 031 near-linear Goldreich | Manifest-only scope; [independent twisted switching lattice exact order-four exception](https://github.com/eliottcassidy2000/math/commit/70bbc75a302a1484a4dbdddd242b93a79c171385). |
