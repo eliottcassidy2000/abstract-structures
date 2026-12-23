@@ -1,0 +1,3 @@
+# Scaled collision-strip bank
+
+For synchronized ray Q(z)=1024+1506z+25F(z), gap d=25B with B=2^e. Retain low-five-bit strip s and complemented reversed low address c. Four nonwrapped strips reduce equality to 19U+[U odd]=1506B+E_s+25c+(c mod2). Exactly four c residues mod38/strip, hence 8B/19+O(1) disjoint literal pairs. Strict monotonicity within each named class gives Ω(√X) distinct repeated reads below X, not the size of a single fibre. [Proof and 6897 checks](https://github.com/eliottcassidy2000/each-problem/commit/d3cacb9ee6f3ed1b096818cad06c7976b6b584eb). No assertion of total count density, prime access, or unrestricted Chan–Pak.
