@@ -1,0 +1,2 @@
+# Irreversible response under positive factorial contexts
+Falling factorial path-slot coordinates turn ordinal multiplication and triangle substitution into nonnegative operators. A one-negative-coordinate entrance cone with b≥2a crosses into the positive cone after one wrapper and stays there. The original scalar jump is uninformative; the e2 coordinate fixes the future sign. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/d6f1388e3b44b02b46d6b08c2e32e396cb4e8d9c).
