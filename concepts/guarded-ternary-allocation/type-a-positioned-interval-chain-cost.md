@@ -1,0 +1,2 @@
+# Type-A positioned interval chain cost
+All meet-irreducibles of naturally ordered transitive closure are binary interval cuts with initial1 and terminal0; inclusion is positioned substring extension. Width stabilizes to 21·2^(r−6). A 10-position top-five-rank core lifts with free spectators; lower ranks inject upward by two using Hall. Thus arbitrary exponent-register compression has exact cost. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/e602a7403d7420320edeaa50139e196a8c5cbe50).
