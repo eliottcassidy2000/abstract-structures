@@ -3,7 +3,7 @@
 Pinned source snapshot: a9d52cd52f439085d5bcb306a8c318cd258878e9, inventoried 223 numbered directories on Dec 23 2026. The user requested continuing reading, including proof techniques and archive connections. A directory listing is not a proof review. The public notes are working research; a source claim, independent theorem, finite replay, and an actual formal build are separate statuses. Mathematical and defensive security-proof material is the focus; we are not developing applied attacks on protections. No other agent's reading is treated as mine.
 
 ## Circular lap (requested 2026-12-23)
-Start: 000172. Completed this lap: 89/223. Next: 000038. Order increments numerically, wraps after 000222 to 000000.
+Start: 000172. Completed this lap: 90/223. Next: 000039. Order increments numerically, wraps after 000222 to 000000.
 
 - 000172: [local parity versus PSD thresholds](https://github.com/eliottcassidy2000/math/blob/c6ebbc95f8eaca4a1864efd8502feec28c9556ea/research/shannon-crypto-notes-172-tournament-parity-local-vs-psd-threshold.md). Read intro, prelim, setup, bluff, squares, lifting and algebraic sections; surveyed compiler/switching/masking/decoys. Mathematical transfer, not independent formal build.
 
@@ -210,6 +210,8 @@ Start: 000172. Completed this lap: 89/223. Next: 000038. Order increments numeri
 - 000036: [rare Boolean affine-flat equality overlap](https://github.com/eliottcassidy2000/math/commit/5357e112472a2cbf288a213918fc0175ae8c7c16), source README overview, classical Boolean degree plus joint affine geometry.
 
 - 000037: [Laplacian named rank repair](https://github.com/eliottcassidy2000/math/commit/1cd0ec86e1ed9a62061459cafa075cd60b5c7057), source README overview, independent deterministic graph matrix theorem.
+
+- 000038: [Rule90/150 composite thick-root clock](https://github.com/eliottcassidy2000/math/commit/e4913f7317e65c5d34aff29155c9bb39cffa78da), source README overview, independent public linear CA theorem.
 
 ## Completed mathematical transfer
 
