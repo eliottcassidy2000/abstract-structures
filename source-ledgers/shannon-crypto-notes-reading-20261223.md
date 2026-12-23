@@ -3,7 +3,7 @@
 Pinned source snapshot: a9d52cd52f439085d5bcb306a8c318cd258878e9, inventoried 223 numbered directories on Dec 23 2026. The user requested continuing reading, including proof techniques and archive connections. A directory listing is not a proof review. The public notes are working research; a source claim, independent theorem, finite replay, and an actual formal build are separate statuses. Mathematical and defensive security-proof material is the focus; we are not developing applied attacks on protections. No other agent's reading is treated as mine.
 
 ## Circular lap (requested 2026-12-23)
-Start: 000172. Completed this lap: 36/223. Next: 000208. Order increments numerically, wraps after 000222 to 000000.
+Start: 000172. Completed this lap: 37/223. Next: 000209. Order increments numerically, wraps after 000222 to 000000.
 
 - 000172: [local parity versus PSD thresholds](https://github.com/eliottcassidy2000/math/blob/c6ebbc95f8eaca4a1864efd8502feec28c9556ea/research/shannon-crypto-notes-172-tournament-parity-local-vs-psd-threshold.md). Read intro, prelim, setup, bluff, squares, lifting and algebraic sections; surveyed compiler/switching/masking/decoys. Mathematical transfer, not independent formal build.
 
@@ -92,6 +92,9 @@ Start: 000172. Completed this lap: 36/223. Next: 000208. Order increments numeri
 
 
 - 000207: [mod-three low-degree triangle-packing correlation](https://github.com/eliottcassidy2000/math/blob/d4d0ae5eafa7212c90f3e10a5953028ce3ba7941/research/shannon-crypto-notes-207-score-fiber-mod-three-correlation-packing.md). Read intro, digit, wave and block sections; derived uniform score-fiber bound using source cube theorem; no formal build.
+
+
+- 000208: [intrinsic chart-averaged Fourier growth](https://github.com/eliottcassidy2000/math/blob/c4ae5177709f77c3809530e2cd58eeaa895b537c/research/shannon-crypto-notes-208-gauge-invariant-fourier-growth.md). Read intro, filtered-space idea and mass theorem; derived gauge-invariant bound from cube theorem using random spanning trees.
 
 ## Completed mathematical transfer
 
