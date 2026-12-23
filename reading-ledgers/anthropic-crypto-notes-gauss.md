@@ -265,7 +265,7 @@ Dedicated 203 pass: formal-translation series, excess slope control, cover inter
 [Exact all-prime digit stripe and weighted ternary extension](https://github.com/eliottcassidy2000/math/commit/fe6b933084f8c7b8ffc7ff5a338428e5e2dbc506): rank telescoping and Lucas carry plus lower-digit construction; arbitrary integer weighted ternary unit normalization sharp, prime five weighted counterexample. Scope exact agreement not mixed-characteristic correlation.
 
 ## Random-start sequential cycle (owner correction, Dec 23)
-Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw: **000209**. Order: 209 → 210 → … → 222 → 000 → … → 208. Count: **66/223**; next: **000052**. Prior passes are retained above but do not count for this new traversal. Each completed pass gets a dated proof link and advances one slot.
+Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw: **000209**. Order: 209 → 210 → … → 222 → 000 → … → 208. Count: **67/223**; next: **000053**. Prior passes are retained above but do not count for this new traversal. Each completed pass gets a dated proof link and advances one slot.
 
 - Cycle 1/223: 000209 — [heterogeneous spread support growth](https://github.com/eliottcassidy2000/math/commit/5eb70e15cce4134fac4708e04643313440d85a7a). Exact completed pass; next 000210.
 
@@ -398,3 +398,5 @@ Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw:
 65. 000050 — Bounded-edit baseline magnitude barrier via marked SCC gaps. [Proof](https://github.com/eliottcassidy2000/math/commit/2d31e62edd6470203801203ef765b374ae9fc223).
 
 66. 000051 — Positive independently adjustable apex coarse/fine switch family via ordinal blocks. [Proof](https://github.com/eliottcassidy2000/math/commit/7ab7983bd127136c6e9c9de5de96a0c3f61655c0).
+
+67. 000052 — Physical Hamilton mixed Ferrers matrices, exact integral Smith factors. [Proof](https://github.com/eliottcassidy2000/math/commit/3136baecdab1fc30104e2dbf7e2ae98ad1d46688).
