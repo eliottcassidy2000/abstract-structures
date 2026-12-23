@@ -2,7 +2,7 @@
 
 Pinned [source](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes), 223 directories 000–222. Random start 183; advance through 222, wrap to 000, finish after 182. Rows are dedicated completed sessions, separate from the earlier reading ledger. Full reading, partial reading, and safe scope assessments distinguished.
 
-Completed 141/223; next 101.
+Completed 142/223; next 102.
 
 | Session | Source | Reading and result |
 |---:|---|---|
@@ -287,3 +287,5 @@ Completed 141/223; next 101.
 | 140 | 099 XOR backdoored oracles | Manifest-only scope; [independent complete n7 regular SCC-centroid census](https://github.com/eliottcassidy2000/math/commit/161ad7afd0ff04f708fc11c2de3f4a8d5f813b80). |
 
 | 141 | 100 short collisions STB bound | Manifest-only scope; [independent first fully centroid-flat nonvertex-transitive n9 witness](https://github.com/eliottcassidy2000/math/commit/a3567579331185d3ea3826c4db534c25dda03be0). |
+
+| 142 | 101 quantum advice collision bound | Manifest-only scope; [independent sharp two-thirds SCC threshold and centroid cancellation](https://github.com/eliottcassidy2000/math/commit/dcdcd9d820d9f70b8df465f4b00d653df9c34054). |
