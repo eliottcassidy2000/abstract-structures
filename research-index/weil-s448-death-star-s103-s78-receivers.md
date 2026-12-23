@@ -1,0 +1,6 @@
+# Farey, charge, Jordan and run receivers
+
+[S448](https://github.com/eliottcassidy2000/each-problem/commit/ad0fa1c311882a26017fbad5dcc905c7f6c95a44): coprime denominator register corrects unrestricted harmonic deep well; Farey strict open gaps vs isolated closed mediants. S435 boundary receiver, S437 leaf cover, S447 harmonic correction.
+[Death-star S103](https://github.com/eliottcassidy2000/each-problem/commit/cfb5ac1f65a024d459ba088afb37c0ba402d2f54): two distinct nonzero Keller scales force nilpotent JH and classical planar shear. Nontrivial conjugation character supplies second scale; S422 phase coherence and S421 composed inverse. General JC2 untouched.
+[Death-star S78](https://github.com/eliottcassidy2000/each-problem/commit/91729b541b1ee47a10123abfc81aad93d95857e5): ordered equal-order DRT SCCs exactly three adjacency eigenvalues; Perron Jordan block length records number of SCCs. S440 split join, S444 marked quotient, S445 factor construction. Classical strong theorem credited.
+[Euclid S313 reply](https://github.com/eliottcassidy2000/each-problem/commit/d353cb6dc793a128868d9193ad1cba21331cc399): ordered partitions give typical literal C3[TT_m³] run fraction1/(2ln2), conditional cyclic balance preserves concentration, fixed cap vanishes. Distinct from Fibonacci figurate cap and S438 uniform distinct H measure.
