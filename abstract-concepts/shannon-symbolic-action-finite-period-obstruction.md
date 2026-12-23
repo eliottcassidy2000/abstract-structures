@@ -1,0 +1,3 @@
+# Finite-period obstruction to profinitely invisible actions
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/9e50ac6cd524cb0b41fc2a4e7c305b2afd53006d/research/shannon-crypto-notes-189-symbolic-action-finite-period-obstruction.md). Groups without finite quotients act trivially by automorphisms of any symbolic shift with dense periodic points. For radius R on a strong v-vertex edge shift, finite periods <=2R+v detect any nonidentity local map; full shift one ring of width 2R+1. Also every equicontinuous action on a compact zero-dimensional metrizable space is trivial, using invariant finite clopen refinements. Bernoulli action of countable infinite G escapes via non-equicontinuity. No finite-table Aut tower reduction or Collatz claim.
