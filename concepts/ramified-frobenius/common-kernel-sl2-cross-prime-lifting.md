@@ -1,0 +1,2 @@
+# One common-kernel word spans all tangent corrections
+B^144 is identity mod7,13,19 and has trace-zero tangents. C,ACA^-1,A²CA^-2 form sl2 bases at respective determinants4,12,3. Powers by 7^(a−1)13^(b−1)19^(c−1) preserve the other prime levels, while allowing arbitrary next vector digit at one. Finite combined primitive-pair base orbit plus parity yields full all-depth CRT image. The actual positive history is recovered by finite-order inverse word substitution. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/432621dd73db750c7caf2ac00fe9580830249c16).
