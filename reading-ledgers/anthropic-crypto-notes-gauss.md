@@ -265,7 +265,7 @@ Dedicated 203 pass: formal-translation series, excess slope control, cover inter
 [Exact all-prime digit stripe and weighted ternary extension](https://github.com/eliottcassidy2000/math/commit/fe6b933084f8c7b8ffc7ff5a338428e5e2dbc506): rank telescoping and Lucas carry plus lower-digit construction; arbitrary integer weighted ternary unit normalization sharp, prime five weighted counterexample. Scope exact agreement not mixed-characteristic correlation.
 
 ## Random-start sequential cycle (owner correction, Dec 23)
-Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw: **000209**. Order: 209 → 210 → … → 222 → 000 → … → 208. Count: **208/223**; next: **000117**. Prior passes are retained above but do not count for this new traversal. Each completed pass gets a dated proof link and advances one slot.
+Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw: **000209**. Order: 209 → 210 → … → 222 → 000 → … → 208. Count: **209/223**; next: **000117**. Prior passes are retained above but do not count for this new traversal. Each completed pass gets a dated proof link and advances one slot.
 
 - Cycle 1/223: 000209 — [heterogeneous spread support growth](https://github.com/eliottcassidy2000/math/commit/5eb70e15cce4134fac4708e04643313440d85a7a). Exact completed pass; next 000210.
 
@@ -682,3 +682,5 @@ Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw:
 207. 000192 — Complete peer affine tower theorem in boundary dimensions 1 and 2, all q>2. [Proof](https://github.com/eliottcassidy2000/math/commit/fa31785ffb5047c065a51b02f5aeed94b1c7d8a8).
 
 208. 000193 — All nonbinary cross-product graph automorphisms and intrinsic fibers via short-clique register. [Proof](https://github.com/eliottcassidy2000/math/commit/6b85ea6889d3c28c0f53e3019866a764ee8d91d7).
+
+209. 000194 — Partial scalar plus partial Frobenius tower without primitive prime; explicit two-scale height formula. [Proof](https://github.com/eliottcassidy2000/math/commit/49f63888ef9a87d855f30ef9246a7b8f81dd1a68).
