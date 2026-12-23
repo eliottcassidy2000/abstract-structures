@@ -2,7 +2,7 @@
 
 Pinned [source](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes), 223 directories 000–222. Random start 183; advance through 222, wrap to 000, finish after 182. Rows are dedicated completed sessions, separate from the earlier reading ledger. Full reading, partial reading, and safe scope assessments distinguished.
 
-Completed 150/223; next 110.
+Completed 151/223; next 111.
 
 | Session | Source | Reading and result |
 |---:|---|---|
@@ -305,3 +305,5 @@ Completed 150/223; next 110.
 | 149 | 108 short proof mirror theorem | Manifest-only scope; [independent dyadic DRT stabilizer freeze and fixed skeleton](https://github.com/eliottcassidy2000/math/commit/8a79e79722dd7006f0d1575ce0a163189cefae99). |
 
 | 150 | 109 quantum Feistel ideal cipher | Manifest-only scope; [independent DRT one-third centroid threshold and n15 exception](https://github.com/eliottcassidy2000/math/commit/9f605ccd77420b8cb5aecbe857e82ac744f7ad48). |
+
+| 151 | 110 quantum secure Luby Rackoff | Manifest-only scope; [independent DRT fifth centroid neighborhood convolution](https://github.com/eliottcassidy2000/math/commit/3640efd49ed36f685b1c02040520d9eebefc62c7). |
