@@ -1,0 +1,5 @@
+# Actual Collatz rare cusp first-hit carry
+
+Exact fixed-depth observer theorem: odd rational cusp a/b lifted as x=(a+kp)/b has last possible cusp depth d=v2(k), where prior to d rational parity agrees with actual orbit, at d it is reversed, after d every fixed-depth cusp vanishes. On prime classes d has exact unit-count distribution Pr(d>=L)=C_b(floor((b-1)/2^L))/phi(b) for nonintegral slopes. Any finite collection of true parity-path rare peaks has a finite rational-preimage counting measure conditional on prime congruence. At fixed initial amplitude threshold only finitely many positive integer seeds can remain beyond the divisor-budget logarithm. [Proof](https://github.com/eliottcassidy2000/math/commit/1c12772416853a4280d7ad31ef5720e973f70d56). Independently concurrent first barrier with Neményi; exact final parity flip, distribution and full rare path measure added.
+
+Typed roots: Terras boundary fibers (parity address), named carry interfaces (last-bit reversal), signed first-hit compiler (absorbing cutoff), prime rational cusp spectrum. No descent theorem.
