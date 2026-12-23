@@ -1,0 +1,4 @@
+# Semilinear split-coset divisor
+For q=2^e, odd t, scalar subgroup order h|q^t−1, B=(q^t−1)/h, the lift ζ^A σ defines a semilinear complement iff B|A(q^t−1)/(q−1). Named A mod B. Field coset j has nonzero fixed vectors exactly when L|j, where L=∏_{p|q−1,v_p(A)<v_p(q−1)} p^max(0,v_p(B)−v_p(A)). In the affine extension the even mass is (1/t)Σ_{L|u|t}φ(t/u)gcd(B,q^u−1)/q^u. Full twist multiplicity is CRT product; p-local positive l choices φ(p^l) for max(1,b−c+1)≤l≤min(b,T), zero choices p^(b−max(min(b,c),b−T,0)) at p|q−1. At q4,t3,h3 split vs twist yields 39/64 vs 7/64, same complement order9. This is a finite-field fixed-vector classification not arbitrary switching realization.
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/94c5cb8a316827830a6b5409b5023f2ebf123804).
