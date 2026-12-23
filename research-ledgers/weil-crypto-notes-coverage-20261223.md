@@ -10,6 +10,10 @@ Pinned public release [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.
 
 [207 joint carry-bank theorem](https://github.com/eliottcassidy2000/math/commit/0f421123562ca6685132af0875136e05040ab408): all sunflower sizes and petal counts; adjacent overlapping Pascal supports in fixed-sign difference chambers; K4 exact 24/64 with 32 optimal affine banks; K5 upper bound 146/1024. 49 sunflower Walsh configurations verified. Actual prime data not assumed independent; no formal build run.
 
+## Dedicated session 3: note 212 (Dec 23 01:32–01:36 UTC)
+
+[Odd-degree carry optimum and Hilbert cycle seams](https://github.com/eliottcassidy2000/math/commit/141de4b5662354c7c5b7613eb47685967dc6e944): all odd-degree graphs have exact joint affine second-carry agreement, attained by centered score digits. K4=24, K3,3=102, Petersen=1968, K6=2640. One-quadric exact homology plus tree and disjoint-cycle cactus Hilbert polynomials. Read proof-level selected Lean modules listed in the result. No formal build. The first reading pass combined 214 and 218 into one session; for the owner's new minimum of 223 distinct sessions, at least one of those directories needs a separate return visit. Session 2 was 207. This is 3 distinct sessions, 4 directories with substantive reading; do not count inventory as completion.
+
 ## Coverage directory
 
 - [000000-readme](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000000-readme): Inventoried; substantive review pending.
@@ -224,7 +228,7 @@ Pinned public release [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.
 - [000209-or-probabilistic-degree-real](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000209-or-probabilistic-degree-real): Inventoried; substantive review pending.
 - [000210-gowers-u4-polynomial-inverse](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000210-gowers-u4-polynomial-inverse): Inventoried; substantive review pending.
 - [000211-partition-rank-vs-analytic-rank](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000211-partition-rank-vs-analytic-rank): Inventoried; substantive review pending.
-- [000212-weak-froberg-conjecture](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000212-weak-froberg-conjecture): Inventoried; substantive review pending.
+- [000212-weak-froberg-conjecture](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000212-weak-froberg-conjecture): Dedicated mathematical session completed; README and selected proof-level Lean source for Boolean square-zero bounds, derivative, neighbor shift, interpolation, comparison, one-quadric example and ordinary series. Full paper and remaining formal source/build pending.
 - [000213-additive-basis-conjecture-proof](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000213-additive-basis-conjecture-proof): Inventoried; substantive review pending.
 - [000214-list-1-2-3-conjecture](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000214-list-1-2-3-conjecture): Main mathematical proof and geometric appendix read; theorem transfer above; Lean not built.
 - [000215-modulo-orientations-from-networks](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000215-modulo-orientations-from-networks): Inventoried; substantive review pending.
