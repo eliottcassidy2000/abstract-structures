@@ -1,0 +1,3 @@
+# Connected cover / nested double-occurrence window compiler
+
+Carrier: connected bad-interval component length T, marked periods u_i for colors occurring exactly twice. For sorted periods, all first intervals of i≥j fit [0,T−u_j], all seconds in [u_j,T]. Remaining colors have a valid total D. With duty a, u_j≤(T+D)/2+aΣ earlier u_i hence (2−(1+a)^m)T≤(1+a)^m D. Positive denominator essential. Preserves actual translated intervals, unlike separate measure marginals. LRC duty1/7 and slow-gap barrier give five-tail cutoff160/147 over 15 multiplicity patterns. Scope: sufficient, not optimal. [Proof](https://github.com/eliottcassidy2000/math/commit/d511689aeb824c70bd5cda4fe99475928a05744b).
