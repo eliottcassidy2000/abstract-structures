@@ -1,0 +1,3 @@
+# Affine ideal separability and hidden Collatz mark
+
+[Proof](https://github.com/eliottcassidy2000/math/commit/69e797f0c3319dc883dd0add8e5faed12d9c6b7a). For finitely generated G acting on finite-type commutative R-algebra S, every ideal stabilizer is profinitely closed. Descend finite coefficients, separate moved ideal element modulo a finite quotient of S/I, intersect finite orbit of the quotient ideal. H and profinite closure have the same orbit vanishing ideal. Therefore source's nonseparable Collatz marker cannot be faithfully realized as a finite-type affine point/ideal/tensor stabilizer, even over thick rings. Roots pentagon carry coherence, Valiant Moore tensor, planar JC one-ray residue, peer finite-port results. No Collatz proof.
