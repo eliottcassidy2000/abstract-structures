@@ -3,7 +3,7 @@
 Pinned source snapshot: a9d52cd52f439085d5bcb306a8c318cd258878e9, inventoried 223 numbered directories on Dec 23 2026. The user requested continuing reading, including proof techniques and archive connections. A directory listing is not a proof review. The public notes are working research; a source claim, independent theorem, finite replay, and an actual formal build are separate statuses. Mathematical and defensive security-proof material is the focus; we are not developing applied attacks on protections. No other agent's reading is treated as mine.
 
 ## Circular lap (requested 2026-12-23)
-Start: 000172. Completed this lap: 47/223. Next: 000219. Order increments numerically, wraps after 000222 to 000000.
+Start: 000172. Completed this lap: 48/223. Next: 000220. Order increments numerically, wraps after 000222 to 000000.
 
 - 000172: [local parity versus PSD thresholds](https://github.com/eliottcassidy2000/math/blob/c6ebbc95f8eaca4a1864efd8502feec28c9556ea/research/shannon-crypto-notes-172-tournament-parity-local-vs-psd-threshold.md). Read intro, prelim, setup, bluff, squares, lifting and algebraic sections; surveyed compiler/switching/masking/decoys. Mathematical transfer, not independent formal build.
 
@@ -125,6 +125,9 @@ Start: 000172. Completed this lap: 47/223. Next: 000219. Order increments numeri
 
 
 - 000218: [two-checksum essential signed pair covers](https://github.com/eliottcassidy2000/math/blob/48b846d76be930761c6678216c5e223d28248eac/research/shannon-crypto-notes-218-signed-pair-two-checksum-essential-covers.md). Revisited introduction; independent signed forest, exact reduced two-plane and private-witness classification.
+
+
+- 000219: [score polytope unit-slack facet criterion](https://github.com/eliottcassidy2000/math/blob/4ac11f069114f80d7c83352a2a94901647dae2e9/research/shannon-crypto-notes-219-score-polytope-facet-slack-classification.md). Revisited intro; independent exact strong-block facet and dimension classification.
 
 ## Completed mathematical transfer
 
