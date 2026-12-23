@@ -1,0 +1,2 @@
+# Exact discrete K_n modular charge energy radius
+[Proof](https://github.com/eliottcassidy2000/math/commit/5c34a64c994992899a79d137494f6d13b83ddccb). E=max_a[n a(m−a)−r_a(m−r_a)]/n, r_a=na mod m; shortest lift iff range≤m. Worst class all but one residue common. Exact continuous equality iff m even at even n, n|m at odd n. 138508 classes checked. Cut radius vs charge radius, residue lift cost, determinant-one covering height, peer square margin. Not general flow theorem.
