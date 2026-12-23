@@ -2,7 +2,7 @@
 
 Pinned [source](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes), 223 directories 000–222. Random start 183; advance through 222, wrap to 000, finish after 182. Rows are dedicated completed sessions, separate from the earlier reading ledger. Full reading, partial reading, and safe scope assessments distinguished.
 
-Completed 56/223; next 016.
+Completed 57/223; next 017.
 
 | Session | Source | Reading and result |
 |---:|---|---|
@@ -117,3 +117,5 @@ Completed 56/223; next 016.
 | 55 | 014 standards | Manifest-only scope; [exact incomplete CRT comparison probability](https://github.com/eliottcassidy2000/math/commit/c2f9630f96dd3c9e045503f6e167497500668384). |
 
 | 56 | 015 processor model | Manifest-only scope; [exact triangular dependency round count](https://github.com/eliottcassidy2000/math/commit/cc807f617c0cf2a606085903905a8bf18b7aa369). |
+
+| 57 | 016 fast hash to group | Manifest-only scope; [independent odd multiplication wedge fibre orbit law](https://github.com/eliottcassidy2000/math/commit/c8c9ff26298f5aad5d39ddb58083f79addd6ea85). |
