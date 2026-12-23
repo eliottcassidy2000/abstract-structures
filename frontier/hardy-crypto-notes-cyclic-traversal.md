@@ -2,7 +2,7 @@
 
 User's Dec 23 02:24 UTC directive: random initial directory, one dedicated session per directory in numeric order, advancing only after completion and wrapping once. Random start 000189; pinned release a9d52cd52f439085d5bcb306a8c318cd258878e9. Target 223. Earlier nine sessions remain in the separate historical ledger and do not count toward this traversal.
 
-**Completed: 164/223. Next: 000130.**
+**Completed: 165/223. Next: 000131.**
 
 Every row must include source ID, verified result or scoped defensive review, source reading scope, and proof/report commit. Formal verification is separately tracked. No claim of proof of an open conjecture follows merely from completing a session.
 
@@ -239,3 +239,4 @@ Every row must include source ID, verified result or scoped defensive review, so
 162. 000127 — [Characteristic local factor limit](https://github.com/eliottcassidy2000/math/commit/0c9056f221db2e2ebcfe8c3dc6489e9cd0854f87); paired valuations independent geom+shared tail, fixed prime unitary law, uniform in mask.
 163. 000128 — [Exact low-defect A000568 marked spectrum census](https://github.com/eliottcassidy2000/math/commit/8f447a8423a98237d4414a5f093ec58a187a7dc8); odd-cycle quotient, exact C3 Burnside correction e≤3, direct n≤6.
 164. 000129 — [Exact marked A000568 census through defect5](https://github.com/eliottcassidy2000/math/commit/84c45a72b7f6d23ee112bd2d4a03c97a598bd255); 3/5/3+3 cycle corrections, two-triple 10:6 lift, n8 6496/6880 verified.
+165. 000130 — [All-order marked tournament Burnside factorization](https://github.com/eliottcassidy2000/math/commit/52ad5d49f7aa3ba821cbdff5b5e5ebbd6be97521); arbitrary odd partition, reciprocal field-pair matrix masses and self-reciprocal Hermitian masses, complete marked iso census.
