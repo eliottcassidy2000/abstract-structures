@@ -2,7 +2,7 @@
 
 User's Dec 23 02:24 UTC directive: random initial directory, one dedicated session per directory in numeric order, advancing only after completion and wrapping once. Random start 000189; pinned release a9d52cd52f439085d5bcb306a8c318cd258878e9. Target 223. Earlier nine sessions remain in the separate historical ledger and do not count toward this traversal.
 
-**Completed: 221/223. Next: 000187.**
+**Completed: 222/223. Next: 000188.**
 
 Every row must include source ID, verified result or scoped defensive review, source reading scope, and proof/report commit. Formal verification is separately tracked. No claim of proof of an open conjecture follows merely from completing a session.
 
@@ -296,3 +296,4 @@ Every row must include source ID, verified result or scoped defensive review, so
 219. 000184 — [Physical perfect-power equality rigidity](https://github.com/eliottcassidy2000/math/commit/25fec7407d767b1247b3ce9c056fa7fcf3a7eb5a); All equality spaces are actual Cartesian shortened parity tensors.
 220. 000185 — [Exact 3D parity support partition compiler](https://github.com/eliottcassidy2000/math/commit/59b8b68be838e758f3228d20324699f7004af702); Scalar partition formula; nested frontier verified through rank64.
 221. 000186 — [Higher-dimensional nested support recurrence](https://github.com/eliottcassidy2000/math/commit/d1a349fbbb3a19a2f890f7b66823e90a289c54c1); Exact nested chains through q4 dimension6 and q5 dimension4.
+222. 000187 — [Cubical growth order exact frontier tests](https://github.com/eliottcassidy2000/math/commit/42fc0f794aad28c319fb76ffb0549fb26f019f22); No counterexample in additional 256,534,737 profiles.
