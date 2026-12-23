@@ -1,0 +1,3 @@
+# Recursive majority certificate overlap Poisson window
+
+Complete odd-b majority tree, k=(b+1)/2, N=b^h,m=k^h. Min certificate count C=C(b,k)^((m−1)/(k−1)). First surplus count C[N−m(b+1)/(k+1)]. For s m/N→c, actual winning sets size m+s divided by planted count C*C(N−m,s) tends to exp(−c(b−k)/(k+1)); proof by witness multiplicity and hypergeometric→Poisson extra bottom leaves. Ternary exponent−c/3, pentagonal−c/2. [Proof](https://github.com/eliottcassidy2000/math/commit/ab53883c0ad5903e51cdcee23d64f16a03b9d23c); source130 overview's abstract voting motivation only. Pure Boolean counting, not the source's obfuscation construction or actual prime arithmetic.
