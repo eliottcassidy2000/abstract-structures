@@ -2,7 +2,7 @@
 
 User's Dec 23 02:24 UTC directive: random initial directory, one dedicated session per directory in numeric order, advancing only after completion and wrapping once. Random start 000189; pinned release a9d52cd52f439085d5bcb306a8c318cd258878e9. Target 223. Earlier nine sessions remain in the separate historical ledger and do not count toward this traversal.
 
-**Completed: 12/223. Next: 000201.**
+**Completed: 13/223. Next: 000202.**
 
 Every row must include source ID, verified result or scoped defensive review, source reading scope, and proof/report commit. Formal verification is separately tracked. No claim of proof of an open conjecture follows merely from completing a session.
 
@@ -29,3 +29,5 @@ Every row must include source ID, verified result or scoped defensive review, so
 - 11. 000199: [quadratic matching restriction spectrum](https://github.com/eliottcassidy2000/math/commit/dab8f4f72c84bb820a317d1761f7c24b93540aa2). Intro, teams/nations Boolean example and spectral sample lemma read; 116 matching subsets and 1,385,994 completion tests. Pure graph math, no protocol or Lean claim.
 
 - 12. 000200: [sharp simultaneous tangent potential exponent matroid](https://github.com/eliottcassidy2000/math/commit/f68f64b822752f65e9e36b0e5e92b5e82b677ea8). Introduction, record-minimum mathematical argument, cosh potential proof read; all-dimensional exact abstract stochastic inequality. No protocol or Lean claim.
+
+- 13. 000201: [first harmonic asymptotics on tournament parity fibers](https://github.com/eliottcassidy2000/math/commit/b35c4876874053a24f3cf5e7ea27f87850d869f4). Fresh session following earlier 201 work; modular ripple and frequency proof revisited; 3,600 named complex moment comparisons, uniform asymptotic theorem. No Lean build.
