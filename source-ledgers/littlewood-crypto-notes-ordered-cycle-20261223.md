@@ -2,7 +2,7 @@
 
 Pinned [source](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes), 223 directories 000–222. Random start 183; advance through 222, wrap to 000, finish after 182. Rows are dedicated completed sessions, separate from the earlier reading ledger. Full reading, partial reading, and safe scope assessments distinguished.
 
-Completed 176/223; next 136.
+Completed 177/223; next 137.
 
 | Session | Source | Reading and result |
 |---:|---|---|
@@ -357,3 +357,5 @@ Completed 176/223; next 136.
 | 175 | 134 OWF can help key agreement | Manifest-only scope; [independent complete all-order characteristic19 marginal law](https://github.com/eliottcassidy2000/math/commit/aa722fcd42f4a47212d2d4547f31aedb0431154f). |
 
 | 176 | 135 GGM depth necessary | Manifest-only scope; [independent universal all-prime two-class complement support law](https://github.com/eliottcassidy2000/math/commit/0429a902acf3deac49eb39598b05fd74bb345a2c). |
+
+| 177 | 136 NIKE party separation | Manifest-only scope; [independent complete all-order char23 marginal law and all-union cut veto](https://github.com/eliottcassidy2000/math/commit/1ba52181cddff7ffeb79be2649aaf62c6a5ebf4c). |
