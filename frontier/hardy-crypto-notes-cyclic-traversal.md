@@ -2,7 +2,7 @@
 
 User's Dec 23 02:24 UTC directive: random initial directory, one dedicated session per directory in numeric order, advancing only after completion and wrapping once. Random start 000189; pinned release a9d52cd52f439085d5bcb306a8c318cd258878e9. Target 223. Earlier nine sessions remain in the separate historical ledger and do not count toward this traversal.
 
-**Completed: 140/223. Next: 000106.**
+**Completed: 141/223. Next: 000107.**
 
 Every row must include source ID, verified result or scoped defensive review, source reading scope, and proof/report commit. Formal verification is separately tracked. No claim of proof of an open conjecture follows merely from completing a session.
 
@@ -215,3 +215,4 @@ Every row must include source ID, verified result or scoped defensive review, so
 138. 000103 — [Tournament theta triangular-energy score stencil](https://github.com/eliottcassidy2000/math/commit/4a617946f8788f469090581a665700cbfb2cd9ff); exact signed shift product, 3 coefficients distinguish 1584 reduced score types through n11.
 139. 000104 — [Shortest dual theta score Fourier shell](https://github.com/eliottcassidy2000/math/commit/20f0b6ca9366d690edb43907bc7fe907eae88d31); exact minima ±projected arcs, variance+Fourier receipts, n9 homometric counterexample.
 140. 000105 — [Dual tournament bispectral shell phase repair](https://github.com/eliottcassidy2000/math/commit/a24bee945201a216016280dbef898e33740b783d); exact next shells n≥9, n9 homometric pair repaired at star shell ±27 bispectrum.
+141. 000106 — [All diagonal-marked tournament rank populations](https://github.com/eliottcassidy2000/math/commit/c0bde8b526a228fca41fa2b0a78f5f8916475de8); exact quadratic Gauss signature, all ranks and diagonal weights, 235878 checks.
