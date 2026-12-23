@@ -1,0 +1,7 @@
+# Maximal five-cycle port pumping and finite residue bank
+
+[Proof and rows 9–12](https://github.com/eliottcassidy2000/each-problem/commit/8fdc916576f034e44dadbfea7a44c7d61b34c979); historical S121–122 credited in proof.
+
+Maximal positive edge-capacity tuples on a five-cycle are exactly the dihedral images of (x,x+u,x+u+z,x,x+2u+z), B=2x+2u+z. Slack edges form a matching, so three nonnegative coordinates retain all coupled constraints. In the C5/join/union graph composition class, decreasing a large coordinate by a common child period (twice for z) peels a legal common parent period, whose lost order cannot exceed sharp slope by the opposite enlargement. Replace it with sharp blocks. Thus a uniform bounded connected-root library and residue shortest-path bank compute the exact capacity row without testing dual sharpness. Rows 9–12 all translate from 1, period16.
+
+Joins: [three-gap max-plus height](https://github.com/eliottcassidy2000/math/commit/15c68948b98e6543df86a0d02a0c08299e1ec679), [two-prime loop tariff](https://github.com/eliottcassidy2000/math/commit/6543f22409f33e8c543114dab6fde5da47985155), [Ferrers outage capacity](https://github.com/eliottcassidy2000/math/commit/88fc8c2f8156a15335a1189812c7e4fc9b152532), [joint relation lattice](https://github.com/eliottcassidy2000/each-problem/commit/813e46926d8152773650bd3452b1506e28e1b570). Scope restricted composition class only.
