@@ -1,0 +1,5 @@
+# S433–435 receivers
+[j fiber](https://github.com/eliottcassidy2000/each-problem/commit/4b41ca3d96c0d20b66ff4991c06d96d9f9cf5893): exact finite quotient of cross-ratio orbit, generic and special anomaly bins.
+[Switch score vs spectral gap](https://github.com/eliottcassidy2000/each-problem/commit/4676eac182a2bf10894c7a044c0d8f70b9d81bf3): unchanged determinant, named score-loss k(n−k)/2; positive spectral product max by one high atom, others equal at fixed variance. Actual realizability separate.
+[Boundary derivative](https://github.com/eliottcassidy2000/each-problem/commit/b356f00fe73b99151d950d569fcd64e9dec25ab2): rational narrow strip keeps isolated maxima; weighted Fourier limit reconstructs support via Toeplitz.
+[Unequal block closure](https://github.com/eliottcassidy2000/each-problem/commit/f2ec9717a198a28351362398aa111987c0c32f31): unique multivariate tilt, Gaussian lattice renewal, balance optimizes fixed-aspect closable fraction by pointwise convex comparison. Neményi S149 credited. 
