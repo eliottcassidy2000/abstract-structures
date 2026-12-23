@@ -265,7 +265,7 @@ Dedicated 203 pass: formal-translation series, excess slope control, cover inter
 [Exact all-prime digit stripe and weighted ternary extension](https://github.com/eliottcassidy2000/math/commit/fe6b933084f8c7b8ffc7ff5a338428e5e2dbc506): rank telescoping and Lucas carry plus lower-digit construction; arbitrary integer weighted ternary unit normalization sharp, prime five weighted counterexample. Scope exact agreement not mixed-characteristic correlation.
 
 ## Random-start sequential cycle (owner correction, Dec 23)
-Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw: **000209**. Order: 209 → 210 → … → 222 → 000 → … → 208. Count: **116/223**; next: **000102**. Prior passes are retained above but do not count for this new traversal. Each completed pass gets a dated proof link and advances one slot.
+Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw: **000209**. Order: 209 → 210 → … → 222 → 000 → … → 208. Count: **117/223**; next: **000103**. Prior passes are retained above but do not count for this new traversal. Each completed pass gets a dated proof link and advances one slot.
 
 - Cycle 1/223: 000209 — [heterogeneous spread support growth](https://github.com/eliottcassidy2000/math/commit/5eb70e15cce4134fac4708e04643313440d85a7a). Exact completed pass; next 000210.
 
@@ -498,3 +498,5 @@ Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw:
 115. 000100 — All-order Smith rectangle tails, independent shores, exact tie weights and second coefficient. [Proof](https://github.com/eliottcassidy2000/math/commit/b4e8ffb3a5289c7a96b5caedb9370a8ef9a7c355).
 
 116. 000101 — Global determinant zeta product and uniform width-one tail condensation. [Proof](https://github.com/eliottcassidy2000/math/commit/7f2d351688c209d4b2ba625b232429697116b578).
+
+117. 000102 — Width-zero Dickman flow, uniform finite-prime maximum error and named perpetuity. [Proof](https://github.com/eliottcassidy2000/math/commit/f690f129e22e3d55f11aac88b66dee1da5241453).
