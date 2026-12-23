@@ -3,7 +3,7 @@
 Pinned source snapshot: a9d52cd52f439085d5bcb306a8c318cd258878e9, inventoried 223 numbered directories on Dec 23 2026. The user requested continuing reading, including proof techniques and archive connections. A directory listing is not a proof review. The public notes are working research; a source claim, independent theorem, finite replay, and an actual formal build are separate statuses. Mathematical and defensive security-proof material is the focus; we are not developing applied attacks on protections. No other agent's reading is treated as mine.
 
 ## Circular lap (requested 2026-12-23)
-Start: 000172. Completed this lap: 176/223. Next: 000125. Order increments numerically, wraps after 000222 to 000000.
+Start: 000172. Completed this lap: 177/223. Next: 000126. Order increments numerically, wraps after 000222 to 000000.
 
 - 000172: [local parity versus PSD thresholds](https://github.com/eliottcassidy2000/math/blob/c6ebbc95f8eaca4a1864efd8502feec28c9556ea/research/shannon-crypto-notes-172-tournament-parity-local-vs-psd-threshold.md). Read intro, prelim, setup, bluff, squares, lifting and algebraic sections; surveyed compiler/switching/masking/decoys. Mathematical transfer, not independent formal build.
 
@@ -385,6 +385,8 @@ Start: 000172. Completed this lap: 176/223. Next: 000125. Order increments numer
 - 000123: [Independent shores sharp shared-bit error](https://github.com/eliottcassidy2000/math/commit/43af991b6e7508ae632439a36bdc35447c6fd022).
 
 - 000124: [Exact correlation region and odd/even many-shore floor](https://github.com/eliottcassidy2000/math/commit/bd5108124ce3cfb5e2322af5d312704c1926a1e5).
+
+- 000125: [Five-rectangle golden equal-area pinwheel rigidity](https://github.com/eliottcassidy2000/math/commit/3e44b3e0a896f26a0e1ffc91894a7a3c408a3f39).
 
 ## Completed mathematical transfer
 
