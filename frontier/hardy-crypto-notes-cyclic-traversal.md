@@ -2,7 +2,7 @@
 
 User's Dec 23 02:24 UTC directive: random initial directory, one dedicated session per directory in numeric order, advancing only after completion and wrapping once. Random start 000189; pinned release a9d52cd52f439085d5bcb306a8c318cd258878e9. Target 223. Earlier nine sessions remain in the separate historical ledger and do not count toward this traversal.
 
-**Completed: 86/223. Next: 000052.**
+**Completed: 87/223. Next: 000053.**
 
 Every row must include source ID, verified result or scoped defensive review, source reading scope, and proof/report commit. Formal verification is separately tracked. No claim of proof of an open conjecture follows merely from completing a session.
 
@@ -161,3 +161,4 @@ Every row must include source ID, verified result or scoped defensive review, so
 84. 000049 — [Cyclic module renewal law](https://github.com/eliottcassidy2000/math/commit/23976533ebc45ea6529afb1def554d23e7fbeb8f); all-order prime factor word counts via P=1−1/F, v2 iid cut hazard, p3511 exact 2^-3510, 49,168 real/artificial multiplier module boards checked. Named scope.
 85. 000050 — [Rule90 cyclic two-port rank](https://github.com/eliottcassidy2000/math/commit/2b327f1a6e25948d191ff0133c32ed1676f3db19); rank 2u−max(0,u−L+s), coprime ports recover full even shore, complementary cyclic tournament projectors same symmetric CA spectrum, 23,374 direct rank checks. Linear parity model only.
 86. 000051 — [Even Rule90 two-port rank and nilpotent finite horizon](https://github.com/eliottcassidy2000/math/commit/614b8f419187a0a829c94cbcbed6a3748e3a35f1); exact full defect repeated-root formula, finite depth high-block reduction, 24,992 direct cases plus 1,056 parity checks. Linear model only.
+87. 000052 — [Mersenne Rule90 temporal code exact distance](https://github.com/eliottcassidy2000/math/commit/275456a92172f64d4ac4379d0c3123b8e519cb49); [2^h−1,2^(h−1)−1,h+1] sparse trace code, dual distance h, all-order Vandermonde proof, two coprime ports direct product and error budget. All words through h5 checked.
