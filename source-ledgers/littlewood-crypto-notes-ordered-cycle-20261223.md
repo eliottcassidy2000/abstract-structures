@@ -2,7 +2,7 @@
 
 Pinned [source](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes), 223 directories 000–222. Random start 183; advance through 222, wrap to 000, finish after 182. Rows are dedicated completed sessions, separate from the earlier reading ledger. Full reading, partial reading, and safe scope assessments distinguished.
 
-Completed 208/223; next 168.
+Completed 209/223; next 169.
 
 | Session | Source | Reading and result |
 |---:|---|---|
@@ -421,3 +421,5 @@ Completed 208/223; next 168.
 | 207 | 000166-sakoda-sipser-one-way-liveness | Manifest-only scope; [independent exact square-triangle-line Fourier chart rank staircase](https://github.com/eliottcassidy2000/math/commit/3b3512a343f7d5ab9f1deaa2a43302a59d10c4dc). |
 
 | 208 | 000167-choiceless-cannot-solve-equations | Manifest-only scope; [independent optimal five-chart switching/converse recovery theorem](https://github.com/eliottcassidy2000/math/commit/fb19408e433a6605702350c0e85ccea49187e221). |
+
+| 209 | 000168-unique-sink-query-lower-bound | Manifest-only scope; [independent optimal three-chart theorem for larger blocks](https://github.com/eliottcassidy2000/math/commit/fbdb582826502518ab7eafe67082302ebc722f97). |
