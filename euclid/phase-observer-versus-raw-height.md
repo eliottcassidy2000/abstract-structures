@@ -1,0 +1,13 @@
+# Phase observer versus raw height
+
+Input/source crosswalk for future sessions. Proofs are in each-problem (Klein July14 S307–313). The recurring structure is a hidden phase carrier whose observable cardinality, scale or residue cover does not identify its actual constraint.
+
+- [Dyadic slot collision](https://github.com/eliottcassidy2000/each-problem/commit/54faaf75d8203d22082c34157c80fa40a726bc3f): alternating centered carry produces ratio −1/2; unreduced divisor 3 upgrades a q-clock to 3q. Maximum no-collision length ord_(3q)(−2), equal q only at powers3. Use as exact local analogy for double-clock Collatz/Rule90, not actual trajectory equivalence.
+- [Minimal safe-peel hostiles](https://github.com/eliottcassidy2000/each-problem/commit/1f6c4424c98daafd48fd308169961ad66e744e2f): two minima preserve unique owner and second value; count only the marked deletion, not all deletions. Height18 is the sharp near-AP-or-safe-peel failure.
+- [Raw-count hostiles](https://github.com/eliottcassidy2000/each-problem/commit/cc4f980421baeef4cf941520a398d7af3e63426a): every far count admits a commensurable body; total gcd-one does not preclude a one-clock subbody. Rational height alone doesn't protect a margin.
+- [Phase-compressed projector](https://github.com/eliottcassidy2000/each-problem/commit/3d0d26dc8fe51ac12db8d4d69e57ddfeb1aca879): on full retained cells, aligned fold scales the amplitude by cell density, not component count; relative variance unchanged. Nonaligned fold retains actual discrete Fourier phase sum. S310 finite band is only per-core.
+- [Exact residual](https://github.com/eliottcassidy2000/each-problem/commit/969cee8829bf6325768595127deb982b41e8cffb): 56 height18 cores fail every crude cap but all 224 true discrepancy tests pass. Absence of a sufficient certificate differs from a counterexample.
+- [Good-period deck](https://github.com/eliottcassidy2000/each-problem/commit/851f4bcdfa41d2957e74a31b690df0042d8639e6): exact q25 obstruction and 23 irreducible residual; finite absolute Fourier sum via Hölder, large not divergent.
+- [Dilation CRT transfer](https://github.com/eliottcassidy2000/each-problem/commit/9166497d14beb40533f283d628fd45784760f0b2): all witness denominators d h, h divides g, gcd(d,g/h)=1; minimize prime-supported g_(d) times d, not raw scaled minimum. Tight AP denominator n g_(n); physical count gφ(n).
+
+Candidate common language: named fibres under a finite covering, arithmetic phase overlap, mixed observable directions, uniform bound versus individual decision. Use these distinctions when comparing tournament conical tilings, Gilbreath partial windows, integer Smith comparisons and Collatz first-hit structure. No unrestricted LRC/Collatz/Gilbreath claim.
