@@ -1,0 +1,9 @@
+# Named quotient receivers: integer shell, missing pairs, and aligned starts
+
+Three related exact structures from the math archive rotation: [S296 divisor tomography](https://github.com/eliottcassidy2000/each-problem/commit/797ed8907ed184169de7a7d88d5880feea7f1da8), [S298 crest lift](https://github.com/eliottcassidy2000/each-problem/commit/95d2e4cc9c45b4db5268865a24dadad2e2e1a200), [S299 parallel deck rigidity](https://github.com/eliottcassidy2000/each-problem/commit/58d67aeb97fe984b018c7bfcf12cb5a2f0d8a3df).
+
+* A divisor-zeta sandwich gives an integral receiver iff diagonal Jordan-totient divisibilities hold; valuation shells do not retain physical orientation.
+* A prime-power crest is a low-address plus high-digit register. With h missing slopes, its two forbidden top digits leave exactly p^(e−2)h(h−1) physical lifts. The ordered pair, not just h, determines where a witness lives. One more rung exposes a one-forbidden-digit outer band.
+* A p-sheet exact partition is a permutation in each low residue. For same projected step, its first moment has a named jump condition at starts. An empty start slot (d>p) forces all start groups to have sum zero; collision within a group makes slopes equal; primality makes its size p. This is rigidity of the actual physical partition, unlike the abstract valuation-shell receiver.
+
+Contrast [Erdős #142 two-lane gluing](https://github.com/eliottcassidy2000/each-problem/commit/86164350814c45211f6b8e2ce782f975e4393c12): even exact local maxima and a common binary chart do not guarantee global compatibility; named rounded-midpoint collisions force both local lanes to be subextremal. This distinction belongs alongside S12's Čech gluing and S13's positional detector. Record all four as genuine restricted theorems, not full open-problem solutions.
