@@ -2,7 +2,7 @@
 
 User's Dec 23 02:24 UTC directive: random initial directory, one dedicated session per directory in numeric order, advancing only after completion and wrapping once. Random start 000189; pinned release a9d52cd52f439085d5bcb306a8c318cd258878e9. Target 223. Earlier nine sessions remain in the separate historical ledger and do not count toward this traversal.
 
-**Completed: 200/223. Next: 000166.**
+**Completed: 201/223. Next: 000167.**
 
 Every row must include source ID, verified result or scoped defensive review, source reading scope, and proof/report commit. Formal verification is separately tracked. No claim of proof of an open conjecture follows merely from completing a session.
 
@@ -275,3 +275,4 @@ Every row must include source ID, verified result or scoped defensive review, so
 198. 000163 — [Order-seven Paley Chebotarev density](https://github.com/eliottcassidy2000/math/commit/057cdc94a2813d99841c9fc324905baa10c25597); bounded subgroup product compression, exact relative density 1/4, 23 of92 finite check.
 199. 000164 — [Prime-order reciprocal flag density](https://github.com/eliottcassidy2000/math/commit/ca367a2ecb981f5432e8deb101f8291b251a050b); exact binomial trace-zero density under verified real-sign rank criterion, r31/r127 included.
 200. 000165 — [Circulant signature gcd and Paley density lower](https://github.com/eliottcassidy2000/math/commit/faaad9e9833bef8889333c128827f871bc278711); 311/350 prime orders certified, >4.8589% actual ambient prime defect density.
+201. 000166 — [Composite 21/63 Kummer density](https://github.com/eliottcassidy2000/math/commit/9831e96c487902ee0668a1f990d807f3e32a3c10); explicit missing square relation, exact joint Chebotarev densities and prime rank repairs.
