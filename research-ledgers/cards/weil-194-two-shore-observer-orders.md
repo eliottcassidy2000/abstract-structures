@@ -1,0 +1,2 @@
+# Exact 48/216 asymmetric solvable observer sizes
+[Proof](https://github.com/eliottcassidy2000/math/commit/fe6acffcfd6e68b99b5c8af8e3e74845c25efa6c). A=S3, B=SL2(F3), opposite AB/BA amalgams have minimal derived length four (Shannon). Exact minimal sizes among length-four vertex-embedding observers 48=GL2(F3), 216=F3²⋊B; latter unique abstract minimizer. Derived order series 48,24,8,2,1 vs216,72,18,9,1. Links ternary wreath, relay filtration, normalizer separation. Not arbitrary length/nonsolvable optimization, not D(2) audit.
