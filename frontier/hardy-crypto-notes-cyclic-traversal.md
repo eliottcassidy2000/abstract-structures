@@ -2,7 +2,7 @@
 
 User's Dec 23 02:24 UTC directive: random initial directory, one dedicated session per directory in numeric order, advancing only after completion and wrapping once. Random start 000189; pinned release a9d52cd52f439085d5bcb306a8c318cd258878e9. Target 223. Earlier nine sessions remain in the separate historical ledger and do not count toward this traversal.
 
-**Completed: 169/223. Next: 000135.**
+**Completed: 170/223. Next: 000136.**
 
 Every row must include source ID, verified result or scoped defensive review, source reading scope, and proof/report commit. Formal verification is separately tracked. No claim of proof of an open conjecture follows merely from completing a session.
 
@@ -244,3 +244,4 @@ Every row must include source ID, verified result or scoped defensive review, so
 167. 000132 — [Actual marked tournament automorphism groups](https://github.com/eliottcassidy2000/math/commit/06a3e93640dabca3c77d624f799142330724fb93); exact five-type census for defect≤5, 33,864 boards checked.
 168. 000133 — [Marked Burnside through defect seven](https://github.com/eliottcassidy2000/math/commit/5acdf854f210c9ff53e15127f59c1e29ab1ba9b0); seven-cycle and mixed-cycle contributions, 224:144:144 triple coupling, 4096 boards verified.
 169. 000134 — [Actual groups through defect seven](https://github.com/eliottcassidy2000/math/commit/f957fea5ed41e2d1c4e64a4e8f685ff945e6065f); eleven types, first nonabelian fork, triple synchronization graph.
+170. 000135 — [Arbitrary triple-rotation component law](https://github.com/eliottcassidy2000/math/commit/4e5d0231f0f7416bbcd1a5e01c38795fb1a0f197); G(m,3/4) group rank, polynomial-valued component recursion, exact m4 alias.
