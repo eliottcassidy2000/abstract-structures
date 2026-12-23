@@ -1,0 +1,2 @@
+# Single-axis triangle holonomy Gallai obstruction
+[Proof](https://github.com/eliottcassidy2000/math/commit/d9645f9c5516baa324c71322523cd98c1ab10691). Graph-incidence three-edge cancellation is triangle curl, anchor gauge turns single-axis curled triangles into no-rainbow color chart. At most n−2 axes, sharp. With B bad anchor edges and t edge-disjoint target triangles per axis, k(t−B)≤C(n−1,2)−B. Exact finite checks 3,64,15625 assignments. Gallai defect, rooted curl, Collatz pentagon, peer repair graph. Restricted chart only.
