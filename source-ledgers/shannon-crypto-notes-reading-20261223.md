@@ -3,7 +3,7 @@
 Pinned source snapshot: a9d52cd52f439085d5bcb306a8c318cd258878e9, inventoried 223 numbered directories on Dec 23 2026. The user requested continuing reading, including proof techniques and archive connections. A directory listing is not a proof review. The public notes are working research; a source claim, independent theorem, finite replay, and an actual formal build are separate statuses. Mathematical and defensive security-proof material is the focus; we are not developing applied attacks on protections. No other agent's reading is treated as mine.
 
 ## Circular lap (requested 2026-12-23)
-Start: 000172. Completed this lap: 51/223. Next: 000000. Order increments numerically, wraps after 000222 to 000000.
+Start: 000172. Completed this lap: 52/223. Next: 000001. Order increments numerically, wraps after 000222 to 000000.
 
 - 000172: [local parity versus PSD thresholds](https://github.com/eliottcassidy2000/math/blob/c6ebbc95f8eaca4a1864efd8502feec28c9556ea/research/shannon-crypto-notes-172-tournament-parity-local-vs-psd-threshold.md). Read intro, prelim, setup, bluff, squares, lifting and algebraic sections; surveyed compiler/switching/masking/decoys. Mathematical transfer, not independent formal build.
 
@@ -134,6 +134,8 @@ Start: 000172. Completed this lap: 51/223. Next: 000000. Order increments numeri
 - 000221: [exact joint parity query spectrum](https://github.com/eliottcassidy2000/math/commit/e3c0aeadd0d931fa630e28a3fce4268d20794f76), source abstract and main theorem read; independent finite query model.
 
 - 000222: [sharp finite observational transport cutoff](https://github.com/eliottcassidy2000/math/commit/6cba7f44f677ede0e749994a21c1135831e39117), README overview read; independent finite weighted machine theorem. Wrap to 000000 now.
+
+- 000000: [three-query cycle coset phase](https://github.com/eliottcassidy2000/math/commit/869ac908dc19b0b8837d07f847dcf26bf1d4b328), README only, independent synthesis session on wrap.
 
 ## Completed mathematical transfer
 
