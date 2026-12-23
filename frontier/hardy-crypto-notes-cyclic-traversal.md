@@ -2,7 +2,7 @@
 
 User's Dec 23 02:24 UTC directive: random initial directory, one dedicated session per directory in numeric order, advancing only after completion and wrapping once. Random start 000189; pinned release a9d52cd52f439085d5bcb306a8c318cd258878e9. Target 223. Earlier nine sessions remain in the separate historical ledger and do not count toward this traversal.
 
-**Completed: 193/223. Next: 000159.**
+**Completed: 194/223. Next: 000160.**
 
 Every row must include source ID, verified result or scoped defensive review, source reading scope, and proof/report commit. Formal verification is separately tracked. No claim of proof of an open conjecture follows merely from completing a session.
 
@@ -268,3 +268,4 @@ Every row must include source ID, verified result or scoped defensive review, so
 191. 000156 — [Paley Kneser basis metagraph](https://github.com/eliottcassidy2000/math/commit/b4a142f4d33ba7c58bddbe6d94c73219fe63ebb1); exact neighbors, three 7-cycles, connected Golay graph, 127/239 top-degree obstructions.
 192. 000157 — [Paley127 six-bit simplex and paired 239 chart](https://github.com/eliottcassidy2000/math/commit/4a4b419fda105a3a052e5642010a37db610ccfb6); 64 distinct columns, fixed-point-free two-chart involution, exact paired spectra.
 193. 000158 — [Paley127 exact Petersen/Desargues plane metagraph](https://github.com/eliottcassidy2000/math/commit/2b3e0d93a9404c40073ba9be43506c124716ee23); 21 simultaneous affine planes, two hubs, cubic bipartite Petersen double and exact deck reflection.
+194. 000159 — [Paley127 Petersen cycle-space isomorphism](https://github.com/eliottcassidy2000/math/commit/882cc89e04dbca67d2f5e0a31f6bbfb607fdda8f); canonical XOR edge map, all 64 cycle words, exact odd-cycle census.
