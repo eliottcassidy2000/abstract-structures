@@ -2,7 +2,7 @@
 
 User's Dec 23 02:24 UTC directive: random initial directory, one dedicated session per directory in numeric order, advancing only after completion and wrapping once. Random start 000189; pinned release a9d52cd52f439085d5bcb306a8c318cd258878e9. Target 223. Earlier nine sessions remain in the separate historical ledger and do not count toward this traversal.
 
-**Completed: 173/223. Next: 000139.**
+**Completed: 174/223. Next: 000140.**
 
 Every row must include source ID, verified result or scoped defensive review, source reading scope, and proof/report commit. Formal verification is separately tracked. No claim of proof of an open conjecture follows merely from completing a session.
 
@@ -248,3 +248,4 @@ Every row must include source ID, verified result or scoped defensive review, so
 171. 000136 — [Mixed odd-cycle Ferrers torsion](https://github.com/eliottcassidy2000/math/commit/8629a2464f7fa3702dacef41a8b3c0e691db134b); exact rotation stabilizer and primary type at arbitrary cycle lengths, 300 boards checked.
 172. 000137 — [Twisted ordinary Aut tower](https://github.com/eliottcassidy2000/math/commit/94d52830b806f88f5b93643afbe39d46eb6956ba); exact compiler independently of Weil, unbounded delay of Frobenius projection, 3506 semilinear checks.
 173. 000138 — [Odd actual tournament seeds with delayed projection](https://github.com/eliottcassidy2000/math/commit/fe13cb6ecb17741d08a1758eff337889dc093cc0); exact height e+1 at p7, f=3·19^e, actual tournament realization.
+174. 000139 — [Programmable Frobenius schedules](https://github.com/eliottcassidy2000/math/commit/3120d4666113ec28c0442508fe03a5950970abd1); single shared semilinear tower sheds distinct prime projection factors at prescribed times, 436 exact updates.
