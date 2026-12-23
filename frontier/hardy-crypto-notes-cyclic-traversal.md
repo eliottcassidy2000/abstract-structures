@@ -2,7 +2,7 @@
 
 User's Dec 23 02:24 UTC directive: random initial directory, one dedicated session per directory in numeric order, advancing only after completion and wrapping once. Random start 000189; pinned release a9d52cd52f439085d5bcb306a8c318cd258878e9. Target 223. Earlier nine sessions remain in the separate historical ledger and do not count toward this traversal.
 
-**Completed: 6/223. Next: 000195.**
+**Completed: 7/223. Next: 000196.**
 
 Every row must include source ID, verified result or scoped defensive review, source reading scope, and proof/report commit. Formal verification is separately tracked. No claim of proof of an open conjecture follows merely from completing a session.
 
@@ -17,3 +17,5 @@ Every row must include source ID, verified result or scoped defensive review, so
 - 5. 000193: [exact vertex budgets and 2^56-face nonsofic complex certificate](https://github.com/eliottcassidy2000/math/commit/1adc88470b295f4ab1e5909fe2088543c43e2c09). Source coset/link, central-extension, vertex count, approximate-cover and permutation repair proofs read. Exact four-parameter arithmetic plus sheet-cycle rank correction. Paper-level deduction, no Lean build.
 
 - 6. 000194: [Wall group free-cover spectrum and normal index lower bound](https://github.com/eliottcassidy2000/math/commit/442dc9642d6bd576b96f8c99625c3382f85a63d7). Main relation module, plus construction, tower and graph-of-groups proofs read; exact normal-subgroup enumeration on SL2(F3) and all-order cover argument. No Lean build.
+
+- 7. 000195: [common frame degree-slack amplification](https://github.com/eliottcassidy2000/math/commit/b40da265b2e714c91daa8ae4565c5a17c48af30e). Intro, ring/Lang comparison, matrix, monotonicity, small/high chain proof and consequences read; uniform symbolic dimension proof and exact example arithmetic. No Lean build.
