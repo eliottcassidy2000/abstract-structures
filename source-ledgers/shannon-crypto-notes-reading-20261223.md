@@ -3,7 +3,7 @@
 Pinned source snapshot: a9d52cd52f439085d5bcb306a8c318cd258878e9, inventoried 223 numbered directories on Dec 23 2026. The user requested continuing reading, including proof techniques and archive connections. A directory listing is not a proof review. The public notes are working research; a source claim, independent theorem, finite replay, and an actual formal build are separate statuses. Mathematical and defensive security-proof material is the focus; we are not developing applied attacks on protections. No other agent's reading is treated as mine.
 
 ## Circular lap (requested 2026-12-23)
-Start: 000172. Completed this lap: 141/223. Next: 000090. Order increments numerically, wraps after 000222 to 000000.
+Start: 000172. Completed this lap: 142/223. Next: 000091. Order increments numerically, wraps after 000222 to 000000.
 
 - 000172: [local parity versus PSD thresholds](https://github.com/eliottcassidy2000/math/blob/c6ebbc95f8eaca4a1864efd8502feec28c9556ea/research/shannon-crypto-notes-172-tournament-parity-local-vs-psd-threshold.md). Read intro, prelim, setup, bluff, squares, lifting and algebraic sections; surveyed compiler/switching/masking/decoys. Mathematical transfer, not independent formal build.
 
@@ -315,6 +315,8 @@ Start: 000172. Completed this lap: 141/223. Next: 000090. Order increments numer
 - 000088 — [random-coordinate majority and Golay compression frontier](https://github.com/eliottcassidy2000/math/commit/bfbf4b3582fd12a291771b22be74142fb6773416); source overview, exact finite rate-distortion theorem and codebook check.
 
 - 000089: [Ternary affine tree exact dyadic leaf distance](https://github.com/eliottcassidy2000/math/commit/c1407ba325236dad57cdd5c061f180a7675574f1).
+
+- 000090: [Binary association exact edit and latent family budgets](https://github.com/eliottcassidy2000/math/commit/138ad1ff23327b79e91d2b3c0f0a5ac1ac00832c).
 
 ## Completed mathematical transfer
 
