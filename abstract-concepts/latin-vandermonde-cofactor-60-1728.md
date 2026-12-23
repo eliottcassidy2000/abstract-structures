@@ -1,0 +1,5 @@
+# Two-Latin Vandermonde cofactor split
+
+Every integral additive semimagic 3×3 chart is qᵢⱼ=t+aᵢ₊ⱼ+bᵢ₊₂ⱼ with two normalized triples. Its second signed multiplicative magic chart, (row product−column product)/qᵢⱼ, is the two-Latin rearrangement of the outer product of the two cyclic difference triples. In original coordinates the rank is exactly two if nondegenerate, while the common signed line product is the product of their Vandermondes. Prime-factor units mod 30 force 2⁸·3⁴·5=60·1728, exact as a universal gcd by three trial-division-certified rough trade charts.
+
+[Proof and certificates](https://github.com/eliottcassidy2000/math/commit/e490b4471757539f2e4e1f7904acad7d7cef8843). [Independent numeral echoes](https://github.com/eliottcassidy2000/numerology/blob/main/103680/README.md). Use when a rank-two cofactor is observed: its hidden factor rank-one chart and named local residue budget give a stronger structural read. Scope: additive-factor chart subclass, not all rough trades or Andrica proof.
