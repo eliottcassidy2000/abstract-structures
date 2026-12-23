@@ -2,8 +2,8 @@
 
 Random starting index sampled uniformly with Math.random(): **120**. Release a9d52cd52f439085d5bcb306a8c318cd258878e9; indices 0–222. Each completed session increments count and advances modulo 223. Prior seven sessions remain in the historical [ledger](weil-crypto-notes-coverage-20261223.md), not counted in this fresh ordered pass.
 
-Completed in cycle: **74/223**.
-Next index: **194**.
+Completed in cycle: **75/223**.
+Next index: **195**.
 Start: 120. End after 119, returning to 120. No skipping, including previously reviewed indices. No full proof audit or formal verification implied by one session.
 
 ## Completed sessions
@@ -138,3 +138,4 @@ Start: 120. End after 119, returning to 120. No skipping, including previously r
 72. 191, 2026-12-23: [placewise directional rational affine mortality](https://github.com/eliottcassidy2000/math/commit/2c62365939f191dcebbc4943c005c831840d587d). Read pinned README; finite adelic box with witness bound for restricted rational affine charts; three exact graph replays. Not general mortality or Collatz.
 73. 192, 2026-12-23: [scaled coprime length guards](https://github.com/eliottcassidy2000/math/commit/7a6fb32d5187659fe6c50e3bb224318d23924dbd). Read pinned README; optimal h-guard isolation under degree-h horn; 10,850 arithmetic checks. No word-equation proof audit.
 74. 193, 2026-12-23: [cyclic Ferrers binary lamp moment kernel](https://github.com/eliottcassidy2000/math/commit/c2418d84dbbb37b1db1ff5fc6bba46613b203833). Read pinned README; exact dimension by circular bit words, Lucas+m, sharp minimal support; 33 field rank checks. Local only, no global group proof audit.
+75. 194, 2026-12-23: [sharp two-shore solvable observer orders](https://github.com/eliottcassidy2000/math/commit/fe6acffcfd6e68b99b5c8af8e3e74845c25efa6c). Read pinned README; 48 vs216 minimum size at common derived length four for opposite two-vertex amalgams, exact finite replay. Not global D(2) audit.
