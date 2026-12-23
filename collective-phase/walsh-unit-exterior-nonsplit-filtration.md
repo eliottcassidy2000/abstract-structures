@@ -1,0 +1,4 @@
+# Extreme-Walsh quotient and nonsplit exterior grades
+U=F2[F2^d]^×, I augmentation ideal. H_d extreme-Walsh units = translation units·(1+I^(d−1)); U/H_d=(1+I²)/(1+I^(d−1)), successive GL grades Λ²V,…,Λ^(d−2)V. Every adjacent additive exterior extension I^k/I^(k+2) is nonsplit for 1≤k≤d−2; for k≥2 also the unit extension. Stabilizer of a k-plane fixes its group algebra sum but has no invariant Λ^(k+1)V; linear Plücker relation among the unique invariant lifts has nonzero extra monomial. d4 gives 64 masks, exactly 1,35,28 alternating rank classes; d5 gives 19 GL orbit classes on 20-bit mixed degree quotient, not a direct sum of independent grades. Marks correspond to free arcs of a path-marked 5-tournament, not unlabeled isomorphisms.
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/0fde37a7a7d9fe0fb3f74b46d20f081c0ba46d2c).
