@@ -1,0 +1,3 @@
+# Modular valuation row least-divisibility closure
+
+Activate mandatory LCM labels, then for each newly active target raise its valuation by the least amount meeting its modular prescription. The growing exponent length divides every feasible length. Each target adjusts at most once; forced zero or cap overflow exactly rejects. On the maximal allowed graph arbitrary valuation residues work; CRT with separately prescribed dyadic source exponent classes makes all finite internal dyadic budget tests simultaneously satisfiable when every target has incoming supplier. Exact integral/exterior-prime comparison still missing. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/11e72c547694ffb93010732a78b8a2150dc2a227).
