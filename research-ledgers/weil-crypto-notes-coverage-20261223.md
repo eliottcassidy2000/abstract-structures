@@ -26,6 +26,10 @@ Pinned public release [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.
 
 [Anchored Paley comparison rank, Smith, coset and Legendre trace](https://github.com/eliottcassidy2000/math/commit/a09a776a55b236f38df8b5ae6b064330959e2fbd): all arbitrary partitions have exact real Gram and q-dividing integer Smith factors; exact coset carry spectrum using classical Stickelberger valuation, subfield exponents scale e/f, D+1 distinct signatures; moved square anchor reads Legendre trace and mod-eight torsion distinction. 65 exact field/coset Smith checks plus p=5,17,41,257 trace/sector checks. No sixth Fermat prime or algorithm claim. Six distinct sessions, seven directories with substantive reading; initial combined pass still needs one dedicated revisit.
 
+## Dedicated session 7: note 184 (Dec 23 01:54–01:57 UTC)
+
+[Six fixed cubic reads necessary on Gr(3,6)](https://github.com/eliottcassidy2000/math/commit/513a4aa10886b411bfb69147c923ecb51d3f84fc): rank-counting dual reduction and exhaustive alternating three-form orbit certificate. 166656 good forms are one orbit; 12736 neighboring quotient cosets and all 81096480 pairs rule out a good 3-space. Moore determinant attains six checks. Read overview and full encoding, directions, minors, lowdegree TeX sections; no full PCP proof audit or Lean build. Seven distinct sessions, eight directories substantively read; initial combined pass needs a dedicated revisit.
+
 ## Coverage directory
 
 - [000000-readme](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000000-readme): Inventoried; substantive review pending.
@@ -212,7 +216,7 @@ Pinned public release [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.
 - [000181-shift-conjugacy-decidable](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000181-shift-conjugacy-decidable): Inventoried; substantive review pending.
 - [000182-polynomial-factoring-under-grh](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000182-polynomial-factoring-under-grh): Dedicated mathematical session completed. Overview, complete class-squaring explanation, substantive object-rank, mixing/Gram and group-construction passages read. General factoring and formal proof not independently verified.
 - [000183-clique-counting-beats-matrix-product](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000183-clique-counting-beats-matrix-product): Inventoried; substantive review pending.
-- [000184-pcp-by-determinants](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000184-pcp-by-determinants): Inventoried; substantive review pending.
+- [000184-pcp-by-determinants](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000184-pcp-by-determinants): Session 7, selected proof sections and exact own mathematical certificate; full verification pending.
 - [000185-minimum-bisection-no-ptas](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000185-minimum-bisection-no-ptas): Inventoried; substantive review pending.
 - [000186-decoding-np-hard](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000186-decoding-np-hard): Inventoried; substantive review pending.
 - [000187-3sum-worst-to-average](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000187-3sum-worst-to-average): Inventoried; substantive review pending.
