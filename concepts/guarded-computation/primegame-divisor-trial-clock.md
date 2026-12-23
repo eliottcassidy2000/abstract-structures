@@ -1,0 +1,3 @@
+# PRIMEGAME: exact named divisor trial and rule frequency
+
+In Conway/Guy's common state-bearing subroutine, a trial 5^k7^d13 costs 4k+2+2 floor(k/d) when d divides k, and 6k+2+2 floor(k/d) otherwise. Complete blocks are (AB)^d J(EF)^dK; the failure word restores d−1, not d. At phase k the shared cost is 6k(k−D(k))+2(k−D(k))−1+2Σ_{d=D(k)}^{k−1}floor(k/d). Reset difference is D(k−1)−1. Both runtime leading constants are 2(1−A), A=Σp^-2∏_{q<p}(1−1/q), with cubic growth; speed difference ∼A X²/2. Six shared rules A,B,D,E,F,G each have limiting frequency1/6. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/abe79729629093afd14e7d2146e7a20a3e32f2de). Named state/register law, not a new primality theorem or circuit/CA equivalence.
