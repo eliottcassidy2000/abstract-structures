@@ -2,7 +2,7 @@
 
 User's Dec 23 02:24 UTC directive: random initial directory, one dedicated session per directory in numeric order, advancing only after completion and wrapping once. Random start 000189; pinned release a9d52cd52f439085d5bcb306a8c318cd258878e9. Target 223. Earlier nine sessions remain in the separate historical ledger and do not count toward this traversal.
 
-**Completed: 40/223. Next: 000006.**
+**Completed: 41/223. Next: 000007.**
 
 Every row must include source ID, verified result or scoped defensive review, source reading scope, and proof/report commit. Formal verification is separately tracked. No claim of proof of an open conjecture follows merely from completing a session.
 
@@ -85,3 +85,5 @@ Every row must include source ID, verified result or scoped defensive review, so
 - 39. 000004: [minimum binary rank tournament mod-eight law](https://github.com/eliottcassidy2000/math/commit/73ed09b8b1edcf005b2133e7ad3093391042622c). Opening matrix context only; exact minimum rank and multiplicity for any binary quadratic form, and tournament mod-8 criterion. 66,066 matrices, 1,098 quadratic forms. No implementation method.
 
 - 40. 000005: [binary idempotent tournament Witt spectrum](https://github.com/eliottcassidy2000/math/commit/91027f1a56b1f52d5e3b8dd6987f1778bf968db7). Opening context only; exact count of binary tournament projections and DRT octal split; 2,098,185 labeled tournaments. Independent mathematics, no protocol analysis.
+
+- 41. 000006: [even projections and rigid 7–8–9 corridor](https://github.com/eliottcassidy2000/math/commit/d63d53736d178d8262e2e2827ca6b6afe4a41fc3). Source opening scope only; exact even-order count, every 8-projection has one extreme, every 9-minimum-rank tournament has unique source/sink 7-core; 32,834 small even tournaments and 2,097,152 order-7, 21,120 larger constructed projections. Independent geometry.
