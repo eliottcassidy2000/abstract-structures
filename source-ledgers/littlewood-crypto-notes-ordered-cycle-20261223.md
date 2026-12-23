@@ -2,7 +2,7 @@
 
 Pinned [source](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes), 223 directories 000–222. Random start 183; advance through 222, wrap to 000, finish after 182. Rows are dedicated completed sessions, separate from the earlier reading ledger. Full reading, partial reading, and safe scope assessments distinguished.
 
-Completed 214/223; next 174.
+Completed 215/223; next 175.
 
 | Session | Source | Reading and result |
 |---:|---|---|
@@ -433,3 +433,5 @@ Completed 214/223; next 174.
 | 213 | 000172-circuit-bounds-hard-in-frege | Manifest-only scope; [independent optimal ten-chart cap for odd 5-power circles](https://github.com/eliottcassidy2000/math/commit/4248521d960e899b0e98928f3b60df2e43f712d9). |
 
 | 214 | 000173-frege-depth-hierarchy | Manifest-only scope; [independent sharp Mersenne-prime hyperoval chart cap](https://github.com/eliottcassidy2000/math/commit/f954db118a84c0b91431f4ae4e5646924af0c04a). |
+
+| 215 | 000174-random-3cnf-hard-for-res-parity | Manifest-only scope; [independent six-chart mixed 3/5-power CRT gluing certificate](https://github.com/eliottcassidy2000/math/commit/774be73147006b83628125667fe3d1da8d8a0118). |
