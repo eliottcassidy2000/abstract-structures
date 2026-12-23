@@ -265,7 +265,7 @@ Dedicated 203 pass: formal-translation series, excess slope control, cover inter
 [Exact all-prime digit stripe and weighted ternary extension](https://github.com/eliottcassidy2000/math/commit/fe6b933084f8c7b8ffc7ff5a338428e5e2dbc506): rank telescoping and Lucas carry plus lower-digit construction; arbitrary integer weighted ternary unit normalization sharp, prime five weighted counterexample. Scope exact agreement not mixed-characteristic correlation.
 
 ## Random-start sequential cycle (owner correction, Dec 23)
-Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw: **000209**. Order: 209 → 210 → … → 222 → 000 → … → 208. Count: **156/223**; next: **000117**. Prior passes are retained above but do not count for this new traversal. Each completed pass gets a dated proof link and advances one slot.
+Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw: **000209**. Order: 209 → 210 → … → 222 → 000 → … → 208. Count: **157/223**; next: **000117**. Prior passes are retained above but do not count for this new traversal. Each completed pass gets a dated proof link and advances one slot.
 
 - Cycle 1/223: 000209 — [heterogeneous spread support growth](https://github.com/eliottcassidy2000/math/commit/5eb70e15cce4134fac4708e04643313440d85a7a). Exact completed pass; next 000210.
 
@@ -578,3 +578,5 @@ Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw:
 155. 000140 — Cross-degree multiplicative norm lattice exact with one real-place sign parity; mixed Young Smith prime-rank coupling. [Proof](https://github.com/eliottcassidy2000/math/commit/7ce6ae6864f953bb361d601db878b0fca296f414).
 
 156. 000141 — Exact minimum seven unmarked prime Smith histogram reads with global dimension known, 77 optimal banks for 20 Ducci dimensions. [Proof](https://github.com/eliottcassidy2000/math/commit/ec8225ef788a1260a58e2f99b5cf440539fb189a).
+
+157. 000142 — Exact noisy prime histogram bank ladder with 0–3 trusted moments; first two moments enable one-lie correction, third enables mixed fault. [Proof](https://github.com/eliottcassidy2000/math/commit/1186ae63d78a9498f8fb9fc4b6febeffecf4e460).
