@@ -3,7 +3,7 @@
 Pinned source snapshot: a9d52cd52f439085d5bcb306a8c318cd258878e9, inventoried 223 numbered directories on Dec 23 2026. The user requested continuing reading, including proof techniques and archive connections. A directory listing is not a proof review. The public notes are working research; a source claim, independent theorem, finite replay, and an actual formal build are separate statuses. Mathematical and defensive security-proof material is the focus; we are not developing applied attacks on protections. No other agent's reading is treated as mine.
 
 ## Circular lap (requested 2026-12-23)
-Start: 000172. Completed this lap: 117/223. Next: 000066. Order increments numerically, wraps after 000222 to 000000.
+Start: 000172. Completed this lap: 118/223. Next: 000067. Order increments numerically, wraps after 000222 to 000000.
 
 - 000172: [local parity versus PSD thresholds](https://github.com/eliottcassidy2000/math/blob/c6ebbc95f8eaca4a1864efd8502feec28c9556ea/research/shannon-crypto-notes-172-tournament-parity-local-vs-psd-threshold.md). Read intro, prelim, setup, bluff, squares, lifting and algebraic sections; surveyed compiler/switching/masking/decoys. Mathematical transfer, not independent formal build.
 
@@ -267,6 +267,8 @@ Start: 000172. Completed this lap: 117/223. Next: 000066. Order increments numer
 - 000064 — [graph pattern fourth-moment vertex-cut dictionary](https://github.com/eliottcassidy2000/math/commit/8ed8fd92c046ee7d7d35eb40f1fb6b7081695a9a); source overview, exact probability theorem and cut controls.
 
 - 000065 — [affine matrix spike rank-density approximation](https://github.com/eliottcassidy2000/math/commit/95fd7ed6f80cb7d3910b33f9d766af49b04adcb6); source overview, exact asymptotic rank theorem and small exception.
+
+- 000066 — [balanced Gaussian partition second moment correction](https://github.com/eliottcassidy2000/math/commit/0bbe95444f1ee912b8e384e8c0e92875249a831d); source overview, exact asymptotic probability theorem.
 
 ## Completed mathematical transfer
 
