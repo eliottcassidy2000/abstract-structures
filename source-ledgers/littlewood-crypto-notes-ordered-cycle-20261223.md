@@ -2,7 +2,7 @@
 
 Pinned [source](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes), 223 directories 000–222. Random start 183; advance through 222, wrap to 000, finish after 182. Rows are dedicated completed sessions, separate from the earlier reading ledger. Full reading, partial reading, and safe scope assessments distinguished.
 
-Completed 217/223; next 177.
+Completed 218/223; next 178.
 
 | Session | Source | Reading and result |
 |---:|---|---|
@@ -439,3 +439,5 @@ Completed 217/223; next 177.
 | 216 | 000175-res-parity-interpolation | Manifest-only scope; [independent uniform six-chart bank for every odd width](https://github.com/eliottcassidy2000/math/commit/7dd16d36af4fb657cc4da41a63ce8641f4222d49). |
 
 | 217 | 000176-lovasz-schrijver-exponential-length | Manifest-only scope; [independent prime-colored tournament affine oval chart cap](https://github.com/eliottcassidy2000/math/commit/33e5babb05a844ff6c6cb69a786e228e1db118fb). |
+
+| 218 | 000177-cutting-planes-need-large-coefficients | Manifest-only scope; [independent exact norm-one Fermat-circle chart cap](https://github.com/eliottcassidy2000/math/commit/cd3dd0b9ae1127f40befeddb7f5d6706ef96e203). |
