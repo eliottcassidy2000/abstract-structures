@@ -1,0 +1,5 @@
+# 120–122: chart recognition, golden grammar, dual fibers
+1. Named sink normalization converts chart membership to unswitched grammar membership. Nontrivial ordinal sums belong to chart class iff they belong to grammar; hence exact spectrum split is strong chart values union grammar monoid. [120](https://github.com/eliottcassidy2000/each-problem/commit/97b113592bae0324bc255e05778d26553a6019ba)
+2. Single pivot gives labelled count c_n=2^(n−1)g_(n−1); G=(1+G)(z+G³/3) has golden-ratio singularity, strong fraction in G tends tau² but in chart tends 1 exponentially. [121](https://github.com/eliottcassidy2000/each-problem/commit/8713e0ec9cf3c10ab795a5172d2ea626a47d1e42)
+3. Two self-converse + one converse pair of strong modules at order6, same full Q, expand by cyclic triple substitution. T′=(T³+2T)/3, S′=ST; strong mixed fibers grow exponentially. [122](https://github.com/eliottcassidy2000/each-problem/commit/74bb62f00e1da9790b26af34136dfe88e70361a6)
+Theme: fixing a physical pivot resolves switch-gauge ambiguity, not the scalar Q observable's ambiguity. These are scoped constructions, no unrestricted conjecture closure.
