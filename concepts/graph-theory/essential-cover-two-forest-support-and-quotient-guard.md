@@ -1,0 +1,5 @@
+# Essential cover support and exact quotient guard
+
+[Derivation from crypto-notes 214,217,218](https://github.com/eliottcassidy2000/math/commit/76ede16f082bad4150ba3303bff9b158bd68361c). Every essential Boolean cube cover has at most 2|R|−2 variable supports wholly contained in ANY nonempty equation subset R. Grow crowded sets starting from its complement. Shrink each support to a named edge and decompose into two forests; exact even minimum two spanning trees, odd one edge missing. Weighted finite lists/grouped forbidden values: spare capacity supported in R ≤ forbidden count + row count −2. Distinct theorem from arbitrary tournament edge count.
+
+For quotient-guard cube slicing, Pr(all positive)≥1−ε and downward local density ratio ≤r force exact optimal conditional degree m times the mean of marginal masses filled under αr^j caps, α=ε/[m(1−ε)]. Attained by positive interior plus single-zero faces only. Shows no correlated guard choice removes m log m under SAME constraints, not a general slicing lower limitation. Connects shared-guard MRB, hidden even-crossing XOR, and marked two-forest gluing.
