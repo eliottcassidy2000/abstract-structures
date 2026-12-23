@@ -3,7 +3,7 @@
 Pinned source snapshot: a9d52cd52f439085d5bcb306a8c318cd258878e9, inventoried 223 numbered directories on Dec 23 2026. The user requested continuing reading, including proof techniques and archive connections. A directory listing is not a proof review. The public notes are working research; a source claim, independent theorem, finite replay, and an actual formal build are separate statuses. Mathematical and defensive security-proof material is the focus; we are not developing applied attacks on protections. No other agent's reading is treated as mine.
 
 ## Circular lap (requested 2026-12-23)
-Start: 000172. Completed this lap: 107/223. Next: 000056. Order increments numerically, wraps after 000222 to 000000.
+Start: 000172. Completed this lap: 108/223. Next: 000057. Order increments numerically, wraps after 000222 to 000000.
 
 - 000172: [local parity versus PSD thresholds](https://github.com/eliottcassidy2000/math/blob/c6ebbc95f8eaca4a1864efd8502feec28c9556ea/research/shannon-crypto-notes-172-tournament-parity-local-vs-psd-threshold.md). Read intro, prelim, setup, bluff, squares, lifting and algebraic sections; surveyed compiler/switching/masking/decoys. Mathematical transfer, not independent formal build.
 
@@ -247,6 +247,8 @@ Start: 000172. Completed this lap: 107/223. Next: 000056. Order increments numer
 - 000054 — [tournament equilibrium switching support bijection](https://github.com/eliottcassidy2000/math/commit/681914ecc0eb56da919849c448d9cc7f59dfa8e8); source overview, exact finite tournament-game theorem.
 
 - 000055 — [dyadic carry Hamming stochastic extremizers](https://github.com/eliottcassidy2000/math/commit/ccb1335c8018de5adb3dfbd0dd0ba8115c3dfa76); source overview, exact stochastic theorem and exhaustive controls.
+
+- 000056 — [affine line direction integral Smith spectrum](https://github.com/eliottcassidy2000/math/commit/4229eb29ded04566633051c2508615bf03e14e4a); source overview, exact integral theorem.
 
 ## Completed mathematical transfer
 
