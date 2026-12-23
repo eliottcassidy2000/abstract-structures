@@ -1,0 +1,5 @@
+# Complementary partition-sum forests
+
+[Proof and enumeration](https://github.com/eliottcassidy2000/math/blob/a6980017a57ca856186e8c630ffd5e159d87bc7f/research/weil-crypto134-complementary-partition-sum-census.md). Two block-sum partitions on named elements have combined rank r+s−c, with c overlap multigraph components, all nonzero Smith factors one. They determine every coordinate iff the multigraph is a forest. Erasing k_C sums per tree costs max(0,k_C−1) degrees of freedom. For fixed first block sizes d_i, when s=n−r+1, exactly s^(r−2)∏d_i unlabelled second partitions are complementary. For arbitrary s sum products of this expression over partitions of the left block labels into r+s−n components.
+
+Cyclic fault signature junction trees, Hall incidence forests and d-ary covariance overlap multigraphs inherit the same incidence dictionary. Peer's balanced edge-product component law is the dual map. The exact count is for abstract partitions (not constrained cyclic realizations), and does not build any cryptographic primitive.
