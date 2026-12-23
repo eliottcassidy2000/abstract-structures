@@ -2,7 +2,7 @@
 
 Pinned [source](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes), 223 directories 000–222. Random start 183; advance through 222, wrap to 000, finish after 182. Rows are dedicated completed sessions, separate from the earlier reading ledger. Full reading, partial reading, and safe scope assessments distinguished.
 
-Completed 67/223; next 027.
+Completed 68/223; next 028.
 
 | Session | Source | Reading and result |
 |---:|---|---|
@@ -139,3 +139,5 @@ Completed 67/223; next 027.
 | 66 | 025 constant-noise LPN | Manifest-only scope; [independent Rule30 adjacent certificate run law](https://github.com/eliottcassidy2000/math/commit/ccfe5a3ed507fec5e0306af134c1ba3abad825cc). |
 
 | 67 | 026 eKEX code equivalence | Manifest-only scope; [independent odd/even tournament switching parity fibres](https://github.com/eliottcassidy2000/math/commit/169a9a341b3546e1a45fc1b22ba6e09190eb8752). |
+
+| 68 | 027 eKEX memory attackers | Manifest-only scope; [independent canonical parity tournament Burnside census](https://github.com/eliottcassidy2000/math/commit/31e31468115c80ee790ab91c775ee849550d292d). |
