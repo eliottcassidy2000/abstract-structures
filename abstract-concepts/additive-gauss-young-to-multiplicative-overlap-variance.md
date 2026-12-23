@@ -1,0 +1,2 @@
+# Log-free overlap variance via additive Gauss–Young
+For multiplicative dilates of an additive interval in F_p×, correlation variance is nontrivial multiplicative Fourier fourth mass. Convert each transform through a Gauss sum and apply Young ℓ^(4/3)*ℓ^(4/3)→ℓ² to additive Fourier coefficients O(1/|a|_p). Fourth mass O(1/p) without the max-character logarithm. A random n-slot cover then has O_n(1/p) failure conditional on nonzero slots, Θ_n(1/p) allowing zeros. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/b6b68b41e1a422daafab8266245f7037f108839c).
