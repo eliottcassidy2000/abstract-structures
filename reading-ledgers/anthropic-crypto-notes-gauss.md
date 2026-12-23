@@ -265,7 +265,7 @@ Dedicated 203 pass: formal-translation series, excess slope control, cover inter
 [Exact all-prime digit stripe and weighted ternary extension](https://github.com/eliottcassidy2000/math/commit/fe6b933084f8c7b8ffc7ff5a338428e5e2dbc506): rank telescoping and Lucas carry plus lower-digit construction; arbitrary integer weighted ternary unit normalization sharp, prime five weighted counterexample. Scope exact agreement not mixed-characteristic correlation.
 
 ## Random-start sequential cycle (owner correction, Dec 23)
-Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw: **000209**. Order: 209 → 210 → … → 222 → 000 → … → 208. Count: **161/223**; next: **000117**. Prior passes are retained above but do not count for this new traversal. Each completed pass gets a dated proof link and advances one slot.
+Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw: **000209**. Order: 209 → 210 → … → 222 → 000 → … → 208. Count: **162/223**; next: **000117**. Prior passes are retained above but do not count for this new traversal. Each completed pass gets a dated proof link and advances one slot.
 
 - Cycle 1/223: 000209 — [heterogeneous spread support growth](https://github.com/eliottcassidy2000/math/commit/5eb70e15cce4134fac4708e04643313440d85a7a). Exact completed pass; next 000210.
 
@@ -588,3 +588,5 @@ Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw:
 160. 000145 — First signed dimension-square-trace collision at degree8030 (width8031), 4013 prior independent columns, primitive support85 exact relation, count repairs. [Proof](https://github.com/eliottcassidy2000/math/commit/5ad9012e22b8435879a67bbe7421272d90a91178).
 
 161. 000146 — Count-augmented square trace first collision at width10065, 5030 initial independent columns, support97 and odd signed defect; first moment repairs. [Proof](https://github.com/eliottcassidy2000/math/commit/d571c01753477b9fbda5074eaf9c165ab0c42761).
+
+162. 000147 — Exact seven-moment square-trace failure ladder 8031,10065,10905,11765,12711,15511,15811,15871 via base dependencies and nonzero leading moment determinants. [Proof](https://github.com/eliottcassidy2000/math/commit/6c2912ad950e62fc64fa80072fd9cb164c8ec23b).
