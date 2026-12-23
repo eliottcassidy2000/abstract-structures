@@ -2,7 +2,7 @@
 
 Pinned [source](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes), 223 directories 000–222. Random start 183; advance through 222, wrap to 000, finish after 182. Rows are dedicated completed sessions, separate from the earlier reading ledger. Full reading, partial reading, and safe scope assessments distinguished.
 
-Completed 88/223; next 048.
+Completed 89/223; next 049.
 
 | Session | Source | Reading and result |
 |---:|---|---|
@@ -181,3 +181,5 @@ Completed 88/223; next 048.
 | 87 | 046 code equivalence search-to-decision | Manifest-only scope; [independent reciprocal trace edge cut-code limit](https://github.com/eliottcassidy2000/math/commit/e2d15044853fbed9c2adea271ba7621e2865ca5e). |
 
 | 88 | 047 key agreement from any code | Manifest-only scope; [independent tournament cut-switch cyclic-triangle variance rigidity](https://github.com/eliottcassidy2000/math/commit/4225ef6921d6124cead6144eea630b28e50d797c). |
+
+| 89 | 048 tensor isomorphism key agreement | Manifest-only scope; [independent universal three-square switch law for two-vertex DRT deletion](https://github.com/eliottcassidy2000/math/commit/67d7c18029e15e8feced7b31b9f0b347c90e8cc1). |
