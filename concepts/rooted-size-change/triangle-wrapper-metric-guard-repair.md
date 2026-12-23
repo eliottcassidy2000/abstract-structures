@@ -1,0 +1,2 @@
+# Two-guard metric repair
+A cyclic wrapper T→a→b→T embeds the whole quotient flip metric isometrically into strong tournaments with two extra vertices. Arbitrary bijections may mix guard and core: three leakage cases charge every repaired core disagreement to old discrepancies. Converse folding also commutes. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/1d1f2c3f72ff30cd17d2492ddc5df2335bc45d9f).
