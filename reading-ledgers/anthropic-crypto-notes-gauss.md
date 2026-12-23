@@ -265,7 +265,7 @@ Dedicated 203 pass: formal-translation series, excess slope control, cover inter
 [Exact all-prime digit stripe and weighted ternary extension](https://github.com/eliottcassidy2000/math/commit/fe6b933084f8c7b8ffc7ff5a338428e5e2dbc506): rank telescoping and Lucas carry plus lower-digit construction; arbitrary integer weighted ternary unit normalization sharp, prime five weighted counterexample. Scope exact agreement not mixed-characteristic correlation.
 
 ## Random-start sequential cycle (owner correction, Dec 23)
-Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw: **000209**. Order: 209 → 210 → … → 222 → 000 → … → 208. Count: **186/223**; next: **000117**. Prior passes are retained above but do not count for this new traversal. Each completed pass gets a dated proof link and advances one slot.
+Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw: **000209**. Order: 209 → 210 → … → 222 → 000 → … → 208. Count: **187/223**; next: **000117**. Prior passes are retained above but do not count for this new traversal. Each completed pass gets a dated proof link and advances one slot.
 
 - Cycle 1/223: 000209 — [heterogeneous spread support growth](https://github.com/eliottcassidy2000/math/commit/5eb70e15cce4134fac4708e04643313440d85a7a). Exact completed pass; next 000210.
 
@@ -638,3 +638,5 @@ Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw:
 185. 000170 — Named factor fibers are contingency tables; squarefree factor allocation recovered by optimal binary derivative marks. [Proof](https://github.com/eliottcassidy2000/math/commit/e329f4ab3a57a0561e45f07e3595eb64e7226fb4).
 
 186. 000171 — Multiplicity-two allocations via integer cube-sum marks, 4/3 log to 2 log bounds. [Proof](https://github.com/eliottcassidy2000/math/commit/d8e722c495dcacecd4403d138e50c3bd0cb088a7).
+
+187. 000172 — All bounded multiplicities recoverable by odd power parity moments and exact integer carries. [Proof](https://github.com/eliottcassidy2000/math/commit/4937fe6065b84839d8a4e7de365894bacf4c494d).
