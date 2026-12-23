@@ -1,0 +1,3 @@
+# Odd-field symmetric signed rank-one walk
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/eb0b6fb81f66adffada71550dc4cc7b81bbb3ed3/research/shannon-crypto-notes-184-odd-field-symmetric-rank-one-walk.md). In Sym_n(F_q) odd q add fair ±uu^T with uniform u. Fourier eigenvalue real part of normalized quadratic Gauss sum; magnitude q^(-r/2) for rank r if q=1 mod4, but odd ranks vanish if q=3 mod4. Exact chi-square Σ A(n,r)q^(-rt) over surviving ranks and bounded-window cutoff at n by rank census. Uniform scalar c instead retains baseline 1/q, so this is a specified signed-unit walk, not the source's full mixing sampler or PCP.
