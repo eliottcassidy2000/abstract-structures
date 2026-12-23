@@ -1,0 +1,3 @@
+# Abelian permutation orbit gluing arity
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/882b2f166ea859d5317f43da8ebf7d84ce69f714/research/shannon-crypto-notes-180-abelian-orbit-gluing-arity.md). For G abelian on named orbits G/H_i, r-closure consists of translations whose projections onto every <=r orbit blocks lift to G. Pair compatibility is equality modulo H_i+H_j; cyclic G glues by CRT. Every action has 2-closed image iff finite abelian G is cyclic. For elementary abelian image C, r-closure is annihilator of span of C^⊥ words supported on <=r blocks; sum-zero action needs all m blocks. Since full tournament automorphism groups are 2-closed, that action cannot be the full group on those named sites even for odd p. No global shtuka construction.
