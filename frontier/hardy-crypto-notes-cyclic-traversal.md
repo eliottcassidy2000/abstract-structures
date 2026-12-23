@@ -2,7 +2,7 @@
 
 User's Dec 23 02:24 UTC directive: random initial directory, one dedicated session per directory in numeric order, advancing only after completion and wrapping once. Random start 000189; pinned release a9d52cd52f439085d5bcb306a8c318cd258878e9. Target 223. Earlier nine sessions remain in the separate historical ledger and do not count toward this traversal.
 
-**Completed: 156/223. Next: 000122.**
+**Completed: 157/223. Next: 000123.**
 
 Every row must include source ID, verified result or scoped defensive review, source reading scope, and proof/report commit. Formal verification is separately tracked. No claim of proof of an open conjecture follows merely from completing a session.
 
@@ -231,3 +231,4 @@ Every row must include source ID, verified result or scoped defensive review, so
 154. 000119 — [Complete marked Krylov polynomial spectrum](https://github.com/eliottcassidy2000/math/commit/7218c03bb42943065a83ef38d8ab7001f8a77cd6); exact physical p=gr iff r sigma(r)|h, observable g, all hidden lengths, finite n≤5 controls.
 155. 000120 — [Exact marked spectral census](https://github.com/eliottcassidy2000/math/commit/9a24e0088e089d94f55e395802dc49bbf22989e7); rational generating series, mod4 count via phase, independent geometric hidden lengths.
 156. 000121 — [Radical-free tournament Jordan census](https://github.com/eliottcassidy2000/math/commit/7ed7edd6a88c7a8d7d6f794ce267580386537ddf); complete paired/fixed primary partitions, product Pi(1−2z^(2j))^-1 and 1.1921155 asymptotic.
+157. 000122 — [Exact radical-free isometry orbit populations](https://github.com/eliottcassidy2000/math/commit/b4df2da4bfff6426ad2e155e8c786e92a1b5d6c5); unique orbit per marked Jordan type, GL/unitary stabilizer products, n5 counts120/40.
