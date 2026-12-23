@@ -265,7 +265,7 @@ Dedicated 203 pass: formal-translation series, excess slope control, cover inter
 [Exact all-prime digit stripe and weighted ternary extension](https://github.com/eliottcassidy2000/math/commit/fe6b933084f8c7b8ffc7ff5a338428e5e2dbc506): rank telescoping and Lucas carry plus lower-digit construction; arbitrary integer weighted ternary unit normalization sharp, prime five weighted counterexample. Scope exact agreement not mixed-characteristic correlation.
 
 ## Random-start sequential cycle (owner correction, Dec 23)
-Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw: **000209**. Order: 209 → 210 → … → 222 → 000 → … → 208. Count: **115/223**; next: **000101**. Prior passes are retained above but do not count for this new traversal. Each completed pass gets a dated proof link and advances one slot.
+Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw: **000209**. Order: 209 → 210 → … → 222 → 000 → … → 208. Count: **116/223**; next: **000102**. Prior passes are retained above but do not count for this new traversal. Each completed pass gets a dated proof link and advances one slot.
 
 - Cycle 1/223: 000209 — [heterogeneous spread support growth](https://github.com/eliottcassidy2000/math/commit/5eb70e15cce4134fac4708e04643313440d85a7a). Exact completed pass; next 000210.
 
@@ -496,3 +496,5 @@ Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw:
 114. 000099 — Large maximum vs total mass: width +2, exact acceptance, second tail coefficient. [Proof](https://github.com/eliottcassidy2000/math/commit/f5df687ae99f9ab3b11b99f2c9ccbfccadff02ce).
 
 115. 000100 — All-order Smith rectangle tails, independent shores, exact tie weights and second coefficient. [Proof](https://github.com/eliottcassidy2000/math/commit/b4e8ffb3a5289c7a96b5caedb9370a8ef9a7c355).
+
+116. 000101 — Global determinant zeta product and uniform width-one tail condensation. [Proof](https://github.com/eliottcassidy2000/math/commit/7f2d351688c209d4b2ba625b232429697116b578).
