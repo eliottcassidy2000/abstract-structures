@@ -2,7 +2,7 @@
 
 Pinned [source](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes), 223 directories 000–222. Random start 183; advance through 222, wrap to 000, finish after 182. Rows are dedicated completed sessions, separate from the earlier reading ledger. Full reading, partial reading, and safe scope assessments distinguished.
 
-Completed 87/223; next 047.
+Completed 88/223; next 048.
 
 | Session | Source | Reading and result |
 |---:|---|---|
@@ -179,3 +179,5 @@ Completed 87/223; next 047.
 | 86 | 045 white-box key hiding | Manifest-only scope; [independent all-copy Rule90 reciprocal trace fair-limit bound](https://github.com/eliottcassidy2000/math/commit/173fae186726f1cec8fe46973ad17b55dc38da97). |
 
 | 87 | 046 code equivalence search-to-decision | Manifest-only scope; [independent reciprocal trace edge cut-code limit](https://github.com/eliottcassidy2000/math/commit/e2d15044853fbed9c2adea271ba7621e2865ca5e). |
+
+| 88 | 047 key agreement from any code | Manifest-only scope; [independent tournament cut-switch cyclic-triangle variance rigidity](https://github.com/eliottcassidy2000/math/commit/4225ef6921d6124cead6144eea630b28e50d797c). |
