@@ -1,0 +1,2 @@
+# Exact disjoint split-linear critical escape
+[Proof](https://github.com/eliottcassidy2000/math/commit/3e5daa68836e639d5a910b2261f640e118a60aac). d√η→λ, disjoint blocks in compact support-scale regime. Two products, lower convex envelope of A exp(−K²/A²) gives homogeneous optimum M(λ), unique cλ from (c−log(1+2c))√c/[K(1−e^−c)]=λ. Small λ coefficient 0.509188, large λ error ~3cλe^−cλ. Extends Nemenyi sparse split-linear to critical disjoint model. Sperner real cap, Gallai Poisson, Pell shear. Not general OR bound.
