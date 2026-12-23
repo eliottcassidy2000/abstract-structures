@@ -2,7 +2,7 @@
 
 Pinned [source](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes), 223 directories 000–222. Random start 183; advance through 222, wrap to 000, finish after 182. Rows are dedicated completed sessions, separate from the earlier reading ledger. Full reading, partial reading, and safe scope assessments distinguished.
 
-Completed 144/223; next 104.
+Completed 145/223; next 105.
 
 | Session | Source | Reading and result |
 |---:|---|---|
@@ -293,3 +293,5 @@ Completed 144/223; next 104.
 | 143 | 102 functions harder than permutations | Manifest-only scope; [independent regular pentagon SCC centroid flow and exact boundary leaks](https://github.com/eliottcassidy2000/math/commit/f561de7a20c7609bcb943e4c36e03d74408d9458). |
 
 | 144 | 103 O2H constant loss | Manifest-only scope; [independent sharp score-band SCC deletion threshold](https://github.com/eliottcassidy2000/math/commit/c62767e43db2b6cdfdb80b795f090d5a8b7b5505). |
+
+| 145 | 104 six-round Feistel ideal cipher | Manifest-only scope; [independent DRT sharp half SCC threshold and equality designs](https://github.com/eliottcassidy2000/math/commit/572b56a95bac0d4a186b7c4fdcd44ebf14931eb5). |
