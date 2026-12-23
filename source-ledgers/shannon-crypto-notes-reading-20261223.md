@@ -3,7 +3,7 @@
 Pinned source snapshot: a9d52cd52f439085d5bcb306a8c318cd258878e9, inventoried 223 numbered directories on Dec 23 2026. The user requested continuing reading, including proof techniques and archive connections. A directory listing is not a proof review. The public notes are working research; a source claim, independent theorem, finite replay, and an actual formal build are separate statuses. Mathematical and defensive security-proof material is the focus; we are not developing applied attacks on protections. No other agent's reading is treated as mine.
 
 ## Circular lap (requested 2026-12-23)
-Start: 000172. Completed this lap: 30/223. Next: 000202. Order increments numerically, wraps after 000222 to 000000.
+Start: 000172. Completed this lap: 31/223. Next: 000203. Order increments numerically, wraps after 000222 to 000000.
 
 - 000172: [local parity versus PSD thresholds](https://github.com/eliottcassidy2000/math/blob/c6ebbc95f8eaca4a1864efd8502feec28c9556ea/research/shannon-crypto-notes-172-tournament-parity-local-vs-psd-threshold.md). Read intro, prelim, setup, bluff, squares, lifting and algebraic sections; surveyed compiler/switching/masking/decoys. Mathematical transfer, not independent formal build.
 
@@ -74,6 +74,9 @@ Start: 000172. Completed this lap: 30/223. Next: 000202. Order increments numeri
 
 
 - 000201: [cycle-code modular ripple asymptotics](https://github.com/eliottcassidy2000/math/blob/31b8a1446f2996f47f7e8f1667eabddc431c9c5d/research/shannon-crypto-notes-201-cycle-code-prime-ripple-asymptotic.md). Read intro, erasure, ripples, primes and frequency lemma; independent complete graph coding result, no formal build.
+
+
+- 000202: [near-nearest score-fiber list polynomials](https://github.com/eliottcassidy2000/math/blob/b4e9962f5aed2cf0345bc70a7982ec9b47874c22/research/shannon-crypto-notes-202-score-fiber-near-nearest-list-polynomial.md). Read intro, idea and flag partition / potential; independent exact finite-core enumeration, no decoding algorithm or formal build.
 
 ## Completed mathematical transfer
 
