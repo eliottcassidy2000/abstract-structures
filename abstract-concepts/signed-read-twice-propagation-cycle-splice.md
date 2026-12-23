@@ -1,0 +1,9 @@
+# Signed read-twice propagation and cycle splicing
+
+[Proof on math main](https://github.com/eliottcassidy2000/math/commit/a670c49d349b949e01bb20288f6d979a286ba707)
+
+**Exact invariant:** after fixed literals and unit propagation, a signed Boolean NAE/OR system in which every free name occurs in at most two clauses is satisfiable iff there is no inconsistent cycle of mandatory two-variable NAE equations. Select two distinct free literals in every residual clause and demand opposite values; the resulting signed-variable graph has maximum degree two. A third available port splices a frustrated cycle into a path. On a pure two-port cycle, a one-sided clause buys the last phase; only a fully mandatory frustrated XOR cycle obstructs. Repeated names in contracted light-tree boundaries are simplified before counting occurrences.
+
+Applications: arbitrary precolored heavy triangle pairs; exact heavy-only selector residual tests; contracted two-name seams; parity holonomy and local slack. Distinct from the prior [tree contraction](https://github.com/eliottcassidy2000/math/commit/db1bab5cd22acd5fdea92c4738e8cdad084a3630) formula and the [incidence-eight dense-link frontier](https://github.com/eliottcassidy2000/math/commit/953f05038da0163376bdc9c935b1c87527df5ef9). Unrestricted Erdős 151 open.
+
+Archive roots: [domino profile multiplicity](https://github.com/eliottcassidy2000/math/commit/6f89fbf9fbad50ecf23524459d9778d2dfd03e59), [THM-5266 curried toothpick extension](https://github.com/eliottcassidy2000/math/commit/9fef90553e5c648af46adb87480d226adc2f9b4b), [punctured Antihydra cylinder](https://github.com/eliottcassidy2000/math/commit/77683b7ced760e4fff7a3e2a431a417caf46a925).
