@@ -214,7 +214,7 @@ Source pinned release: [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github
 - 000204-testable-codes-log-redundancy: intro, idea and construction, light-window mechanism and central extension sampled; independent middle exterior six-check theorem over every finite field; remaining technical proofs and Lean not rerun
 - 000205-three-query-lcc-bound: README, sums.tex, examples.tex and linear.tex mathematical finite-field entropy/potential proof read; projective short-bank blocking theorem; remaining proof branches and Lean pending
 - 000206-real-ldc-superpolynomial-length: inventory only; not read
-- 000207-mod-three-correlation-bound: inventory only; not read
+- 000207-mod-three-correlation-bound: intro, digit proof in full, waves interpolation, blocks and fields parity mechanism sampled; independent all-prime digit and weighted ternary theorem; remaining sections and Lean not rerun
 - 000208-polynomial-fourier-growth: inventory only; not read
 - 000209-or-probabilistic-degree-real: inventory only; not read
 - 000210-gowers-u4-polynomial-inverse: README, exchange.tex, sides.tex, main test.tex contraction argument read; independent all-prime transitive-subset degree proved; remaining integration proof sections and Lean pending
@@ -260,3 +260,6 @@ Dedicated 203 pass: formal-translation series, excess slope control, cover inter
 
 ### 01:57 UTC update
 204 dedicated partial proof-level pass: [six exact fixed checks for the middle exterior power over every finite field](https://github.com/eliottcassidy2000/math/commit/8fcc1e80f168bd90391d80d8ba689385ad91de69). Closes Littlewood's 64-position full-window list gap using exact radical count, symplectic pencils and quartic zero count. This is independent of the source's full testability theorem.
+
+### Further 207 pass
+[Exact all-prime digit stripe and weighted ternary extension](https://github.com/eliottcassidy2000/math/commit/fe6b933084f8c7b8ffc7ff5a338428e5e2dbc506): rank telescoping and Lucas carry plus lower-digit construction; arbitrary integer weighted ternary unit normalization sharp, prime five weighted counterexample. Scope exact agreement not mixed-characteristic correlation.
