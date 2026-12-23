@@ -2,7 +2,7 @@
 
 Pinned [source](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes), 223 directories 000–222. Random start 183; advance through 222, wrap to 000, finish after 182. Rows are dedicated completed sessions, separate from the earlier reading ledger. Full reading, partial reading, and safe scope assessments distinguished.
 
-Completed 156/223; next 116.
+Completed 157/223; next 117.
 
 | Session | Source | Reading and result |
 |---:|---|---|
@@ -317,3 +317,5 @@ Completed 156/223; next 116.
 | 155 | 114 t-wise independence linear rounds | Manifest-only scope; [independent regular tournament doubling integral Smith reduction](https://github.com/eliottcassidy2000/math/commit/c72e49e036da4f9cd75781861d2ab32d40fc3678). |
 
 | 156 | 115 reversible circuits spectral gap | Manifest-only scope; [independent all-depth doubled Smith group decomposition](https://github.com/eliottcassidy2000/math/commit/27df27186158efc3269ef04a6d22b287d9090ed6). |
+
+| 157 | 116 SPN PRP from LPN | Manifest-only scope; [independent all-depth polarized-seven Smith factors](https://github.com/eliottcassidy2000/math/commit/43a737ab6dfe14bd6100b820e239aabb7969e2ce). |
