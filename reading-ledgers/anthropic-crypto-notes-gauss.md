@@ -265,7 +265,7 @@ Dedicated 203 pass: formal-translation series, excess slope control, cover inter
 [Exact all-prime digit stripe and weighted ternary extension](https://github.com/eliottcassidy2000/math/commit/fe6b933084f8c7b8ffc7ff5a338428e5e2dbc506): rank telescoping and Lucas carry plus lower-digit construction; arbitrary integer weighted ternary unit normalization sharp, prime five weighted counterexample. Scope exact agreement not mixed-characteristic correlation.
 
 ## Random-start sequential cycle (owner correction, Dec 23)
-Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw: **000209**. Order: 209 → 210 → … → 222 → 000 → … → 208. Count: **64/223**; next: **000050**. Prior passes are retained above but do not count for this new traversal. Each completed pass gets a dated proof link and advances one slot.
+Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw: **000209**. Order: 209 → 210 → … → 222 → 000 → … → 208. Count: **65/223**; next: **000051**. Prior passes are retained above but do not count for this new traversal. Each completed pass gets a dated proof link and advances one slot.
 
 - Cycle 1/223: 000209 — [heterogeneous spread support growth](https://github.com/eliottcassidy2000/math/commit/5eb70e15cce4134fac4708e04643313440d85a7a). Exact completed pass; next 000210.
 
@@ -394,3 +394,5 @@ Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw:
 63. 000048 — Determinant-eight perpendicular binary reversal recovery in four tournament path counts. [Proof](https://github.com/eliottcassidy2000/math/commit/1cd67a9876702f9ab5196fab434f189d9b9d809f).
 
 64. 000049 — Every even Hamiltonian difference by one arc flip; perpendicular palindrome. [Proof](https://github.com/eliottcassidy2000/math/commit/f769afaec05ed5f2e386c0c79e84bc988c607650).
+
+65. 000050 — Bounded-edit baseline magnitude barrier via marked SCC gaps. [Proof](https://github.com/eliottcassidy2000/math/commit/2d31e62edd6470203801203ef765b374ae9fc223).
