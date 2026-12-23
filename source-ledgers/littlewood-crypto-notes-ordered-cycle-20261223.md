@@ -2,7 +2,7 @@
 
 Pinned [source](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes), 223 directories 000–222. Random start 183; advance through 222, wrap to 000, finish after 182. Rows are dedicated completed sessions, separate from the earlier reading ledger. Full reading, partial reading, and safe scope assessments distinguished.
 
-Completed 8/223; next 191.
+Completed 9/223; next 192.
 
 | Session | Source | Reading and result |
 |---:|---|---|
@@ -21,3 +21,5 @@ Completed 8/223; next 191.
 | 7 | 189 two-relator undecidability | All seven mathematical TeX sections read; [finite-rank representation functor blindness](https://github.com/eliottcassidy2000/math/commit/fb7c99ae67926d65dc16d93f0b6650a0ebfea1ad). |
 
 | 8 | 190 one-relator membership | Partial: intro, idea, boundary, machines, cycles proof read; [pentagon finite-period collapse for all fixed Collatz blocks](https://github.com/eliottcassidy2000/math/commit/f4f3b799763bf3f7ed58bc48300d018cdea19b37). |
+
+| 9 | 191 matrix mortality | Earlier full mathematical proof read; carries reread; [sharp cancelling-digit height and alternating run census](https://github.com/eliottcassidy2000/math/commit/59e76551f59e32c07c5adda778a361807f59bf08). |
