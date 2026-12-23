@@ -1,0 +1,7 @@
+# Complementary affine rails and exact interaction order
+
+[Proof, cycle bijection, exact read trees and replay](https://github.com/eliottcassidy2000/math/commit/a20d58060414f7fe446434721283eb7002af3835).
+
+For true signed shortcut Collatz, matching a parity word on complementary dyadic residues at one common marked scale q=ceil(L/3)+1 makes joint no-drop equivalent to every coefficient prefix 3^a>2^j. The required physical height is L+O(log L) bits. Positive-prefix words are enumerated from positive-total necklace cycles by convex-minorant factorization: G(z)=exp(sum b_j z^j/j). Ten steps give 64 states with nested zero capacities (1,2,3) on prefixes (3,6,8) after two forced odd bits. Their 212 XOR differences have a sum-free 44-mask complement. Seven fixed linear probes or adaptive pair probes are necessary; six adaptive probes of weight ≤3 suffice. This distinguishes information entropy from fixed or adaptive geometric probe order. Exact least-positive minus representatives checked through depth 32 (41,347,483 words). No infinite Collatz claim.
+
+Connections: [dual carries](../collatz-odd-table-dual-carry-join-transducer.md), [necklace packed frontier](../gauss-first-kill-necklace-packed-frontier.md), [excess tariff transfer](../gauss-collatz-excess-tariff-transfer-leading-families.md).
