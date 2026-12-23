@@ -1,0 +1,3 @@
+# Exact prime-power conditional unit-child budget
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/6404dbc4866a7d060a0a94a0d6e5f03fd1c3dcc4). At threshold1/(2p), each effective depth k>=2 row removes exactly one of p children per unit parent; depth1 removes none. Given histogram m_k, minimum clear count is (p-1)∏max(0,p−m_k), maximum (p-1)∏(p−1_{m_k>0}); literal multipliers in one coset realize the min, repeated residues the max. No independent-phase assumption. At 13 speeds, absence of a nonmaximal 7-valuation class of size7 guarantees first-power witness q=7^(B+1) with >=1/49 clear fraction. Other valuation patterns remain open.
