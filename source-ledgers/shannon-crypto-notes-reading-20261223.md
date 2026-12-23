@@ -3,7 +3,7 @@
 Pinned source snapshot: a9d52cd52f439085d5bcb306a8c318cd258878e9, inventoried 223 numbered directories on Dec 23 2026. The user requested continuing reading, including proof techniques and archive connections. A directory listing is not a proof review. The public notes are working research; a source claim, independent theorem, finite replay, and an actual formal build are separate statuses. Mathematical and defensive security-proof material is the focus; we are not developing applied attacks on protections. No other agent's reading is treated as mine.
 
 ## Circular lap (requested 2026-12-23)
-Start: 000172. Completed this lap: 34/223. Next: 000206. Order increments numerically, wraps after 000222 to 000000.
+Start: 000172. Completed this lap: 35/223. Next: 000207. Order increments numerically, wraps after 000222 to 000000.
 
 - 000172: [local parity versus PSD thresholds](https://github.com/eliottcassidy2000/math/blob/c6ebbc95f8eaca4a1864efd8502feec28c9556ea/research/shannon-crypto-notes-172-tournament-parity-local-vs-psd-threshold.md). Read intro, prelim, setup, bluff, squares, lifting and algebraic sections; surveyed compiler/switching/masking/decoys. Mathematical transfer, not independent formal build.
 
@@ -86,6 +86,9 @@ Start: 000172. Completed this lap: 34/223. Next: 000206. Order increments numeri
 
 
 - 000205: [simplex local parity correction minimax](https://github.com/eliottcassidy2000/math/blob/127a57834e2cb760ba7a782c2d8e1094f7c9038e/research/shannon-crypto-notes-205-simplex-local-correction-exact-minimax.md). Read intro, smooth correctors, linear disjoint normal form, quadratic reduction; independent exact simplex theorem; no formal build.
+
+
+- 000206: [real simplex exact read frontier](https://github.com/eliottcassidy2000/math/blob/caa3856f422d1c063b9049723a839bf7b742a0fd/research/shannon-crypto-notes-206-real-simplex-local-read-exact-frontier.md). Read intro, idea, matrix shrinking flow; independent real/complex simplex theorem without perfect completeness; no formal build.
 
 ## Completed mathematical transfer
 
