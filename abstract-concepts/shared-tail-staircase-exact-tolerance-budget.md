@@ -1,0 +1,3 @@
+# Shared-tail staircase tolerance budget
+
+Robust pass j ⇒ every later pass for real measurements x+e_j iff consecutive threshold increments bound sup(e_(j+1)−e_j). Exact minimal total growth is sum of these differences, not marginal errors. Independent box budget ε0+2Σ interior ε; shared tails e_j=Σ_{l≥j} ξ_l give budget Σ a_l even with nonsummable marginal errors. Independent-box inverse-power precision cost exact by Holder allocation S^(p+1)/Δ^p, S=Σ c^(1/(p+1))w^(p/(p+1)). [Proof](https://github.com/eliottcassidy2000/math/commit/dfd40a1851eef2f6d7d2615642c3b45ccba71cc5); source 131 abstract threshold motivation only. Arithmetic Gilbreath needs an actual joint uncertainty family, not merely this formal budget.
