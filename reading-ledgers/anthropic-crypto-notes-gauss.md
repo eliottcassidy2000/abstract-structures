@@ -265,7 +265,7 @@ Dedicated 203 pass: formal-translation series, excess slope control, cover inter
 [Exact all-prime digit stripe and weighted ternary extension](https://github.com/eliottcassidy2000/math/commit/fe6b933084f8c7b8ffc7ff5a338428e5e2dbc506): rank telescoping and Lucas carry plus lower-digit construction; arbitrary integer weighted ternary unit normalization sharp, prime five weighted counterexample. Scope exact agreement not mixed-characteristic correlation.
 
 ## Random-start sequential cycle (owner correction, Dec 23)
-Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw: **000209**. Order: 209 → 210 → … → 222 → 000 → … → 208. Count: **135/223**; next: **000117**. Prior passes are retained above but do not count for this new traversal. Each completed pass gets a dated proof link and advances one slot.
+Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw: **000209**. Order: 209 → 210 → … → 222 → 000 → … → 208. Count: **136/223**; next: **000117**. Prior passes are retained above but do not count for this new traversal. Each completed pass gets a dated proof link and advances one slot.
 
 - Cycle 1/223: 000209 — [heterogeneous spread support growth](https://github.com/eliottcassidy2000/math/commit/5eb70e15cce4134fac4708e04643313440d85a7a). Exact completed pass; next 000210.
 
@@ -536,3 +536,5 @@ Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw:
 134. 000119 — Sharp skew-shadow full-form probes fixed 2r−3 vs adaptive r−1; exact partition criterion and global sign. [Proof](https://github.com/eliottcassidy2000/math/commit/64195e16f02bcde45b8e5e39875f056d15a66fff).
 
 135. 000120 — Exact scalar decomposable skew probe fixed 2d−1 vs adaptive d+1, explicit binary-exponent full-spark curve. [Proof](https://github.com/eliottcassidy2000/math/commit/30347a876277c30c62fed31ea0d9ea87dde45778).
+
+136. 000121 — Binary local tournament arc comparisons fixed fault budgets, 4→5 one-lie/two-lie threshold, explicit line-graph Möbius ladders. [Proof](https://github.com/eliottcassidy2000/math/blob/9ece1f9350d6154fcc8fbd779c86ddb0a42950c4/research/gauss-cycle-121-binary-tournament-local-comparison-fault-threshold.md).
