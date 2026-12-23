@@ -1,0 +1,5 @@
+# Renewable ordered two-digit carry
+
+A linearized Hensel splice can repair an extra digit without changing the physical order of a sparse word. If the coefficient vector mod p² remains fixed and the monotone p-ary shift tuples cover all of Z/p², then each growth step can repair two residual digits; one was already constrained at the prior level. The first explicit bank here is p=11, coefficients (50,36,25,18), 1001 ordered shift tuples, all 121 residues. The actual shortest carrier length follows from a separate divisibility lower bound. This is not merely an abstract surjective linear map: monotonicity keeps the actual chronological positions ordered.
+
+[Exact signed-hexad construction at every depth](https://github.com/eliottcassidy2000/each-problem/commit/8bd178e25aae375ed432f764f908383fe9ac0ff4). Compare the [signed primitive rail parity](https://github.com/eliottcassidy2000/each-problem/commit/46cfd190fecdefac7dcce3f5d53c0405e48ab081): deleting nonprimitive coordinates precedes the sign read. No implication for global Collatz.
