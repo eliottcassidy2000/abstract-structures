@@ -1,0 +1,5 @@
+# Weighted multicolor support growth
+
+For a product color bank over characteristic zero, free-mask inclusion probabilities bounded by products of η_i suffice for support-growth control. If A ranges over actual Fourier interaction supports, the growth factor is at most exp(2 max_A Σ(q_i+1)^(2/3)η_i^(1/3)); binary sharpens to exp(3 max_A Ση_i^(1/3)). Fixed-count random erasures meet the inclusion condition by falling-factorial comparison. The proof charges one genuine interaction: minimal escape forces every changed coordinate into one term, and weighted Fourier projection counts the dimension actually available to that term. [Theorem](https://github.com/eliottcassidy2000/math/commit/25a961972f35abb8d851c7aa0a0ed0b0aa2518cc).
+
+Reading pass 14, directory 000209: mathematical main theorem, support-growth dimension and value proofs, standard facts and scale argument consulted; round proof selectively read. This extends the support-growth lemma, not the full probabilistic degree result to other characteristic.
