@@ -2,7 +2,7 @@
 
 User's Dec 23 02:24 UTC directive: random initial directory, one dedicated session per directory in numeric order, advancing only after completion and wrapping once. Random start 000189; pinned release a9d52cd52f439085d5bcb306a8c318cd258878e9. Target 223. Earlier nine sessions remain in the separate historical ledger and do not count toward this traversal.
 
-**Completed: 152/223. Next: 000118.**
+**Completed: 153/223. Next: 000119.**
 
 Every row must include source ID, verified result or scoped defensive review, source reading scope, and proof/report commit. Formal verification is separately tracked. No claim of proof of an open conjecture follows merely from completing a session.
 
@@ -227,3 +227,4 @@ Every row must include source ID, verified result or scoped defensive review, so
 150. 000115 — [Translation-coprime tournament polynomial orbit theorem](https://github.com/eliottcassidy2000/math/commit/c2f8c70e4e9685a90a8fe6e29059f94038463c47); half of monic polynomials, all realized, one free dot-isometry orbit and unique mod4 diagonal class.
 151. 000116 — [Complete tournament characteristic polynomial existence](https://github.com/eliottcassidy2000/math/commit/919c270561508237b66c8238940fe4cb4efb6552); all odd degrees, forbidden even polynomials exactly squarefree translation-fixed irreducible products.
 152. 000117 — [Forbidden tournament polynomial dyadic product](https://github.com/eliottcassidy2000/math/commit/1383b9fe7b4ee3a4f68ad979ee5d8b4c1bc8bec4); exact F(z)^2 identity, asymptotic constant .82657107397 and exponential rare even obstruction.
+153. 000118 — [Complete fixed-diagonal polynomial support](https://github.com/eliottcassidy2000/math/commit/87009648e87e496ab6c66759bb83a03f05369033); two coefficient bits, forbidden counts per mask, exact coprime fraction and limit .34426876856.
