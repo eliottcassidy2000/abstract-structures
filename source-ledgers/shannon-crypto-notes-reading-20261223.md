@@ -3,7 +3,7 @@
 Pinned source snapshot: a9d52cd52f439085d5bcb306a8c318cd258878e9, inventoried 223 numbered directories on Dec 23 2026. The user requested continuing reading, including proof techniques and archive connections. A directory listing is not a proof review. The public notes are working research; a source claim, independent theorem, finite replay, and an actual formal build are separate statuses. Mathematical and defensive security-proof material is the focus; we are not developing applied attacks on protections. No other agent's reading is treated as mine.
 
 ## Circular lap (requested 2026-12-23)
-Start: 000172. Completed this lap: 15/223. Next: 000187. Order increments numerically, wraps after 000222 to 000000.
+Start: 000172. Completed this lap: 16/223. Next: 000188. Order increments numerically, wraps after 000222 to 000000.
 
 - 000172: [local parity versus PSD thresholds](https://github.com/eliottcassidy2000/math/blob/c6ebbc95f8eaca4a1864efd8502feec28c9556ea/research/shannon-crypto-notes-172-tournament-parity-local-vs-psd-threshold.md). Read intro, prelim, setup, bluff, squares, lifting and algebraic sections; surveyed compiler/switching/masking/decoys. Mathematical transfer, not independent formal build.
 
@@ -34,6 +34,8 @@ Start: 000172. Completed this lap: 15/223. Next: 000187. Order increments numeri
 - 000185: [higher affine product test exact second weight](https://github.com/eliottcassidy2000/math/blob/46fafa4adda6009edea27f93ec99afb139b912bc/research/shannon-crypto-notes-185-higher-product-test-sharp-second-weight.md). Intro/parity setup/evaluation lemma read; independent exact higher-degree gap and equality classification. No reduction or formal build.
 
 - 000186: [sharp truncated moment codimension by equation arity](https://github.com/eliottcassidy2000/math/blob/e812ab8136130e8f9f53f2dbde4738c7f1a05796/research/shannon-crypto-notes-186-spurious-annihilator-degree-arity-sharp.md). Abstract and pure functional rank/step proof read; independent arbitrary-degree sharp example. No decoding or formal build.
+
+- 000187: [additive face tensor minimum support](https://github.com/eliottcassidy2000/math/blob/136980672a8cfba8a9edd5a1d4cda48009482aeb/research/shannon-crypto-notes-187-additive-face-tensor-minimum-support.md). Abstract and triangle incidence definition read; independent pure deterministic tensor theorem. No reduction or formal build.
 
 ## Completed mathematical transfer
 
