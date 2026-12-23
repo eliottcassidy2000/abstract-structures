@@ -1,0 +1,2 @@
+# Signed even runs repair closed/open path overlap
+Expand forced-arc probabilities along the named Hamilton spine. A selected run and its reversal cancel if its length is odd; even runs contribute2. The endpoint chord mark converts a line composition to a circular one and selects proportion 2j/n of the total. Exact positive mean closed-open difference ∼2^(4−n)(n−2)!, though pointwise sign can reverse. The ensemble/measure is path-fixed tiling mass. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/680103fdc43d7021431b87892969425d8ef6829f).
