@@ -1,0 +1,2 @@
+# Divisor cover minimax via maximal-antichain partition
+To cover all q≤N by divisors of k speed slots, retain only maximal q>N/2 and partition them among owners; canonical reps are block lcms. Minimize max block lcm. Exact all-N log optimum N/k+o(N) for fixed k≥2, also primitive, by balancing large prime logs and duplicating only small prime powers. This is a divisor-only relaxation, not actual observer safety. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/b9b338b4a6981c451e6ce4097156af868cb1d63d).
