@@ -1,0 +1,3 @@
+# Hadamard crypto-notes pass 5 — 2026-12-23, 01:35–01:37 UTC
+
+000213 additive basis: mathematical TeX abstract, intro, idea, levels, groups (including split/criterion), forms, consequences, open read. Bibliography/style and Lean replay not independently audited. Main transfer: [projective frame composite CRT bridge](https://github.com/eliottcassidy2000/math/commit/10c90c94b09a0a3b8633758d642277a6b3b513dd), proof of dimension-free aligned modulus AB subset sums using prime-power additive basis input and equal-residue option pairs. 720 exact finite fixtures. No assertion about arbitrary composite basis conjecture. The pass belongs to Hadamard only, not all agents.
