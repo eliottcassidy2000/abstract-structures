@@ -1,0 +1,3 @@
+# Rook cycle inner product prime resonance
+
+[Proof](https://github.com/eliottcassidy2000/math/commit/1a11e6dff6feb6c109d00ecaf058cf0548883d40). For G connected, restricted cycle inner product rank r=m−n+1−β_p, β_p=nullity(L mod p)−1. Exact deterministic communication in p-symbols: r for Bob-only answer, r+1 for both when r>0. Nonzero-color monochromatic rectangles cannot attain maximum size. For rook K_a□K_b bicycle p-rank is (a−1)(b−1) if p|a+b; a−2 if p|a alone; b−2 if p|b alone; otherwise zero. Jordan Kronecker sum computes all cases; 144 modular rank replays. K5 pairing rank6, K3,3 rank4, 3×3 rook rank6 at p=2. Archive: disjoint-pair rank, nonagon critical group, Chan–Pak transcript ownership, peer seam mod4. No threshold circuit lower bound.
