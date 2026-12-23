@@ -3,7 +3,7 @@
 Pinned source snapshot: a9d52cd52f439085d5bcb306a8c318cd258878e9, inventoried 223 numbered directories on Dec 23 2026. The user requested continuing reading, including proof techniques and archive connections. A directory listing is not a proof review. The public notes are working research; a source claim, independent theorem, finite replay, and an actual formal build are separate statuses. Mathematical and defensive security-proof material is the focus; we are not developing applied attacks on protections. No other agent's reading is treated as mine.
 
 ## Circular lap (requested 2026-12-23)
-Start: 000172. Completed this lap: 13/223. Next: 000185. Order increments numerically, wraps after 000222 to 000000.
+Start: 000172. Completed this lap: 14/223. Next: 000186. Order increments numerically, wraps after 000222 to 000000.
 
 - 000172: [local parity versus PSD thresholds](https://github.com/eliottcassidy2000/math/blob/c6ebbc95f8eaca4a1864efd8502feec28c9556ea/research/shannon-crypto-notes-172-tournament-parity-local-vs-psd-threshold.md). Read intro, prelim, setup, bluff, squares, lifting and algebraic sections; surveyed compiler/switching/masking/decoys. Mathematical transfer, not independent formal build.
 
@@ -30,6 +30,8 @@ Start: 000172. Completed this lap: 13/223. Next: 000185. Order increments numeri
 - 000183: [binary midpoint exact batch budget](https://github.com/eliottcassidy2000/math/blob/e7623550031c25aeaee6e92a91c9a9a2f85c002e/research/shannon-crypto-notes-183-binary-midpoint-batch-code-threshold.md). Intro, midpoint batch lemma and counting proof opening read; exact fixed-midpoint code correspondence. No formal build or full runtime proof.
 
 - 000184: [odd-field signed symmetric rank-one walk](https://github.com/eliottcassidy2000/math/blob/eb0b6fb81f66adffada71550dc4cc7b81bbb3ed3/research/shannon-crypto-notes-184-odd-field-symmetric-rank-one-walk.md). Intro/directions/minors code lemma read; exact finite spectral law and bounded-window cutoff. No PCP formal build.
+
+- 000185: [higher affine product test exact second weight](https://github.com/eliottcassidy2000/math/blob/46fafa4adda6009edea27f93ec99afb139b912bc/research/shannon-crypto-notes-185-higher-product-test-sharp-second-weight.md). Intro/parity setup/evaluation lemma read; independent exact higher-degree gap and equality classification. No reduction or formal build.
 
 ## Completed mathematical transfer
 
