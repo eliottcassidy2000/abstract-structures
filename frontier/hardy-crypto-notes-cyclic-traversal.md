@@ -2,7 +2,7 @@
 
 User's Dec 23 02:24 UTC directive: random initial directory, one dedicated session per directory in numeric order, advancing only after completion and wrapping once. Random start 000189; pinned release a9d52cd52f439085d5bcb306a8c318cd258878e9. Target 223. Earlier nine sessions remain in the separate historical ledger and do not count toward this traversal.
 
-**Completed: 93/223. Next: 000059.**
+**Completed: 94/223. Next: 000060.**
 
 Every row must include source ID, verified result or scoped defensive review, source reading scope, and proof/report commit. Formal verification is separately tracked. No claim of proof of an open conjecture follows merely from completing a session.
 
@@ -168,3 +168,4 @@ Every row must include source ID, verified result or scoped defensive review, so
 91. 000056 — [Pure-source switching path kernel](https://github.com/eliottcassidy2000/math/commit/e867329cd4b7d26635adf6521da214b720e341d6); all Nash jumps Hamming2 iff round, unique path core with >=4 vertices, exact named switching recurrence; B4=2,B5=0,B6=304,B7=10880. All normalized boards through n7 checked.
 92. 000057 — [Core-parity Pfaffian compression, 3+1 Nash weights](https://github.com/eliottcassidy2000/math/commit/2e7996367ab497cebfec4f19177534c21ceadd80); arbitrary transitive path inflation parity-reduces all Pfaffian cofactors, four-core weights1/3, n5 (3,3,1,1,1)/9; 63,496 principal and 303,088 cofactor checks.
 93. 000058 — [Four-core skew spectrum reconstructs length multisets](https://github.com/eliottcassidy2000/math/commit/6805e0a2b9fa76632ab3d0ff2fd45a01d7ce6e7d); χ=D_n+8∏E_a, cyclotomic inversion, exactly 2 chiral classes for distinct lengths first at n10, merged-by-converse unique. 5,643 exact determinant evaluations.
+94. 000059 — [Minimal-depth Mac Lane pentagon and rotation barriers](https://github.com/eliottcassidy2000/math/commit/beb71032dc8f846d00057bdeb1c8c7f31bb99f6b); root rotation needs ≤3/4 capacity, root pentagon ≤1/2, exact fixed-deficit component factorization, direct tree graphs through16. Independent all-order theorem.
