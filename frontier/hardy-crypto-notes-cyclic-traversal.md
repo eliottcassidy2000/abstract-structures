@@ -2,7 +2,7 @@
 
 User's Dec 23 02:24 UTC directive: random initial directory, one dedicated session per directory in numeric order, advancing only after completion and wrapping once. Random start 000189; pinned release a9d52cd52f439085d5bcb306a8c318cd258878e9. Target 223. Earlier nine sessions remain in the separate historical ledger and do not count toward this traversal.
 
-**Completed: 100/223. Next: 000066.**
+**Completed: 101/223. Next: 000067.**
 
 Every row must include source ID, verified result or scoped defensive review, source reading scope, and proof/report commit. Formal verification is separately tracked. No claim of proof of an open conjecture follows merely from completing a session.
 
@@ -174,4 +174,5 @@ Every row must include source ID, verified result or scoped defensive review, so
 97. 000062 — [Minimum visible Moore binary matching geometry](https://github.com/eliottcassidy2000/math/commit/9c2e9da2db8203882994e9a49751e4f4313d76c2); conditional d57 equality has 1653 pair sites and 1539 untouched 28-regular sites with nontrivial spectrum [-8,7]; all 750 HS equality 8-sets leave Heawood. Exact census, existence open.
 98. 000063 — [Moore even-set spectral transfer](https://github.com/eliottcassidy2000/math/commit/e6bd36f8cdd13c1587c4e89416d7e660e778207f); H eigenvalue +7 mult≥76 (independent simultaneous Fermat result), new 1102475≤C5(H)≤2056168. HS exact polynomial checked. Conditional only.
 99. 000064 — [Moore weighted moment body](https://github.com/eliottcassidy2000/math/commit/a3689afdcb4395b6dd860519a4f481c791564f5c); weighted mean−1/2,var d/4 exactly, joint C5/C6 curved moment region, Nemenyi stronger pentagon-only refinement acknowledged. Conditional.
-100. 000065 — [Dual Moore binary code minimum and complete HS enumerator](https://github.com/eliottcassidy2000/math/commit/d87d566cdec9efc71319c3d446aacc93d48fe79d); exact odd minimum d (open neighborhoods), even equality matching, HS dual min even12 and all 2^22 enumerated, conditional57. 
+100. 000065 — [Dual Moore binary code minimum and complete HS enumerator](https://github.com/eliottcassidy2000/math/commit/d87d566cdec9efc71319c3d446aacc93d48fe79d); exact odd minimum d (open neighborhoods), even equality matching, HS dual min even12 and all 2^22 enumerated, conditional57.
+101. 000066 — [Discrete parity Moore bisection](https://github.com/eliottcassidy2000/math/commit/eb462fde5c38ee60871c2656abd4a11c6b495ce1); HS sharp65/125, Petersen full histogram, conditional57 40625≤c≤52757, latter implies odd +7 eigenvector with excess squared norm80.
