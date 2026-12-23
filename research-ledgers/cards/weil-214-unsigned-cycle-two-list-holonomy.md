@@ -1,0 +1,2 @@
+# Unsigned cycle two-list mod-four boundary and binary twist
+[Proof](https://github.com/eliottcassidy2000/math/commit/38cbb37c9e985d8ff6577b5bee56380b75acd33f). Step-two graph constraints are forbidden translation matchings. Odd-characteristic failure iff an odd component has all perfect matches; universally two-list separable iff n multiple4. Char2 perfect translation can swap, binary rail sum must equal rail length parity. 24000 integer list/offset checks. Signed Gram separation, permanent, odd rail recolor. Cycles only.
