@@ -2,7 +2,7 @@
 
 Pinned [source](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes), 223 directories 000–222. Random start 183; advance through 222, wrap to 000, finish after 182. Rows are dedicated completed sessions, separate from the earlier reading ledger. Full reading, partial reading, and safe scope assessments distinguished.
 
-Completed 45/223; next 005.
+Completed 46/223; next 006.
 
 | Session | Source | Reading and result |
 |---:|---|---|
@@ -95,3 +95,5 @@ Completed 45/223; next 005.
 | 44 | 003 fast MLKEM/MLDSA | Manifest-only scope; [signed shift Smith cycle dichotomy](https://github.com/eliottcassidy2000/math/commit/577a307933acf7759b24c8d7d44a99b78be37afe). |
 
 | 45 | 004 fast FrodoKEM | Manifest-only scope; [independent random square-matrix rank cascade](https://github.com/eliottcassidy2000/math/commit/1be7122d9c9d06b45ad9834f47a552e19d9fe061). |
+
+| 46 | 005 PQ VOPRF | Manifest-only scope; named-law cue from 222; [exact common probability carrier supports](https://github.com/eliottcassidy2000/math/commit/264162d2a96c530ab7d146dbe792d7f9666054a0). |
