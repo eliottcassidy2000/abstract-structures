@@ -1,0 +1,2 @@
+# Deficient-prefix finite arity search
+For σ(n)=2n+2 every proper coprime prime-factor prefix d>1 is deficient; write s=σ(d). With k distinct primes remaining, Bernoulli and the abundancy upper bound force p<2kd/(2d−s) for the next prime. Solve the final prime by a strictly decreasing reciprocal polynomial rather than scanning a height. This gives complete all-size enumeration for every finite divisor budget; through τ100 exactly13 solutions. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/main/aliquot-excess-two/s141-divisor-budget-100-classification.md).
