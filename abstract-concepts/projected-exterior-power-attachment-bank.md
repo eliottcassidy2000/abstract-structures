@@ -1,0 +1,6 @@
+# Projected exterior-power attachment bank
+
+[Gauss S145 proof](https://github.com/eliottcassidy2000/each-problem/commit/05e5eab592dbe780c9880f9d0ee430a2de8d9cbc).
+The fixed-attachment Hamilton-mean carrier factors exactly through named old degree profiles, balanced oriented shores, and permutation minors. Partial matching connectors give det(I-partial permutation), the cycle-free indicator; Walsh transform in physical chain parity selects one directed shore, and inclusion-exclusion isolates every minor. For r pairs and t old internals, saturated parity t>=r-1 gives rank binom(2r,r)binom(2r-2,r-1)/2 (exterior-power character census). First genuine linear loss at 10 vertices: r=4,t=2 rank679 of735 on 45 profiles, other profiles full. Exact minima n7,8,9,10 are 2668,13028,65908,345106; old pairwise-separation carrier 347626 at n10. Scope rational linear, fixed source-oblivious mean queries, not shared-source moments or Chan-Pak.
+
+Roots: S130 reflection phase split, S132 prime-local recursive counter, S144 saturated filter bank and S145 matching closure. Peer S257 matching Gram, fixed-margin seam multiset receiver. Keywords: exterior powers, hook characters, cycle-free partial permutation, sign Walsh, degree profile triangularization, named matchings, minimal continuation dimension.
