@@ -1,0 +1,3 @@
+# Radial histogram gap versus three named prices
+
+[Exact standalone result](https://github.com/eliottcassidy2000/math/commit/527fd57c4ff302fb7b34277cf873ec314aa5cd56). On the 64-context nested Ferrers difference family, shell-averaged fractional linear-read cost is 824861/424860, while named optimum is 95/48. Six Hamming-weight bins are strictly insufficient. Three price categories determined by A-count and B-parity recover the exact named optimum: 160 weight-one prices, 15 weight-two, 36 ignored. Rank 29 on 32 invariant orbit types characterizes necessary three-price diversity among block-permutation invariant optimal duals. Exact certificates. This is a finite compressed observer analogy to a coding-distance LP, not the general Delsarte LP gap theorem.
