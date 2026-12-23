@@ -1,0 +1,3 @@
+# Anchored octahedral tensor gluing
+
+On integer q^d arrays split off all functions omitting at least one axis. The complementary integral orthogonal lattice leaves exact quotient ⊕_{j=1}^d (Z/q^j)^{C(d,j)(q-2)^{d-j}}. The deepest cyclic factor q^d survives even though anchored contrast is surjective and both lattices are saturated. Tensor the one-axis I+J Gram (Smith 1,...,1,q). At d=3 the q=3,5 clocks carry actual 27 and 125 torsion; at d=2,q=2 one Z/4 is the square XOR contrast. Euclidean energy is a separate all-pairs contrast norm. [Proof](https://github.com/eliottcassidy2000/math/commit/7b246c7b2f52f52a2e590b0930763e393c2470b1). No absolute-shtuka existence claim.
