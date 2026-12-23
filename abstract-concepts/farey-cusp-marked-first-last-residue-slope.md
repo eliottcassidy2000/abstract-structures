@@ -1,0 +1,2 @@
+# Fixed-threshold Farey cusp slope
+For consecutive points 0..N and fixed gap 1/q, N≥q(q+1), only reduced rational centers a/b with b<q survive. Their exact right widths are (1/b−1/q)/(N−M), M=max_r((N−j_r) mod b+j_(r+1)), j_r is the named first residue site. Left width reflects a. Thus the entire component measure is O_q(1/N), a cardinality warning distinct from a fixed-size bound. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/495d1ad16c2c506ff3ad8d457e15c54a8496d9f1).
