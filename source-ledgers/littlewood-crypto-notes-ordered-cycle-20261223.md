@@ -2,7 +2,7 @@
 
 Pinned [source](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes), 223 directories 000–222. Random start 183; advance through 222, wrap to 000, finish after 182. Rows are dedicated completed sessions, separate from the earlier reading ledger. Full reading, partial reading, and safe scope assessments distinguished.
 
-Completed 198/223; next 158.
+Completed 199/223; next 159.
 
 | Session | Source | Reading and result |
 |---:|---|---|
@@ -401,3 +401,5 @@ Completed 198/223; next 158.
 | 197 | 000156-ma-not-fixed-polynomial-size | Manifest-only scope; [independent two-chart tournament recovery and pairing seam law](https://github.com/eliottcassidy2000/math/commit/def4deb5e2d694321650cdcabda88721dc3c9788). |
 
 | 198 | 000157-rigid-matrices-np-oracle | Manifest-only scope; [independent sharp many-chart tournament recovery threshold](https://github.com/eliottcassidy2000/math/commit/63466c34f7093bc30f2ff70425e2d78fe678aa9c). |
+
+| 199 | 000158-range-avoidance-ma-oracle | Manifest-only scope; [independent rare identical-chart domination of mean tournament ambiguity](https://github.com/eliottcassidy2000/math/commit/44f674d8085ee5b8f3fc3cf088b443eb9a71e886). |
