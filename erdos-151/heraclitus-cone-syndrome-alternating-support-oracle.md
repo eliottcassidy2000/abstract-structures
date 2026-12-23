@@ -1,0 +1,5 @@
+# Exact local cone syndrome support and read budget
+
+[Proof and 5,592,384 controls](https://github.com/eliottcassidy2000/math/commit/60b10329741974a5da8a572e355eeafcbb30af7a). On a physical induced-cycle cone with known base marks c, define d_i=c_i XOR(i mod2); equal-spoke seams E satisfy exact parity |E|≡L mod2 and strictly alternating d labels in their linear order. Every nonempty legal E has one spoke lift; empty at even L has two. Even-length no-seam versus nonempty query budget is min(n_0,n_1), from opposite-label pair supports. One adversarial erasure raises it to L (when both labels occur); one unknown error makes it impossible with one read per face. This contrasts with the unrestricted even-square table oracle. Local result only, not global #151.
+## Mechanism
+A named syndrome determines the spoke XOR and pins equal-spoke values. Inverse is exact except the alternating two-lift case. The legal support poset is alternating subsequences of the parity-gauged word, not all even masks.
