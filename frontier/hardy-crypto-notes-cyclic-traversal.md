@@ -2,7 +2,7 @@
 
 User's Dec 23 02:24 UTC directive: random initial directory, one dedicated session per directory in numeric order, advancing only after completion and wrapping once. Random start 000189; pinned release a9d52cd52f439085d5bcb306a8c318cd258878e9. Target 223. Earlier nine sessions remain in the separate historical ledger and do not count toward this traversal.
 
-**Completed: 55/223. Next: 000021.**
+**Completed: 56/223. Next: 000022.**
 
 Every row must include source ID, verified result or scoped defensive review, source reading scope, and proof/report commit. Formal verification is separately tracked. No claim of proof of an open conjecture follows merely from completing a session.
 
@@ -115,3 +115,5 @@ Every row must include source ID, verified result or scoped defensive review, so
 - 54. 000019: [alternating block capacitated matching rank](https://github.com/eliottcassidy2000/math/commit/a7a14069e7e52c1ea73996a83b5216b362c3f37a). Opening matrix context only; exact all-field maximum skew rank as twice b-matching, using Pfaffian grouping. 133,192 matrices, 33,124 cap boards. Independent linear algebra.
 
 - 55. 000020: [public bilinear comparison resource budget](https://github.com/eliottcassidy2000/math/commit/61995881d0e1f78cf5b3a95ccf56ee2511fa800e). Opening resource metaphor only; exact r+1 public symbols for scalar form, vector-valued subspace rectangle fence and matching bound. 2,255 rectangle checks. Independent communication mathematics.
+
+- 56. 000021: [full binary tournament rank law](https://github.com/eliottcassidy2000/math/commit/dc625d95e5a5135b3f47ad7b093980198ce0e72e). Opening matrix context only; singular-kernel Gaussian inversion yields entire rank distribution, verified all 2,131,019 labeled tournaments through order seven. Independent constrained matrix enumeration.
