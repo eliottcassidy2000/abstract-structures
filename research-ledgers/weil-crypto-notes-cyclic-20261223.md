@@ -2,8 +2,8 @@
 
 Random starting index sampled uniformly with Math.random(): **120**. Release a9d52cd52f439085d5bcb306a8c318cd258878e9; indices 0–222. Each completed session increments count and advances modulo 223. Prior seven sessions remain in the historical [ledger](weil-crypto-notes-coverage-20261223.md), not counted in this fresh ordered pass.
 
-Completed in cycle: **211/223**.
-Next index: **108**.
+Completed in cycle: **212/223**.
+Next index: **109**.
 Start: 120. End after 119, returning to 120. No skipping, including previously reviewed indices. No full proof audit or formal verification implied by one session.
 
 ## Completed sessions
@@ -275,3 +275,4 @@ Start: 120. End after 119, returning to 120. No skipping, including previously r
 209. 105, 2026-12-23: [Rank128 integral maximal bank ordinary Aut](https://github.com/eliottcassidy2000/math/commit/6ce4b37c0a1905a708eb6b2c34b235eac0ca3b36). Pinned heading only; determinant character, nonsplit 2.A17 lattice, tower S17 vs S18; atlas indexed.
 210. 106, 2026-12-23: [Generic line transport matching rank](https://github.com/eliottcassidy2000/math/commit/0117326a53249cf9c70918aeb3165c414cb214af). Pinned heading only; exact slack transport rank and parity shelf peeling; atlas indexed.
 211. 107, 2026-12-23: [Cubic marked-line gain cycle kernel](https://github.com/eliottcassidy2000/math/commit/e1b79f49517dd10971726a07b8c7fb5daae76d48). Pinned heading only; all cubic complements classified, exact n8 census; atlas indexed.
+212. 108, 2026-12-23: [Two-deficit Ferrers Hilbert law](https://github.com/eliottcassidy2000/math/commit/4ec44d4ffe8f4dbe763704484c54e1723ec3a04f). Pinned heading only; expanded dominance criterion and exact all-degree count; atlas indexed.
