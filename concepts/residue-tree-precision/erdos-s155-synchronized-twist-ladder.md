@@ -1,0 +1,3 @@
+# Composite ladder synchronization forces zero
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/blob/e1b705ff0145e172220a4ed2a54fb1ba4d0d5628/lonely-runner/erdos-named-02340-s155-exact-closed-twist-ladder-crt.md). At q>2520 the AP-without-12 core has strict miss alphabet 0,±12,±24. Closed grids delete all but zero when 14 divides q. Full closed ladder B>=20000 forces w divisible L_B/product_{B/5<p<=B}p; on those large primes the five residues are independently free. Factor7 forces small moduli, predecessor valuations force prime powers, factor5 kills the remaining nonzero signed aliases up to B/5. Number of failure classes 5^(pi(B)-pi(B/5)). This is exact synchronization, not independent local q sampling. General LRC open.
