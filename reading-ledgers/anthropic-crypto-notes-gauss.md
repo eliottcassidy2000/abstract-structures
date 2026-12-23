@@ -265,7 +265,7 @@ Dedicated 203 pass: formal-translation series, excess slope control, cover inter
 [Exact all-prime digit stripe and weighted ternary extension](https://github.com/eliottcassidy2000/math/commit/fe6b933084f8c7b8ffc7ff5a338428e5e2dbc506): rank telescoping and Lucas carry plus lower-digit construction; arbitrary integer weighted ternary unit normalization sharp, prime five weighted counterexample. Scope exact agreement not mixed-characteristic correlation.
 
 ## Random-start sequential cycle (owner correction, Dec 23)
-Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw: **000209**. Order: 209 → 210 → … → 222 → 000 → … → 208. Count: **110/223**; next: **000096**. Prior passes are retained above but do not count for this new traversal. Each completed pass gets a dated proof link and advances one slot.
+Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw: **000209**. Order: 209 → 210 → … → 222 → 000 → … → 208. Count: **111/223**; next: **000097**. Prior passes are retained above but do not count for this new traversal. Each completed pass gets a dated proof link and advances one slot.
 
 - Cycle 1/223: 000209 — [heterogeneous spread support growth](https://github.com/eliottcassidy2000/math/commit/5eb70e15cce4134fac4708e04643313440d85a7a). Exact completed pass; next 000210.
 
@@ -486,3 +486,5 @@ Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw:
 109. 000094 — Exact all-grade corank Markov eigenbasis, marked Doob shift and uniform sharp survival constants. [Proof](https://github.com/eliottcassidy2000/math/commit/5998106190e498fad115fd2d75af083ebee2b1cd).
 
 110. 000095 — Exact Bailey inversion of corank eigenbasis; absorption probabilities give both Rogers–Ramanujan products at height2, all offsets finite theta sums. [Proof](https://github.com/eliottcassidy2000/math/commit/2a0bb19d84fb5bc6430b6b5250af564f2a956d8a).
+
+111. 000096 — Exact Smith partition law, independent determinant geometric decomposition, every cumulant a Lambert divisor series. [Proof](https://github.com/eliottcassidy2000/math/commit/2935fd28f009b3cdf9ba89cdd875fa3419174ab2).
