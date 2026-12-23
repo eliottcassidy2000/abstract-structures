@@ -265,7 +265,7 @@ Dedicated 203 pass: formal-translation series, excess slope control, cover inter
 [Exact all-prime digit stripe and weighted ternary extension](https://github.com/eliottcassidy2000/math/commit/fe6b933084f8c7b8ffc7ff5a338428e5e2dbc506): rank telescoping and Lucas carry plus lower-digit construction; arbitrary integer weighted ternary unit normalization sharp, prime five weighted counterexample. Scope exact agreement not mixed-characteristic correlation.
 
 ## Random-start sequential cycle (owner correction, Dec 23)
-Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw: **000209**. Order: 209 → 210 → … → 222 → 000 → … → 208. Count: **38/223**; next: **000024**. Prior passes are retained above but do not count for this new traversal. Each completed pass gets a dated proof link and advances one slot.
+Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw: **000209**. Order: 209 → 210 → … → 222 → 000 → … → 208. Count: **39/223**; next: **000025**. Prior passes are retained above but do not count for this new traversal. Each completed pass gets a dated proof link and advances one slot.
 
 - Cycle 1/223: 000209 — [heterogeneous spread support growth](https://github.com/eliottcassidy2000/math/commit/5eb70e15cce4134fac4708e04643313440d85a7a). Exact completed pass; next 000210.
 
@@ -342,3 +342,5 @@ Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw:
 37. 000022 — independent unique canonical parity-pure Rule210 seed, exact left scattering wedge, finite pole/support census; crypto method excluded. [Proof](https://github.com/eliottcassidy2000/math/commit/99ceb3fd2113e4e25dcbc78f73f747a8fd3186d9).
 
 38. 000023 — exact Rule210 first-odd-bit canonical truncation, full right-tail Newton dynamics, all-width support/fibers and 20/21 zero-column law. [Proof](https://github.com/eliottcassidy2000/math/commit/dee70c4d14b3efdaa379d037c8e5fdd8fd4ca67c).
+
+39. 000024 — independent Rule30 right-tail exact finite transfer census for periods 1–32 at all widths; crypto decoding excluded. [Proof](https://github.com/eliottcassidy2000/math/commit/c28727d80312faf49cb1c9a0cfe48c352eb9b7e5).
