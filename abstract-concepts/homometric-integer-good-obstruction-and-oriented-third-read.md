@@ -1,0 +1,2 @@
+# Full power spectrum does not determine actual GOOD
+A+B and A−B+max B with unique sums have identical Fourier magnitude at every real phase. A={0,1,2,4}, B={0,5,11} gives two size12 diameter15 clusters whose seven-sector GOOD differs by 4/99; p0 also differs. Full oriented triple differences determine any finite integer support up to translation by a multiplicative Laurent ratio. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/8f1581d65c53e40332490c00ae38ba241e4e5c63).
