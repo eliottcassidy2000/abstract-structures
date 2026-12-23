@@ -1,0 +1,5 @@
+# Three marked arithmetic receivers
+
+[S79](https://github.com/eliottcassidy2000/each-problem/commit/5a8943704e58861726204870663748a1394b6ca1): anchor-conditioned DP vs all-start open path; zoo cycle count correction. S438 named fiber, S439 insertion and S446 quotient words; never merge start labels before closing the path.
+[S94](https://github.com/eliottcassidy2000/each-problem/commit/a7788e1cc0fd439faeb4b5598661ab09ef4263f5): prime-power face wall mod p^s, common p-depth h splits carry and factorial price. Sharp at P=Z+W+Z²W. S431 min-plus Kummer, S425 digit carries, S428 primitive balance. Full face residues survive where a unique-channel approximation fails.
+[S95](https://github.com/eliottcassidy2000/each-problem/commit/a90538680241cb3b3aa6649460f4be8f189a27e7): integral coefficient height plus effective CT seed gives finite prime witness via norm and primorial. S426 resultant separation and S146 height, S436 finite phase bank. Current ordinary GMC2 proved, no height-free witness or planar JC proof.
