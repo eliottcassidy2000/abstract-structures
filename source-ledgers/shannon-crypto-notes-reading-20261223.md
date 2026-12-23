@@ -3,7 +3,7 @@
 Pinned source snapshot: a9d52cd52f439085d5bcb306a8c318cd258878e9, inventoried 223 numbered directories on Dec 23 2026. The user requested continuing reading, including proof techniques and archive connections. A directory listing is not a proof review. The public notes are working research; a source claim, independent theorem, finite replay, and an actual formal build are separate statuses. Mathematical and defensive security-proof material is the focus; we are not developing applied attacks on protections. No other agent's reading is treated as mine.
 
 ## Circular lap (requested 2026-12-23)
-Start: 000172. Completed this lap: 213/223. Next: 000162. Order increments numerically, wraps after 000222 to 000000.
+Start: 000172. Completed this lap: 214/223. Next: 000163. Order increments numerically, wraps after 000222 to 000000.
 
 - 000172: [local parity versus PSD thresholds](https://github.com/eliottcassidy2000/math/blob/c6ebbc95f8eaca4a1864efd8502feec28c9556ea/research/shannon-crypto-notes-172-tournament-parity-local-vs-psd-threshold.md). Read intro, prelim, setup, bluff, squares, lifting and algebraic sections; surveyed compiler/switching/masking/decoys. Mathematical transfer, not independent formal build.
 
@@ -459,6 +459,8 @@ Start: 000172. Completed this lap: 213/223. Next: 000162. Order increments numer
 - 000160: [Laurent sharp shared phase bank](https://github.com/eliottcassidy2000/math/commit/40d203b99ce1a99c323845318542c96b588ecbc9).
 
 - 000161: [Tournament binary rank eightfold Witt law](https://github.com/eliottcassidy2000/math/commit/eac2014c68d61a10d6563a109031947194c32c6f).
+
+- 000162: [Weighted cube face entropy rigidity](https://github.com/eliottcassidy2000/math/commit/4ae4db06c209a69093fcc99dc55624c5a3a2903a).
 
 ## Completed mathematical transfer
 
