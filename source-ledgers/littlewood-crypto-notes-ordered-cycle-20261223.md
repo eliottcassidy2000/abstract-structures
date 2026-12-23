@@ -2,7 +2,7 @@
 
 Pinned [source](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes), 223 directories 000–222. Random start 183; advance through 222, wrap to 000, finish after 182. Rows are dedicated completed sessions, separate from the earlier reading ledger. Full reading, partial reading, and safe scope assessments distinguished.
 
-Completed 170/223; next 130.
+Completed 171/223; next 131.
 
 | Session | Source | Reading and result |
 |---:|---|---|
@@ -345,3 +345,5 @@ Completed 170/223; next 130.
 | 169 | 128 lossy TDF from iO SZK | Manifest-only scope; [independent complete all-order characteristic5 marginal law](https://github.com/eliottcassidy2000/math/commit/7c882951ddefabd8e60c685aaabcd388e7816088). |
 
 | 170 | 129 deniable encryption from iO | Manifest-only scope; [independent complete all-order characteristic7 marginal law](https://github.com/eliottcassidy2000/math/commit/213b598978e2e64b6e7c6d01a28c61fea4fcb52e). |
+
+| 171 | 130 no approximate VBB obfuscation | Manifest-only scope; [independent all-prime initial cube regime theorem](https://github.com/eliottcassidy2000/math/commit/82d3446f3b4a42ccaa98b5c96e4fcc8e1df256f4). |
