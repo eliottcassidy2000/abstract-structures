@@ -1,0 +1,3 @@
+# Integral mixed-zeta lattice and Boolean precision cliff
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/73fb1b4c5a9412def7b2f00340ac19b17f44ab01). Restrict dyadic Haar contrasts to the sum-zero integer lattice: exact recursion H_(2M)~I_(M−1)⊕[2]⊕2H_M. Mixed contrasts on fixed-margin rectangles tensor the Smith factors. On Boolean tables, exact margins and all mixed residues need a+b+1 bits for 2^a×2^b. At one bit less only the root checkerboard pair aliases; at two bits less there are exactly19 possible differences and fibers of size1,2,4 only. The linear residue kernel is a different object from physical Boolean fibers. No unspecified topological H2 interpretation.
