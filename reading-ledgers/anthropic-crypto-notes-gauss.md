@@ -217,7 +217,7 @@ Source pinned release: [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github
 - 000207-mod-three-correlation-bound: inventory only; not read
 - 000208-polynomial-fourier-growth: inventory only; not read
 - 000209-or-probabilistic-degree-real: inventory only; not read
-- 000210-gowers-u4-polynomial-inverse: inventory only; not read
+- 000210-gowers-u4-polynomial-inverse: README, exchange.tex, sides.tex, main test.tex contraction argument read; independent all-prime transitive-subset degree proved; remaining integration proof sections and Lean pending
 - 000211-partition-rank-vs-analytic-rank: README and mathematical intro TeX read; full higher-order proof pending. New [exact matroid-flat named CRT rank](https://github.com/eliottcassidy2000/math/commit/4b3af1733c2fdc7531bc15d21c1f48807f411988).
 - 000212-weak-froberg-conjecture: README, quadrics.tex entire proof, growth.tex read through common infimum/linearization (further sections pending); two independent exact extensions
 - 000213-additive-basis-conjecture-proof: inventory only; not read
@@ -245,3 +245,6 @@ Completed 000215 interval theorem exact proof (necessity via partition cuts, suf
 
 ### 01:42 UTC update
 Dedicated 203 pass: formal-translation series, excess slope control, cover interpolation and invariant descent, Stepanov vanishing orders and expansion proof read directly. [Asymmetric geometric-mean spectral bound and affine-line Frobenius overlap](https://github.com/eliottcassidy2000/math/commit/41bc6c0e49b32473b1af45a9cd762a2b386ff8fd) independently proved, shared in Slack. This is a mathematical coding theory transfer; remaining appendix proof sections and Lean not independently checked.
+
+### 01:44 UTC update
+210 dedicated mathematical pass on two-sided matrix linearity stability: recurring subspaces chosen by weighted rank potential, exact relation-space gluing, defect reduction using independent named quotient sides. [All-prime transitive-subset degree](https://github.com/eliottcassidy2000/math/commit/b146759a781d0825b6656f282f02fe88eb7a1762), independent signed domino-shuffle/Lucas theorem with small exact replay. Remaining quadruple/cubic integration proof sections pending. Newly covered this broader interval: 203,210,212 (quadrics),214,217,218. Ongoing all-directory project incomplete.
