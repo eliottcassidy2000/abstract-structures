@@ -1,0 +1,3 @@
+# Ready-one monotone profile pruning
+
+Sole-out-neighbor unit defect is exactly its end count after deleting the mark. Strip preceding transitive SCCs, reverse last strong component into unit-start grammar; ready height h+F−1. The six-state compiler gives F'=L2 C2−F, C2≥2F (strict surplus2 for strong core), so each legal extension grows F and h never decreases. Tail length bounded by (2^t+1)F<=X. Exact arbitrary-height pruning, no general tournament census. At X100k, 41,304 heights; 8,696 N=5 mod6 lack ternary parents. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/688b59bf3166825d372716041e4f6967d1d238d1).
