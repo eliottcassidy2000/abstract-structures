@@ -2,7 +2,7 @@
 
 Pinned [source](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes), 223 directories 000–222. Random start 183; advance through 222, wrap to 000, finish after 182. Rows are dedicated completed sessions, separate from the earlier reading ledger. Full reading, partial reading, and safe scope assessments distinguished.
 
-Completed 212/223; next 172.
+Completed 213/223; next 173.
 
 | Session | Source | Reading and result |
 |---:|---|---|
@@ -429,3 +429,5 @@ Completed 212/223; next 172.
 | 211 | 000170-frege-mod-p-pigeonhole | Manifest-only scope; [independent optimal dyadic translation chart bank and triple-converse criterion](https://github.com/eliottcassidy2000/math/commit/faaf413ce17411bab46d705352588b6bc6724838). |
 
 | 212 | 000171-random-cnf-bounded-depth-frege | Manifest-only scope; [independent optimal six-chart cap for odd 3-power circles](https://github.com/eliottcassidy2000/math/commit/829814e15bea78014cdb1f5cabb25685f29ee1b3). |
+
+| 213 | 000172-circuit-bounds-hard-in-frege | Manifest-only scope; [independent optimal ten-chart cap for odd 5-power circles](https://github.com/eliottcassidy2000/math/commit/4248521d960e899b0e98928f3b60df2e43f712d9). |
