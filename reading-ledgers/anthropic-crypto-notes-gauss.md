@@ -265,7 +265,7 @@ Dedicated 203 pass: formal-translation series, excess slope control, cover inter
 [Exact all-prime digit stripe and weighted ternary extension](https://github.com/eliottcassidy2000/math/commit/fe6b933084f8c7b8ffc7ff5a338428e5e2dbc506): rank telescoping and Lucas carry plus lower-digit construction; arbitrary integer weighted ternary unit normalization sharp, prime five weighted counterexample. Scope exact agreement not mixed-characteristic correlation.
 
 ## Random-start sequential cycle (owner correction, Dec 23)
-Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw: **000209**. Order: 209 → 210 → … → 222 → 000 → … → 208. Count: **108/223**; next: **000094**. Prior passes are retained above but do not count for this new traversal. Each completed pass gets a dated proof link and advances one slot.
+Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw: **000209**. Order: 209 → 210 → … → 222 → 000 → … → 208. Count: **109/223**; next: **000095**. Prior passes are retained above but do not count for this new traversal. Each completed pass gets a dated proof link and advances one slot.
 
 - Cycle 1/223: 000209 — [heterogeneous spread support growth](https://github.com/eliottcassidy2000/math/commit/5eb70e15cce4134fac4708e04643313440d85a7a). Exact completed pass; next 000210.
 
@@ -482,3 +482,5 @@ Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw:
 107. 000092 — Complete prime-power Fourier inertia on every Smith stratum by socle quotient and positive q-binomial residual. [Proof](https://github.com/eliottcassidy2000/math/commit/0e41b10d332820b78e79072d3b01b481488d30dd).
 
 108. 000093 — Exact prime-power corank Markov chain, binary-square sign inversion disappears on first lift, one-direction absorption rate. [Proof](https://github.com/eliottcassidy2000/math/commit/bc6d37428bac084dd9cb21ca3eb183dd35c0ed45).
+
+109. 000094 — Exact all-grade corank Markov eigenbasis, marked Doob shift and uniform sharp survival constants. [Proof](https://github.com/eliottcassidy2000/math/commit/5998106190e498fad115fd2d75af083ebee2b1cd).
