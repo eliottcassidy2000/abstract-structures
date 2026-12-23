@@ -1,0 +1,9 @@
+# Remove the logarithm in the tournament feedback-arc lower bound
+
+A uniformly random labelled tournament, with probability at least 1-exp(-c n), needs at least n(n-1)/4 - C n^(3/2) arc reversals to become transitive, with absolute constants c,C. Consequently the worst-case distance to the transitive locus has this lower bound, improving the elementary per-order union bound's extra sqrt(log n). This only transfers to a saturation depth defined by that distance; it says nothing about a planar carrier.
+
+For a vertex order, compute the forward-minus-backward score in levels: split the order into consecutive halves as evenly as possible, split the halves in the same way, and charge each pair at the first split separating its endpoints. Order pairs at a split by left versus right. At depth j (root depth zero), the contribution depends only on the labels of the at most 2^(j+1) children containing each vertex, not on any internal order. Hence at most 2^((j+1)n) such score variables occur. Each is a sum of independent fair signs, one for each pair charged at that depth.
+
+The largest block at depth j has size at most ceil(n/2^j); the number of pairs charged at depth j is at most n ceil(n/2^j)/4 <= n^2/(2*2^j) for j <= floor(log_2 n). (The first bound sums m_i^2/4 over blocks.) For a fixed depth-j score, the probability of exceeding t_j = 2 n^(3/2) sqrt((j+1)/2^j) in absolute value is at most 2 exp(-4n(j+1)) by Hoeffding. Union over depth-j child labels and then all depths has failure probability O(exp(-c n)). The uniform total score bound is sum t_j = O(n^(3/2)); the backward-arc count is (binom(n,2)-score)/2. No assumption of independence between levels is needed.
+
+The key is to count just the blocks visible at a given scale. Counting n! full orders at every scale pays for information the score at that scale does not use.
