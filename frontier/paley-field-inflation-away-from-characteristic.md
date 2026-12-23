@@ -1,0 +1,14 @@
+# Field Paley inflation away from the characteristic
+
+Let q=p^f be odd, ε=χ_q(−1), and P_q the Paley tournament if ε=−1 or graph if ε=1 (treat each graph edge as two arcs). Let H be any loopless directed outer graph, with outdegrees a_i. At every ℓ≠p, the torsion of the outdegree Laplacian cokernel of H[P_q] is the torsion of coker L(H) at ℓ plus
+```
+direct sum over i of (Z / ℓ^vℓ(M_i) Z)^((q−1)/2),
+M_i = q a_i(a_i+1)+(q−ε)/4.
+```
+A unit modulus contributes zero. This extends the [prime-order tournament calculation](./paley-inflation-prime-to-p-smith-law.md) to the quadratic-character seam between graphs and tournaments. It is complementary to the field p-local augmentation calculation, not a proof of that calculation.
+
+The block average splits constant and zero-sum lattices over Z_ℓ, so the constant operator is qL(H) and on each zero-sum block the operator is qa_i+L(P_q). Put C_{xy}=χ_q(y−x). For distinct x,z the product sum Σ_y sign factors is the character sum of a quadratic with distinct roots, so C²=ε(qI−J) (each diagonal is ε(q−1)). Row sums vanish. On the zero-sum space L=(qI−C)/2 over Q, giving L²−qL+q(q−ε)/4=0 integrally, with each root of multiplicity (q−1)/2 from tr C=0. This also establishes the polynomial identity at ℓ=2, without dividing by 2 in Z_2. The shifted determinant on this block is (qM_i)^((q−1)/2). At primes dividing M_i, the polynomial for L splits into distinct linear factors by Hensel since −qa_i is a root modulo ℓ and discriminant εq is a unit. The two projectors are integral; one shifted root is a unit and the other has valuation v_ℓ(M_i). This proves the group formula.
+
+For repeated lexicographic inflation of P_q, at stage j the added cyclic order is (q^(2j−1)−ε)/4, with multiplicity ((q−1)/2)q^(j−1). In particular the inner field P_27 contributes (Z/7)^13 away from 3, versus (Z/7)^3 ⊕ (Z/61)^9 for the lexicographic 27-vertex tournament obtained with base 3. Field P_125 is undirected and contributes (Z/31)^62 away from 5. Thus 27/125 and field/lex are separately visible even after discarding the characteristic-primary groups.
+
+Archive links: the [Lucas root-line Smith rank](https://github.com/eliottcassidy2000/math/blob/main/05-knowledge/results/nemenyi_paley_root_line_quotient_mod3_rank_and_smith_20261212.md) lies on the opposite, characteristic-primary shore; the [27/125 Petersen fold](https://github.com/eliottcassidy2000/math/blob/main/research/hardy-27-125-pollock-corner-petersen-fold.md) distinguishes the two finite scales geometrically; the [Paley Smith pencil](https://github.com/eliottcassidy2000/math/blob/main/05-knowledge/results/overnight_rank_return_20261029/paley_pencil.py) is a third way to retain the operator rather than just a count. The extension to field sizes uses a character identity, not a cryptographic application.
