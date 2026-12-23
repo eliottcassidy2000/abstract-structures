@@ -2,7 +2,7 @@
 
 User's Dec 23 02:24 UTC directive: random initial directory, one dedicated session per directory in numeric order, advancing only after completion and wrapping once. Random start 000189; pinned release a9d52cd52f439085d5bcb306a8c318cd258878e9. Target 223. Earlier nine sessions remain in the separate historical ledger and do not count toward this traversal.
 
-**Completed: 204/223. Next: 000170.**
+**Completed: 205/223. Next: 000171.**
 
 Every row must include source ID, verified result or scoped defensive review, source reading scope, and proof/report commit. Formal verification is separately tracked. No claim of proof of an open conjecture follows merely from completing a session.
 
@@ -279,3 +279,4 @@ Every row must include source ID, verified result or scoped defensive review, so
 202. 000167 — [Composite217 primitive independence](https://github.com/eliottcassidy2000/math/commit/3c5ed5393612ee480efa34c406628b61abbe613b); six independent trace-zero fields, lower-order Frobenius checksum, 1024 rank subsets.
 203. 000168 — [Composite Paley checksum kernel](https://github.com/eliottcassidy2000/math/commit/d4b8b1b665c76f433c697d318579b56f913c6f25); Exact two-bit primitive compression losses at 497 and 889.
 204. 000169 — [Rough-trade ordering veto](https://github.com/eliottcassidy2000/math/commit/311a13216924c93aab947f4a4af97acfa695171b); Two independent polynomial and Young-path sign constraints.
+205. 000170 — [Skew cube B3 denominator](https://github.com/eliottcassidy2000/math/commit/efae42bfe25fd631430aab448e078d543c1da7fd); Exact third moment and sharp integer minimum 38880.
