@@ -2,7 +2,7 @@
 
 Pinned [source](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes), 223 directories 000–222. Random start 183; advance through 222, wrap to 000, finish after 182. Rows are dedicated completed sessions, separate from the earlier reading ledger. Full reading, partial reading, and safe scope assessments distinguished.
 
-Completed 107/223; next 067.
+Completed 108/223; next 068.
 
 | Session | Source | Reading and result |
 |---:|---|---|
@@ -219,3 +219,5 @@ Completed 107/223; next 067.
 | 106 | 065 planted XOR | Manifest-only scope; [independent switch third/fourth moment Pfaffian identity and cospectral witness](https://github.com/eliottcassidy2000/math/commit/f796f8a006e4d8f0183915d513a541c69fe42d70). |
 
 | 107 | 066 number partitioning | Manifest-only scope; [independent Paley triple deletion exact elliptic fourth-moment correction](https://github.com/eliottcassidy2000/math/commit/4f1151c906ecae2ced6194e3ea6ccc404b62173e). |
+
+| 108 | 067 oil and vinegar | Manifest-only scope; [independent full switch-law invariant for all triple deletions](https://github.com/eliottcassidy2000/math/commit/fd37212c3ac8a5174d1a4f069a5382d3c76a9f99). |
