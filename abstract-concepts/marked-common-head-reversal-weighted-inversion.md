@@ -1,0 +1,5 @@
+# Marked common-head reversal → weighted inversion and arc-incidence rigidity
+
+Keep transitive order on the nonapex sites. A binary contact mask x has Hamilton count 1+Σ c_i x_i−Σ_{i<j} w_(j-i)x_i x_j with c_1=0,c_i=2^(i−1), w_d=2^(d−1)+1[d=1]. Adjacent 10→01 strictly increases count by an even integer; prefix and suffix uniquely minimize/maximize at fixed weight. This is a named-word result, not an unrooted count.
+
+[Exact mask theorem](https://github.com/eliottcassidy2000/each-problem/commit/b8599f3f460c7d44784340a4d3f4ae22a4889500) · [unique same-apex two-flip hinge](https://github.com/eliottcassidy2000/each-problem/commit/55a0b4ad4d94c078b5cb215a13df7fdf9ea09e33). The strong near-mandatory arc predicate is rigid by a different argument: deleting the marked arc leaves a unique path, forcing the long-reversal wrap. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/3ffca08fa664c74fc7bc43e4dd660ee895506b4e). Distinguish exact mask/order, path total, and factorization of witnesses. No primality criterion follows.
