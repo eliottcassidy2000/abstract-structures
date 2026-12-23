@@ -1,0 +1,3 @@
+# Placewise directional rational affine box
+
+[Proof](https://github.com/eliottcassidy2000/math/commit/2c62365939f191dcebbc4943c005c831840d587d). In a common rational affine chart, if each finite place has a consistent weak expansion/contraction direction and real slopes uniformly expand or contract strictly, forward/backward local bounds trap every successful path in finite D^-1 Z∩[-R,R]. Exact reachability/mortality decision and witness length ≤2 floor(DR)+2. Full Collatz lacks common real direction despite compatible finite places. Roots integer reverse graph, prime tie fence, Gilbreath quartic dyadic fence; Cauchy signed mortality. Restricted class only.
