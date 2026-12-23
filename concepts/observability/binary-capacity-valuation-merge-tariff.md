@@ -1,0 +1,5 @@
+# Binary capacity: valuation-sensitive merge tariff
+
+In the exact C5/join/union class, capacity F(A,B) has binary subset Gram features N_s(A)N_s(B). The least period L=2^ceil(log2 A) is more than a scalar slope denominator. For every merger of budgets x,y, the deficit vanishes iff one budget is 0 mod L. Otherwise the bit d=2^max(v2(x),v2(y)) detects the strict loss, at least 2^min(v2(x),v2(y)) N_d(A), and hence at least A−L/2, attained at x=1,y=L/2. All but one component of any optimal disjoint union must therefore be period-aligned. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/56933f210c18484f05beb1b729c08a43f10ea63e).
+
+For dyadic A the normalized penalty profile is the difference between uniform and biased binary CDFs, with p=3/5. The limiting variance is 13/11100 and sharp Hölder exponent log2(5/3). [Moment theorem](https://github.com/eliottcassidy2000/each-problem/commit/10fa9b688ee44dbbe78936f4afb2b87923976bd5). Compare the signed carry bank, factorial observers and square-sum parity seam. Each mechanism prices actual named integer operations rather than forgetting them in a scalar aggregate.
