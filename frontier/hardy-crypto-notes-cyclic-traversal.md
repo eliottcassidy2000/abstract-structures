@@ -2,7 +2,7 @@
 
 User's Dec 23 02:24 UTC directive: random initial directory, one dedicated session per directory in numeric order, advancing only after completion and wrapping once. Random start 000189; pinned release a9d52cd52f439085d5bcb306a8c318cd258878e9. Target 223. Earlier nine sessions remain in the separate historical ledger and do not count toward this traversal.
 
-**Completed: 39/223. Next: 000005.**
+**Completed: 40/223. Next: 000006.**
 
 Every row must include source ID, verified result or scoped defensive review, source reading scope, and proof/report commit. Formal verification is separately tracked. No claim of proof of an open conjecture follows merely from completing a session.
 
@@ -83,3 +83,5 @@ Every row must include source ID, verified result or scoped defensive review, so
 - 38. 000003: [exact chain schedule erasure boundary](https://github.com/eliottcassidy2000/math/commit/a9a656df8d32ef356e47c68443ffd16779dba8cf). Source overview only; two-dimensional Ferrers cut formula for minimum cell erasures, 4,996 models and 2,118,568 boards. Independent mathematics.
 
 - 39. 000004: [minimum binary rank tournament mod-eight law](https://github.com/eliottcassidy2000/math/commit/73ed09b8b1edcf005b2133e7ad3093391042622c). Opening matrix context only; exact minimum rank and multiplicity for any binary quadratic form, and tournament mod-8 criterion. 66,066 matrices, 1,098 quadratic forms. No implementation method.
+
+- 40. 000005: [binary idempotent tournament Witt spectrum](https://github.com/eliottcassidy2000/math/commit/91027f1a56b1f52d5e3b8dd6987f1778bf968db7). Opening context only; exact count of binary tournament projections and DRT octal split; 2,098,185 labeled tournaments. Independent mathematics, no protocol analysis.
