@@ -1,0 +1,3 @@
+# Cyclic triangle modules and the first rigidity pole
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/6c104eb4f8503c9bce96bd42b59a4f86079a6bca). Cyclic three-vertex modules cannot overlap, hence their factorial moments in a uniform labeled tournament are (n)_(3r)/(6^r r!)·4^(−rn+r²+r), counting independent cross blocks. Inversion gives their exact distribution. The first normalized Burnside pole at 4 comes exactly from the two rotations of each module; the remaining poles bound other symmetry O(n^6 16^−n). Thus conditional on nonrigidity the group is overwhelmingly one supported C3, with a uniform marked quotient of size n−2. This distinguishes a named physical interface from the unmarked class count.
