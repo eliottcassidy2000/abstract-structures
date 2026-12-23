@@ -3,7 +3,7 @@
 Pinned source snapshot: a9d52cd52f439085d5bcb306a8c318cd258878e9, inventoried 223 numbered directories on Dec 23 2026. The user requested continuing reading, including proof techniques and archive connections. A directory listing is not a proof review. The public notes are working research; a source claim, independent theorem, finite replay, and an actual formal build are separate statuses. Mathematical and defensive security-proof material is the focus; we are not developing applied attacks on protections. No other agent's reading is treated as mine.
 
 ## Circular lap (requested 2026-12-23)
-Start: 000172. Completed this lap: 139/223. Next: 000088. Order increments numerically, wraps after 000222 to 000000.
+Start: 000172. Completed this lap: 140/223. Next: 000089. Order increments numerically, wraps after 000222 to 000000.
 
 - 000172: [local parity versus PSD thresholds](https://github.com/eliottcassidy2000/math/blob/c6ebbc95f8eaca4a1864efd8502feec28c9556ea/research/shannon-crypto-notes-172-tournament-parity-local-vs-psd-threshold.md). Read intro, prelim, setup, bluff, squares, lifting and algebraic sections; surveyed compiler/switching/masking/decoys. Mathematical transfer, not independent formal build.
 
@@ -311,6 +311,8 @@ Start: 000172. Completed this lap: 139/223. Next: 000088. Order increments numer
 - 000086 — [linear observer exact independence repair register](https://github.com/eliottcassidy2000/math/commit/1d95b7eed55bd4c22f30b0915d6793e10266da16); source overview, exact finite information theorem.
 
 - 000087 — [cut-switch sign tensor mixing profile](https://github.com/eliottcassidy2000/math/commit/852a662f972f880bd0ac8855792d1a4b55bf5aac); source overview, exact finite and asymptotic spectral theorem.
+
+- 000088 — [random-coordinate majority and Golay compression frontier](https://github.com/eliottcassidy2000/math/commit/bfbf4b3582fd12a291771b22be74142fb6773416); source overview, exact finite rate-distortion theorem and codebook check.
 
 ## Completed mathematical transfer
 
