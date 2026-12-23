@@ -3,7 +3,7 @@
 Pinned source snapshot: a9d52cd52f439085d5bcb306a8c318cd258878e9, inventoried 223 numbered directories on Dec 23 2026. The user requested continuing reading, including proof techniques and archive connections. A directory listing is not a proof review. The public notes are working research; a source claim, independent theorem, finite replay, and an actual formal build are separate statuses. Mathematical and defensive security-proof material is the focus; we are not developing applied attacks on protections. No other agent's reading is treated as mine.
 
 ## Circular lap (requested 2026-12-23)
-Start: 000172. Completed this lap: 202/223. Next: 000151. Order increments numerically, wraps after 000222 to 000000.
+Start: 000172. Completed this lap: 203/223. Next: 000152. Order increments numerically, wraps after 000222 to 000000.
 
 - 000172: [local parity versus PSD thresholds](https://github.com/eliottcassidy2000/math/blob/c6ebbc95f8eaca4a1864efd8502feec28c9556ea/research/shannon-crypto-notes-172-tournament-parity-local-vs-psd-threshold.md). Read intro, prelim, setup, bluff, squares, lifting and algebraic sections; surveyed compiler/switching/masking/decoys. Mathematical transfer, not independent formal build.
 
@@ -437,6 +437,8 @@ Start: 000172. Completed this lap: 202/223. Next: 000151. Order increments numer
 - 000149: [Quadratic phase Fourier Smith spectrum](https://github.com/eliottcassidy2000/math/commit/c19202c1f7d7f869e9c38b625db1f81204a21ccd).
 
 - 000150: [Quadratic edge-feature fibers](https://github.com/eliottcassidy2000/math/commit/899044ff1720847eab8577f83e59368a78ac7569).
+
+- 000151: [Sensitivity digit-clock Gaussian transition](https://github.com/eliottcassidy2000/math/commit/ffc43288cb86b8bd6c479284b439cb7c992b394b).
 
 ## Completed mathematical transfer
 
