@@ -265,7 +265,7 @@ Dedicated 203 pass: formal-translation series, excess slope control, cover inter
 [Exact all-prime digit stripe and weighted ternary extension](https://github.com/eliottcassidy2000/math/commit/fe6b933084f8c7b8ffc7ff5a338428e5e2dbc506): rank telescoping and Lucas carry plus lower-digit construction; arbitrary integer weighted ternary unit normalization sharp, prime five weighted counterexample. Scope exact agreement not mixed-characteristic correlation.
 
 ## Random-start sequential cycle (owner correction, Dec 23)
-Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw: **000209**. Order: 209 → 210 → … → 222 → 000 → … → 208. Count: **163/223**; next: **000117**. Prior passes are retained above but do not count for this new traversal. Each completed pass gets a dated proof link and advances one slot.
+Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw: **000209**. Order: 209 → 210 → … → 222 → 000 → … → 208. Count: **164/223**; next: **000117**. Prior passes are retained above but do not count for this new traversal. Each completed pass gets a dated proof link and advances one slot.
 
 - Cycle 1/223: 000209 — [heterogeneous spread support growth](https://github.com/eliottcassidy2000/math/commit/5eb70e15cce4134fac4708e04643313440d85a7a). Exact completed pass; next 000210.
 
@@ -592,3 +592,5 @@ Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw:
 162. 000147 — Exact seven-moment square-trace failure ladder 8031,10065,10905,11765,12711,15511,15811,15871 via base dependencies and nonzero leading moment determinants. [Proof](https://github.com/eliottcassidy2000/math/commit/6c2912ad950e62fc64fa80072fd9cb164c8ec23b).
 
 163. 000148 — Third trace quartic formula; exactly eight selected prime valuations repair 7934 Ducci axis columns through width15871, optimal rank certificate. [Proof](https://github.com/eliottcassidy2000/math/commit/300b31aa96afadbf18a3dcf58521a960c7838ffc).
+
+164. 000149 — Full-spark 16×8 third-trace valuation bank, all 12870 minors nonzero; optimal 8+2L+E read cost and 8×8 superregular parity. [Proof](https://github.com/eliottcassidy2000/math/commit/cf1931647069ee4036e079ba28e188f1f8655da9).
