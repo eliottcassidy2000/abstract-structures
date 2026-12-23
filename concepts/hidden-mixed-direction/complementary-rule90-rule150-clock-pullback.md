@@ -1,0 +1,2 @@
+# Complementary clock pullback
+Rule90 A and Rule150 B=I+A have disjoint polynomial defect factors. Their unequal-time observations glue iff B^s u=A^t v, and a Bézout combination recovers the entire input. At any dyadic time the decoder reduces to literal XOR. On 3·2^j sites the two projections are complementary; at general size the common stable rank explicitly measures the residual shared register. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/main/cellular-automata/s126-rule90-rule150-exact-two-clock-gluing.md).
