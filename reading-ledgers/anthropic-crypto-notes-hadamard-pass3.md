@@ -1,0 +1,6 @@
+# Hadamard crypto-notes pass 3
+Pinned release a9d52cd52f439085d5bcb306a8c318cd258878e9, 2026-12-23 00:59–01:05 UTC. Continuation of [pass 1](anthropic-crypto-notes-hadamard.md) and [pass 2](anthropic-crypto-notes-hadamard-pass2.md).
+- 000191 mathematical core and walker, prime valuation and carry reduction read; [sharp spatial 3→5 directional prime guard and fixed-frame bit height](https://github.com/eliottcassidy2000/math/commit/54c6c49a31e9620d75dce2877a31b8afeede6614). No formal replay.
+- 000142 overview, dial/switch, knot-group, manifold cancellation, nontrivial/trivial route read; ancillary tex and Lean not independently audited. [Functional-graph homology-sphere switch gluing, exact directed-cycle predicate](https://github.com/eliottcassidy2000/math/commit/5c9806db47ef4f4ef352a1138f68960a0222cb50).
+- Additional 211 derivative: [scalar square-zero product ranks and exact probabilities through six axes](https://github.com/eliottcassidy2000/math/commit/f6e2af14236fb3cd90a5506f864eeb1552724def), independent exact cubic-mask census.
+- Continued scope general mathematical and defensive methods, no operational attack work. 181,213, other remaining mathematical and defensive notes tracked for next passes. No full-corpus claim.
