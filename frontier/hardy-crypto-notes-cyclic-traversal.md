@@ -2,7 +2,7 @@
 
 User's Dec 23 02:24 UTC directive: random initial directory, one dedicated session per directory in numeric order, advancing only after completion and wrapping once. Random start 000189; pinned release a9d52cd52f439085d5bcb306a8c318cd258878e9. Target 223. Earlier nine sessions remain in the separate historical ledger and do not count toward this traversal.
 
-**Completed: 36/223. Next: 000002.**
+**Completed: 37/223. Next: 000003.**
 
 Every row must include source ID, verified result or scoped defensive review, source reading scope, and proof/report commit. Formal verification is separately tracked. No claim of proof of an open conjecture follows merely from completing a session.
 
@@ -77,3 +77,5 @@ Every row must include source ID, verified result or scoped defensive review, so
 - 35. 000000: [cyclic visit-register fibers](https://github.com/eliottcassidy2000/math/commit/f15d83b3e04fba86586f5afe49dff2a9d16e3742). README disclaimer read; exact count, kernel, Smith factors, 170,163 occupancy vectors and 144,181 fibers. Independent mathematics of cyclic research sessions.
 
 - 36. 000001: [threshold exchange Smith quotient](https://github.com/eliottcassidy2000/math/commit/367263559833b081b884ff706973d9f44629e489). Source opening and scope only; exact matroid basis-family integer quotient, arbitrary torsion from two individually saturated banks; 7,500 finite field checks. Independent math, no cryptanalytic methods.
+
+- 37. 000002: [induced tangent-leave Steiner completion](https://github.com/eliottcassidy2000/math/commit/fd41133782821f2dc628198e2338107b3ed68064). Source opening scope only; sharp 2-new-point criterion, large-extension capacity barrier, C27 at least 28 added versus C125 exactly 2. 681,750 old-pair checks and 48 full completions. Independent geometry, no scalar-multiplication method.
