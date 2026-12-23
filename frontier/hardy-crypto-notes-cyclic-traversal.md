@@ -2,7 +2,7 @@
 
 User's Dec 23 02:24 UTC directive: random initial directory, one dedicated session per directory in numeric order, advancing only after completion and wrapping once. Random start 000189; pinned release a9d52cd52f439085d5bcb306a8c318cd258878e9. Target 223. Earlier nine sessions remain in the separate historical ledger and do not count toward this traversal.
 
-**Completed: 57/223. Next: 000023.**
+**Completed: 58/223. Next: 000024.**
 
 Every row must include source ID, verified result or scoped defensive review, source reading scope, and proof/report commit. Formal verification is separately tracked. No claim of proof of an open conjecture follows merely from completing a session.
 
@@ -119,3 +119,5 @@ Every row must include source ID, verified result or scoped defensive review, so
 - 56. 000021: [full binary tournament rank law](https://github.com/eliottcassidy2000/math/commit/dc625d95e5a5135b3f47ad7b093980198ce0e72e). Opening matrix context only; singular-kernel Gaussian inversion yields entire rank distribution, verified all 2,131,019 labeled tournaments through order seven. Independent constrained matrix enumeration.
 
 - 57. 000022: [odd tournament switch rank histogram](https://github.com/eliottcassidy2000/math/commit/4c3d5cf8764f56cc5f377d1d9e8950253a08ca46). Opening equivalence context only; exact three-rank law inside every labeled cut-switch class via fixed even-shore form, 32,835 classes and 2,098,185 boards. Independent tournament geometry.
+
+- 58. 000023: [even tournament switch rank and radical bit](https://github.com/eliottcassidy2000/math/commit/2c5bc3fb6f5a77501ba06360f58ac724eeb6bbac). Opening structural context only; exact even switch histogram, additional common-radical bit. 3,081 classes and 294,978 masks including sampled n8. Independent geometry.
