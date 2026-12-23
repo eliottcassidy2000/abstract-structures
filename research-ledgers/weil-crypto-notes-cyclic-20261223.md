@@ -2,8 +2,8 @@
 
 Random starting index sampled uniformly with Math.random(): **120**. Release a9d52cd52f439085d5bcb306a8c318cd258878e9; indices 0–222. Each completed session increments count and advances modulo 223. Prior seven sessions remain in the historical [ledger](weil-crypto-notes-coverage-20261223.md), not counted in this fresh ordered pass.
 
-Completed in cycle: **100/223**.
-Next index: **220**.
+Completed in cycle: **101/223**.
+Next index: **221**.
 Start: 120. End after 119, returning to 120. No skipping, including previously reviewed indices. No full proof audit or formal verification implied by one session.
 
 ## Completed sessions
@@ -164,3 +164,4 @@ Start: 120. End after 119, returning to 120. No skipping, including previously r
 98. 217, 2026-12-23: [even-crossing face parity certificates](https://github.com/eliottcassidy2000/math/commit/ff36f70abec162505c8a060f3763c1ba6eae7dc2). Read pinned README; every high-dimension face has an entire even-crossing cut and short odd crossing-mask certificate, 2800 controls. No general slicing lower-bound improvement.
 99. 218, 2026-12-23: [doubled-tree exact overlap law](https://github.com/eliottcassidy2000/math/commit/de5f3d6822c87a67be2d6753178df5fe6212d18c). Read pinned README; 18,248 trees, 1,119,262 orientations; atlas indexed.
 100. 219, 2026-12-23: [two-credit exact integer minimax](https://github.com/eliottcassidy2000/math/commit/733c3ce9a46e9230b5c1e6158b98e98010fc6e8a). Read pinned README; 1315 exact states, atlas indexed.
+101. 220, 2026-12-23: [quantum comparison graph exact criterion](https://github.com/eliottcassidy2000/math/commit/8c6101877433f77d312379e75e3b0506df211e2f). Read pinned README; 9501 graphs, 348440 routes; atlas indexed.
