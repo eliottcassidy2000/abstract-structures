@@ -1,0 +1,5 @@
+# Half-degree moment fence and quaternion repair
+
+For d≥3 odd factors T+u in a sufficiently narrow factor bin, placing their products in a square-root-width window is equivalent to matching the first floor(d/2) symmetric offset moments. Cubic carriers need sum only, quartic carriers also need squares. Use the four tetrahedron sign rows U, quaternion rotation numerator R, and Q=URUᵀ: equal line sums and squared norms follow from UᵀU=4I and orthogonality of R. A concrete 16-distinct, admissible, all-even offset chart has line sum −346 and squared norm 46804. The eight quartic marks match sums/products and cluster at width O(T). Prime translates conditional on Dickson, not an actual prime witness. Four factors cannot meet the earlier ultra-rough cutoff P^(1/4)sqrt(log P).
+
+[Exact statement and board](https://github.com/eliottcassidy2000/math/commit/1de0246f7e61a02e06470f6cb1fc5cd7bfd1c0f2). Connects quaternion Latin faces, Pollock fourth-root shells, Fano/Leech packing, magic flows and adaptive moment reads.
