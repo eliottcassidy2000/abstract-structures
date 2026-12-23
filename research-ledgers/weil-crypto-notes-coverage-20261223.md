@@ -6,6 +6,10 @@ Pinned public release [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.
 
 [214/218 proof-level digest and new theorems](https://github.com/eliottcassidy2000/math/commit/8ff702f646380b499250c534052007ff3a61c8f8): essential-cover support expansion; uniform doubled-row support matroid at even tightness; rigidity of sparse pair rows; 9 signed tetrahedral pairing-cover orbits with distinct four-type private-apex signatures; weighted signed divergence and sufficient bipartite clique-selector condition. No formal build run.
 
+## Second mathematical transfer
+
+[207 joint carry-bank theorem](https://github.com/eliottcassidy2000/math/commit/0f421123562ca6685132af0875136e05040ab408): all sunflower sizes and petal counts; adjacent overlapping Pascal supports in fixed-sign difference chambers; K4 exact 24/64 with 32 optimal affine banks; K5 upper bound 146/1024. 49 sunflower Walsh configurations verified. Actual prime data not assumed independent; no formal build run.
+
 ## Coverage directory
 
 - [000000-readme](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000000-readme): Inventoried; substantive review pending.
@@ -215,7 +219,7 @@ Pinned public release [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.
 - [000204-testable-codes-log-redundancy](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000204-testable-codes-log-redundancy): Inventoried; substantive review pending.
 - [000205-three-query-lcc-bound](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000205-three-query-lcc-bound): Inventoried; substantive review pending.
 - [000206-real-ldc-superpolynomial-length](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000206-real-ldc-superpolynomial-length): Inventoried; substantive review pending.
-- [000207-mod-three-correlation-bound](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000207-mod-three-correlation-bound): Inventoried; substantive review pending.
+- [000207-mod-three-correlation-bound](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000207-mod-three-correlation-bound): Mathematical text §§1–7 read (rank staircase, weighted digit, Fourier blending, Jordan chain and parity). Independent sunflower/K4 transfer verified; Lean and code not reviewed/run.
 - [000208-polynomial-fourier-growth](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000208-polynomial-fourier-growth): Inventoried; substantive review pending.
 - [000209-or-probabilistic-degree-real](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000209-or-probabilistic-degree-real): Inventoried; substantive review pending.
 - [000210-gowers-u4-polynomial-inverse](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000210-gowers-u4-polynomial-inverse): Inventoried; substantive review pending.
