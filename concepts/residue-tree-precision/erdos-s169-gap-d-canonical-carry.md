@@ -1,0 +1,3 @@
+# Every-gap Pascal normal form and exact increment gas
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/ce8f988aa767d268bca12f9b1dc34113ea07028c). Weights A_d(i) from the spaced binary word counts give a bijection from legal n-bit words to [0,A_d(n)−1], lexically. Pivot j of increment occurs A_d(max(n−j−d,0)) times and clears ceil(j/d) old bits. Total flips 2(A_d(n)−1)−ceil(n/d), limiting geometric pivot and mean two flips. The physical star-flip graph has color imbalance periodic at gap2, exponentially large along a subsequence at every gap≥3; exact parity obstruction to a unit-flip traversal, not a Moore degree equivalence.
