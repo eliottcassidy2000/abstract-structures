@@ -2,7 +2,7 @@
 
 Pinned [source](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes), 223 directories 000–222. Random start 183; advance through 222, wrap to 000, finish after 182. Rows are dedicated completed sessions, separate from the earlier reading ledger. Full reading, partial reading, and safe scope assessments distinguished.
 
-Completed 164/223; next 124.
+Completed 165/223; next 125.
 
 | Session | Source | Reading and result |
 |---:|---|---|
@@ -333,3 +333,5 @@ Completed 164/223; next 124.
 | 163 | 122 private computation lower bounds | Manifest-only scope; [independent heterogeneous carousel necklace square-root asymptotics](https://github.com/eliottcassidy2000/math/commit/6fa2978bb1ac2acfbb1e3aa37ec4057cac40fd34). |
 
 | 164 | 123 no black box OT combiners | Manifest-only scope; [independent rigid carousel grammar asymptotics and exponential stabilizer separation](https://github.com/eliottcassidy2000/math/commit/7a07794c2518b69c8a35725c18a227fd24dc3c75). |
+
+| 165 | 124 OT or Bob estimates Alice | Manifest-only scope; [independent self-converse carousel two-pole parity law](https://github.com/eliottcassidy2000/math/commit/5425d67094784d41e3a0a8cf592aa0928fa4e6de). |
