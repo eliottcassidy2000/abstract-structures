@@ -1,0 +1,3 @@
+# Finite height zipper at subcritical unresolved mass
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/119b3d68860335ba5b941b91393310997aa67fed). If a fixed core has positive safe interval width ℓ, a squared Dirichlet polynomial with m=ceil(3/ℓ) leaks at most 1/54. Every speed beyond degree 2m−2 contributes exactly its constant mass. For 13 speeds with ≤6 unresolved, normalized negative margin ≥5/378; if a speed lies below cutoff, retain that bounded label and repeat. If a core has no open safety, finite marked closed points yield a residue-only weak test. This is exact finite branching with uniform Fourier cap polynomial in seventh speed. Sharp transition compared with unbounded critical seven-fast degree.
