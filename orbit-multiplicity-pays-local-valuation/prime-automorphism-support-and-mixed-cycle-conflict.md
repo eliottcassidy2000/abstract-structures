@@ -1,0 +1,5 @@
+# Prime automorphism support ↔ multiplicative path floor + mixed-cycle price
+
+[Each-problem proof](https://github.com/eliottcassidy2000/each-problem/commit/fbdb972be59a82d523f5a132440bb20e6a131667), archival S153 175 sevenfold threshold. A greedy merge of two disjoint directed paths preserves both orders, giving injection and H≥product of part H-counts for arbitrary arcs. If a p-element moves r p-orbits, H≥m_p^r, where m_p is the prime circulant minimum. For p-Sylow moved support s and group valuation e, H≥m_p^(s/p)≥m_p^ceil(((p−1)e+1)/p). Central fixed-point-free elements in transitive p-quotients supply the local orbit subblocks.
+
+A mixed directed triangle orbit under an order-p element has exact colourless overlap graph empty (three distinct moving orbits), C_p (two moving orbits), or K_p (a shared fixed vertex). At odd-cycle packing weight2 the corresponding nonempty bonuses are 3^p−1,2^p−2,2p, each multiplied by the unaffected block product. These are witnessed lower-bound contributions, not entire mixed host path counts. The p≤19 circulant minima were independently recovered from the prior archive, not claimed new.
