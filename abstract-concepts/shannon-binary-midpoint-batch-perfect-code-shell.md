@@ -1,0 +1,3 @@
+# Binary midpoint batches are distance codes
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/e7623550031c25aeaee6e92a91c9a9a2f85c002e/research/shannon-crypto-notes-183-binary-midpoint-batch-code-threshold.md). Fixed midpoint with k complementary bits has 2^k pairs; cross distance between two pairs is k−Hamming distance of their named active words. Correction pool <=k−d therefore makes each batch exactly a distance-d code. Minimum shell batch count is C(m,k)2^(m−k) times the chromatic number of the (d−1)st cube power. Exact at d=2 (two colors), d=3 k=2^a−1 (k+1 Hamming cosets), d=4 k=2^a (2k extended Hamming cosets). Not unrestricted batching or clique-count runtime.
