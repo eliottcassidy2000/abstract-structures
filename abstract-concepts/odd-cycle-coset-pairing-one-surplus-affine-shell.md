@@ -1,0 +1,9 @@
+# Odd-cycle coset pairing and one-surplus affine shell
+
+[Proof on math main](https://github.com/eliottcassidy2000/math/commit/c2399aaa7ced5fc976977eea872b4c095603a1ae)
+
+Uniform odd Eulerian subgraphs of a nonbipartite graph form one affine binary coset. Each edge is constant zero, constant one, or fair. If g is odd girth, m edge count, B always absent and J always present, J ≥ 2g−m+B. One mandatory edge deletion makes a graph bipartite, so any frozen edge-color link extends when m<2g. This proves the whole all-girth local threshold without a census, and the corresponding palette theorem.
+
+At equality with J=0, Fourier coefficients force exact named complementary edge pairs; every odd cycle picks one edge in each pair. At surplus r=m−B−2g each Fourier imbalance is bounded by r. At r=1 saturation of every nonzero coefficient forces the positive excess support to be an affine flat of codimension h≥2, with W=g except on the flat where W=g+2^(h−1). At g=5 m=11, necessary spectra 5:7 in 3:1 or 5:9 in 7:1; crossed-bowtie subdivisions realize the first at every odd girth. Active degree ≤4+2r/ordinary girth.
+
+Archive: [Reed–Muller tiling cube](https://github.com/eliottcassidy2000/math/commit/3c3a18ed2781b76446a3ef83ba88103252eec476), [super-orthogonality](https://github.com/eliottcassidy2000/math/commit/a0a4089c6258c619e4985f113c534d56d17d521c), [reciprocal Golay syndrome](https://github.com/eliottcassidy2000/math/commit/bc5e61e3a88cd74dc31bbd0a6bbf906ac12b666e). Related independent [ten-link closure](https://github.com/eliottcassidy2000/math/commit/3db7fee989ab43c5f9fadc02c99d9fe9a0f01a9d), [current triangle-free twelve closure](https://github.com/eliottcassidy2000/math/commit/308bcc70d25606ac5763ef4c219c0c4e57b71ad9). The unrestricted Erdős 151 conjecture remains open.
