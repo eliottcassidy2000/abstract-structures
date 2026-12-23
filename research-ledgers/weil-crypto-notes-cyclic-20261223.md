@@ -2,8 +2,8 @@
 
 Random starting index sampled uniformly with Math.random(): **120**. Release a9d52cd52f439085d5bcb306a8c318cd258878e9; indices 0–222. Each completed session increments count and advances modulo 223. Prior seven sessions remain in the historical [ledger](weil-crypto-notes-coverage-20261223.md), not counted in this fresh ordered pass.
 
-Completed in cycle: **152/223**.
-Next index: **49**.
+Completed in cycle: **153/223**.
+Next index: **50**.
 Start: 120. End after 119, returning to 120. No skipping, including previously reviewed indices. No full proof audit or formal verification implied by one session.
 
 ## Completed sessions
@@ -216,3 +216,4 @@ Start: 120. End after 119, returning to 120. No skipping, including previously r
 150. 46, 2026-12-23: [universal wedge fourth asymptote](https://github.com/eliottcassidy2000/math/commit/29ebefbbaba3d5d21fa5fb2a3520030661dee750). Pinned heading; analytic rational slope limit, 7 direct prime checks, concurrent independent results credited; atlas indexed.
 151. 47, 2026-12-23: [multi-prime ramified cusp spectrum](https://github.com/eliottcassidy2000/math/commit/64cbd62d1fe495e8b5fdd364a5a5470768517960). Pinned heading; product depth-vector Euler proof, 21 direct prime-power and two-core checks; atlas indexed.
 152. 48, 2026-12-23: [rough-triprime rational scale kernel](https://github.com/eliottcassidy2000/math/commit/3ba772133fb060d26162b093105c3da1801f58bd). Pinned heading; analytic exact two-coefficient quantization, valuation and first-carry nullity proof; atlas indexed.
+153. 49, 2026-12-23: [mixed-scale nullity-two theorem](https://github.com/eliottcassidy2000/math/commit/c3040acb867c391ae2639b918eb351c8ffa9f768). Pinned heading; analytic p-adic gap tower and rank contradiction; atlas indexed.
