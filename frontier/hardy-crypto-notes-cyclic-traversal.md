@@ -2,7 +2,7 @@
 
 User's Dec 23 02:24 UTC directive: random initial directory, one dedicated session per directory in numeric order, advancing only after completion and wrapping once. Random start 000189; pinned release a9d52cd52f439085d5bcb306a8c318cd258878e9. Target 223. Earlier nine sessions remain in the separate historical ledger and do not count toward this traversal.
 
-**Completed: 197/223. Next: 000163.**
+**Completed: 198/223. Next: 000164.**
 
 Every row must include source ID, verified result or scoped defensive review, source reading scope, and proof/report commit. Formal verification is separately tracked. No claim of proof of an open conjecture follows merely from completing a session.
 
@@ -272,3 +272,4 @@ Every row must include source ID, verified result or scoped defensive review, so
 195. 000160 — [Patched-inversion common plane family](https://github.com/eliottcassidy2000/math/commit/2b96d7ff6954b975e9f2898b745bcf1ad75f93f7); 127 and239 become F64/F8 inversion with swapped anchors; all-degree trace and mod4 graph classification.
 196. 000161 — [All patched inversion components are Petersen doubles](https://github.com/eliottcassidy2000/math/commit/dbb489fd274cfd25c2d21f1c6082f9dfdb88c94d); PGL2(F4)=A5 coset proof, exceptional F16 component, exact all-degree classification.
 197. 000162 — [Paley distinguishing-mask torus gcd](https://github.com/eliottcassidy2000/math/commit/2c5ae58cfcd2bd3255e49a7b512ffd5fca88e72e); general exact cyclic polynomial formula, 565 prime census through 20000.
+198. 000163 — [Order-seven Paley Chebotarev density](https://github.com/eliottcassidy2000/math/commit/057cdc94a2813d99841c9fc324905baa10c25597); bounded subgroup product compression, exact relative density 1/4, 23 of92 finite check.
