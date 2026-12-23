@@ -1,0 +1,2 @@
+# Full two-flat parity-bucket count law
+[Proof](https://github.com/eliottcassidy2000/math/commit/c0a91b9515835900e7e7cab88313261cd318ea93). Two affine flats unequal dims a,b, shared h, random binary projection. Injectivity mixture with Gaussian hypergeometric intersection rank; skew offsets introduce exact θ. Four-point affine plane vs skew lines on r2: mass [5/8,0,3/8] vs [5/32,3/4,3/32] on W=0,2,4. 9828 law checks. Links Erdos two-flat moments, Hardy Smith law, Paley holonomy, peer coset enumerator. Local incidence only.
