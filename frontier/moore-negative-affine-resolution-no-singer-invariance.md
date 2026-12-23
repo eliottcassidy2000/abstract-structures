@@ -1,0 +1,11 @@
+# No Singer-invariant affine resolution in the negative Moore equality model at 7
+
+Assume the [negative equality Steiner design](moore-negative-equality-kirkman-square-affine-spread.md) is AG(3,q), with the first resolution the standard affine direction classes. A second orthogonal resolution would partition all affine lines into q²+q+1 rainbow spreads, each omitting a projective line of directions. In this model, when q≡1 mod3 the second resolution cannot be invariant under any affine transformation inducing a projective Singer cycle. In particular no cyclic Singer-symmetric construction can furnish the proposed AG(3,7) refinement. The theorem does not exclude nonsymmetric resolutions or the Moore graph.
+
+First, each omitted projective line occurs exactly once. Each direction supplies q² affine lines, so appears in exactly q² rainbow spreads and is omitted by q+1 of them. If m is the multiplicity vector of omitted lines and I their point–line incidence matrix, this says I m=(q+1)1. But I Iᵀ=q Id+J, so I is invertible over the rationals and m=1. Thus every spread is uniquely named by its omitted line.
+
+Now identify F_q³ with F_(q³), and put N=q²+q+1. A projective Singer cycle is induced by multiplication by some a whose image in F_(q³)^×/F_q^× has order N, after a choice of basis. Any affine lift has form x↦ax+b and is conjugate by a translation to multiplication by a because a≠1. If g generates the cyclic group F_(q³)^×, write a=g^j; then gcd(j,N)=1. Because q≡1 mod3, 3 divides both N and q−1, hence 3 does not divide j. The power a^N=(g^N)^j is a scalar whose order is divisible by 3, not the identity.
+
+If the second resolution were invariant, this scalar power would stabilize every spread, because it fixes the omitted line and each omitted line names exactly one spread. It also fixes every direction. A rainbow spread has at most one line in each direction, so each of its affine lines must be invariant under that scalar multiplication. Every affine line invariant under a nonidentity homothety contains its fixed point (the origin after conjugation). But a spread has q² disjoint lines. This contradiction rules out the symmetry.
+
+The obstruction is the scalar lift, not pairwise disjointness of arbitrary affine-linear spreads. It does not require the spreads themselves to be affine-linear in their intercept functions.
