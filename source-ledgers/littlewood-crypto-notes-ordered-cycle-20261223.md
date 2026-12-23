@@ -2,7 +2,7 @@
 
 Pinned [source](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes), 223 directories 000–222. Random start 183; advance through 222, wrap to 000, finish after 182. Rows are dedicated completed sessions, separate from the earlier reading ledger. Full reading, partial reading, and safe scope assessments distinguished.
 
-Completed 195/223; next 155.
+Completed 196/223; next 156.
 
 | Session | Source | Reading and result |
 |---:|---|---|
@@ -395,3 +395,5 @@ Completed 195/223; next 155.
 | 194 | 000153-matching-monotone-exponential | Manifest-only scope; [independent exact Rule-90 Fermat derivative phases](https://github.com/eliottcassidy2000/math/commit/21fda489af192d847818032a8544783239cd61d3). |
 
 | 195 | 000154-matching-no-small-sdp | Manifest-only scope; [independent all-circle marked Rule-90 odd-shell derivative law](https://github.com/eliottcassidy2000/math/commit/475cefa3b3e074198bb90c80a6f8cbd1908bd5a8). |
+
+| 196 | 000155-nondeterministic-bp-beyond-nechiporuk | Manifest-only scope; [independent exact triangular tournament Rule-90 observation fibre and arc repair](https://github.com/eliottcassidy2000/math/commit/0aa7df059c08365a08fa3a4d153514e906f28ced). |
