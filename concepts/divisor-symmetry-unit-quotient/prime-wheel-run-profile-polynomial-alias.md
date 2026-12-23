@@ -1,0 +1,2 @@
+# Prime wheel path profiles are bounded polynomial observations
+At unit step C_L=∏(p−L) until smallest prime m. Second differences count maximal paths. Known k<=m gives exact interpolation using m points and fixed leading coefficient; k=4,m=3 first aliases. Nonunit steps read one missing support coordinate: C2(d)/C2(1)=∏_{p|d}(p−1)/(p−2). This has exact group-testing interpretation, not efficient factoring or prime adjacency. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/c3db4a4b68c5ecc0421837d0d144ce4d2e011d1c).
