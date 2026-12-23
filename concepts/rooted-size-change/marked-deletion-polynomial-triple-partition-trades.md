@@ -1,0 +1,3 @@
+# Marked deletion polynomial and ownership trades
+
+An ordered word of marked blocks with two unique-seam ports has a multiplicative deletion polynomial. With m directed triangles it is (t+3z+3z²+z³)^m minus the empty-core term, so exactly 3^m minimum repair sets exist at size m. Single deletion reads cannot recover the block partition; double deletions report equivalence edges. For triangle-free omitted-query graphs the exact unresolved trade is a doubled cycle (two vertices in each fixed pair, one per moving partner). Fixed pair reads cost binom(3m,2)-Theta(m^(3/2)). C4-free point-line incidence supplies the omissions, K2,4 prevents denser ones. [Proof and replay](https://github.com/eliottcassidy2000/each-problem/commit/064abf5537930a4477bf84c4f18e2ba85f94241f).
