@@ -2,10 +2,12 @@
 
 Random starting index sampled uniformly with Math.random(): **120**. Release a9d52cd52f439085d5bcb306a8c318cd258878e9; indices 0–222. Each completed session increments count and advances modulo 223. Prior seven sessions remain in the historical [ledger](weil-crypto-notes-coverage-20261223.md), not counted in this fresh ordered pass.
 
-Completed in cycle: **1/223**.
-Next index: **121**.
+Completed in cycle: **2/223**.
+Next index: **122**.
 Start: 120. End after 119, returning to 120. No skipping, including previously reviewed indices. No full proof audit or formal verification implied by one session.
 
 ## Completed sessions
 
 1. 120, 2026-12-23: [exterior omission bank](https://github.com/eliottcassidy2000/math/commit/477438636531cdecf3fa44e4afe7473ab5a7ef5e). Read README and complete scheme, definitions, multislices TeX. Perfect privacy/reconstruction proof, binomial overhead, 183754 support tests, 1757 recovery checks. No Lean build/full audit.
+
+2. 121, 2026-12-23: [three tensor shores and Catalan quotient](https://github.com/eliottcassidy2000/math/commit/83a953d46ec86fc7f65e5605b179bd8ae8fb0472). Full README, junk.tex, long.tex, sums.tex. Characteristic-free rank and integral basis, 75 matrix comparisons. No full audit/Lean build.
