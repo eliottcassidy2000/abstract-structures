@@ -1,0 +1,3 @@
+# Hadamard crypto-notes pass 8 — 2026-12-23 01:43–01:46 UTC
+
+000196 symmetric group diameter: mathematical TeX intro, idea (commuting halves, actual twisted trace), notation, trace, levels, whole, diameter, related, limits read. Lean/ancillary references not independently audited. Standalone extension [affine orbit ladder and long-cycle trace](https://github.com/eliottcassidy2000/math/commit/25de973654a7c178a4f9119e35e89c7654850a9a): exact rank-state orbit recurrence, semilinear Burnside field reduction, stable asymptotics, marked longest-cycle tail and sharpened coarse initial mixing estimate. No claim of general polynomial symmetric-group diameter. One independent pass.
