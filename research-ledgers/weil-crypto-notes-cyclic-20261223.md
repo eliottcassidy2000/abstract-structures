@@ -2,8 +2,8 @@
 
 Random starting index sampled uniformly with Math.random(): **120**. Release a9d52cd52f439085d5bcb306a8c318cd258878e9; indices 0–222. Each completed session increments count and advances modulo 223. Prior seven sessions remain in the historical [ledger](weil-crypto-notes-coverage-20261223.md), not counted in this fresh ordered pass.
 
-Completed in cycle: **45/223**.
-Next index: **165**.
+Completed in cycle: **46/223**.
+Next index: **166**.
 Start: 120. End after 119, returning to 120. No skipping, including previously reviewed indices. No full proof audit or formal verification implied by one session.
 
 ## Completed sessions
@@ -97,3 +97,5 @@ Start: 120. End after 119, returning to 120. No skipping, including previously r
 44. 163, 2026-12-23: [exact adaptive multi-hit urn distribution](https://github.com/eliottcassidy2000/math/commit/1ce9b81a4136102066ca31fefae5c6c4c967deef). Full README read; independent uniform urns, stochastic optimum for k physical discoveries and exact factorial budget, 205,205 adaptive DP controls. No SAT lower bound or input-hiding technique, source Lean audit.
 
 45. 164, 2026-12-23: [all-prime trace indicator Smith digit bands](https://github.com/eliottcassidy2000/math/commit/7cd5896146114194121fccba4160d2867de4d05c). Full README read; all integral Smith factors and every split flattening of public trace product indicator by finite-difference augmentation ideals and Gram determinant, 19 matrix controls through624. No branching-program bound or cryptographic mechanism, source/Lean audit.
+
+46. 165, 2026-12-23: [transversal set-pair capacity and first twisted cube](https://github.com/eliottcassidy2000/math/commit/e10031565cd52a84a5153fc67d119928d08488eb). Full README read; exact tensor rank bound 2^k, complete two-coordinate extremal enumeration formula and first nonrecursive three-coordinate family; 8,867 four-member families, 64 triple-cube comparisons. No arbitrary coding lower bound or word-RAM theorem audit.
