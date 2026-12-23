@@ -265,7 +265,7 @@ Dedicated 203 pass: formal-translation series, excess slope control, cover inter
 [Exact all-prime digit stripe and weighted ternary extension](https://github.com/eliottcassidy2000/math/commit/fe6b933084f8c7b8ffc7ff5a338428e5e2dbc506): rank telescoping and Lucas carry plus lower-digit construction; arbitrary integer weighted ternary unit normalization sharp, prime five weighted counterexample. Scope exact agreement not mixed-characteristic correlation.
 
 ## Random-start sequential cycle (owner correction, Dec 23)
-Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw: **000209**. Order: 209 → 210 → … → 222 → 000 → … → 208. Count: **210/223**; next: **000117**. Prior passes are retained above but do not count for this new traversal. Each completed pass gets a dated proof link and advances one slot.
+Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw: **000209**. Order: 209 → 210 → … → 222 → 000 → … → 208. Count: **211/223**; next: **000117**. Prior passes are retained above but do not count for this new traversal. Each completed pass gets a dated proof link and advances one slot.
 
 - Cycle 1/223: 000209 — [heterogeneous spread support growth](https://github.com/eliottcassidy2000/math/commit/5eb70e15cce4134fac4708e04643313440d85a7a). Exact completed pass; next 000210.
 
@@ -686,3 +686,5 @@ Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw:
 209. 000194 — Partial scalar plus partial Frobenius tower without primitive prime; explicit two-scale height formula. [Proof](https://github.com/eliottcassidy2000/math/commit/49f63888ef9a87d855f30ef9246a7b8f81dd1a68).
 
 210. 000195 — Unit-twisted prime-power countdown exact height, twist can delay or accelerate. [Proof](https://github.com/eliottcassidy2000/math/commit/e6e398400bf158546eac4b432953ad1cb4a4540a).
+
+211. 000196 — General triangle-decoration all-prime Smith inflation via cycle/cut dual lattices; exact E8 example. [Proof](https://github.com/eliottcassidy2000/math/commit/48626ce57181a8dd99140c6f875b82743c827215).
