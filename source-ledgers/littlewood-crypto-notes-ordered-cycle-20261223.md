@@ -2,7 +2,7 @@
 
 Pinned [source](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes), 223 directories 000–222. Random start 183; advance through 222, wrap to 000, finish after 182. Rows are dedicated completed sessions, separate from the earlier reading ledger. Full reading, partial reading, and safe scope assessments distinguished.
 
-Completed 36/223; next 219.
+Completed 37/223; next 220.
 
 | Session | Source | Reading and result |
 |---:|---|---|
@@ -77,3 +77,5 @@ Completed 36/223; next 219.
 | 35 | 217 hypercube slicing | Earlier full source, intro/parity reread; [tournament triangle parity threshold wire bound](https://github.com/eliottcassidy2000/math/commit/38592445d8ca1b403e7010c772cdbef5be3abbbc). |
 
 | 36 | 218 essential cube covers | All three substantive sections read; [forced two/three-port Hall skeleton](https://github.com/eliottcassidy2000/math/commit/9bb269a8d91392d9654b84451f8f8d05b5bab5c9). |
+
+| 37 | 219 polyhedron diameter | Partial: layers and colors; [persistent-face exact matching-clock classification](https://github.com/eliottcassidy2000/math/commit/c9a12cbe7d53abf093452b653a62c23eff3432f5). |
