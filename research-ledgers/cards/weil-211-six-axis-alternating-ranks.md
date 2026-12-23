@@ -1,0 +1,2 @@
+# Full six-axis alternating analytic/partition rank census
+[Proof](https://github.com/eliottcassidy2000/math/commit/26091c6ecf984b4069371f569d14f1f7a346b8c6). F2^6 GL6 orbit sizes 1,1395,54684,468720,357120,166656. Bias 1,11/32,23/128,25/256,121/1024,79/1024. Exact partition ranks 0,3,3,6,6,6, analytic proof radical-free types plus full RREF pair census. Distinct contraction profiles distinguish every orbit. Links cyclic five charts, skew probes, twisted legs, Hadamard wedge. Not general rank theorem.
