@@ -2,8 +2,8 @@
 
 Random starting index sampled uniformly with Math.random(): **120**. Release a9d52cd52f439085d5bcb306a8c318cd258878e9; indices 0–222. Each completed session increments count and advances modulo 223. Prior seven sessions remain in the historical [ledger](weil-crypto-notes-coverage-20261223.md), not counted in this fresh ordered pass.
 
-Completed in cycle: **191/223**.
-Next index: **88**.
+Completed in cycle: **192/223**.
+Next index: **89**.
 Start: 120. End after 119, returning to 120. No skipping, including previously reviewed indices. No full proof audit or formal verification implied by one session.
 
 ## Completed sessions
@@ -255,3 +255,4 @@ Start: 120. End after 119, returning to 120. No skipping, including previously r
 189. 85, 2026-12-23: [Conference quarter-square deck distance](https://github.com/eliottcassidy2000/math/commit/1cc857c2682ff7d9a2fa02d6a9e3c06fac8ab4dd). Pinned heading only; universal quadratic lower bound; atlas indexed.
 190. 86, 2026-12-23: [Degree-two conference four-cycle parity](https://github.com/eliottcassidy2000/math/commit/254c65608b9ac0d246c89eb0ee64453d53846ec5). Pinned heading only; square-root support improvement in degree-two trade sector; atlas indexed.
 191. 87, 2026-12-23: [Conference half-block norm](https://github.com/eliottcassidy2000/math/commit/e29922c20dd61bb6613440b79dfde3967df0d564). Pinned heading only; norm, determinant and Moore-type parity obstructions; atlas indexed.
+192. 88, 2026-12-23: [Conference Moore equality](https://github.com/eliottcassidy2000/math/commit/c719534b02919ae5f527c499344ab72d7692c8af). Pinned heading only; exact Moore graph recovery and pentagon exclusion; atlas indexed.
