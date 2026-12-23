@@ -1,0 +1,2 @@
+# Complement cut contrasts have an exact low rank-degree
+A cut is quadratic, complementary difference linear. Odd reflected mth contrast after rank averaging has degree≤2m−1, vanishes at empty/full and half-rank, so equals r(n−r)(n−2r) times a polynomial of degree≤m−2 in r(n−r). First m−1 ranks determine all. Actual strong6 code344 has second-order reciprocity but cubic changes sign between ranks1,2; weighted relaxation even hides the full singleton law. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/64c282a0078ada9a2b6afa5e6352a3e11cf08837).
