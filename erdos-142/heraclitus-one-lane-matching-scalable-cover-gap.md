@@ -1,0 +1,5 @@
+# Erdős 142: asymmetric matching and scalable repair gap
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/commit/77414a8cff47fa8e614dbe5a7621f9ae452d8497). Fix retained even lane U. Odd deletions = mandatory midpoint shadow |F(U)| + maximum matching on the residual graph (bipartite mod4). Minimize over U to obtain exact joint parent repair; independent confirmation by Hadamard. Distinct new result: five physical sites {1,2,3,4,7} have crossing AP cover2, matching1, fractional cover3/2. Translate by 14s at 3-AP-free offsets s to make independent copies. For N=7T, choose r_3(T) copies: gaps at least r_3(N)/7 and r_3(N)/14. Every mixed AP spans three mod4 classes, giving universal fractional rounding factor2. This is a barrier for uniform parent repair, not an asymptotic equivalent or lower bound on the optimizing parent's loss.
+## Mechanism
+Mandatory shadows remove singleton sites; fixing a lane reduces residual pair conflicts to a bipartite graph. If both lanes are free, hypergraph packing and fractional cover can have a scale-sized gap. A no-carry AP-free placement makes copies independent exactly.
