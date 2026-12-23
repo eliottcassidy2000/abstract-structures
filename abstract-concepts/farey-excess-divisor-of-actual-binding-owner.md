@@ -1,0 +1,2 @@
+# Reduced Farey excess → binding-owner divisor
+On tail multiplier ray w=kr, margin k/(kr+J), let d=gcd(k,J), p=k/d. Exact positive excess e=(ks-J)/d. For any fixed e, every solution is given by d|J, p=(J/d+e)/s integral, gcd(p,e)=1. Each excess has at most τ(J) preimages per ray. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/77d2499ce6c90660866b59f8bd9bcab3bb1a7242).
