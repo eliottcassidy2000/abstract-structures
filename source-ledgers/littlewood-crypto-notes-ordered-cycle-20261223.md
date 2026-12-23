@@ -2,7 +2,7 @@
 
 Pinned [source](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes), 223 directories 000–222. Random start 183; advance through 222, wrap to 000, finish after 182. Rows are dedicated completed sessions, separate from the earlier reading ledger. Full reading, partial reading, and safe scope assessments distinguished.
 
-Completed 15/223; next 198.
+Completed 16/223; next 199.
 
 | Session | Source | Reading and result |
 |---:|---|---|
@@ -35,3 +35,5 @@ Completed 15/223; next 198.
 | 14 | 196 symmetric group diameter | Earlier full mathematical reading; trace, levels and diameter reread; [sorted-cut Schreier energy improvement](https://github.com/eliottcassidy2000/math/commit/80f55aca4377ae03c370a54c14e5b5120b7f75ba). |
 
 | 15 | 197 two-source extractors | Partial: abstract, intro, codes, depth; [two-budget folded polynomial staircase](https://github.com/eliottcassidy2000/math/commit/65a49984f9bc3581a9cd0d04fda4066562382042), pure interpolation counting only. |
+
+| 16 | 198 affine extractors | Partial: abstract, forms, Frobenius and slice; [exact cubic annihilator bias saturation](https://github.com/eliottcassidy2000/math/commit/d03356c5530ac2cc700c47a21d51e4d165ff52ce), pure exterior algebra. |
