@@ -1,0 +1,3 @@
+# Noisy comb equality rigidity and stability
+
+Same-residue pair distance D, periodic interior mass W per period P, nonexceptional mass Z, excess E=(q+1)W−PD. Exact accounting E=sum adjacent-alias slack+2Z. Shift variation ∑|w_(i+q+1)−w_i|≤2E; peak excess ∑(2e_i−D)_+≤2(E−2Z). Equality iff all exceptional reads, period q+1 with sum D and peak ≤floor(D/2). Count by capped coefficient. Thus D=1 has no equality packet, D≥2 does; peer density theorem strengthened by all equality cases and near-optimal rigidity. [Proof](https://github.com/eliottcassidy2000/math/commit/106fd7d5a86d6c34a59d581c1c78f39f0fbaf09f), 24,341 tests. Archive: periodic boundary fourth defect, cyclic Ferrers lamp, missing-period swap. Finite additive constants and actual prime gap remain open.
