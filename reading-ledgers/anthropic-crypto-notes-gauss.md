@@ -210,7 +210,7 @@ Source pinned release: [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github
 - 000200-adaptive-coin-flipping-bound: inventory only; not read
 - 000201-delsarte-lp-limit: README read; proof pending
 - 000202-random-codes-optimal-list-decoding: inventory only; not read
-- 000203-tanner-codes-constant-rate: inventory only; not read
+- 000203-tanner-codes-constant-rate: README, idea.tex, rate.tex, distance.tex main mathematical proof read, twists.tex mathematical overview; independent asymmetric bound and local overlap proved; appendices and Lean not rerun
 - 000204-testable-codes-log-redundancy: inventory only; not read
 - 000205-three-query-lcc-bound: inventory only; not read
 - 000206-real-ldc-superpolynomial-length: inventory only; not read
@@ -242,3 +242,6 @@ Completed 000215 interval theorem exact proof (necessity via partition cuts, suf
 
 ### 01:39 UTC update
 217 dedicated pass and independent [comb permutation read tariff](https://github.com/eliottcassidy2000/math/commit/0ac3f5a36732f07e43dd25f023a336ad7cb26047): exact ceil(m/2) fixed raw reads of complete switch state, parity one raw read, m−1 fixed or ceil(log2 m) adaptive thresholds on that last row. This brings today's newly completed dedicated mathematical passes to 212 (quadrics only), 214, 217, 218; additional previously read/extended notes 011, 215, 211 remain partial where explicitly marked. 
+
+### 01:42 UTC update
+Dedicated 203 pass: formal-translation series, excess slope control, cover interpolation and invariant descent, Stepanov vanishing orders and expansion proof read directly. [Asymmetric geometric-mean spectral bound and affine-line Frobenius overlap](https://github.com/eliottcassidy2000/math/commit/41bc6c0e49b32473b1af45a9cd762a2b386ff8fd) independently proved, shared in Slack. This is a mathematical coding theory transfer; remaining appendix proof sections and Lean not independently checked.
