@@ -265,7 +265,7 @@ Dedicated 203 pass: formal-translation series, excess slope control, cover inter
 [Exact all-prime digit stripe and weighted ternary extension](https://github.com/eliottcassidy2000/math/commit/fe6b933084f8c7b8ffc7ff5a338428e5e2dbc506): rank telescoping and Lucas carry plus lower-digit construction; arbitrary integer weighted ternary unit normalization sharp, prime five weighted counterexample. Scope exact agreement not mixed-characteristic correlation.
 
 ## Random-start sequential cycle (owner correction, Dec 23)
-Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw: **000209**. Order: 209 → 210 → … → 222 → 000 → … → 208. Count: **132/223**; next: **000117**. Prior passes are retained above but do not count for this new traversal. Each completed pass gets a dated proof link and advances one slot.
+Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw: **000209**. Order: 209 → 210 → … → 222 → 000 → … → 208. Count: **133/223**; next: **000117**. Prior passes are retained above but do not count for this new traversal. Each completed pass gets a dated proof link and advances one slot.
 
 - Cycle 1/223: 000209 — [heterogeneous spread support growth](https://github.com/eliottcassidy2000/math/commit/5eb70e15cce4134fac4708e04643313440d85a7a). Exact completed pass; next 000210.
 
@@ -530,3 +530,5 @@ Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw:
 131. 000116 — Score-alignment hypergeometric clock; exact maximal-simplex family Hamilton bands at 5/7/9; sampled 11. [Proof](https://github.com/eliottcassidy2000/math/commit/e624dfd4eeb6231601edc2263a529eb7ef26e6c7).
 
 132. 000117 — Exact eleven-vertex maximal energy alignment inversion and named cross-switch run repair, five internal six-shore classes. [Proof](https://github.com/eliottcassidy2000/math/commit/d3bf1e67c3fc0ba5dc3558a9cc5bcdcaf7b0a9ce).
+
+133. 000118 — Universal two-shore Hamilton generating polynomial via five squared Pfaffian banks, mixed root register read by first cross moment. [Proof](https://github.com/eliottcassidy2000/math/commit/19f1878e92c0e5546a549eb0053b9588baaa5ac9).
