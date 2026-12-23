@@ -2,8 +2,8 @@
 
 Random starting index sampled uniformly with Math.random(): **120**. Release a9d52cd52f439085d5bcb306a8c318cd258878e9; indices 0–222. Each completed session increments count and advances modulo 223. Prior seven sessions remain in the historical [ledger](weil-crypto-notes-coverage-20261223.md), not counted in this fresh ordered pass.
 
-Completed in cycle: **4/223**.
-Next index: **124**.
+Completed in cycle: **5/223**.
+Next index: **125**.
 Start: 120. End after 119, returning to 120. No skipping, including previously reviewed indices. No full proof audit or formal verification implied by one session.
 
 ## Completed sessions
@@ -15,3 +15,5 @@ Start: 120. End after 119, returning to 120. No skipping, including previously r
 3. 122, 2026-12-23: [cycle-product biclique partition](https://github.com/eliottcassidy2000/math/commit/e4522d5d055c0a3af72b3c57128ed46ddbfbd514). Read complete README, lists.tex, two.tex; isolated abstract incidence graph, rank/cover theorem, 60 torus tilings and four orbits. 16 finite toroidal checks. No protocol attack or full audit/Lean build.
 
 4. 123, 2026-12-23: [invariant selfdual extension](https://github.com/eliottcassidy2000/math/commit/b9317e48a8ab591204170b029ef1010e454c86ec). README, complete introduction and definitions only; mathematical quorum-orbit extension, exact counts. Did not investigate attack construction or Lean build.
+
+5. 124, 2026-12-23: [bounded pentagon latent correlation frontier](https://github.com/eliottcassidy2000/math/commit/1b34a90cc89357fb0dc7980aa2e3598b01144aff). README, full intro/threshold TeX; exact finite box-quadratic proof and 3111696 grid comparisons. No attack analysis/source full audit/Lean build.
