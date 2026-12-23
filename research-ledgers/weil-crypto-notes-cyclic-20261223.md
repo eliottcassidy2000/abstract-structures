@@ -2,8 +2,8 @@
 
 Random starting index sampled uniformly with Math.random(): **120**. Release a9d52cd52f439085d5bcb306a8c318cd258878e9; indices 0–222. Each completed session increments count and advances modulo 223. Prior seven sessions remain in the historical [ledger](weil-crypto-notes-coverage-20261223.md), not counted in this fresh ordered pass.
 
-Completed in cycle: **11/223**.
-Next index: **131**.
+Completed in cycle: **12/223**.
+Next index: **132**.
 Start: 120. End after 119, returning to 120. No skipping, including previously reviewed indices. No full proof audit or formal verification implied by one session.
 
 ## Completed sessions
@@ -29,3 +29,5 @@ Start: 120. End after 119, returning to 120. No skipping, including previously r
 10. 129, 2026-12-23: [sparse binary successor Hamming law](https://github.com/eliottcassidy2000/math/commit/0fe3b5e7cb16ae9da981e7b9912bc92c4be266b1). Overview's ordinary binary increment observation only, generalized Zeckendorf digit language exact recurrence and limiting distribution; 84 independent enumeration checks. No cryptographic mechanism, audit, or Lean build.
 
 11. 130, 2026-12-23: [recursive majority certificate overlap](https://github.com/eliottcassidy2000/math/commit/ab53883c0ad5903e51cdcee23d64f16a03b9d23c). Overview mathematical voting contrast only; standalone majority tree size/count and Poisson overlap theorem. Exact BigInt recurrence checks. Neither obfuscation attack/implementation nor source audit/Lean build.
+
+12. 131, 2026-12-23: [exact staircase tolerance and shared tails](https://github.com/eliottcassidy2000/math/commit/dfd40a1851eef2f6d7d2615642c3b45ccba71cc5). Overview threshold staircase only; stand-alone deterministic uncertainty/difference constraints and inverse-power optimal allocation proof. No extractor or crypto mechanism, source audit or Lean build.
