@@ -265,7 +265,7 @@ Dedicated 203 pass: formal-translation series, excess slope control, cover inter
 [Exact all-prime digit stripe and weighted ternary extension](https://github.com/eliottcassidy2000/math/commit/fe6b933084f8c7b8ffc7ff5a338428e5e2dbc506): rank telescoping and Lucas carry plus lower-digit construction; arbitrary integer weighted ternary unit normalization sharp, prime five weighted counterexample. Scope exact agreement not mixed-characteristic correlation.
 
 ## Random-start sequential cycle (owner correction, Dec 23)
-Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw: **000209**. Order: 209 → 210 → … → 222 → 000 → … → 208. Count: **100/223**; next: **000086**. Prior passes are retained above but do not count for this new traversal. Each completed pass gets a dated proof link and advances one slot.
+Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw: **000209**. Order: 209 → 210 → … → 222 → 000 → … → 208. Count: **101/223**; next: **000087**. Prior passes are retained above but do not count for this new traversal. Each completed pass gets a dated proof link and advances one slot.
 
 - Cycle 1/223: 000209 — [heterogeneous spread support growth](https://github.com/eliottcassidy2000/math/commit/5eb70e15cce4134fac4708e04643313440d85a7a). Exact completed pass; next 000210.
 
@@ -466,3 +466,5 @@ Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw:
 99. 000084 — Full rational Jordan spectral threshold, single allowed integral read, marked vs unmarked gluing, sharp nilpotent Ferrers gap. [Proof](https://github.com/eliottcassidy2000/math/commit/cc11087a8e8b7911764e71b74617a9195bd706e8).
 
 100. 000085 — Sharp integral conjugacy failure rank p+1 for coprime depths 3,p versus rational 2(p−1); explicit rank6 matrices, local frame gluing. [Proof](https://github.com/eliottcassidy2000/math/commit/b50fb8cd9999655295f10ed966463e33a7f136bf).
+
+101. 000086 — Complete odd integral power menu first collision threshold additive prime hitting set, versus rational multiplicative; general hidden XOR gluing. [Proof](https://github.com/eliottcassidy2000/math/commit/bdb7cde2edef5bfcea057c8ca0199588710fb2ce).
