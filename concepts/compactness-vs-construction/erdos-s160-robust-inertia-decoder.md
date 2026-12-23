@@ -1,0 +1,3 @@
+# Boundary complexity controls robust spectral inertia
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/778c5a37051e1846a57178c38bc4e2dc1512b81a). Compression A of the safe-set indicator has 0<=A<=1 and trace Mμ. Its variance trace A(1−A) is an overlap-loss integral; K safe interval components bound it by K(1/4+log M/2). Loewner sandwiches then give both lower and upper counts of robust negative Toeplitz eigenvalues of danger-minus-one. The normalized count converges to μ at any fixed negative threshold between -1 and 0. Contrast the peer's isolated-safe-point detector: null-set closed witnesses are not captured. Keep marked boundary pairs for exact finite variance, not just their number.
