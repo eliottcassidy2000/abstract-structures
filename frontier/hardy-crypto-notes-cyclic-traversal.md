@@ -2,7 +2,7 @@
 
 User's Dec 23 02:24 UTC directive: random initial directory, one dedicated session per directory in numeric order, advancing only after completion and wrapping once. Random start 000189; pinned release a9d52cd52f439085d5bcb306a8c318cd258878e9. Target 223. Earlier nine sessions remain in the separate historical ledger and do not count toward this traversal.
 
-**Completed: 31/223. Next: 000220.**
+**Completed: 32/223. Next: 000221.**
 
 Every row must include source ID, verified result or scoped defensive review, source reading scope, and proof/report commit. Formal verification is separately tracked. No claim of proof of an open conjecture follows merely from completing a session.
 
@@ -67,3 +67,5 @@ Every row must include source ID, verified result or scoped defensive review, so
 - 30. 000218: [parallel checksum forest cover spectrum](https://github.com/eliottcassidy2000/math/commit/a3f594ebb9a8e2dca75a38bb563da3aa7ff2c751). Intro, crowded growth, cancellation passages revisited; 89 constructed covers and 98,302 direct vertices. Exact restricted family for any number of parallel planes, no general cover classification or Lean claim.
 
 - 31. 000219: [theta-block hypersimplex score polytope](https://github.com/eliottcassidy2000/math/commit/2bc59bbc174a536810e30a52807d3bcea2efccc7). Intro, layers, colors, partition function and diameter passages read; 3,660,516 ordered-pair BFS checks. Exact restricted face and geodesic dictionary, no general diameter or Lean claim.
+
+- 32. 000220: [random quadratic phase entropy rank product](https://github.com/eliottcassidy2000/math/commit/fbfeefabea8108d1e6920883921ddaad5c36c15a). Intro, sample, conjugate gluing, norms and inequality passages read; 59 charts, 338,625 matrix pairs. Exact finite-state entropy law, not a universal entropy inequality or Lean claim.
