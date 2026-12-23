@@ -2,7 +2,7 @@
 
 User's Dec 23 02:24 UTC directive: random initial directory, one dedicated session per directory in numeric order, advancing only after completion and wrapping once. Random start 000189; pinned release a9d52cd52f439085d5bcb306a8c318cd258878e9. Target 223. Earlier nine sessions remain in the separate historical ledger and do not count toward this traversal.
 
-**Completed: 179/223. Next: 000145.**
+**Completed: 180/223. Next: 000146.**
 
 Every row must include source ID, verified result or scoped defensive review, source reading scope, and proof/report commit. Formal verification is separately tracked. No claim of proof of an open conjecture follows merely from completing a session.
 
@@ -254,3 +254,4 @@ Every row must include source ID, verified result or scoped defensive review, so
 177. 000142 — [Physical boundary first pentagon collisions](https://github.com/eliottcassidy2000/math/commit/3873aeff2b56025efe24ca173a2565808fafa517); distance-four wheel only, 15 distance-six geometries, no triple repeat in patches ≤7.
 178. 000143 — [Andrica separated sibling criterion](https://github.com/eliottcassidy2000/math/commit/57f09a3bb1802c43d367f1893021e8d1c9eede7d); conditional negative-tail suppression at lag 2h, explicit cutoff and optimized h.
 179. 000144 — [Andrica Brun–Titchmarsh shoulders](https://github.com/eliottcassidy2000/math/commit/9f0b09057d2e3ee0a0388d6fdf3b3f9d1088d48c); secondary remainder threshold 3/5 asymptotic, explicit 0.55 at verified prefix.
+180. 000145 — [Andrica two-scale shoulder variance](https://github.com/eliottcassidy2000/math/commit/90fb8ee316769c1ad7203f6d31945de1644cc734); exact shared-mass premium raises threshold to 179/294, explicit 0.57.
