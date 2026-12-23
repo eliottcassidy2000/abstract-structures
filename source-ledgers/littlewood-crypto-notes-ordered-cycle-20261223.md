@@ -2,7 +2,7 @@
 
 Pinned [source](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes), 223 directories 000–222. Random start 183; advance through 222, wrap to 000, finish after 182. Rows are dedicated completed sessions, separate from the earlier reading ledger. Full reading, partial reading, and safe scope assessments distinguished.
 
-Completed 103/223; next 063.
+Completed 104/223; next 064.
 
 | Session | Source | Reading and result |
 |---:|---|---|
@@ -211,3 +211,5 @@ Completed 103/223; next 063.
 | 102 | 061 ring LPN | Manifest-only scope; [independent all mixed uniform-clique order17 defect exclusion](https://github.com/eliottcassidy2000/math/commit/9f98fac8295d2a32883bfa314c1f4e72b506b074). |
 
 | 103 | 062 LWR from LWE | Manifest-only scope; [independent weighted complete multipartite order17 defect exclusion](https://github.com/eliottcassidy2000/math/commit/8b34405c2892fc4fa6b0b424b00d57132475a21d). |
+
+| 104 | 063 reduction toolkit | Manifest-only scope; [independent recursive cograph Gram register compiler and n17 exclusion](https://github.com/eliottcassidy2000/math/commit/a2c3b6794ad381eaae04ae261458ce73edc90c2a). |
