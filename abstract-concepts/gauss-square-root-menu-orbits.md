@@ -1,0 +1,3 @@
+# Square-root residue menu: from formal reflection orbit to physical walks
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/0673041cf31b2dc7d5f570d7e6032235eef2695e). For roots in nonempty residues A modulo m, g=gcd(m gcd(2a+m,2m), a²−b²). Every N≥25m² has exactly the components r↔a²−r mod g. Four reflections translate by 2m², two translate by 2sm+m², giving actual bounded walks and a gcd compiler; every later arrival can find an earlier root-neighbor. Quadratic scaling necessary. Unit menu g=8^[2|m]·3^[3|m]; N≥24 Hamilton cycles require ≥12 roots divisible by 2 or3. Odd roots alone retain four channels; roots 2 mod4 give17. Not a Hamiltonicity proof. Reuse for signed transport, modular edge banks, and explicit vs formal orbit closure.
