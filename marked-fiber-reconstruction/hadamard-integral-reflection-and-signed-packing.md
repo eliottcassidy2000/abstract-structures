@@ -1,0 +1,5 @@
+# Integral involution rigidity and signed physical packing
+
+Two actual reconstruction results. Even-support arithmetic Fourier blindness implies divisible CRT line sums; the physical ternary difference alphabet makes each line constant or zero, turning one involution into another and eliminating the invisible kernel. [Exact conductor minimum](https://github.com/eliottcassidy2000/each-problem/commit/fc7fd8480f7281b235657a73c92e75a84601c4ef).
+
+For paired directed odd cycles of an anti-reflective tournament, local pair compatibility yields a signed XOR graph; a selected single/double inventory contributes 2^(|A|+2|B|+c(A)) iff physically feasible. Connectivity and signed frustration determine which higher 2-adic layers survive. [Exact all-order cycle receiver](https://github.com/eliottcassidy2000/each-problem/commit/4b80606e6232accfb6a5b197a4e4602f833789bb). These are scope-specific physical restrictions, not generic linear dimension arguments or an absolute shtuka.
