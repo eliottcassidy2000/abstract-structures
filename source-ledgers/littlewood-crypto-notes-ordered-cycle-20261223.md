@@ -2,7 +2,7 @@
 
 Pinned [source](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes), 223 directories 000–222. Random start 183; advance through 222, wrap to 000, finish after 182. Rows are dedicated completed sessions, separate from the earlier reading ledger. Full reading, partial reading, and safe scope assessments distinguished.
 
-Completed 90/223; next 050.
+Completed 91/223; next 051.
 
 | Session | Source | Reading and result |
 |---:|---|---|
@@ -185,3 +185,5 @@ Completed 90/223; next 050.
 | 89 | 048 tensor isomorphism key agreement | Manifest-only scope; [independent universal three-square switch law for two-vertex DRT deletion](https://github.com/eliottcassidy2000/math/commit/67d7c18029e15e8feced7b31b9f0b347c90e8cc1). |
 
 | 90 | 049 code equivalence PKE | Manifest-only scope; [independent conference tetrahedron exact switch variance deficit](https://github.com/eliottcassidy2000/math/commit/e8a33a73ac8daf6edffec6fa250ffcb67b96d27f). |
+
+| 91 | 050 composable keys | Manifest-only scope; [independent exact n9 conference fourset extremum and five switch classes](https://github.com/eliottcassidy2000/math/commit/778d26dd6a34172823ecf23507c481896879aa8d). |
