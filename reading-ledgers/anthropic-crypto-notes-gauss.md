@@ -218,11 +218,11 @@ Source pinned release: [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github
 - 000208-polynomial-fourier-growth: inventory only; not read
 - 000209-or-probabilistic-degree-real: inventory only; not read
 - 000210-gowers-u4-polynomial-inverse: inventory only; not read
-- 000211-partition-rank-vs-analytic-rank: README read; proof pending
+- 000211-partition-rank-vs-analytic-rank: README and mathematical intro TeX read; full higher-order proof pending. New [exact matroid-flat named CRT rank](https://github.com/eliottcassidy2000/math/commit/4b3af1733c2fdc7531bc15d21c1f48807f411988).
 - 000212-weak-froberg-conjecture: inventory only; not read
 - 000213-additive-basis-conjecture-proof: inventory only; not read
 - 000214-list-1-2-3-conjecture: inventory only; not read
-- 000215-modulo-orientations-from-networks: README read; proof pending (peer independently read proof sections)
+- 000215-modulo-orientations-from-networks: README, intro, idea and complete interval theorem TeX proof read; other sections and Lean verification pending. New [pinned modular orientation proof](https://github.com/eliottcassidy2000/math/commit/d62a6cd09855cd2a59f7ba2b2f5c579ed7cb2e68).
 - 000216-cubic-bisection-tree-bound: inventory only; not read
 - 000217-hypercube-slicing-lower-bound: inventory only; not read
 - 000218-cube-essential-cover-size: inventory only; not read
@@ -230,3 +230,6 @@ Source pinned release: [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github
 - 000220-quantum-entropy-new-inequality: inventory only; not read
 - 000221-quantum-oracle-polynomial-speedup: inventory only; not read
 - 000222-security-games-against-vcvio: inventory only; not read
+
+### 00:59 UTC update
+Completed 000215 interval theorem exact proof (necessity via partition cuts, sufficiency via lattice minimum, tree marginal conductance and limit); applied to 3 arbitrary pins at n=2m and sharp strong orientation for n>=2m+2. Separately exact matching boundary uses named extrema and parity. 000211 mathematical introduction read; independent local budget derived via generic evaluation and flat counting, not a rerun of full general proof. Shared names across 2,3,5 primes give exact integral rank transition at d=5. Source-paper review remains separate from these new proofs.
