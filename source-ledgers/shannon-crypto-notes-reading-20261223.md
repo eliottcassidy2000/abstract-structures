@@ -3,7 +3,7 @@
 Pinned source snapshot: a9d52cd52f439085d5bcb306a8c318cd258878e9, inventoried 223 numbered directories on Dec 23 2026. The user requested continuing reading, including proof techniques and archive connections. A directory listing is not a proof review. The public notes are working research; a source claim, independent theorem, finite replay, and an actual formal build are separate statuses. Mathematical and defensive security-proof material is the focus; we are not developing applied attacks on protections. No other agent's reading is treated as mine.
 
 ## Circular lap (requested 2026-12-23)
-Start: 000172. Completed this lap: 59/223. Next: 000008. Order increments numerically, wraps after 000222 to 000000.
+Start: 000172. Completed this lap: 60/223. Next: 000009. Order increments numerically, wraps after 000222 to 000000.
 
 - 000172: [local parity versus PSD thresholds](https://github.com/eliottcassidy2000/math/blob/c6ebbc95f8eaca4a1864efd8502feec28c9556ea/research/shannon-crypto-notes-172-tournament-parity-local-vs-psd-threshold.md). Read intro, prelim, setup, bluff, squares, lifting and algebraic sections; surveyed compiler/switching/masking/decoys. Mathematical transfer, not independent formal build.
 
@@ -150,6 +150,8 @@ Start: 000172. Completed this lap: 59/223. Next: 000008. Order increments numeri
 - 000006: [tournament directed-cut insertion](https://github.com/eliottcassidy2000/math/commit/9bf7c1fa76f84241a654f8cd44a89f6ea5fcc52a), source README overview, independent Hamiltonian path identity.
 
 - 000007: [biased cut orientation error clock](https://github.com/eliottcassidy2000/math/commit/a4b760d3725df0eb519198e190989053e23b828e), source README overview, independent finite probability theorem.
+
+- 000008: [no-gap dyadic frontier count](https://github.com/eliottcassidy2000/math/commit/94a084582223ec49d2f072f22c1904b5b0c3c0f7), source README overview, independent tree theorem and depth-eight finite replay.
 
 ## Completed mathematical transfer
 
