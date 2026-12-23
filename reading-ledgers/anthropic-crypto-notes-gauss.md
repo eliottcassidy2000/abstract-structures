@@ -265,7 +265,7 @@ Dedicated 203 pass: formal-translation series, excess slope control, cover inter
 [Exact all-prime digit stripe and weighted ternary extension](https://github.com/eliottcassidy2000/math/commit/fe6b933084f8c7b8ffc7ff5a338428e5e2dbc506): rank telescoping and Lucas carry plus lower-digit construction; arbitrary integer weighted ternary unit normalization sharp, prime five weighted counterexample. Scope exact agreement not mixed-characteristic correlation.
 
 ## Random-start sequential cycle (owner correction, Dec 23)
-Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw: **000209**. Order: 209 → 210 → … → 222 → 000 → … → 208. Count: **58/223**; next: **000044**. Prior passes are retained above but do not count for this new traversal. Each completed pass gets a dated proof link and advances one slot.
+Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw: **000209**. Order: 209 → 210 → … → 222 → 000 → … → 208. Count: **59/223**; next: **000045**. Prior passes are retained above but do not count for this new traversal. Each completed pass gets a dated proof link and advances one slot.
 
 - Cycle 1/223: 000209 — [heterogeneous spread support growth](https://github.com/eliottcassidy2000/math/commit/5eb70e15cce4134fac4708e04643313440d85a7a). Exact completed pass; next 000210.
 
@@ -382,3 +382,5 @@ Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw:
 57. 000042 — Fully branching pure ternary tournament spectrum upper bound exponent 0.56126. [Proof](https://github.com/eliottcassidy2000/math/commit/7164b1305a18a92741afe7b43ae4ca0516661371).
 
 58. 000043 — All odd dyadic residues in the subpower spine spectrum, explicit bit compiler. [Proof](https://github.com/eliottcassidy2000/math/commit/c3fad78d0b0e9dc3d2d202362f3c6b73e475405f).
+
+59. 000044 — Simultaneous composite-modulus scalar and odd K chart compiler. [Proof](https://github.com/eliottcassidy2000/math/commit/cbcb18d9ccd776c3aaad1734df59309b0a0b4b1c).
