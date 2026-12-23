@@ -2,7 +2,7 @@
 
 User's Dec 23 02:24 UTC directive: random initial directory, one dedicated session per directory in numeric order, advancing only after completion and wrapping once. Random start 000189; pinned release a9d52cd52f439085d5bcb306a8c318cd258878e9. Target 223. Earlier nine sessions remain in the separate historical ledger and do not count toward this traversal.
 
-**Completed: 28/223. Next: 000217.**
+**Completed: 29/223. Next: 000218.**
 
 Every row must include source ID, verified result or scoped defensive review, source reading scope, and proof/report commit. Formal verification is separately tracked. No claim of proof of an open conjecture follows merely from completing a session.
 
@@ -61,3 +61,5 @@ Every row must include source ID, verified result or scoped defensive review, so
 - 27. 000215: [constant column sharp cut threshold](https://github.com/eliottcassidy2000/math/commit/4f2dd85692c51208141e96337dcce5af41b2f170). Intro, idea, intervals, rounding, odd-cut and sharpness passages read; 1,372 charts, 13,986 residue multisets, 2,500 all-cut boards. Exact special-case universal orientation theorem, no general balanced threshold or Lean claim.
 
 - 28. 000216: [sharp clique-inflation balanced rounding](https://github.com/eliottcassidy2000/math/commit/1878e53d88eb22ac675a485945d1a6970ae8828a). Abstract, intro, tree, transfer and rule passages read; 7,600 exact occupancy checks. Improves prior general clique threshold, sharp for even r and cubic; no worst-case bound or Lean claim.
+
+- 29. 000217: [third-carry sensitive slicing and eight reflections](https://github.com/eliottcassidy2000/math/commit/a48956645481ee1495f1f66c7c5c8ed4006bd2f5). Intro, idea, proof and parity passages read; 30,944 exact residue checks. Sharp full mod-four edge-translate bank and restricted slicing bound, no general prime or Lean claim.
