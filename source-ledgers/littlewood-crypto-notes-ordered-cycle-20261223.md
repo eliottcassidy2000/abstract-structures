@@ -2,7 +2,7 @@
 
 Pinned [source](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes), 223 directories 000–222. Random start 183; advance through 222, wrap to 000, finish after 182. Rows are dedicated completed sessions, separate from the earlier reading ledger. Full reading, partial reading, and safe scope assessments distinguished.
 
-Completed 92/223; next 052.
+Completed 93/223; next 053.
 
 | Session | Source | Reading and result |
 |---:|---|---|
@@ -189,3 +189,5 @@ Completed 92/223; next 052.
 | 91 | 050 composable keys | Manifest-only scope; [independent exact n9 conference fourset extremum and five switch classes](https://github.com/eliottcassidy2000/math/commit/778d26dd6a34172823ecf23507c481896879aa8d). |
 
 | 92 | 051 symmetric actions | Manifest-only scope; [independent even-order variance floor and two extremal n10 switch classes](https://github.com/eliottcassidy2000/math/commit/0bf4a8559f2fc7f994acb8246b94d840103c15e1). |
+
+| 93 | 052 one-way actions | Manifest-only scope; [independent pentagon Gram obstruction and unique extremal n11/12 classes](https://github.com/eliottcassidy2000/math/commit/8b7b7832cd8e002d0c55e702de5d945d2d928e06). |
