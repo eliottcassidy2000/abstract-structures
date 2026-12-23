@@ -1,0 +1,3 @@
+# Mixed-port gluing at every primary depth
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/d016147152963f5849dfd8399f22528727a47), extending S102. For a skew interior A and mixed columns U, use H=ker A, L={z:Uz∈im A}, J=UᵀH=L^⊥ over Z/p^s. Choose Ax_z=−Uz. The form B_L(w,z)=wᵀ(Dz−Uᵀx_z) is well-defined alternating on L even when L is nonfree or A singular. The full glued kernel count is |H|·|rad B_L|/|J|. Successive p-power depths give the entire Smith list. A rational Schur response is sufficient at good primes only; at bad primes preserve the legal port module and lift fiber. This is an exact local interface, not a global shtuka.
