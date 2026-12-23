@@ -2,8 +2,8 @@
 
 Random starting index sampled uniformly with Math.random(): **120**. Release a9d52cd52f439085d5bcb306a8c318cd258878e9; indices 0–222. Each completed session increments count and advances modulo 223. Prior seven sessions remain in the historical [ledger](weil-crypto-notes-coverage-20261223.md), not counted in this fresh ordered pass.
 
-Completed in cycle: **37/223**.
-Next index: **157**.
+Completed in cycle: **38/223**.
+Next index: **158**.
 Start: 120. End after 119, returning to 120. No skipping, including previously reviewed indices. No full proof audit or formal verification implied by one session.
 
 ## Completed sessions
@@ -81,3 +81,5 @@ Start: 120. End after 119, returning to 120. No skipping, including previously r
 36. 155, 2026-12-23: [ordered cycle membership trellis width and cost](https://github.com/eliottcassidy2000/math/commit/4d02b8adf68667447bde8f8067f44096f8939679). Introduction branching-program resource theme; exact restricted layered order states/transitions and complete-graph width, 2,131,016 subset-DP states n3…7. No unrestricted branching program lower bound or source audit/Lean build.
 
 37. 156, 2026-12-23: [central two-shore parity verifier](https://github.com/eliottcassidy2000/math/commit/b37ba3b8f92ffe4d09057e47f0686e865163a064). Intro randomized checking theme; exact Krawtchouk two-central-size minimax and odd-order central contrast, 1,272 exact rational comparisons. No MA circuit result or arbitrary-budget optimum, source audit or Lean build.
+
+38. 157, 2026-12-23: [skew tournament marked-port rank and mod3 rigidity](https://github.com/eliottcassidy2000/math/commit/947930db77aadb8035c8ad925eabdd829c880526). Intro rank rigidity theme; exact recursive alternating port rank and paired-reversal tariff k≤floor(n/3), 4,500 modular and 8,589 reversal controls. No unrestricted Valiant rigidity or source audit/Lean build.
