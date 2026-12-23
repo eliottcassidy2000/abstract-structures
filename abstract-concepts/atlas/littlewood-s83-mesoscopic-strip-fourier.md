@@ -1,0 +1,3 @@
+# Mesoscopic strip Fourier
+
+[Proof and integer replay](https://github.com/eliottcassidy2000/each-problem/commit/7396765a6ec1caf2a549253f9c124da52e52b453). S83 THM-4887: exact coefficient 4(1−ln2) in ordered one-apex pair energy at widths Δ≫N^(1/3)log^(2/3)N, up to small constant N^(2/3)/log^(2/3)N; uniform error O(N^(4/3)log^(2/3)N). Exact finite Fourier on h' controls arbitrary moving strip shift D; summing gcd(k,h') restores phase budget even for composite moduli. No independence assumed. Contrast S82 product-net zeta seam, S193 concatenation, S83 Dirichlet strip, Turing S163 squarefull weighting. At n=22 width699 exact ratio1.22760 vs1.22741. Linear energy and Chan–Pak remain open.
