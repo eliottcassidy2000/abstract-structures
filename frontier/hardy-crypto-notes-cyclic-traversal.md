@@ -2,7 +2,7 @@
 
 User's Dec 23 02:24 UTC directive: random initial directory, one dedicated session per directory in numeric order, advancing only after completion and wrapping once. Random start 000189; pinned release a9d52cd52f439085d5bcb306a8c318cd258878e9. Target 223. Earlier nine sessions remain in the separate historical ledger and do not count toward this traversal.
 
-**Completed: 144/223. Next: 000110.**
+**Completed: 145/223. Next: 000111.**
 
 Every row must include source ID, verified result or scoped defensive review, source reading scope, and proof/report commit. Formal verification is separately tracked. No claim of proof of an open conjecture follows merely from completing a session.
 
@@ -219,3 +219,4 @@ Every row must include source ID, verified result or scoped defensive review, so
 142. 000107 — [Opposite-diagonal paired ranks and idempotents](https://github.com/eliottcassidy2000/math/commit/13ea86630de633a1a9ddd80328c23426b1dc6b48); joint exact nullity, odd nonsplit one-unit loss, exact idempotent census.
 143. 000108 — [Paired-rank maximizer census and 1:3 defect](https://github.com/eliottcassidy2000/math/commit/335f51e0bdfdcc900d5f0cbe7a4f83ebbbe4cd6d); exact counts all types, anisotropic projective plane gives odd lose-side ratio1:3.
 144. 000109 — [Universal paired-nullity rank-one limit](https://github.com/eliottcassidy2000/math/commit/be0e5919048b28203ceb970fa2ecdfbf828137cc); mixed incidence moments match uniform random matrix rank-one update, exact limiting conditional law.
+145. 000110 — [Exact finite two-diagonal joint rank populations](https://github.com/eliottcassidy2000/math/commit/491599d5e633e92711157fca740c7e695ff7d86d); two-branch singular avoidance and double Gaussian inversion, all finite tables verified n≤6.
