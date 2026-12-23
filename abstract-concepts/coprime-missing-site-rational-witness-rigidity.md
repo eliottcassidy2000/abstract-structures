@@ -1,0 +1,2 @@
+# Coprime deletion rigidity
+At threshold1/n, remove one unit residue r from AP {1..n−1} and replace by w≥n. A one-sided safe interval at a/n, a=r^-1, forces strict-null w=n+r and n/3≤r<n/2. For r≥3 pick s=−2n mod r, Q=n+r+s<2n, b=r^-1 mod Q; all actual speeds miss residues 0,±1, so strict witness. Only n5,r2,w7 remains. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/ef5374fc4a9dbf5131e6c3fe57b611a310893bbe).
