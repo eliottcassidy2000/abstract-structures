@@ -2,7 +2,7 @@
 
 User's Dec 23 02:24 UTC directive: random initial directory, one dedicated session per directory in numeric order, advancing only after completion and wrapping once. Random start 000189; pinned release a9d52cd52f439085d5bcb306a8c318cd258878e9. Target 223. Earlier nine sessions remain in the separate historical ledger and do not count toward this traversal.
 
-**Completed: 35/223. Next: 000001.**
+**Completed: 36/223. Next: 000002.**
 
 Every row must include source ID, verified result or scoped defensive review, source reading scope, and proof/report commit. Formal verification is separately tracked. No claim of proof of an open conjecture follows merely from completing a session.
 
@@ -75,3 +75,5 @@ Every row must include source ID, verified result or scoped defensive review, so
 - 34. 000222: [sign-run moment equivalence horizon](https://github.com/eliottcassidy2000/math/commit/0db830834b852f8ebb677ed16e4910b29c05e52a). README and verification scope only; independent mathematical mixture equivalence. 1,004 sign patterns and 8,270 integer interpolation vectors. Final numbered directory before wrap; next 000000. No security-game development or Lean claim.
 
 - 35. 000000: [cyclic visit-register fibers](https://github.com/eliottcassidy2000/math/commit/f15d83b3e04fba86586f5afe49dff2a9d16e3742). README disclaimer read; exact count, kernel, Smith factors, 170,163 occupancy vectors and 144,181 fibers. Independent mathematics of cyclic research sessions.
+
+- 36. 000001: [threshold exchange Smith quotient](https://github.com/eliottcassidy2000/math/commit/367263559833b081b884ff706973d9f44629e489). Source opening and scope only; exact matroid basis-family integer quotient, arbitrary torsion from two individually saturated banks; 7,500 finite field checks. Independent math, no cryptanalytic methods.
