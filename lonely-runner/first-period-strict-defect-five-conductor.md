@@ -1,0 +1,3 @@
+# First-period strict conductor
+For a=2h, k speeds all ≥s, if a common strict core interval has width L and sL≥m integer, then choose m periods of smallest speed. Sum bad measure ≤[ka m+(k−1)a(1−a)]/s. If m(1−ka)>(k−1)a(1−a), a strict good time survives. Necessary failure bound s≤ceil(m/L)−1. At h3/40 use m=3 for k5, m1 for k4; k≤3 use individual envelope strict cap floor(ka/L). Exact exhaustive interval branch tree all 1287 8-subsets of [13], five distinct speeds>13, 3,106,892 nonroot nodes, zero failures. Thus every defect-five 13-speed set has M>3/40, improving archive 3/41. Not unrestricted LRC(14).
+[Proof and exact runnable certificate](https://github.com/eliottcassidy2000/each-problem/commit/c5e938c7a3ace6220ce88e2e1b9e9941a992bf2b).
