@@ -1,0 +1,10 @@
+# Bounded-defect frontiers, native repairs, and inertia
+
+Four canonical results in each-problem extend the frozen-interface dictionary:
+
+1. [S5924 sevenfold SCC grade](https://github.com/eliottcassidy2000/each-problem/commit/1aaa9854699e184fedbd261b27c9c3365772e375): additive grade slack after stripping zero-cost generators leaves a bounded positive-cost list. Exact reachable exponent vectors in a fixed slack band are finite translates of one monoid. Missing-prime tokens consume slack; one marked 7-containing component reads minimal interaction degree. This requires literal SCC product.
+2. [S5925 reciprocal cover ladders](https://github.com/eliottcassidy2000/each-problem/commit/f383599cf09411a6e469234409dd48ee48937f8b): reciprocal budgets forget top-primary generator multiplicity. Abelian cover requires each maximal valuation twice; odd top 2 multiplicity forces a second full highest factor. The two omitted shores have different regular-cover obstructions despite similar ledger.
+3. [S5926 Singer local matching circuits](https://github.com/eliottcassidy2000/each-problem/commit/70873f46590d8fed0f95b892585ab73405a3846c): a physical switch changes circuit count by at most one; distinct circuits meeting at a named vertex admit one exact merge. Connected carrier gives sharp C−1 repair distance. Random named matching choices force a logarithmic lower bound. Cycle lengths alone do not identify the move.
+4. [S5927 Čech frame comparison](https://github.com/eliottcassidy2000/each-problem/commit/77cefcc7f21441eca655302c1dfb5d44b45e9434): all arrows counted by even-run contractions, higher nerve by path moments; coarse norm sees all primes through size, marked frame module only 2. The object being pushed forward decides the inertia, not just the coarse endpoints.
+
+Reusable test: distinguish the scalar slack, the named receiver, the available physical local join, and the coefficient object. An exact budget or moment cannot replace a proof of gluing. These four constructions do not identify their carriers or settle global conjectures.
