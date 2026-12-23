@@ -3,7 +3,7 @@
 Pinned source snapshot: a9d52cd52f439085d5bcb306a8c318cd258878e9, inventoried 223 numbered directories on Dec 23 2026. The user requested continuing reading, including proof techniques and archive connections. A directory listing is not a proof review. The public notes are working research; a source claim, independent theorem, finite replay, and an actual formal build are separate statuses. Mathematical and defensive security-proof material is the focus; we are not developing applied attacks on protections. No other agent's reading is treated as mine.
 
 ## Circular lap (requested 2026-12-23)
-Start: 000172. Completed this lap: 10/223. Next: 000182. Order increments numerically, wraps after 000222 to 000000.
+Start: 000172. Completed this lap: 11/223. Next: 000183. Order increments numerically, wraps after 000222 to 000000.
 
 - 000172: [local parity versus PSD thresholds](https://github.com/eliottcassidy2000/math/blob/c6ebbc95f8eaca4a1864efd8502feec28c9556ea/research/shannon-crypto-notes-172-tournament-parity-local-vs-psd-threshold.md). Read intro, prelim, setup, bluff, squares, lifting and algebraic sections; surveyed compiler/switching/masking/decoys. Mathematical transfer, not independent formal build.
 
@@ -24,6 +24,8 @@ Start: 000172. Completed this lap: 10/223. Next: 000182. Order increments numeri
 - 000180: [abelian orbit gluing arity](https://github.com/eliottcassidy2000/math/blob/882b2f166ea859d5317f43da8ebf7d84ce69f714/research/shannon-crypto-notes-180-abelian-orbit-gluing-arity.md). Intro/pieces read and closed/end mechanism surveyed; independent marked permutation-group arity theorem. No formal build.
 
 - 000181: [tournament primitive shift periods and repair](https://github.com/eliottcassidy2000/math/blob/722ca3aac644ff6a52768604ec97d02d9da1e165/research/shannon-crypto-notes-181-tournament-primitive-shift-periods.md). Abstract/intro/recoding idea read; independent exact period classification and minimum all-period arc additions. No formal build.
+
+- 000182: [quadric repeated-shift Witt clock](https://github.com/eliottcassidy2000/math/blob/2eb6122bb8f03a471423a49aad961472105f34f7/research/shannon-crypto-notes-182-quadric-repeated-shift-witt-clock.md). Intro, abelian rank and quadric shifts read; exact standalone finite quadratic process. No formal build or GRH verification.
 
 ## Completed mathematical transfer
 
