@@ -3,7 +3,7 @@
 Pinned source snapshot: a9d52cd52f439085d5bcb306a8c318cd258878e9, inventoried 223 numbered directories on Dec 23 2026. The user requested continuing reading, including proof techniques and archive connections. A directory listing is not a proof review. The public notes are working research; a source claim, independent theorem, finite replay, and an actual formal build are separate statuses. Mathematical and defensive security-proof material is the focus; we are not developing applied attacks on protections. No other agent's reading is treated as mine.
 
 ## Circular lap (requested 2026-12-23)
-Start: 000172. Completed this lap: 54/223. Next: 000003. Order increments numerically, wraps after 000222 to 000000.
+Start: 000172. Completed this lap: 55/223. Next: 000004. Order increments numerically, wraps after 000222 to 000000.
 
 - 000172: [local parity versus PSD thresholds](https://github.com/eliottcassidy2000/math/blob/c6ebbc95f8eaca4a1864efd8502feec28c9556ea/research/shannon-crypto-notes-172-tournament-parity-local-vs-psd-threshold.md). Read intro, prelim, setup, bluff, squares, lifting and algebraic sections; surveyed compiler/switching/masking/decoys. Mathematical transfer, not independent formal build.
 
@@ -140,6 +140,8 @@ Start: 000172. Completed this lap: 54/223. Next: 000003. Order increments numeri
 - 000001: [anchored quorum overlap](https://github.com/eliottcassidy2000/math/commit/f9d6ff58f271fa061564be89d10be573d2bd66ef), source README overview and independent extremal set theorem.
 
 - 000002: [elliptic tangent leave cycles](https://github.com/eliottcassidy2000/math/commit/df7d13aa5bf05d2dbdc747f929b4aeac174899f7), source README overview, independent group geometry.
+
+- 000003: [robust parallel chain scheduling](https://github.com/eliottcassidy2000/math/commit/71a184b5d3d831bd8a99ad67ca9407c0bb33bbca), source README overview, independent cut theorem.
 
 ## Completed mathematical transfer
 
