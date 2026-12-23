@@ -2,7 +2,7 @@
 
 Pinned [source](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes), 223 directories 000–222. Random start 183; advance through 222, wrap to 000, finish after 182. Rows are dedicated completed sessions, separate from the earlier reading ledger. Full reading, partial reading, and safe scope assessments distinguished.
 
-Completed 75/223; next 035.
+Completed 76/223; next 036.
 
 | Session | Source | Reading and result |
 |---:|---|---|
@@ -155,3 +155,5 @@ Completed 75/223; next 035.
 | 74 | 033 small obfuscator | Manifest-only scope; [independent complete exterior prime-cycle torsion census](https://github.com/eliottcassidy2000/math/commit/13eb116dfff53c066177e7b7608aeb4ccb8f9015). |
 
 | 75 | 034 three-XOR PKE | Manifest-only scope; [independent first prime-power exterior height transfer](https://github.com/eliottcassidy2000/math/commit/21a0e38c74f3f0f7db2bd837ae15cd364fb02268). |
+
+| 76 | 035 sparse LPN search-to-decision | Manifest-only scope; [independent second exterior height breakpoint and pair incidence](https://github.com/eliottcassidy2000/math/commit/5e7a267f04ca93d7460d5e7fb02f9c450d57eefe). |
