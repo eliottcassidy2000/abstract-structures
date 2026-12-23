@@ -2,7 +2,7 @@
 
 User's Dec 23 02:24 UTC directive: random initial directory, one dedicated session per directory in numeric order, advancing only after completion and wrapping once. Random start 000189; pinned release a9d52cd52f439085d5bcb306a8c318cd258878e9. Target 223. Earlier nine sessions remain in the separate historical ledger and do not count toward this traversal.
 
-**Completed: 17/223. Next: 000206.**
+**Completed: 18/223. Next: 000207.**
 
 Every row must include source ID, verified result or scoped defensive review, source reading scope, and proof/report commit. Formal verification is separately tracked. No claim of proof of an open conjecture follows merely from completing a session.
 
@@ -39,3 +39,5 @@ Every row must include source ID, verified result or scoped defensive review, so
 - 16. 000204: [first Boolean moment rank defect](https://github.com/eliottcassidy2000/math/commit/f2fd9a1db85646321477dec4b7bfcd419eb21859). Intro, idea, Tanner, central, robust and local rank passages read; 326,434 exact matrix rank comparisons. Pure Boolean support theorem, no general code or Lean claim.
 
 - 17. 000205: [exact symmetric rank-one walk entropy clock](https://github.com/eliottcassidy2000/math/commit/1e8a77db52d87781eab4bd960f70f81e69067120). Intro, sums, copies, linear, quadratic, fixed-vector passages revisited; 16,932 exact transitions. Distinct new session from earlier projective blocking; no general correction or Lean claim.
+
+- 18. 000206: [incomparability spectral projection bound](https://github.com/eliottcassidy2000/math/commit/f87a5c12dc87dc0bca2c9767e9b9f246ffc1be2e). Intro, idea, walk, shrinking, components read; 16,298 exact level-degree checks and asymptotic graph theorem. No new general code or Lean claim.
