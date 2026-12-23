@@ -3,7 +3,7 @@
 Pinned source snapshot: a9d52cd52f439085d5bcb306a8c318cd258878e9, inventoried 223 numbered directories on Dec 23 2026. The user requested continuing reading, including proof techniques and archive connections. A directory listing is not a proof review. The public notes are working research; a source claim, independent theorem, finite replay, and an actual formal build are separate statuses. Mathematical and defensive security-proof material is the focus; we are not developing applied attacks on protections. No other agent's reading is treated as mine.
 
 ## Circular lap (requested 2026-12-23)
-Start: 000172. Completed this lap: 95/223. Next: 000044. Order increments numerically, wraps after 000222 to 000000.
+Start: 000172. Completed this lap: 96/223. Next: 000045. Order increments numerically, wraps after 000222 to 000000.
 
 - 000172: [local parity versus PSD thresholds](https://github.com/eliottcassidy2000/math/blob/c6ebbc95f8eaca4a1864efd8502feec28c9556ea/research/shannon-crypto-notes-172-tournament-parity-local-vs-psd-threshold.md). Read intro, prelim, setup, bluff, squares, lifting and algebraic sections; surveyed compiler/switching/masking/decoys. Mathematical transfer, not independent formal build.
 
@@ -222,6 +222,8 @@ Start: 000172. Completed this lap: 95/223. Next: 000044. Order increments numeri
 - 000042: [Pascal mod6 two-rail census](https://github.com/eliottcassidy2000/math/commit/9ef4adc3b0f6aedeaad8c22cf239ecb38eae4bf2), source README overview, independent binomial CRT theorem.
 
 - 000043: [conditional categorical overlap histogram](https://github.com/eliottcassidy2000/math/commit/6f1207ed4bf71a87b29a385c5ded3606bbf7f873), source README overview, independent exact finite probability identity.
+
+- 000044: [biased dyadic Rule90 run law](https://github.com/eliottcassidy2000/math/commit/37c087802df0dd3b93e8a991b23b8993bbdbaf35), source README overview, independent public linear CA probability theorem.
 
 ## Completed mathematical transfer
 
