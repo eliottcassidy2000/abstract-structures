@@ -2,8 +2,8 @@
 
 Random starting index sampled uniformly with Math.random(): **120**. Release a9d52cd52f439085d5bcb306a8c318cd258878e9; indices 0–222. Each completed session increments count and advances modulo 223. Prior seven sessions remain in the historical [ledger](weil-crypto-notes-coverage-20261223.md), not counted in this fresh ordered pass.
 
-Completed in cycle: **94/223**.
-Next index: **214**.
+Completed in cycle: **95/223**.
+Next index: **215**.
 Start: 120. End after 119, returning to 120. No skipping, including previously reviewed indices. No full proof audit or formal verification implied by one session.
 
 ## Completed sessions
@@ -158,3 +158,4 @@ Start: 120. End after 119, returning to 120. No skipping, including previously r
 92. 211, 2026-12-23: [six-axis alternating analytic/partition rank census](https://github.com/eliottcassidy2000/math/commit/26091c6ecf984b4069371f569d14f1f7a346b8c6). Read pinned README; all 1,048,576 exterior forms via orbit closure, exact contraction profiles, analytic proof all radical-free types have partition rank six, full subspace-budget replay. Not general partition theorem.
 93. 212, 2026-12-23: [sharp sparse irregular graph Hilbert minimum](https://github.com/eliottcassidy2000/math/commit/39f487f99088d4bae75ef2e5431e274b7aac4f39). Read pinned README; exact all-degree min for degree-two graphs at fixed n,m, cubic min for arbitrary sparse graphs, 10652 controls. No generic Fröberg attainment.
 94. 213, 2026-12-23: [composite basis Fourier envelope and mod6 equality](https://github.com/eliottcassidy2000/math/commit/2c313a9d9147e6d5835df8bf7a0cab0b54aa51b2). Read pinned README; sharp envelope and logarithmic composite coverage, mod6 equality classified, 288 controls. Constant-count composite conjecture open.
+95. 214, 2026-12-23: [unsigned cycle two-list holonomy](https://github.com/eliottcassidy2000/math/commit/38cbb37c9e985d8ff6577b5bee56380b75acd33f). Read pinned README; exact characteristic-zero/odd mod-four and characteristic-two twist criterion for cycles, 24000 checks. Not general unsigned list theorem.
