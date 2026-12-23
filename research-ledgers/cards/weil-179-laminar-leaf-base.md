@@ -1,0 +1,3 @@
+# Laminar leaf base polynomial
+
+[Proof](https://github.com/eliottcassidy2000/math/commit/e353f5e38c8833b9f33c44a5d2934e94dcbf61f3). For nested rooted symmetry with independent child groups, identical nonrigid children contribute F^m, rigid children H^m+mH^(m−1), H=(1+x)^s−1. Cyclic ternary tree vs full sibling permutations needs 3^(h−1) vs 2·3^(h−1) marks, but same minimum-bank multiplicity. General local subgroup formula sums over pointwise bases. Archive: moving-center JC root tubes, ternary midpoint integral seam, square-sum Chan–Pak absorber tree; contrast A5 wedge additive repair. Abstract symmetry only.
