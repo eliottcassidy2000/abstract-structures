@@ -1,0 +1,7 @@
+# Integral five-leg universality with zero pair defect
+
+Any pair A,B of m-square integer matrices is encoded by five named complementary rank-8m lattices whose every pair sums unimodularly. The four fixed 2-square diagonal marks have pairwise resultant ±4; a common identity chain forces one conjugator, and the two skipped blocks record A,B. Two marks differ by −2E12, so the common commutant reduces to the scalar shore over every 2-torsion-free ring. Named isomorphism and automorphism group recover the input pair exactly. Pairwise determinant-zero budgets are therefore compatible with arbitrary joint operator data; the dyadic residue may lose the cancellation even though Z_2 retains it.
+
+The binary counting upper bound 2^d+1 for pairwise complementary rank-d integral charts is sharp for d=1,2,3,4: explicit ±1/0 matrix lifts of the field spreads give 3,5,9,17 charts, with every pair an integral direct sum, no exceptional primes. The golden matrix gives rank two; noncommuting marked lifts give three and four.
+
+[Proof, matrices and replay](https://github.com/eliottcassidy2000/math/commit/61cb389cff3f850aaad099525717de6dfcaa0ac4). Compare [Catalan cross-ratio](catalan-cross-ratio-twin-sandwich.md), [fixed precision read](binary-grassmann-precision-reversals-binomial-dominance.md), [delayed Schur reserve](delayed-schur-signed-phase-rectangle.md), [quadratic mixed-rank atlas](quadratic-mixed-rank-marginals-and-joint-comparison.md). These are integral algebraic transport results; not a construction of absolute shtukas.
