@@ -2,7 +2,7 @@
 
 Pinned [source](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes), 223 directories 000–222. Random start 183; advance through 222, wrap to 000, finish after 182. Rows are dedicated completed sessions, separate from the earlier reading ledger. Full reading, partial reading, and safe scope assessments distinguished.
 
-Completed 127/223; next 087.
+Completed 128/223; next 088.
 
 | Session | Source | Reading and result |
 |---:|---|---|
@@ -259,3 +259,5 @@ Completed 127/223; next 087.
 | 126 | 085 no key agreement from garbling | Manifest-only scope; [independent all-prime Newton valuation Mersenne braid](https://github.com/eliottcassidy2000/math/commit/af732063c48d36b15c937ad0d755c8a57a822ab9). |
 
 | 127 | 086 one quantum party | Manifest-only scope; [independent marked residue breaks Mersenne Newton braid](https://github.com/eliottcassidy2000/math/commit/d9816569ec7ab81c390fc4cf4f0f06d6db32e778). |
+
+| 128 | 087 PKE from RO needs quantum key | Manifest-only scope; [independent composite shore rigidity of Mersenne Newton braid](https://github.com/eliottcassidy2000/math/commit/c5f6cc82ec4d853900d41d61fe24ae2c59da5f2c). |
