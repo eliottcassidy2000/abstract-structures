@@ -1,0 +1,3 @@
+# Opposed tight phase certificate
+
+Carrier: positive integer relative speeds and closed threshold 1/N, N≥3. Operation: choose opposed tight speed pair v,w, d|gcd(v,w), Nd|v+w, v/d unit mod N; q=Nd, a reduced with a(v/d)=±1 mod N. Check all integer residue inequalities. Exact inverse: every isolated safe point and only such points arise. Thus q≤2Vmax, pairwise-coprime case q=N; if unit-residue class missing and no speed multiple of N, strict interval exists. Preserves named endpoint signs; cannot derive positive measure or existence. [Proof and 6,138 checks](https://github.com/eliottcassidy2000/each-problem/commit/e55e40eb38f94aed8389392b9bd35ca92352bbb2). Separate exact closed consumer of source minReach from unproved supply.
