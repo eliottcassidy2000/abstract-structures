@@ -2,8 +2,8 @@
 
 Random starting index sampled uniformly with Math.random(): **120**. Release a9d52cd52f439085d5bcb306a8c318cd258878e9; indices 0–222. Each completed session increments count and advances modulo 223. Prior seven sessions remain in the historical [ledger](weil-crypto-notes-coverage-20261223.md), not counted in this fresh ordered pass.
 
-Completed in cycle: **136/223**.
-Next index: **33**.
+Completed in cycle: **137/223**.
+Next index: **34**.
 Start: 120. End after 119, returning to 120. No skipping, including previously reviewed indices. No full proof audit or formal verification implied by one session.
 
 ## Completed sessions
@@ -200,3 +200,4 @@ Start: 120. End after 119, returning to 120. No skipping, including previously r
 134. 30, 2026-12-23: [five-word and all-degree box barrier](https://github.com/eliottcassidy2000/math/commit/4ad0b65447c15a01470f4ccbb62c55aa05bdddd2). Pinned heading; 1024 graph reconstructions, 85,154 five-set exact checks; atlas indexed.
 135. 31, 2026-12-23: [six-word K3,3 maximal marginal fiber](https://github.com/eliottcassidy2000/math/commit/d78051951db5f96615b3cd52714ec864db734275). Pinned heading; 906192 six-subset counts, one 160-fiber signed orbit, 3840 transformations; atlas indexed.
 136. 32, 2026-12-23: [universal six-word indicator compression](https://github.com/eliottcassidy2000/math/commit/4327a1025c487bc39807f48e4d1625a099ce3a1a). Pinned heading; arbitrary-alphabet basis proof, 64 exact affine lift checks, nine partitions; atlas indexed.
+137. 33, 2026-12-23: [third-marginal K3,3 read budgets](https://github.com/eliottcassidy2000/math/commit/2b33e1318c970ebe71f09c1a172e14acf4fc3470). Pinned heading; exact partition census, 511 fixed banks, 3604 one-error adaptive states; atlas indexed.
