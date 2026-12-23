@@ -1,0 +1,3 @@
+# Dyadic seam slope prefix and integral cosets
+
+Normalize (H,S,R)=(H,0,2D) first. Each nonsingular physical plane map B gives F(t)=(c+dt)/(a+bt), t=D/H, an exact 2-adic similarity with image center c/a and depth v2(det B). Prefix cover is exact and composes by adding precision. Actual tournaments give minimum maximum order4 with 3 letters (depths 2,2,1), and order5 with 2 letters (1,1). Odd Smith factors and real slope legality remain: integral image density 7/15 or 2/3. Check each real cone cell against the union of adjugate congruences modulo the determinant lcm. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/b4e316b7672b5dd6c391af8362c1fb46a19811c8).
