@@ -1,0 +1,3 @@
+# Dyadic permutation prefix collision footprint
+
+For a permutation of N=2^n marked dots, a transposition changes 4dx·dy dyadic scalar rectangle counts, or (2dx−1)(2dy−1) parent tables, where d is differing-prefix depth. Sum over unordered pairs is minimized exactly by binary (0,n,2)-net permutations (count 2^(nN/2)); maximized exactly by rooted binary tree isometries (count 2^(N−1)). Explicit sums via prefix collision counts and Cauchy–Schwarz. For random π mean scalar footprint differs from minimum by O(n²/N), maximum−minimum→8. [Proof](https://github.com/eliottcassidy2000/math/commit/3095a775d3e66179227bff72ea404dfd190a5d5b); source 127 pure dyadic count grid. Standalone hierarchy metric, no cryptographic or key manipulation claim.
