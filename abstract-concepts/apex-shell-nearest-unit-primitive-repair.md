@@ -1,0 +1,2 @@
+# Opposite binding residues → minimal labels → primitive repair
+At time a/(nh), opposite level-1/n binders have least positive labels h u and h(n-u), u=a^-1 mod n. Every n>=4,h>=2 admits a safe primitive completion at exact height h max(u,n-u): half the symmetric safe residues supply n-1 sites, and the inverse image of h+1 contributes one coprime-to-h label. Möbius inversion counts all marked-phase rows. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/a22808a59163818fc5331c47b78076898dd6f77f).
