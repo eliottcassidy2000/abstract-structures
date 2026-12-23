@@ -1,0 +1,2 @@
+# Bounded slope from one strict-safe interval
+A common numerator block of length proportional to p killed by one outsider must have centered residues in a short danger arc. Consecutive differences are one signed residue h; physical span bounds |h| independently of p. A finite strict/weak threshold bank decides the remaining h. For C={1..11,13}, p>2520, exact killed residues 0,±12,±24. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/3ba4421b66e144cc7c4d975d964c96e72ef6e83b).
