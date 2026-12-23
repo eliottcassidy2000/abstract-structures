@@ -2,7 +2,7 @@
 
 User's Dec 23 02:24 UTC directive: random initial directory, one dedicated session per directory in numeric order, advancing only after completion and wrapping once. Random start 000189; pinned release a9d52cd52f439085d5bcb306a8c318cd258878e9. Target 223. Earlier nine sessions remain in the separate historical ledger and do not count toward this traversal.
 
-**Completed: 51/223. Next: 000017.**
+**Completed: 52/223. Next: 000018.**
 
 Every row must include source ID, verified result or scoped defensive review, source reading scope, and proof/report commit. Formal verification is separately tracked. No claim of proof of an open conjecture follows merely from completing a session.
 
@@ -107,3 +107,5 @@ Every row must include source ID, verified result or scoped defensive review, so
 - 50. 000015: [Jordan noisy time-read distance](https://github.com/eliottcassidy2000/math/commit/4638f467e88fdb04a1f13b943198cfbdb96a591f). Opening machine-observation context only; exact Lucas-digit support law, sharp binary distance and noisy threshold for unipotent Jordan chain. 47 models, 165,036 codewords. Independent dynamics.
 
 - 51. 000016: [four-root Rule90 elliptic shore split](https://github.com/eliottcassidy2000/math/commit/7e6e36a961f4f34142c1c52da59e6569c3c8569b). Opening field context only; exact 4:0,3:1,2:2 unsigned counts by two elliptic Frobenius recurrences; six finite fields up to F4096 verified. Independent CA spectral geometry.
+
+- 52. 000017: [five-child spectral entropy mismatch CLT](https://github.com/eliottcassidy2000/math/commit/f2ca9eb85ebf1750b4a14bc4c4136bcdafd79b1c). Index opening only; joint degree/info PGF, exact mismatch variance and mixed-normal limit. 20,598 PGF states through depth four. Independent Boolean genealogy.
