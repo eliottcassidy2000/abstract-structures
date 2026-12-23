@@ -2,7 +2,7 @@
 
 User's Dec 23 02:24 UTC directive: random initial directory, one dedicated session per directory in numeric order, advancing only after completion and wrapping once. Random start 000189; pinned release a9d52cd52f439085d5bcb306a8c318cd258878e9. Target 223. Earlier nine sessions remain in the separate historical ledger and do not count toward this traversal.
 
-**Completed: 77/223. Next: 000043.**
+**Completed: 78/223. Next: 000044.**
 
 Every row must include source ID, verified result or scoped defensive review, source reading scope, and proof/report commit. Formal verification is separately tracked. No claim of proof of an open conjecture follows merely from completing a session.
 
@@ -152,3 +152,4 @@ Every row must include source ID, verified result or scoped defensive review, so
 75. 000040 — [H1 carousel necklace species and sharp random asymptotic](https://github.com/eliottcassidy2000/math/commit/e09f9dd11331ea6d38cb4854b23436d47c8f5657); exactly arbitrary inflations of odd carousels, unique rotated children, Pr~n(n−1)2^(−2n+3), full A000568 subfamily generating function. Prior full-board counts match.
 76. 000041 — [Heterogeneous carousel integral join splitting](https://github.com/eliottcassidy2000/math/commit/cd9054de1bd1e727740d8adc1a8b797853d40a18); all outer complexes have exact named chain decomposition, carousel top two consecutive interval shells survive, exact mark activation 174,760 masks. Independent all-order theorem.
 77. 000042 — [Every Type II code is a tournament kernel, fiber Burnside](https://github.com/eliottcassidy2000/math/commit/0663ecbb91c2fc4e38ddebc76d7efe7d1914cd44); exact affine alternating-form torsor, E8² 98 classes, reciprocal character cycle-index. Independent all-order theorem.
+78. 000043 — [Exact Golay tournament fiber Mathieu Burnside](https://github.com/eliottcassidy2000/math/commit/e1a1d9af2bddb075508673920f04510c9aacb514); 301389044962 row-even rank12 classes, unique 23-symmetric class Paley+sink. All odd M24 class exterior nullities verified via two independent code models. Exact restricted census.
