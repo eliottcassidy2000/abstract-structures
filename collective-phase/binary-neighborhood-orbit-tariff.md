@@ -1,0 +1,5 @@
+# Collective phase: binary neighborhood orbit tariff
+
+For W=C_m wr C_r acting on r odd cyclic fibres of odd size m, G=ker(Σz_i−t mod g), g=gcd(r,m). A subset column has local translation periods d_i and a cyclic translation-type word period a. Its W orbit size is a∏d_i; the G orbit size divides by h=gcd(g,a,d_i). The missing congruence becomes a column-sector action mod h. A cross-incidence bank that forces G costs exactly Σ_{p^e∥g} (p^e)^r columns, achieved by periodic singleton/doubleton patterns mod each prime power. The price is exponential in r even when the congruence formula is short. A two-colored actual tournament realizes the bank; minimum is only for cross-incidence, not arbitrary internal-edge-assisted readers.
+
+[Proof and exact controls](https://github.com/eliottcassidy2000/each-problem/commit/80994b99cdc536438239d54ef00e2a8e73b87a33). Source S113. Related: odd-orbit section, marked Smith-clock phase selectors, Ferrers full-layer tariff.
