@@ -1,0 +1,2 @@
+# Balanced all-twist grid dimension and critical phase
+[Proof](https://github.com/eliottcassidy2000/math/commit/c7a46b5db7eb9bcbff80889d5db6dc10e33f9f0d). F_(p^m), column cutoff q/p, count vector n_i: dimension Σ_Z(p−1)^(m−|Z|)(d−q+Σ_Z n_i)_+. Symmetric convex ⇒ integer balanced minimum, uniform maximum. Exact balanced binomial phase at d/q=1−1/p with critical √m scale. 60340 composition checks. Links mixed grid, angular transpose, twisted Young traces, peer common-cut majorization. Fixed grid only.
