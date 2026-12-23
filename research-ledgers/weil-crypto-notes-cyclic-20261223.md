@@ -2,8 +2,8 @@
 
 Random starting index sampled uniformly with Math.random(): **120**. Release a9d52cd52f439085d5bcb306a8c318cd258878e9; indices 0–222. Each completed session increments count and advances modulo 223. Prior seven sessions remain in the historical [ledger](weil-crypto-notes-coverage-20261223.md), not counted in this fresh ordered pass.
 
-Completed in cycle: **146/223**.
-Next index: **43**.
+Completed in cycle: **147/223**.
+Next index: **44**.
 Start: 120. End after 119, returning to 120. No skipping, including previously reviewed indices. No full proof audit or formal verification implied by one session.
 
 ## Completed sessions
@@ -210,3 +210,4 @@ Start: 120. End after 119, returning to 120. No skipping, including previously r
 144. 40, 2026-12-23: [Pebody fourth-deck candidate audit + KK exact defect](https://github.com/eliottcassidy2000/math/commit/2c6e7882744bef3ac897674a6edf963b15e0cf8c). Pinned heading; external proof audit, weighted deck identity and derived 96(k−5) gap, 45 exact checks; atlas indexed.
 145. 41, 2026-12-23: [periodic boundary fourth defect](https://github.com/eliottcassidy2000/math/commit/418c757e77f9eaa4c70f4f94bf5c1c42d3bedc86). Pinned heading; exact any-odd-r formula, half-turn translation-orbit census n≤42; atlas indexed.
 146. 42, 2026-12-23: [half-turn fourth-defect quantization](https://github.com/eliottcassidy2000/math/commit/f6c583f84d174555dcdc8553e95b0c3bf7155602). Pinned heading; exact free-orbit 96/192 formula, twisted class count, 2000 exact sampled comparisons; atlas indexed.
+147. 43, 2026-12-23: [half-turn Walsh dimension and mean](https://github.com/eliottcassidy2000/math/commit/de17cdc59ad75d9b35ffc9dd8b08e68c9b21ef54). Pinned heading; exact Burnside and orthogonality proof, 131056 exhaustive selector checks; atlas indexed.
