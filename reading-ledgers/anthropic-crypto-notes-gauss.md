@@ -265,7 +265,7 @@ Dedicated 203 pass: formal-translation series, excess slope control, cover inter
 [Exact all-prime digit stripe and weighted ternary extension](https://github.com/eliottcassidy2000/math/commit/fe6b933084f8c7b8ffc7ff5a338428e5e2dbc506): rank telescoping and Lucas carry plus lower-digit construction; arbitrary integer weighted ternary unit normalization sharp, prime five weighted counterexample. Scope exact agreement not mixed-characteristic correlation.
 
 ## Random-start sequential cycle (owner correction, Dec 23)
-Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw: **000209**. Order: 209 → 210 → … → 222 → 000 → … → 208. Count: **167/223**; next: **000117**. Prior passes are retained above but do not count for this new traversal. Each completed pass gets a dated proof link and advances one slot.
+Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw: **000209**. Order: 209 → 210 → … → 222 → 000 → … → 208. Count: **168/223**; next: **000117**. Prior passes are retained above but do not count for this new traversal. Each completed pass gets a dated proof link and advances one slot.
 
 - Cycle 1/223: 000209 — [heterogeneous spread support growth](https://github.com/eliottcassidy2000/math/commit/5eb70e15cce4134fac4708e04643313440d85a7a). Exact completed pass; next 000210.
 
@@ -600,3 +600,5 @@ Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw:
 166. 000151 — Physical mod4 last-bit coset distance: prime79 repairs unique weight2 ambiguity; 17-probe bank exact costs2,4,8 for clean, erasure, lie. [Proof](https://github.com/eliottcassidy2000/math/commit/ea04ae6173e14a12be861d86f69788ee787bf922).
 
 167. 000152 — Sharp complementary-pair classification of binary target error banks; all primes≤2000 give clean2, erasure4, lie6, mixed8 and exact counts. [Proof](https://github.com/eliottcassidy2000/math/commit/87271b4dffafbe972547c054d071e8b940ac44d9).
+
+168. 000153 — Exact adaptive missing-bit erasure and one-lie game: restricted 2,4,8; broad 2,3,6; only broad erasure feedback saves. [Proof](https://github.com/eliottcassidy2000/math/commit/113f702f5dccdaa84930af1a68811ff1485830db).
