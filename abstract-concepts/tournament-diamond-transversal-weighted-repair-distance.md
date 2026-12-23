@@ -1,0 +1,5 @@
+# Transversal clone repair distance
+
+**Carrier:** a target diamond 4-graph, each original site replaced by a transitive module of marked size m_i. **Read:** transversal quartet discrepancy with weight product m_i. **Move:** choose one independent random representative per module, or lift a base tournament with coherent intermodule arcs. **Defect:** exact weighted minimum persists under arbitrary blowups, because the expected weighted transversal discrepancy equals the physical transversal error count while base transitive clone lifts introduce no nontransversal marks. **Composition:** repeated module growth multiplies weights, not the logical local constraints.
+
+The explicit seven-site obstruction has distance 4, every six-card realizable, and bipartite pair-links. Equal clone size m gives exactly 4m^4 edits required, m^7 bad seven-cards, and no bad six-cards. [Proof and binary certificate](https://github.com/eliottcassidy2000/math/commit/c4e816a5c8e29996f42ed9d26e61d2b813e92459). Scope: exact local/global gap for diamond reconstruction, not #151 or another unrestricted conjecture.
