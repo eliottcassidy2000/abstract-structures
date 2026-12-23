@@ -2,8 +2,8 @@
 
 Random starting index sampled uniformly with Math.random(): **120**. Release a9d52cd52f439085d5bcb306a8c318cd258878e9; indices 0–222. Each completed session increments count and advances modulo 223. Prior seven sessions remain in the historical [ledger](weil-crypto-notes-coverage-20261223.md), not counted in this fresh ordered pass.
 
-Completed in cycle: **77/223**.
-Next index: **197**.
+Completed in cycle: **78/223**.
+Next index: **198**.
 Start: 120. End after 119, returning to 120. No skipping, including previously reviewed indices. No full proof audit or formal verification implied by one session.
 
 ## Completed sessions
@@ -141,3 +141,4 @@ Start: 120. End after 119, returning to 120. No skipping, including previously r
 75. 194, 2026-12-23: [sharp two-shore solvable observer orders](https://github.com/eliottcassidy2000/math/commit/fe6acffcfd6e68b99b5c8af8e3e74845c25efa6c). Read pinned README; 48 vs216 minimum size at common derived length four for opposite two-vertex amalgams, exact finite replay. Not global D(2) audit.
 76. 195, 2026-12-23: [first plane-cover character rank](https://github.com/eliottcassidy2000/math/commit/a6467f9881b319148772ddbf1738c07496d814d5). Read pinned README; inverse-Frobenius shore symmetry, exact 12489-dimensional q64 first cover; 20 rank calculations and 5 independent line checks. No tower approximation audit.
 77. 196, 2026-12-23: [connected tournament Walsh tuple mixing](https://github.com/eliottcassidy2000/math/commit/57b922c12002b228ba6b9f52234550925962d570). Read pinned README; exact connected-degree tuple norm correspondence and signed graded character, 5912 permutation checks. No diameter exponent improvement.
+78. 197, 2026-12-23: [Walsh selector fractional Hall coupling](https://github.com/eliottcassidy2000/math/commit/ea023c5287023c57f307f9239608340a125c7161). Read pinned README; exact affine-sign coupling with specified label marginal, rank-deficiency formula and triangular asymmetry; 2000 checks. Abstract probability, no extractor audit.
