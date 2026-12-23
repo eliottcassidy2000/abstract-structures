@@ -1,0 +1,5 @@
+# Hyperbola wedge independence by rank, root and dyadic tier
+
+Exact limiting joint law of fixed-rank hyper-Kloosterman sign wedges at rational affine arguments rc+s: independent trace banks when rank differs, marked root s/r differs, OR v2(r) differs. Same rank/root/tier has explicit nonzero correlation from coprime odd divisor splits; for rank2 prime scale ℓ correlation is 2ℓ/(ℓ²+1), notably 3/5 at ℓ=3, while scaling by2 produces independence. Addition by2 produces independence by a different mark (root). FKM strict generosity and Young truncation prove all fixed mixed moments. [Joint proof](https://github.com/eliottcassidy2000/math/commit/07a692454795e988d0b5818b0ae0be4ec341e437).
+
+All-rank marginal: first Gaussian defect at degree k+2 for even k (one Pfaffian relation) and 2k for odd k (Catalan determinant rectangle); [proof](https://github.com/eliottcassidy2000/math/commit/49f1c1dbd0142b439fc88639c154c2186a349dc2), independently concurrent with Littlewood. Typed links: marked Paley trace independence, Collatz neutral physical-time rail, affine unit frames. No actual Collatz or prime-gap proof.
