@@ -1,0 +1,3 @@
+# Higher affine product test sharp second weight
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/46fafa4adda6009edea27f93ec99afb139b912bc/research/shannon-crypto-notes-185-higher-product-test-sharp-second-weight.md). A nonzero linear functional on Boolean degree<=d tested by d independent random affine factors has min probability 2^-d, at evaluations, and sharp nonevaluation probability 2^(1−d)(1−2^-d). First-slot flattening rank one iff evaluation; otherwise at most half the image consists of evaluations, and rank>=2 gives exact recursive gap attained by sum of two evaluations. For d>=3 these are exactly the nonevaluation minimizers. Affine s-flat functional yields 2^(s−d)∏_{i<s}(1−2^(i−d)) for s<=d. Not a new minimum-bisection reduction.
