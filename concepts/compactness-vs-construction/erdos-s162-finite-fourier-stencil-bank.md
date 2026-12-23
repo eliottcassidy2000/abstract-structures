@@ -1,0 +1,3 @@
+# Finite stencil bank across all heights
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/063889901917fec7649417f3ab9a0ec8c123cdfa). Fixed Fourier degree d cannot see divisors v>d except their DC contribution. A family certificate can therefore use one literal negative core stencil for every taller outsider, plus a small exact lower-height bank. Here 26 fixed Fejer stencils, degree<=178, close all strict one-swaps of 1..13 except the known GW equality row. Each sine/cosine atom is rationally bounded using Machin/Taylor with integer rounding and an explicit 101-unit error budget. This is an actual finite-to-infinite proof interface, not empirical scan or unrestricted LRC.
