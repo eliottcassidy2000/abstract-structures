@@ -1,0 +1,2 @@
+# Atom-length interval projection
+A mixed allocation k=z+t leaves residual R=a−k available to two- and three-coins. Its entire length bank is an integer interval, except R=1. Both ends decrease with k; gaps at adjacent intervals and the skipped residual-one seam are exact. Two other-prime tokens fill every gap in the Chan–Pak hypothetical spectrum monoid. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/55258d33da8ff5143667a4bec5e36bed98a18dc4).
