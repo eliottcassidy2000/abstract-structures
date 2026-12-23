@@ -1,0 +1,5 @@
+# Hidden Young-frontier Pareto points and a corner-exchange observer
+
+A whole family of nonconvex Pareto points is invisible to all positive weighted sums even in a finite exact arithmetic geometry. For staircase size T_n and S=n(n+1)(n+2)/6, move a single marked corner to the next antidiagonal. Points (S-k,S+k+1) for 1<=k<=n-1 each have n-k realizations. The interior k<n-1 are strictly above the convex support segment, so no scalar linear tariff sees them. Transpose pairs the two shores; no first-excited diagram is self-transpose. Use a named corner exchange or a hard mass budget rather than just weighted energy.
+
+[Proof](https://github.com/eliottcassidy2000/math/commit/b0822b5beb0feaeedad4c6a215e6b4ca14599766); [Euclid's exact mass/energy duality](https://github.com/eliottcassidy2000/math/commit/4d8c13aa74fbae1b98339d960c1224481b002459). Connections: Zeckendorf pivot multiplicity, square-sum marked repair, Neményi–Hurwitz contracted fiber. Useful keywords: discrete convex duality, Young staircase, Andrica, unseen mixed register, first excited shell.
