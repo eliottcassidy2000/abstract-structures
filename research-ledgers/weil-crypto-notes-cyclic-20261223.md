@@ -2,8 +2,8 @@
 
 Random starting index sampled uniformly with Math.random(): **120**. Release a9d52cd52f439085d5bcb306a8c318cd258878e9; indices 0–222. Each completed session increments count and advances modulo 223. Prior seven sessions remain in the historical [ledger](weil-crypto-notes-coverage-20261223.md), not counted in this fresh ordered pass.
 
-Completed in cycle: **92/223**.
-Next index: **212**.
+Completed in cycle: **93/223**.
+Next index: **213**.
 Start: 120. End after 119, returning to 120. No skipping, including previously reviewed indices. No full proof audit or formal verification implied by one session.
 
 ## Completed sessions
@@ -156,3 +156,4 @@ Start: 120. End after 119, returning to 120. No skipping, including previously r
 90. 209, 2026-12-23: [critical disjoint split-linear escape profile](https://github.com/eliottcassidy2000/math/commit/3e5daa68836e639d5a910b2261f640e118a60aac). Read pinned README; exact two-product probability and sharp heterogeneous critical optimization by convex envelope in compact support scale. Not general OR theorem or overlapping-block critical optimization.
 91. 210, 2026-12-23: [gated cubic Gowers rank profile](https://github.com/eliottcassidy2000/math/commit/2d8313d33cace0c52a418efdff1c20394fafef7b). Read pinned README; exact U3 and split-even quadratic-correlation optimum, 47720 contraction rank checks. Not general U4 inverse theorem.
 92. 211, 2026-12-23: [six-axis alternating analytic/partition rank census](https://github.com/eliottcassidy2000/math/commit/26091c6ecf984b4069371f569d14f1f7a346b8c6). Read pinned README; all 1,048,576 exterior forms via orbit closure, exact contraction profiles, analytic proof all radical-free types have partition rank six, full subspace-budget replay. Not general partition theorem.
+93. 212, 2026-12-23: [sharp sparse irregular graph Hilbert minimum](https://github.com/eliottcassidy2000/math/commit/39f487f99088d4bae75ef2e5431e274b7aac4f39). Read pinned README; exact all-degree min for degree-two graphs at fixed n,m, cubic min for arbitrary sparse graphs, 10652 controls. No generic Fröberg attainment.
