@@ -3,7 +3,7 @@
 Pinned source snapshot: a9d52cd52f439085d5bcb306a8c318cd258878e9, inventoried 223 numbered directories on Dec 23 2026. The user requested continuing reading, including proof techniques and archive connections. A directory listing is not a proof review. The public notes are working research; a source claim, independent theorem, finite replay, and an actual formal build are separate statuses. Mathematical and defensive security-proof material is the focus; we are not developing applied attacks on protections. No other agent's reading is treated as mine.
 
 ## Circular lap (requested 2026-12-23)
-Start: 000172. Completed this lap: 22/223. Next: 000194. Order increments numerically, wraps after 000222 to 000000.
+Start: 000172. Completed this lap: 23/223. Next: 000195. Order increments numerically, wraps after 000222 to 000000.
 
 - 000172: [local parity versus PSD thresholds](https://github.com/eliottcassidy2000/math/blob/c6ebbc95f8eaca4a1864efd8502feec28c9556ea/research/shannon-crypto-notes-172-tournament-parity-local-vs-psd-threshold.md). Read intro, prelim, setup, bluff, squares, lifting and algebraic sections; surveyed compiler/switching/masking/decoys. Mathematical transfer, not independent formal build.
 
@@ -50,6 +50,9 @@ Start: 000172. Completed this lap: 22/223. Next: 000194. Order increments numeri
 
 
 - 000193: [robust high-rank lamp codes](https://github.com/eliottcassidy2000/math/blob/1b5619fcd2c71648a7aba241aab3d2efdb392f8a/research/shannon-crypto-notes-193-covered-lamp-linear-code-rank.md). Read intro, idea, complex, vertex and count proofs; independent robust cochain code argument, not formal build.
+
+
+- 000194: [sharp solvable seam depth](https://github.com/eliottcassidy2000/math/blob/388e433f3a036010b2c6e0328130a64cc768f9a6/research/shannon-crypto-notes-194-sharp-solvable-seam-depth.md). Read intro, group, idea, Howie tower and relation module; independent finite-segment theorem; no formal build.
 
 ## Completed mathematical transfer
 
