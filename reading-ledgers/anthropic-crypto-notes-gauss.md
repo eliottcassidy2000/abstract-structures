@@ -263,3 +263,6 @@ Dedicated 203 pass: formal-translation series, excess slope control, cover inter
 
 ### Further 207 pass
 [Exact all-prime digit stripe and weighted ternary extension](https://github.com/eliottcassidy2000/math/commit/fe6b933084f8c7b8ffc7ff5a338428e5e2dbc506): rank telescoping and Lucas carry plus lower-digit construction; arbitrary integer weighted ternary unit normalization sharp, prime five weighted counterexample. Scope exact agreement not mixed-characteristic correlation.
+
+## Random-start sequential cycle (owner correction, Dec 23)
+Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw: **000209**. Order: 209 → 210 → … → 222 → 000 → … → 208. Count: **0/223**; next: **000209**. Prior passes are retained above but do not count for this new traversal. Each completed pass gets a dated proof link and advances one slot.
