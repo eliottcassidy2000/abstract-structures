@@ -1,0 +1,7 @@
+# Shared cubic coefficient bank / marked six-pair quotient
+
+[Proof and replay](https://github.com/eliottcassidy2000/each-problem/blob/e161358bf189ccc2291c8b310f4eb787caf5172c/tournament-reconstruction/2026-12-23-s188-sharp-six-pair-coefficient-bank.md).
+
+A common corner bank for the marked cubic h_ij = d_i + A_ij over F2 has minimum 54 ordinary corners (108 with reflection) within the direct linear coefficient strategy: 14 ordered entries, at least five column addresses; the rank bound from unordered pairs and doubled-star degree constraints forces u+v >=15. A two-omitted-column cut creates an additional null direction. Ten entries i<j among five labels and four reverse star entries attain equality. The endpoint parity contrast splits the residual converse pair, and six fixed same-direction twin contact probes recover the six independent pair orientations. This gives 114 fixed queries for the known partition and known exterior (not an unrestricted reconstruction bound).
+
+Crosswalk: S181 adaptive modular observer, S186 positive twin contact, S187 grouped codebook; finite corner-sharing resembles the slot lattice in S6003, but this is a query constraint rather than a Smith factor count. Use rank before optimizing the shared address bank.
