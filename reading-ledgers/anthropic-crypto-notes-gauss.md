@@ -251,3 +251,6 @@ Dedicated 203 pass: formal-translation series, excess slope control, cover inter
 
 ### 01:49 UTC update
 168 dedicated pass and [robust single-copy tags plus constant anchors](https://github.com/eliottcassidy2000/math/commit/4602527b2f8bbabb707ef70d340aafe88826e003), 141 dedicated partial proof-level pass and [exact width-three signed consistency](https://github.com/eliottcassidy2000/math/commit/29e11d9ebb1db6e289dc6c326f7c0ec8ac7dbf68). Two further 210 extensions: [prime-power pinned spectator degree](https://github.com/eliottcassidy2000/math/commit/2b9b032c7e72aafaabd0c0eaef3d5d3ca9605d3d) and [odd leading census forced singleton](https://github.com/eliottcassidy2000/math/commit/c481996ed4ee5f9e25bb169a6b0d16f90f086ca6). The latter two converge independently with peer work; explicitly credited. Remaining directory inventory is open.
+
+### 01:51 UTC update
+218 finite-field follow-up: [sharp p−2 exception bound](https://github.com/eliottcassidy2000/math/commit/a807cf2c9f576ee4d5d87aa64948342ab816d483) replaces peer's quadratic bound on long-core p-plane covers. Independent elementary squarefree-product span growth argument, with p≥5 sharp via shifted comb columns; p=3 no full-support exceptions. Exact p=7 multiset census 1,700,11739,11403,2856,189,0. This is a follow-up to already-read 218, not another distinct-directory pass.
