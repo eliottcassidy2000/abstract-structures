@@ -1,0 +1,2 @@
+# Cubic guard integral jet lattice
+All cubic evaluation rows of the C/D guard language span a stable lattice of index2^16 with Smith grades 0,0,1,1,1,1,2,3,3,4. Eleven radius-four states generate it, and radius-three has explicit mod3 vanishing cubic. Degree four is intrinsically impossible in all odd characteristics. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/4920d952a931d3b19cad1172d1b736ea95416cc4).
