@@ -2,7 +2,7 @@
 
 Pinned [source](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes), 223 directories 000–222. Random start 183; advance through 222, wrap to 000, finish after 182. Rows are dedicated completed sessions, separate from the earlier reading ledger. Full reading, partial reading, and safe scope assessments distinguished.
 
-Completed 95/223; next 055.
+Completed 96/223; next 056.
 
 | Session | Source | Reading and result |
 |---:|---|---|
@@ -195,3 +195,5 @@ Completed 95/223; next 055.
 | 94 | 053 beyond Alekhnovich | Manifest-only scope; [independent exact n13 extremum via signed component resolvents](https://github.com/eliottcassidy2000/math/commit/82a4a55e49e167170fe08928865c4b081341719c). |
 
 | 95 | 054 Nash hardness | Manifest-only scope; [independent exact conference maxima through16 and four-rung propagation](https://github.com/eliottcassidy2000/math/commit/e80c870d57e50b045a1c8d1e646755556cb3a9c6). |
+
+| 96 | 055 LPN to LWE | Manifest-only scope; [independent maximum-diamond literature audit and low-rank defect theorem](https://github.com/eliottcassidy2000/math/commit/32cf2cd1417a40dcaa513fc7742802e725ccdf2c). |
