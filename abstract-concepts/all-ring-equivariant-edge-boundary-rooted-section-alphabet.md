@@ -1,0 +1,2 @@
+# All-ring canonical versus rooted boundary section
+For complete graph oriented edges Λ²R^n, W=sum-zero, every S_n-equivariant map W→Λ²R^n is b(v∧1), boundary −nbv. Thus section iff n unit. A single marked root allows exactly R×R[2] equivariant sections for n≥4; the extra parameter is 2-torsion, over F2 four choices. Bad-characteristic bicycle dimension n−2, not fixed by pretending the whole cut is a complement. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/da562aa611fbe7f0a51bd1fadeb4e4faebaab54a).
