@@ -1,0 +1,5 @@
+# Five internal triangles force one cube-root prime
+
+Exact: in a linear three-regular rough triprime incidence basis in an Andrica-width interval, the prime-label intersection graph is 6-regular and edge-partitioned into actual product triangles. If a closed 7-neighborhood misses at most 4 edges, at least 5 physical triangles lie inside. The extra two transversals either meet at one label (forbidden by pair log separation) or are disjoint (three star minus two transversal equations trap the center in a cube-root interval containing at most one prime globally). At most one such center exists. Hence third Gram moment <=101v+4; Hermite cofactor base 1.545735836, excluding core sizes below .3827018169 log P with fixed margin. [Proof](https://github.com/eliottcassidy2000/math/commit/691aa1adf1ef5a3e0c5650d1496cfc31bf2212be). No coverage-to-core theorem claimed.
+
+Typed links: Pythagorean pair-space resistance (named subtraction), one-fault Petersen cuts (triangle ownership), marked magic splice (local-to-global height), Fano-free Hermite guard (third moment). This is an instance where coarse local rank misses a global uniqueness constraint.
