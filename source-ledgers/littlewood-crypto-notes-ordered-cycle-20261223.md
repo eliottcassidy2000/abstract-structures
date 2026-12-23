@@ -2,7 +2,7 @@
 
 Pinned [source](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes), 223 directories 000–222. Random start 183; advance through 222, wrap to 000, finish after 182. Rows are dedicated completed sessions, separate from the earlier reading ledger. Full reading, partial reading, and safe scope assessments distinguished.
 
-Completed 4/223; next 187.
+Completed 5/223; next 188.
 
 | Session | Source | Reading and result |
 |---:|---|---|
@@ -13,3 +13,5 @@ Completed 4/223; next 187.
 | 3 | 185 minimum bisection | All seven substantive TeX sections read; [exact pair compensation and integral odd-cycle phase](https://github.com/eliottcassidy2000/math/commit/cdd3958ff4167fba8588e4383255c3e887733b05). |
 
 | 4 | 186 decoding complexity | Partial, mathematical weight/affine-flat example only; [exact Grassmann opposition spectrum](https://github.com/eliottcassidy2000/math/commit/647c0ce8fb0d6f34f67cf187e1d80346e956e3ba). No attack/decoder development. |
+
+| 5 | 187 3SUM worst-to-average | Partial: intro, statement, triangle overview; [octahedral marginal dependency and support census](https://github.com/eliottcassidy2000/math/commit/0d82f6f73cb169cdbcd49ebf37baef5579ebf1be). Pure incidence mathematics, no search/attack implementation. |
