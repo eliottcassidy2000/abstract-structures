@@ -1,0 +1,2 @@
+# Exact multicolor line-graph coupling obstruction
+[Proof](https://github.com/eliottcassidy2000/math/commit/27c3f686abbf6b9a51ecb79e22d1ff859d3a3ffa). Uniform endpoint-name marginal on each graph edge; min joint line-graph cut = |E(LH)|/2 + min_orientation Σ indeg*outdeg/2. For subcubic H equals baseline + weighted odd-cycle transversal/2 with weight deg−1; cubic baseline+τ. Petersen τ=3, 30 minimizing triples, cost18 vs pairwise15. 12910 graphs checked. C3 line Ising, pinch correspondence, page tariff. Restricted coupling, not bisection improvement.
