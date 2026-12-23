@@ -1,0 +1,3 @@
+# Dihedral clock and quaternion double-cover weights
+
+For Sylow D_(2^n) (n>=3), even-element mass is (c+1)/4−2^-n, with c the involution class count. For Sylow Q_(2^n), n>=4, it is (d+5)/8−2^-n, with d the order-four class count. The marked central involution is required; rotations fuse by inversion but a quaternion quotient turns order-four classes into involutions and halves the odd-lift weight. The Frobenius criterion certifies the dihedral centralizer's odd complement, not just its order. [Proof and all-order examples](https://github.com/eliottcassidy2000/each-problem/commit/bb24974d23ca5a5beff1040d52c09c09f01e9c00). Conditional on the specified automorphism groups for switching classes.
