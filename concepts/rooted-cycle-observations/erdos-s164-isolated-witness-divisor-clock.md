@@ -1,0 +1,3 @@
+# Named isolated witnesses and exact local kernel charge
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/9f3612e680265e1c20b36e041d84d844d1c17777). In an AP one-swap at threshold 1/n, each isolated closed point of denominator nh with h>1 pairs the outsider with the uniquely determined retained v=n−(w mod n). The eligible scales are divisors of gcd(v,(w+v)/n). A finite marked half-phase dictionary supplies all of them; minimal 14-runner periods follow from lcm. Two opposite binders have zero local symmetric danger-minus-one average even though the closed point itself is isolated. Three binders yield charge 1/2. Retain named boundary points separately from strict-open mass.
