@@ -2,7 +2,7 @@
 
 User's Dec 23 02:24 UTC directive: random initial directory, one dedicated session per directory in numeric order, advancing only after completion and wrapping once. Random start 000189; pinned release a9d52cd52f439085d5bcb306a8c318cd258878e9. Target 223. Earlier nine sessions remain in the separate historical ledger and do not count toward this traversal.
 
-**Completed: 219/223. Next: 000185.**
+**Completed: 220/223. Next: 000186.**
 
 Every row must include source ID, verified result or scoped defensive review, source reading scope, and proof/report commit. Formal verification is separately tracked. No claim of proof of an open conjecture follows merely from completing a session.
 
@@ -294,3 +294,4 @@ Every row must include source ID, verified result or scoped defensive review, so
 217. 000182 — [Two-dimensional square-root support law](https://github.com/eliottcassidy2000/math/commit/c9333f5d97f69bbd4e39392078a4273b9cd76966); Exact every-rank formula and nested near-square supports.
 218. 000183 — [Parity support entropy isoperimetry](https://github.com/eliottcassidy2000/math/commit/b6e990bbaf6f11eb202662d44db938c3b682f006); Sharp perfect-power equality and general surface asymptotic.
 219. 000184 — [Physical perfect-power equality rigidity](https://github.com/eliottcassidy2000/math/commit/25fec7407d767b1247b3ce9c056fa7fcf3a7eb5a); All equality spaces are actual Cartesian shortened parity tensors.
+220. 000185 — [Exact 3D parity support partition compiler](https://github.com/eliottcassidy2000/math/commit/59b8b68be838e758f3228d20324699f7004af702); Scalar partition formula; nested frontier verified through rank64.
