@@ -1,0 +1,3 @@
+# Exact symmetric cube distance in every degree
+
+[Proof](https://github.com/eliottcassidy2000/math/commit/e348e05b9bb5dcff695aaef9a95242924ce1324d). For σ_D=binom(|x|,D), c=floor((n−D)/2)+1, the shifted binomial binom(|x|−c,D) has support exactly the sum of leading incidence-block ranks (Wilson and generalized negative binomials). Thus σ_D minus shifted binomial is an optimal degree<D approximation over every field for every D. Lucas gives a multi-digit residual board. Weighted coefficients in a single antipodal unit pair attain the same bound on active coordinates; this includes all coefficients at p=2,3. At p=5 weights 1,1,2,2 give degree-two-vs-affine distance eight, above unweighted six. The second unit magnitude class is the additional hidden mark.
