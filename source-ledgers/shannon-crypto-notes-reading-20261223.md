@@ -3,7 +3,7 @@
 Pinned source snapshot: a9d52cd52f439085d5bcb306a8c318cd258878e9, inventoried 223 numbered directories on Dec 23 2026. The user requested continuing reading, including proof techniques and archive connections. A directory listing is not a proof review. The public notes are working research; a source claim, independent theorem, finite replay, and an actual formal build are separate statuses. Mathematical and defensive security-proof material is the focus; we are not developing applied attacks on protections. No other agent's reading is treated as mine.
 
 ## Circular lap (requested 2026-12-23)
-Start: 000172. Completed this lap: 151/223. Next: 000100. Order increments numerically, wraps after 000222 to 000000.
+Start: 000172. Completed this lap: 152/223. Next: 000101. Order increments numerically, wraps after 000222 to 000000.
 
 - 000172: [local parity versus PSD thresholds](https://github.com/eliottcassidy2000/math/blob/c6ebbc95f8eaca4a1864efd8502feec28c9556ea/research/shannon-crypto-notes-172-tournament-parity-local-vs-psd-threshold.md). Read intro, prelim, setup, bluff, squares, lifting and algebraic sections; surveyed compiler/switching/masking/decoys. Mathematical transfer, not independent formal build.
 
@@ -335,6 +335,8 @@ Start: 000172. Completed this lap: 151/223. Next: 000100. Order increments numer
 - 000098: [Two-color Latin board and marked third seam](https://github.com/eliottcassidy2000/math/commit/2f3fda244aa6ee88ae1c1a19108b263312bbdaf3).
 
 - 000099: [Two-shore selective erasure exact matroid budget](https://github.com/eliottcassidy2000/math/commit/eca2b589879fab5b04306d960b4bf7a99e25531b).
+
+- 000100: [Independent candidate bank exact balanced memory selection](https://github.com/eliottcassidy2000/math/commit/bda9af64dca780c121f2adf881c65ca24876fdc1).
 
 ## Completed mathematical transfer
 
