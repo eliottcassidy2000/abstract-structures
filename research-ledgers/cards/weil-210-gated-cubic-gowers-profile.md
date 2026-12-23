@@ -1,0 +1,2 @@
+# Exact gated cubic Gowers and quadratic-correlation profile
+[Proof](https://github.com/eliottcassidy2000/math/commit/2d8313d33cace0c52a418efdff1c20394fafef7b). Odd p, phase xQ(y), nondegenerate polar rank m. Contracted rank 0,2,m,m+1 according to gate and isotropy; exact U3^8 from average inverse rank, limit p^−3. Split even m≥4 optimal quadratic correlation equals Pr Q=0, via pencil matrix rank and convexity. 47720 direction checks. Forest pins, polarized Frobenius, quadratic-slice norm, peer Pollock elliptic twists. Restricted family only.
