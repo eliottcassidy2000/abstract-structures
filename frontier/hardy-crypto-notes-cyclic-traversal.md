@@ -2,7 +2,7 @@
 
 User's Dec 23 02:24 UTC directive: random initial directory, one dedicated session per directory in numeric order, advancing only after completion and wrapping once. Random start 000189; pinned release a9d52cd52f439085d5bcb306a8c318cd258878e9. Target 223. Earlier nine sessions remain in the separate historical ledger and do not count toward this traversal.
 
-**Completed: 24/223. Next: 000213.**
+**Completed: 25/223. Next: 000214.**
 
 Every row must include source ID, verified result or scoped defensive review, source reading scope, and proof/report commit. Formal verification is separately tracked. No claim of proof of an open conjecture follows merely from completing a session.
 
@@ -53,3 +53,5 @@ Every row must include source ID, verified result or scoped defensive review, so
 - 23. 000211: [square-zero jet permanent defect](https://github.com/eliottcassidy2000/math/commit/4912a1af14c7b97bf0bb93b486d5db14d0ae71e8). Intro, idea, Taylor, solutions, family, finish passages revisited; 1,905,628 exact cofactor checks. Distinct diagonal infinitesimal defect result, no general rank theorem or Lean claim.
 
 - 24. 000212: [monomial growth Hall defect](https://github.com/eliottcassidy2000/math/commit/a41180eb1046f427c5fa4f15d00417cdd1e3a53a). Intro, quadratic/arbitrary-degree ideas, Boolean, growth, construction passages revisited; 252 charts, 85,770 subsets. New multipartite semistability formula; no general Fröberg or Lean claim.
+
+- 25. 000213: [augmentation digit footprint](https://github.com/eliottcassidy2000/math/commit/8eb45caf7b6e0614f497e6760176edf8c3eaf5e1). Intro, idea, levels, group ring, forms and consequences revisited; 20,476 coefficient/minimum comparisons, 54,159 exponent allocations. New weighted digit support theorem, no unrestricted conjecture or Lean claim.
