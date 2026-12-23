@@ -2,8 +2,8 @@
 
 Random starting index sampled uniformly with Math.random(): **120**. Release a9d52cd52f439085d5bcb306a8c318cd258878e9; indices 0–222. Each completed session increments count and advances modulo 223. Prior seven sessions remain in the historical [ledger](weil-crypto-notes-coverage-20261223.md), not counted in this fresh ordered pass.
 
-Completed in cycle: **44/223**.
-Next index: **164**.
+Completed in cycle: **45/223**.
+Next index: **165**.
 Start: 120. End after 119, returning to 120. No skipping, including previously reviewed indices. No full proof audit or formal verification implied by one session.
 
 ## Completed sessions
@@ -95,3 +95,5 @@ Start: 120. End after 119, returning to 120. No skipping, including previously r
 43. 162, 2026-12-23: [higher-dimensional anchored cube face-budget shells](https://github.com/eliottcassidy2000/math/commit/074ead16cd5557906249429ac71011103ad42aa3). Full README read; entropy allocation inequality, exact anchored weighted bound and two-axis equality, 12 all-arm-profile DP cases. No machine theorem or unrestricted unanchored optimum, source Lean audit.
 
 44. 163, 2026-12-23: [exact adaptive multi-hit urn distribution](https://github.com/eliottcassidy2000/math/commit/1ce9b81a4136102066ca31fefae5c6c4c967deef). Full README read; independent uniform urns, stochastic optimum for k physical discoveries and exact factorial budget, 205,205 adaptive DP controls. No SAT lower bound or input-hiding technique, source Lean audit.
+
+45. 164, 2026-12-23: [all-prime trace indicator Smith digit bands](https://github.com/eliottcassidy2000/math/commit/7cd5896146114194121fccba4160d2867de4d05c). Full README read; all integral Smith factors and every split flattening of public trace product indicator by finite-difference augmentation ideals and Gram determinant, 19 matrix controls through624. No branching-program bound or cryptographic mechanism, source/Lean audit.
