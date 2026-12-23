@@ -1,0 +1,3 @@
+# Triangle-monomer deletion tower and integral unit minor
+
+On ordinal sums of singleton and C3 SCCs, converse is word reversal. Encode trimer starts with 1s separated by at least3. The primitive Hamiltonian endpoint-weighted deletion row records just the reversal-merged prefix/suffix. Any ambiguity would force complementary odd alternating words, excluded by spacing. The lower card graph is connected by appending zero and shifting; root loop plus spanning tree gives a triangular unit minor, so full column rank over every field and saturated integer lattice for this family. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/e1a7522e3395d13eb633cd4dceccebca1d9175bc).
