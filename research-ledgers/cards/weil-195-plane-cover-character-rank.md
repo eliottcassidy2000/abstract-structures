@@ -1,0 +1,2 @@
+# Plane-cover shore duality and character rank
+[Proof and replay](https://github.com/eliottcassidy2000/math/commit/a6467f9881b319148772ddbf1738c07496d814d5). Characteristic 2 grid cover slope h and inverse h' exchange under (x,y,w)→(y,x,(w+x^h y)^h'), retaining line parameters. Exact torus block ranks at q64,d16,h8 give dimension12489, all3969 characters present. Links quadratic Frobenius coset, Roth unit torus, Jacobian double-torus boundary, peer joint rank law. First cover only.
