@@ -2,8 +2,8 @@
 
 Random starting index sampled uniformly with Math.random(): **120**. Release a9d52cd52f439085d5bcb306a8c318cd258878e9; indices 0–222. Each completed session increments count and advances modulo 223. Prior seven sessions remain in the historical [ledger](weil-crypto-notes-coverage-20261223.md), not counted in this fresh ordered pass.
 
-Completed in cycle: **171/223**.
-Next index: **68**.
+Completed in cycle: **172/223**.
+Next index: **69**.
 Start: 120. End after 119, returning to 120. No skipping, including previously reviewed indices. No full proof audit or formal verification implied by one session.
 
 ## Completed sessions
@@ -235,3 +235,4 @@ Start: 120. End after 119, returning to 120. No skipping, including previously r
 169. 65, 2026-12-23: [general dense majority and exact five-block tournament optimizer](https://github.com/eliottcassidy2000/math/commit/266b41b63fc96e01282e827cb972cae10ce36223). Pinned heading only; universal gap, Jacobsthal wheel, five exceptions and three ties, 50354 checks; atlas indexed.
 170. 66, 2026-12-23: [tournament majority square-root transition](https://github.com/eliottcassidy2000/math/commit/198c99dd4b22814274e3c647bfa371dffcf4edd6). Pinned heading only; sharp uniform exponent1/2 via explicit rival family; atlas indexed.
 171. 67, 2026-12-23: [Fermat three-four-five factor selectors](https://github.com/eliottcassidy2000/math/commit/32ae3cc684c2c34dceb23c249f6b97f0e8ceb2ae). Pinned heading only; exact selector formula, F1–F6 checks; atlas and 641 numerology indexed.
+172. 68, 2026-12-23: [Fermat six-block selector and residue monoid](https://github.com/eliottcassidy2000/math/commit/37c39bd7bbd544a09513bf2585faab3ab1f58f6a). Pinned heading only; exact C4 blind criterion, general fixed-k divisor subproduct theorem; atlas indexed.
