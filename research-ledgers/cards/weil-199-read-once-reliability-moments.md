@@ -1,0 +1,2 @@
+# Homogeneous read-once tree fixed-subset reliability
+[Proof](https://github.com/eliottcassidy2000/math/commit/c5afda862cae6b1f76d715da9f24c505079e7c23). Exact extreme all-one/all-zero fixed-coordinate probability, convex/concave concentration. ALL moments of uniform fixed-size restriction via nested inclusion-exclusion coefficient polynomial. 29100 extrema and 642 moment checks. Links pivotal mixture, certificate bank prime tariff, relative-offset majorization, shared-prefix support. Pure Boolean probability.
