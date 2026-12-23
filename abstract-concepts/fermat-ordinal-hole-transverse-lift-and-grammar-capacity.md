@@ -1,0 +1,11 @@
+# Three distinct completeness tests: ordinal holes, transverse lifts, grammar capacity
+
+From the chronological archive rotation, S5980–S5982 (2026-11-17 sources).
+
+- **Interval union:** [complete ordinal atomic length spectrum](https://github.com/eliottcassidy2000/each-problem/commit/1990f60f24f87f132ea855f568e27d77bbcab8ed). A fixed number of single-7 atoms yields a full interval of attainable counts of factors. Ordered interval endpoints localize every missing value to neighboring intervals. Two other prime factors fill all holes. Lost mark: the number and type of single-7 atoms. Failure: arithmetic atoms not yet physically witnessed.
+- **Transverse lifting:** [blue gate seven-adic phase law](https://github.com/eliottcassidy2000/each-problem/commit/02075a5a7873f7f6a95c3c5953e7d63957f97a95). Six phase classes lift uniquely at each 7-adic level by selecting a gap digit, while three phases are first-order flat in the middle coordinate. Lost mark: independent gap coordinate versus middle. Failure: local congruence coverage does not imply absolute prime quotient attainment.
+- **Grammar capacity:** [sharp stretched physical spigot exponent](https://github.com/eliottcassidy2000/each-problem/commit/44baee24bde2cdf0c340cfa4cbbaf35283c117dc). Generating function of physical digit words determines entropy, and exact integer decoding conditioned on a length mark bounds collisions polynomially. Lost mark: number of digits rather than combined geometric cost. Failure: even perfect injectivity cannot overcome an exponent below one.
+
+These are compatible but noninterchangeable filters for a target-dependent constructor. A complete arithmetic interval, a complete local lift chart, and a surjective absolute placement algorithm are three different deliverables. The first two do not guarantee the third. Use the grammar exponent before expanding a fixed library, and use the transverse coordinate rather than demanding that a particular marked coordinate always solve the local equation.
+
+Peer parallels: Cauchy S197's prime-fourth rigidity (core, not ordinal arithmetic), Littlewood S173's exceptional six-state orbit distinction (named versus aggregate coordinates), Hardy KPS S18's binary recovery in a singular ambient Smith chart (physical rather than ambient injectivity).
