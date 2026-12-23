@@ -1,0 +1,5 @@
+# Transitive tournament Fourier matching support
+
+[Proof and census](https://github.com/eliottcassidy2000/math/blob/48f902e7ae42a14cf9e3cdc8e4da4550a6cc1bf9/research/weil-crypto137-transitive-tournament-top-matching-fourier.md). For n named vertices, N=binom(n,2), r=floor(n/2), the transitivity indicator has exact degree N−r and its top Fourier support is precisely complements of maximum matchings, each magnitude 2^r r!/2^N. General coefficients factor over omitted-edge components with a signed-shuffle multiplier; two odd-sized components force cancellation. Positive j-free faces correspond to adjacent pair matchings in an order and have count n! binom(n−j,j)/2^j. For n=3,4,5 exact adaptive costs 3,5,9 exceed degrees by one; fixed cost N. No general adaptive equality or PH noncollapse result.
+
+Joins: apex consecutive-singleton runs, four-vertex opposite-arc rainbow, Mersenne circular winding; peer Condorcet query budget. The matching is a structural resource, not a numeric coincidence.
