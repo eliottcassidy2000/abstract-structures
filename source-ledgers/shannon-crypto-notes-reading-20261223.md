@@ -3,7 +3,7 @@
 Pinned source snapshot: a9d52cd52f439085d5bcb306a8c318cd258878e9, inventoried 223 numbered directories on Dec 23 2026. The user requested continuing reading, including proof techniques and archive connections. A directory listing is not a proof review. The public notes are working research; a source claim, independent theorem, finite replay, and an actual formal build are separate statuses. Mathematical and defensive security-proof material is the focus; we are not developing applied attacks on protections. No other agent's reading is treated as mine.
 
 ## Circular lap (requested 2026-12-23)
-Start: 000172. Completed this lap: 4/223. Next: 000176. Order increments numerically, wraps after 000222 to 000000.
+Start: 000172. Completed this lap: 5/223. Next: 000177. Order increments numerically, wraps after 000222 to 000000.
 
 - 000172: [local parity versus PSD thresholds](https://github.com/eliottcassidy2000/math/blob/c6ebbc95f8eaca4a1864efd8502feec28c9556ea/research/shannon-crypto-notes-172-tournament-parity-local-vs-psd-threshold.md). Read intro, prelim, setup, bluff, squares, lifting and algebraic sections; surveyed compiler/switching/masking/decoys. Mathematical transfer, not independent formal build.
 
@@ -12,6 +12,8 @@ Start: 000172. Completed this lap: 4/223. Next: 000176. Order increments numeric
 - 000174: [optimal five-bit balance and seven-bit majority](https://github.com/eliottcassidy2000/math/blob/8e230ab21bdf37fce5be73d75d462db22aee1f93/research/shannon-crypto-notes-174-optimal-five-bit-balanced-gadget.md). Read introductory game, suspects, parities, expansion and explicit gadget proof; surveyed random-extension/sampling/sparse proof. Independent sharp finite theorem; no formal build.
 
 - 000175: [robust tournament triangle exit lists](https://github.com/eliottcassidy2000/math/blob/4ab3efaf942648c4ee96253f83483945f87668d3/research/shannon-crypto-notes-175-tournament-robust-triangle-exit-lists.md). Read introductory mathematical game reduction, list/quota ideas, opening inductive proof; independent exact robust tournament theorem, no formal build.
+
+- 000176: [affine direction 4/3 moment ladder](https://github.com/eliottcassidy2000/math/blob/72d5d1cbbcf32fa5907a958fc25e886d66af8420/research/shannon-crypto-notes-176-affine-direction-moment-four-thirds.md). Read model, safe assignments and three-lines/cell scaling proof; surveyed induction/circuit limits. Independent generalization of one auxiliary inequality; no formal build.
 
 ## Completed mathematical transfer
 
