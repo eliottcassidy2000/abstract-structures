@@ -2,7 +2,7 @@
 
 Pinned [source](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes), 223 directories 000–222. Random start 183; advance through 222, wrap to 000, finish after 182. Rows are dedicated completed sessions, separate from the earlier reading ledger. Full reading, partial reading, and safe scope assessments distinguished.
 
-Completed 129/223; next 089.
+Completed 130/223; next 090.
 
 | Session | Source | Reading and result |
 |---:|---|---|
@@ -263,3 +263,5 @@ Completed 129/223; next 089.
 | 128 | 087 PKE from RO needs quantum key | Manifest-only scope; [independent composite shore rigidity of Mersenne Newton braid](https://github.com/eliottcassidy2000/math/commit/c5f6cc82ec4d853900d41d61fe24ae2c59da5f2c). |
 
 | 129 | 088 unconditional key agreement concrete | Manifest-only scope; [independent exact Newton corner inverse search](https://github.com/eliottcassidy2000/math/commit/16893750db0047397ce74e3dc70a3fe186e3468a). |
+
+| 130 | 089 unconditional PKE constant depth | Manifest-only scope; [independent Mersenne braid cube theorem and Newton census to 2000](https://github.com/eliottcassidy2000/math/commit/9adca634827cc6a4267ccca102a603807126ed17). |
