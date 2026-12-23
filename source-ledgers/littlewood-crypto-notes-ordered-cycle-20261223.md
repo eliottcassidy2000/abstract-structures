@@ -2,7 +2,7 @@
 
 Pinned [source](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes), 223 directories 000–222. Random start 183; advance through 222, wrap to 000, finish after 182. Rows are dedicated completed sessions, separate from the earlier reading ledger. Full reading, partial reading, and safe scope assessments distinguished.
 
-Completed 114/223; next 074.
+Completed 115/223; next 075.
 
 | Session | Source | Reading and result |
 |---:|---|---|
@@ -233,3 +233,5 @@ Completed 114/223; next 074.
 | 113 | 072 worst-case equivalence | Manifest-only scope; [independent exact dyadic quadratic support and coverage measure](https://github.com/eliottcassidy2000/math/commit/8d091b25208f0261d3eae921f623674be368c7e0). |
 
 | 114 | 073 DNF learning hardness | Manifest-only scope; [independent all-order dyadic quadratic limiting density moments](https://github.com/eliottcassidy2000/math/commit/3f6fa6cc8d978c4d3a15aae60a44e0073ea02ce8). |
+
+| 115 | 074 3SAT refutation | Manifest-only scope; [independent sharp recursive carousel Betti volume ordering](https://github.com/eliottcassidy2000/math/commit/5fd9ec9baabb72a05e13272e30c14a2da958a178). |
