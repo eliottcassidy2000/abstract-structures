@@ -265,7 +265,7 @@ Dedicated 203 pass: formal-translation series, excess slope control, cover inter
 [Exact all-prime digit stripe and weighted ternary extension](https://github.com/eliottcassidy2000/math/commit/fe6b933084f8c7b8ffc7ff5a338428e5e2dbc506): rank telescoping and Lucas carry plus lower-digit construction; arbitrary integer weighted ternary unit normalization sharp, prime five weighted counterexample. Scope exact agreement not mixed-characteristic correlation.
 
 ## Random-start sequential cycle (owner correction, Dec 23)
-Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw: **000209**. Order: 209 → 210 → … → 222 → 000 → … → 208. Count: **6/223**; next: **000215**. Prior passes are retained above but do not count for this new traversal. Each completed pass gets a dated proof link and advances one slot.
+Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw: **000209**. Order: 209 → 210 → … → 222 → 000 → … → 208. Count: **7/223**; next: **000216**. Prior passes are retained above but do not count for this new traversal. Each completed pass gets a dated proof link and advances one slot.
 
 - Cycle 1/223: 000209 — [heterogeneous spread support growth](https://github.com/eliottcassidy2000/math/commit/5eb70e15cce4134fac4708e04643313440d85a7a). Exact completed pass; next 000210.
 
@@ -278,3 +278,5 @@ Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw:
 - Cycle 5/223: 000213 — [universal mixed-primary additive packet](https://github.com/eliottcassidy2000/math/commit/08022cc2f138c06daa49740b14ac197c0f272521). Source levels proof, group ring and full product span/small basis mechanism read. No Lean. Next 000214.
 
 - Cycle 6/223: 000214 — [two-view tournament score lists](https://github.com/eliottcassidy2000/math/commit/eabb9336b11480ee1f878ef054f4bc74b81bad95). Source residue route, applications and geometry plus prior splitting proof. Exact one-view budget, 5-list joint guarantee and 3-list joint certificate for all labelled n≤5; next 000215.
+
+- Cycle 7/223: 000215 — [exact k-arc-strong tournament threshold and star pins](https://github.com/eliottcassidy2000/math/commit/925531838ef94be241d23010fc2971207cfb646a). Intervals, rounding, odd cuts, sharpness and zonotope proofs studied. Next 000216.
