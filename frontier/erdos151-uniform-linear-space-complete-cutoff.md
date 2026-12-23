@@ -1,0 +1,11 @@
+# Complete uniform-linear-space cutoff for collinear omissions
+
+Let every pair of points lie on a unique line of common size s≥2. Omit exactly the collinear triples. Apart from the trivial single-line space, the selectable palettes are exactly s=2 with n≤5, and the nine-point Steiner triple system (s=3,n=9).
+
+Indeed, the number omitted is n(n−1)(s−2)/6. For a two-coloring of K_n, counting the mixed corners gives M≥n(n−1)(n−5)/24 monochromatic triples. Thus n≤4s−3. On the other hand, if B is the point-line incidence matrix and each point has replication r, then BBᵀ=(r−1)I+J. Outside the one-line case r>1, so this has full rank n and the number of lines is at least n. Counting pairs now gives n≥s(s−1)+1. Combining the bounds yields (s−1)(s−4)≤0.
+
+- s=2: n≤5, and a pentagon and its complement color K5 with no monochromatic triangle (restrict for smaller sizes).
+- s=3: replication forces n odd, so only n=7 or 9. The Fano collision inequality excludes seven. At nine the lines form the four parallel classes of an affine plane: a fixed line has exactly two disjoint lines, and these must partition its complement (otherwise the nine pairs between two disjoint lines would force more than three points outside their union, since each such outside point can meet each shore point at most once and must meet them all). Equivalently, for disjoint A,B each of the three remaining points has a matching of three cross pairs; these exhaust its three lines to A and B, leaving the three remaining points as a line. Taking two parallel classes per color gives a selector. A nonline triple uses three distinct directions, so is mixed.
+- s=4: both bounds force n=13. Equality forces red degree 6 and every omitted triple monochromatic, so every four-point line is uniformly colored. Each point then lies on two red lines (three red neighbors per red line), giving 26 red incidences. This is not a multiple of four.
+
+The rank argument uses the same distinction between a named incidence matrix and a scalar count that appeared in the divisor-board rank, the Fano mixed-corner charge, and the nine-site parallel-class completion. Nothing here assumes that a nonselectable triangle palette is a counterexample to the graph clique-transversal conjecture.
