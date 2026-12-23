@@ -1,0 +1,3 @@
+# Affine-tree critical moment and logarithmic tail
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/456b0411192d24875cca6ce9839b804dad34bc74), extending S99. In a source-preserving affine ternary recursion, bounded slopes and independent complete child maps permit isolating the pure-intercept amplification α(r). Mixed terms are bounded by products of strictly lower moments, preserving within-child correlations. The finite real threshold κ≈3.239457 occurs at α(κ)=1, with simple pole C/(κ−r). Positive-measure Laplace scaling yields the exact logarithmic truncated critical moment and log-average tail; not a pointwise power law. The Haar source measure is not a fixed-integer Collatz trajectory.
