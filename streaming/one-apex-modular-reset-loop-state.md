@@ -1,0 +1,7 @@
+# Equal-length reset loops expose the optimal modular continuation state
+
+For one-apex tournament word recurrence P'=2P+c, L'=c, H'=H+(1−c)(P+L), the full minimal modular state at M≥3 is (P mod M,L,H mod M). Distinct states separate by two-bit suffixes; with strong endpoints enforced, three suffixes ending 0 suffice. Exact admissible cardinality 2M² for odd M, M²/2 for even M. M=1,2 outputs constant.
+
+The constructive reset lemma: write M=2^r m odd part, choose R≥max(r,2) divisible by ord_m(2) when m>1. Move the second of two marked ones from adjacent position to distance R+1, leaving sufficient trailing zeros. P and L match mod M, while the quadratic adjacency correction changes H by δ=2−2^R, gcd(δ,M)=gcd(2,M). Append a common suffix resetting P=L=0; two equal-length loops now realize each admissible H residue by varying the number of the second loop. Append a final word to set the desired P,L. This is a complete continuation-state reachability argument, not a mere output-residue certificate or an absolute H coverage theorem.
+
+Reusable structure: same-length local edit, frozen endpoint register, reset loop pair, unit increment on parity coset, complete finite response equivalence. [Full proof and exact controls](https://github.com/eliottcassidy2000/each-problem/commit/4c16d34f0052dd3c97cedd73a7e7cbc7c0f43703); [inherited S176 streaming circuit](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session176_tournament_information_20261104/gates/NOTE.md).
