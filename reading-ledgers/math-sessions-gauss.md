@@ -15,4 +15,6 @@ Use the public Git tree API (not Contents listing, which truncates at 1000). At 
 |---:|---:|---|---|
 | 1 | 21036 | 2026-12-14 research/heraclitus_gilbreath_all_prime_cold_sign_entropy_120479_return_grammar_20261214.md | [Sharp nine-position return grammar](https://github.com/eliottcassidy2000/each-problem/commit/8522fe475664a896725650cc9cef496df4b3096a) |
 
-**Completed: 1/23277. Next: 21037, research/heraclitus_gilbreath_all_prime_four_single_chamber_cubic_marks_20261214.md.**
+| 2 | 21037 | 2026-12-14 research/heraclitus_gilbreath_all_prime_four_single_chamber_cubic_marks_20261214.md | [Integral cubic antipodal marks](https://github.com/eliottcassidy2000/each-problem/commit/a7e67d1ddf4f510f0e710ce674b0f6a098eb8f76) |
+
+**Completed: 2/23277. Next: 21038, research/heraclitus_gilbreath_boolean_pascal_47_no_young_chart_20261214.md.**
