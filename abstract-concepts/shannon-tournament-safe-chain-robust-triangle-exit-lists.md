@@ -1,0 +1,3 @@
+# Robust tournament triangle exit lists
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/4ab3efaf942648c4ee96253f83483945f87668d3/research/shannon-crypto-notes-175-tournament-robust-triangle-exit-lists.md). One-hit triangle list complement is transitive; two-hit list complement is a chain in the out-neighborhood inclusion poset (safe arcs in no triangle); three-hit requires every cyclic vertex. The middle objective is exact longest weighted chain, unlike the first. Each chain has a Ferrers insertion chart on the complement. Labeled tournaments with safe height n−2 count n!(n−2)(3n−7)/6. A single defective triangle has three charts, all other two-exterior-vertex defects have unique charts. Verified through n=6. Not a proof of Chan–Pak.
