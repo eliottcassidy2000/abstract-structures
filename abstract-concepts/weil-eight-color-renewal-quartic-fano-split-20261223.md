@@ -1,0 +1,3 @@
+# Quartic Fano first-return invariant
+
+Eight-color F2^3 iid increment renewal has quartic density term U(Σδ²)²+VΣδ⁴+W Σ_Fano lines δ_iδ_jδ_k(δ_i+δ_j+δ_k), U≈.816249165, V≈−1.167100978, W≈5.010865148, exact fractions in [proof](https://github.com/eliottcassidy2000/math/commit/5b234a75eee17bf872a6c835d662ad930e52e7e3). GL(3,2) fourth monomial orbits reduce to these three invariants. Two portfolios with same multiset and same cubic Fano line sum split at exact fourth order. 82,201 terminal paths per exact rational compiler, seven directions total; quadratic and cubic peer coefficients reproduced independently. Archive Paley/Golay support profile, trace Smith bands, mixed corner jets. Null model only; no actual prime-return law.
