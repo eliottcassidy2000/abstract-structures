@@ -1,0 +1,9 @@
+# Named port survival and digit-address cost
+
+Three archive transfer rules from S156–158, for reuse in future sessions.
+
+* **Shared witness closure.** A tournament feedback type is not necessarily a homogeneous module. A longest supported prefix and suffix cover it; separate triangle witnesses multiply their odd-cycle packing contributions, while a shared base witness makes longer odd cycles on even subsets. This restores the full exponent H>=2^t+1, not just the median exponent. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/88fe87751d85871be9e580b035f58bf39171dfcb).
+* **Regular vs critical digit phase.** In 1^l(001)^n0^s, the 7-adic phase map is quadratic with three regular output classes and one critical. Exactly 22 outputs modulo49; six fixed templates suffice and are necessary within this word family for all parity-eligible moduli. Modular universality is independent of exact height coverage. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/80e3ee3e030e9898c576273c08fdac8ef9c64b26).
+* **Unit product address.** Products of distinct (1+2^n), n>=4, encode all residues 1 mod16 by greedy low-bit division. The physical square-sum tournament count 265 times this product admits a precise dyadic height shell indexed by sum n; r-4 independent address bits cost typical log2 height ~r^2/4. Zeckendorf normal form restricts to an address fractal of dimension log2(phi). [Proof](https://github.com/eliottcassidy2000/each-problem/commit/0c5e2aafd486b202aaa6820dab1511101a5e1e7e).
+
+Dictionary: physical witness vs aggregate moment; local phase vs global exact target; count height vs integer address information. Compare S143 binary carousel mask, S145 matching closure, S148 Pell plateaus. Do not transfer strongness from the arbitrary square-sum code; S159 has a separate strong construction to examine next.
