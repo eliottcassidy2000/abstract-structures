@@ -2,7 +2,7 @@
 
 User's Dec 23 02:24 UTC directive: random initial directory, one dedicated session per directory in numeric order, advancing only after completion and wrapping once. Random start 000189; pinned release a9d52cd52f439085d5bcb306a8c318cd258878e9. Target 223. Earlier nine sessions remain in the separate historical ledger and do not count toward this traversal.
 
-**Completed: 60/223. Next: 000026.**
+**Completed: 61/223. Next: 000027.**
 
 Every row must include source ID, verified result or scoped defensive review, source reading scope, and proof/report commit. Formal verification is separately tracked. No claim of proof of an open conjecture follows merely from completing a session.
 
@@ -125,3 +125,5 @@ Every row must include source ID, verified result or scoped defensive review, so
 - 59. 000024: [complete sparse Pascal all-prime cutoff](https://github.com/eliottcassidy2000/math/commit/a0f2af396bc2de2701ceb3c810b6f4dbb76558a3). Source opening only; closes arbitrary sparse binary Newton seed all-prime admissibility (only degree two) and exact signed powers-of-two quadratic coefficient rail. 65,534 words, 703,962 Lucas evaluations. Independent prime-wheel theorem, not Gilbreath proof.
 
 - 60. 000025: [exact leading coefficient of admissible Newton rails](https://github.com/eliottcassidy2000/math/commit/f02c8128e5e3ba15b60626ddbb47616cfc7eb99f). Opening high-level context only; all-degree sharp product of high-slab odd primes, necessary and sufficient by rootless local polynomials and CRT. Explicit minima through degree45, 319 wheels and 102,207 residues. Independent prime-wheel theorem, not actual prime adjacency.
+
+- 61. 000026: [full circulant tournament rank-period product](https://github.com/eliottcassidy2000/math/commit/69d990870a468fd96b96f5d32d8198212f16108c). Opening permutation context only; full rank generating function by order of 2 and inversion orbit; prime-size minimum iff odd order, 16,382 boards through n27. Independent matrix geometry.
