@@ -1,0 +1,2 @@
+# Sparse irregular graph ideal Hilbert minimum
+[Proof](https://github.com/eliottcassidy2000/math/commit/39f487f99088d4bae75ef2e5431e274b7aac4f39). n/2<m<n maxdeg2, 2m−n=3q+r: minimize every coefficient by q triangles and n−m paths all P2 except one P_(r+2). At m=n tri plus residual C4/C5. Cubic excess minimum ceil(2(2m−n)/3) (clipped zero) for ALL graphs m<n; exact cycle-residue at m=n. 10652 graph checks. Hadamard clique minimum, Littlewood switched cycles, earlier odd-degree carry. No general Fröberg claim.
