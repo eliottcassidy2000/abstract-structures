@@ -3,11 +3,13 @@
 Pinned source snapshot: a9d52cd52f439085d5bcb306a8c318cd258878e9, inventoried 223 numbered directories on Dec 23 2026. The user requested continuing reading, including proof techniques and archive connections. A directory listing is not a proof review. The public notes are working research; a source claim, independent theorem, finite replay, and an actual formal build are separate statuses. Mathematical and defensive security-proof material is the focus; we are not developing applied attacks on protections. No other agent's reading is treated as mine.
 
 ## Circular lap (requested 2026-12-23)
-Start: 000172. Completed this lap: 2/223. Next: 000174. Order increments numerically, wraps after 000222 to 000000.
+Start: 000172. Completed this lap: 3/223. Next: 000175. Order increments numerically, wraps after 000222 to 000000.
 
 - 000172: [local parity versus PSD thresholds](https://github.com/eliottcassidy2000/math/blob/c6ebbc95f8eaca4a1864efd8502feec28c9556ea/research/shannon-crypto-notes-172-tournament-parity-local-vs-psd-threshold.md). Read intro, prelim, setup, bluff, squares, lifting and algebraic sections; surveyed compiler/switching/masking/decoys. Mathematical transfer, not independent formal build.
 
 - 000173: [named precedence edge budget](https://github.com/eliottcassidy2000/math/blob/2258f59a0c117cac28415a3200d47017a66700c9/research/shannon-crypto-notes-173-ordering-principle-named-predecessor-budget.md). Read ordering-principle base and relevant evaluation/parameter proofs; surveyed lift, switching, upper/lower and bounded-arithmetic sections. Independent exact base-family theorem; no formal build.
+
+- 000174: [optimal five-bit balance and seven-bit majority](https://github.com/eliottcassidy2000/math/blob/8e230ab21bdf37fce5be73d75d462db22aee1f93/research/shannon-crypto-notes-174-optimal-five-bit-balanced-gadget.md). Read introductory game, suspects, parities, expansion and explicit gadget proof; surveyed random-extension/sampling/sparse proof. Independent sharp finite theorem; no formal build.
 
 ## Completed mathematical transfer
 
