@@ -265,7 +265,7 @@ Dedicated 203 pass: formal-translation series, excess slope control, cover inter
 [Exact all-prime digit stripe and weighted ternary extension](https://github.com/eliottcassidy2000/math/commit/fe6b933084f8c7b8ffc7ff5a338428e5e2dbc506): rank telescoping and Lucas carry plus lower-digit construction; arbitrary integer weighted ternary unit normalization sharp, prime five weighted counterexample. Scope exact agreement not mixed-characteristic correlation.
 
 ## Random-start sequential cycle (owner correction, Dec 23)
-Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw: **000209**. Order: 209 → 210 → … → 222 → 000 → … → 208. Count: **22/223**; next: **000008**. Prior passes are retained above but do not count for this new traversal. Each completed pass gets a dated proof link and advances one slot.
+Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw: **000209**. Order: 209 → 210 → … → 222 → 000 → … → 208. Count: **23/223**; next: **000009**. Prior passes are retained above but do not count for this new traversal. Each completed pass gets a dated proof link and advances one slot.
 
 - Cycle 1/223: 000209 — [heterogeneous spread support growth](https://github.com/eliottcassidy2000/math/commit/5eb70e15cce4134fac4708e04643313440d85a7a). Exact completed pass; next 000210.
 
@@ -310,3 +310,5 @@ Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw:
 21. 000006 — parity-conditioned tournament cyclic triangle moments, exact first odd/even split; signature methods excluded. [Proof](https://github.com/eliottcassidy2000/math/commit/74d18c4d039983dadb88fc032757c610af5a66b6).
 
 22. 000007 — independent exact local summand budgets for all five Platonic sequences (2,4,2,2,2 modulo all integers); implementation excluded. [Proof](https://github.com/eliottcassidy2000/math/commit/305fea8a79a0d2101c48530b75d5389e251e4b1f).
+
+23. 000008 — prime cubes as two tetrahedra iff a Pell rail, exact 89/109 relation; unique dodecahedral prime cube 11³; protocol topic excluded. [Proof](https://github.com/eliottcassidy2000/math/commit/9eecf0a6d0e1d527567dd2cd802223fa3c881d94).
