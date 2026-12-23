@@ -2,7 +2,7 @@
 
 Pinned [source](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes), 223 directories 000–222. Random start 183; advance through 222, wrap to 000, finish after 182. Rows are dedicated completed sessions, separate from the earlier reading ledger. Full reading, partial reading, and safe scope assessments distinguished.
 
-Completed 166/223; next 126.
+Completed 168/223; next 128.
 
 | Session | Source | Reading and result |
 |---:|---|---|
@@ -337,3 +337,7 @@ Completed 166/223; next 126.
 | 165 | 124 OT or Bob estimates Alice | Manifest-only scope; [independent self-converse carousel two-pole parity law](https://github.com/eliottcassidy2000/math/commit/5425d67094784d41e3a0a8cf592aa0928fa4e6de). |
 
 | 166 | 125 SFE without OT oracle | Manifest-only scope; [independent exact characteristic-five marginal minima through k7](https://github.com/eliottcassidy2000/math/commit/4fb9aeb7d60146aea5f0dc0eae1db1604c812b6b). |
+
+| 167 | 126 random oracle two party computation | Manifest-only scope; [independent exact char5 k8 support 256](https://github.com/eliottcassidy2000/math/commit/94e9025a6b4a2ac59614d06245cf14cd99aa8941). |
+
+| 168 | 127 permutable PRP from OWF | Manifest-only scope; [independent exact char5 k9 support512 via orbit knapsack](https://github.com/eliottcassidy2000/math/commit/20a003f84527775e0ca1204bb95ba5316295ea60). |
