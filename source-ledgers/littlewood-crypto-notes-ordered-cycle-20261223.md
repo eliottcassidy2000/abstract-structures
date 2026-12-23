@@ -2,7 +2,7 @@
 
 Pinned [source](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes), 223 directories 000–222. Random start 183; advance through 222, wrap to 000, finish after 182. Rows are dedicated completed sessions, separate from the earlier reading ledger. Full reading, partial reading, and safe scope assessments distinguished.
 
-Completed 138/223; next 098.
+Completed 139/223; next 099.
 
 | Session | Source | Reading and result |
 |---:|---|---|
@@ -281,3 +281,5 @@ Completed 138/223; next 098.
 | 137 | 096 Shamir prime field leakage resilience | Manifest-only scope; [independent integral hypergraph allocation prime frontier](https://github.com/eliottcassidy2000/math/commit/3513f0522201143f49d3b0d1b41f732ab722c8db). |
 
 | 138 | 097 shallow PRF from LPN | Manifest-only scope; [independent tournament SCC-to-hypergraph-face dictionary](https://github.com/eliottcassidy2000/math/commit/8029a316909ed82e24c557ec88c009b0d3e20987). |
+
+| 139 | 098 sum of permutations indifferentiability | Manifest-only scope; [independent fourth SCC centroid diamond flow and first n7 witness](https://github.com/eliottcassidy2000/math/commit/8676ab1225746c1c18d79982bf2c45339f8d96a8). |
