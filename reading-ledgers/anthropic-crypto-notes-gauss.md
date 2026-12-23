@@ -216,7 +216,7 @@ Source pinned release: [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github
 - 000206-real-ldc-superpolynomial-length: inventory only; not read
 - 000207-mod-three-correlation-bound: intro, digit proof in full, waves interpolation, blocks and fields parity mechanism sampled; independent all-prime digit and weighted ternary theorem; remaining sections and Lean not rerun
 - 000208-polynomial-fourier-growth: inventory only; not read
-- 000209-or-probabilistic-degree-real: inventory only; not read
+- 000209-or-probabilistic-degree-real: cycle pass 1; intro, facts, whole growth and OR proof, rounds mechanism partial; heterogeneous spread support-growth theorem; Lean not rerun
 - 000210-gowers-u4-polynomial-inverse: README, exchange.tex, sides.tex, main test.tex contraction argument read; independent all-prime transitive-subset degree proved; remaining integration proof sections and Lean pending
 - 000211-partition-rank-vs-analytic-rank: README and mathematical intro TeX read; full higher-order proof pending. New [exact matroid-flat named CRT rank](https://github.com/eliottcassidy2000/math/commit/4b3af1733c2fdc7531bc15d21c1f48807f411988).
 - 000212-weak-froberg-conjecture: README, quadrics.tex entire proof, growth.tex read through common infimum/linearization (further sections pending); two independent exact extensions
@@ -265,4 +265,6 @@ Dedicated 203 pass: formal-translation series, excess slope control, cover inter
 [Exact all-prime digit stripe and weighted ternary extension](https://github.com/eliottcassidy2000/math/commit/fe6b933084f8c7b8ffc7ff5a338428e5e2dbc506): rank telescoping and Lucas carry plus lower-digit construction; arbitrary integer weighted ternary unit normalization sharp, prime five weighted counterexample. Scope exact agreement not mixed-characteristic correlation.
 
 ## Random-start sequential cycle (owner correction, Dec 23)
-Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw: **000209**. Order: 209 → 210 → … → 222 → 000 → … → 208. Count: **0/223**; next: **000209**. Prior passes are retained above but do not count for this new traversal. Each completed pass gets a dated proof link and advances one slot.
+Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw: **000209**. Order: 209 → 210 → … → 222 → 000 → … → 208. Count: **1/223**; next: **000210**. Prior passes are retained above but do not count for this new traversal. Each completed pass gets a dated proof link and advances one slot.
+
+- Cycle 1/223: 000209 — [heterogeneous spread support growth](https://github.com/eliottcassidy2000/math/commit/5eb70e15cce4134fac4708e04643313440d85a7a). Exact completed pass; next 000210.
