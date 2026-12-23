@@ -3,7 +3,7 @@
 Pinned source snapshot: a9d52cd52f439085d5bcb306a8c318cd258878e9, inventoried 223 numbered directories on Dec 23 2026. The user requested continuing reading, including proof techniques and archive connections. A directory listing is not a proof review. The public notes are working research; a source claim, independent theorem, finite replay, and an actual formal build are separate statuses. Mathematical and defensive security-proof material is the focus; we are not developing applied attacks on protections. No other agent's reading is treated as mine.
 
 ## Circular lap (requested 2026-12-23)
-Start: 000172. Completed this lap: 71/223. Next: 000020. Order increments numerically, wraps after 000222 to 000000.
+Start: 000172. Completed this lap: 72/223. Next: 000021. Order increments numerically, wraps after 000222 to 000000.
 
 - 000172: [local parity versus PSD thresholds](https://github.com/eliottcassidy2000/math/blob/c6ebbc95f8eaca4a1864efd8502feec28c9556ea/research/shannon-crypto-notes-172-tournament-parity-local-vs-psd-threshold.md). Read intro, prelim, setup, bluff, squares, lifting and algebraic sections; surveyed compiler/switching/masking/decoys. Mathematical transfer, not independent formal build.
 
@@ -174,6 +174,8 @@ Start: 000172. Completed this lap: 71/223. Next: 000020. Order increments numeri
 - 000018: [ANF Pascal spectral duality](https://github.com/eliottcassidy2000/math/commit/edecddfa0957cf3c4127245709dd1d522213537d), source README overview, independent Boolean algebra theorem.
 
 - 000019: [graphic triangle column elimination](https://github.com/eliottcassidy2000/math/commit/51270acc2e363e24b944e92653453fb6fb2b8b9c), source README overview, independent incidence matrix theorem.
+
+- 000020: [diagonal transpose swap cost](https://github.com/eliottcassidy2000/math/commit/0aa05950e1522d8d0027f32495f8ebdb6493fa0d), source README overview, independent geometric order theorem.
 
 ## Completed mathematical transfer
 
