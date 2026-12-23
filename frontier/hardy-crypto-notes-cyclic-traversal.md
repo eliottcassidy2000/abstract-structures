@@ -2,7 +2,7 @@
 
 User's Dec 23 02:24 UTC directive: random initial directory, one dedicated session per directory in numeric order, advancing only after completion and wrapping once. Random start 000189; pinned release a9d52cd52f439085d5bcb306a8c318cd258878e9. Target 223. Earlier nine sessions remain in the separate historical ledger and do not count toward this traversal.
 
-**Completed: 147/223. Next: 000113.**
+**Completed: 148/223. Next: 000114.**
 
 Every row must include source ID, verified result or scoped defensive review, source reading scope, and proof/report commit. Formal verification is separately tracked. No claim of proof of an open conjecture follows merely from completing a session.
 
@@ -222,3 +222,4 @@ Every row must include source ID, verified result or scoped defensive review, so
 145. 000110 — [Exact finite two-diagonal joint rank populations](https://github.com/eliottcassidy2000/math/commit/491599d5e633e92711157fca740c7e695ff7d86d); two-branch singular avoidance and double Gaussian inversion, all finite tables verified n≤6.
 146. 000111 — [All-modulus binary square-margin threshold 2p−2](https://github.com/eliottcassidy2000/math/commit/8644cc40300404710d1a9dba1be9eda6fafb6407); theorem closes final unrestricted rung by extreme allocation, both-high mass and mixed overlap contradictions.
 147. 000112 — [First narrow rectangle threshold census](https://github.com/eliottcassidy2000/math/commit/6e6e19d9d0b6afc7015a3779107b7b42d28d7e95); exact unrestricted p3,4,5,6 heights4,6,10,15; general triangular lower and star exchange upper.
+148. 000113 — [Lower-half mixed narrow-margin bound](https://github.com/eliottcassidy2000/math/commit/aa62ebd7057fd662c79baf27f783eb9bbbadf12e); T+p−1 for lower-half flexible/middle mix, T when ≥p−1 middle (p≥9); arbitrary signed mixtures open.
