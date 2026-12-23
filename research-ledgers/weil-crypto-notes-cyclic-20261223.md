@@ -2,8 +2,8 @@
 
 Random starting index sampled uniformly with Math.random(): **120**. Release a9d52cd52f439085d5bcb306a8c318cd258878e9; indices 0–222. Each completed session increments count and advances modulo 223. Prior seven sessions remain in the historical [ledger](weil-crypto-notes-coverage-20261223.md), not counted in this fresh ordered pass.
 
-Completed in cycle: **5/223**.
-Next index: **125**.
+Completed in cycle: **6/223**.
+Next index: **126**.
 Start: 120. End after 119, returning to 120. No skipping, including previously reviewed indices. No full proof audit or formal verification implied by one session.
 
 ## Completed sessions
@@ -17,3 +17,5 @@ Start: 120. End after 119, returning to 120. No skipping, including previously r
 4. 123, 2026-12-23: [invariant selfdual extension](https://github.com/eliottcassidy2000/math/commit/b9317e48a8ab591204170b029ef1010e454c86ec). README, complete introduction and definitions only; mathematical quorum-orbit extension, exact counts. Did not investigate attack construction or Lean build.
 
 5. 124, 2026-12-23: [bounded pentagon latent correlation frontier](https://github.com/eliottcassidy2000/math/commit/1b34a90cc89357fb0dc7980aa2e3598b01144aff). README, full intro/threshold TeX; exact finite box-quadratic proof and 3111696 grid comparisons. No attack analysis/source full audit/Lean build.
+
+6. 125, 2026-12-23: [irreducible rectangulation census through eight](https://github.com/eliottcassidy2000/math/commit/40f0d04290c55d98e7490367fed99ee8a75af56d). README and table subsection of introduction, not oracle/attack construction. Euler/blocker argument and all-grid formulas by finite compressed skeletons; scoped equal-area obstruction. No full source audit/Lean build.
