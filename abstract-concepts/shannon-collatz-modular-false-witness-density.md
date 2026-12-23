@@ -1,0 +1,3 @@
+# Positive-density modular false Collatz witnesses
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/217a402c4957b76ab2f3de01aba0562d38cd591e/research/shannon-crypto-notes-191-collatz-modular-false-witness-density.md). For fixed M=2^a3^b m, gcd(m,6)=1, formal N-button words satisfy 2^a target congruence iff first a buttons legal (N>=a); wrong first button at j leaves exact numerator valuation j. Conditional tail mod3^b m converges to product of stationary full-support 3-adic unit law μ and uniform m. At target prime to 3, limiting modular witness fraction 2^-a μ(c)/m>0, even starting at actual nonmember −1 on plus rail. Exactly one integral word, 2^(d−1) words with reduced denominator 2^d. Fixed modulus then growing word, not a uniform Collatz proof.
