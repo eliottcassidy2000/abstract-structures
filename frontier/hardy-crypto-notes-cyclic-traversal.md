@@ -2,7 +2,7 @@
 
 User's Dec 23 02:24 UTC directive: random initial directory, one dedicated session per directory in numeric order, advancing only after completion and wrapping once. Random start 000189; pinned release a9d52cd52f439085d5bcb306a8c318cd258878e9. Target 223. Earlier nine sessions remain in the separate historical ledger and do not count toward this traversal.
 
-**Completed: 113/223. Next: 000079.**
+**Completed: 114/223. Next: 000080.**
 
 Every row must include source ID, verified result or scoped defensive review, source reading scope, and proof/report commit. Formal verification is separately tracked. No claim of proof of an open conjecture follows merely from completing a session.
 
@@ -188,3 +188,4 @@ Every row must include source ID, verified result or scoped defensive review, so
 111. 000076 — [Gilbreath cap20/22 exact top shelf](https://github.com/eliottcassidy2000/math/commit/79a8d585f0b981edb00027217da7c806fc44d729); depth123/65 extinction of7/9, sharp admissible depths122/64 by marked DAG language and parity.
 112. 000077 — [Tournament polar rank active support theorem](https://github.com/eliottcassidy2000/math/commit/b56954b757826bb29f0941138e59fbf9397a3f3a); rank r support≤2r, equality disjoint tetrahedra, all-order binomial polynomial leading N^(4h)/(24^h h!).
 113. 000078 — [Near-maximum support classification all ranks](https://github.com/eliottcassidy2000/math/commit/64d56a6c26c6d293a15079a8db0a1d1184068b95); rank2h support4h−1 iff a single shared tetrahedral vertex; coefficient (4h−1)!/(72·24^(h−2)·(h−2)!), bias+2^-h.
+114. 000079 — [Moore57 global Max-Cut gap](https://github.com/eliottcassidy2000/math/commit/7170bd2c089f1f5c7923a4ef4ef342632787edcf); conditional 52800 or ≤52793, six intervening cuts impossible, seventh deficit named center residual, exact shore spectrum.
