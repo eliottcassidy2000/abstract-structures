@@ -1,0 +1,3 @@
+# Mixed Haar support of actual integer multiplication
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/cdd3f46a96c482c4b4994c13f9085137122b9eab). In bit-reversed dyadic order the odd multiplier gives a signed permutation transfer at each Haar depth. The entire family a=2^r b−1, odd b<2^r at m=2r, aliases all signed strip counts C_j, yet its named carry signs at x=1 reconstruct the hidden high bits with r−1 optimal binary reads. The recurrence at the next level reintroduces odd-address b carries. A two-dimensional tensor of level-counts still aliases; a marked tournament root-star explicitly retains the physical signs. No assertion about unrelated Jordan or LRC operators.
