@@ -2,7 +2,7 @@
 
 User's Dec 23 02:24 UTC directive: random initial directory, one dedicated session per directory in numeric order, advancing only after completion and wrapping once. Random start 000189; pinned release a9d52cd52f439085d5bcb306a8c318cd258878e9. Target 223. Earlier nine sessions remain in the separate historical ledger and do not count toward this traversal.
 
-**Completed: 95/223. Next: 000061.**
+**Completed: 96/223. Next: 000062.**
 
 Every row must include source ID, verified result or scoped defensive review, source reading scope, and proof/report commit. Formal verification is separately tracked. No claim of proof of an open conjecture follows merely from completing a session.
 
@@ -170,3 +170,4 @@ Every row must include source ID, verified result or scoped defensive review, so
 93. 000058 — [Four-core skew spectrum reconstructs length multisets](https://github.com/eliottcassidy2000/math/commit/6805e0a2b9fa76632ab3d0ff2fd45a01d7ce6e7d); χ=D_n+8∏E_a, cyclotomic inversion, exactly 2 chiral classes for distinct lengths first at n10, merged-by-converse unique. 5,643 exact determinant evaluations.
 94. 000059 — [Minimal-depth Mac Lane pentagon and rotation barriers](https://github.com/eliottcassidy2000/math/commit/beb71032dc8f846d00057bdeb1c8c7f31bb99f6b); root rotation needs ≤3/4 capacity, root pentagon ≤1/2, exact fixed-deficit component factorization, direct tree graphs through16. Independent all-order theorem.
 95. 000060 — [Moore cut-phase complement minor mod8](https://github.com/eliottcassidy2000/math/commit/9efd876ce1c0142caf8fbcbc7a5e65380adf1432); conditional d57 phase equivalent to residue1/5 of any named independent-1520-column complement principal minor. Petersen/HS mod8 both5. Phase and existence unresolved.
+96. 000061 — [Moore cut-coset phase visibility](https://github.com/eliottcassidy2000/math/commit/dc16ae99eab1bc148b7535830971e0939d8d0012); exact condition ∂f∈im L, visible fraction2^-1728 at d57, all low-norm non-Eulerian stars/pendants blind, min nonzero boundary d+1, Petersen 32768 masks. Conditional existence/phase still open.
