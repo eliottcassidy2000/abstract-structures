@@ -2,7 +2,7 @@
 
 Pinned [source](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes), 223 directories 000–222. Random start 183; advance through 222, wrap to 000, finish after 182. Rows are dedicated completed sessions, separate from the earlier reading ledger. Full reading, partial reading, and safe scope assessments distinguished.
 
-Completed 102/223; next 062.
+Completed 103/223; next 063.
 
 | Session | Source | Reading and result |
 |---:|---|---|
@@ -209,3 +209,5 @@ Completed 102/223; next 062.
 | 101 | 060 quantum decoding | Manifest-only scope; [independent uniform weighted-clique defect classification and twin extremal endpoints](https://github.com/eliottcassidy2000/math/commit/3d1ef812d6107d0c2a51a2bf1387857e634f3e9d). |
 
 | 102 | 061 ring LPN | Manifest-only scope; [independent all mixed uniform-clique order17 defect exclusion](https://github.com/eliottcassidy2000/math/commit/9f98fac8295d2a32883bfa314c1f4e72b506b074). |
+
+| 103 | 062 LWR from LWE | Manifest-only scope; [independent weighted complete multipartite order17 defect exclusion](https://github.com/eliottcassidy2000/math/commit/8b34405c2892fc4fa6b0b424b00d57132475a21d). |
