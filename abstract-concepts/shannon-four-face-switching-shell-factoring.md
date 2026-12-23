@@ -1,0 +1,7 @@
+# Integral four-face switching shells and factorial orbit counts
+
+[Historical S139 cocycle](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session139_incidence_moduli_and_stability_20261102/cocycle/PROOF.md) · [new proof](https://github.com/eliottcassidy2000/each-problem/commit/3ad93a0333972076daac7263dca9e19b9c32081b).
+
+Normalize a root to be a source by Seidel switching. For m_r cyclic triples and their graph I_r joining triples sharing an edge, the exact skew four-face support is s=m_r(n-3)-2e(I_r). With m=min root count, s>=m(n-m-2). Equality forces all cyclic triples sharing a pair and a transitive third shore. Support is complete bipartite W|X outside the common pair, |W|=m, |X|=n-m-2, m<=|X|.
+
+First two nonzero supports for n>=6 are n-3 and 2(n-4), unique switching/relabeling classes. First has n!/3 label-fixed switching orbits for n>=5; second n! for n>=7, n!/2 at6. General sharp rooted shell with m>=2 has n! or n!/2 if the shores have equal size. Thus the 4-face coefficient increments are 8(n-3),16(n-4). Wider sparse regime n>=5k+2 gives min root triangles<=k at s<=k(n-k-2); n>k²-k+3 forces equality-shape at the threshold. Typed joins S132 folded rarity, S136 block support, S137 packing overlap, peer S240 row reassignment and S239 A000568 precision. Not ordinary unlabelled class counts.
