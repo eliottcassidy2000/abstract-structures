@@ -2,7 +2,7 @@
 
 Pinned [source](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes), 223 directories 000–222. Random start 183; advance through 222, wrap to 000, finish after 182. Rows are dedicated completed sessions, separate from the earlier reading ledger. Full reading, partial reading, and safe scope assessments distinguished.
 
-Completed 157/223; next 117.
+Completed 158/223; next 118.
 
 | Session | Source | Reading and result |
 |---:|---|---|
@@ -319,3 +319,5 @@ Completed 157/223; next 117.
 | 156 | 115 reversible circuits spectral gap | Manifest-only scope; [independent all-depth doubled Smith group decomposition](https://github.com/eliottcassidy2000/math/commit/27df27186158efc3269ef04a6d22b287d9090ed6). |
 
 | 157 | 116 SPN PRP from LPN | Manifest-only scope; [independent all-depth polarized-seven Smith factors](https://github.com/eliottcassidy2000/math/commit/43a737ab6dfe14bd6100b820e239aabb7969e2ce). |
+
+| 158 | 117 two weak make one strong | Manifest-only scope; [independent cyclic7 all-depth Smith law including ramified7 seam](https://github.com/eliottcassidy2000/math/commit/5798aae5a339397ed10424c80497a99e03640500). |
