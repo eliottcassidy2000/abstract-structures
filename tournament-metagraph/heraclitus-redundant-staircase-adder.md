@@ -1,0 +1,3 @@
+# Redundant staircase additive channel
+
+Named range-j row has L−j bits of weight 2^j; regroup into L independent uniform digit strips. Product generating function equals ∏_(k=1)^L(1+…+z^(2^k−1)). Exact peak 2^(−L), length L+1 plateau, entropy L+O(1), scaled limit a weighted sum of continuous uniforms. Reflection-fixed polynomial doubles paired weights; quotient correction is b/(1+b) TV(p,q). A parity observer captures ≥1/2 of fixed signal at even L, variance gap tends to 2/45. Forgets Hamilton interactions: n5 proxy 12 outputs vs H seven; joint 28. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/9f0f9575f8aac50f9f5d895af9cb176338a138fe). Canonical archive lap 802, explicit non-transfer to Chan–Pak.
