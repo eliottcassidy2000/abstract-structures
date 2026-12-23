@@ -1,0 +1,2 @@
+# Scaled coprime length guards
+[Proof](https://github.com/eliottcassidy2000/math/commit/7a6fb32d5187659fe6c50e3bb224318d23924dbd). For cubic bound C u³, three odd pairwise coprime divisors Au+1, Au+3, Au+5, A a sufficiently large power of two, isolate u² via affine dividends Av+ju. h guards optimal for height O(u^h), fixed affine moduli, C>1. Links: Fermat two-sign, Fibonacci width repair, Collatz rapidity, Rule30 prefix quotient. The horn itself and unrestricted conjectures remain separate.
