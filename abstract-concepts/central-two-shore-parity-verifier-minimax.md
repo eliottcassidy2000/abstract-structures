@@ -1,0 +1,3 @@
+# Central two-shore parity verifier
+
+[Proof](https://github.com/eliottcassidy2000/math/commit/b37ba3b8f92ffe4d09057e47f0686e865163a064). For n=2h, mix uniform h- and h−1-site cut tests with probability λ on smaller. Even syndrome 2j has bias (−1)^j C(h,j)/C(n,2j)·(1−4jλ/n). Exact minimax λ for n≡0 mod4,n≥8 is n²/(2n²−10n+36); n≡2 mod4,n≥6 is (1+R₂)/(2+8R₂/n), R₂=3/[(n−1)(n−3)]. Worst bias R₂(1−8λ/n)=Θ(n^-2), not Θ(n^-1). At odd n central fixed size has max bias 1/n for n≡1 mod4, 3/[n(n−2)] for n≡3 mod4,n≥7. All 1,272 even-size exact rational checks. Extends peer star/two-site minimax to central sizes; roots odd-block Krawtchouk, two-extra parity layers, mod4 named degree clock, canonical switch parity. No arbitrary-budget optimum or MA circuit result.
