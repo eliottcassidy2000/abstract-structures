@@ -2,7 +2,7 @@
 
 User's Dec 23 02:24 UTC directive: random initial directory, one dedicated session per directory in numeric order, advancing only after completion and wrapping once. Random start 000189; pinned release a9d52cd52f439085d5bcb306a8c318cd258878e9. Target 223. Earlier nine sessions remain in the separate historical ledger and do not count toward this traversal.
 
-**Completed: 188/223. Next: 000154.**
+**Completed: 189/223. Next: 000155.**
 
 Every row must include source ID, verified result or scoped defensive review, source reading scope, and proof/report commit. Formal verification is separately tracked. No claim of proof of an open conjecture follows merely from completing a session.
 
@@ -263,3 +263,4 @@ Every row must include source ID, verified result or scoped defensive review, so
 186. 000151 — [Global fractional energy bracket](https://github.com/eliottcassidy2000/math/commit/2b3e4c00cc2d985d39fdeef7daabb5fc46eb885b); 4.0059788<inf V<4.0133751, rigorous full operator bound, 0.19% gap.
 187. 000152 — [Andrica square-pronic binary board census](https://github.com/eliottcassidy2000/math/commit/833a8dddf43e9161282e24f796f1f4d581ec8084); exact parity rank count, entropy and finite population corrections, 438 parameter cells.
 188. 000153 — [Andrica seam runs and Euler law](https://github.com/eliottcassidy2000/math/commit/97e992043c40baf454384e2fb03fad37aa951459); exact composition generating function, r2 secant census, rare Poisson model and correction.
+189. 000154 — [Wheel-restricted Andrica rows](https://github.com/eliottcassidy2000/math/commit/940350f8f516dee997786f50b88cb69055934a35); Möbius rank discrepancy and entropy stable for polynomial-size wheels, 49373 count and 246433 rank checks.
