@@ -265,7 +265,7 @@ Dedicated 203 pass: formal-translation series, excess slope control, cover inter
 [Exact all-prime digit stripe and weighted ternary extension](https://github.com/eliottcassidy2000/math/commit/fe6b933084f8c7b8ffc7ff5a338428e5e2dbc506): rank telescoping and Lucas carry plus lower-digit construction; arbitrary integer weighted ternary unit normalization sharp, prime five weighted counterexample. Scope exact agreement not mixed-characteristic correlation.
 
 ## Random-start sequential cycle (owner correction, Dec 23)
-Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw: **000209**. Order: 209 → 210 → … → 222 → 000 → … → 208. Count: **203/223**; next: **000117**. Prior passes are retained above but do not count for this new traversal. Each completed pass gets a dated proof link and advances one slot.
+Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw: **000209**. Order: 209 → 210 → … → 222 → 000 → … → 208. Count: **204/223**; next: **000117**. Prior passes are retained above but do not count for this new traversal. Each completed pass gets a dated proof link and advances one slot.
 
 - Cycle 1/223: 000209 — [heterogeneous spread support growth](https://github.com/eliottcassidy2000/math/commit/5eb70e15cce4134fac4708e04643313440d85a7a). Exact completed pass; next 000210.
 
@@ -672,3 +672,5 @@ Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw:
 202. 000187 — E8 star cores form exact eight-sheeted K7 covers, full two-replacement metagraph triangle lifts. [Proof](https://github.com/eliottcassidy2000/math/commit/c407d07fff641f48eb1c36c51bcfe5819701c64e).
 
 203. 000188 — Exact F2^3 holonomy, 56-core adjacency spectrum and 224-node decimation. [Proof](https://github.com/eliottcassidy2000/math/commit/f76fda4f1969560b62b55883ddff7cff2a759595).
+
+204. 000189 — Intrinsic fiber recovery by three walks; automorphism group F2^3 semidirect GL3 order1344. [Proof](https://github.com/eliottcassidy2000/math/commit/44cd11451cfa8167c8c0411137cbee07c2508ae5).
