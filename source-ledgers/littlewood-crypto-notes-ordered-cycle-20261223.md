@@ -2,7 +2,7 @@
 
 Pinned [source](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes), 223 directories 000–222. Random start 183; advance through 222, wrap to 000, finish after 182. Rows are dedicated completed sessions, separate from the earlier reading ledger. Full reading, partial reading, and safe scope assessments distinguished.
 
-Completed 29/223; next 212.
+Completed 30/223; next 213.
 
 | Session | Source | Reading and result |
 |---:|---|---|
@@ -63,3 +63,5 @@ Completed 29/223; next 212.
 | 28 | 210 Gowers U4 inverse | Earlier full source, trilinear and slice reread; [sharp slice phase box norm factor](https://github.com/eliottcassidy2000/math/commit/1dd5e04f59408254182fbdb95c9c87bf2e285270). |
 
 | 29 | 211 partition rank | Earlier full source, Taylor and prelim reread; [exact four-layer symplectic defect](https://github.com/eliottcassidy2000/math/commit/13958483fe117f7d225337dae6eb635903c64104). |
+
+| 30 | 212 weak Fröberg | Partial: Boolean section, [switched-clique cyclic Hilbert series](https://github.com/eliottcassidy2000/math/commit/b86fa9aa8607b051aace0c1e005564ac2cd2026d), monomial graph ideals. |
