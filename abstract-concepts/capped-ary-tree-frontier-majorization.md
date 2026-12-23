@@ -1,0 +1,5 @@
+# Capped p-ary frontier majorization
+
+[Proof and exact profile census](https://github.com/eliottcassidy2000/math/blob/fef82c39d7437f4ee94f72715eca9c77b760f1dc/research/weil-crypto135-capped-ary-tree-majorization.md). At fixed internal-node count n and depth cap H, depth-first versus breadth-first prefixes of the complete p-ary tree minimize and maximize cumulative internal-node counts at every depth, respectively. Consequently the depth-first leaf probability vector majorizes every other full frontier, which majorizes the breadth-first vector. This bounds every convex mass sum and positive Rényi entropy. The proof is the extremal-prefix/suffix property of the marked preorder word W=1W_child^p, giving a two-bin concentration inequality.
+
+Related: returned switch-tree Fuss–Catalan slots, deterministic broadcast leaf banks, primitive-triple ternary filtration, peer Sierpinski tournament partial-image support (distinct rank observable). Exact abstract probability statement, no cryptographic construction or conjecture proof.
