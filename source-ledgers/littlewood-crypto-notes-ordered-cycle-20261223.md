@@ -2,7 +2,7 @@
 
 Pinned [source](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes), 223 directories 000–222. Random start 183; advance through 222, wrap to 000, finish after 182. Rows are dedicated completed sessions, separate from the earlier reading ledger. Full reading, partial reading, and safe scope assessments distinguished.
 
-Completed 194/223; next 154.
+Completed 195/223; next 155.
 
 | Session | Source | Reading and result |
 |---:|---|---|
@@ -393,3 +393,5 @@ Completed 194/223; next 154.
 | 193 | 000152-tight-krw-conjecture-false | Manifest-only scope; [independent antiperiodic Fermat multiplication-necklace clock](https://github.com/eliottcassidy2000/math/commit/50e2aed3b5a1dbf9cac2132b5ee43e5cfc5f4b25). |
 
 | 194 | 000153-matching-monotone-exponential | Manifest-only scope; [independent exact Rule-90 Fermat derivative phases](https://github.com/eliottcassidy2000/math/commit/21fda489af192d847818032a8544783239cd61d3). |
+
+| 195 | 000154-matching-no-small-sdp | Manifest-only scope; [independent all-circle marked Rule-90 odd-shell derivative law](https://github.com/eliottcassidy2000/math/commit/475cefa3b3e074198bb90c80a6f8cbd1908bd5a8). |
