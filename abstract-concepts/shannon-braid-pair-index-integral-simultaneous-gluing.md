@@ -1,0 +1,3 @@
+# Braid pair-index integral simultaneous gluing
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/9ef78bdc158ecfcc170afcbe5d940026926a0d1a/research/shannon-crypto-notes-179-braid-pair-index-abelian-gluing.md). For fixed strand permutations, pure linking-vector comparison gives integer differences on a graph of unordered strand pairs. A common solution exists iff every signed closed-walk weight vanishes; residual rank equals number of common pair orbits. Minimum l1 linking cost is median per component. Separate orbit sums need not glue: three transpositions on three strands give an incompatible triangle despite separate feasibility. Necessary for actual simultaneous conjugacy, sufficient only in the named pair-count quotient. Not a full braid algorithm.
