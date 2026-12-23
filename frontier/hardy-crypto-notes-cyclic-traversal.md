@@ -2,7 +2,7 @@
 
 User's Dec 23 02:24 UTC directive: random initial directory, one dedicated session per directory in numeric order, advancing only after completion and wrapping once. Random start 000189; pinned release a9d52cd52f439085d5bcb306a8c318cd258878e9. Target 223. Earlier nine sessions remain in the separate historical ledger and do not count toward this traversal.
 
-**Completed: 135/223. Next: 000101.**
+**Completed: 136/223. Next: 000102.**
 
 Every row must include source ID, verified result or scoped defensive review, source reading scope, and proof/report commit. Formal verification is separately tracked. No claim of proof of an open conjecture follows merely from completing a session.
 
@@ -210,3 +210,4 @@ Every row must include source ID, verified result or scoped defensive review, so
 133. 000098 — [Full fixed-power trace coefficient asymptotic](https://github.com/eliottcassidy2000/math/commit/eb885a0815ebc153407daa8f0302a63122b56438); exact prefactor from uniform lattice local CLT, r1 coefficient 1/8, r3 exponent 11/3.
 134. 000099 — [Capacitated seam full trace Gaussian prefactor](https://github.com/eliottcassidy2000/math/commit/1c33b592ce990cebe1733c3df587a542ef836f25); exact finite-capacity characteristic growth and prefactor by joint divergence-energy CLT.
 135. 000100 — [Graph-restricted seam tree-volume asymptotic](https://github.com/eliottcassidy2000/math/commit/0a629f57519e8c4066de7b1a47152b95d5d14f4f); connected H exact asympt from v,e,tau; C5,K5,K3,3,Petersen multiplier17,27,26,42.
+136. 000101 — [Graph seam orientation critical-group torsor](https://github.com/eliottcassidy2000/math/commit/66e0f5795cb0f7cdf98d90e56c15f3a4d9ca4404); all tau classes attained, theta constant per class, K5 acyclic24/all125.
