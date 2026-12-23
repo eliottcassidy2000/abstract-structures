@@ -1,0 +1,17 @@
+# Global isometry for fixed-spectator tournament cubes costs linear overhead
+
+Let an n-vertex data tournament range over its full arc cube. Fix L spectators pointwise and their internal tournament. Also fix every data-spectator orientation, so data vertex i has a binary address c_i of length L. In the marked ambient quotient, permutations of data vertices are allowed but spectators remain fixed. Arc-flip distance is the least Hamming distance over those data permutations; this follows by lifting a quotient path back to named orientations.
+
+**Exact criterion:** for n≥2 this full addressed cube is globally isometric if and only if its binary address code has minimum distance at least n−1. Under this condition every shortest path in the marked quotient stays in the cube. The same address-distance condition is necessary in the ordinary unmarked metagraph, but we do not assert that it suffices there.
+
+Necessity. Pick any two data sites i,j and choose the data tournament T so they orient oppositely toward every other data site. Swap i and j in the data tournament to make U, leaving the addresses unchanged. Raw Hamming distance is 2n−3: two changes per outside site and one on ij. In the quotient relabeling by their transposition gives distance at most 2d(c_i,c_j), as it now matches the entire data tournament. If d≤n−2 that route is strictly shorter. The construction is valid even when spectators may also permute.
+
+Sufficiency. A data permutation moving m vertices pays at least m(n−1) address changes. Any data-arc distance improvement is at most the number of arcs touching its moved set, namely m(2n−m−1)/2: use the triangle inequality between U and its relabeling. The difference between the two budgets is at least binom(m,2)>0 whenever the permutation is nonidentity, so identity uniquely minimizes the raw lift. A shortest quotient path therefore lifts to a shortest named Hamming path with the same marked addresses at both ends. Such a path never changes a spectator arc, so all intermediate vertices remain in the cube.
+
+Sum distances over all unordered address pairs. Each of the L coordinates contributes at most floor(n²/4) to the sum. Therefore
+```
+L ≥ ceil[binom(n,2)(n−1)/floor(n²/4)] = 2n − O(1).
+```
+Conversely L=2(n−1)+O(sqrt(n log n)) suffices in the marked metric: use independent random binary addresses, the binomial lower tail for each pair, and a union bound over fewer than n² pairs. Thus first-order marked overhead is exactly 2n, not logarithmic. Fixed spectators can still give logarithmic overhead for bounded-radius local convexity; the bound does not obstruct different architectures that never expose the full data-arc cube.
+
+Archive joins: [rigid color removal](https://github.com/eliottcassidy2000/math/blob/main/research/euclid-weil-normalizer-halting-remove-tournament-edge-colors.md) distinguishes preserving pointwise marks from erasing them; [indexed-invisible induced cubes](https://github.com/eliottcassidy2000/math/blob/main/05-knowledge/results/lagrange_tournament_all_indexed_path_reads_induced_cube_20261212.md) use modular construction rather than all data arcs; [geodesically convex indexed modules](https://github.com/eliottcassidy2000/math/blob/main/05-knowledge/results/hardy_indexed_invisible_tournament_cube_geodesic_convexity_20261212.md) avoid the large data-transposition shortcut. Extends the explicit shortcut in the [local rigidity result](https://github.com/eliottcassidy2000/math/commit/25e26bef6a463da77ffc21377ef28e55b33e1e45).
