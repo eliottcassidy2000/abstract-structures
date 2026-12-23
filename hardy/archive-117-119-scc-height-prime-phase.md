@@ -1,0 +1,5 @@
+# 117–119: skeleton, height, phase
+- Canonical SCC skeleton deletes trivial singleton components. Fixed physical Farey interface then has unique total collar lengths, but weak-composition placement fibers. Full slot counts unchanged by placement. [S288](https://github.com/eliottcassidy2000/each-problem/commit/0f4256ce893db2119156b2962bf32852afb898ed).
+- Positive run tensor → log Newton polytope; affine synchronization lattice → volume/covolume height census. Distinct target values have at most the parameter-point count. [S289](https://github.com/eliottcassidy2000/each-problem/commit/bf928875d06da7fd8ba59adb739a067f33ca403b).
+- Signed exponential clock → subgroup intersection; local phases at 7 and 19 share a mod-3 obstruction. Full physical inventory veto r=7 mod18. [KPS S26](https://github.com/eliottcassidy2000/each-problem/commit/3738f6a6d5b119b41735e6c08d38277a75dbbf53).
+These are exact restricted statements; physical skeletons and target coverage remain open. Littlewood's Rule184 Young-clock area vs diagonal length suggests adding an independent height statistic.
