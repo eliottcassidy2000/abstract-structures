@@ -2,7 +2,7 @@
 
 Pinned [source](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes), 223 directories 000–222. Random start 183; advance through 222, wrap to 000, finish after 182. Rows are dedicated completed sessions, separate from the earlier reading ledger. Full reading, partial reading, and safe scope assessments distinguished.
 
-Completed 32/223; next 215.
+Completed 33/223; next 216.
 
 | Session | Source | Reading and result |
 |---:|---|---|
@@ -69,3 +69,5 @@ Completed 32/223; next 215.
 | 31 | 213 additive bases | Partial: consequences; [four-erasure Fano residual obstruction](https://github.com/eliottcassidy2000/math/commit/47c245924a0583cbe4c17010d18043196115182b). |
 
 | 32 | 214 List 1-2-3 | Partial: forms and geometry excerpts; [complete two-shore tournament score-component classification](https://github.com/eliottcassidy2000/math/commit/8e26daad21542d47efe901aa75009ad43e21457d). |
+
+| 33 | 215 modulo orientations | Earlier mathematical source, intro reread; [exact complete-tournament mod3 boundary distribution](https://github.com/eliottcassidy2000/math/commit/e0888890b0da28b56030bcde1c22cc456220c8db). |
