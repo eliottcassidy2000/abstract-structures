@@ -1,0 +1,3 @@
+# Ideal-cut inclusion-exclusion before symmetry averaging
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/blob/main/a000568/shannon-s111-prime-ramified-bank-burnside.md). S111's shared residue persists in every interval via a+(n/p)bd, so first apply signed interval decomposition to literal fixed banks and only then average over group. Two outer cuts dominate composite probability; interior error is quadratic in the single-shore probability. Prime counts are for the specified normalizer action, not unrestricted classes. Exact raw-ring checks: 4200. Join to absolute-phase gluing, aliquot shared-source identity, signed normalizer quotient, and cancellation-depth exceptions.
