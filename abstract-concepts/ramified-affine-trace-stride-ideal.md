@@ -1,0 +1,5 @@
+ # Ramified affine trace stride ideal
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/5fdd1c35ccd45056187d8bc0c6e475282bec5534). In a simply ramified quadratic ring with uniformizer δ, vδ(p)=2, a multiplier A=g^s with vδ(g−1)=1 has h=1+2v_p(s). For an affine increment w=(A−1)x+b=w0+w1δ, physical p-clock exponent is max(0,k−v_p(w0),k−v_p(w1)); temporal trace exponent replaces the last entry by k−(h+1)/2−v_p(w1). Two adjacent traces suffice because Cayley–Hamilton propagates the rest; the exact radical is δ p^max(0,k−(h+1)/2)O along the pure δ coefficient, not the whole principal ideal in general. The normalized return sum S_(p^j)/p^j lies in 1+δ^hO and acts trivially on this radical, permitting exact observation of affine returns. Nonremovable carries have uniform orbit length determined by floor(vδ(b)/2), plus one parity bit distinguishes natural unit-affine gauge classes.
+
+Translation: retain the increment and stride as well as the scalar observer; changing stride can deepen the kernel even if each local multiplication is invertible. This is a finite local gluing model, not global absolute shtuka.
