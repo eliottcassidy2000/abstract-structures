@@ -2,7 +2,7 @@
 
 Pinned [source](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes), 223 directories 000–222. Random start 183; advance through 222, wrap to 000, finish after 182. Rows are dedicated completed sessions, separate from the earlier reading ledger. Full reading, partial reading, and safe scope assessments distinguished.
 
-Completed 22/223; next 205.
+Completed 23/223; next 206.
 
 | Session | Source | Reading and result |
 |---:|---|---|
@@ -49,3 +49,5 @@ Completed 22/223; next 205.
 | 21 | 203 Tanner codes | Earlier full source reading; twists and distance reread; [sharp three-color cyclic carrier and run inflation](https://github.com/eliottcassidy2000/math/commit/68756340a67e078736119134d1f7dc26a68c3429). |
 
 | 22 | 204 testable codes | Partial: central and robust; [exact invariant root pairing exceptions](https://github.com/eliottcassidy2000/math/commit/1073abaac596ef2f2f231589b68085aa499c25d5). |
+
+| 23 | 205 three-query LCC | Partial: examples and monomials, earlier other sections; [exact two-target affine pencil cube law](https://github.com/eliottcassidy2000/math/commit/ce603fafcdee88bd7b99b55516b797f139eaa87e). |
