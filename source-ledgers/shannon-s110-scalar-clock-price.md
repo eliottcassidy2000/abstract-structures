@@ -1,0 +1,3 @@
+# Scalar-clock spectral price and local orbit surgery
+
+[Full theorem](https://github.com/eliottcassidy2000/each-problem/blob/main/absolute-shtuka/shannon-s110-scalar-coherence-spectral-tradeoff.md). Source S110 historical module enumeration and ramified discrepancy. Keeping a second clock shifts the spectral floor by p^(k-1-min(t,k-1)); a distinct-parity valuation witness makes prime repair possible with bounded spectral toll for t>=1. Fully scalar invariant bank t=0 is necessarily composite. Exact balance defect (p-1)(p^(k-1)-p^min(t,k-1)). Typed links: named quotient vs orbit size; spectral cost vs overlap loss; Hadamard's Rule90/150 joint decoder; Hall cotype embedding. Do not identify this with global arithmetic descent.
