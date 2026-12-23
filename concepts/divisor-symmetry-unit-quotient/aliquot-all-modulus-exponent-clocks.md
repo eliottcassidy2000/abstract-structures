@@ -1,0 +1,3 @@
+# Prime-dilation observer at every modulus
+
+The complete quotient of n ↦ (s(nm) mod M) over all named multipliers m keeps min(v_p(n),k) for each p^k||M and σ(r^v_r(n)) mod p^k for each r≠p. The latter is a cyclic exponent register of period L=min{d:p^k divides Σ_{j<d}r^j}. A saturation probe p^k kills the n term. Normalize the remaining multiplicative tensor by the multiplier and take differences in all but one named coordinate: its unit factor is known and the omitted clock is exposed. This is a finite local projection of a countable exact quotient; the next actual aliquot step is not a dilation. [Proof and session S114 crosswalk](https://github.com/eliottcassidy2000/each-problem/commit/fe206461528179cbb8b0513fa38a55c45f42b488).
