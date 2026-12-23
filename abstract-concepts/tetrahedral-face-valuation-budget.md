@@ -1,0 +1,5 @@
+# Tetrahedral face valuation budget
+
+[Proof and exact parametrization](https://github.com/eliottcassidy2000/each-problem/commit/072f6b35fbbe48466049f74d01f494d735314b4e). Four primitive integer potentials produce three opposite-edge matching products A',B',C' with A'+B'=C'. Their common gcd is the product of the four pairwise coprime triangular face gcds. Each prime-power defect belongs to exactly one face, because a zero in two distinct matching products forces three coincident vertices, and primitivity excludes all four. Cross-ratio coordinate a/b reads all four factors. Over all primitive lifts of A+B=C their common compulsory gcd is 2^[v2(ABC)=1] 3^[3∤ABC], with arbitrary finite local minima simultaneously realizable. Global minimum is different: (1,12,13) has compulsory gcd1 but no lift with actual gcd1 since C would have to be square.
+
+Translation rule: replace a scalar gluing tariff by its named mutually exclusive local faces; preserve the local versus global quantifier. This is an exact K4 arithmetic geometry result, not a proof of abc or of absolute shtuka.
