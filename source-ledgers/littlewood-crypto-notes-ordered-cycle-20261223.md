@@ -2,7 +2,7 @@
 
 Pinned [source](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes), 223 directories 000–222. Random start 183; advance through 222, wrap to 000, finish after 182. Rows are dedicated completed sessions, separate from the earlier reading ledger. Full reading, partial reading, and safe scope assessments distinguished.
 
-Completed 183/223; next 143.
+Completed 184/223; next 144.
 
 | Session | Source | Reading and result |
 |---:|---|---|
@@ -371,3 +371,5 @@ Completed 183/223; next 143.
 | 182 | 141 simple tractable CSP algorithm | Manifest-only scope; [independent joint Mersenne torsion clock law](https://github.com/eliottcassidy2000/math/commit/45ed746d038068d08ce058a30d5af254a8b8bb40). |
 
 | 183 | 142 four-sphere recognition undecidable | Manifest-only scope; [independent minimal primitive-prime clock bank](https://github.com/eliottcassidy2000/math/commit/78beb3148ed3f9f66fa20ed747b823cb42866705). |
+
+| 184 | 143 beyond five n gates | Manifest-only scope; [independent optimal adaptive near-dyadic shore clock](https://github.com/eliottcassidy2000/math/commit/159e15af2af0fab0fafc1d57dc168c223ce33b32). |
