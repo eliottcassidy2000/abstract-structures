@@ -2,7 +2,7 @@
 
 Pinned [source](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes), 223 directories 000–222. Random start 183; advance through 222, wrap to 000, finish after 182. Rows are dedicated completed sessions, separate from the earlier reading ledger. Full reading, partial reading, and safe scope assessments distinguished.
 
-Completed 172/223; next 132.
+Completed 173/223; next 133.
 
 | Session | Source | Reading and result |
 |---:|---|---|
@@ -349,3 +349,5 @@ Completed 172/223; next 132.
 | 171 | 130 no approximate VBB obfuscation | Manifest-only scope; [independent all-prime initial cube regime theorem](https://github.com/eliottcassidy2000/math/commit/82d3446f3b4a42ccaa98b5c96e4fcc8e1df256f4). |
 
 | 172 | 131 black box hypothesis false | Manifest-only scope; [independent complete all-order characteristic11 marginal law](https://github.com/eliottcassidy2000/math/commit/86b60fc3ed8d062f0090d7ddc305272848df5458). |
+
+| 173 | 132 PKE perfect correctness | Manifest-only scope; [independent complete all-order characteristic13 marginal law](https://github.com/eliottcassidy2000/math/commit/5527a80d74b6cf0183549a9fadedfd9c3c6b5b6f). |
