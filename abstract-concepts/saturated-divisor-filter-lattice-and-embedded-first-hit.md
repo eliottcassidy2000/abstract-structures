@@ -1,0 +1,7 @@
+# Saturated divisor filter lattice and embedded first-hit register
+
+[Proof: Gauss S144](https://github.com/eliottcassidy2000/each-problem/commit/8481debde143cee01597dfb4f186aee8d6bc4d8d).
+- For period menu D, integer periodic functions pulled to L=lcm(D) share a CRT basis (child indicators except one per parent, tensor across primes). Grade e has phi(e) vectors, included iff e divides some d in D. The zero-mean subbank remains saturated by common-period transfers, so rank is sum phi(e)-1. Every independent finite-part register can change independently under a compact-Laplace entire perturbation preserving any finite prefix and all algebraic asymptotics. All periods together distinguish such perturbations.
+- Cubic equivariant Keller quotient: disjoint smooth first-hit levels nevertheless have embedded square-zero points (local ideal (uw,u²)). The sector v=0,t≠0 mod3 remains under every inverse sheet, giving total embedded excess (3^m−1)/2. Not an ordinary Collatz or global Jacobian proof.
+
+Roots: S52 mod15 CM, S130 integral phase split, S132 prime-local counter, Euclid divisor-lift multiplicities. Keywords: MRB, CRT digit-depth basis, saturation, 3-adic sector, embedded point, quotient nilpotence, Keller torus map.
