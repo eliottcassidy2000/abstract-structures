@@ -2,7 +2,7 @@
 
 Pinned [source](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes), 223 directories 000–222. Random start 183; advance through 222, wrap to 000, finish after 182. Rows are dedicated completed sessions, separate from the earlier reading ledger. Full reading, partial reading, and safe scope assessments distinguished.
 
-Completed 147/223; next 107.
+Completed 148/223; next 108.
 
 | Session | Source | Reading and result |
 |---:|---|---|
@@ -299,3 +299,5 @@ Completed 147/223; next 107.
 | 146 | 105 six-round Luby Rackoff bound | Manifest-only scope; [independent skew Hadamard doubling tight DRT ternary cuts](https://github.com/eliottcassidy2000/math/commit/c31288c215b9b3fa560ebfd1f4b5fe0dc5e4890e). |
 
 | 147 | 106 single key alternating cipher | Manifest-only scope; [independent full dyadic DRT tight cut saturation](https://github.com/eliottcassidy2000/math/commit/1bfc507e8396aa1c23d14346259a00ff419c417d). |
+
+| 148 | 107 tweakable SPN half rounds | Manifest-only scope; [independent exact dyadic DRT tight cut census](https://github.com/eliottcassidy2000/math/commit/62ebceecbbcded06335d898423ff7298f38186b1). |
