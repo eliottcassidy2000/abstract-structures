@@ -1,0 +1,2 @@
+# Scalar H lift versus full odd-cycle polynomial
+K5 has f=1+5x, K3,3 has g=2(1+x)^3−1. Both scalar prime values11 and53 have strong tournament realizers; ordinal sums realize all products. Yet f^m g^n is a conflict polynomial iff n=0. Each SCC factor has a+3b disjoint odd cycles and 5a+6b total; strong-component triangle and vertex-pancyclic lower bounds contradict b>=1. The additive density is a different read. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/b4c83647dd03170f6d36bbe0ba01b6949cdfefd6).
