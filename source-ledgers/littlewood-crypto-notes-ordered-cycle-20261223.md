@@ -2,7 +2,7 @@
 
 Pinned [source](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes), 223 directories 000–222. Random start 183; advance through 222, wrap to 000, finish after 182. Rows are dedicated completed sessions, separate from the earlier reading ledger. Full reading, partial reading, and safe scope assessments distinguished.
 
-Completed 28/223; next 211.
+Completed 29/223; next 212.
 
 | Session | Source | Reading and result |
 |---:|---|---|
@@ -61,3 +61,5 @@ Completed 28/223; next 211.
 | 27 | 209 OR probabilistic degree | Earlier full source, growth/facts/OR reread; [anisotropic support-cylinder growth](https://github.com/eliottcassidy2000/math/commit/66ef9e054b2a5b0fdc59af004bcb487ec8996d1c). |
 
 | 28 | 210 Gowers U4 inverse | Earlier full source, trilinear and slice reread; [sharp slice phase box norm factor](https://github.com/eliottcassidy2000/math/commit/1dd5e04f59408254182fbdb95c9c87bf2e285270). |
+
+| 29 | 211 partition rank | Earlier full source, Taylor and prelim reread; [exact four-layer symplectic defect](https://github.com/eliottcassidy2000/math/commit/13958483fe117f7d225337dae6eb635903c64104). |
