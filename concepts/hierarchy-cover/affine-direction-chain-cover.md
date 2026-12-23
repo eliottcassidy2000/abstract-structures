@@ -1,0 +1,5 @@
+# Direction chains as exact hierarchy covers
+
+For X=F_q^d, covering every affine flat by laminar hierarchies requires precisely the largest Gaussian binomial [d choose floor(d/2)]_q. Centered flats at the middle dimension form a crossing clique. Consecutive-rank biregular incidence and Hall matching partition the direction lattice into exactly that many chains; all cosets of nested directions form one laminar family. Source and proof: [S56 extension](https://github.com/eliottcassidy2000/each-problem/blob/main/hierarchies/nemenyi-optimal-affine-flat-hierarchy-cover.md).
+
+Preserved: actual affine subset, containment, disjointness, direction. Not preserved: simultaneous unrelated cluster membership in one tree, a tournament quotient arc, or a CRT root witness. Reuse for independent residue partitions, multi-valuation covers, projective direction indexing and exact cluster crossing costs. Examples: four trees for nine affine points over F3; seven for eight points over F2 in dimension 3; 35 for sixteen points over F2 in dimension 4.
