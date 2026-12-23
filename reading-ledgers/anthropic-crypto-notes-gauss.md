@@ -265,7 +265,7 @@ Dedicated 203 pass: formal-translation series, excess slope control, cover inter
 [Exact all-prime digit stripe and weighted ternary extension](https://github.com/eliottcassidy2000/math/commit/fe6b933084f8c7b8ffc7ff5a338428e5e2dbc506): rank telescoping and Lucas carry plus lower-digit construction; arbitrary integer weighted ternary unit normalization sharp, prime five weighted counterexample. Scope exact agreement not mixed-characteristic correlation.
 
 ## Random-start sequential cycle (owner correction, Dec 23)
-Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw: **000209**. Order: 209 → 210 → … → 222 → 000 → … → 208. Count: **24/223**; next: **000010**. Prior passes are retained above but do not count for this new traversal. Each completed pass gets a dated proof link and advances one slot.
+Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw: **000209**. Order: 209 → 210 → … → 222 → 000 → … → 208. Count: **25/223**; next: **000011**. Prior passes are retained above but do not count for this new traversal. Each completed pass gets a dated proof link and advances one slot.
 
 - Cycle 1/223: 000209 — [heterogeneous spread support growth](https://github.com/eliottcassidy2000/math/commit/5eb70e15cce4134fac4708e04643313440d85a7a). Exact completed pass; next 000210.
 
@@ -314,3 +314,5 @@ Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw:
 23. 000008 — prime cubes as two tetrahedra iff a Pell rail, exact 89/109 relation; unique dodecahedral prime cube 11³; protocol topic excluded. [Proof](https://github.com/eliottcassidy2000/math/commit/9eecf0a6d0e1d527567dd2cd802223fa3c881d94).
 
 24. 000009 — prime-divisible shifted address rail with three/four tetrahedra: negative Pell and two binary norm shells, sharp dodecahedron 27-gate; protocol excluded. [Proof](https://github.com/eliottcassidy2000/math/commit/6b0e246bd49225fe105d883e5227a2a53ec4b2ed).
+
+25. 000010 — exact subspace entropy Gram inertia and discrete exponentiated repairs, arbitrary high-order proper-minor obstruction; protocol excluded. [Proof](https://github.com/eliottcassidy2000/math/commit/216e2cf9ded62f57b7b82400bc9aac1798c62957).
