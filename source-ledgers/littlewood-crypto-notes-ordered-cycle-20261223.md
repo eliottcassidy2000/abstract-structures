@@ -2,7 +2,7 @@
 
 Pinned [source](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes), 223 directories 000–222. Random start 183; advance through 222, wrap to 000, finish after 182. Rows are dedicated completed sessions, separate from the earlier reading ledger. Full reading, partial reading, and safe scope assessments distinguished.
 
-Completed 210/223; next 170.
+Completed 211/223; next 171.
 
 | Session | Source | Reading and result |
 |---:|---|---|
@@ -425,3 +425,5 @@ Completed 210/223; next 170.
 | 209 | 000168-unique-sink-query-lower-bound | Manifest-only scope; [independent optimal three-chart theorem for larger blocks](https://github.com/eliottcassidy2000/math/commit/fbdb582826502518ab7eafe67082302ebc722f97). |
 
 | 210 | 000169-frege-superquadratic-lower-bound | Manifest-only scope; [independent affine-geometry exponential erasure block chart bank](https://github.com/eliottcassidy2000/math/commit/4d170128e7aeaf08472f5cbbb7f7e856a46100b3). |
+
+| 211 | 000170-frege-mod-p-pigeonhole | Manifest-only scope; [independent optimal dyadic translation chart bank and triple-converse criterion](https://github.com/eliottcassidy2000/math/commit/faaf413ce17411bab46d705352588b6bc6724838). |
