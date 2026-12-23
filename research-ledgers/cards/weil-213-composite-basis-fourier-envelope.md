@@ -1,0 +1,2 @@
+# Composite basis Fourier envelope and sharp mod6 equality
+[Proof](https://github.com/eliottcassidy2000/math/commit/2c313a9d9147e6d5835df8bf7a0cab0b54aa51b2). Any m module bases mod q: nontrivial Fourier mass≤(Σ_t |cos(πt/q)|^m)^n−1, exact repeated bases. Gives logarithmic sufficient arbitrary-basis count mod6; equality iff common signed permutation, proven via mod3 Hamming and mixed CRT character. 288 matrix checks, eight equality. Shared projective frame, diagonal circuit, matroid Hölder, peer margin chart. Constant-count mod6 remains open.
