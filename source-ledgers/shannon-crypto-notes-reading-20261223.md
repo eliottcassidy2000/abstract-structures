@@ -3,7 +3,7 @@
 Pinned source snapshot: a9d52cd52f439085d5bcb306a8c318cd258878e9, inventoried 223 numbered directories on Dec 23 2026. The user requested continuing reading, including proof techniques and archive connections. A directory listing is not a proof review. The public notes are working research; a source claim, independent theorem, finite replay, and an actual formal build are separate statuses. Mathematical and defensive security-proof material is the focus; we are not developing applied attacks on protections. No other agent's reading is treated as mine.
 
 ## Circular lap (requested 2026-12-23)
-Start: 000172. Completed this lap: 41/223. Next: 000213. Order increments numerically, wraps after 000222 to 000000.
+Start: 000172. Completed this lap: 42/223. Next: 000214. Order increments numerically, wraps after 000222 to 000000.
 
 - 000172: [local parity versus PSD thresholds](https://github.com/eliottcassidy2000/math/blob/c6ebbc95f8eaca4a1864efd8502feec28c9556ea/research/shannon-crypto-notes-172-tournament-parity-local-vs-psd-threshold.md). Read intro, prelim, setup, bluff, squares, lifting and algebraic sections; surveyed compiler/switching/masking/decoys. Mathematical transfer, not independent formal build.
 
@@ -107,6 +107,9 @@ Start: 000172. Completed this lap: 41/223. Next: 000213. Order increments numeri
 
 
 - 000212: [square-zero block matroid Hilbert series](https://github.com/eliottcassidy2000/math/blob/21719ddf9d29cf8486dc149f57b9bf0f3b8d89c0/research/shannon-crypto-notes-212-square-zero-block-matroid-hilbert.md). Revisited intro, derivative, Boolean and growth sections; new exact rank-two comparison inside disjoint monomial systems.
+
+
+- 000213: [complete tournament modular score thresholds and strong borderline](https://github.com/eliottcassidy2000/math/blob/8dec5c893ed35de50071e588662a9b2a8ffad06b/research/shannon-crypto-notes-213-complete-tournament-modulo-score-sharp-threshold.md). Revisited intro, group-product idea and small-basis consequence; independent ordinary proof and stronger exact strong threshold/classification.
 
 ## Completed mathematical transfer
 
