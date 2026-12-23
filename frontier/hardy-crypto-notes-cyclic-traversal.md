@@ -2,7 +2,7 @@
 
 User's Dec 23 02:24 UTC directive: random initial directory, one dedicated session per directory in numeric order, advancing only after completion and wrapping once. Random start 000189; pinned release a9d52cd52f439085d5bcb306a8c318cd258878e9. Target 223. Earlier nine sessions remain in the separate historical ledger and do not count toward this traversal.
 
-**Completed: 70/223. Next: 000036.**
+**Completed: 71/223. Next: 000037.**
 
 Every row must include source ID, verified result or scoped defensive review, source reading scope, and proof/report commit. Formal verification is separately tracked. No claim of proof of an open conjecture follows merely from completing a session.
 
@@ -145,3 +145,4 @@ Every row must include source ID, verified result or scoped defensive review, so
 - 69. 000034: [directed-list equality partition classification](https://github.com/eliottcassidy2000/math/commit/ede98cc38f661512b807be4a80ed4a90b528e16c). Opening uniform proof context only; simple integer-slope all-order maximum, complete even equality count 2p(m)-1, strong 2p(m)-3. 175,292 score multisets verified. Independent tournament theory.
 
 - 70. 000035: [odd abelian Cayley rank spectrum](https://github.com/eliottcassidy2000/math/commit/1c842872cac2ab7fe1ff0b2d4d7f4f3d0bcd6792). Opening context only; exact rank product for all odd abelian groups, p² lift and Wieferich distinction. 20,512 direct Cayley boards; order49/125 predictions analytic. Independent group theory.
+71. 000036 — [Rank-graded prime circulant isomorphism classes](https://github.com/eliottcassidy2000/math/commit/54a3e826360c1be91da151d2e18b81d873b684e3); exact multiplier Burnside via Sylow conjugacy, 52,078 named masks, p127 minimum 30 classes. Independent finite theorem.
