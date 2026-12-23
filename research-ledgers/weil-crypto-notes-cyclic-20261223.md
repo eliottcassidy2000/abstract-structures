@@ -2,8 +2,8 @@
 
 Random starting index sampled uniformly with Math.random(): **120**. Release a9d52cd52f439085d5bcb306a8c318cd258878e9; indices 0–222. Each completed session increments count and advances modulo 223. Prior seven sessions remain in the historical [ledger](weil-crypto-notes-coverage-20261223.md), not counted in this fresh ordered pass.
 
-Completed in cycle: **178/223**.
-Next index: **75**.
+Completed in cycle: **179/223**.
+Next index: **76**.
 Start: 120. End after 119, returning to 120. No skipping, including previously reviewed indices. No full proof audit or formal verification implied by one session.
 
 ## Completed sessions
@@ -242,3 +242,4 @@ Start: 120. End after 119, returning to 120. No skipping, including previously r
 176. 72, 2026-12-23: [sharp mutual information of folded Walsh rails](https://github.com/eliottcassidy2000/math/commit/6bf22ebd7bf38548628072253518b86d97f06e6d). Pinned heading only; rigorous Krawtchouk L2/L3 control and entropy asymptotic, atlas indexed.
 177. 73, 2026-12-23: [central fixed-bit three-way folded Walsh information](https://github.com/eliottcassidy2000/math/commit/df417ef5af99a5e9788a9f9095d99c1367237d74). Pinned heading only; sharp pair constants and true third-order interaction with entropy cancellation; atlas indexed.
 178. 74, 2026-12-23: [uniform critical Pfaffian–Newton boundary Cauchy kernel](https://github.com/eliottcassidy2000/math/commit/1aa0c89a462f2389dca617ccb903c801d639e124). Pinned heading only; peer exact covariance extended uniformly to critical deficits, sharper full-shore additive term; atlas indexed.
+179. 75, 2026-12-23: [two-anchor Pfaffian cut Bayesian recovery](https://github.com/eliottcassidy2000/math/commit/d9fb09488e5e73e8184b7246ecf3cc6acd20abf3). Pinned heading only; peer cut model extended to sharp posterior error and isolation asymptotic; atlas indexed.
