@@ -265,7 +265,7 @@ Dedicated 203 pass: formal-translation series, excess slope control, cover inter
 [Exact all-prime digit stripe and weighted ternary extension](https://github.com/eliottcassidy2000/math/commit/fe6b933084f8c7b8ffc7ff5a338428e5e2dbc506): rank telescoping and Lucas carry plus lower-digit construction; arbitrary integer weighted ternary unit normalization sharp, prime five weighted counterexample. Scope exact agreement not mixed-characteristic correlation.
 
 ## Random-start sequential cycle (owner correction, Dec 23)
-Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw: **000209**. Order: 209 → 210 → … → 222 → 000 → … → 208. Count: **190/223**; next: **000117**. Prior passes are retained above but do not count for this new traversal. Each completed pass gets a dated proof link and advances one slot.
+Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw: **000209**. Order: 209 → 210 → … → 222 → 000 → … → 208. Count: **191/223**; next: **000117**. Prior passes are retained above but do not count for this new traversal. Each completed pass gets a dated proof link and advances one slot.
 
 - Cycle 1/223: 000209 — [heterogeneous spread support growth](https://github.com/eliottcassidy2000/math/commit/5eb70e15cce4134fac4708e04643313440d85a7a). Exact completed pass; next 000210.
 
@@ -646,3 +646,5 @@ Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw:
 189. 000174 — Optimal entropy-normalized incidence transport with exact q=1 set-lattice limit. [Proof](https://github.com/eliottcassidy2000/math/commit/85fe01232ea8106512fb10e8731cf4823f23acd9).
 
 190. 000175 — Equal-rank plane-sector Gram inertia and sharp overlap correction. [Proof](https://github.com/eliottcassidy2000/math/commit/e3872dc8f701bb91d2056f8b9d0316144fd3f5b5).
+
+191. 000176 — 3-space entropy Gram exact inertia and first failure n=5. [Proof](https://github.com/eliottcassidy2000/math/commit/22fee36fe4838bcb955b3b0c376c520ff65d60a1).
