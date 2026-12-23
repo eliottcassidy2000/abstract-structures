@@ -2,7 +2,7 @@
 
 Pinned [source](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes), 223 directories 000–222. Random start 183; advance through 222, wrap to 000, finish after 182. Rows are dedicated completed sessions, separate from the earlier reading ledger. Full reading, partial reading, and safe scope assessments distinguished.
 
-Completed 81/223; next 041.
+Completed 82/223; next 042.
 
 | Session | Source | Reading and result |
 |---:|---|---|
@@ -167,3 +167,5 @@ Completed 81/223; next 041.
 | 80 | 039 circular shallow cipher | Manifest-only scope; [independent Rule90 complementary trace spectra](https://github.com/eliottcassidy2000/math/commit/2bad734d1065ae416e44786b587c53398d94e93a). |
 
 | 81 | 040 secret S-box CBC-MAC | Manifest-only scope; [independent Rule90 thickened paired-ring Jordan transients](https://github.com/eliottcassidy2000/math/commit/76330d75d1dc2a4ab45122b93530f41f46639b99). |
+
+| 82 | 041 many S-box rounds | Manifest-only scope; [independent Rule150 exact nilpotent shore migration](https://github.com/eliottcassidy2000/math/commit/7f04db3db7d0452173b4948e2ae47e817d283d61). |
