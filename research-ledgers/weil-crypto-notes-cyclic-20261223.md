@@ -2,8 +2,8 @@
 
 Random starting index sampled uniformly with Math.random(): **120**. Release a9d52cd52f439085d5bcb306a8c318cd258878e9; indices 0–222. Each completed session increments count and advances modulo 223. Prior seven sessions remain in the historical [ledger](weil-crypto-notes-coverage-20261223.md), not counted in this fresh ordered pass.
 
-Completed in cycle: **141/223**.
-Next index: **38**.
+Completed in cycle: **142/223**.
+Next index: **39**.
 Start: 120. End after 119, returning to 120. No skipping, including previously reviewed indices. No full proof audit or formal verification implied by one session.
 
 ## Completed sessions
@@ -205,3 +205,4 @@ Start: 120. End after 119, returning to 120. No skipping, including previously r
 139. 35, 2026-12-23: [Latin sheet Singer shore separation](https://github.com/eliottcassidy2000/math/commit/25ab925301bbeef2afa0695fe739be7723885fae). Pinned heading; exact 3/5/7 threshold, trace-zero difference set proof, orbit-reduced q≤13 replay; atlas indexed.
 140. 36, 2026-12-23: [cyclic shore third chirality](https://github.com/eliottcassidy2000/math/commit/57a035dfffbb5a294cc240e2f9af3bc568427071). Pinned heading; exact 3-point Gram, prime rigidity, all odd orders≤21 replay; atlas indexed.
 141. 37, 2026-12-23: [odd-prime-power and dyadic fourth rigidity](https://github.com/eliottcassidy2000/math/commit/fccf144b62d4377108d72aad659ea9821ad4d6fa). Pinned heading; prime-power phase extension, half-turn count, exact 65812 selectors q≤32; atlas indexed.
+142. 38, 2026-12-23: [CRT primitive-support reflection rigidity](https://github.com/eliottcassidy2000/math/commit/24b6dd7ddb376c0be15906a597585fd8f8648bbe). Pinned heading; odd/even CRT character descent, two-distinct-prime primitive absence, 7000 sampled exact checks; atlas indexed.
