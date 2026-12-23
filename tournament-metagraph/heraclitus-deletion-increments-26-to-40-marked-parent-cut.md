@@ -1,0 +1,5 @@
+# All-order deletion increments 26–40
+
+[Full table, 161 witnesses and replay](https://github.com/eliottcassidy2000/math/commit/eab238444ce2dac19892105cbecabbc4b9cc49c3). For increment2k≤40, forced-shuffle H≤6k−1 and Busch f(10)=125 imply marked strong core order≤9. Enumerating ordinary parent classes through8 plus every new-vertex mask preserves marked completeness without an order-nine class list. Split endpoint path DP supplies an exact weighted directed cut with unary terms for each mask. A minimum positive increment for a fixed parent is polynomially obtainable after the tensor: pin the tail/head of each original arc to the apex out/in shores and minimize the cut. 2,219,766 masks, prior twelve rows reproduced, eight new rows certified. No all-spectrum claim.
+## Mechanism
+Divide a Hamilton word at the marked apex; left end and right start are independently counted covering path segments. The Hamilton response is submodular as a function of the fixed parent's apex mask. Distinguish the polynomial conditional mask solver from the exponential parent tensor and all-target spectrum.
