@@ -2,7 +2,7 @@
 
 User's Dec 23 02:24 UTC directive: random initial directory, one dedicated session per directory in numeric order, advancing only after completion and wrapping once. Random start 000189; pinned release a9d52cd52f439085d5bcb306a8c318cd258878e9. Target 223. Earlier nine sessions remain in the separate historical ledger and do not count toward this traversal.
 
-**Completed: 215/223. Next: 000181.**
+**Completed: 216/223. Next: 000182.**
 
 Every row must include source ID, verified result or scoped defensive review, source reading scope, and proof/report commit. Formal verification is separately tracked. No claim of proof of an open conjecture follows merely from completing a session.
 
@@ -290,3 +290,4 @@ Every row must include source ID, verified result or scoped defensive review, so
 213. 000178 — [First four generalized parity weights](https://github.com/eliottcassidy2000/math/commit/14cfbaf1582a0f2c963b3130ea5e6c3cdffab5f3); Exact resource supports for ranks one through four.
 214. 000179 — [All generalized weights via Ferrers shadow](https://github.com/eliottcassidy2000/math/commit/94101c8a99e81bfeba6b0294607d5aaa706d3e65); Exact finite downset minimization formula for every rank and field.
 215. 000180 — [Closed binary-order Ferrers support law](https://github.com/eliottcassidy2000/math/commit/ab18ff2987680d431ba40d00676d579ac7ab18bc); All q3 generalized weights read directly from binary digit sums.
+216. 000181 — [Exact first radix-order failure](https://github.com/eliottcassidy2000/math/commit/e4244bc9a2dee65322286d73a27791fe4373307c); All q≥4 fail first at reflected complement size 2q−3.
