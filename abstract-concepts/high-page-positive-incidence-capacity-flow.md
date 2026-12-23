@@ -1,0 +1,7 @@
+# Positive high-page capacity flow
+
+A constrained face can distribute its excess charge across named high variables without losing Hall propagation. In units of 1/6, keep cubic occurrences at 2; give a high occurrence with another heavy companion one baseline unit. Extra demand: j units for a literal face containing j high pairs, one for a two-high leaf. The exact capacity cut is sum of demands wholly supported in S <= sum of remaining column capacities in S. Strict total slack on every high-resource connected component excludes higher variables from any tight family, because every shared resource incidence retains positive mass. Physical cubic and strict Hall complete the selector. Unlike colored receiver allocation, this demand is divisible in integer units.
+
+At triangle-free incidence14 the degree-four fully cubic marked link bank is 59 charts/19 adverse; double-full rails replace exactly zero or two mates. Triple-cubic links with three external edges give 235 charts/55 adverse, with precisely two shared-light hot-port shapes. No unrestricted fourteen conclusion.
+
+[Proof and atlas](https://github.com/eliottcassidy2000/math/commit/b4b27ca68bc183c27e9d8199c1de2bebb7b75523). See [addresswise dual](addresswise-width-dual-cover.md), [cactus phase](catalan-cactus-cycle-closure-and-odd-root.md), [active-rank offsets](affine-offset-bank-active-rank.md).
