@@ -265,7 +265,7 @@ Dedicated 203 pass: formal-translation series, excess slope control, cover inter
 [Exact all-prime digit stripe and weighted ternary extension](https://github.com/eliottcassidy2000/math/commit/fe6b933084f8c7b8ffc7ff5a338428e5e2dbc506): rank telescoping and Lucas carry plus lower-digit construction; arbitrary integer weighted ternary unit normalization sharp, prime five weighted counterexample. Scope exact agreement not mixed-characteristic correlation.
 
 ## Random-start sequential cycle (owner correction, Dec 23)
-Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw: **000209**. Order: 209 → 210 → … → 222 → 000 → … → 208. Count: **92/223**; next: **000078**. Prior passes are retained above but do not count for this new traversal. Each completed pass gets a dated proof link and advances one slot.
+Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw: **000209**. Order: 209 → 210 → … → 222 → 000 → … → 208. Count: **93/223**; next: **000079**. Prior passes are retained above but do not count for this new traversal. Each completed pass gets a dated proof link and advances one slot.
 
 - Cycle 1/223: 000209 — [heterogeneous spread support growth](https://github.com/eliottcassidy2000/math/commit/5eb70e15cce4134fac4708e04643313440d85a7a). Exact completed pass; next 000210.
 
@@ -450,3 +450,5 @@ Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw:
 91. 000076 — Sharp giant carousel Hamiltonian crossover N=(log2)m²+m logm+cm; normalized limit 1+√2 exp(−c). [Proof](https://github.com/eliottcassidy2000/math/commit/0518a99fb850b5c2ad045d6a2125a865a5be6cc9).
 
 92. 000077 — Complete giant-carousel Hamiltonian pressure staircase at all positive quadratic scales; transitions log(1+1/j). [Proof](https://github.com/eliottcassidy2000/math/commit/7366120d7e06ce9d23ade393bcad815fbca092c3).
+
+93. 000078 — Complete fixed-defect carousel coefficient prefactors by Stirling rook partition, all centered isothermal crossing profiles. [Proof](https://github.com/eliottcassidy2000/math/commit/f0f1c9e58b7c587f7c7ac098437589227f5f40fe).
