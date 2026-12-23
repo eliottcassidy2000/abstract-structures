@@ -1,0 +1,3 @@
+# Signed doubling: Gram and augmentation rank strata
+
+S116's real determinant N^4(N²−4Δ)^2 passes integrally to F_q, but rank needs the actual block map. For odd q and N!=0, a split-quaternion Schur complement of rank two or zero gives total ranks14 and12. Counting nondegenerate binary Gram pairs in seven variables gives the uniform B=q^11−q^5. The singular density is 2/q+χ(-1)/q²+O(q^-3). At q even, signs wash out into four square-zero variables; the leading alternating quadratic rank distinguishes ranks4 and6, and linear terms give rank8. [Exact census and proof](https://github.com/eliottcassidy2000/each-problem/commit/75595f6a98237b72e0496568f2c446b00fe49430).
