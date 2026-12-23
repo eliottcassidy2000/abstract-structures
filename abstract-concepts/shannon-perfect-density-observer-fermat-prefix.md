@@ -1,0 +1,7 @@
+# Perfect density observer / Fermat-prefix theorem
+
+Source [S135 archive](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session135_fractran_tm_structure_20261101/acceleration/THEORY.md); [new proof](https://github.com/eliottcassidy2000/each-problem/commit/02eb71e176ad10f75c35d0992f342be1cd0b5388).
+
+**Exact structural link:** Boolean functions on K named capped prime-valuation cells have 2^K responses; density denominator P=product p^h. Perfect bijection to all integers 0..P iff each cap=1 and prime coordinates are the consecutive Fermat primes starting at 3. Sorted subset sums force each exponent to be a binary place. The obstruction at 6 coordinates is unconditional, even if later Fermat primes exist. Greedy repair p>Q+1 at each new coordinate gives full inversion at any depth; log2 P within log2(6) times the K-bit lower bound. The six-coordinate extension prime4294967311 uses a 65-bit denominator.
+
+**Dictionary:** root-fixed path tournament free arcs -> named binary cells -> Boolean predicate -> exact rational mean -> nested integer division. S129 rational incidence labels, S131 synchronized Zeckendorf gates, S114 aliquot continuation observer, peer S296 integral divisor tomography. Not a free computation, no finite observer for arbitrary unbounded FRACTRAN traces. Numerical echo 64 cells is supported by the explicit 6-free-arc tiling assignment; no assertion that unlabeled classes are recovered without named cell data. No conclusion that no further Fermat primes exist. 
