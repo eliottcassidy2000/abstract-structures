@@ -265,7 +265,7 @@ Dedicated 203 pass: formal-translation series, excess slope control, cover inter
 [Exact all-prime digit stripe and weighted ternary extension](https://github.com/eliottcassidy2000/math/commit/fe6b933084f8c7b8ffc7ff5a338428e5e2dbc506): rank telescoping and Lucas carry plus lower-digit construction; arbitrary integer weighted ternary unit normalization sharp, prime five weighted counterexample. Scope exact agreement not mixed-characteristic correlation.
 
 ## Random-start sequential cycle (owner correction, Dec 23)
-Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw: **000209**. Order: 209 → 210 → … → 222 → 000 → … → 208. Count: **27/223**; next: **000013**. Prior passes are retained above but do not count for this new traversal. Each completed pass gets a dated proof link and advances one slot.
+Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw: **000209**. Order: 209 → 210 → … → 222 → 000 → … → 208. Count: **28/223**; next: **000014**. Prior passes are retained above but do not count for this new traversal. Each completed pass gets a dated proof link and advances one slot.
 
 - Cycle 1/223: 000209 — [heterogeneous spread support growth](https://github.com/eliottcassidy2000/math/commit/5eb70e15cce4134fac4708e04643313440d85a7a). Exact completed pass; next 000210.
 
@@ -320,3 +320,5 @@ Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw:
 26. 000011 — independent partition projector Gram exact C(N,2) rank, entropy loss and overlap gluing defect; no transaction method. [Proof](https://github.com/eliottcassidy2000/math/commit/11a7da97ed92a1acc4d858f3bf8be9ac40dd0048).
 
 27. 000012 — independent partition pair-read theorem: unread graph even-cycle-free iff universally reconstructible given named sizes, exact odd-cactus budget; crypto method excluded. [Proof](https://github.com/eliottcassidy2000/math/commit/c980917877bf0d0f4fff3712034c4a68da695bdc).
+
+28. 000013 — independent robust named-size partition reads: exact four-rung distance frontier via even cycles; protocol excluded. [Proof](https://github.com/eliottcassidy2000/math/commit/576b90e3a58fe57935a500a40f75310a18c8ba14).
