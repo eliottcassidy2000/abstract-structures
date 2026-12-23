@@ -2,7 +2,7 @@
 
 Pinned [source](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes), 223 directories 000–222. Random start 183; advance through 222, wrap to 000, finish after 182. Rows are dedicated completed sessions, separate from the earlier reading ledger. Full reading, partial reading, and safe scope assessments distinguished.
 
-Completed 43/223; next 003.
+Completed 44/223; next 004.
 
 | Session | Source | Reading and result |
 |---:|---|---|
@@ -91,3 +91,5 @@ Completed 43/223; next 003.
 | 42 | 001 threshold ML-DSA | Manifest-only scope assessment; [abstract threshold Venn receipt](https://github.com/eliottcassidy2000/math/commit/53809f839d14bab6cd371385ece659421d5b9bb1), no cryptographic design or attack analysis. |
 
 | 43 | 002 fast P521/P384 | Manifest-only scope assessment; [independent Rule90 cyclic size law](https://github.com/eliottcassidy2000/math/commit/724aa7c0dae96d1adce252d3b1297752386cc2cd). |
+
+| 44 | 003 fast MLKEM/MLDSA | Manifest-only scope; [signed shift Smith cycle dichotomy](https://github.com/eliottcassidy2000/math/commit/577a307933acf7759b24c8d7d44a99b78be37afe). |
