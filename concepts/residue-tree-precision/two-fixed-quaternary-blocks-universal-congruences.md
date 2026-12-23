@@ -1,0 +1,2 @@
+# Two fixed repetitive templates repair a singular ternary phase
+For one-apex words 1(01)^n0 and 1(01)^n00, counts (16·4^n+6n+11)/9 and (40·4^n+6n+5)/9 supply complementary regular mod3 phases; other odd primes have unit linear slope and two-part is linear after transient. Ordered prime CRT gives all eligible joint residues with O(M²) vertices. Every single fixed prefix/suffix around 01 has nonconstant mod3 quadratic, so two needed in that block family. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/53991ffc061dcde4b4286bfe872ec361714be42d).
