@@ -2,7 +2,7 @@
 
 Pinned [source](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes), 223 directories 000–222. Random start 183; advance through 222, wrap to 000, finish after 182. Rows are dedicated completed sessions, separate from the earlier reading ledger. Full reading, partial reading, and safe scope assessments distinguished.
 
-Completed 200/223; next 160.
+Completed 201/223; next 161.
 
 | Session | Source | Reading and result |
 |---:|---|---|
@@ -405,3 +405,5 @@ Completed 200/223; next 160.
 | 199 | 000158-range-avoidance-ma-oracle | Manifest-only scope; [independent rare identical-chart domination of mean tournament ambiguity](https://github.com/eliottcassidy2000/math/commit/44f674d8085ee5b8f3fc3cf088b443eb9a71e886). |
 
 | 200 | 000159-rank-method-barrier | Manifest-only scope; [independent exact component species and rare-atom correction expansion](https://github.com/eliottcassidy2000/math/commit/13277658b1f5f7ce43a403e703f8526bc4098c83). |
+
+| 201 | 000160-circuit-size-to-depth | Manifest-only scope; [independent deterministic round-robin erasure-robust tournament derivative bank](https://github.com/eliottcassidy2000/math/commit/70121f3c87797922aa03003cb4cb689654b6050c). |
