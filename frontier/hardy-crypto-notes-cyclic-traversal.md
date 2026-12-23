@@ -2,7 +2,7 @@
 
 User's Dec 23 02:24 UTC directive: random initial directory, one dedicated session per directory in numeric order, advancing only after completion and wrapping once. Random start 000189; pinned release a9d52cd52f439085d5bcb306a8c318cd258878e9. Target 223. Earlier nine sessions remain in the separate historical ledger and do not count toward this traversal.
 
-**Completed: 15/223. Next: 000204.**
+**Completed: 16/223. Next: 000205.**
 
 Every row must include source ID, verified result or scoped defensive review, source reading scope, and proof/report commit. Formal verification is separately tracked. No claim of proof of an open conjecture follows merely from completing a session.
 
@@ -35,3 +35,5 @@ Every row must include source ID, verified result or scoped defensive review, so
 - 14. 000202: [full affine flag potential exact spectrum](https://github.com/eliottcassidy2000/math/commit/18201942e3b76edee538c9fcfcaf52aaf800737a). Intro, idea, position, code, parameters read; 7,460 exact checks and 32 mean checks. Pure finite geometry, no general list decoding or Lean claim.
 
 - 15. 000203: [commutator-sensitive formal strip and path clock](https://github.com/eliottcassidy2000/math/commit/ffeb8067156c7f1f9fa4a88fc61a7b5cb57af5fb). Intro, idea, rate, distance/girth, twist/minor passages read; 7,700 exact objective comparisons in 100 charts. Pure formal algebra; no Lean or cryptographic claim.
+
+- 16. 000204: [first Boolean moment rank defect](https://github.com/eliottcassidy2000/math/commit/f2fd9a1db85646321477dec4b7bfcd419eb21859). Intro, idea, Tanner, central, robust and local rank passages read; 326,434 exact matrix rank comparisons. Pure Boolean support theorem, no general code or Lean claim.
