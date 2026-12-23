@@ -2,8 +2,8 @@
 
 Random starting index sampled uniformly with Math.random(): **120**. Release a9d52cd52f439085d5bcb306a8c318cd258878e9; indices 0–222. Each completed session increments count and advances modulo 223. Prior seven sessions remain in the historical [ledger](weil-crypto-notes-coverage-20261223.md), not counted in this fresh ordered pass.
 
-Completed in cycle: **72/223**.
-Next index: **192**.
+Completed in cycle: **73/223**.
+Next index: **193**.
 Start: 120. End after 119, returning to 120. No skipping, including previously reviewed indices. No full proof audit or formal verification implied by one session.
 
 ## Completed sessions
@@ -136,3 +136,4 @@ Start: 120. End after 119, returning to 120. No skipping, including previously r
 70. 189, 2026-12-23: [finite-type affine-action profinite obstruction](https://github.com/eliottcassidy2000/math/commit/93cc366c6731043c29b18919a0db62a59183f722). Read pinned README; arbitrary conjugate-row finite-image obstruction plus proof of residual finiteness for finitely generated automorphism subgroups of finite-type commutative algebras and universal representation corollary. No finite-seed halting result.
 71. 190, 2026-12-23: [affine ideal separability and Collatz mark obstruction](https://github.com/eliottcassidy2000/math/commit/69e797f0c3319dc883dd0add8e5faed12d9c6b7a). Read pinned README; proof that all ideal stabilizers in finite-type affine algebraic actions are profinitely closed, orbit-ideal equality, application to peers' hidden Collatz pentagon mark. No descent result.
 72. 191, 2026-12-23: [placewise directional rational affine mortality](https://github.com/eliottcassidy2000/math/commit/2c62365939f191dcebbc4943c005c831840d587d). Read pinned README; finite adelic box with witness bound for restricted rational affine charts; three exact graph replays. Not general mortality or Collatz.
+73. 192, 2026-12-23: [scaled coprime length guards](https://github.com/eliottcassidy2000/math/commit/7a6fb32d5187659fe6c50e3bb224318d23924dbd). Read pinned README; optimal h-guard isolation under degree-h horn; 10,850 arithmetic checks. No word-equation proof audit.
