@@ -2,7 +2,7 @@
 
 User's Dec 23 02:24 UTC directive: random initial directory, one dedicated session per directory in numeric order, advancing only after completion and wrapping once. Random start 000189; pinned release a9d52cd52f439085d5bcb306a8c318cd258878e9. Target 223. Earlier nine sessions remain in the separate historical ledger and do not count toward this traversal.
 
-**Completed: 185/223. Next: 000151.**
+**Completed: 186/223. Next: 000152.**
 
 Every row must include source ID, verified result or scoped defensive review, source reading scope, and proof/report commit. Formal verification is separately tracked. No claim of proof of an open conjecture follows merely from completing a session.
 
@@ -260,3 +260,4 @@ Every row must include source ID, verified result or scoped defensive review, so
 183. 000148 — [Monotone cosine-autocorrelation Andrica kernel](https://github.com/eliottcassidy2000/math/commit/f288ac6dc7ad14640bf5c9587324c79dcaba8ad2); exact Si(π) tariff, one-sided finite-band coefficient .24 sufficient conditionally.
 184. 000149 — [Two-mode fractional Rayleigh Andrica](https://github.com/eliottcassidy2000/math/commit/64835c91890f2b7cc9f37961aaa133c7eae74f3b); exact Si/Ci energy matrix, rational b=1/24, conditional finite-band coefficient .242.
 185. 000150 — [Five-mode signed Rayleigh Andrica](https://github.com/eliottcassidy2000/math/commit/8841bebe93ef08a2bb29e4da01b1854a94b91f64); all-mode exact matrix, V<4.014, tail coefficient <6.5, conditional gate .2455.
+186. 000151 — [Global fractional energy bracket](https://github.com/eliottcassidy2000/math/commit/2b3e4c00cc2d985d39fdeef7daabb5fc46eb885b); 4.0059788<inf V<4.0133751, rigorous full operator bound, 0.19% gap.
