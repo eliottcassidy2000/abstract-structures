@@ -223,7 +223,7 @@ Source pinned release: [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github
 - 000213-additive-basis-conjecture-proof: inventory only; not read
 - 000214-list-1-2-3-conjecture: README; forms.tex, proof.tex, twice.tex (entire mathematical subsections), uses.tex sampled; protected-row proof read; grouped spare-value extension; Lean not run
 - 000215-modulo-orientations-from-networks: README, intro, idea and complete interval theorem TeX proof read; other sections and Lean verification pending. New [pinned modular orientation proof](https://github.com/eliottcassidy2000/math/commit/d62a6cd09855cd2a59f7ba2b2f5c579ed7cb2e68).
-- 000216-cubic-bisection-tree-bound: inventory only; not read
+- 000216-cubic-bisection-tree-bound: cycle pass 8; intro, tree rule, transfer and open questions; ordered multicolor extension and exact Potts coupling barrier; no Lean
 - 000217-hypercube-slicing-lower-bound: README, entire main proof.tex, parity.tex and logarithm.tex read; dedicated exact comb physical-reader extension proved; Lean not run
 - 000218-cube-essential-cover-size: README and all substantive TeX sections intro.tex, grow.tex, two.tex read; independent saturated-coordinate extension proved; Lean not run
 - 000219-polyhedron-diameter-bound: inventory only; not read
@@ -265,7 +265,7 @@ Dedicated 203 pass: formal-translation series, excess slope control, cover inter
 [Exact all-prime digit stripe and weighted ternary extension](https://github.com/eliottcassidy2000/math/commit/fe6b933084f8c7b8ffc7ff5a338428e5e2dbc506): rank telescoping and Lucas carry plus lower-digit construction; arbitrary integer weighted ternary unit normalization sharp, prime five weighted counterexample. Scope exact agreement not mixed-characteristic correlation.
 
 ## Random-start sequential cycle (owner correction, Dec 23)
-Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw: **000209**. Order: 209 → 210 → … → 222 → 000 → … → 208. Count: **7/223**; next: **000216**. Prior passes are retained above but do not count for this new traversal. Each completed pass gets a dated proof link and advances one slot.
+Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw: **000209**. Order: 209 → 210 → … → 222 → 000 → … → 208. Count: **8/223**; next: **000217**. Prior passes are retained above but do not count for this new traversal. Each completed pass gets a dated proof link and advances one slot.
 
 - Cycle 1/223: 000209 — [heterogeneous spread support growth](https://github.com/eliottcassidy2000/math/commit/5eb70e15cce4134fac4708e04643313440d85a7a). Exact completed pass; next 000210.
 
@@ -280,3 +280,5 @@ Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw:
 - Cycle 6/223: 000214 — [two-view tournament score lists](https://github.com/eliottcassidy2000/math/commit/eabb9336b11480ee1f878ef054f4bc74b81bad95). Source residue route, applications and geometry plus prior splitting proof. Exact one-view budget, 5-list joint guarantee and 3-list joint certificate for all labelled n≤5; next 000215.
 
 - Cycle 7/223: 000215 — [exact k-arc-strong tournament threshold and star pins](https://github.com/eliottcassidy2000/math/commit/925531838ef94be241d23010fc2971207cfb646a). Intervals, rounding, odd cuts, sharpness and zonotope proofs studied. Next 000216.
+
+- Cycle 8/223: 000216 — [ordered multicolor transfer and sharp Potts obstruction](https://github.com/eliottcassidy2000/math/commit/7e3e346fc6f211fa6471a3316967e0a7e483e7de). Next 000217.
