@@ -2,7 +2,7 @@
 
 Pinned [source](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes), 223 directories 000–222. Random start 183; advance through 222, wrap to 000, finish after 182. Rows are dedicated completed sessions, separate from the earlier reading ledger. Full reading, partial reading, and safe scope assessments distinguished.
 
-Completed 174/223; next 134.
+Completed 175/223; next 135.
 
 | Session | Source | Reading and result |
 |---:|---|---|
@@ -353,3 +353,5 @@ Completed 174/223; next 134.
 | 173 | 132 PKE perfect correctness | Manifest-only scope; [independent complete all-order characteristic13 marginal law](https://github.com/eliottcassidy2000/math/commit/5527a80d74b6cf0183549a9fadedfd9c3c6b5b6f). |
 
 | 174 | 133 statistical difference in SZK | Manifest-only scope; [independent complete all-order characteristic17 marginal law](https://github.com/eliottcassidy2000/math/commit/a4a0149bd410804ed3016b7955c4bcd789ffcafa). |
+
+| 175 | 134 OWF can help key agreement | Manifest-only scope; [independent complete all-order characteristic19 marginal law](https://github.com/eliottcassidy2000/math/commit/aa722fcd42f4a47212d2d4547f31aedb0431154f). |
