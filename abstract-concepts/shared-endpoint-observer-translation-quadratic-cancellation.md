@@ -1,0 +1,2 @@
+# Moving observer versus average observer: quadratic cancellation
+For integer speeds E, A(c)=strict safety of E+c tends M=∫Σ_gap(g−2α)_+ dx. Signed active endpoint records (t,y,i,ε) give exact A(c)=M−1/2 Σ ε B2(ct−y)/(c+e_i). Each shared event has Σε=0, eliminating c^-1. Fixed translation residue yields rational partial fractions and quadratic periodic correction. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/6d43cbedf59d916d070527401c3296abcb79cc83).
