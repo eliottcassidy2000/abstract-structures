@@ -2,7 +2,7 @@
 
 Pinned [source](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes), 223 directories 000–222. Random start 183; advance through 222, wrap to 000, finish after 182. Rows are dedicated completed sessions, separate from the earlier reading ledger. Full reading, partial reading, and safe scope assessments distinguished.
 
-Completed 59/223; next 019.
+Completed 60/223; next 020.
 
 | Session | Source | Reading and result |
 |---:|---|---|
@@ -123,3 +123,5 @@ Completed 59/223; next 019.
 | 58 | 017 mathematics index | Opening mathematical guide and circuit/proof/sorting sections; [exact transitive tournament Fourier top layer](https://github.com/eliottcassidy2000/math/commit/b5bf00cf281b68ea16b61ca3c980a9f074373b23). |
 
 | 59 | 018 PKE from three XORs | Manifest-only scope; [independent complete triangle XOR first/second weight law](https://github.com/eliottcassidy2000/math/commit/c64d40c963a5960605bbae81877c6edfdc401c5b). |
+
+| 60 | 019 walking out of minicrypt | Manifest-only scope; [independent prime-power critical torsion law](https://github.com/eliottcassidy2000/math/commit/b5f87ea0c23e6c95d835a2c618714b13958a94ce). |
