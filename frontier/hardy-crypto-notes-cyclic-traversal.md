@@ -2,7 +2,7 @@
 
 User's Dec 23 02:24 UTC directive: random initial directory, one dedicated session per directory in numeric order, advancing only after completion and wrapping once. Random start 000189; pinned release a9d52cd52f439085d5bcb306a8c318cd258878e9. Target 223. Earlier nine sessions remain in the separate historical ledger and do not count toward this traversal.
 
-**Completed: 176/223. Next: 000142.**
+**Completed: 177/223. Next: 000143.**
 
 Every row must include source ID, verified result or scoped defensive review, source reading scope, and proof/report commit. Formal verification is separately tracked. No claim of proof of an open conjecture follows merely from completing a session.
 
@@ -251,3 +251,4 @@ Every row must include source ID, verified result or scoped defensive review, so
 174. 000139 — [Programmable Frobenius schedules](https://github.com/eliottcassidy2000/math/commit/3120d4666113ec28c0442508fe03a5950970abd1); single shared semilinear tower sheds distinct prime projection factors at prescribed times, 436 exact updates.
 175. 000140 — [Signed NAE minimal-core density](https://github.com/eliottcassidy2000/math/commit/3d765f7be3d5eb23a69628cc669cbb7cbbeb960c); t≥m by maximal dense contraction, tight core every deletion has spanning pair tree, 1810 critical checks.
 176. 000141 — [Degree-two NAE forest reduction](https://github.com/eliottcassidy2000/math/commit/835e74f55380ca30f8bb65082bed86357f6caf32); exact signed boundary projection, cyclic components impossible in minimal 3-NAE cores.
+177. 000142 — [Physical boundary first pentagon collisions](https://github.com/eliottcassidy2000/math/commit/3873aeff2b56025efe24ca173a2565808fafa517); distance-four wheel only, 15 distance-six geometries, no triple repeat in patches ≤7.
