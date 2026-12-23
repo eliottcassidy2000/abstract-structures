@@ -1,0 +1,2 @@
+# Two-color loop Gram and sphere moments
+Perfect-matching closure fugacity2 equals the Gram of binary balanced cut incidence. The exact nonzero rank is half central binomial and eigenvalues by grade2d are 2^(r−2d)(r−d)!(2d)!/d!, with multiplicity C(2r,2d)−C(2r,2d−1). Odd grades vanish by complement. Beta-integral sphere moments give the closed form. Minimal for averaged 2^loops responses, not deterministic matching class or knot type. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/c4e4614fbe46bb996d7d946924f18251a2b5ea5a).
