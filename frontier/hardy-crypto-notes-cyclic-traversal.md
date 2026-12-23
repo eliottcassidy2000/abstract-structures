@@ -2,7 +2,7 @@
 
 User's Dec 23 02:24 UTC directive: random initial directory, one dedicated session per directory in numeric order, advancing only after completion and wrapping once. Random start 000189; pinned release a9d52cd52f439085d5bcb306a8c318cd258878e9. Target 223. Earlier nine sessions remain in the separate historical ledger and do not count toward this traversal.
 
-**Completed: 196/223. Next: 000162.**
+**Completed: 197/223. Next: 000163.**
 
 Every row must include source ID, verified result or scoped defensive review, source reading scope, and proof/report commit. Formal verification is separately tracked. No claim of proof of an open conjecture follows merely from completing a session.
 
@@ -271,3 +271,4 @@ Every row must include source ID, verified result or scoped defensive review, so
 194. 000159 — [Paley127 Petersen cycle-space isomorphism](https://github.com/eliottcassidy2000/math/commit/882cc89e04dbca67d2f5e0a31f6bbfb607fdda8f); canonical XOR edge map, all 64 cycle words, exact odd-cycle census.
 195. 000160 — [Patched-inversion common plane family](https://github.com/eliottcassidy2000/math/commit/2b96d7ff6954b975e9f2898b745bcf1ad75f93f7); 127 and239 become F64/F8 inversion with swapped anchors; all-degree trace and mod4 graph classification.
 196. 000161 — [All patched inversion components are Petersen doubles](https://github.com/eliottcassidy2000/math/commit/dbb489fd274cfd25c2d21f1c6082f9dfdb88c94d); PGL2(F4)=A5 coset proof, exceptional F16 component, exact all-degree classification.
+197. 000162 — [Paley distinguishing-mask torus gcd](https://github.com/eliottcassidy2000/math/commit/2c5ae58cfcd2bd3255e49a7b512ffd5fca88e72e); general exact cyclic polynomial formula, 565 prime census through 20000.
