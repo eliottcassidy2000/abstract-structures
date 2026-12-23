@@ -1,0 +1,3 @@
+# Squarefree sieve with retained squarefull coordinate
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/2775a452fd307781f72c4090c14b8e1b1a38c465). Decompose q=s t, s squarefull, t squarefree coprime to s. The inverse-unit layer has asymptotic weight (log X+C−β(s))/s, β=log s−Σ_{p|s}log p/p. Limit ν(s)=1/(Zs), Z=ζ(2)ζ(3)/ζ(6), and signed ℓ¹ correction ν(B−β); positive only at 1,4. Primitive totient-weight capacity uses a different Euler distribution and polynomial rather than logarithmic convergence. This is a literal coordinate-repair of the squarefree Möbius sieve, not a claim that mass estimates preserve actual primitive phase witnesses.
