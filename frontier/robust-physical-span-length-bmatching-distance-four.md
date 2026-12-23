@@ -1,0 +1,5 @@
+# Physical parity-span length versus logical probe count
+
+[Proof and exact replay](https://github.com/eliottcassidy2000/math/commit/eb6e94b70f90a60afcbfd1ec9fe5477875a7ef66). B separated erasure blocks lengths ell_i≥2 induce prefix-state tree; fixed gaps are stationary. Required distance m≤min(2ell_min,ell_min+2). Deficits d_i=(m−ell_i)_+, total D. For adjacent blocks separated by exactly one fixed gap, one unique length-three span pays both deficits. The maximal capacity-one path b-matching with vertex budgets d_i has size nu. Exact min total physical span length mB+D−nu; an attaining bank has mB−nu probes. Any useful bank of R probes satisfies L≥2mB−R, including beyond the exact regime. This separates number of spans from total number of raw slots covered.
+
+On the exact 1246-block count-optimized prime tape, distance 4 (one wrong + one erasure), D=1144, nu=9, min length 6119 attained with 4975 reads. If insisting on count optimum 2494, length at least 7474. On the 948-block height schedule the length optimum is 4047. All 387 small layout/distance exact optimizations agree. Exact coarse sums trusted; no infinite Gilbreath claim.
