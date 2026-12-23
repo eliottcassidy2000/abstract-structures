@@ -211,7 +211,7 @@ Source pinned release: [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github
 - 000201-delsarte-lp-limit: README read; proof pending
 - 000202-random-codes-optimal-list-decoding: inventory only; not read
 - 000203-tanner-codes-constant-rate: README, idea.tex, rate.tex, distance.tex main mathematical proof read, twists.tex mathematical overview; independent asymmetric bound and local overlap proved; appendices and Lean not rerun
-- 000204-testable-codes-log-redundancy: inventory only; not read
+- 000204-testable-codes-log-redundancy: intro, idea and construction, light-window mechanism and central extension sampled; independent middle exterior six-check theorem over every finite field; remaining technical proofs and Lean not rerun
 - 000205-three-query-lcc-bound: README, sums.tex, examples.tex and linear.tex mathematical finite-field entropy/potential proof read; projective short-bank blocking theorem; remaining proof branches and Lean pending
 - 000206-real-ldc-superpolynomial-length: inventory only; not read
 - 000207-mod-three-correlation-bound: inventory only; not read
@@ -257,3 +257,6 @@ Dedicated 203 pass: formal-translation series, excess slope control, cover inter
 
 ### 01:54 UTC update
 205 dedicated mathematical proof-level pass and extension: [linear order threshold q≥3d−3 and dual-hyperoval cubic exception](https://github.com/eliottcassidy2000/math/commit/4cdb7a00810339c2970da747be32100cefe10c3b). Improves concurrent quadratic cutoff, recovers q=5,d=3; F4,d=3 exception distinguishes short from global blocking. Nine newly covered mathematical directories this broader interval (141,168,203,205,210,212,214,217,218), with scope marked separately.
+
+### 01:57 UTC update
+204 dedicated partial proof-level pass: [six exact fixed checks for the middle exterior power over every finite field](https://github.com/eliottcassidy2000/math/commit/8fcc1e80f168bd90391d80d8ba689385ad91de69). Closes Littlewood's 64-position full-window list gap using exact radical count, symplectic pencils and quartic zero count. This is independent of the source's full testability theorem.
