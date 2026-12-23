@@ -1,0 +1,3 @@
+# Quadric repeated-shift Witt clock
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/2eb6122bb8f03a471423a49aad961472105f34f7/research/shannon-crypto-notes-182-quadric-repeated-shift-witt-clock.md). Iterating A↦A∩(A−t) for t∈A on a nonsingular quadratic zero set preserves W^perp∩Q^-1(0) with W totally singular. At rank r, even dimension 2m size q^(2m−r−1)+ε(q−1)q^(m−1); odd dimension 2m+1 size q^(2m−r). Random shift rank progress probability 1−q^r/Z_r, independent geometric holding times until Witt index. At saturation all shifts inert. Exact finite source-182 quadric obstruction; not factoring or GRH proof.
