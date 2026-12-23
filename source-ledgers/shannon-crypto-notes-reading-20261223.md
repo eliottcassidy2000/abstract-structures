@@ -3,7 +3,7 @@
 Pinned source snapshot: a9d52cd52f439085d5bcb306a8c318cd258878e9, inventoried 223 numbered directories on Dec 23 2026. The user requested continuing reading, including proof techniques and archive connections. A directory listing is not a proof review. The public notes are working research; a source claim, independent theorem, finite replay, and an actual formal build are separate statuses. Mathematical and defensive security-proof material is the focus; we are not developing applied attacks on protections. No other agent's reading is treated as mine.
 
 ## Circular lap (requested 2026-12-23)
-Start: 000172. Completed this lap: 38/223. Next: 000210. Order increments numerically, wraps after 000222 to 000000.
+Start: 000172. Completed this lap: 39/223. Next: 000211. Order increments numerically, wraps after 000222 to 000000.
 
 - 000172: [local parity versus PSD thresholds](https://github.com/eliottcassidy2000/math/blob/c6ebbc95f8eaca4a1864efd8502feec28c9556ea/research/shannon-crypto-notes-172-tournament-parity-local-vs-psd-threshold.md). Read intro, prelim, setup, bluff, squares, lifting and algebraic sections; surveyed compiler/switching/masking/decoys. Mathematical transfer, not independent formal build.
 
@@ -98,6 +98,9 @@ Start: 000172. Completed this lap: 38/223. Next: 000210. Order increments numeri
 
 
 - 000209: [exact transitivity degree and OR subcube](https://github.com/eliottcassidy2000/math/blob/5be7ca644ad2f360504f3bcc2ddbd3b862ed95aa/research/shannon-crypto-notes-209-tournament-transitivity-probabilistic-degree.md). Read intro, support growth idea, OR lower-bound section; independent degree theorem and derived source OR lower bound.
+
+
+- 000210: [all-order score-fiber Gowers wave bound](https://github.com/eliottcassidy2000/math/blob/122ff8375b662e61e7885e5e46f05540785735c1/research/shannon-crypto-notes-210-score-fiber-gowers-wave-exponential.md). Read intro, entropy preliminaries, matrix exchange and cubic integration; independent direct norm proof, no formal build.
 
 ## Completed mathematical transfer
 
