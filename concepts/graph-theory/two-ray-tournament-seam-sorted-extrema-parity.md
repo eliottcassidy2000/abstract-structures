@@ -1,0 +1,5 @@
+# Two-ray tournament seam cone; sorted extrema and parity runner-up
+
+[Exact marked strong seam theorem](https://github.com/eliottcassidy2000/math/commit/792a090841a7b873f36677558de5208b26b558ac). One-apex word carries h=1+2Q,l=1+B, and two shores pair as H=h_Ah_C+l_Al_C−1. All partner slopes lie in [1,2), with width-m sharp upper slope (2^m−1)/(2^(m−1)+1). Thus dominance against all partners iff Δh+Δl>=0 and Δh+2Δl>=0; finite width replaces 2 by the exact upper cut. A convex repair witness needs ≤2 shores. Adjacent 01→10 sorting increases both coordinates; universal optimal block has floor(m/2)+1 ones, for m≥3. Exact two-shore runner-up changes wider shore at same parity, even shore at mixed parity. Full formulas in linked note; 49 small width pairs replayed.
+
+This is the counterpart of the all-radix repunit convex local repair: exterior partners span a two-ray positive comparison cone, not merely one coarse score. Relevant old anchors: Ferrers inversion weights, odd/even tournament size distinction, 1/8 wedge cut, mixed golden-lattice trace, path-cover module congruence. Does not settle unrestricted Chan–Pak.
