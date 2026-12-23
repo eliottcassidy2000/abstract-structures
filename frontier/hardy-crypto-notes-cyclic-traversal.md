@@ -2,7 +2,7 @@
 
 User's Dec 23 02:24 UTC directive: random initial directory, one dedicated session per directory in numeric order, advancing only after completion and wrapping once. Random start 000189; pinned release a9d52cd52f439085d5bcb306a8c318cd258878e9. Target 223. Earlier nine sessions remain in the separate historical ledger and do not count toward this traversal.
 
-**Completed: 42/223. Next: 000008.**
+**Completed: 43/223. Next: 000009.**
 
 Every row must include source ID, verified result or scoped defensive review, source reading scope, and proof/report commit. Formal verification is separately tracked. No claim of proof of an open conjecture follows merely from completing a session.
 
@@ -89,3 +89,5 @@ Every row must include source ID, verified result or scoped defensive review, so
 - 41. 000006: [even projections and rigid 7–8–9 corridor](https://github.com/eliottcassidy2000/math/commit/d63d53736d178d8262e2e2827ca6b6afe4a41fc3). Source opening scope only; exact even-order count, every 8-projection has one extreme, every 9-minimum-rank tournament has unique source/sink 7-core; 32,834 small even tournaments and 2,097,152 order-7, 21,120 larger constructed projections. Independent geometry.
 
 - 42. 000007: [minimum-rank unlabeled tournament spectrum](https://github.com/eliottcassidy2000/math/commit/dce6776be44e42fdd2e3949a80cecb48bf4877f6). Source opening scope only; exact minimum-rank isomorphism counts 1,1,1,3,1,6,4,3,1 through n9, 28,888 generated labeled boards n2..8. Kernel construction and orbit census. Independent mathematics.
+
+- 43. 000008: [hereditary local rank ternary word](https://github.com/eliottcassidy2000/math/commit/10c2712c84faa8c17ff2f4b1f825e1e96493c6fd). Source opening scope only; exact all-four rank locality SCC grammar, nullity run law, generating functions and five-local impossibility on six. 2,131,019 boards. Independent mathematics.
