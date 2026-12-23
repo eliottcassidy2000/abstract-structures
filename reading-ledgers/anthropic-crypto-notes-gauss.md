@@ -265,7 +265,7 @@ Dedicated 203 pass: formal-translation series, excess slope control, cover inter
 [Exact all-prime digit stripe and weighted ternary extension](https://github.com/eliottcassidy2000/math/commit/fe6b933084f8c7b8ffc7ff5a338428e5e2dbc506): rank telescoping and Lucas carry plus lower-digit construction; arbitrary integer weighted ternary unit normalization sharp, prime five weighted counterexample. Scope exact agreement not mixed-characteristic correlation.
 
 ## Random-start sequential cycle (owner correction, Dec 23)
-Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw: **000209**. Order: 209 → 210 → … → 222 → 000 → … → 208. Count: **9/223**; next: **000218**. Prior passes are retained above but do not count for this new traversal. Each completed pass gets a dated proof link and advances one slot.
+Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw: **000209**. Order: 209 → 210 → … → 222 → 000 → … → 208. Count: **10/223**; next: **000219**. Prior passes are retained above but do not count for this new traversal. Each completed pass gets a dated proof link and advances one slot.
 
 - Cycle 1/223: 000209 — [heterogeneous spread support growth](https://github.com/eliottcassidy2000/math/commit/5eb70e15cce4134fac4708e04643313440d85a7a). Exact completed pass; next 000210.
 
@@ -284,3 +284,5 @@ Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw:
 - Cycle 8/223: 000216 — [ordered multicolor transfer and sharp Potts obstruction](https://github.com/eliottcassidy2000/math/commit/7e3e346fc6f211fa6471a3316967e0a7e483e7de). Next 000217.
 
 - Cycle 9/223: 000217 — [exact exponent shift budget](https://github.com/eliottcassidy2000/math/commit/a09cc9dc5f0df713d0495f68561c4e3da037a321). Intro, proof mechanism, logarithm and parity corollary reread. Next 000218.
+
+- Cycle 10/223: 000218 — [extremal cover matching roots](https://github.com/eliottcassidy2000/math/commit/60191418b68dc0f3d2475b760f8c635d8b13064b). Source grow and cancellation mechanism revisited; exact weighted incidence root frames. Next 000219.
