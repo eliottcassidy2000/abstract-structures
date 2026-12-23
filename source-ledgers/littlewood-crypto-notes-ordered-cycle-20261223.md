@@ -2,7 +2,7 @@
 
 Pinned [source](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes), 223 directories 000–222. Random start 183; advance through 222, wrap to 000, finish after 182. Rows are dedicated completed sessions, separate from the earlier reading ledger. Full reading, partial reading, and safe scope assessments distinguished.
 
-Completed 40/223; next 000.
+Completed 41/223; next 001.
 
 | Session | Source | Reading and result |
 |---:|---|---|
@@ -85,3 +85,5 @@ Completed 40/223; next 000.
 | 39 | 221 quantum oracle | Scope-limited generic rare-event probability (intro only); [sharp Shannon selection price](https://github.com/eliottcassidy2000/math/commit/6ca3a0aeb58d6350c5b07121f2f0f52953a9f781). No attack or oracle procedure. |
 
 | 40 | 222 security games models | Scope-limited intro README only, no game proofs or procedures; [exact rational law fair-bit overhead](https://github.com/eliottcassidy2000/math/commit/7c4fb42ddb8672bca8abca516514709e498e53d6). Wrap to 000. |
+
+| 41 | 000 README | Entire README read, no mathematical theorem; [metadata routing graph and scope ledger](https://github.com/eliottcassidy2000/math/commit/3a6140a9c7cb3566743e265c182769b50c5ac9b0). |
