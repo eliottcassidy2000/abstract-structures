@@ -2,7 +2,7 @@
 
 Pinned [source](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes), 223 directories 000–222. Random start 183; advance through 222, wrap to 000, finish after 182. Rows are dedicated completed sessions, separate from the earlier reading ledger. Full reading, partial reading, and safe scope assessments distinguished.
 
-Completed 116/223; next 076.
+Completed 117/223; next 077.
 
 | Session | Source | Reading and result |
 |---:|---|---|
@@ -237,3 +237,5 @@ Completed 116/223; next 076.
 | 115 | 074 3SAT refutation | Manifest-only scope; [independent sharp recursive carousel Betti volume ordering](https://github.com/eliottcassidy2000/math/commit/5fd9ec9baabb72a05e13272e30c14a2da958a178). |
 
 | 116 | 075 worst-case MCSP | Manifest-only scope; [independent leading-coefficient prime-carousel word decoder](https://github.com/eliottcassidy2000/math/commit/cc83fc85a81df5c42a4ec6385cc59881fcd15198). |
+
+| 117 | 076 Merkle puzzles from 3SUM/APSP | Manifest-only scope; [independent composite carousel three-versus-nine local decoder](https://github.com/eliottcassidy2000/math/commit/26777269480491c2cce04207ca14465b4e64d071). |
