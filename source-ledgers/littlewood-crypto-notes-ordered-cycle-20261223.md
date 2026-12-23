@@ -2,7 +2,7 @@
 
 Pinned [source](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes), 223 directories 000–222. Random start 183; advance through 222, wrap to 000, finish after 182. Rows are dedicated completed sessions, separate from the earlier reading ledger. Full reading, partial reading, and safe scope assessments distinguished.
 
-Completed 205/223; next 165.
+Completed 206/223; next 166.
 
 | Session | Source | Reading and result |
 |---:|---|---|
@@ -415,3 +415,5 @@ Completed 205/223; next 165.
 | 204 | 000163-sat-time-space-lower-bound | Manifest-only scope; [independent exact two-sided tournament derivative square hole](https://github.com/eliottcassidy2000/math/commit/14f5577da484cd1ebf484fddfe1f2a0d159d22c9). |
 
 | 205 | 000164-branching-program-time-space | Manifest-only scope; [independent full two-sided pairing and round-robin kernel classification](https://github.com/eliottcassidy2000/math/commit/0c7d91d9f82c3a212b056eefc2e92760a6cd9091). |
+
+| 206 | 000165-ram-nondeterministic-linear-time | Manifest-only scope; [independent optimal four-chart two-sided tournament Fourier theorem](https://github.com/eliottcassidy2000/math/commit/7b3e95033f9211cbf209e20085e7ec4170a51934). |
