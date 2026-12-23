@@ -1,0 +1,3 @@
+# Sharp truncated Boolean moment annihilator arity
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/e812ab8136130e8f9f53f2dbde4738c7f1a05796/research/shannon-crypto-notes-186-spurious-annihilator-degree-arity-sharp.md). Constraints degree <=D, moment degree j>=D, common multiplier cutoff j−D. A spurious functional has affine annihilator codim >=j−D+2, sharp: uniform (j−D+1)-flat W with q=1+product of D external coordinates. For D>=3 equality requires that entire flat, each q constant there and at least one nonzero constraint. For D=2 there is also the top-degree-only affine j-flat option. A named separating monomial proves spuriousness in the sharp example. Pure moment geometry, not decoding.
