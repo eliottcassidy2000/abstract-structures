@@ -1,0 +1,5 @@
+# Polynomial-degree common Gram twist
+
+The old positive cyclotomic Gram weights required superincreasing exponents and a large residue extension. Instead isolate a unique top row-subset sum simultaneously in H local minimum-minor families using weights 1..HN+1, giving Laurent degree D≤2d(HN+1). Each of H reduced polynomials excludes at most D prime root orders, so a prime order among the first HD+H+1 odd primes avoids every root and residue characteristic. The unramified cyclotomic degree is polynomial in N,d,H and independent of residue cardinality; archimedean weight bound 4 (or two-sided 1..5) persists. In ordinary matroid cases distinct weights b_i=i suffice. [Exact proof and 400 tests](https://github.com/eliottcassidy2000/each-problem/commit/0955dd7e9457f4bb42d6103efd6a607d46a1d1ea).
+
+The surviving information is the actual minimum-minor family, not its scalar determinant. At an exchanged CM place the products of conjugate minor valuations may not form one matroid; the arbitrary-family isolation proof is essential. Compare the existing linked overlap and mixed-port records. Global comparison lifts and extra denominator primes remain outside this result.
