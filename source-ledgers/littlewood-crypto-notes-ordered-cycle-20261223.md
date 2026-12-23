@@ -2,7 +2,7 @@
 
 Pinned [source](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes), 223 directories 000–222. Random start 183; advance through 222, wrap to 000, finish after 182. Rows are dedicated completed sessions, separate from the earlier reading ledger. Full reading, partial reading, and safe scope assessments distinguished.
 
-Completed 97/223; next 057.
+Completed 98/223; next 058.
 
 | Session | Source | Reading and result |
 |---:|---|---|
@@ -199,3 +199,5 @@ Completed 97/223; next 057.
 | 96 | 055 LPN to LWE | Manifest-only scope; [independent maximum-diamond literature audit and low-rank defect theorem](https://github.com/eliottcassidy2000/math/commit/32cf2cd1417a40dcaa513fc7742802e725ccdf2c). |
 
 | 97 | 056 decoding to LWE | Manifest-only scope; [independent n17 diamond maximum rigorous 700–706 bracket](https://github.com/eliottcassidy2000/math/commit/aed285812bfb1c701c435a11177f9d658cc09798). |
+
+| 98 | 057 one hard code suffices | Manifest-only scope; [independent Pfaffian fourth-power product sieve for tournament Gram defects](https://github.com/eliottcassidy2000/math/commit/4a7cae3b4c4b2410c28b2a75ff2adef50c4087bb). |
