@@ -1,0 +1,3 @@
+# Exact modular comb capacity
+
+Known offset; odd modulus q, common-height padded pendant comb (H>=N+q). Maximum number of target leaves in k adaptive probes: 1, q, 3q−2 for k=0,1,2, then q*2^(k−1)+q−1. Saturated same-residue classes permit only balanced binary splits; a full interstitial residue interval defeats those splits. One displaced pendant query plus recursive threshold construction attains all capacities. Verified 12 exact DP thresholds q=3,5,7; k=1..4. [Proof](https://github.com/eliottcassidy2000/math/commit/5c18484a0cba03b2e7b470ea4f70ab937d364fc3). Equal-weight residue budget, anisotropic quadratic noise radius and Hamming individualization provide the marked local-exception mechanisms. Unknown-offset capacity remains open.
