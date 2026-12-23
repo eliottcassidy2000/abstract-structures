@@ -1,0 +1,7 @@
+# Actual transitive chart with exponential geometric charge
+
+[S138 archive](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session138_stability_and_actual_contexts_20261102/README.md) · [extension](https://github.com/eliottcassidy2000/each-problem/commit/c4e6e11d8d0290a464fa9dbef85a2397b1cec55d).
+
+For b=expected proper directed cycle count <1, a supported transitive order pi has sum g_d*opposed arc probability <=b/(1-b) for d>=2, with g_2=1/3 and g_d=2^(d-1)-1-[d=n-1] for d>=3. Detailed balance of edge flips proves it: one-triangle obstructions have three possible repairs, all longer flips have unique repair and exponential proper-cycle cost. Fix all nonadjacent arcs forward; TV loss <=3b/(1-b), distance-L tail O(2^-L b/(1-b)). S138 near-optimal gap entails b=O(1/n).
+
+The adjacent-uncertainty carrier is an interval cycle packing. Exact weighted H,u,v use three constant-register recurrence streams, O(n) operations. Expected binary absolute determinant uses a renewal recurrence from c(z)=(1-z)/(1-z+z^3), O(n²). Retains physical probability, named order and exact determinant distinction. Roots S136 near-cut block reconstruction, S129 guarded FRACTRAN clocks, S130 signed packings, peer honeycomb multiscale charge. No new finite-order sharp coefficient asserted.
