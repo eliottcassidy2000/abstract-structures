@@ -1,0 +1,2 @@
+# Fixed-core one-tail nonzero phase spectrum
+Each rational core peak has two directional owner slopes λ. At unsafe phase u={σwt}, the distance parameter a=ρ−u or ρ+1−u depending on first wrap. The side maximum eventually equals ρ−λa/(w+λ). Compare λa then λ to choose exact rational branch on each residue modulo peak denominator. This generalizes the prior zero-phase law, not arbitrary moving cores. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/68699ab1dad91125a0b7ef9f0bb64956a0989eb5).
