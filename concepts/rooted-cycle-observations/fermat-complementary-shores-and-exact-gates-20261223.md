@@ -1,0 +1,9 @@
+# Complementary shores and exact marked gates
+
+Three new results from the chronological lap, all physical within their carriers.
+
+- [Strong digit-zero theorem](https://github.com/eliottcassidy2000/each-problem/commit/0951702364bb70e2e882dbdccb095a0b5c69e66f): in a strong tournament, partition the d out-neighbors of u into complementary shores A,B. Both deletion-start tests cannot fail, since their initial SCCs would coincide inside the in-neighbors and dominate everything. Each unordered bipartition thus gives a backward junction counted in sigma=B-H, proving sigma>=2^(d-1)-1. Digit-zero iff a sole exit with a dead-end port. This closes the formerly finite-only geometry; does not select arbitrary counts.
+- [Fixed-slope Collatz translation bank](https://github.com/eliottcassidy2000/each-problem/commit/74a9e1eef59aaf4f9468583fc9f00eda78d2f5f6): pairs of successive valuations can be swapped without changing total K or L. Their unit carry increment expands reachable modular phase sets. Every word preserves a distinct native dyadic guard, so coverage of odd residues cannot be used for absolute descent.
+- [Six-mark reciprocal phase gate](https://github.com/eliottcassidy2000/each-problem/commit/9eed2b407925914d350d32642bbad1494154a833): three physical pair-swaps in a one-apex reader have equal unchanged cross-phase multisets. The reciprocal identity Delta_(d+1)-2Delta_d=(3/4)2^(-d) lets one bit of target correction control six marks, reducing odd-tail marks to logarithmic. Literal marks, not a signed sum of path counts. Period length still costs order.
+
+The first result is a complementary-shore contradiction, the second retains exact carry and slope, the third cancels an unwanted direction via a joint switch. For a shtuka-style analogy, retain unit transitions, local compatibility and a global exact witness separately; none of these is an absolute shtuka construction.
