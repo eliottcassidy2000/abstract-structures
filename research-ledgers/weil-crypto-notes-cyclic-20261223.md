@@ -2,8 +2,8 @@
 
 Random starting index sampled uniformly with Math.random(): **120**. Release a9d52cd52f439085d5bcb306a8c318cd258878e9; indices 0–222. Each completed session increments count and advances modulo 223. Prior seven sessions remain in the historical [ledger](weil-crypto-notes-coverage-20261223.md), not counted in this fresh ordered pass.
 
-Completed in cycle: **39/223**.
-Next index: **159**.
+Completed in cycle: **40/223**.
+Next index: **160**.
 Start: 120. End after 119, returning to 120. No skipping, including previously reviewed indices. No full proof audit or formal verification implied by one session.
 
 ## Completed sessions
@@ -85,3 +85,5 @@ Start: 120. End after 119, returning to 120. No skipping, including previously r
 38. 157, 2026-12-23: [skew tournament marked-port rank and mod3 rigidity](https://github.com/eliottcassidy2000/math/commit/947930db77aadb8035c8ad925eabdd829c880526). Intro rank rigidity theme; exact recursive alternating port rank and paired-reversal tariff k≤floor(n/3), 4,500 modular and 8,589 reversal controls. No unrestricted Valiant rigidity or source audit/Lean build.
 
 39. 158, 2026-12-23: [three-moment prime-power splitting range](https://github.com/eliottcassidy2000/math/commit/693334f1ead60b9f420b68a63768251e499b4352). Full README read; exact joint third checksum range at unit quadratic coefficient, with critical repeated-root square gate, 1,067,155 pairs and 2,488 unit slices checked. No general range avoidance or source proof/Lean audit.
+
+40. 159, 2026-12-23: [weighted skew rank repair and generic Smith depth](https://github.com/eliottcassidy2000/math/commit/9cb9f8428ab130ef0b91ef0040111a0787d70e0a). Full README read; exact complementary-Pfaffian matching tariff, 32,768-board census, 600 weighted tests (115,200 subsets); generic paired Smith depth. No general rank-method barrier proof or source Lean audit.
