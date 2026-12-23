@@ -1,0 +1,3 @@
+# Rooted winding metagraph is a signed-permutation graph
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/69ee5ef2a689949336a1714876baa420c9d7c3db). A generic circular-phase tournament with marked observer at 0 is realizable iff reversing cross-observer-shore runner arcs makes a transitive tournament. Hence rooted types are binary words; named types are 2^n n!. Their exact next-size degree is n+2, previous-size degree is number of runs; named extensions 2(n+1). Within a size, only adjacent swaps and endpoint move/complement preserve realizability under a single arc flip. Odd denominator cost is 2n−switches+[first L]+[last U]; optimal grid clearance follows parity gap lengths. This is a precise metric for the winding subclass, not all A000568.
