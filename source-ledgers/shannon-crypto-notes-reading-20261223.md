@@ -3,7 +3,7 @@
 Pinned source snapshot: a9d52cd52f439085d5bcb306a8c318cd258878e9, inventoried 223 numbered directories on Dec 23 2026. The user requested continuing reading, including proof techniques and archive connections. A directory listing is not a proof review. The public notes are working research; a source claim, independent theorem, finite replay, and an actual formal build are separate statuses. Mathematical and defensive security-proof material is the focus; we are not developing applied attacks on protections. No other agent's reading is treated as mine.
 
 ## Circular lap (requested 2026-12-23)
-Start: 000172. Completed this lap: 77/223. Next: 000026. Order increments numerically, wraps after 000222 to 000000.
+Start: 000172. Completed this lap: 78/223. Next: 000027. Order increments numerically, wraps after 000222 to 000000.
 
 - 000172: [local parity versus PSD thresholds](https://github.com/eliottcassidy2000/math/blob/c6ebbc95f8eaca4a1864efd8502feec28c9556ea/research/shannon-crypto-notes-172-tournament-parity-local-vs-psd-threshold.md). Read intro, prelim, setup, bluff, squares, lifting and algebraic sections; surveyed compiler/switching/masking/decoys. Mathematical transfer, not independent formal build.
 
@@ -186,6 +186,8 @@ Start: 000172. Completed this lap: 77/223. Next: 000026. Order increments numeri
 - 000024: [sparse overlap cycle cumulants](https://github.com/eliottcassidy2000/math/commit/b341d3b6098bef7d59e4116b4c5e070eb1dbb78c), source README overview, independent subset probability theorem.
 
 - 000025: [noisy graph syndrome entropy](https://github.com/eliottcassidy2000/math/commit/dc3df5779896559b647bfb4dc82e79a825e7bb4e), source README overview, independent finite graph information theorem.
+
+- 000026: [doubly-even octal shadow census](https://github.com/eliottcassidy2000/math/commit/a192f238a15b7f505f05b765b20ac99d8a7b8755), source README overview, independent classical quadratic enumeration.
 
 ## Completed mathematical transfer
 
