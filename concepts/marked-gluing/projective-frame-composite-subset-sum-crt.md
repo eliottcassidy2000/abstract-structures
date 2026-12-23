@@ -1,0 +1,3 @@
+# Projective frame composite subset sums
+
+[Standalone reduction](https://github.com/eliottcassidy2000/math/commit/10c90c94b09a0a3b8633758d642277a6b3b513dd). For coprime A,B with B prime power, A bases aligned on the same projective frame modulo A create one affine subset-sum bank over B with A-value frozen. Equal-A subset differences in each coordinate group span its entire B-column space: annihilation produces a function on Z_A satisfying f(c+u_j)=f(c)+w_j and A w_j=0, so w_j=0. Determinant multilinearity selects a B-basis. A c(B)+A−1 aligned bases suffice (uniform dimension), with robust announced erasures and bounded-diversity frame variants. This preserves the physical subset choices and is not the unrestricted composite modulus conjecture.
