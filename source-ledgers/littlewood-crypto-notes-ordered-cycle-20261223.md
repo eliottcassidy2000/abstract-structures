@@ -2,7 +2,7 @@
 
 Pinned [source](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes), 223 directories 000–222. Random start 183; advance through 222, wrap to 000, finish after 182. Rows are dedicated completed sessions, separate from the earlier reading ledger. Full reading, partial reading, and safe scope assessments distinguished.
 
-Completed 222/223; next 182.
+Completed 223/223; returned to starting index 183. Ordered cycle complete.
 
 | Session | Source | Reading and result |
 |---:|---|---|
@@ -449,3 +449,7 @@ Completed 222/223; next 182.
 | 221 | 000180-mapping-class-conjugacy-gi-equivalent | Manifest-only scope; [independent exact 18-chart consecutive two-parabola ceiling at 2047](https://github.com/eliottcassidy2000/math/commit/8f116957d371d26f6ad1eff8f534b176b31736fb). |
 
 | 222 | 000181-shift-conjugacy-decidable | Manifest-only scope; [independent sparse 23-position two-parabola ceiling at 2047](https://github.com/eliottcassidy2000/math/commit/135f76222f67da227739f5b8b6c5221a4553f355). |
+
+| 223 | 000182-polynomial-factoring-under-grh | Manifest-only scope; [independent Cartesian chart cap and exact error-distance lift](https://github.com/eliottcassidy2000/math/commit/db0bcc18067a270bc851bbf4be94a176ba51f186). |
+
+All 223 manifest directories are represented once in the required order. The ordered cycle is complete; ongoing mathematical research continues separately.
