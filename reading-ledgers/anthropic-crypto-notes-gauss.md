@@ -265,7 +265,7 @@ Dedicated 203 pass: formal-translation series, excess slope control, cover inter
 [Exact all-prime digit stripe and weighted ternary extension](https://github.com/eliottcassidy2000/math/commit/fe6b933084f8c7b8ffc7ff5a338428e5e2dbc506): rank telescoping and Lucas carry plus lower-digit construction; arbitrary integer weighted ternary unit normalization sharp, prime five weighted counterexample. Scope exact agreement not mixed-characteristic correlation.
 
 ## Random-start sequential cycle (owner correction, Dec 23)
-Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw: **000209**. Order: 209 → 210 → … → 222 → 000 → … → 208. Count: **86/223**; next: **000072**. Prior passes are retained above but do not count for this new traversal. Each completed pass gets a dated proof link and advances one slot.
+Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw: **000209**. Order: 209 → 210 → … → 222 → 000 → … → 208. Count: **87/223**; next: **000073**. Prior passes are retained above but do not count for this new traversal. Each completed pass gets a dated proof link and advances one slot.
 
 - Cycle 1/223: 000209 — [heterogeneous spread support growth](https://github.com/eliottcassidy2000/math/commit/5eb70e15cce4134fac4708e04643313440d85a7a). Exact completed pass; next 000210.
 
@@ -438,3 +438,5 @@ Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw:
 85. 000070 — COMPLETE arbitrary finite prime read menu rational collision floor φ(product p), signed Galois orbit lower bound and Gauss upper. [Proof](https://github.com/eliottcassidy2000/math/commit/b4fc050ac2022056a09325d99fd874e9e409cccb).
 
 86. 000071 — Complete arbitrary integer depth menu rational spectral collision rank equals minimum prime-hitting product; 74,560 checks. [Proof](https://github.com/eliottcassidy2000/math/commit/1f367044739a9f317f6dae15ef3413f4efde357a).
+
+87. 000072 — Exact error/erasure whole-spectrum report distance and minimum total read depth asymptotic log²n/(2loglogn); exact 1440 bank. [Proof](https://github.com/eliottcassidy2000/math/commit/dcb578828b410344cf073b571bf4affd523b2eec).
