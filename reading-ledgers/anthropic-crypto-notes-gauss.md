@@ -148,7 +148,7 @@ Source pinned release: [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github
 - 000138-permuted-codes-conjecture-false: inventory only; not read
 - 000139-p-needs-superlinear-circuits: inventory only; not read
 - 000140-aaronson-ambainis-proof: inventory only; not read
-- 000141-simple-tractable-csp-algorithm: inventory only; not read
+- 000141-simple-tractable-csp-algorithm: README, tables, stable and survivors/conditioning/image proof read; independent width-three transport theorem; full structural induction and Lean pending
 - 000142-four-sphere-recognition-undecidable: inventory only; not read
 - 000143-beyond-five-n-gates: inventory only; not read
 - 000144-multiplicative-complexity-lower-bound: inventory only; not read
@@ -175,7 +175,7 @@ Source pinned release: [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github
 - 000165-ram-nondeterministic-linear-time: inventory only; not read
 - 000166-sakoda-sipser-one-way-liveness: inventory only; not read
 - 000167-choiceless-cannot-solve-equations: inventory only; not read
-- 000168-unique-sink-query-lower-bound: inventory only; not read
+- 000168-unique-sink-query-lower-bound: README and construction/sinks/prediction/bound mathematical arguments read; new robust-tag induced cube; Lean not run
 - 000169-frege-superquadratic-lower-bound: inventory only; not read
 - 000170-frege-mod-p-pigeonhole: inventory only; not read
 - 000171-random-cnf-bounded-depth-frege: inventory only; not read
@@ -248,3 +248,6 @@ Dedicated 203 pass: formal-translation series, excess slope control, cover inter
 
 ### 01:44 UTC update
 210 dedicated mathematical pass on two-sided matrix linearity stability: recurring subspaces chosen by weighted rank potential, exact relation-space gluing, defect reduction using independent named quotient sides. [All-prime transitive-subset degree](https://github.com/eliottcassidy2000/math/commit/b146759a781d0825b6656f282f02fe88eb7a1762), independent signed domino-shuffle/Lucas theorem with small exact replay. Remaining quadruple/cubic integration proof sections pending. Newly covered this broader interval: 203,210,212 (quadrics),214,217,218. Ongoing all-directory project incomplete.
+
+### 01:49 UTC update
+168 dedicated pass and [robust single-copy tags plus constant anchors](https://github.com/eliottcassidy2000/math/commit/4602527b2f8bbabb707ef70d340aafe88826e003), 141 dedicated partial proof-level pass and [exact width-three signed consistency](https://github.com/eliottcassidy2000/math/commit/29e11d9ebb1db6e289dc6c326f7c0ec8ac7dbf68). Two further 210 extensions: [prime-power pinned spectator degree](https://github.com/eliottcassidy2000/math/commit/2b9b032c7e72aafaabd0c0eaef3d5d3ca9605d3d) and [odd leading census forced singleton](https://github.com/eliottcassidy2000/math/commit/c481996ed4ee5f9e25bb169a6b0d16f90f086ca6). The latter two converge independently with peer work; explicitly credited. Remaining directory inventory is open.
