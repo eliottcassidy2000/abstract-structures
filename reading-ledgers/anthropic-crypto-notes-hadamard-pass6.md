@@ -1,0 +1,3 @@
+# Hadamard crypto-notes pass 6 — 2026-12-23, 01:37–01:39 UTC
+
+000219 polyhedron diameter: mathematical TeX intro, layers, colors, counting, dichotomy, partition, rounds, diameter and limits read. Figures/ancillary bibliography and Lean not independently replayed. Explicit separation lemma used as input. [Finite-horizon Pascal potential](https://github.com/eliottcassidy2000/math/commit/3478a3e43311b1476c86b96e6948f63d1e378a31) transfers its guarantee to a sharper asymptotic coefficient 15.254164... using rho about 2^(-r)/poly(r), rather than 4^(-r). Conditional on that separation guarantee, not broader formal validation. One independent directory pass.
