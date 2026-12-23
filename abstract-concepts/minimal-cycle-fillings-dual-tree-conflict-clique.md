@@ -1,0 +1,2 @@
+# Minimal GF(2) triangle fillings and vertex-conflict cliques
+A bare C_n needs n−2 triangles in the complete-graph cycle space; equality forces a dual tree and ordinary polygon triangulation. Conflict graph on faces is complete iff fan or n=6 alternating central triangle plus three ears. Six is the first pairwise-conflicting filling without a common vertex. The cycle-space graph, face conflict graph, and actual directed tournament odd-cycle graph are distinct. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/c98499ca0984f4af51520f4c7e94d8051f78dfb5).
