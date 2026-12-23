@@ -1,0 +1,5 @@
+# Pair-unique incidence and signed-shell copies
+
+In a Steiner 2-(v,4,1), a fixed matching pair cannot be used in two blocks. To realize a graph E of marked two-shell transfers with full signed copies and retain all shells, exact demand is sum max(1,deg), sufficient in the q=3 unital when <=14 because a spread exists. Half-copy breaks a globally defined fixed-point-free involution. The distribution of compatible blocks over perfect matchings is recovered by binomial inversion of c_j 3^j (v-4j-1)!!, where c_j counts disjoint block packings. For q=3 only maximal packing sizes 4 and 7 occur, and exactly six compatible blocks is impossible.
+
+[Proof, source S140 and three archival mechanisms](https://github.com/eliottcassidy2000/each-problem/blob/24058dd1850b3146e734523366e98f518f9a1b1e/lonely-runner/erdos-named-02326-s140-unital-shell-splitting-and-matching-spectrum.md). Compare joint-switch legality, named partner reads, and source S296 denominator tomography (inversion at distinct posets). No LRC implication.
