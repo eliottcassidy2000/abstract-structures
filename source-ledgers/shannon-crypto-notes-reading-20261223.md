@@ -3,7 +3,7 @@
 Pinned source snapshot: a9d52cd52f439085d5bcb306a8c318cd258878e9, inventoried 223 numbered directories on Dec 23 2026. The user requested continuing reading, including proof techniques and archive connections. A directory listing is not a proof review. The public notes are working research; a source claim, independent theorem, finite replay, and an actual formal build are separate statuses. Mathematical and defensive security-proof material is the focus; we are not developing applied attacks on protections. No other agent's reading is treated as mine.
 
 ## Circular lap (requested 2026-12-23)
-Start: 000172. Completed this lap: 123/223. Next: 000072. Order increments numerically, wraps after 000222 to 000000.
+Start: 000172. Completed this lap: 124/223. Next: 000073. Order increments numerically, wraps after 000222 to 000000.
 
 - 000172: [local parity versus PSD thresholds](https://github.com/eliottcassidy2000/math/blob/c6ebbc95f8eaca4a1864efd8502feec28c9556ea/research/shannon-crypto-notes-172-tournament-parity-local-vs-psd-threshold.md). Read intro, prelim, setup, bluff, squares, lifting and algebraic sections; surveyed compiler/switching/masking/decoys. Mathematical transfer, not independent formal build.
 
@@ -279,6 +279,8 @@ Start: 000172. Completed this lap: 123/223. Next: 000072. Order increments numer
 - 000070 — [rectangle tensor short parity circuit census](https://github.com/eliottcassidy2000/math/commit/f4cc869783bcde8fd6d66eed378256c844d9b3b5); source overview, exact combinatorial theorem and exhaustive controls.
 
 - 000071 — [Moore pentagon tight-frame lattice radius](https://github.com/eliottcassidy2000/math/commit/d1fe779a2c6be4e5342bb2fc5fd091b89ef0ef18); source overview, exact graph-lattice theorem and Petersen witness census.
+
+- 000072 — [Moore unsigned pentagon spectrum and reconstruction](https://github.com/eliottcassidy2000/math/commit/8884d8545c1e152d8c7a1c5a5c737fd92d0f1631); source overview, exact conditional graph theorem.
 
 ## Completed mathematical transfer
 
