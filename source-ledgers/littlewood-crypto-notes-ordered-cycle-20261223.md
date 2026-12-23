@@ -2,7 +2,7 @@
 
 Pinned [source](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes), 223 directories 000–222. Random start 183; advance through 222, wrap to 000, finish after 182. Rows are dedicated completed sessions, separate from the earlier reading ledger. Full reading, partial reading, and safe scope assessments distinguished.
 
-Completed 17/223; next 200.
+Completed 18/223; next 201.
 
 | Session | Source | Reading and result |
 |---:|---|---|
@@ -39,3 +39,5 @@ Completed 17/223; next 200.
 | 16 | 198 affine extractors | Partial: abstract, forms, Frobenius and slice; [exact cubic annihilator bias saturation](https://github.com/eliottcassidy2000/math/commit/d03356c5530ac2cc700c47a21d51e4d165ff52ce), pure exterior algebra. |
 
 | 17 | 199 Ajtai–Linial | Partial: preliminaries and spectral math; [exact tournament cut spectral sample](https://github.com/eliottcassidy2000/math/commit/f12896612bf1e3a91e1d02001d99cde842eafe5e), standalone Boolean harmonic analysis. |
+
+| 18 | 200 adaptive coin flipping | Scope-limited posterior martingale mathematics, no attack development; [exact simplex monomial tariff](https://github.com/eliottcassidy2000/math/commit/5db3a41e4357357862e3c180c186dbdad05b1437). |
