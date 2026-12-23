@@ -227,7 +227,6 @@ Start: 000172. Completed this lap: 97/223. Next: 000046. Order increments numeri
 
 - 000045: [nonabelian flat-connection cut repair](https://github.com/eliottcassidy2000/math/commit/c8296342ebb074afd9c1fef8434cb2233db56d6f), source README overview, independent graph transport theorem.
 
-- 000045: [nonabelian flat-connection cut repair](https://github.com/eliottcassidy2000/math/commit/c8296342ebb074afd9c1fef8434cb2233db56d6f), source README overview, independent graph transport theorem.
 
 ## Completed mathematical transfer
 
