@@ -265,7 +265,7 @@ Dedicated 203 pass: formal-translation series, excess slope control, cover inter
 [Exact all-prime digit stripe and weighted ternary extension](https://github.com/eliottcassidy2000/math/commit/fe6b933084f8c7b8ffc7ff5a338428e5e2dbc506): rank telescoping and Lucas carry plus lower-digit construction; arbitrary integer weighted ternary unit normalization sharp, prime five weighted counterexample. Scope exact agreement not mixed-characteristic correlation.
 
 ## Random-start sequential cycle (owner correction, Dec 23)
-Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw: **000209**. Order: 209 → 210 → … → 222 → 000 → … → 208. Count: **40/223**; next: **000026**. Prior passes are retained above but do not count for this new traversal. Each completed pass gets a dated proof link and advances one slot.
+Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw: **000209**. Order: 209 → 210 → … → 222 → 000 → … → 208. Count: **41/223**; next: **000027**. Prior passes are retained above but do not count for this new traversal. Each completed pass gets a dated proof link and advances one slot.
 
 - Cycle 1/223: 000209 — [heterogeneous spread support growth](https://github.com/eliottcassidy2000/math/commit/5eb70e15cce4134fac4708e04643313440d85a7a). Exact completed pass; next 000210.
 
@@ -346,3 +346,5 @@ Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw:
 39. 000024 — independent Rule30 right-tail exact finite transfer census for periods 1–32 at all widths; crypto decoding excluded. [Proof](https://github.com/eliottcassidy2000/math/commit/c28727d80312faf49cb1c9a0cfe48c352eb9b7e5).
 
 40. 000025 — independent conditional Moore57 branch eigenlattice discriminants, odd 3-gluing exponent and exact three-branch modular holonomy ranks; encryption excluded. [Proof](https://github.com/eliottcassidy2000/math/commit/65c1091b5975974aedc59c4dfa416f59a7cf1433).
+
+41. 000026 — independent conditional Moore57 complementary branch-constant lattices, exact Smith lists and full nested gluing quotients; prior parity reconciled. [Proof](https://github.com/eliottcassidy2000/math/commit/66cdebd9b11dc229758df96564ce58cfa625860e).
