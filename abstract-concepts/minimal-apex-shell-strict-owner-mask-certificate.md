@@ -1,0 +1,2 @@
+# Minimal apex shell → strict witness owner clutter
+At height 9h, the mandatory 5h,9h binding pair restricts the other eleven labels to a phase-safe pool. Each test time strict for the pair gives a literal weak-danger owner mask. A no-strict-witness row must hit every minimal mask. Branch on named owners with disjoint-mask lower bounds. Exact h=2..9 closure, 37 reflected phases, 3,587,946 nodes; all 14,886,787,312,985 marked-row choices dispatched. [Proof and replay](https://github.com/eliottcassidy2000/each-problem/commit/264dd8660dcab9876f7b8b1c4fe04f9084e3177e).
