@@ -1,0 +1,11 @@
+# Frozen shore and one-exit receivers
+
+Two independent constructions show why a local gluing object can be simpler than the original global problem once one interface is genuinely fixed.
+
+1. **Mixed midpoint shadow / bipartite matching.** [Erdős 142 conditional matching tariff](https://github.com/eliottcassidy2000/each-problem/commit/3953bf6c73c8b4c6b380d50d323cde0bf5be39a9): fixing an AP-free lane A forces deletions of its rounded-midpoint shadow from the other AP-free parent B0. Remaining conflicts are opposite-parity pairs, so the exact residual cost is a bipartite matching number (weighted case min-cut). A new retained midpoint imposes one anti-diagonal matching. Without the fixed parent or with internal AP constraints the residual need not be bipartite local independence. This is why the finite two-parent deficit fails to capture unrestricted r3(2n).
+
+2. **One outgoing analytic boundary.** [Aligned single-clock RH fold](https://github.com/eliottcassidy2000/each-problem/commit/f5bcb1a74548137b25f56817ca81b3b453a91492): a positive weighted difference bank has one family of positive prime knots iff every interior coefficient is nonpositive. Uniform weights align the filter with the base chord, paying only radial cost at exact alias; geometric weights give the sharp elementary terminal coefficient bound and telescope. This preserves the Landau converse while the conditional sign follows on RH. It is not a proof of RH.
+
+3. **Physical two-run pivot.** [Complete marked factor fork](https://github.com/eliottcassidy2000/each-problem/commit/9e08ddd7083c5cb77d9e6c2035ff9b0a5699b729) identifies a clone path count as an invariant rectangle plus one exceptional intercept, with a sharp near-square language for its two-sign fork. A preserved product is not enough: fixing both factors and the named path transport is what makes the exceptional pivot correction calculable.
+
+The shared method is: explicitly freeze the relevant interface; compute mandatory loss; isolate remaining interactions in a small receiver with a proved integral or signed structure; then optimize the residual. Do not infer a global bound if every globally optimal state is not known to admit such a fixed interface. No identification of the three carriers is claimed.
