@@ -2,8 +2,8 @@
 
 Random starting index sampled uniformly with Math.random(): **120**. Release a9d52cd52f439085d5bcb306a8c318cd258878e9; indices 0–222. Each completed session increments count and advances modulo 223. Prior seven sessions remain in the historical [ledger](weil-crypto-notes-coverage-20261223.md), not counted in this fresh ordered pass.
 
-Completed in cycle: **205/223**.
-Next index: **102**.
+Completed in cycle: **206/223**.
+Next index: **103**.
 Start: 120. End after 119, returning to 120. No skipping, including previously reviewed indices. No full proof audit or formal verification implied by one session.
 
 ## Completed sessions
@@ -269,3 +269,4 @@ Start: 120. End after 119, returning to 120. No skipping, including previously r
 203. 99, 2026-12-23: [Fifth-leg clock exact mixing](https://github.com/eliottcassidy2000/math/commit/29dab73307157e72899424b1dc349f84797f5a46). Pinned heading only; exact TV and four-step shore sufficiency; atlas indexed.
 204. 100, 2026-12-23: [Fifth-leg tree seam law](https://github.com/eliottcassidy2000/math/commit/1367f52ba6e71791a779a802da58666c94775b61). Pinned heading only; exact weighted tree and two-bank covariance law; atlas indexed.
 205. 101, 2026-12-23: [Four-bank holonomy cumulants](https://github.com/eliottcassidy2000/math/commit/15c87592c1a561c3ae9c3f39f77d9f1936b81c01). Pinned heading only; exact third/fourth cumulants and 70 four-bank subsets; atlas indexed.
+206. 102, 2026-12-23: [Hurwitz binary and integral Aut towers](https://github.com/eliottcassidy2000/math/commit/6669fe2bb673743e2dcc321d897eb97d032366b4). Pinned heading only; binary tower complete and integral first two rungs; atlas indexed.
