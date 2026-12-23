@@ -2,7 +2,7 @@
 
 Pinned [source](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes), 223 directories 000–222. Random start 183; advance through 222, wrap to 000, finish after 182. Rows are dedicated completed sessions, separate from the earlier reading ledger. Full reading, partial reading, and safe scope assessments distinguished.
 
-Completed 220/223; next 180.
+Completed 221/223; next 181.
 
 | Session | Source | Reading and result |
 |---:|---|---|
@@ -445,3 +445,5 @@ Completed 220/223; next 180.
 | 219 | 000178-graph-isomorphism-n-log-n | Manifest-only scope; [independent exact Mersenne/Fermat parabolic branch defect](https://github.com/eliottcassidy2000/math/commit/05bf63ba764ede30ac7c40ca8229efb27bba10f3). |
 
 | 220 | 000179-braid-conjugacy-polynomial-time | Manifest-only scope; [independent 23/89 subgroup parabolic defect census](https://github.com/eliottcassidy2000/math/commit/b0b5ede4f39e37d2d75abf5c48b9248785198076). |
+
+| 221 | 000180-mapping-class-conjugacy-gi-equivalent | Manifest-only scope; [independent exact 18-chart consecutive two-parabola ceiling at 2047](https://github.com/eliottcassidy2000/math/commit/8f116957d371d26f6ad1eff8f534b176b31736fb). |
