@@ -265,7 +265,7 @@ Dedicated 203 pass: formal-translation series, excess slope control, cover inter
 [Exact all-prime digit stripe and weighted ternary extension](https://github.com/eliottcassidy2000/math/commit/fe6b933084f8c7b8ffc7ff5a338428e5e2dbc506): rank telescoping and Lucas carry plus lower-digit construction; arbitrary integer weighted ternary unit normalization sharp, prime five weighted counterexample. Scope exact agreement not mixed-characteristic correlation.
 
 ## Random-start sequential cycle (owner correction, Dec 23)
-Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw: **000209**. Order: 209 → 210 → … → 222 → 000 → … → 208. Count: **102/223**; next: **000088**. Prior passes are retained above but do not count for this new traversal. Each completed pass gets a dated proof link and advances one slot.
+Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw: **000209**. Order: 209 → 210 → … → 222 → 000 → … → 208. Count: **103/223**; next: **000089**. Prior passes are retained above but do not count for this new traversal. Each completed pass gets a dated proof link and advances one slot.
 
 - Cycle 1/223: 000209 — [heterogeneous spread support growth](https://github.com/eliottcassidy2000/math/commit/5eb70e15cce4134fac4708e04643313440d85a7a). Exact completed pass; next 000210.
 
@@ -470,3 +470,5 @@ Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw:
 101. 000086 — Complete odd integral power menu first collision threshold additive prime hitting set, versus rational multiplicative; general hidden XOR gluing. [Proof](https://github.com/eliottcassidy2000/math/commit/bdb7cde2edef5bfcea057c8ca0199588710fb2ce).
 
 102. 000087 — Hidden arbitrary a×b matrix bank in integral gluing, all proper projections and power reads identical; 8×8 binary rank46 witness. [Proof](https://github.com/eliottcassidy2000/math/commit/d7ae9151dd402d8b5956c49475c0d4f9516564b3).
+
+103. 000088 — Prime-power hidden matrix gluing nested tower, exact comparison quotient image/Smith length, 4368 checks. [Proof](https://github.com/eliottcassidy2000/math/commit/b94226357537055b2dcb1b915ad409649c77004c).
