@@ -2,7 +2,7 @@
 
 User's Dec 23 02:24 UTC directive: random initial directory, one dedicated session per directory in numeric order, advancing only after completion and wrapping once. Random start 000189; pinned release a9d52cd52f439085d5bcb306a8c318cd258878e9. Target 223. Earlier nine sessions remain in the separate historical ledger and do not count toward this traversal.
 
-**Completed: 10/223. Next: 000199.**
+**Completed: 11/223. Next: 000200.**
 
 Every row must include source ID, verified result or scoped defensive review, source reading scope, and proof/report commit. Formal verification is separately tracked. No claim of proof of an open conjecture follows merely from completing a session.
 
@@ -25,3 +25,5 @@ Every row must include source ID, verified result or scoped defensive review, so
 - 9. 000197: [adaptive affine inconsistency and exact triangle parity discovery](https://github.com/eliottcassidy2000/math/commit/5c6bf844b5dbf0d8f05a5a37c3bdb70bfc0d4c81). Abstract, dependent-event selection, mathematical Boolean voting and probability preliminaries read; standalone graph probability, 78,531 exact adaptive states. No extractor or Lean claim.
 
 - 10. 000198: [common-core leading form rank/bias and exact extremizers](https://github.com/eliottcassidy2000/math/commit/4b2f6cb41e403507e5024fac5b83eda7560d6518). Abstract, introduction, one-slice and exterior rank mathematical passages read; 133,248 pure Boolean truth-table perturbations. No extractor or Lean claim.
+
+- 11. 000199: [quadratic matching restriction spectrum](https://github.com/eliottcassidy2000/math/commit/dab8f4f72c84bb820a317d1761f7c24b93540aa2). Intro, teams/nations Boolean example and spectral sample lemma read; 116 matching subsets and 1,385,994 completion tests. Pure graph math, no protocol or Lean claim.
