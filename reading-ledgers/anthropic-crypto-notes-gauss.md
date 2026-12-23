@@ -265,7 +265,7 @@ Dedicated 203 pass: formal-translation series, excess slope control, cover inter
 [Exact all-prime digit stripe and weighted ternary extension](https://github.com/eliottcassidy2000/math/commit/fe6b933084f8c7b8ffc7ff5a338428e5e2dbc506): rank telescoping and Lucas carry plus lower-digit construction; arbitrary integer weighted ternary unit normalization sharp, prime five weighted counterexample. Scope exact agreement not mixed-characteristic correlation.
 
 ## Random-start sequential cycle (owner correction, Dec 23)
-Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw: **000209**. Order: 209 → 210 → … → 222 → 000 → … → 208. Count: **181/223**; next: **000117**. Prior passes are retained above but do not count for this new traversal. Each completed pass gets a dated proof link and advances one slot.
+Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw: **000209**. Order: 209 → 210 → … → 222 → 000 → … → 208. Count: **182/223**; next: **000117**. Prior passes are retained above but do not count for this new traversal. Each completed pass gets a dated proof link and advances one slot.
 
 - Cycle 1/223: 000209 — [heterogeneous spread support growth](https://github.com/eliottcassidy2000/math/commit/5eb70e15cce4134fac4708e04643313440d85a7a). Exact completed pass; next 000210.
 
@@ -628,3 +628,5 @@ Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw:
 180. 000165 — Global optimal19 actual trace Golay bank; all27132 six-deletion subsets primitive, residual-code lower bound. [Proof](https://github.com/eliottcassidy2000/math/commit/4dc9414d11929a42c8d43c267b87b9e96eef13cb).
 
 181. 000166 — Global optimum20 actual trace extended Golay distance8; all77520 seven-deletion subsets primitive; two same-mask high-order trace substitutions. [Proof](https://github.com/eliottcassidy2000/math/commit/4c8f23ed767da8552586e17d3284e42162145a3c).
+
+182. 000167 — General unrestricted primitive read bank local-global criterion: finite-field code existence for p<n sufficient; positive product density in codimension≥2 via unconditional coprime sieve. [Proof](https://github.com/eliottcassidy2000/math/commit/e69315103353a2f2d05c6054cdf387c79f4a17d0).
