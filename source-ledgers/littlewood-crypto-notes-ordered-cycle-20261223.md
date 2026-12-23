@@ -2,7 +2,7 @@
 
 Pinned [source](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes), 223 directories 000–222. Random start 183; advance through 222, wrap to 000, finish after 182. Rows are dedicated completed sessions, separate from the earlier reading ledger. Full reading, partial reading, and safe scope assessments distinguished.
 
-Completed 181/223; next 141.
+Completed 182/223; next 142.
 
 | Session | Source | Reading and result |
 |---:|---|---|
@@ -367,3 +367,5 @@ Completed 181/223; next 141.
 | 180 | 139 P needs superlinear circuits | Manifest-only scope; [independent exact graded Jordan tensor decoder for partial prime boxes](https://github.com/eliottcassidy2000/math/commit/c455f4dba64fddea62c0f366e63b6152d5e856a7). |
 
 | 181 | 140 Aaronson Ambainis | Manifest-only scope; [independent deterministic doubled Smith rectangle rarity](https://github.com/eliottcassidy2000/math/commit/0b69455d204000dbab6389219c32737f0ce860c9). |
+
+| 182 | 141 simple tractable CSP algorithm | Manifest-only scope; [independent joint Mersenne torsion clock law](https://github.com/eliottcassidy2000/math/commit/45ed746d038068d08ce058a30d5af254a8b8bb40). |
