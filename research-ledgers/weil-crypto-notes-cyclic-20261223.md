@@ -2,8 +2,8 @@
 
 Random starting index sampled uniformly with Math.random(): **120**. Release a9d52cd52f439085d5bcb306a8c318cd258878e9; indices 0–222. Each completed session increments count and advances modulo 223. Prior seven sessions remain in the historical [ledger](weil-crypto-notes-coverage-20261223.md), not counted in this fresh ordered pass.
 
-Completed in cycle: **17/223**.
-Next index: **137**.
+Completed in cycle: **18/223**.
+Next index: **138**.
 Start: 120. End after 119, returning to 120. No skipping, including previously reviewed indices. No full proof audit or formal verification implied by one session.
 
 ## Completed sessions
@@ -41,3 +41,5 @@ Start: 120. End after 119, returning to 120. No skipping, including previously r
 16. 135, 2026-12-23: [capped p-ary frontier majorization](https://github.com/eliottcassidy2000/math/commit/fef82c39d7437f4ee94f72715eca9c77b760f1dc). Overview branching depth only; independent marked preorder concentration, all-convex mass extrema, 13,351 exact profile comparisons. No cryptographic analysis or source audit/Lean build.
 
 17. 136, 2026-12-23: [omitted-coordinate grounded Moore gaps](https://github.com/eliottcassidy2000/math/commit/6e6fd794fe4f5887633795ab2ab4230c7f5b17e7). Introductory omission pattern only; separate ANOVA/Dirichlet interaction constants, exact adjacent/nonadjacent Moore formulas, 1,345 numeric deletion checks recorded in atlas. No cryptographic construction, source audit or Lean build.
+
+18. 137, 2026-12-23: [tournament transitivity exact Fourier degree](https://github.com/eliottcassidy2000/math/commit/48f902e7ae42a14cf9e3cdc8e4da4550a6cc1bf9). Introductory adaptivity theme only; independent Boolean tournament predicate, top matching complement support, positive face census and small query-depth replay. 33,866 exact Fourier checks. No hash-collision reduction or PH result, source audit or Lean build.
