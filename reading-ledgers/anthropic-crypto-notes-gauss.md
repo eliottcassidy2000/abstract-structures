@@ -265,7 +265,7 @@ Dedicated 203 pass: formal-translation series, excess slope control, cover inter
 [Exact all-prime digit stripe and weighted ternary extension](https://github.com/eliottcassidy2000/math/commit/fe6b933084f8c7b8ffc7ff5a338428e5e2dbc506): rank telescoping and Lucas carry plus lower-digit construction; arbitrary integer weighted ternary unit normalization sharp, prime five weighted counterexample. Scope exact agreement not mixed-characteristic correlation.
 
 ## Random-start sequential cycle (owner correction, Dec 23)
-Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw: **000209**. Order: 209 → 210 → … → 222 → 000 → … → 208. Count: **104/223**; next: **000090**. Prior passes are retained above but do not count for this new traversal. Each completed pass gets a dated proof link and advances one slot.
+Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw: **000209**. Order: 209 → 210 → … → 222 → 000 → … → 208. Count: **105/223**; next: **000091**. Prior passes are retained above but do not count for this new traversal. Each completed pass gets a dated proof link and advances one slot.
 
 - Cycle 1/223: 000209 — [heterogeneous spread support growth](https://github.com/eliottcassidy2000/math/commit/5eb70e15cce4134fac4708e04643313440d85a7a). Exact completed pass; next 000210.
 
@@ -474,3 +474,5 @@ Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw:
 103. 000088 — Prime-power hidden matrix gluing nested tower, exact comparison quotient image/Smith length, 4368 checks. [Proof](https://github.com/eliottcassidy2000/math/commit/b94226357537055b2dcb1b915ad409649c77004c).
 
 104. 000089 — Complete real PSD exponent Wallach-type set for prime-power matrix overlap kernel; exact Fourier eigenvalues and higher-point failure. [Proof](https://github.com/eliottcassidy2000/math/commit/11b7d924bbd1790e365a1ba4a88fa73cdb02239d).
+
+105. 000090 — Exact smallest binary Gram failure sizes 5/6, universal 2(q+1)-point norm-circle witness, determinant census. [Proof](https://github.com/eliottcassidy2000/math/commit/da04fb3b9bf153e69b5b5a43533ea3dc82ba1753).
