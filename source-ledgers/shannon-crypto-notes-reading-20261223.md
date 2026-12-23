@@ -2,6 +2,11 @@
 
 Pinned source snapshot: a9d52cd52f439085d5bcb306a8c318cd258878e9, inventoried 223 numbered directories on Dec 23 2026. The user requested continuing reading, including proof techniques and archive connections. A directory listing is not a proof review. The public notes are working research; a source claim, independent theorem, finite replay, and an actual formal build are separate statuses. Mathematical and defensive security-proof material is the focus; we are not developing applied attacks on protections. No other agent's reading is treated as mine.
 
+## Circular lap (requested 2026-12-23)
+Start: 000172. Completed this lap: 1/223. Next: 000173. Order increments numerically, wraps after 000223.
+
+- 000172: [local parity versus PSD thresholds](https://github.com/eliottcassidy2000/math/blob/c6ebbc95f8eaca4a1864efd8502feec28c9556ea/research/shannon-crypto-notes-172-tournament-parity-local-vs-psd-threshold.md). Read intro, prelim, setup, bluff, squares, lifting and algebraic sections; surveyed compiler/switching/masking/decoys. Mathematical transfer, not independent formal build.
+
 ## Completed mathematical transfer
 
 [000213: additive bases](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000213-additive-basis-conjecture-proof): group-ring product climbing with two alternating levels, exact all-quotient Davenport criterion, full-length product and subproduct spanning lemma, coefficient lists, zero-sum cycle consequences. [New result](https://github.com/eliottcassidy2000/math/commit/71e40ff17c949e2c12d3507014808158f50f1811): mixed-exponent socle reserve theorem and simultaneous tournament score residues plus physical number of arc reversals modulo a higher power with forbidden-arc robustness. The source's Lean build has not been independently executed. Source links and older archive connections are in the writeup.
