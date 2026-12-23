@@ -2,7 +2,7 @@
 
 Pinned [source](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes), 223 directories 000–222. Random start 183; advance through 222, wrap to 000, finish after 182. Rows are dedicated completed sessions, separate from the earlier reading ledger. Full reading, partial reading, and safe scope assessments distinguished.
 
-Completed 186/223; next 146.
+Completed 187/223; next 147.
 
 | Session | Source | Reading and result |
 |---:|---|---|
@@ -377,3 +377,5 @@ Completed 186/223; next 146.
 | 185 | 144 multiplicative complexity lower bound | Manifest-only scope; [independent optimal activated valuation clock bank](https://github.com/eliottcassidy2000/math/commit/99ed20e195c4bfb35fc36b3851ed965f3a061a46). |
 
 | 186 | 000145-arbitrary-gates-superlinear-bound | Manifest-only scope; [independent least self-activated prime clock](https://github.com/eliottcassidy2000/math/commit/46b9be4a3df148ca2ff11468c70e042864b4f8c6). |
+
+| 187 | 000146-inner-product-depth-two-threshold | Manifest-only scope; [independent self-activated clock ideal lattice](https://github.com/eliottcassidy2000/math/commit/71af62e46c3ce1ae39e64aaeaa787c6d21e3357d). |
