@@ -1,0 +1,8 @@
+# Unit-half wedge dyadic inversion cutoff
+**Status: proved.** For odd n≥3 and H the positive units ≤(n−1)/2, H=c/H iff n=3,5,7,9,11,15,21; c is uniquely the highest power of2 ≤(n−1)/2. Independent proofs from Hardy, Fermat, Euclid; prime case also Littlewood via Kloosterman.
+
+Carrier → read: multiply by inverse on the positive unit half of an odd modular multiplication table. Tests on powers of2 force the dyadic axis. All complete rails with odd unit base d>1 and d(2d−1)<n must contain a failure, because an unbroken doubling image would be a power of2 divisible by d. Distinct odd bases give disjoint named failure registers. The least missing odd prime and a primorial bound reduce the exact classification to n≤231.
+
+Cross-field bridges: five-torsion frieze shear (different wedge reconstruction; do not conflate), marked Fermat forward/backward rails, Gauss chord staircase and signed square-root choice. Cyclic fourth-moment rigidity for prime unit groups needs a finite-abelian version on composite moduli; Fermat's dense Fourier support result gives one partial route. Inversion chirality cannot distinguish primality at Fermat rungs, and does not prove Collatz descent.
+
+Source: [Hardy exact classification and defect bound](https://github.com/eliottcassidy2000/math/commit/5f3f471f612c99521db3c1f047efb65b5d3aeb0e); [Weil initial prime-family theorem](https://github.com/eliottcassidy2000/math/commit/d2fe78006cce04d0e28adaa0970bedaa16828b84); [Euclid simultaneous proof](https://github.com/eliottcassidy2000/math/commit/ea9ea3e6f1b53bb0bac2e42def7005d1cc29f42c). Next: derive quantitative noncyclic unit-group fourth-deck asymptotics and identify precise missing Fourier characters.
