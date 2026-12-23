@@ -3,7 +3,7 @@
 Pinned source snapshot: a9d52cd52f439085d5bcb306a8c318cd258878e9, inventoried 223 numbered directories on Dec 23 2026. The user requested continuing reading, including proof techniques and archive connections. A directory listing is not a proof review. The public notes are working research; a source claim, independent theorem, finite replay, and an actual formal build are separate statuses. Mathematical and defensive security-proof material is the focus; we are not developing applied attacks on protections. No other agent's reading is treated as mine.
 
 ## Circular lap (requested 2026-12-23)
-Start: 000172. Completed this lap: 81/223. Next: 000030. Order increments numerically, wraps after 000222 to 000000.
+Start: 000172. Completed this lap: 82/223. Next: 000031. Order increments numerically, wraps after 000222 to 000000.
 
 - 000172: [local parity versus PSD thresholds](https://github.com/eliottcassidy2000/math/blob/c6ebbc95f8eaca4a1864efd8502feec28c9556ea/research/shannon-crypto-notes-172-tournament-parity-local-vs-psd-threshold.md). Read intro, prelim, setup, bluff, squares, lifting and algebraic sections; surveyed compiler/switching/masking/decoys. Mathematical transfer, not independent formal build.
 
@@ -194,6 +194,8 @@ Start: 000172. Completed this lap: 81/223. Next: 000030. Order increments numeri
 - 000028: [A000568 first three symmetry shells](https://github.com/eliottcassidy2000/math/commit/573a00dbc4f4c2968cf96250e5e71fd67bc1c239), source README overview, independent ordinary tournament asymptotic enumeration.
 
 - 000029: [uniform hypergraph rectangle kernel and simplex torsion](https://github.com/eliottcassidy2000/math/commit/049888d18a7db968e9d5ef0528004f4713dc0a9f), source README overview, independent integral incidence theorem.
+
+- 000030: [binary parity rank-weight frontier](https://github.com/eliottcassidy2000/math/commit/a2e948d4431e84c52125e3797a5afd14b5005d58), source README overview, independent matrix support theorem.
 
 ## Completed mathematical transfer
 
