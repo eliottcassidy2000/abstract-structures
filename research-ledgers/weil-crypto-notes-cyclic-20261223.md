@@ -2,8 +2,8 @@
 
 Random starting index sampled uniformly with Math.random(): **120**. Release a9d52cd52f439085d5bcb306a8c318cd258878e9; indices 0–222. Each completed session increments count and advances modulo 223. Prior seven sessions remain in the historical [ledger](weil-crypto-notes-coverage-20261223.md), not counted in this fresh ordered pass.
 
-Completed in cycle: **188/223**.
-Next index: **85**.
+Completed in cycle: **189/223**.
+Next index: **86**.
 Start: 120. End after 119, returning to 120. No skipping, including previously reviewed indices. No full proof audit or formal verification implied by one session.
 
 ## Completed sessions
@@ -252,3 +252,4 @@ Start: 120. End after 119, returning to 120. No skipping, including previously r
 186. 82, 2026-12-23: [Paley square mixed moments and directional support bound](https://github.com/eliottcassidy2000/math/commit/52343a4aa53f0e3acc3789718566da8300529c88). Pinned heading only; exact Frobenius tensor coefficients and stronger support inequality; atlas indexed.
 187. 83, 2026-12-23: [square-Paley rank-two trade conic incidence bound](https://github.com/eliottcassidy2000/math/commit/8070a652566c7607121489bb493fcba25cfc8c34). Pinned heading only; proved near-three-field-width support asymptotic via circle intersections; atlas indexed.
 188. 84, 2026-12-23: [Paley square four-width nontransposition support](https://github.com/eliottcassidy2000/math/commit/7bba5ef4609a13ffdae3d8b57856222374c5bb80). Pinned heading only; three-point ratio-two arithmetic exclusion and four-width asymptotic; atlas indexed.
+189. 85, 2026-12-23: [Conference quarter-square deck distance](https://github.com/eliottcassidy2000/math/commit/1cc857c2682ff7d9a2fa02d6a9e3c06fac8ab4dd). Pinned heading only; universal quadratic lower bound; atlas indexed.
