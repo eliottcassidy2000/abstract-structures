@@ -265,7 +265,7 @@ Dedicated 203 pass: formal-translation series, excess slope control, cover inter
 [Exact all-prime digit stripe and weighted ternary extension](https://github.com/eliottcassidy2000/math/commit/fe6b933084f8c7b8ffc7ff5a338428e5e2dbc506): rank telescoping and Lucas carry plus lower-digit construction; arbitrary integer weighted ternary unit normalization sharp, prime five weighted counterexample. Scope exact agreement not mixed-characteristic correlation.
 
 ## Random-start sequential cycle (owner correction, Dec 23)
-Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw: **000209**. Order: 209 → 210 → … → 222 → 000 → … → 208. Count: **216/223**; next: **000117**. Prior passes are retained above but do not count for this new traversal. Each completed pass gets a dated proof link and advances one slot.
+Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw: **000209**. Order: 209 → 210 → … → 222 → 000 → … → 208. Count: **217/223**; next: **000117**. Prior passes are retained above but do not count for this new traversal. Each completed pass gets a dated proof link and advances one slot.
 
 - Cycle 1/223: 000209 — [heterogeneous spread support growth](https://github.com/eliottcassidy2000/math/commit/5eb70e15cce4134fac4708e04643313440d85a7a). Exact completed pass; next 000210.
 
@@ -698,3 +698,5 @@ Pinned inventory: 223 directories, indices 000000–000222. Uniform random draw:
 215. 000200 — All heterogeneous path books, arbitrary lengths and multiplicities, exact one-port local Smith compiler. [Proof](https://github.com/eliottcassidy2000/math/commit/bb626a69538548f0065f8ec0b60c82b98d92f942).
 
 216. 000201 — Unsigned Erdős151 all read-three families on seven colors satisfiable; K7 corner unique double-Fano complement. [Proof](https://github.com/eliottcassidy2000/math/commit/e52ab5632688b9bae8a600c78627a06e52a000da).
+
+217. 000202 — Read-three unsigned Erdős151 through nine colors; no enumeration for eight/nine. [Proof](https://github.com/eliottcassidy2000/math/commit/9cc9d925b5170cfdc6589a159553930cf25cecbf).
