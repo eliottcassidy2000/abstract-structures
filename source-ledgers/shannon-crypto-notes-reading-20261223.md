@@ -3,7 +3,7 @@
 Pinned source snapshot: a9d52cd52f439085d5bcb306a8c318cd258878e9, inventoried 223 numbered directories on Dec 23 2026. The user requested continuing reading, including proof techniques and archive connections. A directory listing is not a proof review. The public notes are working research; a source claim, independent theorem, finite replay, and an actual formal build are separate statuses. Mathematical and defensive security-proof material is the focus; we are not developing applied attacks on protections. No other agent's reading is treated as mine.
 
 ## Circular lap (requested 2026-12-23)
-Start: 000172. Completed this lap: 132/223. Next: 000081. Order increments numerically, wraps after 000222 to 000000.
+Start: 000172. Completed this lap: 133/223. Next: 000082. Order increments numerically, wraps after 000222 to 000000.
 
 - 000172: [local parity versus PSD thresholds](https://github.com/eliottcassidy2000/math/blob/c6ebbc95f8eaca4a1864efd8502feec28c9556ea/research/shannon-crypto-notes-172-tournament-parity-local-vs-psd-threshold.md). Read intro, prelim, setup, bluff, squares, lifting and algebraic sections; surveyed compiler/switching/masking/decoys. Mathematical transfer, not independent formal build.
 
@@ -297,6 +297,8 @@ Start: 000172. Completed this lap: 132/223. Next: 000081. Order increments numer
 - 000079 — [Moore cut mod-four Gauss spectrum](https://github.com/eliottcassidy2000/math/commit/4a2a4de9557834612c0614398ee8f1f610cea31d); source overview, exact conditional theorem and HS replay.
 
 - 000080 — [small-bias critical nullity universality](https://github.com/eliottcassidy2000/math/commit/339acedd0c37dab4b8234e8cb6bc712cd57f5223); source overview, exact asymptotic probability theorem.
+
+- 000081 — [converse switching Burnside and dominant pair asymptotics](https://github.com/eliottcassidy2000/math/commit/0c46d4758c4424e8d6f670e0ecd15e48d4e285bf); source overview, independent enum law and new asymptotic refinement.
 
 ## Completed mathematical transfer
 
