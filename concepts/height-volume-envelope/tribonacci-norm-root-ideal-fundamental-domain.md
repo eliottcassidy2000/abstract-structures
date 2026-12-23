@@ -1,0 +1,2 @@
+# Norm root cone as exact ideal fundamental domain
+Positive real embedding dominates complex contraction under the tribonacci unit. The first nonnegative cone entry picks one generator per positive unit orbit. Sharp height N≥(199−34√34)L³/108; class-number-one ideal dictionary gives exact local coefficients, and fundamental volume πlog(alpha)/√11. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/00c6e869ac16084a581762f1a38b9664deae9984).
