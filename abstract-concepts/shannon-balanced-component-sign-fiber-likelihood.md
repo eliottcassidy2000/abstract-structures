@@ -1,0 +1,3 @@
+# Balanced component sign fibers
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/8cfd70849221f4c6bcd191f6d4be752a6dd8ec78/research/shannon-crypto-notes-188-balanced-component-sign-fiber-moments.md). Observe edge products of balanced vertex signs on any graph; compare to unconditioned signs. With c components of sizes n_i, each realizable board has 2^c lifts and balanced lift count N=#{epsilon:Σepsilon_i S_i=0}. Likelihood N/(2^c p_n), p_m central balance atom; E N²=2^c Σ_J p_(n_J)p_(n−n_J). Exact χ² from component subset sums and TV for two components 1−2p_n+p_a p_b. For fixed c and proportional component sizes, TV=1−2^(c−1)p_n+O(1/n). Pure sign geometry, not a tensor recovery result.
