@@ -2,8 +2,8 @@
 
 Random starting index sampled uniformly with Math.random(): **120**. Release a9d52cd52f439085d5bcb306a8c318cd258878e9; indices 0–222. Each completed session increments count and advances modulo 223. Prior seven sessions remain in the historical [ledger](weil-crypto-notes-coverage-20261223.md), not counted in this fresh ordered pass.
 
-Completed in cycle: **59/223**.
-Next index: **179**.
+Completed in cycle: **60/223**.
+Next index: **180**.
 Start: 120. End after 119, returning to 120. No skipping, including previously reviewed indices. No full proof audit or formal verification implied by one session.
 
 ## Completed sessions
@@ -123,3 +123,4 @@ Start: 120. End after 119, returning to 120. No skipping, including previously r
 57. 176, 2026-12-23: [single-defect parity hierarchy cost](https://github.com/eliottcassidy2000/math/commit/c7c4a8a799f143cebc5d62c9fc43c25ed8367cf5). Full README read; exact posterior component law, connected hierarchy objective, balanced complete bipartite optimum and full equality classification, 39 graph controls and 639,759 split evaluations. No Lovász–Schrijver or cryptographic mechanism.
 58. 177, 2026-12-23: [mixed-radix comparator coefficient barrier](https://github.com/eliottcassidy2000/math/commit/42ecf5914968dcd082a53bce8d95f3a42d2d7984). Read pinned README; exact arbitrary-bank lower bound and two-gate attainment; 19,869 checked coefficient vectors. No general cutting-plane claim.
 59. 178, 2026-12-23: [Hamming individualization](https://github.com/eliottcassidy2000/math/commit/bfbd201fa01e35340b73a3b11e11ef6c78c2c111). Read pinned README; stabilizer product, exact base probability and q=4 threshold; 470,280 tests. No general GI result.
+60. 179, 2026-12-23: [laminar leaf-base polynomial](https://github.com/eliottcassidy2000/math/commit/e353f5e38c8833b9f33c44a5d2934e94dcbf61f3). Read pinned README; abstract nested symmetry only, exact polynomial and cyclic/full ternary comparison; 705,024 tests.
