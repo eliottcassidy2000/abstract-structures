@@ -2,8 +2,8 @@
 
 Random starting index sampled uniformly with Math.random(): **120**. Release a9d52cd52f439085d5bcb306a8c318cd258878e9; indices 0–222. Each completed session increments count and advances modulo 223. Prior seven sessions remain in the historical [ledger](weil-crypto-notes-coverage-20261223.md), not counted in this fresh ordered pass.
 
-Completed in cycle: **212/223**.
-Next index: **109**.
+Completed in cycle: **213/223**.
+Next index: **110**.
 Start: 120. End after 119, returning to 120. No skipping, including previously reviewed indices. No full proof audit or formal verification implied by one session.
 
 ## Completed sessions
@@ -276,3 +276,4 @@ Start: 120. End after 119, returning to 120. No skipping, including previously r
 210. 106, 2026-12-23: [Generic line transport matching rank](https://github.com/eliottcassidy2000/math/commit/0117326a53249cf9c70918aeb3165c414cb214af). Pinned heading only; exact slack transport rank and parity shelf peeling; atlas indexed.
 211. 107, 2026-12-23: [Cubic marked-line gain cycle kernel](https://github.com/eliottcassidy2000/math/commit/e1b79f49517dd10971726a07b8c7fb5daae76d48). Pinned heading only; all cubic complements classified, exact n8 census; atlas indexed.
 212. 108, 2026-12-23: [Two-deficit Ferrers Hilbert law](https://github.com/eliottcassidy2000/math/commit/4ec44d4ffe8f4dbe763704484c54e1723ec3a04f). Pinned heading only; expanded dominance criterion and exact all-degree count; atlas indexed.
+213. 109, 2026-12-23: [Four-point double corner](https://github.com/eliottcassidy2000/math/commit/b4a7db12fa303b9ed05a4247b58c43cb30a23dc5). Pinned heading only; exact crossed Ferrers Hilbert shelf and four-point algorithm; atlas indexed.
