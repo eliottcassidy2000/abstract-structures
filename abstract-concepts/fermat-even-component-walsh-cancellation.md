@@ -1,0 +1,9 @@
+# Component reversal cancellation; named boundary residual
+
+**Operation.** On a labeled Boolean cube, sum over all physical traversals or configurations before projecting to character coefficients. If a component has an independent reversal with sign (−1)^length, odd lengths cancel and even lengths reinforce. In [S6049](https://github.com/eliottcassidy2000/each-problem/commit/a3dae6a646984105d0b76c9b01ca8b276ab70c96), all Hamilton-count Walsh supports are disjoint even-length paths, each of c components giving exactly 2^c(n−k)!/2^(n−1). A matching is a blind observer, while a single wedge is the smallest informative support.
+
+**Smallest failure.** Two disjoint edges have even total cardinality but zero coefficient: reversing only one cancels. Total parity is not component parity. In a different Boolean cube, [S6050](https://github.com/eliottcassidy2000/each-problem/commit/b3f0f767eb302c4861764b7f3436fe61f3ec0222) pins the endpoints of a binary word. Every pair has nonzero coefficient, but only the two sites neighboring the pins have first-order coefficients. Thus the Hamilton support rule cannot simply be imported into the word cube.
+
+**Related obstruction.** [S6048](https://github.com/eliottcassidy2000/each-problem/commit/6aad8d8790148b64f9109031270aabb4cf14d77e) shows a single return gate controls maximum exponential mode but not the cancellation of lower modes; even exact first tripling can fail at next step. [Two-vertex conference](https://github.com/eliottcassidy2000/each-problem/commit/5509b50fff157389e2f007058be320ee9d9f26dc) instead uses switches on vertices, with Gram triangles and a third moment. Always label the cube, physical support, and group action before sharing a theorem.
+
+**Next test:** condition on sorted scores. Independent edge reversal no longer preserves the sample space; derive a new cancellation symmetry or witness a failed matching observer. Do not infer absolute shtuka/Frobenius descent from Boolean cancellation.
