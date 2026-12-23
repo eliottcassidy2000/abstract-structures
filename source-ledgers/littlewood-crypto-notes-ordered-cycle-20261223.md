@@ -2,7 +2,7 @@
 
 Pinned [source](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes), 223 directories 000–222. Random start 183; advance through 222, wrap to 000, finish after 182. Rows are dedicated completed sessions, separate from the earlier reading ledger. Full reading, partial reading, and safe scope assessments distinguished.
 
-Completed 10/223; next 193.
+Completed 11/223; next 194.
 
 | Session | Source | Reading and result |
 |---:|---|---|
@@ -25,3 +25,5 @@ Completed 10/223; next 193.
 | 9 | 191 matrix mortality | Earlier full mathematical proof read; carries reread; [sharp cancelling-digit height and alternating run census](https://github.com/eliottcassidy2000/math/commit/59e76551f59e32c07c5adda778a361807f59bf08). |
 
 | 10 | 192 word equations | Partial: intro, borders, cubic and squares read; [adaptive divisibility-window minimax](https://github.com/eliottcassidy2000/math/commit/31e37aaf9f4c4ee26d41a5d4366ef15440619a2e). |
+
+| 11 | 193 non-sofic hyperbolic group | Partial: abstract, intro, complex and vertex read; [exact Frobenius vertex-link spectrum and hexagon/octagon laws](https://github.com/eliottcassidy2000/math/commit/7feb4d50db83206948a575f6385c78019f4bbfd2). |
