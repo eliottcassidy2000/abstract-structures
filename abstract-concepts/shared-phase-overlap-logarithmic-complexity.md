@@ -1,0 +1,2 @@
+# Joint overlap scale vs shared translation
+For rational arc set A (r components) and H (s components, variance v), signed joint overlap C(w,θ)=∫1_A1_H(wx+θ)−ah has E|wC(w,0)|²=O(rv log(2+s²/v)). A genuinely independent *one* common shift, not a separate shift per runner, yields E|wC|²≤rv/(2π²). The second Parseval direction is a named physical register. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/e3e007e687964dd79af6d56741a8d7099ab3dbf0).
