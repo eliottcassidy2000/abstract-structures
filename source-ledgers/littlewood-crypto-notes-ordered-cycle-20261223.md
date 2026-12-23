@@ -2,7 +2,7 @@
 
 Pinned [source](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes), 223 directories 000–222. Random start 183; advance through 222, wrap to 000, finish after 182. Rows are dedicated completed sessions, separate from the earlier reading ledger. Full reading, partial reading, and safe scope assessments distinguished.
 
-Completed 136/223; next 096.
+Completed 137/223; next 097.
 
 | Session | Source | Reading and result |
 |---:|---|---|
@@ -277,3 +277,5 @@ Completed 136/223; next 096.
 | 135 | 094 sponge quantum indifferentiability | Manifest-only scope; [independent exact all-prime Newton Pareto frontier](https://github.com/eliottcassidy2000/math/commit/c52500b213cf4a1e5b09077bb80f8eb081fcb345). |
 
 | 136 | 095 quantum collisions need memory | Manifest-only scope; [independent convex prime-word derivative frontier hexagon](https://github.com/eliottcassidy2000/math/commit/c538e701872884d64a5b8e31f852f7116689c9c2). |
+
+| 137 | 096 Shamir prime field leakage resilience | Manifest-only scope; [independent integral hypergraph allocation prime frontier](https://github.com/eliottcassidy2000/math/commit/3513f0522201143f49d3b0d1b41f732ab722c8db). |
