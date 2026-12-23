@@ -1,0 +1,3 @@
+# First slope contraction has a mechanical maximal carry
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/62a174638e1fe4b4f6ab6ad5159f4ac57cd77347), S106. First linear contraction at J has prefix clocks H_i≤floor(i log₂ b). The carry is strictly increasing in each H_i, so all prefix maxima are attained simultaneously by the mechanical increment word; all-one prefixes minimize. Final clock D gives exact source-payment envelope floor(Cmax/(2^D−b^J)). Minimal contracting D across lengths creates a limiting irrational-phase height-tariff distribution with tail log₂(1+1/(2b log 2·y)). This is an exact worst-clock law across lengths, not Haar-distributed integers. Actual source residue and unpaid reset remain necessary.
