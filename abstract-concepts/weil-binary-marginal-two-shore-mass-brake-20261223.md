@@ -1,0 +1,3 @@
+# Two-shore mass brake
+
+Exact: binary tree signed mass M with all order-t cut cells nonnegative. An internal seam partitions b>t boundary branches into 2<=a<=c. Exterior mass at most M times 1 if c<t, (c+1)/t if a<t<=c, c/t+a/[t(t-1)] otherwise. Double stars attain, even integral on the t(t-1) ladder. For t>=3 nonstar skeletons lose at least M/t relative to single stars; t=2 fails that gap. [Proof](https://github.com/eliottcassidy2000/math/commit/336ac9c966ceaa3e770d0eb662fc697df7d1ce5c). Archive: staircase tolerance/shared tails, dual exit line gluing, fifth-leg tree seam. Complements local-error knapsack without assuming simultaneous sharpness. Arithmetic prime realization remains open.
