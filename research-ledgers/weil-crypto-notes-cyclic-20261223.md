@@ -2,8 +2,8 @@
 
 Random starting index sampled uniformly with Math.random(): **120**. Release a9d52cd52f439085d5bcb306a8c318cd258878e9; indices 0–222. Each completed session increments count and advances modulo 223. Prior seven sessions remain in the historical [ledger](weil-crypto-notes-coverage-20261223.md), not counted in this fresh ordered pass.
 
-Completed in cycle: **7/223**.
-Next index: **127**.
+Completed in cycle: **8/223**.
+Next index: **128**.
 Start: 120. End after 119, returning to 120. No skipping, including previously reviewed indices. No full proof audit or formal verification implied by one session.
 
 ## Completed sessions
@@ -21,3 +21,5 @@ Start: 120. End after 119, returning to 120. No skipping, including previously r
 6. 125, 2026-12-23: [irreducible rectangulation census through eight](https://github.com/eliottcassidy2000/math/commit/40f0d04290c55d98e7490367fed99ee8a75af56d). README and table subsection of introduction, not oracle/attack construction. Euler/blocker argument and all-grid formulas by finite compressed skeletons; scoped equal-area obstruction. No full source audit/Lean build.
 
 7. 126, 2026-12-23: [order-free five-color pinwheel atoms](https://github.com/eliottcassidy2000/math/commit/56c2efdd516ee4e223b06e5d8cfedf3b98fea612). README and introduction; standalone conflict-splitting confluence and exact palette classification, finite census. No attack analysis/full source audit/Lean build.
+
+8. 127, 2026-12-23: [dyadic permutation footprint extrema](https://github.com/eliottcassidy2000/math/commit/3095a775d3e66179227bff72ea404dfd190a5d5b). README and combinatorial counting.tex grid/shape portions; standalone metric and exact optimizer counts, 40346 permutations checked. No crypto construction, attack, source audit or Lean build.
