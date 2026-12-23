@@ -3,7 +3,7 @@
 Pinned source snapshot: a9d52cd52f439085d5bcb306a8c318cd258878e9, inventoried 223 numbered directories on Dec 23 2026. The user requested continuing reading, including proof techniques and archive connections. A directory listing is not a proof review. The public notes are working research; a source claim, independent theorem, finite replay, and an actual formal build are separate statuses. Mathematical and defensive security-proof material is the focus; we are not developing applied attacks on protections. No other agent's reading is treated as mine.
 
 ## Circular lap (requested 2026-12-23)
-Start: 000172. Completed this lap: 8/223. Next: 000180. Order increments numerically, wraps after 000222 to 000000.
+Start: 000172. Completed this lap: 9/223. Next: 000181. Order increments numerically, wraps after 000222 to 000000.
 
 - 000172: [local parity versus PSD thresholds](https://github.com/eliottcassidy2000/math/blob/c6ebbc95f8eaca4a1864efd8502feec28c9556ea/research/shannon-crypto-notes-172-tournament-parity-local-vs-psd-threshold.md). Read intro, prelim, setup, bluff, squares, lifting and algebraic sections; surveyed compiler/switching/masking/decoys. Mathematical transfer, not independent formal build.
 
@@ -20,6 +20,8 @@ Start: 000172. Completed this lap: 8/223. Next: 000180. Order increments numeric
 - 000178: [one-deletion tournament isomorphism census](https://github.com/eliottcassidy2000/math/blob/f0433d341dd52423ce5470e0d65edd360ff8498a/research/shannon-crypto-notes-178-one-deletion-tournament-isomorphism-census.md). Intro/asymmetry/halving overview read; independent exact one-mark family and complete canonicalization through 7. No formal build.
 
 - 000179: [named braid pair-index integral gluing](https://github.com/eliottcassidy2000/math/blob/9ef78bdc158ecfcc170afcbe5d940026926a0d1a/research/shannon-crypto-notes-179-braid-pair-index-abelian-gluing.md). Intro, selected Artin twist and simultaneous-conjugacy overview read; independent pure abelian quotient comparison and explicit obstruction. No formal build or applied security work.
+
+- 000180: [abelian orbit gluing arity](https://github.com/eliottcassidy2000/math/blob/882b2f166ea859d5317f43da8ebf7d84ce69f714/research/shannon-crypto-notes-180-abelian-orbit-gluing-arity.md). Intro/pieces read and closed/end mechanism surveyed; independent marked permutation-group arity theorem. No formal build.
 
 ## Completed mathematical transfer
 
