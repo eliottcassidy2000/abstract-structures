@@ -2,7 +2,7 @@
 
 User's Dec 23 02:24 UTC directive: random initial directory, one dedicated session per directory in numeric order, advancing only after completion and wrapping once. Random start 000189; pinned release a9d52cd52f439085d5bcb306a8c318cd258878e9. Target 223. Earlier nine sessions remain in the separate historical ledger and do not count toward this traversal.
 
-**Completed: 62/223. Next: 000028.**
+**Completed: 63/223. Next: 000029.**
 
 Every row must include source ID, verified result or scoped defensive review, source reading scope, and proof/report commit. Formal verification is separately tracked. No claim of proof of an open conjecture follows merely from completing a session.
 
@@ -129,3 +129,5 @@ Every row must include source ID, verified result or scoped defensive review, so
 - 61. 000026: [full circulant tournament rank-period product](https://github.com/eliottcassidy2000/math/commit/69d990870a468fd96b96f5d32d8198212f16108c). Opening permutation context only; full rank generating function by order of 2 and inversion orbit; prime-size minimum iff odd order, 16,382 boards through n27. Independent matrix geometry.
 
 - 62. 000027: [cubic bad-prime-power valuation shells](https://github.com/eliottcassidy2000/math/commit/8e4b3d043136f8c771dfe9ad41235f0e6a28581f). Opening context only; all-exponent p>3 unit-leading cubic image law at bad discriminant primes, 672 checks and 19,900,800 evaluations. Independent arithmetic.
+
+- 63. 000028: [dyadic and ternary depressed cubic value shells](https://github.com/eliottcassidy2000/math/commit/a00ab47278b0192111a0f30144afc5584648fe35). Opening context only; exact image support at p2,3, exceptional ternary unit split. 1,000 cases, 6,164,240 evaluations. Independent local arithmetic.
