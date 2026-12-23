@@ -1,0 +1,5 @@
+# Fano one-face repair: eight literal 3+1 stars
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/commit/20d091bb06c08355ccf3e6e0a12a8307930870ed). Fano omissions plus one deleted non-Fano basis face leave exactly 32 selectors. The complement of the opposite Fano line is a four-site tetrahedral address. For each of its four apexes, choose one base selector and its global complement; all eight such roots each have three one-edge legal children, changing exactly one apex-to-line spoke. No cross-star flip exists. Thus the one-edge metagraph is eight copies of K1,3, not a five-dimensional Boolean cube (affine span rank 16).
+
+An arbitrary pinned bank extends iff at least one root agrees on its frozen unmutable edges and disagrees on at most one of its three frozen mutable bits. All twelve 4x3 cross-board edges have explicit one-bit witnesses, so fixed raw identification requires twelve and the twelve suffice. Adaptive decision-tree worst case six, mean 81/16 under uniform selectors. All counts are for physical marked labels. This is a literal three-child-plus-parent topology with two global colors and four apexes, distinct from unmarked 32=2^5.
