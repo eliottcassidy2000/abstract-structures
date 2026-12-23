@@ -2,8 +2,8 @@
 
 Random starting index sampled uniformly with Math.random(): **120**. Release a9d52cd52f439085d5bcb306a8c318cd258878e9; indices 0–222. Each completed session increments count and advances modulo 223. Prior seven sessions remain in the historical [ledger](weil-crypto-notes-coverage-20261223.md), not counted in this fresh ordered pass.
 
-Completed in cycle: **197/223**.
-Next index: **94**.
+Completed in cycle: **198/223**.
+Next index: **95**.
 Start: 120. End after 119, returning to 120. No skipping, including previously reviewed indices. No full proof audit or formal verification implied by one session.
 
 ## Completed sessions
@@ -261,3 +261,4 @@ Start: 120. End after 119, returning to 120. No skipping, including previously r
 195. 91, 2026-12-23: [Petersen tensor pairing obstruction](https://github.com/eliottcassidy2000/math/commit/b39cd301f6ec34e2eeb08f64cf4b4b79a0c774d5). Pinned heading only; at least three exceptional row pairs; atlas indexed.
 196. 92, 2026-12-23: [Petersen symplectic tensor defect](https://github.com/eliottcassidy2000/math/commit/893bd22c348a2007ba096ca841fc4826e3683f90). Pinned heading only; binary rank forces ≥5 exceptional row pairs, exact 64-class census; atlas indexed.
 197. 93, 2026-12-23: [Binary grading five-layer Keller](https://github.com/eliottcassidy2000/math/commit/59b6d26ca1b3f3913c989b6454c7e057de6ebacd). Pinned heading only; all rank-two and 106 rank-three five-layer chambers proved invertible; atlas indexed.
+198. 94, 2026-12-23: [Keller directional zero peeling](https://github.com/eliottcassidy2000/math/commit/3ee2f58baf1e6fdba6f85bcbf11bcf0f36044e81). Pinned heading only; 68 additional rank-three five-layer charts proved, 536 named cases remain; atlas indexed.
