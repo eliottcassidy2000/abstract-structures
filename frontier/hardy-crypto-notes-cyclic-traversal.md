@@ -2,7 +2,7 @@
 
 User's Dec 23 02:24 UTC directive: random initial directory, one dedicated session per directory in numeric order, advancing only after completion and wrapping once. Random start 000189; pinned release a9d52cd52f439085d5bcb306a8c318cd258878e9. Target 223. Earlier nine sessions remain in the separate historical ledger and do not count toward this traversal.
 
-**Completed: 38/223. Next: 000004.**
+**Completed: 39/223. Next: 000005.**
 
 Every row must include source ID, verified result or scoped defensive review, source reading scope, and proof/report commit. Formal verification is separately tracked. No claim of proof of an open conjecture follows merely from completing a session.
 
@@ -81,3 +81,5 @@ Every row must include source ID, verified result or scoped defensive review, so
 - 37. 000002: [induced tangent-leave Steiner completion](https://github.com/eliottcassidy2000/math/commit/fd41133782821f2dc628198e2338107b3ed68064). Source opening scope only; sharp 2-new-point criterion, large-extension capacity barrier, C27 at least 28 added versus C125 exactly 2. 681,750 old-pair checks and 48 full completions. Independent geometry, no scalar-multiplication method.
 
 - 38. 000003: [exact chain schedule erasure boundary](https://github.com/eliottcassidy2000/math/commit/a9a656df8d32ef356e47c68443ffd16779dba8cf). Source overview only; two-dimensional Ferrers cut formula for minimum cell erasures, 4,996 models and 2,118,568 boards. Independent mathematics.
+
+- 39. 000004: [minimum binary rank tournament mod-eight law](https://github.com/eliottcassidy2000/math/commit/73ed09b8b1edcf005b2133e7ad3093391042622c). Opening matrix context only; exact minimum rank and multiplicity for any binary quadratic form, and tournament mod-8 criterion. 66,066 matrices, 1,098 quadratic forms. No implementation method.
