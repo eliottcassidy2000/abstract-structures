@@ -1,0 +1,2 @@
+# First-G milestone compression
+For exact ordered PRIMEGAME positive-control phases T constant, Q and k nonincreasing, w changes only C/H. Count C,I,H milestones by 2Q+k; before first G the actual rule balances bound A/B/D/E/F and nonterminal J/K. A G-state immediately forces C, a genuine six-cycle, or a draining D/G segment ending H. Hence primitive entry ≤(2Q+k+1)(5Q+9T+k+10). This replaces a ninth-degree state-box bound by quadratic chronology. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/main/fractran-primegame/s135-quadratic-entry-bound.md).
