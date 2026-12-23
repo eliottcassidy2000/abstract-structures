@@ -1,0 +1,5 @@
+# Triangular collar syndrome packing (Erdős 151)
+
+[Proof and exact controls](https://github.com/eliottcassidy2000/math/commit/6005a16ca950100b37812b397a21bcf477f79547). Attach a three-vertex inner triangle and six-face strip to a maximal triangle, retaining its literal maximality. Copy marks to the inner triangle, all verticals marked, diagonals complemented: six even faces and minimal odd-face cost exactly boundary parity. Replicate collars and induced-cycle cones independently. For the prior high-girth host with no binary cut selector, t replicas force at least t one-mark faces in every selector despite one existing. With all chordless-cycle cones the growing connected host is simply connected and a positive fraction of faces must be odd. Exact additive tariff over fixed core marks; a method obstruction to low-syndrome certificates, not a counterexample to #151.
+## Mechanism
+A seven-face disk glues to the named triangle without a K4. Its face-boundary sum is the original triangle. Disjoint fresh interiors permit simultaneous optimal repair and force additive parity-defect mass.
