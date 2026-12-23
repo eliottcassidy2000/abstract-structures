@@ -1,0 +1,2 @@
+# Tight acceleration → compulsory prime powers → sharp primorial order
+One AP tail replacement kr is tight iff every label in [s,ks-1] is nonunit mod r. Each p<=k has a pure power in this interval. For s<=k+1 all primes<=ks-1 are forced; for s>k+1 explicit Chebyshev bounds plus 122 small products prove higher modulus than the s=2 construction. Unique first order n=(2k-1)#+2, max ratio asymptotic half log X. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/81385d5ad87cbd2761433ab17278b2d5a4eb8f60).
