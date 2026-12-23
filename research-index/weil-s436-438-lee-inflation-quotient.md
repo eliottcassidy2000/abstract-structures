@@ -1,0 +1,5 @@
+# Finite receivers and presentation measures
+
+- [S436](https://github.com/eliottcassidy2000/each-problem/commit/4a4554790c2834b9e98bf42b0b79abe6bc2981cb): exact phase order 2h has minimum 2h²+2h+1 sites on diagonal (h,h+1), using Lee-diamond orthogonality. Related S156 primitive relation lattice, S401 torus involution, S425 finite-field read horizon. Full moment transport fails if diagonal fixed.
+- [S437](https://github.com/eliottcassidy2000/each-problem/commit/c3da5d0779f1229d24b64faf24b48392603f3af7): replacing one marked LRC speed is a band-cover exact test. Width budget forces m≤35; only 12,24 survive for core 1..11,13. 36 is not extremal (3/41). Connect to S435 boundary receiver, S402 two-sheet conflict.
+- [S438](https://github.com/eliottcassidy2000/each-problem/commit/42207659fc0fac213fec15ea5dbd081bbe559911): score-forced blocks carry three internal Hamilton alternatives; multinomial pushforward differs in TV by 1−o(1) from uniform count quotient. Euclid S306 and Hadamard S6009's named vs quotient measure. S137 score mass, S409 stabilizer and S419 recurrence-vs-flat. A scalar summary may retain all local score data yet erase exponential variation.
