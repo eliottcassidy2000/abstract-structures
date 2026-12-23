@@ -22,6 +22,10 @@ Pinned public release [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.
 
 [Prime-power transitive-subset degree and complete leading forest census](https://github.com/eliottcassidy2000/math/commit/f4bb1760aa430cbb5c288c74da9d15bb6ca2586b): exact degree at every precision, recursive p-block tree criterion, all top support counts via labeled forests. Möbius replay through k=6 at p=2,3,5,7 and precisions 1–4; all 1,077,660 oriented trees at sizes 3,5,7 checked for orientation-unit case. This is a multilinear tournament transfer, not verification of the full Gowers theorem. Five distinct sessions, six directories substantively read; combined 214/218 pass still needs one separate return visit.
 
+## Dedicated session 6: note 182 (Dec 23 01:48–01:51 UTC)
+
+[Anchored Paley comparison rank, Smith, coset and Legendre trace](https://github.com/eliottcassidy2000/math/commit/a09a776a55b236f38df8b5ae6b064330959e2fbd): all arbitrary partitions have exact real Gram and q-dividing integer Smith factors; exact coset carry spectrum using classical Stickelberger valuation, subfield exponents scale e/f, D+1 distinct signatures; moved square anchor reads Legendre trace and mod-eight torsion distinction. 65 exact field/coset Smith checks plus p=5,17,41,257 trace/sector checks. No sixth Fermat prime or algorithm claim. Six distinct sessions, seven directories with substantive reading; initial combined pass still needs one dedicated revisit.
+
 ## Coverage directory
 
 - [000000-readme](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000000-readme): Inventoried; substantive review pending.
@@ -206,7 +210,7 @@ Pinned public release [a9d52cd52f439085d5bcb306a8c318cd258878e9](https://github.
 - [000179-braid-conjugacy-polynomial-time](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000179-braid-conjugacy-polynomial-time): Inventoried; substantive review pending.
 - [000180-mapping-class-conjugacy-gi-equivalent](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000180-mapping-class-conjugacy-gi-equivalent): Inventoried; substantive review pending.
 - [000181-shift-conjugacy-decidable](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000181-shift-conjugacy-decidable): Inventoried; substantive review pending.
-- [000182-polynomial-factoring-under-grh](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000182-polynomial-factoring-under-grh): Inventoried; substantive review pending.
+- [000182-polynomial-factoring-under-grh](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000182-polynomial-factoring-under-grh): Dedicated mathematical session completed. Overview, complete class-squaring explanation, substantive object-rank, mixing/Gram and group-construction passages read. General factoring and formal proof not independently verified.
 - [000183-clique-counting-beats-matrix-product](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000183-clique-counting-beats-matrix-product): Inventoried; substantive review pending.
 - [000184-pcp-by-determinants](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000184-pcp-by-determinants): Inventoried; substantive review pending.
 - [000185-minimum-bisection-no-ptas](https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000185-minimum-bisection-no-ptas): Inventoried; substantive review pending.
