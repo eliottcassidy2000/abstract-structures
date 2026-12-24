@@ -1,0 +1,2 @@
+# Hydra exact two-bit hazard and common-shift dependencies
+Transfer238 Oct25 Opus S56 [proof](https://github.com/eliottcassidy2000/each-problem/commit/80e6496de4e3278aa504b5f1c364bf8a706f820e). Haar parity iid, nonoverlapping predictable two-bit tests independent. Consecutive run survival min(L+2)/2^(L+1), max F_(L+3)/2^(L+1). Common shift δ dynamics deterministic even, fair rounding odd; same-time joint hazard (1/4)P[δ≡2(b2−b1) mod4]. Normalized difference martingale bounded D±1. No claim actual BB6 reset seeds Haar or independent, no A11 verdict.
