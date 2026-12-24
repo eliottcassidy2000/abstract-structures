@@ -1,0 +1,3 @@
+# Dyadic primitive-order gate
+https://github.com/eliottcassidy2000/each-problem/commit/39d2578a8861950ebe0343a7b5746298364597cf
+A multiplicative presentation becomes a Ferrers fiber after quotienting by dyadic unfolding. Primitive order separates the odd chains exactly. The two exceptional seams at bases 2 and 3 carry finite shared budgets; length equals complementary Ferrers area. Apply this pattern to named vs unmarked tournament joins.
