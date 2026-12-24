@@ -1,0 +1,3 @@
+# One missing pair unlocks a true digit plane
+https://github.com/eliottcassidy2000/each-problem/commit/20821ca79d0932c19183736f7d7744914b2425bd
+Root deletion d=0 and E=0 make O/Z exactly (D,U)→(D,2U)/(D+U,2U). Three-vertex path with missing endpoints has seed(1,1); all H>=0 with exactly one missing pair. Strong fork-cycle seed(2,2) gives all positive even H strongly. Tournament parity forbids this plane. This closes the specific one-missing conjecture, not Chan–Pak.
