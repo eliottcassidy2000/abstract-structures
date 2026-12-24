@@ -1,0 +1,2 @@
+# Fixed-apex mixed interaction support
+Common triangular flags make every length-l tape transfer have the same spectrum j^l with multiplicities k![z^j](2+z)^k(1+z). Meanwhile the terminal Hamilton count has sharp degree2k in orientation bits; its maximal terms are exactly alternating root-covering path forests. Thus traces lose order while named mixed supports retain it. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/176b45fbc3419260ef0d1cabeee39306fd530fae)
