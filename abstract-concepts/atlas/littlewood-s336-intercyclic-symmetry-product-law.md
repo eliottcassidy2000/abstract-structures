@@ -1,0 +1,3 @@
+# Intercyclic classification ↔ two independent dyadic endpoint reads
+
+[Proof/replay](https://github.com/eliottcassidy2000/each-problem/commit/e1d0a6eba48b8deb8f14c204c0ef834966751ea4). n≥6 strong no-disjoint-triangles: all but two classes rigid, B family C3 automorphisms, SC count 1+[n odd](2^((n−3)/2)+1). Dominant uniform one-hub words give H/2^(n−3)→UV, independent Uniform[1,2]; two endpoint radical addresses couple with O(2^(−n/2)) error. Density log t on[1,2],log(4/t) on[2,4], mean9/4, variance55/144. Exact marked mean (9/4)2^(n−3)+1/2. Ordinary and labeled subclass limits agree. S336 intrinsic triangle classification, S317 bit reversal, S315 site/class tilt, S330 golden55. Not random arbitrary tournaments or target completeness.
