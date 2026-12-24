@@ -1,0 +1,3 @@
+# Joint tail observer gcd memory and five-test equivalence
+
+[S237 extension](https://github.com/eliottcassidy2000/each-problem/commit/226353624f722adae63929047aed51535ff782ea). Arithmetic tail state (j=floor(m/2),b=m mod2,z=Q/2) moduloM; output c+Rj+ab−dz. Exact minimal states 2M²/(g g_d), g=gcd(M,R,d), g_d=gcd(M,d), halved iff M divides every d,e=R−2a and M/gcd(M,a) odd. All inequivalent states separated by empty,0,1,00,01; physical transitive-triangle M2 example prefixes 0,11 need two bits. Mixed moduli reduce by LCM coefficient scaling, actual H modulus reduces by gcd(2,M). 1,200 banks 1,328,400 states. Connect S237 modular module, S217 binary clock, S228 synchronized CRT, S232 orbit kernels, exact output automata, finite-state quotient. Not scalar target coverage.
