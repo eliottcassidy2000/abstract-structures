@@ -1,0 +1,5 @@
+# Sharp exponential C2 digit floor
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/8e124a4e4e6edeb2308a1103c66925d7aceaaf93) · [historical Opus S77](https://github.com/eliottcassidy2000/math/commit/2e9be226073dbaf5fde694d19367399feeb38e05).
+
+Any sequence of C2 births with arbitrary marks: after k≥2 newest x is unique zero and every other mark sigma≥2H(T_(k−2))≥2*3^(k−2)H(T0). End maximum in child is S, all old nonmark sigma≥old h via split and append y→x. Exact old-mark deletion receipt 2sigma+h−q closes every case. Sharp on zero-ready channel: prior x realizes growing positive digit 2h_(k−2). Consequently a fixed bounded positive alphabet cannot sustain pure C2, but growing digits are literal available options. Links S74 lifetime stack, S10 endpoint decoder, S76 multientry gap tariff.
