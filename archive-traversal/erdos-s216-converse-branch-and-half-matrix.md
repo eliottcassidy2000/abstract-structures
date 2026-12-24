@@ -1,0 +1,2 @@
+# Anti-Burnside doubled odd partitions
+SC(2m+epsilon)=sum 2^(2o+epsilon c)/z. Odd self-converse type has one Aut-orbit of anti-fixed roots, even none; marked unordered pair weights singleton multiplicity in half partition. Anti-involution maps skew sign matrix to off-diagonal half block B with diag ±1 and each offdiag pair one zero one ±2. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/662e82a5a7f2a93dfcb8b6816c61949961fc0bad/tournament-metagraph/erdos-named-02402-s216-converse-branch-half-matrix.md)
