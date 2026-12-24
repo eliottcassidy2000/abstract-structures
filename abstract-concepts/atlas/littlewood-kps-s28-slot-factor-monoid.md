@@ -1,0 +1,3 @@
+# Full-slot factor monoid / self-converse recurrence
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/5dd7d9df32f9bdf9c6a0a13a47d381cf39a1ee0a). Given strong profile inventory U and SC inventory V in monoid of monic Q factors, ordinary A=1/(1−U), SC C=(1+V)/(1−ψ₂(U)), merged=(A+C)/2. ψ₂ squares profile, not multiplicity. SC support iff residual exponent vector after optional SC strong middle is even and half in strong exponent monoid. Finite strong bank including singleton t, factor-vector rank r, exact Θ(n^(r−1)) distinct Q profiles at every n, ordinary and SC. Replay complete ordinary/SC bucket census n≤7 from strong inventory. Roots S26 R-factor sites, S286 Apéry kernel, S274 rank, S289 ordinal entropy. Strong inventory itself still open.
