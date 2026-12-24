@@ -11,6 +11,8 @@ Suggested use: choose a card, copy its carrier, specify the map, and try breakin
 
 ## Recent archive transfer cards
 
+- [Joint clocks, paired count reads and source-tagged prime packets](../abstract-concepts/joint-clocks-and-source-tagged-packets.md): repeated-unit prime tariffs, common Walsh modes, short guard bank, all-width packet inverse and exact mixed allocation fiber.
+
 - [Named line masses, forced support and affine aliases](../abstract-concepts/named-line-mass-and-affine-alias.md): conic-rank closure of the all-regular PG(3,7) model, exact two-hit threshold and named low-weight matching boards.
 
 - [Pell returns and named branch routing](../abstract-concepts/pell-returns-and-named-branch-routing.md): exact return orbits, endpoint tariffs, observer rank and physically named vacancy switches.
