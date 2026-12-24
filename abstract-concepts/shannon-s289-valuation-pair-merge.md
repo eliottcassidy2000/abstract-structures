@@ -1,0 +1,5 @@
+# Effective valuation pair merge
+
+**Exact mechanism:** at a zero of a finite one-base exponential polynomial, two terms tie for minimal prime valuation. Branch on the affine equality of their exponents; on that entire slice their ratio is a known constant power of q. Merge them, including the coefficient carry. Support strictly decreases, so all affine offsets and directions are computable. No need to assume the tied pair remains minimal after branching.
+
+[Effective proof](https://github.com/eliottcassidy2000/each-problem/commit/617be80a1fd3c7ad67b2621fe6a6fe97070add69) · [Original S289 qualitative torus geometry](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session289_joint_births_20261112/torus/PROOF.md). Mixed-base cells can be compiled when recession rays lie in the relevant character kernels, via bounded residual subtraction. **Lost:** general mixed-base exceptional offsets and physical new cores. This is an offset theorem for supplied fixed tensors including binary-only return modes; not Chan–Pak.
