@@ -1,0 +1,3 @@
+# Mixed-radix digits ↔ two-sided Apéry cut
+
+S317 extension ([proof and replay](https://github.com/eliottcassidy2000/each-problem/commit/7430f4273d54175c0131d0bc3265fd7bddda4de9)). For coprime q>h≥2, bounded digits D≥q+h−2 on q^i h^(n−i) realize exactly P∩(M−P), with P the generated numerical semigroup and M the maximum sum. Conductor C=(h−1)Σ_{i≥1}w_i−h^n+1; exact support M+1−C. Canonical Apéry reps, reflected fringes, and residue-wise interval gluing are reusable. Links: S313 Zeckendorf prefix marks, S298 translation semigroup Apéry lifts, S317 lonely-runner rational-base atoms. Does not imply interlevel coverage at the lower alphabet threshold or physical tournament count coverage.
