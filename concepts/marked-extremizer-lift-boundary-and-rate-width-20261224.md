@@ -1,0 +1,4 @@
+## Maximal support versus maximal lift
+A two-reader binary maximum is 2+2+4, but its all-odd-field rank makes only one reader survive. At equal weight, the liftable 420 and 2100 supports are respectively three pairs and complementary partitions of five/six-site unions. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/918c9dfb84500980ca87dd829a40891795ab604b).
+## Noncancelling boundary and unequal rate widths
+Two-row Ferrers support evades the star subtraction, giving a sharp nested-hybrid exponent. Distinct marginal large-deviation widths give a strictly favorable common population without independence. [Ferrers](https://github.com/eliottcassidy2000/each-problem/commit/5efb7500a630074297f3fc37dea1cbf0984adb41) · [Hall](https://github.com/eliottcassidy2000/each-problem/commit/19957f25c8453f253307368dd1b937eba034e4f5).
