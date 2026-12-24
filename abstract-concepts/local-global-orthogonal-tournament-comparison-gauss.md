@@ -1,0 +1,5 @@
+# Local-global orthogonal comparison defect
+
+For equal circulant shores A and mixed seam C at odd prime p, reflect C to C^T. The rational conjugators diag(I,C^-1 C^T) and [[J/p,I−J/p],[-(I−J/p),J/p]] both preserve the all-ones vector and common rotation. First is integral at p, second at every other prime. Thus comparison exists over every Z_l and every finite modulus, but need not exist over Z. At p=7, both shores Paley {1,2,4}; seam {0,1,3} vs {0,4,6}. Counts H=24,589,929 and24,453,597 differ. Since integral orthogonal maps fixing 1 are permutations, no global integral comparison. Chart lattice indices 8 and49; separate charts pay distinct determinant budgets. All spectral moments and traces involving transpose, J and named rotation agree. This is an exact finite test of gluing, not the claimed absolute shtuka.
+
+[Proof, archive roots and exact controls](https://github.com/eliottcassidy2000/each-problem/commit/f97d37f391b5e64abc22387adddd2b59ac521934).
