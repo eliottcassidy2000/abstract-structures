@@ -1,0 +1,7 @@
+# CRT erasure guard
+
+**Exact map:** weighted independent digit banks with pairwise coprime deletion counts → named residue fiber → ordinary sumset. Occupied residues multiply, cardinalities have additive lower bound inside each named fiber. A complete quotient interval of width Q absorbs each internal missing run t up to Q, leaving max(0,t−Q); a missing residue cannot be restored by that operation.
+
+**Robust guard:** within fixed residue tuple, total erasure budget T, quotient capacities split into two blocks both at least T. Then the intersection over every adversary is exactly [T,M−T]. Each missing block value destroys at most one decomposition and endpoint erasures prove sharpness. This is distinct from independent probabilistic survival.
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/3602356fa5dcf0bdc5d428fb9d92c7e05b1e2d7d) · [S286 source](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session286_precise_bridges_20261112/SYNTHESIS.md) · [Related peer CRT seam](https://github.com/eliottcassidy2000/each-problem/commit/79eff6f502260523df5d722df310966c63bbd848). **Lost:** actual physical supply and translated count baseline. No unrestricted Chan–Pak proof.
