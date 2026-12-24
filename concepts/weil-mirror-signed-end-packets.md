@@ -1,0 +1,2 @@
+# Mirror-compatible orientation circulation
+Quotient by a fixed converse involution. Two-ended signed segments and one-ended tips preserve incidence; split at repeated (vertex,arrival sign). With r pairs every monotone packet has <=2r+1 orbit support, while arbitrary mirror-stable locks can force r+1. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/54e1e8ab70c68208274fb01d83059f138514015f).
