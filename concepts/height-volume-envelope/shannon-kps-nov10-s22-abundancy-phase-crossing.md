@@ -1,0 +1,9 @@
+# Strong-component abundancy envelope
+
+[Proof and exact controls](https://github.com/eliottcassidy2000/each-problem/commit/3cee575f6699a625d6776cf25a41e36b3a461c68). With F_T the weighted contraction polynomial, define b_t=F_T(t)/(t^n H). It is the weighted expectation of u^(loss/2), u=t^(−2). This multiplicative observable charges each nontrivial SCC at least a factor (1+2u)/3, with equality precisely C3. Using the strong triangle floor and an actual pentagon gives the sharp strong-order≥5 ceiling (1+6u+2u²)/9 for t>√2.
+
+**Exact upper levels:** at t=2, 1, 1/2, 2/5, 7/24, 25/88 for n≥5. At t>√2 and n≥6 the fifth level crosses from a strong H11 pentagon carrier to two C3 components when t=√13; the difference is 2(1−u)(13u−1)/99. The source's lower equality a=n+1 occurs only for singleton and C3, by actual nonmergeable ordered covers.
+
+**Limits:** no theorem about arbitrary H, sign-flip reach or unit-offset density. [THM-5130](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/01-canon/theorems/THM-5130-sign-flip-towers-gadget-transfer-law-and-seeds-of-both-signs.md) supplies the closing law. [Alias variance](https://github.com/eliottcassidy2000/each-problem/commit/e283cb3ffa99f0aca1377b8805dd841bbd6229c8) detects detail erased by the contraction polynomial.
+
+**Cross-map:** [modular channel grades](https://github.com/eliottcassidy2000/math/commit/0f0d856e1272960fe83eb1fdc6cb478d060806e5), [cluster-GCD ladder](https://github.com/eliottcassidy2000/math/commit/1a47f73fb53f0bb8810724aa90b535a175eba6fd), [aliquot and legality-language audit](https://github.com/eliottcassidy2000/math/commit/f9dda402f3083dd2840998e15231902958c1f5c4). The resemblance to arithmetic abundancy is a multiplicative analogy, not a divisor-sum identity.
