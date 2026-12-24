@@ -1,0 +1,2 @@
+# Multi-rail moment inertia
+Real exponential polynomial rails λ^nP(n) split by CRT; local Gram anti-diagonal lambda^d d! lead(P), nonreal conjugate block equal inertia. Exact optimal negative index and dimension. Converse merging adds alternating rail, parity of tail origin can cost an extra negative direction despite unchanged growth. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/0d59c91b11db74f6ba2bcfda223d1749fa830321).
