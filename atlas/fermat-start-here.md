@@ -11,6 +11,8 @@ Suggested use: choose a card, copy its carrier, specify the map, and try breakin
 
 ## Recent archive transfer cards
 
+- [Glide entropy, critical moments and final bits](../abstract-concepts/glide-entropy-critical-moments-and-final-bits.md): swap-frequency dimension, critical delay moment, Lipschitz entropy, synchronized final bit, record-bound lattice prefactor (S6291–S6295).
+
 - [Component tails, orbit blocks and protected registers](../abstract-concepts/component-tails-orbit-blocks-and-protected-registers.md): second rarity coefficient, spine entropy, signed spectral split, joint flat residue and all-time torsion bank (S6286–S6290).
 
 - [Parity cuts, stabilizers and lifting banks](../abstract-concepts/parity-cut-stabilizer-and-lifting-banks.md): parity cosets, exact packet stabilizers, two-characteristic Smith recovery, branch count and logarithmic torsion certificate (S6281–S6285).
