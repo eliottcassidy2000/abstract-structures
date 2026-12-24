@@ -1,0 +1,3 @@
+# Perfect matchings ↔ affine-flat gaps in binary cycle space
+
+[Proof/replay](https://github.com/eliottcassidy2000/each-problem/commit/4c432bf20d76b93e40ce72849a9219d93b645ad5). Fix matching M0, cycle rank r. XOR is matching iff no two incident nonmatching edges are simultaneously selected. Each violation is an affine flat of codim1 or2. Thus P/2^r exactly1, exactly3/4, or ≤5/8; both missing intervals sharp. Binary equality iff nonbridge support is disjoint M0-alternating cycles. 3/4 via ternary K3,3 minus2; 5/8 via two doubling cells plus direct DAG path, permanent return. Pads K2 restore E=V−1. 38,078 graphs with PM through 4+4 checked. S333 disconnected carrier, S331 matching sections/interlacement, S332 hidden bits. No unmarked target synthesis.
