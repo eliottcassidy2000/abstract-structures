@@ -1,0 +1,2 @@
+# Ambient primitive circuit and orbit tilt
+Transfer228 S45. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/6d7e3598bd2918600e440797a3efb1c297905061). Pair equal-cardinality +/- owners, minimal zero-sum sequence gives sharp support cap 2D(G) for arbitrary abstract p-group labels. Native 16 vs ambient264 distinct. Orbit collision tilt covariance = negative tilted-variance integral; observer H/Aut weighting can reverse sign across different H strata. Hidden lifts do not create ports.
