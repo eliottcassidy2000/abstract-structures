@@ -1,0 +1,2 @@
+# Positive unit generators plus isolated-zero masks
+Under ordinal join, half-grid evaluations multiply and order parity adds. Full generation of nonzero finite abelian group verified by log ranks at prime divisors of p−1; one physical isolated-zero mask per named coordinate gives every target vector. Complete for each odd prime≤61, jointly primes≤19 with one parity, all witness factors ≤8. Cyclic Gram W is integrally congruent to weighted fan Laplacian. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/01d8d0f0955c18d8d8cc4696f44900154ddbf8b6).
