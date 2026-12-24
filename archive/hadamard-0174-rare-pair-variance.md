@@ -1,0 +1,2 @@
+# First moment versus rare pair variance
+Uniform odd-cycle permutations: pair gcd mean log³ n/(6π²), variance n/2. The diagonal repeated-pair moment cancels gcd² with length product; remaining coprime odd pair sum exactly1 by artanh integral / gcd-factoring. Offdiagonal overlapping/distinct pairs o(n). Typical √n fluctuation vanishes despite variance. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/bb174913bdbfb4267c1e9af1debab533f3be31bd)
