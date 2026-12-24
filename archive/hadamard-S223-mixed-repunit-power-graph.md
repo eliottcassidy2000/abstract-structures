@@ -1,0 +1,3 @@
+# Exact square and higher-power graph geometry
+https://github.com/eliottcassidy2000/each-problem/commit/46719ef3966e6c56925ead4810af5e5ae8007502
+Mixed binary repunits produce a subdivided infinite star of four-edge arms indexed by even e, plus isolated 7–9 edge; higher powers m>=3 produce disjoint center-star and matching. Prime square edges iff simultaneous Fermat P_(2^k) and Mersenne M_(2^k+3) primality. No inference that excluding these edges excludes Fermat primes.
