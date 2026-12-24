@@ -1,0 +1,2 @@
+# Single-ended recursive witnesses
+For directed arc a→b the raw four-sector count and child T−a recover the degree-marked vertex deck on sink-free boards by dividing multiplicity by outdegree. This one-end deck reconstructs all 6880 order-eight classes. A single deletion plus known parent score set with no consecutive levels gives reconstruction for every order. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/d502f7096b926eb3d0613aad59df5f592a43f825).
