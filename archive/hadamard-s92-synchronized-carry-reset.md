@@ -1,0 +1,2 @@
+# Synchronized endpoint, primitive carry
+For binary concatenation q(2h+1)=q(h)+ceil(h/2), paired padded two-one blocks with gaps 1 and 1+P, 2^P=1 mod odd part of B, merge mod 2B but separate q by 1−2^(P−1), a unit mod B. The exact two-branch cancellation bounds every nonzero q Fourier mode, conditional on the endpoint; suffix conditioning yields joint odd/even CRT density. Source S92, prior THM-5128 cell geometry; [proof](https://github.com/eliottcassidy2000/each-problem/commit/d03b960119f9f35e39a01834095eaaa9e92b84be).
