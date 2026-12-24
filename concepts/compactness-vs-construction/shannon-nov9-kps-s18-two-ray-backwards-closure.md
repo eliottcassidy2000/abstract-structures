@@ -1,0 +1,6 @@
+# Two-ray backwards closure and dyadic defect rails
+
+[Exact theorem and replay](https://github.com/eliottcassidy2000/each-problem/commit/0837f3ecbe9a9577df75915fdc1437c095fae012). In the 271 physical base-three port-block dictionary (orders <=5), v=(3,1,2) has only itself and z=(45,1,5) as nonnegative positive-h predecessor rays. z has none. Thus any return to v at any word length uses only the singleton tower's first five powers. Proof uses exact integer cone membership for singular matrices, Cramer's rule otherwise, then backwards induction. This is a finite certificate for an unbounded word-length condition, not an exclusion of general scalar target coverage.
+
+Separately, fixed one-defect clone-root cores and the two-run constraint give exact dyadic rays (2^m and 7·2^m for a missing pair; 4·2^m and 7·2^m for reciprocity). All missing-pair totals follow conditional on ordinary Chan–Pak by ordinal products. 
+Archive lenses: [pair monodromy and Burnside](https://github.com/eliottcassidy2000/math/commit/a383a0de313df74cdb9d5bc044357efc34444e73), [covering family taxonomy](https://github.com/eliottcassidy2000/math/commit/b1d3070ef0158b8a99bbc669a8172583bb938a85), [skew spectrum vs switching classes](https://github.com/eliottcassidy2000/math/commit/046b05e905d27f987f064fa82b547bca5e643c43). 
