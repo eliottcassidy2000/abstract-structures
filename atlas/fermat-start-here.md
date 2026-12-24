@@ -11,6 +11,8 @@ Suggested use: choose a card, copy its carrier, specify the map, and try breakin
 
 ## Recent archive transfer cards
 
+- [Paired overlap, square-root decks and marked closure](../abstract-concepts/paired-overlap-square-root-closure-and-aliquot-window.md): paired trace parity; Richelot square-root edge bank; eight-erasure component width; weighted root interval; order-three double-link skeleton.
+
 - [Horizontal chords, named erasure and shared hulls](../abstract-concepts/horizontal-chords-marked-erasure-shared-hulls.md): rational triangle difference, cap layer modes, nine anchors, collision ledger, reduced window witness, disjoint allowance DP and sparse twists.
 
 - [Residual wedges, golden clocks and integer private codes](../abstract-concepts/residual-wedges-golden-clocks-integer-private-codes.md): greedy saturation charge, 11-adic clock lift, maximum-rank code multiplicities, 2-factor packet grammar, integral agreement tariff and marked pack extraction.
