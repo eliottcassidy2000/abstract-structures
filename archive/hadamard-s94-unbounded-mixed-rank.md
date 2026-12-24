@@ -1,0 +1,2 @@
+# Mixed connector rank and independent address bank
+Transitive ordinary vertices see D/U pair vertices as two homogeneous shores. Named paths with s ordinary blocks contribute s! S(n,s), and maximum r+1 has r! T_(r+1) named interstices. This forces unbounded Hankel rank by triangular determinant, even on transitive rooted bases. Complement: repeated synchronized unit-carry blocks realize all count residues while fixing an odd address, e.g. mod9. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/9bec3de686aaea44fa14b0429034e50d2ea65841).
