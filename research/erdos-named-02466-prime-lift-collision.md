@@ -1,0 +1,2 @@
+# Critical lift coincidences
+For p odd prime, p-free residuals each forbid exactly one p-lift at generic phase. Pair collision probability lies sharply in [1/(2p−1),1/2] and is given by Bernoulli endpoint differences. Common gcd g induces a coincidence period 1/g and a local discrepancy bound ρ(1−ρ)/g. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/c2cac3dd0a0318516e0419b01cc2af176fb90f03).
