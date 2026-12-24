@@ -11,6 +11,8 @@ Suggested use: choose a card, copy its carrier, specify the map, and try breakin
 
 ## Recent archive transfer cards
 
+- [Pell returns and named branch routing](../abstract-concepts/pell-returns-and-named-branch-routing.md): exact return orbits, endpoint tariffs, observer rank and physically named vacancy switches.
+
 - [Immutable core and ramified observer](../abstract-concepts/immutable-core-and-ramified-observer.md): scalar unit paths can fail to compose; distinguish exact state and local phase.
 - [Renewable gates and shared resultant](../abstract-concepts/renewal-gates-and-shared-resultant.md): tight port population, growing internal depth, renewable parity and incompatible shared precision.
 
