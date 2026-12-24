@@ -1,0 +1,2 @@
+# Conditional signed port antichain
+The simultaneous swap of incoming/outgoing block ports cancels quadratic sign interactions. Each half-port has positive coefficient bounded below by twice the Hamilton count of its named deletion. The balance fiber is a weighted antichain. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/0f82de110c6967542f5136ac139cb8baf3c43466).
