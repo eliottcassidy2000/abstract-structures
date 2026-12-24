@@ -1,0 +1,2 @@
+# Projection ranks classify odd-plane liftability
+Uniform projection copies rank3 planes, forbids rank2 planes by a concrete even four-set, and leaves rank1/0 within overlapping fibers. Exact pullback O=2^(3m)O_Q+Σ(O_L−O_W)+O_W. Separately dual saturated type-A stars determine an alternating form when they span. Rank4 global candidate excluded by 31 explicit parity rows. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/dc829a0152df494680be556e5f52870cad838143)
