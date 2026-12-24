@@ -1,0 +1,14 @@
+# Physical selector versus native arithmetic register
+
+The existing [phase-window common witness](../concepts/phase-window-common-physical-witness.md) requires intersecting physical masks at the same slot. The recent sequence has exact positive and negative examples:
+
+- [Golden carry](https://github.com/eliottcassidy2000/each-problem/commit/e258e762d0bfc12b89ab3d0633c70340f25b9f48): reflected Fibonacci boundary sets disjoint, exactly 2N ambiguous boxes. One marked unit-bit read costs a computable phase mass, not just box count.
+- [Tame exterior minors](https://github.com/eliottcassidy2000/each-problem/commit/be60f8a2eaf2c35f8fa9782cd4ccb596c6b03be2): greedy matches all minor ranks at once, but even exact determinant composition can lose a unit minor.
+- [Ternary full direction chart](https://github.com/eliottcassidy2000/each-problem/commit/410b52e812beb8b4003cdc6bfc36f48f709ce02e): d independent full directions is the planar limit; formal linear nine-color receiver stops at dimension13. [Norm-one residue](https://github.com/eliottcassidy2000/each-problem/commit/bd1b3318f6506b88db636d5004a31252978833c5) has exact 3-color threshold f≤2, not a planar lower bound.
+- [Common ternary carry](https://github.com/eliottcassidy2000/each-problem/commit/f9ddf317797394db1bf8f68769274e0c0d6325d5): odd branches share one insertion chart, k even steps have exactly 2^(k+1)-1 residual states, integer parity still separate.
+- [Square-sum single rail](https://github.com/eliottcassidy2000/each-problem/commit/b9a22140b8afe280afc525440fa70a19ce466d1f): forcing one hot sum raises the exact restricted repair from 6 to 27; mod-8 height obstruction refutes the scalar 18 budget.
+- [Cofactor tail](https://github.com/eliottcassidy2000/each-problem/commit/c52bd21aaee9ed0f4865c33efd5c79bc7b8879c8): local signs match but the integer bias π/4 over logarithmic height versus finite-field parity oscillation prevents a positive unchanged filtration transfer.
+- [Pólya phase](https://github.com/eliottcassidy2000/each-problem/commit/81dc4a9ee7d7629b630cd3ce178ac3cd527fc05e): beta-mixture correlation and exact sign-repeat duality; a stochastic walk is not deterministic parity.
+- [Gaussian leg](https://github.com/eliottcassidy2000/each-problem/commit/df50b7c231f2f1b3a976ad2700e9cbc99d8e194a): positivity canonically selects shortest leg, while swapped genus equality forces lost primitivity.
+
+Pattern: prove what survives under an observer, then intersect the actual constraint sets in one physical section before inferring existence. The separate numerical echoes are not proof of the requested common section.
