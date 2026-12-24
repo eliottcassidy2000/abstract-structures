@@ -1,0 +1,3 @@
+# Arc-weight multiset inverse on separated small cores
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/821afe2a4162c3f7c123fbb489f7cbf9e257f730). Full positive normalized arc weight histogram μ, n,H determine sum of core columns (prime valuations H(S), σ(S)−(|S|+1)δ1), with σ internal and two singleton seam readings. 246 merged strong core types through7 independent modulo1000003 in1834 rows. Consequently arbitrary-length SCC products using these cores and positive singleton separators recover every core multiplicity and total singleton count; complete Q invariance. Nullspace search on larger bank might produce an actual Q-hostile. Roots KP S29 seam product, KP S28 Q monoid, S274 named gauge, S286 lattice kernel. No unrestricted multiset completeness.
