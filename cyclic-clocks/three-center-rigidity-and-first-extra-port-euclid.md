@@ -1,0 +1,5 @@
+# Three-center rigidity and the extra-speed port
+
+[Three-center rigidity](https://github.com/eliottcassidy2000/each-problem/commit/e97347e299768d9d5fd6c5332b08c5015d39fff6), [B5 sign cutoff](https://github.com/eliottcassidy2000/each-problem/commit/a4d272cc3fb8af4905bc37a12bdae5310d35cd3f), [first-extra-speed port](https://github.com/eliottcassidy2000/each-problem/commit/ff459ea7ee6802eb3e0cc08ad822ec6a4ed0bbfa).
+
+At a 1/h band threshold, three distinct speeds bounded by h force one common rational witness. This is a Farey-gap capacity condition, not just pairwise locking. The canonical family has a disjoint rational-centered tail at every depth >=3. The exact scalar B5 sign changes at a finite modulus because its depth debit remains after the equality witness becomes isolated. At h+1 the first extra speed creates a mediant port plus one two-equal-center port when the old endpoint h is retained. Those exceptional chambers admit no fourth speed. Named physical centers distinguish both first-port types.
