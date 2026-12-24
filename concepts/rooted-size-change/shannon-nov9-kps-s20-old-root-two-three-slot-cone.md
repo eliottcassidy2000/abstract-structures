@@ -1,0 +1,7 @@
+# Old-root cone port invoice
+
+[Exact theorem](https://github.com/eliottcassidy2000/each-problem/commit/de1a28f099e41450ef5a076a58d9aebd6036617f). A cone to a transitive gadget entered at position p has old-port response 2^(m−p)(2^p A−F+2·3^(p−1)C): the two-cover count A, forbidden endpoint count F, and named two-start three-cover count C. The bridge has exactly three slots, while the unturned path has two. All transitive bases re-land at an old vertex only at H=5 or 9. Mod16 and mod3 exclude a second old-root return for the three literal archived witnesses at every gadget length. General re-root chain remains open.
+
+Separately, the 11 audited dyadic Q-census classes supply five independent H-factors and one cone height. One scalar high-bit read plus prime factorization recovers all six coordinates; number of distinct counts is Θ(log^6 X). Named ordered words still have Θ(X^s) physical types with s≈.34552678 and largest fiber Θ(X^s/log²X). Preserve scalar inverse vs genuine graph identity.
+
+Archive lenses: [S266 analogy of towers](https://github.com/eliottcassidy2000/math/commit/41b152cc9a6a0a21f18c9d6e96333ccf127c8ebf), [rational Bernoulli grid](https://github.com/eliottcassidy2000/math/commit/7a161ed128f0e822ba42863fb8b778befaa6b2c2), [scale sampling artifact](https://github.com/eliottcassidy2000/math/commit/d59950ee540787e8baba095d77e53be19134091d). These are method links, no PSL(2,Z) equivalence or LRC solution.
