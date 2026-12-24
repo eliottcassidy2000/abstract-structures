@@ -1,0 +1,5 @@
+# Exact spectral single-apex shadow and two-apex named inverse
+
+[Proof and controls](https://github.com/eliottcassidy2000/each-problem/commit/4eec5d5b654fb98fd9510a2867c0516abba7103a) · [S271](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/00-navigation/S271.md)
+
+Tournament skew matrix S=A−A^t. Every named one-apex characteristic polynomial is exactly equivalent to (S²,S1), recovered from singleton/pair probes and the leading resolvent terms. Regular non-self-converse 11-vertex X gives 2^m ordinal-sum classes with identical full shadow by choosing X or converse on each strong block; ≥2^(m−1) even modulo converse. Two apexes with singleton rows e_i,e_j and toggled mutual arc give coefficient L_ij=d_i−d_j−S_ij, then d_i=(n−1)/2+Σ_j L_ij/(n−2), n≥3, recovering every named arc. 2,048 complete base apex checks,36 block checks,55 literal inverse pairs. Links S266 chiral electrical species, S268 chronicle cosets, S270 converse mass, Erdős S210 Pfaffian score inverse, Parmenides adaptive menus. Search: spectral tomography, skew square, Gram, apex, Woodbury, named score, chiral collisions, matrix/tournament dictionary.
