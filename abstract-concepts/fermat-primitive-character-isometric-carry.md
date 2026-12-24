@@ -1,0 +1,11 @@
+# Primitive character isometric carry
+
+**Operation:** retain the full finite memory of a bit-local additive register, Fourier-transform only its cyclic coordinate. Forgetting the oldest bit can create pairs of columns with common successors. At a primitive character they are orthogonal when their phases agree on entering 0 and differ by −1 on entering 1. Each column has two modulus-1/2 entries, so M* M=I/2. This gives exact exponential norm contraction independent of register precision.
+
+**Proved instance:** [S6055](https://github.com/eliottcassidy2000/each-problem/commit/9fa16c60707c771a3f8c107eccb101258a7375d8): the parity-reduced radical-inverse carry z=s/2 has conductor-2^m memory m+1. Fourier inversion at L pinned low bits, 3L−2 free bits and a final1 realizes every odd count residue mod2^L on ≤4L+5 vertices of the same fixed marked core. Real height O(M^4) for M=2^L; constructive finite-state search O(LM²), NOT polynomial in log M.
+
+**Smallest failure of naive transfer:** two clone depths at the same word share its u,z registers, so uniform marginal residues need not be jointly uniform. Depth0,1 has index 8 at precision L≥4: 11y1−23y0≡0 mod8. This condition is independent of the width improvement. For other clocks inspect the actual common successor pairs; if phases agree on both entering choices, the local column norm argument collapses.
+
+**Related real/finite distinction:** [S6053 height gap](https://github.com/eliottcassidy2000/each-problem/blob/f0199c041bf68d63c256cf061ddfc597599aff00/research/fermat-s6053-signed-profile-exact-height-gap.md) gives exact forbidden intervals within fixed input order, even where residues mix. [S6054 Gaussian lattice](https://github.com/eliottcassidy2000/each-problem/commit/b54f45873dda0c2d0ab89f01465b7850d99cdcef) shows extra shared-coordinate constraints in a different algebraic register.
+
+Next transfer test: for an odd-characteristic p-ary carry, ask whether p columns have a full Fourier matrix of phases and equal successor sets. Without actual digit-level contact identity and compatible local reductions, this is not an absolute shtuka construction.
