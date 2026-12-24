@@ -1,0 +1,3 @@
+# Short boundary witnesses and signed reversal shell
+
+[Boundary compression](https://github.com/eliottcassidy2000/each-problem/commit/a961fe2c132dcca3921481bb7dfffcfd3098e4a1) gives O(log |r|) physical witness size for every attained response in a nonfull 2-adic class. Slope1 sheds redundant suffixes; slope1/2 strips even powers while preserving parity. [Signed reversal shell](https://github.com/eliottcassidy2000/each-problem/commit/be7582b6160af3246c5d8276e18cb2b3e7d0794d) gives g(n)=n p+E, p literal reversed complement bits; zero-run correction strictly positive O(log n). Uniform source ratio is uniform on [a-b,a-b/2], independent asymptotically of fixed odd modular profile. Full-class short witnesses and distinct image density remain open.
