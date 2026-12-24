@@ -1,0 +1,2 @@
+# Relative Robbins repair
+Reversible edges may be contracted preserving parallel edges; mixed orientation is strong iff every bridge is reversible. With a k-leaf star and eligible link graph L, minimum repairs k−nu(L). Actual S249 five route ledger: three repairs for each nonempty quotient, five for exit-only; conditional on real lifts. https://github.com/eliottcassidy2000/each-problem/commit/b02a50ca036d01682412256d2bf38a159163026a
