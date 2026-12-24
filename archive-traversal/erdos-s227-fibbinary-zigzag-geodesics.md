@@ -1,0 +1,2 @@
+# Fibonacci cube path runs and Moser gate
+Median by majority, distance Hamming, even-coordinate projection genuinely gated. For symmetric-difference runs of lengths l, geodesic count D!∏E_l/l!, interval cardinality ∏F_(l+2). Minimum at one run, maximum at separated singletons. Even projection's lost odd cube reconstructed by a single native doubling gate in extended window. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/b590d0af5f875e1baa75eeba5be4fb46951f5527).
