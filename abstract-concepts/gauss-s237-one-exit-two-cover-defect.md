@@ -1,0 +1,3 @@
+# One-exit two-cover defect: cross-index
+
+[Full proof and physical checks](https://github.com/eliottcassidy2000/each-problem/commit/7189116766f62f92af6b89ca1eaccc3b4612b824), source S237/THM-5093. Keywords: endpoint half-bound, one exit, two-path spanning cover, opposing contact defect, first excess, SCC chain. [Source endpoint slack](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session237_chanpak_synthesis_20261109/endpoint_slack/PROOF.md). Complete for outdegree one; global endpoint minima on specified infinite families follow from inherited global lower bound. Other endpoint minima and raw H coverage open.
