@@ -11,6 +11,8 @@ Suggested use: choose a card, copy its carrier, specify the map, and try breakin
 
 ## Recent archive transfer cards
 
+- [Portal bits, projective disks and Jordan ladders](../abstract-concepts/portal-bits-projective-disks-and-jordan-ladders.md): exact small reset, binary route compiler, mixed clock disks, integer reflection lifts and spatial nilpotent filtration (S6376–S6380). [Joint ternary prefix/suffix law](https://github.com/eliottcassidy2000/each-problem/commit/92fef8cc6fe573c994c8195b280dbe38481259c1) gives a related phase-boundary test.
+
 - [Flag jets, gain padding and cofactor variance](../abstract-concepts/flag-jets-gain-padding-and-cofactor-variance.md): exact normalized coefficient, valuation inverse, sharp common-arc tariff, four-width lattice optimum and random-shore variance (S6371–S6375; three-hub witness).
 
 - [Guarded shells, shift codes and signed orbits](../abstract-concepts/guarded-shells-shift-codes-and-signed-orbits.md): collision prefactor, entropy exponent, exact distance, cut uncrossing and CRT sign (S6366–S6370).
