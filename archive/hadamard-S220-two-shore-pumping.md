@@ -1,0 +1,3 @@
+# Positive drift on both shores
+https://github.com/eliottcassidy2000/each-problem/commit/9b1da75387f7675345637731ef8c834319f8a516
+Any context-free self-embedding A⇒* U A V with either input shore mixed has positive linear drift under pumping. Exponentials cannot cancel it. Contract grammar SCCs and close arbitrary within-SCC routes to force both outer shores homogeneous; only lower components add runs. A grammar stack does not replace an arithmetic drift register.
