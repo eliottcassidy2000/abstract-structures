@@ -1,0 +1,5 @@
+# Paley cycle affine stabilizers via primitive quotient voltage
+
+[Opus S4b backlog INV-025](https://github.com/eliottcassidy2000/math/commit/2123224bafb36fdaf1522b4d72e62df852760d07); [proof](https://github.com/eliottcassidy2000/each-problem/commit/1834e9bcb8775cb5d7f19183be88dad61efb8e0a).
+
+Proper directed k-cycle stabilizer divides gcd(k,(p−1)/2), unique affine center if nontrivial. On d-multiplier cosets, order-r quotient words r=k/d require distinct cosets and a unit closing voltage; circular group algebra counts fixed cycles, divisor Möbius inversion counts exact stabilizers. Full multiplier fixed cycles of length h=(p−1)/2: phi(h). For p=2h+1,h odd prime, length 2h fixed count (h²−1)/4; composite h filtered by unit voltage divisor sum. Only p−1,p−2 guaranteed integral mean via deletion transitivity. At p19 k16 mean 819445134/17; at p23 k20 fractional part 6/7. Links: affine support orbit, Frobenius/multiplier clock, Collatz named first-hit, voltage graph, cyclotomic divisor inversion, actual simple cycle vs repeated quotient walk.
