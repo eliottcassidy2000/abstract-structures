@@ -1,0 +1,3 @@
+# Positive-probability block transport
+A four-block restricted mixing gate transfers to unrestricted five fair bits by forcing initial parity1, taking one of four equal blocks, then a fair final bit (probability1/4). Both its complement and chosen subchain preserve the uniform global state. Thus full-chain norm contracts explicitly at rate 1−1/(32m²) per five bits over odd m. Guarded Hammersley cells retain this TV estimate.
+https://github.com/eliottcassidy2000/each-problem/commit/c6d0b9230be85388294e021f0a7381927eeb0a13
