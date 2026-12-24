@@ -1,0 +1,3 @@
+# Exact legal median subbank
+Source S240 6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:SESSION-LOG.md#L45050; [proof and replay](https://github.com/eliottcassidy2000/each-problem/blob/3c8dd1d82af5e6fdc12b1e6511ca421c15bb71fe/lonely-runner/erdos-named-02426-s240-actual-median-legal-subbank.md).
+Actual 45-coordinate route scaffold: 14 of17 individually legal after forced rules; 43 of364 triples among legal seeds violate gates. Maximum full-closure legal bank11, exactly three choices: remove phantom-positive debt seed and retain one of three observer repair lanes. Pair-projection characterization allows complete 2^14 bank test without 2^45 states. Exactly4715 legal subbanks (same first-round and full-closure tests). HYP-3068,HYP-3066,HYP-3072.
