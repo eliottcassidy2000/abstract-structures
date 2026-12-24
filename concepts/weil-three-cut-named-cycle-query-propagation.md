@@ -1,0 +1,3 @@
+# Three-cut named-cycle query propagation
+
+Named directed Hamilton cycle, unknown independent chord orientations, binary Hamilton-permutation membership oracle. One known chord and three cuts give a path with one additional unseen joining edge; translating and changing circular distance propagates to all chords. Initial two-chord bank costs three queries, then each remaining orientation costs one. Exact worst-case m+1 for m=n(n−3)/2, n≥4; first nonconstant query has yes mass at most 1/4. https://github.com/eliottcassidy2000/each-problem/commit/800e3674d4fe2758aad0976ed4d6c12fa01431a0. Known path has same overhead lower bound, finite equality through n=6 only.
