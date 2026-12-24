@@ -11,6 +11,8 @@ Suggested use: choose a card, copy its carrier, specify the map, and try breakin
 
 ## Recent archive transfer cards
 
+- [Duplicate low bit, shared color, voltage and clocks](../abstract-concepts/duplicate-low-bit-shared-color-voltage-clock.md): sharp storage gate, balanced square coloring, integer parity, equal-energy intensity ladder and reduced Hopf wedge (S6256–S6260).
+
 - [Sparse observers, lag marks and staged repair banks](../abstract-concepts/sparse-observers-lag-marks-staged-repair.md): logarithmic two-run hits, parity observer, miss spacing, fixed-state chord DP, asymmetric collision wheel (S6251–S6255).
 
 - [Independent controls and overlapping order moduli](../abstract-concepts/independent-controls-overlapping-order-moduli.md): powered CRT correction, 23–47 exponent-seam failure, second-order address count, critical exception dimension and Pollock CRT placement (S6246–S6250).
