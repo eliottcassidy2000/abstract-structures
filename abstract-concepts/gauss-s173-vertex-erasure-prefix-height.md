@@ -1,0 +1,5 @@
+# Vertex erasure receiver: surviving cut, prefix-height address, and repetition
+
+[S173 source](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/00-navigation/S173.md); [proof](https://github.com/eliottcassidy2000/each-problem/commit/8045d482c9cc170d77b86961bcaceddceb85b04d).
+
+Connectivity is not information survival. With budget t, k=t+1 feedback vertices and old shores >k+t, the surviving feedback group remains the unique minimum cut. Remove it; intact 5-vertex SCCs are the surviving data. Fixed stride L=max(5,t+1) gives address i=ceil(P/L), P=actual surviving old prefix height. Binary code minimum distance δ yields anonymous vertex-deletion robustness iff t<δ; deleting an endpoint per mismatching seed is exact converse. At order44 RM(1,3) supplies 16 constant-profile graphs distinguishable after three arbitrary deletions, sharp at four. For uncoded bits repeat s=t+1 and decode each surviving maximal run length by ceil(p/s); exact LCS scales by s. No edge-flip-plus-deletion theorem.
