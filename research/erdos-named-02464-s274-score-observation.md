@@ -1,0 +1,2 @@
+# Branching versus endpoint observation
+One-step score-flip law equals degree-class directed arc count matrix; the score quotient fails at n≥5. Branching refinement separates 456/456 order-seven classes at depth3, but two pairs have identical complete Hamming-shell score histograms, giving permanent endpoint-only indistinguishability. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/6e3c23464138097977903dcdbc3ec5274a40ad21).
