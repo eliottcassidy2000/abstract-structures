@@ -1,0 +1,3 @@
+# Lucas observation rank
+
+Top-digit local interpolation gives rank Σ min(q,c_v) plus a lower-rung read on the lanes with c_v≥q+1. This is an exact matroid rank recursion for a repeated-root code, with iid erasure full-rank probability obtained by conditional binomial thinning. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/fc7aba1d78092c77f132424fd13c7d59e0d51b66). The first active band forces each nonconstant affine lane to enumerate all p symbols [composition law](https://github.com/eliottcassidy2000/each-problem/commit/30a00f652ca4bccaabacd04d84c6b1e446e915cd).
