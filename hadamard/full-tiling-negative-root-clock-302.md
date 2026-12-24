@@ -1,0 +1,2 @@
+# Dominant conjugate-pair sign clock
+The cubic generating denominator has one negative real mode and a conjugate pair with strictly greater modulus and coefficient dominance. Sequential phase samples force exactly degree many distinct negative zeros. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/74d24c960ac9919f1dc84830e0c29b980d35fcde).
