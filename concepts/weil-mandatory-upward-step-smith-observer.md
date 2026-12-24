@@ -1,0 +1,3 @@
+# Mandatory upward-step Smith observer
+
+If a nonnegative indexed update can rise by at most one and the upward step j to j+1 has weight w_j, then every coefficient reaching index c from index1 is divisible by prod_{j<c}w_j. The earliest arrival has exactly that product. The initial triangular observer is unit lower triangular after dividing columns by their compulsory products. When products form a divisibility chain they are exact Smith factors and govern every later modular read. [Transfer 275](https://github.com/eliottcassidy2000/each-problem/commit/c2a1a9969a025987dd15a16f0617684dd1e3dd7a).
