@@ -1,0 +1,2 @@
+# A labelled orientation orbit has its own minimal dimension
+Regular five-tournaments = S5/C5. All C5-fixed vectors in irreps of dimension ≤5 are fixed by a converse reflection of type 2²1. Thus every map into those dimensions identifies T and T^op. The six-dimensional exterior square of the standard four-dimensional representation is minimal; every nonzero skew-circulant seed realizes the entire orbit, with antipodal pairs. Tight frame but not 4-design. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/14a060f1c8cd2be276629ce52ba04e25de21cd41).
