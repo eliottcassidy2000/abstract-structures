@@ -1,0 +1,5 @@
+# Named residual overlap, cubic Gaussian kernel
+
+[Opus S1](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L63025); [proof](https://github.com/eliottcassidy2000/each-problem/commit/9e4bd472be112bc03fd7ffc949cd9e6496e60a7b).
+
+In the iid fair arc model induced normalized Hamilton counts on R,S are independent iff |R∩S|<=2; exact covariance from even-path forests contained in both sets, all positive. Leading term 12 C(q,3)/((r)_2(s)_2), uniform O(min(r,s)^-2) tail. Scaled joint Gaussian limit with kernel 2c^3/(a^2 b^2); same-size correlation (intersection fraction)^3. Walsh projection retains only wedges at leading order; Lindeberg replacement and shrinking Gaussian quadratic eigenvalues establish joint limit. Not true-prime independence or conditioning on both marked cycles. Links: mu residual, named support, probability overlap, quadratic sign chaos, fair-bit Gilbreath controls, FKG caveat, Hamming shell fixed-population correction.
