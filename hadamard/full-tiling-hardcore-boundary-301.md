@@ -1,0 +1,2 @@
+# Exactly solvable growing-degree hard-core family
+Interval packs give rational renewal pressure analytic at every positive activity. At λ=t/n² the packing law becomes an even-conditioned Poisson, and scaled partition functions converge to cosh(√(t/2)). [Proof](https://github.com/eliottcassidy2000/each-problem/commit/e2aed31f3bdfd61a0d71de07f7dfabff7a4bc9db).
