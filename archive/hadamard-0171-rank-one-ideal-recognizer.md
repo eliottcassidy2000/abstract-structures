@@ -1,0 +1,2 @@
+# Rank-one ideal from two-shore determinant
+Nonnegative variables D−E,U−d,E,d make each physical generator rank3. Its kernel meets the previous image only at OJ or JZ; both yield same rank2 image. Between the seams propagate two coefficient rows, and determinant zero precisely recognizes the first rank-one drop. Primitive positive common row yields a factored scalar with both factors ≥3 on all suffixes. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/fa5a3823e70eaf8ce1f4b77f3f1fd8c8dd11a7f9)
