@@ -1,0 +1,3 @@
+# Local choice lists and the exact character-order ladder
+
+Uniform mod p^a in a locked independent-choice frame iff every level s has a site balanced across p children of a residue modulo p^(s−1). With lists size<=p each site erases at most one level; minimal bank count a!p^((p+1)a(a−1)/2). Mod6 the separate parity and ternary reads require primitive-six cancellation too. Aliquot smoothness on 2^a3^b requires odd a,b by Jacobi and mod5 gates. https://github.com/eliottcassidy2000/each-problem/commit/e157698b3ac4788e9cdb236799cad2b84fe4c042
