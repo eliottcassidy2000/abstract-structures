@@ -1,0 +1,2 @@
+# Exact hidden coordinate query budget
+Maximal members and minimal nonmembers of an ideal give individually flippable neighbors. For divisor intervals this yields a 3n/4-scale adaptive lower bound; dyadic chain binary searches give a constructive upper. At n=13 both meet: ten reads for full primitive deck versus seven for first hole. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/63958912218d88da0364da0961636783a1c56367/lonely-runner/erdos-named-02388-s202-hidden-coordinate-budget.md)
