@@ -1,0 +1,3 @@
+# Even-binomial observer and bounded-coefficient reflection
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/2e606b0f878b92a79aaa33412cc2482fb70f618c). For one-apex words, a single apex-arc toggle changes the Q observer by the even jet of D(z)=signed earlier0/later1 distance polynomial, coefficients −1,0,1. D(z)=−D(2−z) forces D=0 or ±(z−1) (evaluate at 2, then1). Strong word m≥5: only central switches; even body order impossible. Odd m=2r+1≥7 has exactly2^(r−2) distinct nonconverse neutral word pairs; unique apex proven by disjoint body triangle pairs. Roots KP S26 gap jet, S286 homometry, S283 pair carry, S268 hidden mask. One-count and full-neutral distinction; no singleton refill increase.
