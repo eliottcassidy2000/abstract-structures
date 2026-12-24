@@ -1,0 +1,3 @@
+# Reciprocal factorization and coupled local clock
+
+Mersenne head H=2^a−1 forces a|j; exponent odd implies odd a, and factored square gives 2^b+1 square, hence H=7 only. Diamond recurrence dyadic unit/nonunit decomposition gives exact transient v2(B)=7 and power image H≡3,13 mod32; joint 7-primary clock has six analytic critical branches with square-cone image rather than free digits. https://github.com/eliottcassidy2000/each-problem/commit/fe3635061be8ae30a2b7971eeefa1d4f26c5c504
