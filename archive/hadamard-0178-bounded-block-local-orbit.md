@@ -1,0 +1,2 @@
+# Bounded physical block local orbit
+Five literal root-change blocks (spine cap4) invertible at odd moduli. Upper-unipotent differences, central commutator −3/4, conjugation, exceptional SL3 mod3 then marked level lift give full primitive vectors at ALL odd moduli. Separately J^8 first-coordinate clock from four seeds admits exact 2-adic isometry. Mixed 2/odd CRT unresolved. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/cf2c37dbc32fa63da985c341e7cb4e57c403b0fa)
