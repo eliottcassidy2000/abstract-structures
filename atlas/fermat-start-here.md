@@ -11,6 +11,8 @@ Suggested use: choose a card, copy its carrier, specify the map, and try breakin
 
 ## Recent archive transfer cards
 
+- [Center weights, second carries and triple tags](../abstract-concepts/center-weights-second-carries-and-triple-tags.md): 15-center tilting, lattice-gap perfect midpoint, six-site obstructions, second carry and finite-field labelled readout.
+
 - [Named erasures, asymmetric endpoints and prime masks](../abstract-concepts/named-erasures-asymmetric-endpoints-and-prime-masks.md): 56-row recovery, 71-cycle packing, projective parity, rational-period sieve and robust ordered-root probes.
 
 - [Named defect barriers and two-shore local gluing](../abstract-concepts/named-defect-barriers-and-two-shore-glue.md): global elementary LCD rigidity, common-prime evaluation, phase component tariff, finite deletion tail, all local isotropic allocations.
