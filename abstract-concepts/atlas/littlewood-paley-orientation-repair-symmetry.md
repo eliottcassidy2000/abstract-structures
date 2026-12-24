@@ -1,0 +1,3 @@
+# Prime QR orientation repair versus arc superuniformity
+
+[Transfer 318](https://github.com/eliottcassidy2000/each-problem/commit/edbe23cc0674d989ae0719be57b576addead5c6c). p≡1 mod4 invalid QR digraph; each minimum tournament repair costs one edit per unordered pair. Prime circulant multiplier orders divide odd part d of p−1=2^s d; max pd, maximal classes 2^(2^(s−1)−s), general Möbius orbit formula. Fermat prime iff all order-p VT tournaments have only translations, not a proof of exactly five. Arc-position superuniformity implies regular and n≡3 mod4 (n≥3), and a first-edge DP rejects all cyclic 15 boards, including 24 passing divisibility. Paley at 3,7,11 passes by arc transitivity.
