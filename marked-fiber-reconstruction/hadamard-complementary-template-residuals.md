@@ -1,0 +1,5 @@
+# Complementary template residuals
+
+1. Two-coordinate graph surgery can become scalar when endpoint walk codes coincide: for decimal missing-pair graph width w≥2, the exact determinant ratio is 1+t²R51. This retains only one physical return and all lower primitive factors survive. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/4b70dd5de35538c8cb638e4edbd35f3c827e3c7f).
+2. The six-vertex 19→23 switch has partial ordered path-cover difference supported exactly at two full-size slots. In a uniform context their coefficients are nonnegative; complementary module swaps instead select an antisymmetric determinant. Odd single-cycle counts can be identical while H differs by 720 on 14 and 16 vertices. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/4973abba3ffe6952b63964b3bd6b09e3ecf85232).
+Both are exact named receiver statements. Neither construction settles arbitrary count attainment or general shtuka gluing.
