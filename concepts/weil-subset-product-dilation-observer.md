@@ -1,0 +1,3 @@
+# Subset-product exponential trace observer
+
+A multiplicative object under one composite dilation has a finite exponential expansion indexed by subsets of its distinct prime divisors. Their distinct subset-product bases give Vandermonde extraction and a minimal nonzero linear recurrence; observables over finite fields merge any bases with equal residues. Aliquot trace subtracts the actual source only on the full-set coefficient, leaving the other coefficients to recover the carry and valuations. [Transfer 276](https://github.com/eliottcassidy2000/each-problem/commit/32b5470c37d70e96a07a568c4095a977d388682b).
