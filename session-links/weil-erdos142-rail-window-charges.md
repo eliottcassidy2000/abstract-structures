@@ -1,0 +1,2 @@
+# Sparse third-center omission stencil
+Two reflection centers give disjoint rails with equal-bit adjacent runs and AP tests at every even stride. 24-site window needs six holes; three equally spaced centers add actual odd→even distance-three chords, 20-site window needs six holes. Leading lower-site charge increases from 8/19 to 1/2 and 3/5. Finite boundary costs explicit, actual extremizers unknown. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/35ab34ace2011dcf5034fd5a93f70183aa20754b).
