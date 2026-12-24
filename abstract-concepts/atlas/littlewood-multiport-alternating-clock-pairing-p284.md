@@ -1,0 +1,5 @@
+# Multiport alternating clocks pair inside physical forest components
+
+[Opus S4](https://github.com/eliottcassidy2000/math/commit/741d9f9418ab473a0b457d138025551392be7195); [proof](https://github.com/eliottcassidy2000/each-problem/commit/154386ff6e866eeb5344f1cfb6af4339c17e7b3c).
+
+Choose k disjoint named arcs; p marks read with (-1)^position; take mixed oriented difference. A Walsh support survives iff its forest components are paths of even edge length with even number of alternating marks each. Odd p always zero; even p first survives at n=2k+1, exactly (k+1)! 2^(k-1) terms of degree k at onset. Exact bivariate labeled forest EGF. Normalized squared energy ~2^(5k-p) 3^(p/2) p!/[2^(p/2)(p/2)!] n^(-3k-p/2). The physical pairing costs an additional inverse power of n per alternating pair. Bridges: Rule90 XOR pairing; S4 even-odd split; KPS S8 positional polynomial; marked linear forests; named endpoint operator ranks; parity vs full coefficient energy. This is not the unsigned OCF identity.
