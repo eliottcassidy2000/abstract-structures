@@ -1,0 +1,7 @@
+# Seven-state ordinal-gluing lattice
+
+[Exact proof](https://github.com/eliottcassidy2000/each-problem/commit/5e2a5c1a69f8c4762c0dcd2f73f47bb8a31e2253); [S252 seven-coordinate algebra](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session252_fivefold_bridges_20261111/algebra/PROOF.md).
+
+**Proved:** the actual core/cut signed span has index 16 in Z^7, constraints e,q even and u=u',v=v' modulo 2. Seven actual cores/cuts give determinant -16 and normalized determinant -1; all in the ordinal closure of the five-core bank. Exact queries at (0,0),(1,0),(2,0),(3,0),(0,1),(0,2),(1,1) yield an integral inverse with six even differences and a final baseline parity relation; raw query image has index128. Replayed 1098 states. Normalized gluing is integral and exposes a vanishing mod2 middle coordinate after joining nonempty factors. No positive realization statement follows from signed saturation.
+
+**Analogies:** [creative triples](https://github.com/eliottcassidy2000/math/commit/6c42c67fb2ffce6d17a15ddc74e6292b01c234d3), [sharp vs residual](https://github.com/eliottcassidy2000/math/commit/66a9534d9f2505e155249a141e452cac1965be6f), [log-derivative bridge](https://github.com/eliottcassidy2000/math/commit/ea5a24e767c7761b4a194dfbb83bd7b2eebec94c); exact structural claim only for the tournament state lattice, not these other conjectures.
