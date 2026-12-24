@@ -1,0 +1,3 @@
+# Cartan-like weight for ternary atoms
+https://github.com/eliottcassidy2000/each-problem/commit/daaaf13aa647be5ed40f92979e536b42ff50ef9f
+Subtract half v31 from ambient atom length: W=l−v31/2 in [1,2] on every M3 atom. Elasticity exactly2, equality iff both extreme-face factorizations exist; explicit exponent test. On support2,5,7 all length sets step2 via one Ferrers charge and all rationals [1,2] occur unconditionally on actual H3 support.
