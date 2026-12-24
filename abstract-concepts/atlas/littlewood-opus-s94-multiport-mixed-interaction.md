@@ -1,0 +1,5 @@
+# Opus S94 all-order physical multiport interaction floor
+
+[Archive](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/04-computation/experiments/s94_chanpak_proof_20261111/mechanism/PROOFS.txt) · [Proof](https://github.com/eliottcassidy2000/each-problem/commit/61d019e363eb5c47375c921f4355e159d1d56ad1)
+
+Strong quotient K, r marked ports S. All-double quotient walk coefficient c_(2,…,2)>=cyc(K)H(K[S]) by rotating a Hamilton cycle to first vertex of an actual port Hamilton path then appending that path. Sink tail step on ordered covers ΔP_j=(j−1)P_j+jP_(j−1) nonnegative; all repeated Δ^aP2=Pi2. Every positive mixed difference across all r ports >=cyc(K)H(K[S])∏Pi2(C_i)≥same*2^total_size. Thus no sum of functions omitting a variable, no matter nonlinear. Sharp mixed difference24 at C3 singleton ports. 14416 exact quotient/port controls. S249 runs, S247 marked module degree, S246 physical reset, Shannon BEST closure. No arbitrary graph-growth or global spectrum result.
