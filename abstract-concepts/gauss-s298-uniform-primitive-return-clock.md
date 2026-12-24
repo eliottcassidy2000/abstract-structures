@@ -1,0 +1,3 @@
+# A target-dependent primitive period becomes one universal word
+
+[S298 extension](https://github.com/eliottcassidy2000/each-problem/commit/ec4ad0c432e2d55b8ac045ea1a62d7a250808b40): for the neutral one-predecessor rooted preparation of H=2^m+1, m>=3, inherited return R^k N R primitive iff gcd(2^(m−3)+1,5·2^k+3)=1. Unique uniform positive k is2: M=23 and ord23(2)=11 odd. k1 fails at m9; every k>=3 has M≡3 mod8, forcing an even-order-of-2 prime factor by quadratic reciprocity. Fixed four births yield t=11+17·2^(m−2), b=37+53·2^(m−2); odd m satisfies native balanced controller entry. This converts target-dependent period search into a uniform literal command within this source family, not a general exact-target supply.
