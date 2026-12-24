@@ -1,0 +1,5 @@
+# Single-root multi-entry tariff and renewable pair obstruction
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/582471acbd8d6ae4e967c9024054434e6d4621f9) · [historical Opus S76](https://github.com/eliottcassidy2000/math/commit/3abe2971b9bf54e9afddfaafa9705dd4c4bd26032).
+
+All arbitrary common moving/stationary root seams relative to the same old core combine into G→X except a→U. Exact transfer hG H−E_U S+L_U R−D_U q, subtraction when original root component is singleton a and prior path ends at marked entry. Pair 29/31 has Δq=−6, so actual gap 2hG+6D_U; for transitive k-mark context D_U≥2^k−2 sharp consecutive. Gap2 only single-entry transitive, then R differs at any common new mark or old a. This preserves precisely the missing q when multiple entries become possible. Not a prohibition on distinct contexts or changes of old-core arcs. Links S169 chart guard, S162 factorial ideal, S173 projective clock, marked root repair.
