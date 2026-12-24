@@ -1,0 +1,5 @@
+# Prefix information frontier and reanchoring orbit
+
+A partially observed periodic-difference system maintains exactly the constant-column mask and their bits; an unresolved residue bin determines maximum future occupancy. Counting compatible prefixes is a polynomial in the number of nonconstant column words. In an anchored circle arc, translating a tape and subtracting its new origin is reversible in the ambient period orbit, but membership is an interval on the physical anchor's value. The accepted graph splits into complete cycles and finite paths. Both give exact stopping clocks with literal state registers.
+
+[Decimal grid uniqueness clock](https://github.com/eliottcassidy2000/each-problem/commit/ff5b146ff76103a079e35fec70dfcf262a2cdba2); [degree-five reanchoring](https://github.com/eliottcassidy2000/each-problem/commit/8f1a5df5354100c8b95ba89977d6a2257071f380).
