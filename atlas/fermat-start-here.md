@@ -11,6 +11,8 @@ Suggested use: choose a card, copy its carrier, specify the map, and try breakin
 
 ## Recent archive transfer cards
 
+- [LCM faces, order-three glue and carry covariance](../abstract-concepts/lcm-faces-order-three-glue-carry-covariance.md): degree compatibility, mixed integral order-three fixed phases, planarization, carry determinant and odd-base divisor chart; variable-middle observer.
+
 - [Submask chains, odd seams, glued clocks and excess](../abstract-concepts/submask-chains-odd-seams-glued-clock-excess.md): path parity census, mixed log response, local periodic Smith exponents, ribbon runs and all-exponent excess-two subclass.
 
 - [Physical rail energy, birth fibers and contraction](../abstract-concepts/physical-rail-energy-birth-fiber-contraction.md): sharpened conditional rail exclusion, partial cubes, exact finite ambiguity, two-arc Hessian and slot identifiability.
