@@ -1,0 +1,2 @@
+# Linear-y Stein elimination
+W=F+Gy gives quotient by Dy as R/C[x], R=C[x,1/G], via Σ j!p_j/G^(j+1). Dx is derivative−F' on named local principal parts. Dimension=#distinct roots. Any repeated root allows a CRT/Taylor jet polynomial P with all powers null, but local multiplier (x−α)^(p−1) reads nonzero factorial forever. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/ae5a5c410e21946caacdd453dbb2a3bf5588ea6b)
