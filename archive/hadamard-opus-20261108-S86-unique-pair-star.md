@@ -1,0 +1,3 @@
+# Unique disjoint pair as two triangles + bridge star
+https://github.com/eliottcassidy2000/each-problem/commit/1fca0812b0ea99de91d7810be907c33f492fdcb6
+If alpha2=1, the unique pair consists of two triangles; outside vertices are uniformly attached to each, transitive, with two cut positions. After removing padding, any endpoint-disjoint backward arcs create two disjoint triangles if bridge length≥2. Hence star. Exact digit count 2+9r·2^(t−1)−c_r, c=(0,1,3); short masks classified. Complete second block of every radix follows.
