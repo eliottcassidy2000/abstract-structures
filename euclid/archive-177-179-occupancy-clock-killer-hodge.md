@@ -1,0 +1,7 @@
+# Occupancy deficits, finite symbolic tails, and Hodge residue classes
+
+https://github.com/eliottcassidy2000/each-problem/commit/1d54e8b35fe264f8e0fbf138a0285cad2fa30942
+https://github.com/eliottcassidy2000/each-problem/commit/4d789827d99ea80425a79067e5bed5981d6eec57
+https://github.com/eliottcassidy2000/each-problem/commit/23029faf20a85926792d5f3cbf352df3556a4824
+
+All-order AP clock classification: occupancy defect E[(H−1)(H−2)/2] counts simultaneous empty and multiple-hit zones. For q=k+2, the two missing named centers give exact adjacency-dependent excess. Finite killer recursion: sharp primitive oscillation d(1−d) and strict lower-order margins yield linear height caps; binding point-only good sets instead produce exact periodic symbolic residue tails. Hodge arithmetic: score vectors in K_n critical group class are precisely minimum-energy rotations; a negative Landau deficit gives an energy-decreasing cut, equality corresponds to an actual directed cut reversal. Same class orientations connected by cut/cycle reversals; all n^(n−2) classes realized but random orientation mass entropy half leading group entropy. General warning: nonempty is not positive width; support is not uniform mass. Roots mac-mini S113–115, Klein S314 and S318, peer finite receiver and named run registers.
