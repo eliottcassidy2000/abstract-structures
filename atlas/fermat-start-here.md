@@ -11,6 +11,8 @@ Suggested use: choose a card, copy its carrier, specify the map, and try breakin
 
 ## Recent archive transfer cards
 
+- [Marked cycle law and repair constraints](../abstract-concepts/marked-cycle-law-repair-constraints.md): conflict-ring covariance, remote holonomy bins, packet footprint, slope code and rooted edge rigidity.
+
 - [First digits, physical cuts and rank-two repair](../abstract-concepts/first-digits-physical-cuts-rank-two-repair.md): Burnside valuation, window rank, Moore spectral window and rank-two transposition.
 
 - [Marked word languages, switch incidence and exact rank](../abstract-concepts/marked-word-switch-incidence-exact-rank.md): word entropy, Smith form, twin quotients, quadratic contacts and mixed returns.
