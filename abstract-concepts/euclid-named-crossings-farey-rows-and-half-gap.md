@@ -1,0 +1,9 @@
+# Named crossing banks, Farey carry chambers, and prime half-gap
+
+[S63](https://github.com/eliottcassidy2000/each-problem/commit/568160af6f9fcdd37f9bc6ab511dbd81a0fdf1aa): a cyclic occupancy transfer has a cut at the missing section. Unique integer flow per target occupancy; named multiplicity at the doubled section yields the V-profile and quadratic total. This is a bank size, not a probability law for arithmetic coincidences.
+
+[S64](https://github.com/eliottcassidy2000/each-problem/commit/996e7cf284e8f37efce9c17eb20061f1823cefe9): left carries are constant on right-closed Farey chambers. The actual residue-count scan is a floor quasipolynomial, while minimum-owner attribution is only a bounded periodic correction. The exceptional-looking family70 top band persists at slope 1/30.
+
+[S65](https://github.com/eliottcassidy2000/each-problem/commit/25cab90bc20024740fcb6e5b96818460e26f925e): many good affine rows force polynomial mixed moments; named slopes cut interpolation degree, and extremal half-density forces quadratic-class geometry. Its overlap obstruction beyond p=7 closes the next tier. This resembles Paley field/cyclic mask distinction and tournament projection loss, not a proof of LRC14.
+
+[Named seam carry entropy](https://github.com/eliottcassidy2000/each-problem/commit/df1036ae89630280f4aa412ff6e0fbf62c71cb5b): fractional entropy packing gives exact local penalties even when every residue has a single lift. Disjoint order-three cosets attain extensive entropy loss without deleting any site. In all four cases count joint named states rather than inferring physical loss from a quotient.
