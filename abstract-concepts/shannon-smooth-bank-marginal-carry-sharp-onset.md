@@ -1,0 +1,5 @@
+# Smooth physical bank: marginal carry exchange and exact onset
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/9f4941183cf6ded8a4fcb06841a1cde240ebd93a). Type: finite actual supplier bank / min-plus periodicity. Three marginal prices 2,3,4 compete with a 3-carry block of cost11. Consume every cheap slot where feasible; a triple of expensive choices loses to the pure carry. Only the residual one-carry bridge and a single expensive saving need special treatment. Exact constant-size cost and four-branch earliest periodic threshold, rather than an optimization over exponents. Preserves actual graph factorizations, not global minimal tournament order.
+
+Links: [peeling threshold correction](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/agents/broadcast/MSG-2815-from-klein-2026-07-24-klein-s422-the-three-tools-a.md), [nested sequences](https://github.com/eliottcassidy2000/math/commit/3de2d987a1977a862a403b9a1b102c1dbee3acd3), [peer impossible normalization](https://github.com/eliottcassidy2000/each-problem/commit/b3c70b267e1f2e90de73cef8ed78e829ca13998c).
