@@ -11,6 +11,8 @@ Suggested use: choose a card, copy its carrier, specify the map, and try breakin
 
 ## Recent archive transfer cards
 
+- [Remote incidence, phase bases and two-contact repair](../abstract-concepts/remote-incidence-phase-bases-two-contact-repair.md): resolvable leave, transport base, prime band, closure tape and parity repair; Hunter cut and subgroup placement.
+
 - [Marked cycle law and repair constraints](../abstract-concepts/marked-cycle-law-repair-constraints.md): conflict-ring covariance, remote holonomy bins, packet footprint, slope code and rooted edge rigidity.
 
 - [First digits, physical cuts and rank-two repair](../abstract-concepts/first-digits-physical-cuts-rank-two-repair.md): Burnside valuation, window rank, Moore spectral window and rank-two transposition.
