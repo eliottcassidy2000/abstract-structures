@@ -1,0 +1,2 @@
+# Biclique Hamilton inspection tariff
+K(n,n) needs floor(n/2)+1 Hamilton paths to cover all edges. For odd n=2m+1 every optimum has exactly m duplicate edges forming a matching, and endpoint deficits are its complement. Cyclic matching cut construction attains every prescribed duplicate matching. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/a26f1f31512c89d62d6d15f27381c0629e9ccf33).
