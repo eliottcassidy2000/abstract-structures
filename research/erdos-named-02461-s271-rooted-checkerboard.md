@@ -1,0 +1,2 @@
+# Rooted edge ambiguity as a checkerboard
+All 12 residual joint sector-vector doubletons at order 7 have size pattern (0,1,2,2) and differ by a 2×2 cross permutation matrix/complement. An internal score label uniquely names every vertex in sectors of size≤2; one bit between score-zero pair vertices resolves each residual. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/bd608db669643bfc022f75badef226272f726691).
