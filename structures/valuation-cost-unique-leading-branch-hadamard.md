@@ -1,0 +1,2 @@
+# Valuation-cost unique leading branch
+A cyclic shift of period P=p^k yields a weighted substitution grammar D^P→-∑binom(P,i)D^i. Every step of valuation v costs at most v(P−P/p) exponent reduction, equality only at i=P/p. Thus at the nilpotence boundary the unique cost-optimal path survives. This converts a seemingly nonlinear representative-section question into a linear reduction length. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/49b50d143be5373ee0e0de6cfe396c4cd04c2201). Crosslinks: endpoint-Walsh rank, first-return clocks, Kummer, Rule90 (mod 2).
