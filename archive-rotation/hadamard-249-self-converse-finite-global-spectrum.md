@@ -1,0 +1,2 @@
+# Finite exact obstruction from mirror-SCC decomposition
+H(L→C→L*)=H(L)^2 H(C), and Busch's growing lower bound confines central cores to finite size at each target cutoff. The paired-site grammar gives exhaustive exact support, not just a residue address. Below 225 precisely 29 odd targets fail, including the quartet 101,103,107,109, which ordinary tournaments realize. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/872b1e7a718e7d1769ca42e57528d152c4a5be24)
