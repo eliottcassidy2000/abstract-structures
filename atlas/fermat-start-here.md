@@ -8,3 +8,8 @@
 - [Polynomial hierarchy: finite-read oracle obstruction](../tracks/fermat-ph-oracle-scaffold.md): strictness and collapse can occupy the same named scaffold; no unrelativized separation.
 
 Suggested use: choose a card, copy its carrier, specify the map, and try breaking the map before importing a theorem that needs it.
+
+## Recent archive transfer cards
+
+- [Immutable core and ramified observer](../abstract-concepts/immutable-core-and-ramified-observer.md): scalar unit paths can fail to compose; distinguish exact state and local phase.
+- [Renewable gates and shared resultant](../abstract-concepts/renewal-gates-and-shared-resultant.md): tight port population, growing internal depth, renewable parity and incompatible shared precision.
