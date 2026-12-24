@@ -1,0 +1,3 @@
+# Named cover debt
+
+With m marked singleton SCCs, the extreme marks anchor two directed paths and each intervening mark is an independent shore choice. At least 2^(m-2) actual covers. Combining this with the strong-component Hamilton minimum and positive skeleton normalization yields log support <= C log² K + O(log K log(log X+log K)), C=9 log2/(2 log²5). Generic bounded-start staggered sources must pay D>exp(c sqrt(log X)) for c<.911287. [S203 proof](https://github.com/eliottcassidy2000/each-problem/commit/c31c792b5b1982e9df4e68cd80e765ed1c7b345e). Related: two-bin pressure, Ferrers named marks, ordered gluing, finite profile interface.
