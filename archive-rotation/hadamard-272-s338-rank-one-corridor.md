@@ -1,0 +1,3 @@
+# Conditional interval interaction and exact decoupling
+
+Two adjacent positive gaps separated by q zero gaps interact through a 2×2 tribonacci transfer K_q. Determinant recurrence D_{q+3}=D_q−D_{q+1}−D_{q+2}. A primitive 83-adic return at period287 isolates the exact four integer zeros −4,−3,0,13; unique positive rank-one separation q13 factors (47,56). Prime and seven-prime lanes exclude any such separator. https://github.com/eliottcassidy2000/each-problem/commit/df290b29451564146d31305c9f3600556474f3b1
