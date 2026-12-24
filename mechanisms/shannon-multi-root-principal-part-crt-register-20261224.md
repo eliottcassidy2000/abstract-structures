@@ -1,0 +1,7 @@
+# Multi-root principal-part CRT register
+
+[Exact proof](https://github.com/eliottcassidy2000/each-problem/commit/0fa7acacf8e3831e6706790f45c5ab0d91b68fda); [KPS S25](https://github.com/eliottcassidy2000/math/commit/920a6b615b312a08adbeb24588f2334bc577be9d).
+
+**Proved mechanism:** for W=P(x)+a(x)y, a nonzero, the twisted divergence quotient identifies with one independent residue per distinct root of a. Partial fractions retain root labels; CRT prescribes local Taylor jets simultaneously. Repeated poles permit a polynomial power sequence entirely in the kernel after finite onset, with a marked multiplier exposing a single nonzero residue. The number of poles rather than total multiplicity gives rank; multiplicities control onset. Arbitrary rank is possible without affine critical points (a product of double roots, P=x).
+
+**Analogy only:** [named cycle supports](https://github.com/eliottcassidy2000/math/commit/dbeff8add17fd389bf5f859981bdbcb12d345152), [Farey product ledger](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L48196-L48209), [half-grid class distinction](https://github.com/eliottcassidy2000/math/commit/fbc89240231927f0eb6d1039d4006fd60d8b08d6). These distinguish named local data from a scalar count; no proof transfer to their targets is claimed. Squarefree-a Mathieu question remains open in this note.
