@@ -1,0 +1,5 @@
+# S244 synchronized two-index anchor mass
+
+[Archive](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/00-navigation/S244.md) · [Proof](https://github.com/eliottcassidy2000/each-problem/commit/585ced1eac111b1ee2249151934f3c3311a93912)
+
+Physical repeated root sidecars ↔ product-shaped two-index count domain. Radix-two complementary bit net ↔ uniform normalized response w. Fixed N mass f_N=log(1+B_N/A_N)/B_N; two-index mass I X log X+O(X), I=.017823466249… on each endpoint. Fixed-bank union tariff 4Σf_N: first crossing of one exactly at K907226, so every capped bank K<=907225 omits positive fraction of odd targets. At K32768 omitted >=23.6758%; at K524288 >=3.9093%. Exact rational log expansion, not heuristic. Retrieve S243 marginal and overlap, S231 hyperbola product and phase, Cauchy S317 terminal mass. Multiplicity is not distinct count and no prime-count coverage follows. S199/S244 already gave weaker single-index density obstruction credited in pass 143 correction.
