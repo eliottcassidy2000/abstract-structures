@@ -11,6 +11,8 @@ Suggested use: choose a card, copy its carrier, specify the map, and try breakin
 
 ## Recent archive transfer cards
 
+- [Slot division, return monodromy and tensor determinants](../abstract-concepts/slot-division-return-monodromy-tensor-determinants.md): normalized three-slot obstruction, cusp index, reciprocal derangements, twelfth harmonic and affine-panel tree product.
+
 - [Physical support, orbit parity and deleted spectra](../abstract-concepts/physical-support-orbit-parity-deleted-spectra.md): unique Moser vertex repair, DRT equality fence, Euler fixed-orbit filter, prime-local doubling and Ferrers gaps.
 
 - [Remote incidence, phase bases and two-contact repair](../abstract-concepts/remote-incidence-phase-bases-two-contact-repair.md): resolvable leave, transport base, prime band, closure tape and parity repair; Hunter cut and subgroup placement.
