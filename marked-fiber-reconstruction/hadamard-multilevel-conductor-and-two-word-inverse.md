@@ -1,0 +1,5 @@
+# Multi-option amplitude cutoff and marked two-word inverse
+
+The [sharp conductor bank](https://github.com/eliottcassidy2000/each-problem/commit/c9ffca25ae769482b9f3327a720be0c196a276cb) measures the minimum infinity amplitude of a physical integer invisible direction. An even binary-prime support first requires its conductor at options 1+min(p−1,(q−1)/2), using two smallest primes p,q. Integer CRT averages and weighted signed rows prove simultaneous omission. Exact error/erasure tariff 2t+e+1 per indispensable conductor.
+
+The [arbitrary two-flank selector](https://github.com/eliottcassidy2000/each-problem/commit/05aab109b790cf1dbe8fa7e8c8c200ddd3c568ba) splits a pair-digit tariff at a dyadic cut using the bit-reversed low word. Each selected residue branch becomes strictly monotone, giving O(√N log²N) evaluations for exact absolute inverse; representation count and distinct image count are not equal. Both results retain named physical boundaries rather than entire formal coordinates.
