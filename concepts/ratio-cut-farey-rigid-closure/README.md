@@ -1,0 +1,5 @@
+# Ratio cuts, rational witnesses, rigid closure
+
+Sources: [312](https://github.com/eliottcassidy2000/each-problem/commit/21c3f7f6183eaa8008124e33a322aed4eaa7b5ec), [313](https://github.com/eliottcassidy2000/each-problem/commit/f98ed7c7037bf0f77ec59e56877dcca47cea2b7d), [314](https://github.com/eliottcassidy2000/each-problem/commit/7892d62a3654c96f2f9139614dda490a3ef72470).
+
+A periodic overlap problem supports three complementary finite registers. Weighted ratio graphs turn low-overlap cuts into finite quotient-bank intersections and give an unconditional seven-speed spanning-tree floor 65/693. For any K-component open safe set of mass β, Farey gap bounds then give a rational denominator O(sqrt(K)/β), independently of the number of candidate fractions. A different multi-overlap structure collapses common-center combs by the exact spacing inequality, monotonically merging gcd and maximum; all legal merge orders agree. The remaining teeth must still be checked literally. These are separable stages: mass, witness height, and exact intersection; none gives a thirteen-speed phase theorem.
