@@ -1,0 +1,3 @@
+# Automorphism trace by equal-length shores
+Each g-cycle length d must be kept separate under commuting permutations. Relative arc shifts form w_ij+w_ji=d. Lift of odd quotient cycle has gcd(d,v) cycles, but translation permutes the lifted cycles transitively; one color bit survives. Each unused quotient orbit has weight d. Weighted OCF average converts the entire fixed packing trace into d times a weighted Hamilton count on each shore.
+https://github.com/eliottcassidy2000/each-problem/commit/d15a7736fa3d9228ebcb07c519d739730bcd3da7
