@@ -11,6 +11,8 @@ Suggested use: choose a card, copy its carrier, specify the map, and try breakin
 
 ## Recent archive transfer cards
 
+- [Width defects, slot ratios, link parity](../abstract-concepts/width-defects-slot-ratios-link-parity.md): independent widths, repeated wrapper top slots, bounded edit residues, torus link deletion and affine orthogonality.
+
 - [Independent ports, carry residues, forest gcds](../abstract-concepts/independent-ports-carry-residue-forest-gcd.md): modular Mallows cluster criterion, truncated plane affine automorphisms, four-state gcd lanes, attachment forest and four-leaf coprime fan.
 
 - [LCM faces, order-three glue and carry covariance](../abstract-concepts/lcm-faces-order-three-glue-carry-covariance.md): degree compatibility, mixed integral order-three fixed phases, planarization, carry determinant and odd-base divisor chart; variable-middle observer.
