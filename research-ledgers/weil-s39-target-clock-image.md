@@ -1,0 +1,2 @@
+# Signed target clock exact odd-modulus image
+For n_k=(NQ^k−εC)/D, D=3^(r+1), odd M, g=gcd(M,y), exact period & image size ord_(DM/g)(Q). A single cyclic subgroup phase is required. v3(n_k−n_l)=v3(k−l), so any ternary residue and finite valuation prefix reach all known minus basins, fixed target clock. Exact finite prime sieve; no prime infinitude or ordinary convergence. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/c21f0b2379b7f844efdcb628ef83872e190c79a9). S39 affine holonomy, S36 cyclic quotient, S38 port residual, Hadamard migrating gcd.
