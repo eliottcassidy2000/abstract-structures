@@ -1,0 +1,7 @@
+# Spectral subdeck transport, chirality, and polyharmonic Smith
+
+https://github.com/eliottcassidy2000/each-problem/commit/5a50b847d45efc9bca73f8a922d0665683d9d6d7
+https://github.com/eliottcassidy2000/each-problem/commit/04cccfe1779da56d0de5976e78a20e4bf1cfb4da
+https://github.com/eliottcassidy2000/each-problem/commit/6c4bb09934b9cdb288436a8ef877c8ec925c8106
+
+Uniform module substitution transports all induced-size adjacency spectral histograms by marked orthogonal conjugacy. In C3[T,1,TT_r], H depends only on single and ordered double path-cover counts. Six equal-score seed pairs produce strong nonconverse spectral subdeck aliases at all n≥9. Distinct from full card reconstruction. In regular locus, transpose equality of ambient Laplacians erases all principal forest polynomial orientation information; local neighborhood score distributions can still see chirality, with exact odd inflation recovery. A cycle Green operator L^k has integral presentation via truncated binomial Toeplitz size2k−1, separating nilpotent mod-p shadow from p-primary torsion. Its elementary divisors all grow one step per further p-adic rung beyond explicit depth. Three examples of hidden data behind a real-valued observer. Source Klein S316–318; peer Hardy path-cover reader, KPS moving-root packet, Cauchy DRT root polynomials.
