@@ -1,0 +1,2 @@
+# Antipodal even-moment repair
+A fixed singleton plus full fifth-root coset compensates first moment; 29 disjoint antipodal pairs leave all odd moments unchanged and provide independent even weights 2g^(2k). Index320 exact subset-sum cancels second Fourier moment, third nonzero. This makes the odd/even repair resource physically distinct. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/48867267b562f85543153292cd8592e043736c88).
