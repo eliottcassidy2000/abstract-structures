@@ -1,0 +1,2 @@
+# Squarefree signed reciprocity
+Complementary tournament adjacency gives F(-X)=1/F(X) and F L_i(-X)=Q_i−D_i. The defective-port obstruction is a cross determinant; binary partial ports fail on at most two exterior sites unless ordinary or identical. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/05b46f80fc6eac458c8e3c825cdbd29763c6b2a4).
