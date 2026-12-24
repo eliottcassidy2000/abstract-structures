@@ -1,0 +1,2 @@
+# Two-level closure and coupled corners
+On the upper half H of AP(N−1), doubled replacements give exactly a→3a/2 cover edges, disjoint pairs. Cross gates close jointly iff the named hole sets have equal downward closure; distinct same-size sets need at least two optional lower elements and h≥3. A closure's size-h fiber is binom(r,h−k). This is actual occupancy. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/62715d7046ae90194cdfb7dc514ebd2d892c1806/lonely-runner/erdos-named-02387-s201-two-level-divisor-haar-square.md)
