@@ -1,0 +1,2 @@
+# Exact weighted tournament successor
+Odd-cycle Burnside weights w. Rooted perspective count P(n)=sum s w. Adding a fixed point multiplies by 2^c/(s+1), plus independent rootless target slice. Termwise strict U(n+1)>P(n) for every n≥5; ratio≥4/3 for n≥6 and asymptotic 2^n/(n(n+1)). [Proof](https://github.com/eliottcassidy2000/each-problem/blob/d2ce9a76bba09e5bd2cfacd0fc48790755584db8/tournament-metagraph/erdos-named-02397-s211-permanent-perspective-break.md)
