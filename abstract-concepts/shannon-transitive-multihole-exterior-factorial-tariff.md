@@ -1,0 +1,5 @@
+# Shared multi-hole exterior and integral factorial tariff
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/a76e66fccb1c2d73486037751ad3b1a43a5b92fb) · [historical S176](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session176_tournament_information_20261104/information/PROOF.md).
+
+Transitive quotient of uniform holes with run multiplicities r_i, R=max,N=sum: exact minimum exterior R−1+max(0,2R−N−1), achieved by increasing runs anchored at max label and sharing return connectors. Every internal max-hole gap contains named exterior, hence freely permuting gaps forces factorial divisor (R−1)! on every observer coefficient. At two holes the divisor is sharp at minimum exterior; r=s=k needs k−1 outsiders and coefficient (k−1)!, versus independent factorial product and 4(k−1) exterior. Full tensor inversion not claimed. Links S162 factorial receiver, S79 named skeleton, S175 clone volume, Hardy unique matching.
