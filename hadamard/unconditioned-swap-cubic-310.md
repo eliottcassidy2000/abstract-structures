@@ -1,0 +1,2 @@
+# Physical seam averaging retains a positive cubic
+Centered site basis (alpha,tau,eta) has norms (1/2,1/2,1/4). Five support types capture the mixed cumulant of total unmatched paths and squared signed difference. Nonnegative W implies Cov(U,D²)>=sum b³/8 even after all shore patterns are averaged. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/0bbb27ca4d46c72107d4829de2c7812fd5038de1).
