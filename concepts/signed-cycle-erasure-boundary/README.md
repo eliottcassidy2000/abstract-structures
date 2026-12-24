@@ -1,0 +1,3 @@
+# Signed cycle erasure boundary
+
+A binary difference tape on cyclic edges has one free bit per observed zero component. Under iid erasure probability ρ, exact limiting conditional entropy per site is 2ρ²/(1+ρ), source and image having different finite constant-mode debts. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/530c94a4bb4ad22ce16eb998b6e48586d21e3cd7). A different finite exceptional-site conditioning converts a perturbed zero-cograph repair into a unary-score cotree problem with 2^r cost [here](https://github.com/eliottcassidy2000/each-problem/commit/cca89d917b266acb5316dfa08da96d601d4d8035).
