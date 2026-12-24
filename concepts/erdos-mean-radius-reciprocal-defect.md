@@ -1,0 +1,3 @@
+# Geometric mean circle versus reciprocal defect
+
+[Proof and census](https://github.com/eliottcassidy2000/each-problem/commit/fc91bed1456340440729e6dff7d7d62bad48dd86). Matching the norms of polynomial roots is not equivalent to approximate angular agreement. For positive sextic P, subtract its scaled reciprocal Q: the remaining polynomial factors as x(x²−r)(Ax²+Bx+Ar), so a nonreciprocal row has at most one nonreal pair on its mean-radius circle. A modular resultant can certify exact exclusion. This is an algebraic counterpart to joint rather than marginal phase compatibility; it is not an LRC proof.
