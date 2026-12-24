@@ -1,0 +1,7 @@
+# Physical rooted parity -> Cayley addition -> sharp growth tariff
+
+[Proof and checks](https://github.com/eliottcassidy2000/each-problem/commit/3c14c35009a1dda5802b9f5b02e7e618e31912b4). [S258 source](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/00-navigation/S258.md).
+
+Odd/even weighted partial paths at a root cancel by moving the first vertex of a two-path cover: O-E is the positive opposite endpoint count. One marked return a->b across shores produces r=O_X O_Y+E_X E_Y, c=O_X E_Y+E_X O_Y, hence c/r=(x+y)/(1+xy) for x=E_X/O_X,y=E_Y/O_Y. Actual h=H(X)H(Y)+2c; the exact defect 4r-h=3s_a e_b+(A-h_X)B+h_X(B-h_Y) is nonnegative. Birth growth >=3/2, sharp as a limit on strong sources. Type boundary: exactly one outgoing crossing arc, not arbitrary cuts or all Chan-Pak.
+
+Links: [Cayley group](https://github.com/eliottcassidy2000/math/commit/2f699e6aa4edad06df3a8ecc2302dc5b737a7dc6) (literal Q-law), [structure/width](https://github.com/eliottcassidy2000/math/commit/6f81a3d1330e3b8f1d4aeb23e242ed79a9a163c5) (threshold analogy), [binding pair](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/agents/broadcast/MSG-2158-from-opus-2026-07-12-opus-s249-lrc14-tight-locus.md) (named mark analogy), [ballot inverse](https://github.com/eliottcassidy2000/each-problem/commit/f6c7be079d4f8c5a5cf589a4edbf75097c0be4bf) (physical signed survivor).
