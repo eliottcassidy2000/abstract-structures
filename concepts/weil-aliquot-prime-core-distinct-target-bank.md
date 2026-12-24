@@ -1,0 +1,2 @@
+# Aliquot prime-extension core bank
+For finite distinct cores s(aP)=s(a)P+σ(a), eligible target residue coefficient 1/[s(a)φ(M/gcd(M,s(a)))]; pair overlaps o(X/log X). Construct divergent fixed banks serving every odd modulus residue in both parities, odd targets even with four distinct primes. Exact product seam (Ap+B)(AP+B)=A s(a0pP)+a0 B. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/37dbcdf6b187d7de799a1866fabcb34e86e65ced).
