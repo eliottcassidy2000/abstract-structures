@@ -1,0 +1,5 @@
+# Exact interval of level-uniform Boolean prefix weights
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/blob/506ee01a48cd4ba4483d1d3e9956f739b5134085/tournament-metagraph/littlewood-s313-gapless-level-marking-targets.md); [S313](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session313_zeckendorf_target_selection_20261113/PREFIX_SELECTION.md).
+
+Complete rooted level-regular tree, b_i≥2, N_i prefix capacities, k marks. Feasible occupations n0=1,nd=k and n_i≤n_(i+1)≤b_i n_i. Min l_i=ceil(k/(N_d/N_i)), max u_i=min(k,N_i). From any deficient vector take leftmost deficient coordinate then walk right across equal plateau; upper cap slack and next coordinate greater allows +1. Thus every integer between Σw_i l_i and Σw_i u_i attained for arbitrary Boolean level weights. Top-down actual named selection. Ternary d3 k2 loss3..5, k9 loss5..13. 1554 literal level-mask checks. Links S311 pointwise Aut, S312 mixed schedule active levels, S297 physical address, Zeckendorf rank intervals. Irregular or larger weights may gap; no Hamilton count-change target inference.
