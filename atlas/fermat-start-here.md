@@ -11,6 +11,8 @@ Suggested use: choose a card, copy its carrier, specify the map, and try breakin
 
 ## Recent archive transfer cards
 
+- [Equivariant dictionaries, splitting and first failure](../abstract-concepts/equivariant-dictionaries-splitting-and-first-failure.md): quintic readings, ramified torsion, eta next digit, GS reflection packs and dyadic synchronization (S6341–S6345).
+
 - [Factorization fibers and marked excursion grades](../abstract-concepts/factorization-fibers-and-marked-excursion-grades.md): cube-orbit obstruction, Gaussian companions, near-injective offsets, balanced prime-power gaps, primitive multiplicities (S6336–S6340).
 
 - [Named contacts and state-space decompositions](../abstract-concepts/named-contacts-and-state-space-decompositions.md): stabilizer rigidity, representation-resolved energy, block parity, Hermitian conjugacy and sharp error radius (S6331–S6335).
