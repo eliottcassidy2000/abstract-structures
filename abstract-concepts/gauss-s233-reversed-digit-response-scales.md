@@ -1,0 +1,3 @@
+# Reversed digit scales: endpoint versus response cross-index
+
+[Full proof and controls](https://github.com/eliottcassidy2000/each-problem/commit/00268a5ab7e18a418e6b1d5a288c6c2910cb6b3a), archived source S233 and THM-5001. Keywords: near-transitive endpoint selector, mixed radix response, Bernoulli convolution, reversed digit blocks, finite collision versus limiting independence. The physical response uses the opposite bit significance from the endpoint. See also [source response sidecar](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session233_composition_20261109/endpoint/PROOF.md). No unrestricted spectrum claim.
