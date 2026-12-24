@@ -1,0 +1,5 @@
+# Physical chain counts, seven-adic packing, and score quotient probability
+
+[S50](https://github.com/eliottcassidy2000/each-problem/commit/51b6b70c54c4c4aeb05b7d535f2c0397d6fab831): canonical part multiset plus actual cut subset and singleton gap vector gives exact H-multiplicity and SC counts in Moon SCC stacks; Mersenne k must be power2 in this physical grammar.
+[S51](https://github.com/eliottcassidy2000/each-problem/commit/80e8b8130c1c68114ad254f6c28f401b17cbaec3): seven-adic loss at maximum factor count is ceil(v7/2) except isolated 7 with too few 3s or no supplied mixed factor; pairs49, triple343, mixed7p precisely price equality. Strong factor supply remains separate from arithmetic factoring.
+[S52](https://github.com/eliottcassidy2000/each-problem/commit/b271b5d8de7611d89068d7fd67e507e98842a8df): exact residue rotation energy clock gives periodic centered integrated Brownian bridge limit c3/n^(5/2), covariance Bernoulli B4. Uniform score critical classes and fair-arc orientations have different scaling by sqrt n. This is not uniform isomorphism classes or Hamilton count recovery.
