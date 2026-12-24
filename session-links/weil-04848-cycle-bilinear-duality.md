@@ -1,0 +1,2 @@
+# Even order bicycle obstruction
+S23 Fano line/point duality extends to C(K_n) and E/cuts. The invariant bilinear forms on C are edge dot and parity product, proven via tetrahedral face relations. Even n kills n−2 dimensions in every metric; odd n admits invariant self-duality. Mod-four rank drop for combined pairing. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/e047cb7fffc18784dc0035df77b1e103373a2ed2).
