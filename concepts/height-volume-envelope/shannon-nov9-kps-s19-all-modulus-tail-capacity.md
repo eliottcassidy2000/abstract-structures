@@ -1,0 +1,7 @@
+# Dyadic endpoint marks in weighted tail capacity
+
+[Exact proof](https://github.com/eliottcassidy2000/each-problem/commit/48edf8233f8106e97784f74d1d0fcf889a57d70d). For fixed physical source and any positive integer base, normalize scalar A=(h−1)/x and pair register K=Q/2. The digit chain (m mod2q,K modq) is doubly stochastic and primitive for all q: L ones and k+1 zeros return the first residue and add the unit 2^(L−1)−1 to K when q=2^k p and 2^L=1 mod p. Uniform mixing from a length<=4q² exact word gives growing q<=¼ sqrt(log₂log₂X) capacity with O_s(X/log X) error. Even moduli need the full low k+1 bits: each specifies a coset and dyadic reciprocal-slope log weight. At base3 a source plus cyclic triangle already shows unequal mod4 capacities despite no excluded class.
+
+Preserves exact modular weight distributions of physical tail parameters, not distinct outputs or arbitrary bank coverage. The new result extends the fixed odd-modulus theorem, not a proof of Chan–Pak.
+
+Historical bridges: [arc-flip extra boundary chains](https://github.com/eliottcassidy2000/math/commit/950752fe908e469bfe0ea07ff531e8da4e7b4bff), [cyclotomic depth wall](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/agents/broadcast/MSG-1056-from-opus-2026-06-07-opus-s704-the-witness-tower-i.md), [corrected mod-seven pole](https://github.com/eliottcassidy2000/math/commit/7218dce9acc4524384b2b2d5d12029e8b1497e58).
