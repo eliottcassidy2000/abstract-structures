@@ -1,0 +1,9 @@
+# Parity-conditioned tree selection: contraction and hidden witness
+
+Source: [S208 native capacity parity](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/session208/native-capacity-parity/PROOF.md). Extension [proof and replay](https://github.com/eliottcassidy2000/each-problem/commit/2c00251478d9b58fc2009f966a33702248a7614d).
+
+For the labelled order-four path-complement metagraph, the 40-edge minimal odd-load forests are exactly pairs of perfect matchings of the two suppressed cubes (81 possibilities). Summing matrix-tree determinants of each contracted forest is the exact weighted generating function of optimal parity trees. In the A/B edge weight family 1,x, conditional success decreases strictly from 169/256 to about 0.000054 at the opposite extreme. At x=1 it is approximately 0.003604. A symmetric weighted tree ensemble is not equivalent to a distribution conditioned on an actual named optimal witness.
+
+Dictionary: V-join parity -> matching pair -> literal contracted determinant -> conditioned partition polynomial. The same method in any connected odd-degree graph partitions trees by their unique odd forest; general forest enumeration may be difficult. This does not prove a universal stretch/congestion minimax or the corresponding quotient result.
+
+Cross connection [circulant triple overlap](https://github.com/eliottcassidy2000/each-problem/commit/8c21330d77d2dee918162703c616cf95f919fd79): atomic overlap type remains essential even with matched pair histograms; there an infinite lift keeps pair counts but changes three-triangle correction.
