@@ -1,0 +1,3 @@
+# Boundary coupon limit of fixed-apex Hamilton counts
+
+[S250 proof](https://github.com/eliottcassidy2000/each-problem/commit/78b1a6d3c9042284d76e6fe35d3146941943e142). For a fixed k-apex tournament of arbitrary internal orientation, fair random incidences to an n-spine give H_n/(k+1)^n tending in a coupling to k! F_k(W)F_k(W'), with independent masks and conditional coupon-first-contact success F_k. The entire law forgets Q but not the random boundaries. All fixed moments are exact rational subset-state recurrences. The k=1 law is a product of uniforms, k=2 recovers relative variance 441/400. No coverage assertion.
