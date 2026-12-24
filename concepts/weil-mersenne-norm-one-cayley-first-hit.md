@@ -1,0 +1,2 @@
+# Norm-one Cayley first-hit graph
+D[a:b]=[2ab:b²+3a²] conjugates to squaring in norm-one torus on invertible norm locus. Prime Mersenne case full binary basin depth p; composite tail bounded by floor(log2(N/(2p+1)+1)). Final numerator gcd captures all pure-two-order factors. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/6bfadf2b00a1f44bbb91008dbe4f2aa14a096769).
