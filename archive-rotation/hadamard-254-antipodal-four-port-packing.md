@@ -1,0 +1,2 @@
+# Antipodal projection to four/eight endpoint types
+A cyclic interval support projects through a half-turn to a binary word with forward equal colors, backward opposite. Prefix path-cover counts by four endpoint types suffice to count H and every directed Hamilton cycle. Add length parity (eight types) to close odd cycles and count the complete packing polynomial. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/355c8cd27055b3206b5cbd3aa4b9d90220e336c8)
