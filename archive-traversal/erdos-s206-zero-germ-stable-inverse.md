@@ -1,0 +1,2 @@
+# Zero-germ recovery of a finite integer speed set
+At reduced rational a/q, global min-distance cusp slope is minimum actual multiple of q. The denominator equals slope exactly for present speed. For max bound W, one low layer below 1/(2W−1) separates all centers; at 1/(4W) endpoint errors <1/(16W²) still recover membership. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/2ae4892a30f8d75bf9be4761bb8a5bb51ef761e6/lonely-runner/erdos-named-02392-s206-low-layer-stable-inverse.md)
