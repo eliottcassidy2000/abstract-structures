@@ -1,0 +1,7 @@
+# Fourth-prime context absorption is a derivative gate
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/f589d81f25a6f65534575053328d65c0ac0caff9); [S253](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session253_cross_problem_frontiers_20261111/SYNTHESIS.md); [S293 context factorial](https://github.com/eliottcassidy2000/math/blob/27582261bddbee11837cb1cb0249f67ad8a4a9cc/05-knowledge/results/session293_cycle_returns_20261113/control/MODULE_IDEAL.md); [S294 cubic criterion](https://github.com/eliottcassidy2000/math/blob/27582261bddbee11837cb1cb0249f67ad8a4a9cc/05-knowledge/results/session294_context_27_20261113/README.md).
+
+**Proved:** integer parity polynomial f with f(0)=0 has p^4 dividing gcd((k−1)! Delta^k f(0)) iff f(1..p)=0 modp^4 and f''(1..(p−1)/2)=0 modp. The latter under the former is equivalent to (x^p−x)^3 dividing f modulo p. This gives minimum degree 3p for monic physical packing polynomials, sharp in the abstract parity-polynomial class. For p=3 it is exactly three mod81 evaluations and one mod3 derivative. 4004 exact modular polynomial checks, including 404 passes, p=3,5,7,11. Actual order-nine realization not asserted.
+
+**Provenance correction:** the prior seven-state index16 and query Smith result was already in S253's integral proof; the S252 transfer is an independent recovery with explicit normalized basis and gluing. No priority claim. No positive Chan-Pak coverage.
