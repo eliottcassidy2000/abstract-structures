@@ -1,0 +1,2 @@
+# Weighted Burnside for equal regular stable cells
+Transfer233 Oct24 S50 [proof](https://github.com/eliottcassidy2000/each-problem/commit/aa54542a23b0ffce8025091789f30387036bd8f1). Stable two odd t-cells, low-shore r<t/2, crossing fixed matrix count F. Error sum t Σ F(fixα+fixβ−2)/|A||B| via marked pair orbit. Exact 7+7 sector E_s14 contribution 1,660,689,968 and 19,771,036 classes. Independent known E10=5508 control. Other stable partitions unresolved; not full a14.
