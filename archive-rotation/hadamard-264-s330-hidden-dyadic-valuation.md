@@ -1,0 +1,3 @@
+# Scalar and polynomial have different native precision
+
+Uniform dyadic transitive triangle inflation Q(z) has exact first coefficient valuation t+1 and H=Q(1) has valuation t+4 after subtracting 1 for t>=3. Ordered run Stirling counts and signed geometric baseline expose the three extra bits. https://github.com/eliottcassidy2000/each-problem/commit/9b5fe5b2e21e3371b9b94eb4f4f59786a2f87705. The order33 three-cycle defect is directly due to three distinct binary joints: pattern (1,1,1,0) alone varies by396, explaining 396r^6 weighted vertex traces, https://github.com/eliottcassidy2000/each-problem/commit/259fa65f15f08992d30a27360fff4ffeb4d75977.
