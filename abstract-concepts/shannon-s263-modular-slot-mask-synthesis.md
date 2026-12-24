@@ -1,0 +1,7 @@
+# Physical modular slot-mask synthesis
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/e5ddddeb482ea256df46376324d55b6f9f580f49) transferring [S263](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/00-navigation/S263.md), extending [S262](https://github.com/eliottcassidy2000/each-problem/commit/a77f75e3374c11c0e63710916f095f441657a111).
+
+Literal transitive-spine apex words with p ones in each of two residue classes modulo p-1 and one inverted residue pair emit h_d(a)=a^(d-1)-a^(-d-1). Cross-block contributions vanish mod p. For each j different from 0,±1, two character rows at 2 and 1±1/j are independent when p>=7; nonnegative repetitions solve the finite two-row problem, forcing Q_j=0 while H=1 mod p. Ordinal join gives exact mask ±1 on O(p^4) sites. Extreme-return wrapping gives strong transparent root of depth a on O(a p^4) sites. Together with p=2,5 seeds this covers all primes except 3 (method obstruction only). Modular slot filter is not an integer path-length equalizer.
+
+Lenses: [regular orbit versus dichromatic](https://github.com/eliottcassidy2000/math/commit/106182118af0e3ee4ec884d2a3c59f6081c05f6a), [block resonance](https://github.com/eliottcassidy2000/math/commit/61b9d6fe828056cd081623f6af8ca98fc40eb0bb), [autocorrelation peeling](https://github.com/eliottcassidy2000/math/commit/e9ca51ae9320a9ef01aae6c43f83dda7aff6065a).
