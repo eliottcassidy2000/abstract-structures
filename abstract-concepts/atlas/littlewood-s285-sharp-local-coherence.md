@@ -1,0 +1,3 @@
+# Sharp local defect to global potential error
+
+[S285 extension](https://github.com/eliottcassidy2000/each-problem/commit/a88423e962d35bf3371feeb989eeae406cac6182). Stellohedron on partial permutations; independent pentagon budget P, transport-square budget S. Exact worst scalar distance to flatness = P/5 at k=2, P+(k−5/2)S at k≥3. Proof difference constraints, matching of first-position swaps, six-swap braid exact integral filling (6 pentagons, 6k−15 squares). Connections S274 cycle basis, S272 finite-group holonomy, S280 Smith state, S285 stress period rank. Distinguish exact relations from quantitative stable closure; unitary bi-invariant loop bound also follows, not nonabelian minimax potential.
