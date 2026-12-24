@@ -1,0 +1,3 @@
+# Score-coded defect automorphisms
+
+[S248 proof](https://github.com/eliottcassidy2000/each-problem/commit/7c86edd5239755bb9d1e963c7791c6856cfbabc8). One reversed arc in a regular ternary lexicographic tower has unique ±1 score perturbations, so every new automorphism fixes both endpoints and preserves the old board upon undoing the flip. Full group equals the marked old stabilizer, a product of disjoint wreath subtrees. Common-prefix lengths classify the d defect isotypes at depth d. Directed star reversals are recoverable by their center and leaf score perturbations too; balanced reversals need another read.
