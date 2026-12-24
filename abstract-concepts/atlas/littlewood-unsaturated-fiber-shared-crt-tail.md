@@ -1,0 +1,5 @@
+# Unsaturated physical fiber: shared CRT tail and uniform prefix
+
+[S228 block](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session228_recursive_constructions_20261108/unsaturated_module/PROOF.md). [Extension](https://github.com/eliottcassidy2000/each-problem/commit/b44857c9b75c37f740091338f6f667ef712df26f).
+
+The H19,Q256 module creates 2^t distinct strong counts with common sidecar. Telescoping ratio 512/19 removes apparent denominator 493=17*29. For m=19^k5^a m0, gcd(m0,95)=1, M=5^max(a−1,0)m0, exact eventual support is 2^k M (k>=1), 2M (k=0,a>=1), M otherwise. Final k bits detect 19-adic valuations; final bit also controls 5. Remaining normalized weight clock has a repeating unit step and exponentially approaches uniform on compatible coset at fixed m. Every count avoids 19; half are divisible by5 only t=1,2 mod5. No prime claim. Related S223 two-J valuation mixture, S225 shared branch, S219 prime-order guard, S227 factorial observer, S226 modular opacity. Distinguish finite local CRT completeness from absolute-height attainment.
