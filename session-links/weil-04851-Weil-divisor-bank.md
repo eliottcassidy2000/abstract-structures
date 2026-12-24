@@ -1,0 +1,2 @@
+# Hyperbolic Weil invariant bank
+Finite Fourier → SL2 gcd orbit classes → τ(h) isotropic selfdual indicator basis; point (d,h/d) uniquely reads coefficient d. Pairing Gram instead introduces integral Smith debt from intersections. Local h=p^a invariant factors 1,p²−1,p^a(p²−1) repeated a−1; global tensor. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/556ff7c6499f390003775f4551398ac67ba5f072).
