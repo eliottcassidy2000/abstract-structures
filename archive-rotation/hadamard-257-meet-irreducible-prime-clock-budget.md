@@ -1,0 +1,2 @@
+# Optimal native guard resources
+A finite intersection-closed family has M proper meet-irreducibles of width W. Minimum squarefree prime clocks M; arbitrary-power prime clocks W and total maximum exponent M attained simultaneously by a minimum chain cover. Guard-faithful shields are principal filters. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/2632b529c0b8c91e0467ffb4167806bd6fc7752a)
