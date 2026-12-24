@@ -1,0 +1,2 @@
+# Minimal paired-exterior rigidity
+Any even faithful commuting square-zero n-carrier in Λ^(2n), characteristic ≠2, has decomposable degree2 leading forms with independent 2-planes. Write y=a+θb+ηc+θηd; square zero implies ad=bc, so nonlinear odd coordinate change simultaneously straightens all factors. Named finite-field count |GL₂ₙ|/|SL₂|ⁿ·q^[n(3·2^(2n−3)−4n+3)] for n≥2. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/d713b45ac8db761be603d29c3665d83771f8572b). S37 hard exclusion, S35 volume, S34 associator; Hardy/Lagrange representative gate analogy only.
