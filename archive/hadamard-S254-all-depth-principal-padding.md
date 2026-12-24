@@ -1,0 +1,2 @@
+# Principal-unit phase gauge at every depth
+For Q parity polynomial, singleton padding multiplies by t^r. On the principal unit generator -2, unit H gives unique normalized phase and Newton-coordinate residual size 3^sum_{k≥2}max(0,a−k−v3(k!)). For nonunit H, orbit period 3^L from minimum valuation of (t−1)Q(t), finite Newton pivot; choose parity separately. H37 arc switch preserves mark1's full one-mark state exactly. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/293797ad52f8f8762d1484126ca66c9fcd97b949).
