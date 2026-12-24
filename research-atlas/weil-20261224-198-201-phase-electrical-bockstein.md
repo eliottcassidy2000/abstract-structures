@@ -1,0 +1,7 @@
+# Native phase, all-contact covariance, dyadic Bockstein, permanent credit
+
+[S18](https://github.com/eliottcassidy2000/each-problem/commit/58f71fdc5409fa40d866fd1fe015010ba3b915bf): J(s)=2s+1 interleaves inverse branches, same target and clock+1; logarithmic unit-error propagator of geometric prefixes keeps the old/new baseline. The many short chains remain unpaid.
+[S19](https://github.com/eliottcassidy2000/each-problem/commit/29693b12d793bc0dfaf63f838983691a5b08d9fa): exact full-contact covariance cone in every dimension, two extreme pairs sufficient; conductance and grounded determinant explicit. Continuous optimum does not prove integer orbit hit.
+[S20](https://github.com/eliottcassidy2000/each-problem/commit/84e3b3d26c8026d7a8cf84e15e311d040196bdc1): Bockstein detects mod4 liftability of blue kernel; odd-blue component local Schur elimination. Actual n7 reflection-paired metagraph 2-primary (Z/2)^192 × (Z/4)^3, no all-order recurrence.
+[S21](https://github.com/eliottcassidy2000/each-problem/commit/09f9c0d4cba4702f55c39053c4b32b577d328b8f): physical fixed-frontier credit capacity sharp1189 at any N>=4096 by normalized event-order/tie stabilization; at most453 distinct negative pair addresses. Original energy unchanged.
+The shared constraint is a named finite certificate with a precise lift: phase errors, inverse Laplacian, integral modular root, or event threshold. Uniform Collatz annulus, global metagraph wiring/LRC remain open.
