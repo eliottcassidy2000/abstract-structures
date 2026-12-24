@@ -1,0 +1,5 @@
+# Clock-aware vs clockless finite Collatz survival observer
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/blob/98c0400b0a08473663789196bff8f068fe27fc90/collatz/littlewood-s306-clockless-quadratic-survivor-memory.md); [S306](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session306_relative_isolators_20261113/COLLATZ_LANGUAGE.md).
+
+p=log2/log3, C=ceil(pN), exact clock-aware width C−ceil(pC)+2. Clockless: lower convergent C_q/q<p, K<q, horizon N=q+K. Every safe (k,s), 0≤k≤K, ceil(pk)≤s≤min(k,C_q) distinguishable by suffix (q−k,C_q−s) ones-first, final deficit δ+ε between any two surpluses. K≈(1+p)q/2 gives ≥p(1−p)/(2(3+p)) N²+o(N²) on infinite horizons, matches O(N²) order. N880 exact lower 25059 vs clock width207, checked via integer powers. Links S305 affine state compression, S297 physical queries, S295 continuation kernel, Farey/Zeckendorf staircase. Not Collatz convergence, no all-horizon sharp DFA complexity claim.
