@@ -1,0 +1,5 @@
+# Feedback-type interleaving and replica Poisson limits
+
+A same-apex-neighborhood class U of size t need not be a module. In a strong actual tournament, either one two-apex triangle contains the whole class as clones, or its prefix/suffix one-apex triangle witnesses cover U. Distinct witnesses give disjoint cycle packings; a shared witness gives odd cycles through both apices and arbitrary even subsets of U. In all cases H>=2^t+1, the exact sharp local cutoff. A sparse reachability certificate of the feedback set retains O(k) physical triangle suppliers.
+
+For the archived fixed-feedback random boundary U_k, two independent assignment streams share J first-hit bit requests. Its exact pgf is Σ_j C(k,j)(z−1)^j/(2k+1)_j. For q streams, total collisions converge Poisson(q(q−1)/4) as k→∞ and triple overlaps vanish. Hence E(2^k U_k)^q→exp(q(q−1)/4), and the two-boundary normalized Hamilton moment limit is exp(q(q−1)/2). Lognormal moments are indeterminate; this is not a distributional lognormal theorem. [Proof and three archive roots](https://github.com/eliottcassidy2000/each-problem/commit/5abe0d03946f5853887c41cd9dff8b6d360bf81b).
