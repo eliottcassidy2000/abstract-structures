@@ -1,0 +1,3 @@
+# Sturm strata are count-law signals, not independence tests
+
+Real-rooted nonnegative PGF means the law is Poisson-binomial; actual named Bernoulli variables can be dependent with the identical count law. Exact integer Sturm variations stratify physical sector histograms without numerical root tolerances. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/774d7f71e2bcf649a5ccae7f5d0ddf24179d83e7).
