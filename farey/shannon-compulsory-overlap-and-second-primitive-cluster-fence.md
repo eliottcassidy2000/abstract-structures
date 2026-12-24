@@ -1,0 +1,7 @@
+# Compulsory overlaps and moving-cluster primitives
+
+[Exact proof and replay](https://github.com/eliottcassidy2000/each-problem/commit/588923c0454b713ddb0cc49916694c64f01be909): four-phase shared fast-offset problem with all integer gaps>=3 has maximum 5251/8820 uniquely at (3,15,3). The worst triple (3,3) cannot be greedily extended to maximize four observers. Independent [peer global proof](https://github.com/eliottcassidy2000/math/commit/396ca2c22d406d3dda7e6228cae54ff5548081c3) agrees. 
+
+Mechanism: pointwise subtract nonconsecutive pair overlap whenever all intervening arcs are forced to cover that point; this improves a Bonferroni proxy without assuming independence. One isolated moving arc requires a primitive of the centered arc indicator; two translating interval clusters require the periodic second primitive of delta-minus-uniform and its bounded third antiderivative. Their common phase stays named. This gives explicit all-gap cutoffs and can be adapted to larger numbers of intervals. Preserves the sharp fixed-gap limiting local measure, not global lonely existence. 
+
+Three lenses: [overlap decomposition](https://github.com/eliottcassidy2000/math/commit/11f2dd247d88f6cf32811868cdae25e16e9c97ff), [literal reflection involution](https://github.com/eliottcassidy2000/math/commit/dc83d63867764a4c73032bc65eb4bf67ef2ab7ac), [band-edge margin](https://github.com/eliottcassidy2000/math/commit/6a0445a255f955be5c30b3448a15631f900bdb57).
