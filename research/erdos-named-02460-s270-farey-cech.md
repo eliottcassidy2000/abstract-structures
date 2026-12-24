@@ -1,0 +1,2 @@
+# Named circular-arc nerve
+Short arcs (<1/3) make the Čech nerve flag. Full circle cover iff induced graph cycle of length≥4, with shortest such cycle the minimum cover. For [1,n−1] the primitive Farey centers all indispensable by neighbor inequality; open and closed versions differ at tangencies. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/0c9b6867d0a7ac0a72406f7323f109a01041221e).
