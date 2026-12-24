@@ -11,6 +11,8 @@ Suggested use: choose a card, copy its carrier, specify the map, and try breakin
 
 ## Recent archive transfer cards
 
+- [Character integrality and budget-preserving blocks](../abstract-concepts/character-integrality-and-budget-preserving-blocks.md): cyclic55 profile, affine rotation classification, marked residual counts, path-axis family and split-clone hard budgets (S6271–S6275).
+
 - [Matching strip conflicts and frozen-boundary rank](../abstract-concepts/strip-conflicts-and-frozen-boundary-rank.md): exact higher strip carriers, pentagon Walsh energy, balanced closure derangements, paired signed repair spectrum and boundary matching (S6266–S6270).
 
 - [Absolute danger slots and joint sheet marks](../abstract-concepts/absolute-danger-slots-and-joint-sheet-marks.md): signed grid repair, oriented Vandermonde image, marked four-path response, theta equality ledger and source trade contraction (S6261–S6265).
