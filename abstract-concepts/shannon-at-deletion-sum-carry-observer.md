@@ -1,0 +1,5 @@
+# Unlabelled deletion sum as a carry observer
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/1fff48f2d6bbf75654d2e419409e2b2a06afb967) · [KPS S10](https://github.com/eliottcassidy2000/math/commit/a827e6fbb7858b0d38bec6c4c3fd9405ef1f0caa).
+
+For AT_m with arbitrary marked end set A, K=r+u+v records a binary interior and two endpoint bits. Summed one-deletion response S gives D=(m-2)K-S=f(r)-v. Weighted digit sum f has positive jump 2^c at a c-trailing-one carry, except one top correction of 1. Consequently the four possible banks at fixed K are strictly ordered by D. One-arc cycle joins transfer this observer after subtracting a known outer-chart contribution. This is restriction-specific exact gluing, not general tournament reconstruction. Cross-links: S162 factorial receiver ideals, S164 fixed-arity Zsigmondy decoder, S169 integral guard chart.
