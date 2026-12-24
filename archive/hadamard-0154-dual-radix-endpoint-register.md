@@ -1,0 +1,3 @@
+# Opposite-end observation and conditional phase register
+Near-transitive endpoint selector weights are binary for the endpoint and 2^(m+1−i)+2^i3^(m−i)−[i=1] for its root-cover response. High bits select normalized endpoint; low bits select normalized response. Independent limits, but a common marked congruence at 3 survives: every three consecutive middle vectors span the full odd-adic pair except this index-three shore.
+https://github.com/eliottcassidy2000/each-problem/commit/d8ab44b5a53bb483f6175537bc0da81a8c8029d4
