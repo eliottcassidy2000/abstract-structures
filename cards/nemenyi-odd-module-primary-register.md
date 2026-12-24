@@ -1,0 +1,9 @@
+# Odd-module primary register (tournament / Selmer / parity grammar)
+
+For a tournament substitution B[T_i], a row-zero binary orientation matrix has two invariant layers: the blocks' zero-sum vectors and their constant vectors. Even-size constant blocks lie in both, act by scalars 0 or 1, and disappear from the Phi(X)=X²+X+1 primary part. The remaining constant layer is the base tournament restricted to odd-size blocks. Every Phi^r nullity is exactly the sum of the internal Phi^r nullities and that induced odd quotient's nullity. This is an all-depth statement for arbitrary substitution, not just ordered joins.
+
+**Translation.** In ordinary ordinal/C3 grammar, the primary kernel dimension is twice the number of ternary cyclic nodes whose three children have odd sizes. The even child suppresses the outer contribution while retaining the internal ones. This links odd/even tournament metagraphs, recursive ternary geometry, binary module parity, and the Monsky pure 2-Selmer model. Higher matrix primary depth isn't a higher Selmer group, and arbitrary switching needn't preserve this formula for the underlying unswitched grammar.
+
+**Use.** Keep parity of each block, its internal kernel polynomial, and the named odd quotient. Never infer the arithmetic register from the total number of directed triangles. For ordinal joins the older direct polynomial-matrix identity is stronger; this card supplies the general nonordinal extension.
+
+[Detailed proof and 7,000 checks](https://github.com/eliottcassidy2000/each-problem/blob/ca4836eea56783ba08f9a90abf99df92d1fd5049/birch-swinnerton-dyer/nemenyi-kps-s30-monsky-primary-substitution-law.md). Archive roots: S312 cluster charts, KPS S30, October 13 BSD component recursion.
