@@ -1,0 +1,3 @@
+# Raw diagonal defects and octahedral intervals
+A deleted diagonal in an otherwise comparable square-grid prism is not an innocent reachability shortcut. Distinct primes p,q give an induced octahedron with opposite pairs {p,q}, {p²q,pq²}, {pq,p²q²}; a named triangle separates its integral H₂ class until the nonsquare cone at twice its maximum arrives. All such intervals split simultaneously, and reachability completion kills them immediately. [Proof in each-problem](https://github.com/eliottcassidy2000/each-problem/commit/39ba42692bfc8850de4fc86d52514c4362be26e6).
+Transfer S259; compare S167 unary divisor grids, S173 rigid collision placements, S146 exterior context basis. Raw graph flag homology is not tournament path homology.
