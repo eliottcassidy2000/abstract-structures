@@ -1,0 +1,3 @@
+# Port-restricted l1 metric gluing
+
+Complete bipartite blocks need not embed their entire metric. If attachments lie in one shore, a star map preserves all relevant distances; if both shores have anchors, square embedding works precisely when each shore has <=1 anchor or <=2 sites. Hypermetric K3,2 rules out the other port types. Glued optimum crossing-graph metric exact on every bad edge gives beta<=N²/25 by cuts plus independent neighborhoods. https://github.com/eliottcassidy2000/each-problem/commit/0d8269e573eb2707841184a652173d3b8b55863e
