@@ -1,0 +1,3 @@
+# Two-root Fermat grammar ↔ exact reset-block pressure
+
+[Proof/replay](https://github.com/eliottcassidy2000/each-problem/commit/c9b54c251d52734bc8fa41fd41a13067e354c5cb). For prime or 7p targets no consecutive resets after count>1. At reset L/H=1,h/H≤1/3. Normalize starting (H,L,h)=(3,3,1), exact growth per complete block, tail lower bound (8/9)2^j_last∏2^(j_i+1). At s=6/7 finite integer upper-rounded 775 short blocks pressure .806574, longer tail <.182, omitted exponents <1e−6. Total<1, finite-seed grammar supplies O(X^(6/7)) eligible counts. S329 reset barrier, S328 same-root seam order, S322 smooth-register entropy. No ambient prime spectrum exclusion or Chan–Pak proof.
