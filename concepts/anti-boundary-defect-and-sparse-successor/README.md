@@ -1,0 +1,3 @@
+# Anti-boundary defect and sparse successor
+
+At first odd excess the three-state carry anti-trace is dominated at large radix by a one-excursion token. Minimize twisted equal-neighbor defects; even lengths retain one seam and odd lengths none. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/add1ccc5134bc3b0b277a2328d98c0929b98792f). For decimal clean runs, list one possible reduced numerator per short cylinder and retain multiplication by ten as a partial successor; components have exact run lengths. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/73b280cedf5ce7b57ae3932cce56e6f8426a86cb). Both constructions rely on the actual boundary state, not occupancy totals.
