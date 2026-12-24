@@ -1,0 +1,2 @@
+# Ideal with signed residue support
+For primitive n=N−1 speeds with no multiples of N, every occupied-divisor ideal and nonempty boundary unit-residue support are jointly realizable by CRT. Empty support needs two prime divisors of N occupied and compatible nonunit lifts of each unit maximal divisor. This is literal common-object compatibility. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/8424622a67107a555109d9c2ada3aa8190abbf66/lonely-runner/erdos-named-02389-s203-joint-boundary-clock.md)
