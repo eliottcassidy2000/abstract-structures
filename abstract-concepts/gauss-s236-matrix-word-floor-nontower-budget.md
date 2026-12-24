@@ -1,0 +1,3 @@
+# Matrix-word floor and non-tower budget: cross-index
+
+[Full proof and replay](https://github.com/eliottcassidy2000/each-problem/commit/1edc44f3c36f3603bebc0346ee2b5e6a47c023c7), source THM-5080 / S236. Keywords: entrywise dominance, exact fixed-length minimum, common positive functional, sharp non-tower growth tax, near-tower word sparsity. [Source invariant cones](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session236_chanpak_offsets_orbits_20261109/orbit/PROOF.md) are the finite certificate. All claims concern fifteen ternary port matrices, not binary Hamilton coverage.
