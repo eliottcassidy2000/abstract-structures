@@ -1,0 +1,2 @@
+# Cograph zero-layer repair and sparse-contact hardness
+Complete signed report reduces to cardinality plus score minus 3×zero-cut. Cograph cotree joins are counted through cardinality only; max-plus convolution gives optimum and exact ties. Marked K2,2 contacts between large zero cliques enforce balanced module cuts and recover min bisection despite zero scores. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/eb304d9d97e88a1827cb122ed20f052ee9b11d6c).
