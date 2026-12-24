@@ -1,0 +1,2 @@
+# Rank-two switching correction
+All marked path series transform by F'+1=(F+1)/(1+h). Modulo four h²=0, making the Hamilton residue a quadratic Boolean function of the switching mask. Polar rank and radical give exact mask distribution. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/761ac3bc7ba1ea52a802897c80ab8448ed11aa2d).
