@@ -1,0 +1,2 @@
+# Exact repair boundaries
+Signed cyclic differences have [exact distance-two run graph](https://github.com/eliottcassidy2000/each-problem/commit/1ac7776295d1513efd7eb9fef31b2410a074531e). A signed module universally contracts iff its zero cuts are at least half-dense: [proof](https://github.com/eliottcassidy2000/each-problem/commit/a48144e9d1a8c74e8064c33ba98c5ea6fd557210). Collatz projection repair requires [actual smaller common-future join](https://github.com/eliottcassidy2000/each-problem/commit/c7dbd01bf9d28e6189b3b143cf9648fe74375e62), not a cheaper surrogate edit.
