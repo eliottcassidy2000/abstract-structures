@@ -1,0 +1,3 @@
+# Parity-upset forest compiler
+A unique hub of degree r, with even arms and at most one odd arm, adds excess 2^r+t on 2r+2+t vertices. Local co-even forest components of distinct hub degrees glue globally; matching padding is free. Exact excess ceiling at order n is 2^floor(n/2)-2+n mod2. Binary deficit compilation costs O(log² e), preserving the parity shore.
+https://github.com/eliottcassidy2000/each-problem/commit/75dc49e572d7698c5e74e7552d7c90da227b0163
