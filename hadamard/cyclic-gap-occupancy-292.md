@@ -1,0 +1,2 @@
+# Cyclic gap occupancy
+Largest gap of k occupied starts is exact equal-depth full coverage time. Positive bounded compositions and surjective agent assignments combine without independence on overlapping sites. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/6b9aa9f5e781b0f8592900feb0ddd1f4f4716be9).
