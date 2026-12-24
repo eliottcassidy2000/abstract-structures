@@ -1,0 +1,2 @@
+# Monotone graph census and type-information barrier
+Known sharp domination order floor lets arbitrary connected bipartite counts below1125 be searched from all spanning trees, pruning edges once count threshold exceeded. Exact result four arbitrary-order exceptions 7,13,21,43 and connected-only55. For generic prime counts ≤X, bounded false-twin types cannot suffice; almost all have no witness with t≤(2−eps)sqrt(log₂X). [Proof](https://github.com/eliottcassidy2000/each-problem/commit/a2e0ca1a8ff8106557806a0e2692aad366050ef4).
