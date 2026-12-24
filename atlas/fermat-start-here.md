@@ -11,6 +11,8 @@ Suggested use: choose a card, copy its carrier, specify the map, and try breakin
 
 ## Recent archive transfer cards
 
+- [First-hit slack, spherical cap and Euler valuation](../abstract-concepts/first-hit-slack-spherical-cap-and-euler-valuation.md): balanced-cycle denominator floor, exact near-optimal word support, acute spherical three-coloring and Euler matching dyadic price.
+
 - [Center weights, second carries and triple tags](../abstract-concepts/center-weights-second-carries-and-triple-tags.md): 15-center tilting, lattice-gap perfect midpoint, six-site obstructions, second carry and finite-field labelled readout.
 
 - [Named erasures, asymmetric endpoints and prime masks](../abstract-concepts/named-erasures-asymmetric-endpoints-and-prime-masks.md): 56-row recovery, 71-cycle packing, projective parity, rational-period sieve and robust ordered-root probes.
