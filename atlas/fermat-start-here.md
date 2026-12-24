@@ -11,6 +11,8 @@ Suggested use: choose a card, copy its carrier, specify the map, and try breakin
 
 ## Recent archive transfer cards
 
+- [Independent ports, carry residues, forest gcds](../abstract-concepts/independent-ports-carry-residue-forest-gcd.md): modular Mallows cluster criterion, truncated plane affine automorphisms, four-state gcd lanes, attachment forest and four-leaf coprime fan.
+
 - [LCM faces, order-three glue and carry covariance](../abstract-concepts/lcm-faces-order-three-glue-carry-covariance.md): degree compatibility, mixed integral order-three fixed phases, planarization, carry determinant and odd-base divisor chart; variable-middle observer.
 
 - [Submask chains, odd seams, glued clocks and excess](../abstract-concepts/submask-chains-odd-seams-glued-clock-excess.md): path parity census, mixed log response, local periodic Smith exponents, ribbon runs and all-exponent excess-two subclass.
