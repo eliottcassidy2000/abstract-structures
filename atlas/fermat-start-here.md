@@ -11,6 +11,8 @@ Suggested use: choose a card, copy its carrier, specify the map, and try breakin
 
 ## Recent archive transfer cards
 
+- [Named boundaries, Pell clocks, primitive moments and switch-bank capacity (S6176–6180)](../abstract-concepts/named-boundary-pell-clock-and-primitive-moment-tariffs.md)
+
 - [Cube unmatched budget and Clebsch integral seam (S6171–6175)](../abstract-concepts/cube-unmatched-budget-and-clebsch-integral-seam.md)
 
 - [Port rigidity, rounded subsets, factorial tariffs and signed clocks (S6166–6170)](../abstract-concepts/port-rigidity-rounded-subsets-factorial-tariffs-and-signed-clocks.md)
