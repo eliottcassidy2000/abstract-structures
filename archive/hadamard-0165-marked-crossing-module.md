@@ -1,0 +1,2 @@
+# Marked-crossing module and strict enlargement
+Any disjoint directed paths shuffle preserving their named orders. For a module B and remainder R, each Hamilton path has 1+# X-to-Y turns insertion slots. A marked crossing therefore purchases H(B)+F2(B) beyond the product floor. A proper induced strong subobject of a strong tournament has strictly fewer Hamilton paths. This closes all-order order77 minimum. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/5f23972ec25e27774451889fcb085b5b3061f849)
