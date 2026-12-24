@@ -1,0 +1,5 @@
+# Two-hole atom-length Ferrers staircase
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/blob/fa225e8ede07bd9b0220cfe75ceeb14a87b6d6a4/chan-pak/littlewood-s299-two-hole-atom-length-ferrers.md); [source S299](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session299_three_and_two_holes_20261113/README.md).
+
+Candidate odds monoid excluding 7,21. n=7^e3^uU, v=Ω(U). For z copies of 63, length interval u+v−z+[ceil(max(0,e−z−v)/3),floor((e−z)/2)], z≤min(e,⌊u/2⌋). Exact gaps 1,2,3. Gap2 iff (v1,e≥2,u≥2(e−1)) or (v0,e≥4,u≥2(e−3)); gap3 iff v0,e≥2,u≥2e. Additive prime weights w7=1/2, others1 price atom lengths, elasticity exactly 5/2, realized physical known count relation 63^(2k)=49^k3^(4k), length2k vs5k. 16,848 exact exponent controls. Candidate atom counts not unrestricted actual spectrum; local root return not ordinal factorization. Roots S298 Apéry, S297 divisor clock, S289 ordinal pressure, degree2/3 3→5 resource echo.
