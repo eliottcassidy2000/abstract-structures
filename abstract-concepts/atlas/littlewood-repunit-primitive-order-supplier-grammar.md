@@ -1,0 +1,5 @@
+# Repunit length from atomic plus-order guards
+
+Source: [Opus S86, THM-4940](https://github.com/eliottcassidy2000/math/blob/9d3191377ce0fe9a0361fc92ced259755e2397e5/01-canon/theorems/THM-4940-odd-cycle-packing-counts-in-every-base.md). Extension: [proof and exact checks](https://github.com/eliottcassidy2000/each-problem/commit/c07950ceba3ecc74ac1206a1c8c484d0d7e9fe85).
+
+Names: repunit, Zsigmondy, multiplicative order, SCC supplier, single-back-edge tournament, dyadic refinement, Mersenne and Fermat monoids. Each factor b^d+1 has only even-order prime divisors relative to b; odd refinement of a repunit introduces an odd-order divisor. Only dyadic lengths are possible in this generator grammar. In base 2^r the endpoint reversal D_m gives 1+2^(r+m−3), and the unique supplier list at length 2^s is m_j=3+r(2^j−1). The order is 3s+r(2^s−1−s) and minimum-order restricted classes s!, padding multiplies by binomial(h+s,s). Cross-index S218 repunit Smith, S219 signed multiplicative relations, S51 Fibonacci fans, S224 ordered core histogram. This does not constrain unrestricted attainment or establish Chan–Pak.
