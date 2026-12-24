@@ -1,0 +1,5 @@
+# SCC peel gives real and dyadic price of a plane seam
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/830c96d545420be52931ade0fb50926852c7aa27) · [historical KPS S11](https://github.com/eliottcassidy2000/math/commit/e63062ab45e47a64f588194c3f04b689a516be00).
+
+Both ports outside initial SCC iff plane S=0 is invariant. Peel all components before earliest port, A; remainder B. Exact 2x2 transfer D_G=diag(h(A),C(A))D_B, C ordered two-slot covers including empty. For s singleton and c other SCCs, real lower ratio R'/H'≥C/h≥2^s4^c, row and determinant valuation≥s+2c. C3 and singleton realize the dyadic price sharply even with nonsingular remainder C3. R'=2 mod4 exactly if A is one singleton and S_z(B) odd. This jointly filters the real slope and parity charts before enumeration. Links S166 integral reflection, S159 interval slot gas, S164 primitive guard. Restricted seam bank, not spectrum proof.
