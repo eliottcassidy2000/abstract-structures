@@ -1,0 +1,3 @@
+# Upper/lower matching and named-slot transfer
+https://github.com/eliottcassidy2000/each-problem/commit/9110b2979d2579fb02accc6452692893e460abaa
+After upward endpoint shores separate, a core permutation has k upward crossings and t illegal downward ones. Middle assignments to k+1 slots hitting t named positions give exact inclusion-exclusion powers; matching number fixes dominant base and weighted rook count its coefficient. Strict growth for all separated depths. Euclid's fixed-gap square-root obstruction is complementary: exact counts require both matching/slot register and arithmetic baseline, not just modular reach.
