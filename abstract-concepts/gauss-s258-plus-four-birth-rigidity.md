@@ -1,0 +1,3 @@
+# One-birth plus-four rigidity
+
+[S258 proof](https://github.com/eliottcassidy2000/each-problem/commit/828181dcfcf46af442733396ffac074c74f827fc). A positive capacity-two cut has precisely one or two original outgoing crossings. Two force transitive shores with adjacent corner arrows and H=1. One crossing makes every even crossing path an odd/odd or even/even shore product; transitive endpoint deletions force at most two odd rooted paths, giving exactly two intersecting odd cycles and H=5. Thus one-vertex +4 occurs only 1→5 or 5→9, all orders, no appeal to forbidden H7. Not an obstruction to multiple additions or edge reversals.
