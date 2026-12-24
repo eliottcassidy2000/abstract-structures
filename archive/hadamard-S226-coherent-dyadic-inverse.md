@@ -1,0 +1,3 @@
+# A coherent contracting row and its extra parity bit
+https://github.com/eliottcassidy2000/each-problem/commit/e2a9dd1fde845f18076a252b6ec5301722a314a6
+Fixed determinant−8 graft has a unique even 2-adic eigenvalue lambda with valuation3. Primitive row ell(lambda) gives exact image kernel mod8^j; Smith=(1,1,1,8^j). The physical parity-affine lattice needs exactly one additional bit at the deepest inverse. Irreducibility of degree4 characteristic polynomial and resultant bound make inverse depth finite for nonzero integer state.
