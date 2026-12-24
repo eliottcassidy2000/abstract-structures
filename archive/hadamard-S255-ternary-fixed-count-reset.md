@@ -1,0 +1,2 @@
+# Named triple phase cancellation → exact finite reset
+At positive ternary Fourier grade j, repeated old eigenvalues have three equal-destination phases summing zero. Thus weighted parity bus mod3^a has minimal polynomial (X−(1+u))(X^(2*3^(a−1))−1). At one even clock, every nonzero odd-count word ensemble has the same final distribution from every initial residue. This is independent-word averaging, not deterministic Collatz. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/15941b205f8513dc64c3d38bae5055b36256933f).
