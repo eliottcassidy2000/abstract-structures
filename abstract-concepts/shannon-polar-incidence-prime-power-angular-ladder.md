@@ -1,0 +1,5 @@
+# Projective polar incidence angular ladder at p^k
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/ca75d04f9af5d527a7f5363ead82a80e13ed3df1) · [historical Opus S73](https://github.com/eliottcassidy2000/math/commit/4884563b3211a656f42c36d640ad65b29af31ccc).
+
+Primitive projective vectors over Z/p^k, symmetric unimodular form J: two distinct polar lines have p^d common points where d is their common projective reduction depth. Hence B²=E0+Σ(p^j−p^(j−1))E_j+p^k I. New depth-i wavelet singular value p^(k−i/2), exact angular correction to uniform zero incidence at every prime power. For physical Lorentz join banks first split radial valuations, then condition directions; height-window sampling is a different joint law. Explicit order≤6 banks verify mod3,5,7 correction can have either sign. Cross-links S173 projective line clock, S166 reflection lattice, S165 Plancherel cutoff, Hardy subgroup-fold ladder.
