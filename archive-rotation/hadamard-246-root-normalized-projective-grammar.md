@@ -1,0 +1,2 @@
+# Root-normalized projective grammar
+A named root gauges a tournament determinant-sign chart uniquely into affine form, with c_ij=b_ri b_ij b_rj. In ternary residue geometry the exact grammar is SEQ(singleton or C3[chart,chart,chart]); the golden critical point t satisfies t(1+t)=1. Canonically distinguish switch lifts from chart coordinates. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/0bee7a08e933e923a39a54a8cc550358a8c1e46b)
