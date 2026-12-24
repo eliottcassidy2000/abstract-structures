@@ -1,0 +1,2 @@
+# Exact conditional flux information
+A linear endpoint-sign sum and closed triangle quadratic form have zero ordinary covariance but negative covariance with the centered square. Conditioning on the endpoint sum yields exact second and fourth distinct-sign moments and separates endpoint/mixed/interior variance. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/4697b71ffae288748f322abcc749543ea7590ce0)
