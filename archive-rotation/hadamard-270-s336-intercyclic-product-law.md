@@ -1,0 +1,3 @@
+# Exact extrema versus uniform-class bulk
+
+Intercyclic one-hub H is a weighted inversion sum; balanced monotone descent maximizes and endpoint-minimized increasing interior minimizes. Hub-free converse B classes alone are global max yet exponentially rare. Under uniform classes H/2^(n−3) has product U[1,2]^2 law with O(2^(-n/2)) Kolmogorov error. https://github.com/eliottcassidy2000/each-problem/commit/0a94723892bb556c42dfe97885e568c6aaddb264. Exact physical unweighted prime-power phase hub minimum phi(q); weighted labels reduce to p−1: https://github.com/eliottcassidy2000/each-problem/commit/681c23aa798df3e53543f23e160eefc9048a3aad.
