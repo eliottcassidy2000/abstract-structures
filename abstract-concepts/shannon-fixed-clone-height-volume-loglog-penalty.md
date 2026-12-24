@@ -1,0 +1,5 @@
+# Fixed clone library log-log size penalty
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/450f9f40c65ff8cdaba71bb3866342721fdc41a4) · [historical S175](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session175_tournament_spectrum_20261104/clone_obstruction/PROOF.md).
+
+For fixed strong template q, transitive module sizes r_i, n=sum, s=min; repeat actual Hamilton cycle s times, pin s! vertices into each of s slots, giving H≥exp(n(log s−1)). H≤n^n. Thus n0 log n0=log X contains all tuples with sum≤n0; extra imbalanced boundary shells sum O(n0^q/log n0). Full representation count n0^q/q! with that error, giving universal q loglog(log X)/log(log X) correction to (log X/loglog X)^q/q!. Uniform feasible parameter law TV to simplex O(1/log n0). Counts representations not distinct values. Improves finite clone library bound by loglog factor per dimension. Links S79 joint gap matching, S165 growing slots, S78 joint real selection.
