@@ -1,0 +1,3 @@
+# Runs rather than deleted vertices price endpoint factors
+https://github.com/eliottcassidy2000/each-problem/commit/a6a77d76b93b5236177f41fcd288094a9b3c3ed4
+For k path bins and c maximal root runs, deletion SCCs contribute unrestricted Q_i(s), s≤k+c, except at most2c marked boundary blocks. Their gcd valuations survive after removing largest2c. Symmetry group order is a universal divisor. Cyclic triangles give sharp 3^max(t−2c,0) for any r≥c, via contiguous transitive root modules and separators.
