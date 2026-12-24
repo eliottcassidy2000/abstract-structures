@@ -1,0 +1,2 @@
+# Cooper binary/base9 exceptional-set intersection
+Transfer236 Oct24 S53 [proof](https://github.com/eliottcassidy2000/each-problem/commit/4bc4f775b74cc3150237da3aa5541b7b20b43db0). 2 primitive modulo9^r, nonzero low-digit candidate 2(r+1)3^(r−1) per P_r=6·9^(r−1), units2·3^(r−1). Count exponents ≤J O(√J logJ) respectively O(√J). c(2^j)=18 mod36 for density-one j. Exact 40-digit period lift eliminates every j≤10^12 except0,1,2,7,13, full small-word verification. Finite exclusion only. Compare marked 27 descent cylinder, Cartier rank and Paley sign without identifying them.
