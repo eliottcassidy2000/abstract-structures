@@ -1,0 +1,9 @@
+# Shifted arithmetic comb, optimized parent DAG, and sharp window activation
+
+[S72](https://github.com/eliottcassidy2000/each-problem/commit/50792f9b9a1ac2ad6b840b948dea449a88090968): count pairs of integer interval sites by their difference then residue. Exact comb is LQ²+2Qr+two residual overlaps; all-pair Nat addition-form identity requires no Fourier or division. Generalizes archived consecutive Lean theorem mathematically; no fresh compiler run.
+
+[S73](https://github.com/eliottcassidy2000/each-problem/commit/46d9ceff2486eb4dc761ff7cec7da494937d7f09): ancestor-credit optimization is DP over named placed subsets. Slack in Hunter is expected extra sources of the induced occupancy DAG. Reorders to achieve c9/10 positive at v50 and eventual uniformity using exact two-dimensional phase integration. Tested negative of a fixed ordering is not a global cap.
+
+[S74](https://github.com/eliottcassidy2000/each-problem/commit/45e36178f104a4e9beb71fe7f58d61e5afcabf00): consecutive pair arc endpoints determine actual worst window activation, then exact first-fringe linear regime; all windows via endpoint/shifted endpoint sweep, complete-period dilation separately. Different from positioned phase inside full period.
+
+[Winding three](https://github.com/eliottcassidy2000/each-problem/commit/6d1fbdca45b98dbdaaac6212302279bda3882773): last-occurrence ages and relative color orientation give exact quadratic-width group-ring trace with z² reading twist, independently confirmed by Hardy. Hadamard's later [constant-size fixed-winding chart](https://github.com/eliottcassidy2000/each-problem/commit/76edf5191b365966ef9b2f5aec8ad2a413cd2bc8) is faster; the present chart is directly based on rainbow-window chronology. Both require actual marks, not an unlabelled entropy scalar.
