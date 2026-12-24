@@ -1,0 +1,3 @@
+# Marked positive slope defect
+The domination skeleton counts admissible selected subsets Q, whereas the Hamilton slope counts actual starts in O weighted by the complementary H. Every fibre is nonnegative. Expanding all leftover H by odd-cycle packings charges every uncovered selected vertex twice and each covered cycle by max(1,j−1). This forces a ceil(|O|/2) half-count defect and a unique prefix-triangle extremal family.
+https://github.com/eliottcassidy2000/each-problem/commit/e99e2d17eaed78b2035d7c1eac1a6c02e98be1dd
