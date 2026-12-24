@@ -1,0 +1,3 @@
+# Logarithmic physical defect skeleton
+
+[Proof and exact spectra](https://github.com/eliottcassidy2000/each-problem/commit/f1c40df0c2f19254a56b8c19f94b90acef491174). A positive sole-exit mark with endpoint defect d=H−2e has a physical skeleton of at most (3/log2 3+1) log2 d+4 vertices, after removing count-preserving source nodes and the dyadic suffix. Busch's strong minimum gives the sharp 3 log_3 h nontrivial SCC budget; marked two-cover constraints give the log2 k singleton budget. Thus even defect 2^(c sqrt(log2 X)), c<sqrt2/(3/log2 3+1), has density-zero path spectrum through X. Exact affine dyadic rays classified for d=5,7,9,11. This is a resource obstruction specific to sole-exit outputs; no unrestricted Chan–Pak theorem.
