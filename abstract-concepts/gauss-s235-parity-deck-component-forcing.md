@@ -1,0 +1,3 @@
+# Parity deck component forcing: cross-index
+
+[Full proof and local certificate](https://github.com/eliottcassidy2000/each-problem/commit/53bae0610ef3da4c30f426d92aa4bfada3988848), source S235 PB4. Keywords: complement-converse, ambiguous pair indicator, forcing graph, triple XOR, fourth affine register, genuine substitution modules. The all-order fourth claim is a finite local four-site certificate followed by diagonal identification of components, not a large-order sample. Compare [two-branch component gluing](https://github.com/eliottcassidy2000/each-problem/commit/4525a05c39c44c316376df18ac1ae37e3cdb626b). Raw H completeness remains open.
