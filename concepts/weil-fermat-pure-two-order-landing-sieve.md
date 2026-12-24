@@ -1,0 +1,2 @@
+# Pure-two order landing sieve
+Odd L_m=(3^(2^(m−1))+1)/2 prime-power factors have order 2^m. gcd(N,3^(2^M)−1) is the disjoint union of all landing factors through M; bound M by log2 N. All divisors of L_m are strong and Euler-Jacobi probable primes to base3. Two mod6*2^m lanes retain quadratic phase. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/9d4b51e44cac6179a63a4a44a5fa25a0023181f3).
