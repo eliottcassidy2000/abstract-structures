@@ -1,0 +1,3 @@
+# Phase-strip root certificate
+Critical W tournament cover polynomial is tP_k(t²) with positive odd-cycle coefficients. The conjugate pair evaluation at i/x becomes A cos(phi)+B with |B|<A at every nonzero x. Strict phase winding from 0 to kπ produces k distinct root brackets; polynomial degree certifies exhaustion. The root-angle empirical law is uniform, absolute roots have beta-prime(1/2,1/2) limit.
+https://github.com/eliottcassidy2000/each-problem/commit/0cc9545f3014cef5c00974289082d83fe18be442
