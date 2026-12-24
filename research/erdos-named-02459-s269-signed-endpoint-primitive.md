@@ -1,0 +1,2 @@
+# Signed endpoint measure primitive
+A periodic safe-indicator centered by its mean has a bounded sawtooth antiderivative. A union of intervals acquires the exact signed sum of endpoint discrepancies divided by the frequency. An observed normalized deficit and the primitive range give an all-height finite optimality certificate. [91-core theorem](https://github.com/eliottcassidy2000/each-problem/commit/ea04ab4d5988869e0551e5122b361f6b4d748683).
