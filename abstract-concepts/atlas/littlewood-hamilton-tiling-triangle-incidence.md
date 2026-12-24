@@ -1,0 +1,3 @@
+# Random tiling triangles as graph-incidence Walsh polynomial
+
+[Transfer 323](https://github.com/eliottcassidy2000/each-problem/commit/7cb022aaa4f0eb3958957c5ca832fd2c10227339). With free graph complement of backbone path, skew scores b+Bx. Triangle count has exact linear endpoint and quadratic wedge levels; variance [(n−2)^2(n−3)+4(n−1)]/32. Free edge flips are shifted Rademacher sums with three endpoint-type variances. Global complement removes quadratic term, boundary flux. Gaussian hybrid replacement and graph Laplacian eigenvalue cap prove CLT. Tiling law is H-size-biased uniform tournaments; exact covariance and O(n^-1/2) TV from uniform H variance. This does not imply extremal H or independence of overlapping wedges.
