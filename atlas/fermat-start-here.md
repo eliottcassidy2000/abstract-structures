@@ -11,6 +11,8 @@ Suggested use: choose a card, copy its carrier, specify the map, and try breakin
 
 ## Recent archive transfer cards
 
+- [Signed crossing gates and staircase erasure](../abstract-concepts/signed-crossing-gates-and-staircase-erasure.md): binary odd-modulus wheel, centered clock, exact padding spectrum, register rewrite, polynomial contact staircase (S6241–S6245).
+
 - [Binary gain banks and multiscale window registers (S6236–6240)](../abstract-concepts/binary-gain-and-multiscale-window-registers.md)
 
 - [Shell budgets, composite witnesses and named itinerary banks (S6231–6235)](../abstract-concepts/shell-budgets-and-coprime-itinerary-banks.md)
