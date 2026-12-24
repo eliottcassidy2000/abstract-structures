@@ -1,0 +1,3 @@
+# One-apex affine register and physical modulus surjectivity
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/4ea499fc1ebb9241d4f234e5dd673d877bfdab72): x=1+v for an odd word and g(v) give append maps A=(2x,g), B=(4x−2,g+x). Commutator translates g by −3/4; the mod3 orbit resolves the sole ramified factor. Long-one blocks retain a fixed dyadic state while these permutations fill any odd modulus. The actual one-apex F1 join count reaches every permissible odd residue modulo every integer, without claiming scalar coverage. The state graph is not a uniform prime-witness compiler.
