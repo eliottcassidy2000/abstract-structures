@@ -11,6 +11,8 @@ Suggested use: choose a card, copy its carrier, specify the map, and try breakin
 
 ## Recent archive transfer cards
 
+- [Primitive orbits, cut slack and mutual-route capacity (S6201–6205)](../abstract-concepts/perron-primitive-orbits-and-mutual-route-capacity.md)
+
 - [Clean route decoder, integral panel and load envelope (S6196–6200)](../abstract-concepts/clean-route-decoder-integral-panel-and-load-envelope.md)
 
 - [Marked degree gluing, period lattice and parallel contacts (S6191–6195)](../abstract-concepts/marked-degree-gluing-period-lattice-and-parallel-contacts.md)
