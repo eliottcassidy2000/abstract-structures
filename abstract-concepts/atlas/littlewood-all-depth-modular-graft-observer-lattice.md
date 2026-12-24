@@ -1,0 +1,5 @@
+# All-depth integer observation versus physical dyadic blind pairs
+
+[S226 source](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session226_structural_continuation_20261108/graft/PROOF.md) and [extension](https://github.com/eliottcassidy2000/each-problem/commit/280d51464b8c6e9b7865fb0d891874d835503f0b).
+
+All graft scalar read rows span precisely index-four lattice r2=r3 mod2, r4 even; four depth-at-most-two contexts suffice regardless of future depth. At even m the formal kernel has two independent blind directions (0,m/2,m/2,0) and (0,0,0,m/2). At every m=2^a, a>=2, all three nonzero modes occur in concrete O/Z/J-rooted pairs; source padding gives equal order. Physical affine difference lattice D,d even, E=U mod2 has index8; this is a span, not positive physical coverage. Interlinks S225 contracting unit clocks, S224 SCC retention, S215 factorial Smith, Hadamard multi-option conductor. Distinguish loss of observer versus loss of operator, and integral lattice versus actual physical witnesses.
