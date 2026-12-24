@@ -1,0 +1,3 @@
+# Three reflection colors as a hexagonal cylinder
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/a89a273460ef346f7b00a25fc9d892364d75b6c8). d=gcd(B−A,C−A), a=(B−A)/d,b=(C−A)/d; nonfixed residue pair r,A−r gives honeycomb Z² quotient by (b,−a). Shortest nonzero winding cycle exactly2b; all minimal words a moves e1−e2,b−a e1, necklace count C(b,a)/b. Positivity first birth min max(P+W,B−P), W=d(b−1), P∈[1,B−W−1], P≡r mod d. Square example targets64,100,144 first winding40-cycle at N89 for r3. 1248 cases/21156 literal translations. Roots S292 reflection guards, S285 coherence, S274 cycle charge, S291 terminal ports. Fixed-residue fold and other square colors excluded.
