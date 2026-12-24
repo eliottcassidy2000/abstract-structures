@@ -1,0 +1,5 @@
+# Sharp seed height of independently ready internal ternary upgrades
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/blob/8af55cd4dd8f169e33f9eba9870421054fd2b6f9/chan-pak/littlewood-s302-sharp-ready-pair-seed-height.md); [S302](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session302_ternary_ray_birth_20261113/README.md).
+
+Strong apex-over-ordinal block architecture, r disjoint ready TT2 modules. Delete extras to pairs and optional endpoints; for r≥2 each singleton end can strictly improve by flipping nearest pair and removing singleton (W(j−1)+W(j−2)≤W(j)). Endpoint forced11,00; E_i=9·4^(i−2)+[i=2]. Exact min M_r=1+E_r+Σmin(E_i,E_(r+1−i)) (r≥2), M1=5. Middle zeros then ones achieve; minima5,11,47,165,633,2397,9453,37245, asymptotic(9/16)4^r. Actual 47→141→423→1269 strong subset upgrades; all independent pairs triple by (H,F2) linearity. 28 literal Hamilton checks. Links S299 component elasticity, S296 dyadic modes, S298 Apéry and the Zeckendorf staircase; no arbitrary architecture or regeneration proof.
