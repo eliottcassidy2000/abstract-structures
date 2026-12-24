@@ -1,0 +1,10 @@
+# Primitive orbit and marked mutual-route capacity
+
+Five linked proof mechanisms, all conditional on Moore transport or the stated skew interior model:
+- [Perron parity](https://github.com/eliottcassidy2000/each-problem/commit/441fede9617eb9d1a1d6764641c05570a27484ca): lift from nonnegative real Gram to primitive odd integer eigenvectors; weighted skew diagonal yields mod-8 spectral restrictions.
+- [Exact cut slack](https://github.com/eliottcassidy2000/each-problem/commit/f87d410d9110edbf1dda42711e91e6a851c3e4fc): separate branching, redundancy, contacts, missing routes, triple collisions in one nonnegative identity. Bounds through r34, attainment only through r5.
+- [Spectral detour](https://github.com/eliottcassidy2000/each-problem/commit/2c9d8f792aa1ccdd200e70a0851bd36af2c15130): a local pentagon adds three fresh physical sites; spectral averaging selects a feasible edge through length945.
+- [Octet port quotas](https://github.com/eliottcassidy2000/each-problem/commit/53f222df59c34f1fa4ce362b0034f62ebed302d5): saturation of an extremal eigenvalue upgrades mean overlap to exact per-slot counts.
+- [Mutual positive route detector](https://github.com/eliottcassidy2000/each-problem/commit/65aa6ecdc61ffa9eeaaf7ec11bf1761272a8de40): fractional perfect matching makes inequality slack vanish on named edges; connected nonbipartite support then rigidifies scores modulo4.
+
+Use this as an INPUT in subsequent work: first identify a literal carrier, then the nonnegative slack terms, prove a positive weighting saturates them, and only then infer a global relation. For Gilbreath, an all-chamber sieve is not automatically a prime-adjacency weighting. For Collatz a dyadic residue clock is not an actual descent; a first-hit port needs exact weight support. For shtuka deconstruction Frobenius invariance of dimensions is weaker than equivariance of a marked geometric object; these finite models illustrate the missing primitive transport. No implication to any open conjecture unless the relevant support certificate is proved.
