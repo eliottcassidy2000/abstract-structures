@@ -1,0 +1,2 @@
+# Raw strict divisor clique persistence
+Non-squarefree square-edge deletion links contract by raising one middle repeated-prime exponent to e−1; changed vertex nonsquare and nonsquarefree avoids earlier forbidden edges. Squarefree missing edges never coexist in a simplex; relative chains split, weak part splits through squarefree radical subcomplex. Full barcode weak [m,2m) plus [a²m,2a²m) in deg2ω(a)+ω(m)−2 for squarefree a>1, odd squarefree m≥1. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/48c892d0eb3ba6f3666b572d82da7e1b22c2bb00).
