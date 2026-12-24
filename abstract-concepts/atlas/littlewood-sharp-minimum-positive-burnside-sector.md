@@ -1,0 +1,5 @@
+# Sharp minimum positive Burnside sector
+
+[Proof and exact minima](https://github.com/eliottcassidy2000/each-problem/commit/d61950baef1506ae3dfacd8a5f3daa53576e5d14) · [S277](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/00-navigation/S277.md)
+
+For odd cycle type λ, W=2^e/z. L=log₂n; log₂ min W = n/2−L²/2+L log₂L−L+o(L). More precise variational minimum in k parity n of k²/2−k−k log₂(n/k); AM–GM plus repeat-multiplicity cost paid by gcd excess, upper by distinct odd primes in fixed proportional interval and one coprime residual. Every optimizer k≈L−log₂L+1−1/ln2 within o(√L), gcd excess o(L), all lengths n^(1−o(1)), no repeated or singleton cycles eventually. 886,212 exact cycle-type comparisons; n64 minimum2^36/62985 at 13,15,17,19. Search: A000568, Burnside absolute error, minimal sector, odd partitions, gcd, multiplicity, entropy, prime interval, rounding precision. Links S271 relative dilute gas, S273 prefix bias, S260 clone gcd, S275 pressure. Does not shortcut exact integer recovery.
