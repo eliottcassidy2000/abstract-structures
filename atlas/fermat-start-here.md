@@ -11,6 +11,8 @@ Suggested use: choose a card, copy its carrier, specify the map, and try breakin
 
 ## Recent archive transfer cards
 
+- [Residue, marked deck, cut spectrum and glue](../abstract-concepts/residue-deck-cut-glue-observers.md): prime-power cycle residue, reflection intersection, eight-site zeta deck, Fano two-optima census and block gcd gluing; half-defect deletion.
+
 - [Pair gluing, first exit, moments and coronal](../abstract-concepts/pair-gluing-first-exit-moment-coronal.md): arbitrary pair mass compensation, rational elementary-abelian bound, triangle-stack first-exit tariff, all-moment RH criterion and reciprocal spectral inversion.
 
 - [Slot division, return monodromy and tensor determinants](../abstract-concepts/slot-division-return-monodromy-tensor-determinants.md): normalized three-slot obstruction, cusp index, reciprocal derangements, twelfth harmonic and affine-panel tree product.
