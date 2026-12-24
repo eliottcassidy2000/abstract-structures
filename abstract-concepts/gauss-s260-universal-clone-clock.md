@@ -1,0 +1,3 @@
+# Universal physical clone clock
+The strong triangular skeleton tests impose the factorial-weighted finite-difference congruences. For p^k the universal transitive-root cloning clock has k−1 isolated lengths and a periodic tail of period φ(p^k) at odd p, and period 1 for dyadic k≤2 or 2^max(1,k−3) otherwise. CRT takes maximum preperiod and lcm period. A dyadic scalar power read is strictly finer at higher precision. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/d63453eb10a4ced55e347ed1d8809e02c3b9c8f1). Strong tests suffice; exact target values are not determined.
+S260, S164 relative-conjugation bit, S130 integral splitting, S144 orbit-scale degree.
