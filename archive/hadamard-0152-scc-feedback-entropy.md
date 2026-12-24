@@ -1,0 +1,3 @@
+# Named endpoint entropy cut
+Remove singleton SCCs; each surviving strong SCC costs at least one reversal and H grows exponentially in size. The actual order budget is O(log X+k). First surviving position must carry a reversed arc, saving an entire power of log X in fixed-budget description counting. Density-one targets require asymptotically at least log X/loglog X feedback arcs if realizable.
+https://github.com/eliottcassidy2000/each-problem/commit/1c8ea609b9a395a99855625248092820eee39609
