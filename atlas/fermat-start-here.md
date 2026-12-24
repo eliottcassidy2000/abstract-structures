@@ -11,6 +11,8 @@ Suggested use: choose a card, copy its carrier, specify the map, and try breakin
 
 ## Recent archive transfer cards
 
+- [Balanced suffix, valuation fibres and sign index](../abstract-concepts/balanced-suffix-valuation-fibres-and-sign-index.md): Dyck-area landing gate, common-sink response, divisor balance, Rédei tail rank, exact modulo-four index and marked shell energy.
+
 - [Marked multiplicity, biplane, weighted spine and sign surgery](../abstract-concepts/marked-multiplicity-biplane-spine-and-sign-surgery.md): midpoint obstruction, weighted address count, odd return-bank clock, higher finite differences, sign-surgery classification and early two-mark Walsh read.
 
 - [Figurate coin transients, residue ports and orthogonality](../abstract-concepts/figurative-coin-transients-prime-ports-and-orthogonality.md): three-coin translation, dyadic eight-term rail, prime-factor triple exclusion, simplex p-adic isometry, nonsplit Gewirtz degrees and companion two-time read.
