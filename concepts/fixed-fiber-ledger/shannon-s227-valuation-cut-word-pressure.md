@@ -1,0 +1,5 @@
+# Valuation cut and hidden word pressure
+
+[Exact proof](https://github.com/eliottcassidy2000/each-problem/commit/aafbb2e007ebb923a08c245a6a6972b9ccc3f0f7). Source edge + pinned ordinal block word over C3,F4,TT2 gives H=3^(k+2)[5^l+2^(2(k+2)+5l+2j)]. Read v3, then highest binary bit, then v5, then the remaining exponent. Three multiplicities recoverable, so values occupy Θ(log³ X), but physical SCC information permits exactly multinomial(k+l+j;k,l,j) distinct unrooted types per value. Bernoulli prefix pressure solves 12^-s+32^-s+4^-s=1, giving Θ(X^s) graph types, maximum fiber Θ(X^s/log X). The operation is a one-count inversion of the commutative product state, not of the word or the entire tournament atlas. 
+
+Historical roots: [dyadic telescope](https://github.com/eliottcassidy2000/math/commit/84cb6c678f046ca9b61ede6c3fc322cdfd2f7756), [finite sum vs regularized limit](https://github.com/eliottcassidy2000/math/commit/a6369550857de08fcd04d786a7e9d10fd808ef71), [analytic gate audit](https://github.com/eliottcassidy2000/math/commit/b7468500242a063d642b9423eb39f2c9d5b268f9). No external prime association or LRC equivalence is inferred.
