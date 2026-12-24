@@ -1,0 +1,3 @@
+# Observer extension / true matched overlap
+Source S230 7bb32ba8c1d14be276db5237c7ecf7251582c825; [proof and replay](https://github.com/eliottcassidy2000/each-problem/blob/3a7820e913f313eea2acc26e5a548efc2b0674c3/tournament-metagraph/erdos-named-02416-s230-duodecimal-one-flip-bijection.md).
+Root-clone or anticlone relation, with one external orientation exception, admits an exact matching from 48 rooted 5 classes to 44 chiral plus ANY four of 12 self-converse 6 classes. All 495 target sets verified. Intrinsic twinfree SC overlap matches U4 under induced double deletion; min total exception tariff 32 by primal/dual integral assignment. HYP-3052, HYP-3053, HYP-3049. This is proof-specific to first failure, not a recurrence.
