@@ -1,0 +1,2 @@
+# Two views of a unit exterior form
+On named even supports the squared Pfaffian distribution; in skew normal basis the product singular-pair distribution. Same normalization from norm. Cyclic interval boards uniform on marked supports, mode entropy retains 1/2 threshold. Four-point marked entropy maximizers exactly switching-transitive n>=5. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/c820d026dc8c3e10952d2b821fc66985a2139e27)
