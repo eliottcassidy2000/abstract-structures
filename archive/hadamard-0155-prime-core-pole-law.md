@@ -1,0 +1,3 @@
+# Prime-core word pole law
+Strong semicomplete binary sink construction supplies every count (top bit forces return). SCC words of fixed count h therefore have maximal length Ω(h). Their leading pole is multiplicative in prime-core weights; the next pole is exactly one semiprime merge less the size derivative. Uniform gap composition yields a simplex independent of the ordered prime core word.
+https://github.com/eliottcassidy2000/each-problem/commit/3b48251a830aa6fe8f00bc1ccfa909b2ec1b0268
