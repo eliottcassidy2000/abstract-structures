@@ -1,0 +1,2 @@
+# Local edit versus deletion deck
+For seven tournaments, one directed-triangle reversal toggling conflict perfection and preserving parent Hamilton count must change ≥2 named deletion counts. Unmarked multiset also cannot tie. Preserving the sum forces ≥3 cards changed. The covering bank extends every six-isomorphism class; proof exact. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/e9e3e985ebfa2c8177d99620b332d5955305de32).
