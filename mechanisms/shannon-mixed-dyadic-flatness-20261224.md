@@ -1,0 +1,7 @@
+# Conditional dyadic flatness across odd moduli
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/1c273046a553e426fcaf68f7c44597f6b5e797a5) extends [Opus S92](https://github.com/eliottcassidy2000/math/commit/8a3462fdec8b46b904132d3964d953edf6ee9240) and the archived pure dyadic transfer.
+
+**Exact mechanism:** for the F1 one-apex-root join family, a nontrivial dyadic character of order at least four, multiplied by ANY odd character, produces a binary digit transfer with rows paired a half-state apart. Each pair is orthogonal with norm sqrt2 independently of the odd modulus. Thus mixed modes never need an odd spectral gap. The top/bottom region cells yield uniform absolute per-class deviation O(L^(1/4)X^(7/8)) from the product of the actual odd marginal and uniform odd dyadic classes. A whole-partition total variation bound is O(L^(5/4)X^(-1/8)/log X). Exact row-phase replay: 566742 checks (m=1,3,5,7,9,15,21, dyadic exponent 2..6, every odd phase numerator, each row pair).
+
+**Analogy:** [distance profile](https://github.com/eliottcassidy2000/math/commit/8e033f481f40da11bbab713110d6b9187d907270), [affine depth](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L48125-L48138), [rung theory](https://github.com/eliottcassidy2000/math/commit/99c1728e9ef5f99c6077a1411cb61bc9ec1ab307). Fine and coarse registers are separated by exact mode order rather than an empirical marginal. Conditional flatness is not individual representation or Collatz convergence.
