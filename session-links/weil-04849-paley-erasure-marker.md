@@ -1,0 +1,2 @@
+# Robust orbit marker vs ordinary stabilizer breaker
+Prime Paley signed affine marker survives deletion iff its normalized ordered triples are all distinct. Four-point cutoff exactly p43 (p=3 mod4), explicit rational coordinate bank with two finite repairs. k-point greedy prime bound O(k^5), sharp k−3 loss budget within its affine orbit. Frobenius over extensions remains extra. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/1f98cf91283c592fcce2bb67b81568623d163dba).
