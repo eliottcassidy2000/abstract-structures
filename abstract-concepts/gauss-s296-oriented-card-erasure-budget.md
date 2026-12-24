@@ -1,0 +1,3 @@
+# Whole oriented deletion cards as punctured line code
+
+[S296 result](https://github.com/eliottcassidy2000/each-problem/commit/7727f72c24a73c5aba97a0d759c202cf9c1cc14f): normalize common corner1n of marked line. Genuine internal deletion, oriented lower frame plus forced shortcut, is exactly restriction to free chords not incident omitter. For b distinct cards minimum distance b−max_e|J∩e|, thus b−2 for b>=3 and distance1 for two adjacent. Fixed e errors,s erasures requires 2e+s+3 cards (nonzero noise), no noise two adjacent. Adaptive no-lie s=1 costs3 at n>=6, s>=2 costs s+3 by adversary erasing neighbors of first passing index, then an unseen connecting chord is a literal ambiguity. No lower-line-only or unmarked class claim.
