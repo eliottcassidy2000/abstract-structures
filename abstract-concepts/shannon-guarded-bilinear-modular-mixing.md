@@ -1,0 +1,3 @@
+# Guarded bilinear modular mixing
+
+Finite-range quadratic interaction over Z/2^L: separate free halves by one guard to obtain an exact unit bilinear Fourier pairing; use L+1 guards between blocks to manufacture independence. Three blocks suffice for positive full support, including the exceptional real conductor-two bound. Ordinary height is separate from modular coverage. [S200 proof](https://github.com/eliottcassidy2000/each-problem/commit/08bb36231335ad28dc2bc8adbf5fa94a89318d28). Crosslinks: Kaczynski S275, April transfer chain, KP S128c45 coupled orbit warning, Klein S119 cyclic observer.
