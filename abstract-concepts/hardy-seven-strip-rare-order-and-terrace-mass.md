@@ -1,0 +1,7 @@
+# Selected paths, rare order marks, and terrace mass
+
+* [S335](https://github.com/eliottcassidy2000/each-problem/commit/c068eee006f1a2e7a3d67da7d5ae973b85071681): two fixed prefix/suffix assignments per hub order provide 4·3^k ordinary paths independent of the arbitrary central word. Balanced zero/three arms attain the sharp asymptotic lower coefficient; selected seven-gluing paths grow only as 14·2^k.
+* [S336](https://github.com/eliottcassidy2000/each-problem/commit/9c1f93ca2aa87e08bb3e5b8e2fe4079ec35a65c7): in the hub-free intercyclic strip, the two binary exponents are invisible to paired order marginals up to interchange, but one rare triple-order count recovers the marked split. The conditional odds recover their difference.
+* [S337](https://github.com/eliottcassidy2000/each-problem/commit/bfdd4def86e8c27086b97997672fa6c7b1a227c0): the normalized first strong terrace has a two-state total Hamilton-mass recurrence even though the interval transfer needs four states for individual boards. Mean anchor count is exactly the fair cube mean under Hamilton weighting; this does not force complement symmetry. Parity mass difference is only linear.
+
+Common mechanism: lock literal endpoints before compressing an assignment distribution. A lower bound by one named disjoint family, a conditionally rare order read, and a signed generating-function specialization are three different ways of preserving useful information. Do not equate any with ordinary count coverage.
