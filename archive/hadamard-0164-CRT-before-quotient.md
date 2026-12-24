@@ -1,0 +1,2 @@
+# CRT counts before quotient
+For odd tournament order, the sixth normalized Burnside bit becomes a five-part contribution. Weighted coprime triples can be counted by CRT inclusion-exclusion; maintain the integer numerator before dividing by permutation multiplicity. Transfer to any orbit-counting process over p-power reductions: retain v_p(|orbit|) extra bits before dividing. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/085d353e23ae396d2eb37fcabc0ae18d213595d0)
