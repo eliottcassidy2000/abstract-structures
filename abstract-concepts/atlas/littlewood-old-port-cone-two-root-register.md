@@ -1,0 +1,5 @@
+# Old-port dyadic cone: two-root path cover register
+
+[S20 source](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/kps_s20_dyadic_cones_pillai_20261109/PROOF.md). [New proof](https://github.com/eliottcassidy2000/each-problem/commit/2896eabd99f87226113e4bae4d09937c322b1eca).
+
+For source port v and candidate old z, response after TT_m entered p is 2^(m-p)[2^p R_z+2*3^(p-1) B_zv-C_zv-E_zv]. Three-block multiplicity from two directed paths and residual bin. Old re-land from TT_n occurs exactly z<v,p+n−1−v=3 (H5), or z=n−1=v+2,p2 (H9), all n. Q of single extreme-edge reversal D_j is 2^j+2(3^(j−2)−1), dyadic only j4; source-added reroot similarly H5. Together with S20 gadget exits, arbitrary first reroot from transitive source has H5 or H9. For fixed pair two candidate positions p<q with p>=v2(B)+4 force 2^(p−v2(B)−3)|(q−p), exact LTE spacing. Related S227 multiroot path colors, S228 SCC factors, S225 fixed-state transfer, S19 port capacity, Lagrange dyadic exponent split. Distinguish first re-landing from a second chain; general no-two-chain remains open.
