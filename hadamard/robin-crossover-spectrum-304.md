@@ -1,0 +1,2 @@
+# Self-adjoint crossover spectrum
+Geometric weight q_n=exp(2γ/n) and λ=t/n² give an entire function whose zeros are precisely those of a real Robin-Dirichlet Sturm–Liouville problem. All zeros simple negative, auxiliary Bernoulli product and infinite ULC. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/a42343fb6b33381e572ab93d9458f27c3a1841d9).
