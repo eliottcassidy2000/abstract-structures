@@ -1,0 +1,7 @@
+# Physical XOR compiler on the paired-black leaf grammar
+
+[Proof and finite transfer closure](https://github.com/eliottcassidy2000/each-problem/commit/5b65a978f2f52aad0d6ecbc48292ae4a4cf203b2). Inherited complete one-port table fixes the labelled SCC partition and leaves r=v3(H) independent C3 orientation bits. Every desired subset parity is ONE actual fresh two-port mod-4 count: on each selected triangle set local masks (1,2), elsewhere both 0; subtract the known reference. The all-length proof uses the odd-cycle digit identity and two disjoint directed paths between the ports, 18 parity coordinates and 576 reachable paired-transfer states (affine span rank 15).
+
+Dictionary: physical endpoint mask → odd-cycle parity → two-path state → XOR oracle → Hamming code. With one wrong binary reply the exact minimum remaining budget is r+q, 2^q≥r+q+1 (minimum q), matching the adaptive transcript packing bound. 64 bits take 71 reads. One erasure requires r+1 for r>0. This is not a statement about arbitrary cores or preprocessing complexity.
+
+Archive roots: S209 leaf spectrum, cyclic-port decoder, THM-466 odd-cycle packing. Contrast the named overlap correction, where unmarked pair histograms do not recover a triple incidence.
