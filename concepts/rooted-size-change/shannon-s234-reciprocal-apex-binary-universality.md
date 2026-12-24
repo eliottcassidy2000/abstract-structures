@@ -1,0 +1,9 @@
+# Reciprocal apex binary universality
+
+**Exact.** [Proof and replay](https://github.com/eliottcassidy2000/each-problem/commit/e689354497ac934dcb1bb3e34e0b12a824dce608). Given a transitive chain of m vertices, a universal incoming apex with selected outgoing reciprocal contacts B creates H=1+Σ_{j∈B}2^(m−1−j). The minimum vertex after a uniquely selects a binary weight. The strong boards are exactly those with the leading bit set. Thus any h≥2 has a strong semicomplete core on 1+ceil(log2 h) vertices, with popcount(h−1) doubled pairs. Ordered SCC multiplication gives the sharp polynomial degree Ω(h) in the archive's fixed-count enumeration, with prime-core weights furnishing leading coefficients.
+
+**What survives:** H−1 recovers the entire marked contact pattern in fixed size. Path-conditioned reciprocal use yields an exact degree-two generating polynomial; uniform resolution averages it at 1/2 instead of 1.
+
+**Obstruction:** A selection of both directions is not a tournament. Cost is exact within this marked chart, not globally. The ordinary tournament Chan–Pak target remains open.
+
+**Cross-map:** [LCM blocker/log census](https://github.com/eliottcassidy2000/math/commit/07374b0042ccd0f7bfe072dfcd3a9827f12929fb) separates short address from coverage; [colored dense core](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L6145-L6164) separates support from weighted activity; [arrows on arrows](https://github.com/eliottcassidy2000/math/commit/e086b99cee9cfe39c8fb49ce6520c41c8cb10274) supplies the extra-direction lens. The analogous next question is which weighted registers survive when each reciprocal pair must be resolved once globally.
