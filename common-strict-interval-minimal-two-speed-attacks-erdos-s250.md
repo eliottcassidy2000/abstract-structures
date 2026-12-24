@@ -1,0 +1,2 @@
+# Common interval attack bound
+Three actual K33 routes share an exact positive interval. A pair covering a fixed gap I must have a slow member by total danger capacity; once it is fixed the longest residual component bounds the other speed by inverse length. Gives complete unrestricted finite pair atlas rather than arbitrary search horizon. https://github.com/eliottcassidy2000/each-problem/commit/17013b38042f82e0e33c1666c05f8deafa3c8a4d
