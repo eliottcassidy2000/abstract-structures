@@ -1,0 +1,2 @@
+# CRT parity projection and full phase cells
+For the 14-clock AP lift, 812 exact Farey phase cells repair every parity mask except zero and the index parity mask via s=7. Every residue vector at distance 1..4 from the index-linear subspace also has a strict-cell witness. The phase minimum width 1/2184 upgrades this finite certificate to every prime grid P>2184. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/a58a5273696b9becb17e4ab344e3d77aff48bc15).
