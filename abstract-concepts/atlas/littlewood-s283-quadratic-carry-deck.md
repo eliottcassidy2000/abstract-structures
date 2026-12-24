@@ -1,0 +1,3 @@
+# Quadratic carry decoder of independent TT3/C3 module switches
+
+[S283 extension](https://github.com/eliottcassidy2000/each-problem/commit/682167b113ce527f0efc4a98878777380898227f). Given odd contraction counts a_S, the three bits of (H(x)-H(0))/2 mod8 are two linear forms and a quadratic, with pair coefficient 1+d_ij+b_i b_j. Surjectivity is a coset nonconstancy test; exact balance is a radical character test. Minimum physical order 11, three marked modules, quotient mask10. At 9/10 orders exhaustive labelled quotients fail. Links S280 two-bit Smith gate, S268 Rule90 lost masks, S274 cut-gauge cycle tomography, S187 physical paired port reads. Distinguish residue controller from contiguous integer coverage.
