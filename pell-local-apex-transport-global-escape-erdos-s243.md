@@ -1,0 +1,2 @@
+# Pell transport
+Unimodular G=[[29,70],[70,169]]≡I mod14 sends row danger endpoints and rational apex together, preserving signed determinant debt. The entire local component shrinks, with exact peak excess1/(14q_k), but the transformed row globally approaches1/2 via a modular inverse of C/14 mod D. Both marks matter. https://github.com/eliottcassidy2000/each-problem/commit/e2c87bd7a897de5a3b06e27b4fd9ba0ddd1a4a28
