@@ -1,0 +1,5 @@
+# Grade-three port tomography, incidence Smith law and ungraded reconstruction
+
+[Opus S4d](https://github.com/eliottcassidy2000/math/commit/81f49e30bc2829038c26f3a045f554490e688e4f); [proof](https://github.com/eliottcassidy2000/each-problem/commit/0e97b73c2b5d5f1189da13e83f396eaa5f7209e8).
+
+Grade-three root path, empty residual: W=A², K=Wᵀ−W=S−(s1ᵀ−1sᵀ)/2. Inverse S_ij=K_ij−[(K1)_i−(K1)_j]/(m−2), m>=3. Integral map on ascending arc weights has linear part M=2I−BᵀB (incidence); cycle space eigenvalue2, gradient m−2. Odd primes dividing m−2 have m−1 Smith exponents v_l(m−2); explicit dyadic ladder depends on parity. Full ungraded d,K register separately injective on labelled cores m=3..8, 456/6880 classes separated with stabilizers identical, not all-order proved. Bridges: tournament binary matrix actions, signed port bilinear remainder, matrix/graph incidence, cut-cycle parity, dyadic vs odd-prime gluing, grade-specific recoverability.
