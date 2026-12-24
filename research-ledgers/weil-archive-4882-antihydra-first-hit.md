@@ -1,0 +1,2 @@
+# Antihydra exact first-hit time and conditional CRT census
+Transfer237 Oct25 kind-pasteur S4 [proof](https://github.com/eliottcassidy2000/each-problem/commit/f5ac39dbb00457e6d2e397caf43ce3bcb5396616). h-credit first passage at h+3j mass h/(h+3j)binom(h+3j,j)2^(-h−3j). Conditioned halt up p²/2, p=1/φ, negative drift. Haar tail j^-3/2(27/32)^j; geometric rigorous h3,6. CRT dyadic carry cylinders give count to log₂X depth X(√5−2)/(2M)+O(X^.918296/(log X)^1.5), uniform odd M absolute error. Not full actual halting density or root27 proof.
