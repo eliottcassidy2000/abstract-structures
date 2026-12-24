@@ -1,0 +1,2 @@
+# Norm-owner antichain
+For S=a^6+b^6, norm A=a²+b² lies in [S^(1/3),(4S)^(1/3)] and determines the pair. Its local valuations occupy exact finite chains, with variable slots at p=1 mod12 and p=5 mod12 with exponent≥6. Divisibility antichain gives central coefficient bound on representations, unconditional uniqueness for ≤1 variable prime slot. https://github.com/eliottcassidy2000/each-problem/commit/34c21418060bda7c9203731378066283d089282c
