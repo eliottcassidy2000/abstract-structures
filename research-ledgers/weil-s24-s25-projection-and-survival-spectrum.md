@@ -1,0 +1,9 @@
+# Projection rigidity, conditional uncertainty, ranked discrepancy tubes
+
+[S24 finite unit graph](https://github.com/eliottcassidy2000/each-problem/commit/1281be171e852739854a0ac8e93a2fcfc1ff2dbc) proves all good linear kernels orthogonally equivalent, hence a single quotient chromatic obstruction for every linear form. At p13 quotient requires seven, at 17 six, at 19 five. The full graph can improve on quotient capacity only through genuinely two-coordinate reads.
+
+[S25 Haar coefficient stopping parity](https://github.com/eliottcassidy2000/each-problem/commit/a0f644a4142070711658c4c55b40bff14dd153be) Fourier mass above conductor 2^k is between .587836 and 1 times survival probability, via a uniform strictly positive bound for each final parity after every surviving prefix. This gives a positive constant optimal conditional uncertainty; the peer's [phase-profile survival theorem](https://github.com/eliottcassidy2000/each-problem/commit/43cb70ef09c0765397b9389ca0da4334bbd820ae) supplies its decay order, not exact profile.
+
+[#142 affine strip rigidity](https://github.com/eliottcassidy2000/each-problem/commit/e29eec35b54ec7ab742fdea7b1e64b0236717b46) imposes exact tube occupancy <=ceil(2W) r3(N). Every fixed-width affine strip has zero upper Banach density in a midpoint-free ranked list. The bounded mean slope conjecture includes the classical bounded-gap additive-square conjecture; unbounded discrepancy still leaves it open.
+
+Archive roots [S24 finite unit circle](https://github.com/eliottcassidy2000/math/commit/3d3771210081f8b9216e9037167213fd0b727347), [S25 Chowla corrections](https://github.com/eliottcassidy2000/math/commit/ac31bacf27b91ad4de4bb0b5e1f6cbf324237f16), [S309 sound prefilter](https://github.com/eliottcassidy2000/math/commit/4867041e2ae39a3412071d872d63f292f2fec7a9). These prove precise resource losses in three different domains; not proofs of unrestricted coloring, Collatz, or #142.
