@@ -1,0 +1,3 @@
+# Rank-one marked path determinant and scalar rail visibility
+
+[Transfer 312](https://github.com/eliottcassidy2000/each-problem/commit/3721ba9dd7b561baddf982e5ad6eab621b693607). Squarefree variables kill repeated vertices. F_a(rho)=A_a/(1−rho g) = bordered determinant ratio. Two roots give A_a A_b/(1−r²g²); deleting v differentiates g by A_v bar A_v and A_a by B_av A_v. All root scalar parameters enter only through complete homogeneous h_j; identical full decks mod m iff h_j agree mod m/gcd(m,j!) for j≤N. Permuting scalar rails leaves entire deck invariant, so physical root labels need distinct named edge observations. Connect rank-one resolvent, factorial Smith tariffs and exact deletion operators.
