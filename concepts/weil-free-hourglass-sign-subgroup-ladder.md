@@ -1,0 +1,2 @@
+# Free hourglass sign-subgroup ladder
+Weight-four even sign words whose complementary triples avoid actual branch crossings are free. Rank-two codes = one omitted site and matching of other six. 32/80/16 free subgroups, 48 rank-two admit one simplex extension,32 admit two. Quotient invariant p_g,K² = (3,8),(1,4),(0,2); omitted site reads K3 sector. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/d4a8460f08e220304f9305066912070d01e6bf0a).
