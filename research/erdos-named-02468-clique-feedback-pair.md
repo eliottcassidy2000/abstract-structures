@@ -1,0 +1,2 @@
+# Pairwise triangle intersection gives a feedback pair
+Any 3-uniform triangle cover obstruction with no disjoint triangles has induced witness on ≤11 vertices, by three marked outside pairs and at most one new site for each surviving cover. Complete 62,333-word root-triangle census excludes all witnesses. Thus clique conflict graphs have a two-feedback normal form; exact clique spectrum has 218 missing H≤999. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/c4bf1188b4b153eaae34eb7c18033b1df5ef0b34).
