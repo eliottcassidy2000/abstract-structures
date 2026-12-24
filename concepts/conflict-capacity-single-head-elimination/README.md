@@ -1,0 +1,3 @@
+# Single-head conflict elimination
+
+In the weighted anisotropic upward cube with one small coordinate a in [m−3,m−2] and all others ≥m−1, remove bad heads in descending order using one unshared outgoing good edge each. Only one underpaid head remains, whose gain becomes a sharp harmonic threshold. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/d652b26f2703609ff60256c2e7c24f8ee5610f15). This is a named capacity elimination, not a homogeneous-height reduction.
