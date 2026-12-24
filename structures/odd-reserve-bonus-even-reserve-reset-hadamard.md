@@ -1,0 +1,2 @@
+# Odd reserve bonus versus even reserve reset
+True Syracuse quarter steps at dyadic reserve≥3 terminate differently by parity. Odd reserve reaches exponent2 and pays compulsory additional halving; even reserve hits exponent1 and launches a new ascent. A good new seam to an already smaller projected root gives an actual join. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/6f70bd9d0b1bb412ba92d5e7bde121d0846e054c).
