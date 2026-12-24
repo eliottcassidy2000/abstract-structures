@@ -1,0 +1,7 @@
+# Contact, resonance, midpoint-code: passes 132–134
+
+- [Missing-one core](https://github.com/eliottcassidy2000/each-problem/commit/801442a8737d4670192ceb7aa76cf1018575ab13): exact measure is ordered coprime Farey gap tariff plus two boundary teeth with owner 2. At the reciprocal cutoff the isolated contacts have zero measure yet positive count.
+- [Balanced moving frame](https://github.com/eliottcassidy2000/each-problem/commit/c6afc2264ee9c13a948973261b372c6833d42ebe): six correlated speed clocks have a nontrivial T² Fourier coefficient at (2,5), so an endpoint spectrum remains coherent even in the proposed compact-core repair. Slicing, rather than independent owner estimates, gives the exact lower certificate.
+- [Sharp symmetric radius threshold](https://github.com/eliottcassidy2000/each-problem/commit/4edb800e82c9bfe1237f172050a212e316746baa): no-switch ⇔ 4h<minimum nonconstant midpoint defect. Equality has a constructive three-point obstruction. Optimal three-center code is the cyclic Fano difference set; ternary digit packets yield sparse larger designs.
+
+Shared principle: the incidence of named contacts, not total mass, determines whether a local shift or a coherent frame can pass. A midpoint defect can be transported across rational grids; a torus coefficient needs the full marked form. No claim of global LRC or absolute shtuka.
