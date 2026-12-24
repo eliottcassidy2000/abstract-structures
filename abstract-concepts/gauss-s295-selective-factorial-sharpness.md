@@ -1,0 +1,3 @@
+# Named selective excursions and a Boolean unit certificate
+
+[S295 result](https://github.com/eliottcassidy2000/each-problem/commit/b856941156d539307dd8d86c9ba018281930bb46): the selective k-run lower factor max(k−1−q,0)! max(k−q,0)! is sharp at every odd prime. Physical transitive core k, q'=min(q,k−1) exceptional singletons and m=k−1−q' ordinary excursion pairs force a directed path forest with q' labeled edges. Sector count m!(m+1)! R, R multilinear in exceptional incidences. Highest degree monomial following one undirected q'-edge path has coefficient 2(−1)^q' from its two consistent orientations, so Boolean Möbius guarantees some assignment is a unit modulo every odd prime. All-order sharpness of one sector, not 2-adic sharpness or a controlled full-count repair.
