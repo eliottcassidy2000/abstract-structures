@@ -1,0 +1,11 @@
+# Sparse observers, lag marks and staged repair banks
+
+Archive lap S6251–S6255, total 320/7425. Each result specifies what survives when a physical word or carrier is compressed.
+
+- [Logarithmic dimension of scattered two-run hits](https://github.com/eliottcassidy2000/each-problem/commit/92eb8d39d3c37ddca44475d8847cf20b4afca4d6): genuine seed-space sparsity can have Hausdorff dimension zero but critical logarithmic gauge one. Rapidly spaced levels, not bounded-gap recurrence.
+- [Parity compressed module observer](https://github.com/eliottcassidy2000/each-problem/commit/8bc401235794cf69119f410aea85fa4480d74f64): odd-cycle cover parity cuts formal profile count to floor((n−1)/2); finite-field signs and factorial tariff give min(d,(p−1)/2). Complete for unmarked substitutions, not physical type recovery.
+- [Missing-shell lag marks](https://github.com/eliottcassidy2000/each-problem/commit/cf485ab4e3399287d68b881c98c315c1fc3009f2): first four cluster lags excluded; exact minimum parent spacing14 comes from low-three-bit seam at lag5. First-marginal phase law alone loses this correlation.
+- [Bounded backward-target DP](https://github.com/eliottcassidy2000/each-problem/commit/73b3855e5fb48499aa2b5878061e025c4899d8c4): at chronological cuts at most b+1 old runs occur, because all nonfirst starts must be named future backward targets. Exact linear-arithmetic count for fixed b; one-chord family b≤2. [800 tests](https://github.com/eliottcassidy2000/each-problem/commit/cbbf9efe8ce71d8656e0e7e215d1e1c79de9bf3b).
+- [Split precision collision wheel](https://github.com/eliottcassidy2000/each-problem/commit/5f8659d0c59978077bf2bb96f8e352b9628eb1d1): preserve the exceptional gcd classes while correcting dyadic bits, then use full modulus groups on the residual. The resulting O(e²+(e+a)a²) width removes unnecessary early protection.
+
+Next: develop exact finite-characteristic cancellation tests for physical observers; extend lag correlation beyond the first possible lag; establish integer descent for generated counts. Every proof is scoped to the stated carrier or formal observer, not an unrestricted conjecture.
