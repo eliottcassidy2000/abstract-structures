@@ -1,0 +1,5 @@
+# Shelor cut lifetime Markov bridge
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/29ff7e4eb789765294215b78fd582a654afb6986) · [historical Opus S74](https://github.com/eliottcassidy2000/math/commit/a0518f53cd622f71d2e268effa09519cce3bdc15).
+
+Named cut-arc inheritance makes U/F/D pop 0/1/2 newest arcs and push one; older max intervals grow by one. Two seed cuts of size n−1, one always, the other conditional; n−2 impossible; remaining lengths occur at most once. Joint survival counts across marked births factor by gaps as F_(2g−1), with prefix B_i=F_(2i+2). Reverse-age indicators exactly equal a two-state Markov chain started at1 and conditioned to be 0 after m+1: stationary weight a=phi^−1/sqrt5 and second eigenvalue phi^−4. This is an exact finite conditional law not an assumed independent approximation. Cross-links S159 interval gas, S163 Pell transport, S165 marked-slot Plancherel, Parmenides integral top-character obstruction.
