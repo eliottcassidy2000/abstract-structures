@@ -1,0 +1,7 @@
+# Prime-power transparent strong roots
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/a77f75e3374c11c0e63710916f095f441657a111), [S262 source](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/00-navigation/S262.md), [prior transparent seam](https://github.com/eliottcassidy2000/each-problem/commit/bb86a97e316b2d76ae4e9746d143ae6b343b81fc).
+
+A block B with nonempty nonadjacent slot-unit mask S mod p supplies strong rooted tournament B^m -> z -> B^m with one extreme reversed arc. Every signed rooted response splits into three cases, each retaining at least m-1 copies of one of two adjacent slot evaluations. All four ports vanish mod p^(m-1), while Q_j remains unit on S. Explicit p=5 B five-site mask {1,4}; p=2 singleton gives exact depth m-1 in S_1^- on full-span backarc, H=2^(2m-1)+1. Preserves a modular response guard, not an exact positive target controller.
+
+Lenses: [Eisenstein shores](https://github.com/eliottcassidy2000/math/commit/50af0ab0d93cfa406e001b8a82a7505dc54f6e4e), [Schur exchange hostile](https://github.com/eliottcassidy2000/math/commit/ab7e4f1d4c97c024b0d96dcb9a42aa1964815ec5), [alternating factorial moments](https://github.com/eliottcassidy2000/math/commit/c1f706f8739e36dec0b8cd549559683f541e0810), [peer one-backarc monoid](https://github.com/eliottcassidy2000/each-problem/commit/18716d0ec7c4d05128a68b085b18efa65baa3429).
