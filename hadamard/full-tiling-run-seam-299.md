@@ -1,0 +1,2 @@
+# Full tiling run grammar
+Hamilton paths are compositions without adjacent singleton runs; odd cycles are unique odd intervals. The two endpoint singleton states suffice for exact marked arc frequencies, and reversing consecutive seam arcs separates ordered join factors. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/1f75368aeb3dba2dc6e02ba89fae4798ac1bbf10).
