@@ -1,0 +1,3 @@
+# Perfect matching occupancy inside cycle cube
+
+Relative to one matching, valid cycle vectors are all choices except affine cylinders x_e=x_f=1 for two nonmatching contacts at a vertex. The first four attainable densities at fixed rank>=4 are 1,3/4,5/8,9/16, with all gaps sharp. Full cube iff alternating independent cycles; 3/4 iff one ternary theta plus binary cycles and fixed bridges. https://github.com/eliottcassidy2000/each-problem/commit/6da253a959741784f2fa309c8f7f8a378277fdf3
