@@ -1,0 +1,3 @@
+# Equal-Q residues ↔ optimal min-plus physical clock
+
+[Exact proof/replay](https://github.com/eliottcassidy2000/each-problem/commit/a8f32ae271b229d74148c1f11b879b20502497d1). Raw cores Q=1088,32,256,104,416,296,1184 expose odd factors17,13,37 and exact dyadic cost. A clock has unique (a,c,d,b) with Q=1088^a104^c296^d2^b; unit coverage iff max over group of shortest register cost ≤b. Dijkstra generators5,19 costs5,8; bounded ratios85/73,41/13,79/23 costs0,2,2. Minimize exact integer Q across triples. M396 optimum(1,0,1,65), M8712(3,2,3,97), M19008(3,5,5,99), log10 minima25.075,49.758,61.353. S327 equal-clock switches, S322 dyadic source bank, S298 Apéry shortest paths. Exact within raw palette, not arbitrary core or global coverage.
