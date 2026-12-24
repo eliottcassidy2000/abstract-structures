@@ -1,0 +1,2 @@
+# Physical port upper-block cancellation
+Actual ordinal two-path covers factor strict upper block (u+D1)(v^T+1^TD) times middle factors 2+d. A triangular pivot inverse maps each complementary column to a constant prefix, telescoping all strict upper Schur blocks away. Good-prime local Smith modules split. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/ce709693536e8c6e6faf09fd7e496aa1167e4f2d).
