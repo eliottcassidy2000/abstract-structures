@@ -1,0 +1,2 @@
+# Triangular-lattice square optimal coloring rigidity
+Every seven-coloring of T² is a palette permutation of x+3y or x+5y mod7. Outer edge-site bit cycle forbids 10, forcing one chirality, corners forced. Adjacent radius-two flowers share a distinguishing equal pair and all seven palette residues. No aperiodic optimal colorings on this graph; not the Euclidean plane unit-distance problem. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/641d41a4d818576f1f312a3bb47d77ca7a9b9364).
