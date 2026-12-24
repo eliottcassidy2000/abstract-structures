@@ -1,0 +1,2 @@
+# Interval chromatic register of selected internal arcs
+For increasing chain visits, desired arc sets either branch (impossible) or form increasing paths. Their contracted spans form an interval graph, giving exact product chromatic polynomial, minimum visits by maximum overlap, and complete joint surjective fill law by finite differences. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/f69b29fd6c8748f921d237f79e42e3cbb289e886)
