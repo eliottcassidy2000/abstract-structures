@@ -1,0 +1,2 @@
+# Exact bounded support through complementary Apéry representatives
+For mixed powers q^i h^(n−i), D>=q−1, bounded support iff N and T_n−N are in the unbounded semigroup. Carries form integer intervals, so each canonical residue has no gaps. Coverage across all levels iff D>=q(h−1); equality T_n=A_(n+1) forces a two-depth decoder. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/994e6daab69c266515fbee4468796d9fcc21afad)
