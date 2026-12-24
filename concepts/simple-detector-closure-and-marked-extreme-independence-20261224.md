@@ -1,0 +1,4 @@
+## Simple detector intersection and exact closure
+Two simple detector supports in arbitrary rank are simultaneously coordinate. Their intersection determines exact ordinary flag and stable generic quotient counts. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/58b622b95f9b8d5064d7813b6c50d72bd8a7726e). In rank six all three-simple-generated detector spaces have full zero-wedge closure. [Census](https://github.com/eliottcassidy2000/each-problem/commit/ea128fc0a8b4ae01d787c0267323cc47297efbb5).
+## Overlap defeats independence only at finite scale
+Two extreme transposition signs converge to independent marked Poisson processes; their named endpoint scores remain independent Gaussians. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/f9368d6f4e97f15016269d4768fdd0e1058bb305).
