@@ -1,0 +1,3 @@
+# Positive information without 0/1 decision gain
+https://github.com/eliottcassidy2000/each-problem/commit/f041c459076387983612943c2d43a994ce2610e8
+Shared CRT branch weights9:6:1. Local likelihood minima at units yield exact Euler-product prior thresholds; original prior always MAP A for every residue, even infinite odd-adic observation. Valuation is sufficient; first divisibility bit gives 3/(16p³) nats; omitted higher precision decays p^(-3k-2).
