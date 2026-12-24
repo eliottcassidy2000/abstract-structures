@@ -1,0 +1,5 @@
+# Adaptive principal rectangle decoder (3×b)
+
+[Proof and replay](https://github.com/eliottcassidy2000/each-problem/blob/43ba76eeebaacc3bfab03e675b45ae88b84045fa/tournament-metagraph/littlewood-s297-optimal-adaptive-three-row-divisor-clock.md); [S297](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session297_parity_cutoff_20261113/CYCLIC.md); [Noether physical query](https://github.com/eliottcassidy2000/each-problem/blob/80f998e176636d7b84e0170d89bd214c782e5b62/tournament-metagraph/nemenyi-s297-joint-blue-origin-clock-divisor-decoder.md).
+
+Root-blue cyclic stabilizer divisor r; origin M/(p^u q^v) tests x≥u AND y≥v. Every 3×b principal-filter grid reaches information-optimal depth d=ceil(log2(3b)); query (1,t), t=max(0,b−2^(d−2)), then if no query y≥t to split L-shaped region. Lower rectangle 3t≤2^(d−2), recurse. Extends to (3·2^h)×b by block threshold. 3²·5⁴: fixed6, separate adaptive5, actual joint4. m disjoint pairs 4m vs5m, info exact m≤10. 98,688 exact controls. Links Ferrers staircase, S295 context bits, S294 valuation bank, S296 named phase. Not full chord or iso decoder.
