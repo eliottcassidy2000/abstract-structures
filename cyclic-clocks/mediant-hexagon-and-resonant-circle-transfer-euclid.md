@@ -1,0 +1,5 @@
+# Mediant hexagon and resonant circle transfer
+
+[Mediant hexagon](https://github.com/eliottcassidy2000/each-problem/commit/fcfaa1e8d62f9b30dc4c407335c5ed0092d0d653), [one outlier](https://github.com/eliottcassidy2000/each-problem/commit/9b00eccdb6898bcc18cc0269cdc092c8f8c0cb24), [two outliers](https://github.com/eliottcassidy2000/each-problem/commit/1ba2f184946062ce1abd561c6b26b44794d050fa).
+
+The sum relation transfers from integer speeds to their nearest-integer witnesses, giving a literal two-dimensional hexagon of errors. Its determinant sections are indexed by a single inverse-residue congruence and have explicit width. A bounded old carrier then permits exact transfer of one new speed or a correlated pair: separate the old depth shells needing zero, one, or two new marks, and integrate/count the appropriate mask. A common large multiplier gives equidistribution *of that mask*, not independence within it. The named branch chart is sufficient and the complexity is in reduced ratio, not multiplier height.
