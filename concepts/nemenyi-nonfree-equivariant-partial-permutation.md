@@ -1,0 +1,3 @@
+# Nonfree equivariant partial permutation packing
+
+An invariant disjoint cycle system is a partial permutation on a union of full vertex orbits. Equivariant successor maps must preserve stabilizer structure, not merely orbit cardinality. Compose maps around quotient cycles, retaining the cycle decomposition on the root fiber. An exact cover of their quotient support counts invariant packings. This extends free translation voltage to fixed-point/mixed Frobenius orbits. [Paley27 semilinear mod1053 proof](https://github.com/eliottcassidy2000/each-problem/commit/06fb849fbf2c0ce438a76ecd925a8edcebb43c09)
