@@ -1,0 +1,3 @@
+# Independent digit lifts on one physical plane
+Ternary port M2,M3 preserve E=O; on it A and DA give D modulo any M because A unimodular. Loops D,G=D²A at mod-four address (1,0) generate radial and vertical ternary tangents. DA²D=2U with U unimodular, and A^6≡I+4I mod8, supply independent dyadic lifts while preserving the entire ternary address. Exact joint image h≡1 mod3.
+https://github.com/eliottcassidy2000/each-problem/commit/1f2da68956c0d5e14ec986c2c7f1226d2f22849d
