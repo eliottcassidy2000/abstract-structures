@@ -1,0 +1,2 @@
+# Second-moment count ray
+For 3 distinct nonzero values, first two moment constraints have a one-dimensional finite-field kernel. Normalize one coordinate and enumerate the tiny modular rectangle via Euclidean floor-sum prefix counts, then test the third coordinate. F6 4-type least positive total 641636096; root counts force subgroup index ≥1118358067 before a half-degree phase is even feasible. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/5da956ad71a406c7cb6e1b282afb2e77e4bfc697).
