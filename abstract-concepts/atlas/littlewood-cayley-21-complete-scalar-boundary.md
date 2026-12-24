@@ -1,0 +1,3 @@
+# Complete C7⋊C3 signed transfer census
+
+[Transfer 319 proof and finite certificates](https://github.com/eliottcassidy2000/each-problem/commit/048633bc8b4dd7f4c1dc23e39e743a69ea707c5d). All 1024 skew sets give 32 group-automorphism orbits, 27 board classes. Five have explicit cyclic relabeling (100 masks, 96 nonnormal), hence scalar; 22 are chiral, regular automorphism group exactly 21 and M01 nonzero mod65521 on every representative. Thus scalarity iff self-conver​​se iff circulant here, not equivalent to chosen nonabelian connection-set normality. Archive witness maps to class24; earlier field founder class88; inner flip class92. No extrapolation beyond this group.
