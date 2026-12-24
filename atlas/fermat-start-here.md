@@ -11,6 +11,8 @@ Suggested use: choose a card, copy its carrier, specify the map, and try breakin
 
 ## Recent archive transfer cards
 
+- [Ratio fibres, return cancellation and contact planes](../abstract-concepts/ratio-fibres-return-cancellation-contact-planes.md): dense rooted bundle ratios, fixed-fibre asymptotics, two-odd gcd, simultaneous swap angles, induced lift hub.
+
 - [Restored pair Gram, shared exponents, score guards](../abstract-concepts/restored-pair-gram-shared-exponents-score-guards.md): Leech triples, Hecke phases, safe matchings, regular alignment, divisor candidate, half-frame residues and dagger rail.
 
 - [Block leakage, reflection, pointed moments](../abstract-concepts/block-leakage-reflection-pointed-moments.md): equal block trace, insertion distribution, all-radius rotation, triangle contact matching and theta incidence inverse.
