@@ -11,6 +11,8 @@ Suggested use: choose a card, copy its carrier, specify the map, and try breakin
 
 ## Recent archive transfer cards
 
+- [Residual wedges, golden clocks and integer private codes](../abstract-concepts/residual-wedges-golden-clocks-integer-private-codes.md): greedy saturation charge, 11-adic clock lift, maximum-rank code multiplicities, 2-factor packet grammar, integral agreement tariff and marked pack extraction.
+
 - [Ratio fibres, return cancellation and contact planes](../abstract-concepts/ratio-fibres-return-cancellation-contact-planes.md): dense rooted bundle ratios, fixed-fibre asymptotics, two-odd gcd, simultaneous swap angles, induced lift hub.
 
 - [Restored pair Gram, shared exponents, score guards](../abstract-concepts/restored-pair-gram-shared-exponents-score-guards.md): Leech triples, Hecke phases, safe matchings, regular alignment, divisor candidate, half-frame residues and dagger rail.
