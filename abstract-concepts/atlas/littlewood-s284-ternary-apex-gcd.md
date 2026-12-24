@@ -1,0 +1,3 @@
+# Endpoint group floor versus numerical gcd
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/66a8ffb5521c0bcb8a294c8ea0c9ddd19e82bda3). In the iterated C3 tournament, a one-apex Hamilton count is quadratic in its named attachments. Its exact 3-adic gcd is controlled by the base and symmetric two-path endpoint coefficients, grouped by LCA depth. Cross-top pair formula is a one-dimensional three-consecutive-entry transform of the normalized child path-cover profile. First strict excess is depth6: group floor353, actual gcd valuation354. Roots S284 occupancy, THM3134 Newton profile, S283 quadratic contraction and S280 Smith torsion. The result separates stabilizer divisibility from count divisibility.
