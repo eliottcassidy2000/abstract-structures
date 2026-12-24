@@ -1,0 +1,3 @@
+# Pair-swapping anti-automorphisms versus transfer scalarity
+
+[Transfer 314 proof and exact witness](https://github.com/eliottcassidy2000/each-problem/commit/c87462b0a5e2c258a2e27172f9ffcdb36115a9b5). At odd order converse negates off-diagonal transfer and fixes diagonal. Every abelian Cayley board has a pair-swapping anti-automorphism x→a+b−x, hence M=H/n I. Nonabelian C7⋊C3 order21 explicit skew set gives all ten nonzero distinct absolute inverse-pair values; fixes automorphism group to regular left action and proves non-self-converse. This separates vertex transitivity, regularity, anti-symmetry, and Cayley commutativity; no necessary characterization of scalarity claimed.
