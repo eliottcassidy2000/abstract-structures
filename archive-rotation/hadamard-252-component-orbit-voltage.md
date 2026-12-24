@@ -1,0 +1,2 @@
+# Component orbit voltage and coherent lifts
+A feasible ordinary signed-wiring lift is a torsor of component flips. Each component orbit contributes one XOR bit to the full vertex-cycle index. Exact order r fails only at fixed nonzero r-power bits on orbits with r/d even. A subgroup section reduces to stabilizers of the component orbits and is automatic with a fixed point in each stabilizer. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/bdb421a2948fc853268447e735b1f40bb51066a3)
