@@ -1,0 +1,3 @@
+# Separated diagonal strip
+
+[Proof and exact tests](https://github.com/eliottcassidy2000/each-problem/commit/c34fc7a32b2df40f66851db0dfb739ef0f9e740d). Diagonal anchoring becomes a literal induced neutral-strip insertion once every lower endpoint precedes every raised upper endpoint. Skeleton permutations with a rises and b forbidden falling slots have exact strip factor sum_j (-1)^j binom(b,j)(a+1-j)^t. The asymptotic growth base is maximum matching of the bipartite defect graph plus one. Defect doubles after separation, and always does for at most two reversed arcs or a fan. A three-defect order-six witness H19→35 disproves universal one-layer doubling, not strict monotonicity. Physical seam separation is the needed register for the exact exponential law.
