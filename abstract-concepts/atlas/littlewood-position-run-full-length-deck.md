@@ -1,0 +1,3 @@
+# Position-run inversion of odd-cycle length partition deck
+
+[Transfer 321](https://github.com/eliottcassidy2000/each-problem/commit/ae90192143bfcc9da24a1ff69ec661f321ef96c2). Odd-edge runs cancel; even runs give disjoint induced W(0) factors independent of gaps. Fourth-order coefficient closed at all n. For each odd partition λ choose runs with those odd vertex sizes; integer-skew sum equals triangular atom-assignment matrix Aλμ times weighted odd-cycle length-partition deck. Diagonal 2^(n−ell(λ)) prod multiplicity factorials. Full named position-run pattern bank recovers all unmarked length partition weights, while W collapses them by deficit. Exact Smith n3–9 and inversion mod primes>n.
