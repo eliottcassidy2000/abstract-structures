@@ -1,0 +1,3 @@
+# Feedback-two cycle extremal clock
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/fc305c86c5dfd5644aec85d8492f93742b5a268a). Two marked apices split a Hamilton cycle into ordered transitive-chain runs. Nine-state status clock gives entrywise exchanges U before mixed letters before D. For sorted U^u W D^d count 2^m−(2^w+1)(2^u+2^d)+2^w+4+adjacent switches; optimize to balanced U/D and one middle mixed bit only on odd length. Thus FVS≤2 exact maximum for m=n−2 even≥4 2^m−4·2^(m/2)+5, odd≥5 2^m−6·2^((m−1)/2)+6, small 1,1,3. Gap12 at n7 in restricted family. Joint endpoint constraints and ordered runs critical; no unrestricted cycle or path minimum-size claim.
