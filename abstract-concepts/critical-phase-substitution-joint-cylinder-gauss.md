@@ -1,0 +1,5 @@
+# Critical phase substitution and joint cylinder
+
+The literal q2 Hamilton clock A=[[11,18],[4,7]], z=(25,34), h=Y+6 has six regular 7-adic branches per target plus a single possible square-critical branch. Each singular branch is isometrically h=α+49u t², so exact fibre size follows from square-root counts. For simultaneous 7 and13 targets a common phase mod56 is necessary, but every deepest critical 7 phase is k=25 mod56 and can be replaced by a regular phase k=19 mod56 with the *same* reported 13 residue. Thus the entire pure q2 joint image is a cylinder modulo 343·169 with 21283/57967 density, stabilizing at all higher powers. 19 can be adjoined freely conditional on the joint phase. This is an exact alternative-chart gluing law: local singularity is removed by an actual compatible replacement, not independent marginal surjectivity. No exact integer target or prime-lane claim.
+
+[Proof and pinned archive roots](https://github.com/eliottcassidy2000/each-problem/commit/7732c975377b5a63da9b44046c55ab70d0afbed3).
