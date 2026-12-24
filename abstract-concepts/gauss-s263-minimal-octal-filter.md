@@ -1,0 +1,2 @@
+# Minimal octal length filter
+The positive rooted length-convolution polynomial gives a universal octal filter iff divisible by S8. Exact class recursion and subset DP rule out all seven-vertex carriers and give four eight-vertex classes, two converse pairs, common K=231(1+z)S8. [Complete certificate](https://github.com/eliottcassidy2000/each-problem/commit/7609030d62d88db9dd8f9f7a0166ecc1018f267f). Seven-site flatness is equivalent to c5=7+c3,c7=10+4c3,d33=c3/2, unrealized. S263, S175 class quotient, S71 native length carrier, S269 dyadic residue architecture.
