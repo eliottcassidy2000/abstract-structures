@@ -1,0 +1,2 @@
+# Antireturn rare events and central excursions
+Monotone coupling of normalized radix carry rows permits at most one antireturn. A union bound prices rare maximal-row endpoints by 3r instead of 3·2^r. Central words are weighted nonzero-carry excursions; singleton gain separates parity defects, higher runs have a controlled total. Exact optimal orbit through r≤sqrt(C)/(2b). [Proof](https://github.com/eliottcassidy2000/each-problem/commit/47b23005f66374b73bf332258aa7590a09402d75).
