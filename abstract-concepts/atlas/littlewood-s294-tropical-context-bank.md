@@ -1,0 +1,5 @@
+# Finite tropical context bank
+
+[Proof in each-problem](https://github.com/eliottcassidy2000/each-problem/blob/dceca03ffd99f3590de5814c8ffe8c8107256131/chan-pak/littlewood-s294-tropical-context-bank-four-ternary-digits.md); [source S294](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session294_context_27_20261113/README.md).
+
+Any fixed finite tournament ordinal block bank has a finite set of positive evaluation addresses that simultaneously computes raw and actual uniform context gcd valuations for every multiplicity vector. Discarded addresses are coordinatewise dominated by an earlier address; Dickson's lemma gives finiteness and truncated residue tests certify termination. Tropical linear forms have factorial exposure offset v_p((n−1)!). Actual 29-vertex g (masks 40,80,88 with multiplicities 1,3,1) has v3(raw(g^r))=10r, v3(I)=min(11r,10r+4), v3(H)=11r; first raw minimizer 11. Connect S294 8-clock/27-Collatz cylinders, square-sum forest factorial, S293 finite cyclotomic tariff, S289 ordinal entropy, Fermat S6146/Lagrange center weights. No positive coverage or all-bank uniform cap.
