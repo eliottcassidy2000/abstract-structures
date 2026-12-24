@@ -1,0 +1,5 @@
+# All-cycle contact lower bound under uniform substitution
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/blob/0c9770c0e9428573d0a402627ba8579ae0a18af5/chan-pak/littlewood-s310-all-cycle-uniform-contact-bound.md); [S310](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session310_positive_clocks_20261113/CONTACT_POLYNOMIAL.md).
+
+For nonempty B, odd/even nonempty selected path weight O=Q_B(2)/2, E=Q_B(2)/2−H(B), exact signed balance E−O=−H via all odd OCF atoms. Put R_i=Q_i(2)/H_i−1. For uniform substitution H≥∏h_i·Σ_(all quotient directed cycle packings) ∏_C(∏R_i−(−1)^|C|), including even quotient cycles via odd total local length. Exact positive subfamily one visit per touched block. Strong quotient with C3 blocks H≥9^k+3^k(1−(−1)^k); k3 bound783 vs old81, actual3159. 75 signed balance and all64 4-vertex quotient blowup checks. Links S305 two-slot clock, S306 visit hierarchy, S303 normal form, balanced-seam census contrast (nonuniform). No general real-root or Chan–Pak claim.
