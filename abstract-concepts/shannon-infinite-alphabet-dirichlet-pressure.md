@@ -1,0 +1,3 @@
+# Infinite alphabet pressure
+
+For root-amalgamated tournaments, interior block weight is binary incidence orbit count divided by two-bin cover count^t. A strict sum <1 yields a geometric Dirichlet sum only if the endpoint banks also converge; use Paley spectral embedding to pay that separate endpoint debt. Literal C3, strong4, C5 and all prime Paley blocks give density-zero scalar monoid at t=499/500. Singleton reservoir is the precise escape. [S202 proof](https://github.com/eliottcassidy2000/each-problem/commit/a913b369c747a8bbbcc0011aa757b7fd9d0a117a).
