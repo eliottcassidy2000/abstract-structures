@@ -1,0 +1,2 @@
+# Paley sink-carrier of elliptic halving
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/9e8bca723aed44f91a24f746333cb009e6f67ca4). On an odd-characteristic split cubic the marked root is divisible by 2 exactly if both incident differences are squares; at q=3 mod4 this is a unique sink of a transitive tournament, at q=1 mod4 it is a universal vertex of the induced Paley graph. Quadratic twists invert the graph.
