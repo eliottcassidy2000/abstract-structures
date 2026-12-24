@@ -1,0 +1,3 @@
+# Hook positivity and common one-switch Walsh fluctuation
+
+[Proof and archive correction](https://github.com/eliottcassidy2000/each-problem/commit/f053f8475977bf82fe21ef4043026b874f196fc6). Hook coefficients are exact one-switch oriented Hamilton order counts (Irving–Omar Proposition 26), strictly positive for tournaments n≥4 by Havet–Thomassé. Paley(7) middle hook 84, not negative. In random tournaments every normalized interior hook differs from normalized H by −2 V₂/(n−2)+R, with uniform L4 maximum residual O(n^(−7/4)); n^(3/2) differences have one common Gaussian limit (variance 8). Cross-index: oriented path signs, symmetric functions, Walsh forests, score quadratic, Bonami, grouped phase observer. No claim for nonhook positivity.
