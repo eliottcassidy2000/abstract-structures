@@ -1,0 +1,2 @@
+# Unit-difference divisor envelope
+Subtract two correlated clock samples: reduced denominator of (10^(hD)−1)u/q is M/gcd(M,h), by LTE; difference stays in K−K for clean x. Exact unit-gap distance divided by 10^(hD)−1 gives the fence, optimized over divisors h|M. Signed-cylinder pruning visits only occupied unit nodes. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/9043ce28a9d23f0f08c40619745b7295375f5064).
