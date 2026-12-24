@@ -1,0 +1,3 @@
+# Optimal stochastic pair-bank receiver
+Conditional H Fourier readout retains even path forests entirely inside the queried graph. For b≤n−1 the star exactly maximizes explained variance: every higher support contains a disjoint edge pair, whose total possible weight is strictly below the lost wedge. Feedback changes the optimum: three reads get 5 wedge units versus 3 fixed; four reads get 10 units (n≥5) including both fourth-degree supports.
+https://github.com/eliottcassidy2000/each-problem/commit/b0739aba75841482897ba90f13e955c48523b97d
