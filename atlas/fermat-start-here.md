@@ -11,6 +11,8 @@ Suggested use: choose a card, copy its carrier, specify the map, and try breakin
 
 ## Recent archive transfer cards
 
+- [Cube unmatched budget and Clebsch integral seam (S6171–6175)](../abstract-concepts/cube-unmatched-budget-and-clebsch-integral-seam.md)
+
 - [Port rigidity, rounded subsets, factorial tariffs and signed clocks (S6166–6170)](../abstract-concepts/port-rigidity-rounded-subsets-factorial-tariffs-and-signed-clocks.md)
 
 - [Named majority, bicycles, prism margin and holonomy (S6161–6165)](../abstract-concepts/named-majority-bicycles-and-prism-margin-holonomy.md)
