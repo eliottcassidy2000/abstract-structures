@@ -1,0 +1,3 @@
+# Old-root three-cover seam
+https://github.com/eliottcassidy2000/each-problem/commit/74c69f546ad7d585947f9691b30cf3523c0e7069
+R_w(new)=2^(m−p)(2^p R_w−A_wv+2·3^(p−1)C_wv), with A end-marked two-covers, C two-root three-covers. From transitive seeds old dyadic relandings exactly H5 and9. All second steps from these one-back-arc cores impossible even with any reroot and singleton padding. General nontransitive starts remain open.
