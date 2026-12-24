@@ -11,6 +11,8 @@ Suggested use: choose a card, copy its carrier, specify the map, and try breakin
 
 ## Recent archive transfer cards
 
+- [Record-leg grammars and physical defect pricing](../abstract-concepts/record-leg-grammars-and-physical-defect-pricing.md): record run filter, weighted lattice prefactor, clone marginal ladder, pentagon tariff, full Sidon-anchor matching (S6296–S6300).
+
 - [Glide entropy, critical moments and final bits](../abstract-concepts/glide-entropy-critical-moments-and-final-bits.md): swap-frequency dimension, critical delay moment, Lipschitz entropy, synchronized final bit, record-bound lattice prefactor (S6291–S6295).
 
 - [Component tails, orbit blocks and protected registers](../abstract-concepts/component-tails-orbit-blocks-and-protected-registers.md): second rarity coefficient, spine entropy, signed spectral split, joint flat residue and all-time torsion bank (S6286–S6290).
