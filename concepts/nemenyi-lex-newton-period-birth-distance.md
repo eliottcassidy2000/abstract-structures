@@ -1,0 +1,5 @@
+# Lexicographic Newton tensor and genuine period birth
+
+Lucas splits a length p^h Newton word by its top digit c. Only the highest c-coefficient inherits the residual lower-digit kernel. This yields an exact Hamming distance recurrence to the old period and a weighted population enumerator for binary words. At first pointwise birth the distance is (p−1)p^{h−1}, even when the dimension grows by one. At first binary birth every column has the same mixed population w. The true number of physical lifts is a product of binomial coefficients, with the anchored column separate.
+
+[Pointwise fresh-period distance](https://github.com/eliottcassidy2000/each-problem/commit/2982c1487e9e4bbcad4308627615dd035686d279); [binary population enumerator](https://github.com/eliottcassidy2000/each-problem/commit/29ab89ed6e2e127cfd61f89d360d574c7ecaa16e).
