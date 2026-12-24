@@ -1,0 +1,3 @@
+# Signed physical strong slot lattice ↔ central factorial Smith basis
+
+[Proof/replay](https://github.com/eliottcassidy2000/each-problem/commit/024944c2902263037699adf1f774d5f80bd9ea89). At order n≥5, first k≤floor((n−1)/2) Q or nonempty P observer lattice has exact Smith factors d_i=2 i^(δ−1)(2i−1)!, δ=1 odd or2 even. Basis F_i=2z^δ∏_{l<i}(z²−l²); normalized eval is unipotent Pascal row table (odd binomial, even sum adjacent). On equal first k−1 coordinates, ΔP_k divisible by d_k; first matching section jump divisible d_k(k−1)! perm(M). Actual n8 k3 ΔP3=720 attains generator. 2400 factorial controls. S331 strong lattice/sections, S330 detection depth, S323 exact prime guard dimension. Exact signed lattice, not positive realizability.
