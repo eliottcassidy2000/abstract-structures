@@ -1,0 +1,3 @@
+# GS antipodal triangle flux and spectrum
+
+[Transfer 322](https://github.com/eliottcassidy2000/each-problem/commit/e1c533f8d293fe1404d34eade9d36848aa9d18d2). Flip nonbackbone arcs: exact c3 difference = first-row forward marks + last-column forward marks −(n−2), telescoping all interior terms. GS makes boundary rows equal; independent first-row bits give binomial. Odd-order triangle parity depends only reflection-invariant triples, conditionally fair outside boundary n≥5; even-order GS has even c3. Actual simple/weighted order-seven skeleton 88 classes, 246 distinct/256 total edges; silver quadratic factor absent in both. Named boundary law separates cube metric, class collapse and antipodal graph.
