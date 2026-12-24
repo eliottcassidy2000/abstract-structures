@@ -1,0 +1,3 @@
+# Same-root Fermat gluing ↔ positive-cone rearrangement
+
+[Proof/replay](https://github.com/eliottcassidy2000/each-problem/commit/6f87d0fa6c09984d8cab71dedc5dcc9ee8103eb9). Fixed multiset of positive seam lengths j: ascending order minimizes H and all real optional Q(z), z≥1, descending maximizes. Also simultaneous ordered-nonempty F_m extrema. Adjacent ba−ab for a<b yields ΔQ=z times a polynomial with nonnegative coefficients in z−1, ΔR+≥ΔR−≥0 in same coefficient cone, ΔB=0. These signs survive every common suffix, so bubble sort suffices. 36,450 exact controls; literal (1,2,4) vs (4,2,1) Q=287825856/441504192. S328 four-state memory, S326 all-slack extrema, S325 chart overlap. No phase-constrained or absolute target completeness claim.
