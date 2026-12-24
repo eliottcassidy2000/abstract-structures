@@ -1,0 +1,5 @@
+# Named support and capacity reservation
+
+Three exact scoped models: [prime-power alphabet](https://github.com/eliottcassidy2000/each-problem/commit/8e343a1c46b40acb6374e0970e586f75d0155771), [two-hole circular convolution](https://github.com/eliottcassidy2000/each-problem/commit/d9e20c06159f59d55a06284d110bf1375ad62fe2), [asymmetric cube](https://github.com/eliottcassidy2000/each-problem/commit/f11bb6c364972fc73ae69a8f45c8cc7607d3d1b7).
+
+Carrier → mark → quotient → obstruction: top Lucas digit → image set → degree → missing alphabet first at quadratic; cyclic sum → named hole difference → total count → coset and antipodal anomaly; weighted Boolean cube → named conflict-neighbor capacity → total parity bank → a shared unmatched amount. Recover the relevant mark before comparing totals. The cube's repair is exactly max(0,a^(n-1)[(n-b)a-n(n-1)]) for a≥n and b≥max(1,n−2). The reservation of disjoint Good capacities is an exact proof, not heuristic analogy to [LCA ownership](https://github.com/eliottcassidy2000/each-problem/commit/60265dfe2fa55a70467a637586b33bf5d7d6b043). Next: lower rungs b<n−2. None settles pi, Collatz, or general tournament perfection.
