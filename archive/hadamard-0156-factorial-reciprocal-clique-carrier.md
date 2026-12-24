@@ -1,0 +1,3 @@
+# Threshold contraction and factorial loss
+A bidirected clique of size r contracts through r entry thresholds. A quotient word that survives k thresholds has at least k(r−1)! physical contiguous expansions. Induction preserves other disjoint cliques and gives the factorial product. Resolving unrelated pairs probabilistically gives exact lower matching moments for the paths lost by reciprocal erasure.
+https://github.com/eliottcassidy2000/each-problem/commit/e496ff2b80cce9bbf04ad6a4ac26a5eb20cf4df3
