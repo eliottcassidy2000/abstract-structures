@@ -1,0 +1,2 @@
+# Signed curl fibers are SCC rotations
+Gauge apex all-out. Signed 4-Pfaffian equals triangle curl; gradient kernel on ±1 edges is exactly directed cut reversal, hence cyclic SCC rotation. One named score disambiguates every fiber. Generic linear inverse Smith defect m^(m−2). [Proof](https://github.com/eliottcassidy2000/each-problem/blob/d7ee9bc7768d22738b08c6f5220f504d93812731/tournament-metagraph/erdos-named-02396-s210-pfaffian-scc-rotation-inverse.md)
