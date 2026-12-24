@@ -1,0 +1,2 @@
+# Extremal equality forces ownership
+At sharp maximal order for a min-outdegree-k minimal tournament, S of tight vertices has k+1 or k+2 vertices and each remaining vertex has one incoming owner from S. Proper induced cores are precisely terminal SCC suffixes of S with all mandatory children surviving the corresponding threshold peel. Strong S makes arbitrary (k−1)-degenerate complement sufficient and necessary. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/f9a227129e3fa2e3848f6bb56a81d5f496a94f87)
