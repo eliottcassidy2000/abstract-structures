@@ -1,0 +1,7 @@
+# Endpoint phase and reflective orbit distance
+
+[Proof and optimal budgets](https://github.com/eliottcassidy2000/each-problem/commit/eb4b864d2fed32830a7c4d0653c36eec07ac7aa9) extends [S296 mask gluing](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session296_multicore_metagraph_20261113/metagraph/PROOF.md) and [internal-card distance](https://github.com/eliottcassidy2000/each-problem/commit/bb344a3b7402f39cee8235d429469952ac8cac82).
+
+**Typed mechanism:** corner normalization fixes internal phase; endpoint cards forget it. One agreeing internal card and any agreeing endpoint share a free coordinate (n>=6), pinning endpoint phase to zero. If all internal cards disagree, simultaneous endpoint complement invisibility gives a second distance ceiling. Literal blindness sets yield min(number of internal cards, total cards minus largest blindness). Reflective blue orbit coordinates replace individual chords by intersections of their blind sets. Capacities of symmetric pairs and the central triple yield optimal error/erasure banks. In even order, a single central oriented card determines an entire blue line, unlike a general line.
+
+**Limit:** named line instances and whole-card errors with distinct single deletions. Not unlabelled nodes or arbitrary-mask adaptive decoding. Endpoint cards have no intrinsic orientation, so an artificial upper gauge must not be credited as a read.
