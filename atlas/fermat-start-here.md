@@ -11,6 +11,8 @@ Suggested use: choose a card, copy its carrier, specify the map, and try breakin
 
 ## Recent archive transfer cards
 
+- [Restored pair Gram, shared exponents, score guards](../abstract-concepts/restored-pair-gram-shared-exponents-score-guards.md): Leech triples, Hecke phases, safe matchings, regular alignment, divisor candidate, half-frame residues and dagger rail.
+
 - [Block leakage, reflection, pointed moments](../abstract-concepts/block-leakage-reflection-pointed-moments.md): equal block trace, insertion distribution, all-radius rotation, triangle contact matching and theta incidence inverse.
 
 - [Crossed traces, cyclic flows, private labels](../abstract-concepts/crossed-traces-cyclic-flow-private-labels.md): mod-eight trace, exact median repair, zero-column contact, affine-plane star ambiguity and joint prime sieve.
