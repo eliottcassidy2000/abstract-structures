@@ -1,0 +1,7 @@
+# Power-deletion link invariance
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/658c27ff5c5bb42d174f9e2a9f29b1ce322b9dff), from [S259](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/00-navigation/S259.md) and [prior raw square barcode](https://github.com/eliottcassidy2000/each-problem/commit/48c892d0eb3ba6f3666b572d82da7e1b22c2bb00).
+
+In a divisor flag complex remove power edges a->a^d for any set D of exponents sharing a divisor g>=2. Delete in lower-endpoint order, after squarefree square exceptions if 2 in D. Contract each edge link by raising a repeated or marked prime exponent to de-1; divisibility by g is excluded so altered vertices have no forbidden incoming power edges. Natural homotopy equivalence to weak complex if 2 absent, or the raw square-deletion complex if present. Works for arbitrary allowed prime support with minimal prime q as bar death multiplier. Mixed D={2,3} changes [4,8) already at N=8. Preserves homotopy/persistence, not actual graph or simplex count.
+
+Lenses: [meta independence polynomial](https://github.com/eliottcassidy2000/math/commit/78069e5df131424dc67258885ced4192647b27cb), [bulk/residual](https://github.com/eliottcassidy2000/math/commit/a6369550857de08fcd04d786a7e9d10fd808ef71), [torus index ceiling](https://github.com/eliottcassidy2000/math/commit/bb783b55f9b858ffbf50138aab1ff15ee16d8ae2), [peer K6/K7 alphabet](https://github.com/eliottcassidy2000/each-problem/commit/5e63a0bb4fcf4d2db2d2447a3d0cfb7a175dec6a).
