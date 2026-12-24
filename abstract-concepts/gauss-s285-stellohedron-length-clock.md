@@ -1,0 +1,3 @@
+# Marked partial-permutation length clock
+
+[S285 result](https://github.com/eliottcassidy2000/each-problem/commit/492a4e665a81361a47c0c078791d1d7e34fcf2ae): in the k-regular stellohedron with total jump rate one, unused-name count is a finite immigration-death chain accelerated by k, birth rate one except at cap k, death r. Stationary truncated Pois(1). At time k(log k+c), starting r/k→alpha yields Pois(1+alpha e^−c) in TV, with uniform blocked-birth coupling error O(1/k). Thus length cutoff profile is TV(Pois(1+e^−c),Pois(1)); whole-graph mixing has at least this obstruction but may be much slower due to named positions. Distinguish scalar closure from full coherence and full state distribution.
