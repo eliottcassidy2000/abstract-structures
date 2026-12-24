@@ -1,0 +1,2 @@
+# Prime-power augmentation top-band
+Transfer227 Oct23 S44. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/e07419083fc7fd03172ed8841e0d7b88454eb049). For abelian p-group cyclic orders q_i, W=(p−1)p^(max a_i−1), N=Σ(q_i−1)+(k−1)W. Exact index N+1, norm final generator; top W layers counted by bounded deficit tuples. Owner-preserving integral charge filtration, not Fourier rank or H3 survival. Roots shared gluing, Jacobsthal displacement, rectangle guard amplitude.
