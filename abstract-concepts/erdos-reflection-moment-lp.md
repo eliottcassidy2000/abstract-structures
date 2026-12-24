@@ -1,0 +1,3 @@
+# Reflection-folded count moment LP
+
+Pair levels t and 6-t. Two even moments reduce their mass sums to one parameter; odd moments fix two differences from the third. A one-dimensional piecewise-linear program computes exact zero mass. A symmetric grid quartic is sharp precisely when three interpolation margins are nonnegative. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/c8af3909f38d9acd706639436c37215f9461a2b8).
