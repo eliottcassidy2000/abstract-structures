@@ -1,0 +1,2 @@
+# Regular completion marked spectral inverse
+Two actual skew characteristic polynomials (almost-regular source and regular completion) recover all-ones resolvent and centered spectrum via Schur complement. Fourth spectral energy lower bound equality iff deleted DRT, admissible-order nonzero gap divisible64. Orthogonal equivalence still loses physical arc structure. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/b64f1286d13d6044065ac7d90965f371fad3216e).
