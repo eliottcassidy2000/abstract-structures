@@ -1,0 +1,2 @@
+# Odd-closure spectral independent pairs
+Even path sites insert into existing cycle slots and leave the entire cycle-count law unchanged. For p odd path sites, the odd permutation cycle-count polynomial O_p satisfies O_{p+1}=v O_p+p(p−1)O_{p−1}. Imaginary rotation gives a Jacobi matrix with weights sqrt(j(j+1)); weight 2 per cycle yields K=r+2 sum independent Bernoulli(4/(4+lambda²)). [Proof](https://github.com/eliottcassidy2000/each-problem/commit/2078517eb1f0b8a91c24bcc92a564b278fc2ac17)
