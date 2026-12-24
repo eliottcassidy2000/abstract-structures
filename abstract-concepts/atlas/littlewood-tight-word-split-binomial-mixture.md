@@ -1,0 +1,5 @@
+# Tight metagraph words: bivariate split and marked junction bijection
+
+[S88 automaton](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/01-canon/theorems/THM-5021-tight-colourings-as-a-markov-chain.md) and [extension](https://github.com/eliottcassidy2000/each-problem/commit/4a1f96451dc31d926654ba7a0ddede0e1d9e191f).
+
+With A=1+y, packing number generating polynomial for tight length3k−s is F0=A^k, F1=A^k+2(k−1)y A^(k−2), F2=A^k+(7k−8)y A^(k−2)+2(k−2)(k−3)y² A^(k−4), with small k conventions. Exact mixtures of centered shifted fair binomials; variances k/4, k/4−1/2+O(1/k), k/4−1+O(1/k). Marked zero-junction bijection: delete its unique center, get k−1 aligned blocks; reinsert between two chosen adjacent 1-blocks, giving (k−2)y²(1+y)^(k−3). Opposite junction complement. 192 weighted DP and brute junction checks. Source word law guarantees realizability, not multiplicity of individual metagraph lines. Related S87 packing split, S221 Ferrers clock, S215 factorial state, S88 Jordan slack. Next palindromic polynomial and actual line multiplicity.
