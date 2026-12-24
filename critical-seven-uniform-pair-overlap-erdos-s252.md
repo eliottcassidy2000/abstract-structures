@@ -1,0 +1,2 @@
+# Critical seven overlap
+Actual 8 core safe sets sustain explicit inner resonance overlap, proved by rational breakpoint tests. Trapezoid Fourier truncation isolates one primitive line via Cramer's rule. Any x,y>4·10^14 overlap at least1/40000, contradicting seven-fast coverage. Finite first branch, not total exclusion. https://github.com/eliottcassidy2000/each-problem/commit/4b2f1ef993f840dcb2f73e19992daccbd4d20aee
