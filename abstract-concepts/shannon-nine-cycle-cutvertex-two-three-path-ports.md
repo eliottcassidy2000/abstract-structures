@@ -1,0 +1,5 @@
+# Nine-cycle equality = two three-path ports and one ordered word
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/d40d5e862e8683ab7f5d13cd050465ed86ea8197) · [historical Opus S75](https://github.com/eliottcassidy2000/math/commit/232d873615f9fbdd71955fb6d7cc6913dfe30556).
+
+2-arc-strong cutvertex board with hc9 has unique cut vertex, endpoints C3 or W4 with fixed three-path port, binary singleton middle. All four choices possible. Exactly 9*2^(n−9) classes n≥9; forced arcs precisely consecutive middle singleton junctions; all joint arc deletion outcomes factor as surviving row and col counts or a physical 3x3 seam. Automorphism orders9,3,1; converse fixes only equal endpoints and reverse-complement middle words. Cross-links S171 intrinsic apex, S172 connectivity-profile memory, S174 mirror congruence, Fermat immutable SCC and Euler H21 packing.
