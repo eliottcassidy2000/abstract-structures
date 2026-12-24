@@ -1,0 +1,2 @@
+# Proportional positive birth gap
+For cut capacity r, disjoint within-shore odd-cycle packs contribute ≤4r; crossing-cycle deletion chooses even path P and a closing vertex. In unused closure set of size t apply 2t≤3+binom(t,2). Every closer pair extends P by two vertices, each extended path has ≤3 origins. Hence crossing contribution≤6r, parent H≤10r, nonzero birth increases at least H/5. Active strong component gives O(log r) witness order. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/abab86a4d0d448ac8ab218a3d58945e2ea697db6).
