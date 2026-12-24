@@ -1,0 +1,5 @@
+# Single-blocker sharp growth tariff, two balanced cuts
+
+[Opus S5b](https://github.com/eliottcassidy2000/math/commit/46b516235bfc6b60ceed5c000c6f85144219b7f3); [proof](https://github.com/eliottcassidy2000/each-problem/commit/442e9753b62ad6c38a116b8c01971ecc194316d3).
+
+Physical arc i→j, sole blocker j→w→i, neutral B of r vertices. Exact bound 1≤ΔH/(2H(B))≤2^r−2^floor(r/2)−2^ceil(r/2)+3 (r>=2). Lower/upper attained; strong upper via transitive B and two balanced endpoint cuts. Injectively merge pairs of Hamilton paths by comparing last vertices, preserving each as subsequence, decode by named restriction. Bound full weighted residual by even-subset endpoint kernel a_1=1,a_g=2^(g−2), then sort the two words and balance. No division by zero arc weight. Bridges: named physical path merge, even subsets, binary matrix/tiling seam, dyadic half-size subtraction, Chan-Pak local growth and prefix defect, Gilbreath boundary as analogy only. Multi-blocker not automatic.
