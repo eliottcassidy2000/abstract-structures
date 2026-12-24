@@ -1,0 +1,2 @@
+# Unsigned Pfaffian inverse
+Apex gauge absolute 4-minors encode cyclic triangle hypergraph. Shared-vertex triangle connectivity equals SCC partition. Fiber = c! times internal fibers. Shared-edge cyclic triangles force equal flip bits; transitive triangles are exact signed NAE, with iterative equality contractions. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/e623528507b558fd0bc0a730d05e0499077e0f18/tournament-metagraph/erdos-named-02398-s212-unsigned-pfaffian-nae-inverse.md)
