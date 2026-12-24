@@ -1,0 +1,2 @@
+# Residual-one clock
+In an integer cost bank with cheap slots cost2,3, expensive cost4, and remainder clock F(c+3)=F(c)+11 except c=1, cheap slots saturate, three expensive slots lose to one pure period, at most one useful expensive slot remains. A sole missing residue sets the exact phase onset. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/c439e6d29087d570cbe576d613e36f196b55c801)
