@@ -1,0 +1,18 @@
+# Cauchy chronological rotation 431–440
+
+Ten consecutive records on the S163 anchored 5,413-session route, verified on each-problem/main.
+
+- 431: [kind-pasteur:2026-03-12:S59c](https://github.com/eliottcassidy2000/math/commit/8b73fd950c1442dc91cfdda4413718d46d084087) → [exact dimension/ramification norm; odd moment and non-Paley bound](https://github.com/eliottcassidy2000/each-problem/commit/878187f5fbc06c9794304018db4b302435f7c66d)
+- 432: [kind-pasteur:2026-03-12:S60](https://github.com/eliottcassidy2000/math/commit/aef7d8714390088e3cdee60d4bee57832fe8e1e0) → [general nonregular odd-cycle correction; named score norm](https://github.com/eliottcassidy2000/each-problem/commit/6e83eb4cc90cc13599833df8b29ce3f67dcf64e9)
+- 433: [opus:2026-03-12:S56](https://github.com/eliottcassidy2000/math/commit/272058e51ff21369e5efb37f01165b90c80f4712) → [prime circulant affine automorphism tower](https://github.com/eliottcassidy2000/each-problem/commit/c24ea2c655164f0dd5f9b386a985a7ae7b703a8d)
+- 434: [opus:2026-03-12:S57](https://github.com/eliottcassidy2000/math/commit/24a89e243443a360ad3c549dddf127c48e64cc15) → [Burnside path/cycle reversal half-transversal](https://github.com/eliottcassidy2000/each-problem/commit/da9da944a53f0a1a716b10115b7a47e9e049372d)
+- 435: [opus:2026-03-12:S58](https://github.com/eliottcassidy2000/math/commit/f7388046b0ece8dde837db7b8597a377948e14f4) → [seven-vertex OCF and regular trace census](https://github.com/eliottcassidy2000/each-problem/commit/2b41f985bceff9c91e3c9cec464c2ca6c388ce5e)
+- 436: [opus:2026-03-12:S60](https://github.com/eliottcassidy2000/math/commit/54e6499a5c227472eef2f25e704b5096d0cb7397) → [Paley shell mean vs deterministic maximizing orientations](https://github.com/eliottcassidy2000/each-problem/commit/43b401d2566916d7a57d191beeb3b10eb7c6aa58)
+- 437: [opus:2026-03-12:S60b](https://github.com/eliottcassidy2000/math/commit/73ff56a57a447c7c09442a6439cf286a5d319d4e) → [marked annealed cycle component factorial law and exact exhaustion](https://github.com/eliottcassidy2000/each-problem/commit/c4180e548c50f843326d82eea5346dc15ac94a66)
+- 438: [opus:2026-03-12:S62](https://github.com/eliottcassidy2000/math/commit/8e16840f1012ef7a6ad405bab2a6de5b0b9342f4) → [semilinear free Hamilton action and radial Walsh divisibility](https://github.com/eliottcassidy2000/each-problem/commit/6943a89c92d330e33dc42ea9756008efca7221d6)
+- 439: [opus:2026-03-12:S62b](https://github.com/eliottcassidy2000/math/commit/fe6bba0ce285bda449a882088d854264c12cca28) → [exact stochastic noise ordering on five physical chord cubes](https://github.com/eliottcassidy2000/each-problem/commit/2c4765948cb08146b9e22e214619ead207d675ed)
+- 440: [opus:2026-03-12:S62c](https://github.com/eliottcassidy2000/math/commit/011e523545c481360f9a882b6993086b2528d21c) → [strictly ascending routes and sharp one-step escape barrier](https://github.com/eliottcassidy2000/each-problem/commit/703ccefab6832830d15a3f4625a1b60d0e401c90)
+
+## Structural translation
+
+A free named action yields literal divisibility; a nonfree cycle action needs stabilizer ledger. Spectral equality or a scalar grade does not recover marked path overlap. Independent component laws refer to the annealed OCF measure (a singleton has weight 2), whereas radius shells constrain named chord displacement. Variance-weighted noise estimates compare random perturbation, not deterministic improvement; maximize a physical min-height along actual hypercube paths to determine the latter. At 19 and 23 the unique initial Paley loss is sharp for escape, with subsequent strict improvement. These are scoped finite/sampling claims, not unrestricted open-problem proofs.
