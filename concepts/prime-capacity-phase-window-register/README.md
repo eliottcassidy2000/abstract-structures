@@ -1,0 +1,5 @@
+# Prime-capacity phase window register
+
+Proofs [315](https://github.com/eliottcassidy2000/each-problem/commit/57428848a28fa1885c86ae5c2fb32fa4ed8a0df5), [316](https://github.com/eliottcassidy2000/each-problem/commit/14c87eb59bfadb18514d1096287df3c3572dc402), [317](https://github.com/eliottcassidy2000/each-problem/commit/ea7f751edb68ce830796b0d1aef915e3ca9636ae).
+
+Common-window centered masses have exact covariance filtered by lcm harmonics, with a periodic B4 rational evaluator. Relative two-comb shifts instead reduce to two residual arcs with exact phase-law atoms and ramps. For a bank of centered window masses at rational length r/s, condition on the starting fractional cell and decompose the discrete shift through prime-power CRT coordinates. A fractional packing constrained by prime incidence gives an exponential tail via iterated Hölder. All stages retain the appropriate physical phase: relative shifts are not independent common shifts; conditional zero correlation need not imply independence without the fractional cell. The prime-incidence bound can improve clique-based coloring because a triangle of pairwise prime overlaps need not share a common prime.
