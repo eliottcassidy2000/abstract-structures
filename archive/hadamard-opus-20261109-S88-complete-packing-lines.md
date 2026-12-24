@@ -1,0 +1,3 @@
+# Deficit padding solves all packing-number line pairs
+https://github.com/eliottcassidy2000/each-problem/commit/708e64b80be0719d120591ab4c953b0582bd642f
+Word triple adds one greedy site; symmetric mixed triple adds both by2. Fifteen boundary-safe palindromic prototypes exhaust residual deficit parities. Six near-top mirrored line bases, with complement maximum packing avoiding both endpoints, extend by cyclic triples on either exterior to gain2 in BOTH colors. Complete HYP-9590 and HYP-9540(B).
