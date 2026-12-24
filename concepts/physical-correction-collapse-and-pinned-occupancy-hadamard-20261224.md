@@ -1,0 +1,3 @@
+## Physical correction collapse
+Repeated matched-prefix correction δb has final normalized contribution δ/d. Equal relative weights collapse the binary words to Hamming weights. At the pinned Haar gate, the opposite pin type is a translated one-point spike, and adding one coefficient redistributes rather than reduces joint TV. The outlier critical window similarly retains shared-slot collision before computing the Poisson void law.
+[Matched prefix](https://github.com/eliottcassidy2000/each-problem/commit/c25474383932d47c78ddd7cedf1b725224fbe7fd) · [Haar defect](https://github.com/eliottcassidy2000/each-problem/commit/550efa36b1821606a77e0ca1d035284b75aba26b) · [Stability](https://github.com/eliottcassidy2000/each-problem/commit/6d3ace570434dd11a1559adb26e7baf75f87e738).
