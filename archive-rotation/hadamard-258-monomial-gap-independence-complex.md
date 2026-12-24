@@ -1,0 +1,2 @@
+# Conditional prime-exponent gap geometry
+When the residual prime cage is finite, attained exponent sets are monomial orthants above a finite antichain. Gap Hilbert series via joins; exact log-growth dimension is maximum support set avoiding every minimal attained generator. Fixed-count padding degree follows the same minimal generator weight. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/6cec44869d7f1fb386af0e99c1da40b41ab349bd)
