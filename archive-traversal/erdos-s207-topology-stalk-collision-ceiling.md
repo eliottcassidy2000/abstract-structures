@@ -1,0 +1,2 @@
+# Exact stalk + component count eventual inverse
+In the AP13 single-swap collar, tail intersections count by ceil/floor, longest width becomes full tail width above 661. Different slow-core measures bound equal-count collision heights. Exact finite census gives final collision at 45306, distinct drops4/10; 9002 mixed-route fibers. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/e1db47f41e03325e8857f2dddbea447958415c21/lonely-runner/erdos-named-02393-s207-exact-stalk-collision-ceiling.md)
