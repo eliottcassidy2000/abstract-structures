@@ -1,0 +1,3 @@
+# Self-flip affine edge-orbit entropy
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/65d5591e606a718ab113d3d14027de45530cde7b). Permutation orbit parity tests exactly the consistency of backbone-preserving flip; every unanchored consistent orbit supplies a bit. One 4-cycle plus transpositions realizes (m−1)(m−2) free dimensions at even size 2m. Paired backbone insertion extends a 5-cycle seed at odd size 2m+1 to (m−2)^2−1 dimensions. All free dimensions ≤floor(n²/4); quotienting by vertex relabelings costs O(n log n). Thus log₂ SF-classes/n²→1/4, and their fraction among tournament classes has exponent −1/4. Cross-index: signed orbit graph, cycle-type, paired insertion, group action, entropy. SC+SF kernel exponent remains open.
