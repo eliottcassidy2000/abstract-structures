@@ -1,0 +1,2 @@
+# Paley multiplier-invariant cycle voltage
+Delete center0, QR acts freely with two orbits. Full multiplier invariance forces alternating block (1,z) repeated by generator τ, so χ(z)=-1, χ(z−1)=χ(τ−z)=1. Triple character sum equals Legendre elliptic point count divided by8. Intermediate subgroup retains an actual transversal plus endpoint voltage. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/ff6cf9c73d59867d4f6d0be4c27db7b9d116bbd8).
