@@ -1,0 +1,5 @@
+# Full-tiling run/odd-rod bijection, transported reflection
+
+[Opus S6 INV-035](https://github.com/eliottcassidy2000/math/commit/c7d9c22ff5d17d2e985d0bdebcaf591423613551); [proof](https://github.com/eliottcassidy2000/each-problem/commit/33af069b99e2d036662bc4e3479fd8a2f3dc8118).
+
+Full tiling Hamilton words = descending consecutive runs, no adjacent singleton runs. Odd interval packs with two colors and neutral singleton tiles share reversible code: compositions of length n into 1,2,3 not starting 2. Rod length 2j+1 colors map 1·2^j or 3·2^(j−1); run cut word has forced boundary ones and no 111, parse 1^a0 blocks plus terminal ones, recode first/last. Color toggle 1,2↔3 gives commuting independent involutions per rod. J=#3+#12 adjacent in code counts actual rods; I(Ω,x)=Σ_runs(x/2)^J. Natural reflection mismatch: fixed run F_(m+1) at both 2m,2m+1; fixed rod F_m,F_(m+2) (color-preserving), or F_m both (color-swap). Already n4 3 versus 1. Bridges: staircase geometry, binary runs/Rule90 cut words, Tribonacci grammar, OCF colored cycles, involution/odd-even duality, named boundary state. Not general OCF bijection.
