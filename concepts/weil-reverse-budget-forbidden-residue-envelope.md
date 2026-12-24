@@ -1,0 +1,3 @@
+# State-dependent forbidden residue envelope
+
+A local weighted branching cap may be iterated even when the forbidden label depends on the entire past. If every internal state permits all but one delay residue mod q, then for 0<z<1 the maximum outgoing weight is (1+z+...+z^(q-2))/(1-z^q), and multiplying these row bounds controls every depth. This is not an independent distribution assumption. A final unrestricted port contributes 1/(1-z). [Collatz transfer 268](https://github.com/eliottcassidy2000/each-problem/commit/9cec574bda634dc31a4742490e69e9d72240a184) uses q=3 after the parity-forced delay compression. Physical height and the endpoint constraint couple two such banks.
