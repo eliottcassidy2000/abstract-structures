@@ -1,0 +1,3 @@
+# Ordinal-product entropy of sparse physical generators
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/354fd599890fdd9ebee059dfeaf2c48756d245f8). If A(t)=#generators≤2^t≤Ct^d+o(t^d), the full multiplicative monoid obeys log M(X)≤[(d+1)d^(−d/(d+1))(CΓ(d+1)ζ(d+1))^(1/(d+1))+o(1)](log2 X)^(d/(d+1)). Euler product counts all formal multisets; no independence needed. For 99 ray π√(2/3), stable rank4 bank d5 constant3.495031. Frozen bands receive exponentially small fraction from fixed sparse monoids, not from the complete strong spectrum. Roots S275 ordered pressure, S288 clock rank, S282 receiver ray, S286 additive digits.
