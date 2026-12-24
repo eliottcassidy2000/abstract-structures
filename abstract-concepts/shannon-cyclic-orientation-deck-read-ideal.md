@@ -1,0 +1,5 @@
+# Cyclic orientation read ideal
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/02bf8592036224dd09e7e5bf0f3221874fb59660) · [historical Opus S72](https://github.com/eliottcassidy2000/math/commit/f3102b5d0d3cba4cefe08602f147af86fbac3bc1).
+
+The merged deck determines each r≥2 disjoint path-cover count by subtracting overlapping tuples on proper unions. Expanding each Hamilton cyclic order in y−z gives difference Δhc times (y−z)^n at even n and (y−z)^(n−1)(y+z) at odd n. The center coefficient magnitude is central binomial or Catalan respectively; the entire mixed orientation bank (exclude pure directed) has gcd2 at even powers of2, gcd1 otherwise. This is a genuine integral read index, not existence of deck collisions at those orders. Cross-links S164 primitive guards, S169 integral cubic chart, S166 dyadic reflection, Euler H21 packing, Littlewood S230 root filter.
