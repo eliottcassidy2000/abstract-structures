@@ -1,0 +1,3 @@
+# Core length versus endpoint deficit
+
+[Golden three-cycle conditional length laws](https://github.com/eliottcassidy2000/each-problem/commit/7f545955698a201f957175751eb68be5eb603bdb) separate labelled and ordinary class probabilities by automorphism order. Canonical core chain lengths are tight as the whole board grows. [C2 endpoint deficit theorem](https://github.com/eliottcassidy2000/each-problem/commit/c2dc854c2606b460f97763cabadec1e2e70e38ba) uses (|C|-1)M<=H-e_v to make a finite rooted terminal library decisive at every order. A single actual core, not an equal scalar H, decides native digit 5. No arbitrary re-marking exclusion.
