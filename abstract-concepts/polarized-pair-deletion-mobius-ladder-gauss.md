@@ -1,0 +1,5 @@
+# Pair deletion as a positive two-site ladder
+
+For a marked pair uv, D=T−uv, x_a=[a→u], y_a=[a→v]. Exact capacity w_uv=H(D)+Σ_(a→b) w^D_ab [x_b(1−y_a)+y_b(1−x_a)]. Equality forces three ordered levels: both-beat pair, at most one of each mixed type, pair-beats both. For strong order≥5 equality is impossible. This polarizes the smaller ear polynomial; the defect counts named interlevel violations. Induced-subset Möbius coefficients of both H and pair capacity are nonnegative by mutually recursive rooted-triangle deletion and disjoint marked-pair transport. Fixed-parent fair pair masks have centered bilinear receiver −S/4, where S is the symmetric capacity matrix, and exact conditional variance.
+
+This extends the S176 actual-arc cut and S138 homogeneous-pair recursion, not a free numerical carrier. [Proof and archive connections](https://github.com/eliottcassidy2000/each-problem/commit/c870572b8bb136b90034db712bcc086192163b8c).
