@@ -1,0 +1,5 @@
+# Two monopoly fibers and the failure of log-concavity
+
+Source [S15](https://github.com/eliottcassidy2000/math/commit/f271d234a98de3a458bfcc72b88ea04feea8d0fd); [proof](https://github.com/eliottcassidy2000/each-problem/commit/85f96046431d4efd6499c11ed5e629a6e17dde8d).
+
+A transitive fiber at a vertex with a unique incoming or outgoing external neighbor can occur in only one disjoint cycle, and must occur as one increasing run. Two such fibers retain a bilinear parity-weighted packing polynomial, not an independent-binomial structure. Odd subset count x=2^(t-1), even nonempty x-1. Two fibers in one cycle use parity-coupled xy+(x-1)(y-1) or x(y-1)+(x-1)y. Exact example P=1+(20xy+11x+11y+7)z+(3xy+2x+2y)z²+xy z³ refutes coefficient log-concavity for strong tournaments of every order >=10; asymptotic ratio 9/20. Distinguish full Omega from triangle-only Omega_3. Links: named bottlenecks, parity register, Zeckendorf-style odd/even arms, Hamilton packing, S15 ULC audit, sparse-chord compiler, disjoint-residue seam.
