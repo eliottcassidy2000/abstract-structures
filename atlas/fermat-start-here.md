@@ -11,6 +11,8 @@ Suggested use: choose a card, copy its carrier, specify the map, and try breakin
 
 ## Recent archive transfer cards
 
+- [Named contacts and state-space decompositions](../abstract-concepts/named-contacts-and-state-space-decompositions.md): stabilizer rigidity, representation-resolved energy, block parity, Hermitian conjugacy and sharp error radius (S6331–S6335).
+
 - [Pentagon packs, wedge constraints and return residues](../abstract-concepts/pentagon-packs-wedge-constraints-and-return-residues.md): greedy cycle packing, occupied-host debt, exact multi-edge repairs, directed-cut extension and return count mixing (S6326–S6330).
 
 - [Twist seams, anchor budgets and Moore cross kernels](../abstract-concepts/twist-seams-anchor-budgets-and-moore-cross-kernels.md): integral plus/minus overlap, anchor resolution, parity-folded divisor graph, frozen square charge and visible cross kernel (S6321–S6325).
