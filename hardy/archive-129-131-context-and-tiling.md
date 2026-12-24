@@ -1,0 +1,5 @@
+# 129–131: valuation atlas, complete mod9 algebra, robust line cards
+- S294: for any fixed finite ordinal palette, uniform-context gcd valuation is the finite lower envelope of weighted integer evaluation valuations. Compact clopen cover proves effective uniform cutoff. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/fd0644d3fcee6060bbfcf94314e610a22207ef74). S295 archive independently already proved this general mechanism; it has priority.
+- S295: 99 actual mod9 uniform-context states, 99 literal witnesses; 36 unit-pair states form C6×C6 on the c=0 slice, products discard c. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/0367f048e7d719f9c276c089c8985d651373b03e).
+- S296: genuine internal deletion-card distance controlled by a single chord's incidence with the read set; blue restriction pins reflected support and even central cards are individually injective. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/df30e5ecea86393dbcd5a9ccf0ee12dd5fc95d34).
+No claim of physical target surjectivity or unlabeled reconstruction.
