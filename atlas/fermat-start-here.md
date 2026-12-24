@@ -11,6 +11,8 @@ Suggested use: choose a card, copy its carrier, specify the map, and try breakin
 
 ## Recent archive transfer cards
 
+- [Partial orders, prime-digit peeling and square-sum carriers](../abstract-concepts/partial-order-prime-digit-and-square-sum-carriers.md): norm certificate, affine visibility, Galois rule tower, coordinate peeling and triangle exponent (S6306–S6310).
+
 - [Collision-aware density and prime-kernel budgets](../abstract-concepts/collision-aware-density-and-prime-kernel-budgets.md): multi-mark cutoff, sparse affine guards, four-sheet capacity, low totient layer and zero-gauge spike families (S6301–S6305).
 
 - [Record-leg grammars and physical defect pricing](../abstract-concepts/record-leg-grammars-and-physical-defect-pricing.md): record run filter, weighted lattice prefactor, clone marginal ladder, pentagon tariff, full Sidon-anchor matching (S6296–S6300).
