@@ -1,0 +1,2 @@
+# Median terminal halfspace
+A majority-preserving terminal predicate on a finite median-closed cube subset is constant or one coordinate cut. A positive OR of discharge atoms with a nonterminal state requires pairwise intersecting terminal atom sets. S245 actual 31-state hull: 7 terminal, 10 forced additional discharge states, 14 outside the minimal halfspace. Proof and fixture: https://github.com/eliottcassidy2000/each-problem/commit/215980076bf5cd91981764e5e44bf9ea9139e5b8
