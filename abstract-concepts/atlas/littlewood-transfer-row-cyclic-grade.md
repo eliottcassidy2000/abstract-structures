@@ -1,0 +1,3 @@
+# Transfer row conservation and cyclic-grade phase filter
+
+[Proof and replay](https://github.com/eliottcassidy2000/each-problem/commit/d62d7033888586f3b8441bd495f4517af7b3e133). In squarefree path variables, marked E_a(-z)H=B_a gives every row sum B_a−(−1)^(n−1)E_a. Full primitive kth-root orbit ∏H(ζ^j z) eliminates all cycle-support lengths except multiples of k. Even k gives 1; odd k yields weighted spanning covers of odd multiples of k with weight 2k per component. Cross-index: phase projection, cyclic group roots, Hopf subset convolution, odd-cycle packing, signed row observers. Not a general rooted complex-phase selector.
