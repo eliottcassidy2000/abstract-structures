@@ -11,6 +11,8 @@ Suggested use: choose a card, copy its carrier, specify the map, and try breakin
 
 ## Recent archive transfer cards
 
+- [Crossed traces, cyclic flows, private labels](../abstract-concepts/crossed-traces-cyclic-flow-private-labels.md): mod-eight trace, exact median repair, zero-column contact, affine-plane star ambiguity and joint prime sieve.
+
 - [Marked prime gates, rainbow covers, ramification and cuts](../abstract-concepts/marked-prime-gates-rainbow-covers-ramification-cuts.md): five-form obstruction, Fano heptagons, mixed Leech moments, fifth-return classification, product cuts and period covers.
 
 - [Width defects, slot ratios, link parity](../abstract-concepts/width-defects-slot-ratios-link-parity.md): independent widths, repeated wrapper top slots, bounded edit residues, torus link deletion and affine orthogonality.
