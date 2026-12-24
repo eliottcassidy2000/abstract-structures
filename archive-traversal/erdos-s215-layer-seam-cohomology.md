@@ -1,0 +1,2 @@
+# Exact interlayer seam cohomology
+Locally factorial adjacent sheets / globally exact gradients ≅ ⊕ interior A^k/A·1. Choosing marked bases and order gives bijection to labeled tournament edge cube at n−1. Mixed 4-cycles are the missing seam constraints; first cohomology free. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/19cba5b0fe75fbbeca7741d6ea48eaa49adc1c08/tournament-metagraph/erdos-named-02401-s215-layer-seam-tournament-cube.md)
