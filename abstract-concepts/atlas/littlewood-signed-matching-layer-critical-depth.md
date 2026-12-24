@@ -1,0 +1,5 @@
+# Signed matching correction threshold
+
+[Proof and exact certificates](https://github.com/eliottcassidy2000/each-problem/commit/00088a074d15d0ee1508dbf70572b97602409c4a) · [S278](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/00-navigation/S278.md)
+
+Repeated triangle moving-root chain: exact positive remainder R_(m,r)=[z^m]K(z)^r H(z), K=z² blind-C(z), r=s+1. Saddle θ zK'/K=1, exponential relative rate Φ=θ logK−log(λz), unique zero θ*≈.0349959196 certified bracket(.0349,.0351). All-later fixed relative tolerance depth θ*m−log m/(2|log K*|)+O(1), proof by uniform tilted local CLT and fixed saddle point tail. Exact layers through m1000; full matching termination floor(m/2) remains. S277 doubled-weight transfer answers Erdős S216: log₂ smallest SC(2n+ε) sector=n−L²/4+(L/2)log₂L−(3−ε)L/2+o(L), optimizer about half ordinary cycle count. Links S275 pressure, S273 prefix bias, S267 observer rank, Klein S264 marginal correction, S270 converse. Search: signed matching, positive remainder, saddlepoint, layer threshold, local CLT, relative error, Burnside self-converse, doubled weight, entropy tariff.
