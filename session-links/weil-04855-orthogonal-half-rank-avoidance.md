@@ -1,0 +1,2 @@
+# Half-rank confined forbidden point banks
+Split 2r-space, given r-space U with radical t and nondegenerate quotient W dim m. Maximal isotropic transversals counted by q^(tm+t(t−1)/2)|O(W)|. Construct graph of anti-isometry plus arbitrary mixed map and alternating block. Any bank supported in ≤r-space avoidable, independent of line count; residual Witt type affects abundance. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/fbdeddbb015b84a76660eab261f4957fbf416018).
