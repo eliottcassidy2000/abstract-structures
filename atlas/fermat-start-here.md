@@ -11,6 +11,8 @@ Suggested use: choose a card, copy its carrier, specify the map, and try breakin
 
 ## Recent archive transfer cards
 
+- [Three-sheet moments, regulator and defect spectrum](../abstract-concepts/three-sheet-moments-regulator-and-defect-spectrum.md): monodromy, split trace, height leading constant, 24-square conditional bound, cubic Thue reduction and multipoint energy (S6386–S6390).
+
 - [Critical tails, blue orbits and local prime barriers](../abstract-concepts/critical-tails-blue-orbits-and-local-prime-barriers.md): perpetuity tail, primitive necklace, totient sieve, seven-lane gcd, horizontal cubic (S6381–S6385); signed reflection and nondyadic return supplements.
 
 - [Portal bits, projective disks and Jordan ladders](../abstract-concepts/portal-bits-projective-disks-and-jordan-ladders.md): exact small reset, binary route compiler, mixed clock disks, integer reflection lifts and spatial nilpotent filtration (S6376–S6380). [Joint ternary prefix/suffix law](https://github.com/eliottcassidy2000/each-problem/commit/92fef8cc6fe573c994c8195b280dbe38481259c1) gives a related phase-boundary test.
