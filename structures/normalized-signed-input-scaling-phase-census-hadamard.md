@@ -1,0 +1,2 @@
+# Normalized signed input scaling
+Finite-field small-arc polynomial census: normalize f(1) to maximum absolute allowed output via scaling and global sign, interpolate from eight named values, test every remaining coordinate, restore signed orbits. This reduces the complete bank to Σ_m(2m+1)^6 candidates at degree seven. At p17 there are four orbits, not a single Legendre character. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/43a33ef2a8df6add8b3e7c3704646175b1da9570).
