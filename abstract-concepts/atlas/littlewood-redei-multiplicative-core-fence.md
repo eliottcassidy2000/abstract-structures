@@ -1,0 +1,3 @@
+# Multiplicative value core versus additive cycle count
+
+[Transfer 309 proof and witnesses](https://github.com/eliottcassidy2000/each-problem/commit/61f011216122c5ab2662e65ffc8bb72ccd8dda75). SCC concatenation multiplies H, singleton padding is free, and Busch's strong lower bound gives total nontrivial vertex budget ≤3 log_3 H, sharp on ordered triangles. Minimum order is a divisor dynamic program over strong factors. Alpha_1 is additive and has no forbidden value: three cycles can lie in separate components. Opposite connection-set labels must be checked before calling a circulant tournament; at eleven only ±QR amongst skew DRT connection sets. Links: Rédei telescoping; Fibonacci product/Hamilton ranking; marked Smith reconstruction.
