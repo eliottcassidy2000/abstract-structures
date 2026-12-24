@@ -1,0 +1,3 @@
+# Square-zero suspension gluing and Smith precision
+For named-subset H polynomial P, two-hub suspension F=P+P²−1. Difference operator 3+K is conjugate over Z₃ to 3+2 sum z_i via a triangular algebra automorphism with identity linear part. Its inverse coefficients are (-2)^j j!/3^(j+1), so exact largest 3-primary exponent max(j+1−v₃(j!)). Mod3 kernel dimension ceil(2^n/3), by Jordan block tensor recurrence.
+https://github.com/eliottcassidy2000/each-problem/commit/dc83f9a31dd5f532c5337f13b60b283193df3856
