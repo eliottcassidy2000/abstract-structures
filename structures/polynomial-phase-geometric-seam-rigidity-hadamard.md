@@ -1,0 +1,2 @@
+# Geometric seam rigidity
+A marked shift Jf(n)=f(n+1)−f(1) satisfying Jf=λ f with λ=10^D forces a geometric sum orbit. Primary p-periodic component implies λ≡1 mod p for odd p not dividing λ; LTE makes the sums visit its entire additive subgroup. Small arc confinement impossible for any nonzero rational polynomial phase, all degrees. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/24a93dada86242f2ef68c56ba825f9e8e2f328f3).
