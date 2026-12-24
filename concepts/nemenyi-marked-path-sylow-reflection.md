@@ -1,0 +1,5 @@
+# Marking a free orbit and then folding its reflection
+
+A finite group acting freely on witnesses gives a double-count bridge from weighted labelled counts to normalized fixed-witness counts. A Sylow subgroup yields an exact mod-p fixed-point bank; a commuting-with-statistic reflection yields parity of classes if each normalized class weight is odd. For tournaments, h a_n(h)=n! b_n(h). Odd Sylow wreath blocks are independent circulant levels, while order reversal plus converse reduces the fixed-path bank to m(m−1) or m² bits. These are complementary exact arithmetic observers, not a scalar spectrum coverage theorem.
+
+[S81 factorial Sylow fence](https://github.com/eliottcassidy2000/each-problem/commit/bee1c75b3241831038c718b611562b2d7a37fb6e) and [S27/S28 path-reflection parity](https://github.com/eliottcassidy2000/each-problem/commit/138b8682f7a2a4f9b1d55ba7cf518ed60b0896da).
