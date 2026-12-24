@@ -1,0 +1,5 @@
+# Three dyadic memory clocks in a physical rooted graft
+
+[S225 source](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session225_graft_recovery_20261108/PROOF.md). [Extension](https://github.com/eliottcassidy2000/each-problem/commit/426a4a957441a548c69342ecd94d9d560ffbc082).
+
+A four-coordinate graft det -8 splits integrally at 2 into one contracting eigenline (valuation3) and three unit dimensions. K^j Smith diag(1,1,1,8^j). At precision 2^a, matrix, named physical seed, scalar Hamilton clocks have exact periods 2^(a+1), 2^a, 2^max(0,a-2); onsets ceil(a/3), max(0,ceil((a-2)/3)), max(0,ceil((a-4)/3)). The seed hides two contracting bits, the scalar four. The invariant scalar observability norm comes from the unit cubic recurrence, making doubling exact at all heights. Related S215 factorial truncation; S223 valuation mixture; S225 affine return lines; Smith cut lattices; named Fourier phase observers. Not an arbitrary-graft or Chan–Pak coverage theorem.
