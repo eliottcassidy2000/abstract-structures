@@ -1,0 +1,3 @@
+# Digital net with guarded residue interior
+
+Leading bits store coarse size, reversed complementary trailing bits store normalized Hamilton response (carry error O(log u/u)), guarded middle stores arbitrary dyadic residue. Joint rectangle support exceeds marginal support; explicit bit budget and Fourier error price repair. [S201](https://github.com/eliottcassidy2000/each-problem/commit/7e5a9b33e9fd9983141b4e7bb6a459599f8e1675), [S200](https://github.com/eliottcassidy2000/each-problem/commit/08bb36231335ad28dc2bc8adbf5fa94a89318d28). Connections: digital nets, Ferrers simultaneous views, bounded-channel precision, dyadic transport, nonseparable moments.
