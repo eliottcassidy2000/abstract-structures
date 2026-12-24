@@ -11,6 +11,8 @@ Suggested use: choose a card, copy its carrier, specify the map, and try breakin
 
 ## Recent archive transfer cards
 
+- [Twisted runs, common suffix merger and incidence slack (S6226–6230)](../abstract-concepts/twisted-run-merger-and-incidence-slack.md)
+
 - [Figurate positivity and interval-XOR valuation (S6221–6225)](../abstract-concepts/figurate-positivity-and-interval-xor-fence.md)
 
 - [Observer sampling, branch density and histogram erasures (S6216–6220)](../abstract-concepts/observer-sampling-branch-density-and-histogram-erasure.md)
