@@ -1,0 +1,3 @@
+# Ordered transfer gluing: rank-one chain and Fibonacci cokernel
+
+[Transfer 315](https://github.com/eliottcassidy2000/each-problem/commit/b58354bd733d68edb6880c34b45a3ccdfb2774d1). Transitive M=D(I+K), K unit skew path. M²=I−K²; eigenvalues ±sqrt(1+4cos²), extra +1 at odd n; determinant F_(n+1), cyclic Smith quotient, explicit Fibonacci inverse. Ordered arbitrary tournament blocks have signed scaled local M and rank-one adjacent endpoint product; all farther blocks zero. VT odd constituent constant lines form a diagonal congruence of transitive k chart, centered modes decouple. |det M|=F_(k+1) H^n prod |det M_j|/h_j^n_j. Abelian blocks simplify to denominators n_j^n_j; nonabelian modes survive separately.
