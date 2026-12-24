@@ -1,0 +1,2 @@
+# Stripped anchor double Möbius register
+After signed lane consistency, every anchor w is an affine subset-sum of free block weights. Reduced denominator of (Mw+u)/(MP) is MP/gcd(Mw+u,P). Group algebra counts divisibility, Möbius inversion recovers exact gcd; a second commuting period inversion yields joint strata. Multiple exact strips collapse by Bézout to gcd stride. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/50194553b1f098eb0e3dc284884ae468c2d86270).
