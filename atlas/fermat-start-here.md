@@ -11,6 +11,8 @@ Suggested use: choose a card, copy its carrier, specify the map, and try breakin
 
 ## Recent archive transfer cards
 
+- [Sheet gauges, flow metrics and moment lifts](../abstract-concepts/sheet-gauges-flow-metrics-and-moment-lifts.md): all-pair stress classification, scalar-flow exception, mirror asymptotic, six-coordinate moment band and split-node precision (S6276–S6280).
+
 - [Character integrality and budget-preserving blocks](../abstract-concepts/character-integrality-and-budget-preserving-blocks.md): cyclic55 profile, affine rotation classification, marked residual counts, path-axis family and split-clone hard budgets (S6271–S6275).
 
 - [Matching strip conflicts and frozen-boundary rank](../abstract-concepts/strip-conflicts-and-frozen-boundary-rank.md): exact higher strip carriers, pentagon Walsh energy, balanced closure derangements, paired signed repair spectrum and boundary matching (S6266–S6270).
