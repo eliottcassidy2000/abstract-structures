@@ -1,0 +1,7 @@
+# Order marks and prime-power voltage folding
+
+[S5964](https://github.com/eliottcassidy2000/each-problem/commit/c0ad81e39d3319b814df0508708103eecda8774f): For every tournament R_j≡j^n H mod16 (odd j), so two equal reads H and R3 determine n mod4. Explicit physical ordinal packets with orders differing by 4 match first four slot reads, proving sharpness through that depth. Full polynomial equality would force equal order. For first two reads alone, packets 17/18 already give equal H and Q.
+
+[S5965](https://github.com/eliottcassidy2000/each-problem/commit/1017d840f92c0500533db32f7c3164c723429a6a): free cyclic P=p^a action, m=n/P, mod p path-cover polynomial is a monic weighted quotient packing polynomial in Y=x^P−x^(P/p). An invariant directed successor permutation is a physical quotient permutation with edge offsets. For odd quotient cycle, pairing reverse-complement and forward gives ∏f_i+∏(J−f_i)=J Σ_i∏_{j≠i}|A_j| by J²=0. Thus all voltage classes have one constant paired weight before gcd-tier aggregation. Only adjacent p-power tiers survive. For m=1 exact Y, for m=2 Y². Evaluation at every x in F_p kills all these polynomials, while the variable preserves the entire quotient.
+
+This is a concrete Frobenius/marked gluing dictionary: preserve the polynomial and group ring first, then reduce; do not equate affine evaluation with full reconstruction. The next higher-digit layer should keep actual orbit-size ladders modulo p^k, rather than replacing higher valuation by an extrapolation.
