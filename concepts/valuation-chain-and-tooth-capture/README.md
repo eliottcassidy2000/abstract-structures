@@ -1,0 +1,5 @@
+# Valuation-chain independence and exact tooth capture
+
+Proofs: [318](https://github.com/eliottcassidy2000/each-problem/commit/89d78e2e2578ac15fd69bcae47e1e70c2ea8fc33), [319](https://github.com/eliottcassidy2000/each-problem/commit/a797f163888e45e213581821b550293948f2fc2e), [320](https://github.com/eliottcassidy2000/each-problem/commit/01eaed4e870242de8c45cd16b0d6a795b95b6b66).
+
+Complete tooth containment reduces to a single lattice count on the common center-difference grid, avoiding independent rounding in slow teeth. Exact worst-phase overlap weights yield a finite ratio-graph clique obstruction and a guaranteed phase-uniform seven-speed margin. Most notably, at rational width p/q, complete zero-phase pair independence is equivalent to a chain of the q-prime valuation vectors with coordinate gaps at least v_p(q); iterative exact q-grid averaging turns that into full joint independence for arbitrary phases. For width 1/7, twelve distinct 7-adic valuations in a thirteen-speed list already force a strict lonely time, by the independent safe mass minus one more danger measure. The dense core is not solved.
