@@ -1,0 +1,3 @@
+# All-order moments of one score terrace
+
+The interval packing four-state transfer tensors at any moment order d, shrinking to symmetric degree d tensors. Exact second and third rational series exhibit a nontrivial higher moment despite fixed scores, minimum triangle count and one Hamilton cycle. Relative variance grows like 1.00341664^n. https://github.com/eliottcassidy2000/each-problem/commit/5ad2ebdc5dad39aefec3fbe98034b007948adf7a
