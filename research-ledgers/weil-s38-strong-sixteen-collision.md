@@ -1,0 +1,2 @@
+# Strong order16 incidence gap closed
+Two new circulant bases mod15 plus sole outgoing port x→0 yield strong order16 exact E collision, even jointly labelled in/out transitive-neighborhood profiles, H=521763745 and521386057. Previous strong boundary now all n≥15 without missing16. 35040 literal extensions, 60 cross-base exact signature hits all H-distinguishing. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/d5ed962fddfae099288e3e54dad5c19e08be5a95). S38 incidence/port, S35 conference collapse, S33 Hall context. No native wiring or minimality claim.
