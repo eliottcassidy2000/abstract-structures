@@ -1,0 +1,3 @@
+# Physical skew-set flips generate a formal circulation lattice
+
+[Transfer 317](https://github.com/eliottcassidy2000/each-problem/commit/cdd86c607dcf9e07f3980a81f28dea074573e30c). For C7⋊C3 the invariant transfer lattice is sum-zero Z^10. One orbit of the nonabelian founder spans Q^9 by 2+6+1 constituents, and has exact cyclic integral index 85432276122324949635643. A single outer inverse-pair flip yields a second orbit with coprime index. A single inner inverse-pair flip yields zero transfer. Consequently the two physical skew-set flip families under all 42 group automorphisms generate the entire integral lattice. This is span, not individual profile coverage or shortest realization.
