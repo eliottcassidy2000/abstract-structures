@@ -1,0 +1,3 @@
+# Three binomial readers: valuation, deletion, parity
+
+[Typed Eulerian probe](https://github.com/eliottcassidy2000/each-problem/commit/0e0e43a8d0b778e22570dcbf83f39bbc5e558bf6): separate defect and component count by their initial degree. [Deletion deck](https://github.com/eliottcassidy2000/each-problem/commit/2a4fad357d269a58d4748ee05b893c0b3f938dcd): a step-two binomial Vandermonde transform has pure power-of-two index, so all odd-primary reads decode. [Position marks](https://github.com/eliottcassidy2000/each-problem/commit/348ba397b44ff706ce7faaf7e0aa0a7016a6c0c2): contracted block rank is a uniform subset, and its parity expectation is Krawtchouk. Each transform retains a different physical mark, so their shared binomial algebra does not imply equivalence.
