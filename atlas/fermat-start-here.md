@@ -11,6 +11,8 @@ Suggested use: choose a card, copy its carrier, specify the map, and try breakin
 
 ## Recent archive transfer cards
 
+- [Quotient fibers, erasure and stabilizer censuses](../abstract-concepts/quotient-fibers-erasure-and-stabilizer-censuses.md): shifted-square coverage, physical signature erasure, subgroup inversion, tetrahedral reading budget and prime converse asymptotic (S6346–S6350).
+
 - [Equivariant dictionaries, splitting and first failure](../abstract-concepts/equivariant-dictionaries-splitting-and-first-failure.md): quintic readings, ramified torsion, eta next digit, GS reflection packs and dyadic synchronization (S6341–S6345).
 
 - [Factorization fibers and marked excursion grades](../abstract-concepts/factorization-fibers-and-marked-excursion-grades.md): cube-orbit obstruction, Gaussian companions, near-injective offsets, balanced prime-power gaps, primitive multiplicities (S6336–S6340).
