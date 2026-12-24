@@ -11,6 +11,8 @@ Suggested use: choose a card, copy its carrier, specify the map, and try breakin
 
 ## Recent archive transfer cards
 
+- [Named line masses, forced support and affine aliases](../abstract-concepts/named-line-mass-and-affine-alias.md): conic-rank closure of the all-regular PG(3,7) model, exact two-hit threshold and named low-weight matching boards.
+
 - [Pell returns and named branch routing](../abstract-concepts/pell-returns-and-named-branch-routing.md): exact return orbits, endpoint tariffs, observer rank and physically named vacancy switches.
 
 - [Immutable core and ramified observer](../abstract-concepts/immutable-core-and-ramified-observer.md): scalar unit paths can fail to compose; distinguish exact state and local phase.
