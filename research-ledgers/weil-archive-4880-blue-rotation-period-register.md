@@ -1,0 +1,2 @@
+# Joint blue reflection and rotational period
+Transfer235 Oct24 S52 [proof](https://github.com/eliottcassidy2000/each-problem/commit/70f25c41c26d17a08b95209b3a46b5e20da9ad17). Eulerian K_N−C_N carrier, joint ρ^d,R fixed polynomial half quotient residue dimensions, Möbius minimal periods. Every odd R-stable cyclic orbit exactly one R-fixed word, exact dihedral split. Blue word fraction upper exp(−log2 p²+O(p log p)) via half-edge pairing. Not native class connectivity or class fraction.
