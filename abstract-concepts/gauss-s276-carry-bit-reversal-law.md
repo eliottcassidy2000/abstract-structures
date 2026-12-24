@@ -1,0 +1,2 @@
+# Reversed-complement paid carry
+For g(2a+1)=g(a), g(2a)=g(a)+a+(a mod2), m-bit A satisfies |g(A)−A Y_m|≤m with Y_m the reversed complement fraction. Disjoint high/low half bits couple (A/2^m,Y_m) to independent uniforms at O(2^−m/2), so g/2^m→UV and mean exactly (2^m−2)/4. Physical C9 output has leading product and conditionally uniform-sum paid residual tied to named magnitudes. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/89c84e8a56bc209844a32513b30d882e8ee3f074). No exact support or natural Collatz inference.
