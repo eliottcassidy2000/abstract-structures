@@ -1,0 +1,2 @@
+# Observer model determines complexity
+For any binary code C and two cosets, exact mean threshold ceil(min separating dual weight/2), all-budget equivalence is restriction to span(D words of weight≤2q). Greedy ascending-weight dual basis recovers all characters. In the same charge-free module family a fixed one-root affine template has superincreasing weights, so full response law separates every coset with one root and even one sample. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/dc0ecf7198e6b32450fe44c0e0bf7a4f56db431f)
