@@ -11,6 +11,8 @@ Suggested use: choose a card, copy its carrier, specify the map, and try breakin
 
 ## Recent archive transfer cards
 
+- [Observer sampling, branch density and histogram erasures (S6216–6220)](../abstract-concepts/observer-sampling-branch-density-and-histogram-erasure.md)
+
 - [Rank-two tripartition, dual codes and typical shell decoding (S6211–6215)](../abstract-concepts/rank-two-tripartite-reversal-and-dual-code-ladder.md)
 
 - [Erased holonomy, Ferrers completion and sparse run compiler (S6206–6210)](../abstract-concepts/erasure-invariant-holonomy-and-ferrers-run-compiler.md)
