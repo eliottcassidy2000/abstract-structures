@@ -1,0 +1,5 @@
+# S246 physical exceptional reset triggers
+
+[Archive](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/00-navigation/S246.md) · [Proof](https://github.com/eliottcassidy2000/each-problem/commit/840006001dd3625e39e412d1e5d47ca41aa52206)
+
+Unimodular p=D−d, E,e=d−E,v=U−D−d+E gives positive O/Z/J transfers. Rank drop iff named previous-letter hyperplane contains kernel; only OJ=JZ can trigger. Normalizing OJ→JZ leaves exact 2D determinant test of successive triggers. First exceptional separator length10, two words OZJJJOZZJJ and JJOOZJJJOZ; full rank-one factors length14, outside old reset equivalence, seed H8275 and8299. Arbitrary initial Z^m insertion gives infinitely many new minimal factors; positive scalar charges force all-continuation compositeness. 5842 exact determinant candidates,64 padded factor controls. Rule30 de Bruijn reset, Gauss–Manin modular reset, S237 receiver and S5973 missing-word barrier connect by named legal continuation, not shared theorem. Complete determinant-zero separator classification open.
