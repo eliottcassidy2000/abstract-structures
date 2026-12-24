@@ -1,0 +1,2 @@
+# Avoid returns in the support, not globally
+Three disjoint return arcs in strong R5→R5 preserve every integral H3 deletion map. Choose two winding-one directed cycles avoiding all return endpoint pairs and removed vertex; product support remains ordinal join. All-ten product-support criterion fails at 4/5 disjoint returns, so mixed-return cycles essential for such successes. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/bf9026c3360abb26e489b0c846f1d7e56a38d426).
