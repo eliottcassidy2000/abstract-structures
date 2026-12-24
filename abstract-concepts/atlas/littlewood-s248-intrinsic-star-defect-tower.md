@@ -1,0 +1,5 @@
+# S248 ternary-tower intrinsic star defects
+
+[Archive](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/00-navigation/S248.md) · [Proof and literal rigid witness](https://github.com/eliottcassidy2000/each-problem/commit/3ce1033693f03f7d89ee8377d1091e39478a6fb4)
+
+Full automorphism of one-arc defect recognized by unique ±1 scores; recover regular original and use exact endpoint stabilizer. One-sided stars recover center and selected leaves from degrees, classify through independent off-spine C3 wreath stabilizers. F_(j+1)=[F_j^3+(3y−1)F_j(z^3,y^3)]/3 weights exact stabilizer orders. E_d=(3^d−1−2d)/4; smallest outgoing star group 3^E_d, 2^d equality classes by binomial sizes. Asymmetric mixed stars with absolute out/in flip imbalance ≥2 can be fully rigid with exactly 2E_d+2 minimum flips within this region. Explicit order-nine row masks, 645122 permutation/subset controls. S248 occupied-prefix and two binary rigid types, S246 precise reset carrier, S245 scalar primitive cube, Cauchy S319 unchanged shadow motifs. Balanced stars/general edit classes remain open.
