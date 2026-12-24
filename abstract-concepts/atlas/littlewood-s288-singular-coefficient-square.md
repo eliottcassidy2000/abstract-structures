@@ -1,0 +1,3 @@
+# Synchronized twin gate: singular square branch
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/fbb7b6c6e87876aead430c47b5186c75607f2757). c_m=4·6^m+5·4^m+3^m−2·2^m. Cofinal 2/3-adic image = (1+8Z2)×3Z3 union (3+8Z2)×[−1/5+(9/5)(Z3)^2]. Completion of square turns odd phase into ramified square map; exact residue sizes, root multiplicities and eventual period. Joint Haar3/64, half marginal product. c_1=43 is actual early exception. All physical tail oddparts 1 or3 mod8. Roots S287 phase lifts, S284 gcd excess, S269 prime ratios, S288 Farey synchronization.
