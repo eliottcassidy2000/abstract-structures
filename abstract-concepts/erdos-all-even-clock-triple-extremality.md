@@ -1,0 +1,3 @@
+# Spanning-tree overlap certificate and critical tilt
+
+For any set of guards the sum of pair overlaps along a spanning tree is bounded by total coverage deficit. For <=3 guards with speeds below every even H>=6 this yields exact optimum. A separate marked mode bank has a critical exponential tilt on [0,2]. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/9a36c7c2ee26869fba14dfcfea1c6639e45b12ee).
