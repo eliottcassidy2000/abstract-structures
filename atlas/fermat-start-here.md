@@ -11,6 +11,8 @@ Suggested use: choose a card, copy its carrier, specify the map, and try breakin
 
 ## Recent archive transfer cards
 
+- [Twist seams, anchor budgets and Moore cross kernels](../abstract-concepts/twist-seams-anchor-budgets-and-moore-cross-kernels.md): integral plus/minus overlap, anchor resolution, parity-folded divisor graph, frozen square charge and visible cross kernel (S6321–S6325).
+
 - [Ramified units, wedge currents and adic observers](../abstract-concepts/ramified-units-wedge-currents-and-adic-observers.md): local conjugation, quadratic incidence cancellation, fixed-H mirror cores, score-shell current and finite Smith-state threshold (S6316–S6320).
 
 - [Sparse reads, chord fields and spectral lifts](../abstract-concepts/sparse-reads-chord-fields-and-spectral-lifts.md): entropy-priced prefix support, cyclotomic twist, Pell connector, cover grading and skew spectral recovery (S6311–S6315).
