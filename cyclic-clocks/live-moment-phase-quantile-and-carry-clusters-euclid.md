@@ -1,0 +1,9 @@
+# Direct live-mass moments, phase occupancy, and carry clusters
+
+Three exact transfers: [cubic live dual](https://github.com/eliottcassidy2000/each-problem/commit/ac4dfa0b96dcd65cad9e9bccca5e5545d5e73bb9), [phase quantile reserve](https://github.com/eliottcassidy2000/each-problem/commit/c4190a30b0190203c655210e7d783b5d5e839e33), [upper-free witness ladder](https://github.com/eliottcassidy2000/each-problem/commit/eecff0a04d07695dc622d7ea757d03f6a47d32ca).
+
+The desired zero-depth event has an optimal degree-three lower polynomial at equidistributed moments, even when the usual truncated alternating sum can be negative. At n=2h-1 the sharp live floor is (n-1)^2/(n+1)^3; moment witnesses are legal histograms, not automatically realized by physical speeds. The peer [all-order adaptive moment result](https://github.com/eliottcassidy2000/each-problem/commit/330d08ad522ffffff849f626a203280fab903f36) selects the adjacent pair directly from actual moments.
+
+A finite union of actual core intervals pushes through an aligned tail phase as integer occupancy W. A scalar lower bound L on the tail safe set guarantees the integral of the lowest-weight L portion of W divided by the common frequency. This is exact optimal rearrangement for arbitrary measurable target sets with given mass, and may certify positive measure without a single wide window. Fixed witness pair overlaps are equivalent to their common interval by one-dimensional Helly; prescribed rational denominator adds an endpoint test.
+
+Under small integer dilations, strict band witnesses force zero local carry, hence long connected clusters of failed ruler indices have bounded span on a finite quotient grid. Mixed ratios with residual offsets use a named two-carry relation instead. This is an exact graph/number-theory translation; it does not prove unrestricted LRC, Collatz or a scalar spectrum conjecture.
