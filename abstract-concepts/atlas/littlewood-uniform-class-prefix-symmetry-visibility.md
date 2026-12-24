@@ -1,0 +1,5 @@
+# Uniform-class prefix symmetry visibility
+
+[Proof and controls](https://github.com/eliottcassidy2000/each-problem/commit/026c5f013c16d41714d2070b5fcc0408321bca9a) · [Archive S273](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/00-navigation/S273.md)
+
+Terminal uniform ordinary class law then label, versus fair arcs. Support-three conditional fixed permutation correction exactly 2b_N times [(N−n)2^(n−2) twins +4^(n−2) cyclic module triples + unseen support terms], b_N=2^(−2N+4). Centered G_n subtracts binomial expected motifs; L1 remainder ≤2R_N from larger supports, uniformly n. TV~2b_N[(N−n)binom(n,2)+binom(n,3)] for n→∞, visible fraction 3α²−2α³ for n/N→α. One moved vertex invisible, two disclose twins, three cyclic modules. Fixed n3 signed cyclic probability downward correction (3/2)(N−4)b_N/(1+δ_N). 35,040 prefix controls. Roots S271 rare-support bounds, S273 conditional Doob, S268/S271 observer shadows, S272 likelihood TV, Shannon gauge. Search: A000568, uniform ordinary class, prefix, Burnside, Doob, cyclic module, twin, three-cycle, total variation, finite-infinite symmetry.
