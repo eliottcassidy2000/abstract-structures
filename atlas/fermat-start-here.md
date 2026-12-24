@@ -11,6 +11,8 @@ Suggested use: choose a card, copy its carrier, specify the map, and try breakin
 
 ## Recent archive transfer cards
 
+- [Independent controls and overlapping order moduli](../abstract-concepts/independent-controls-overlapping-order-moduli.md): powered CRT correction, 23–47 exponent-seam failure, second-order address count, critical exception dimension and Pollock CRT placement (S6246–S6250).
+
 - [Signed crossing gates and staircase erasure](../abstract-concepts/signed-crossing-gates-and-staircase-erasure.md): binary odd-modulus wheel, centered clock, exact padding spectrum, register rewrite, polynomial contact staircase (S6241–S6245).
 
 - [Binary gain banks and multiscale window registers (S6236–6240)](../abstract-concepts/binary-gain-and-multiscale-window-registers.md)
