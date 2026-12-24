@@ -1,0 +1,3 @@
+# Sparse endpoint parity as a four-site certificate
+
+[Transfer 313](https://github.com/eliottcassidy2000/each-problem/commit/ce5c821fd0aa9cc83c9a4034fe503de51e3e1633). Every induced exterior subset is even iff the two roots share a clique neighborhood with no outward edges. Singleton and two-site cards detect failure; active/dormant supports have exact binomial count. Weighted terminal u restores evenness for scalar background r uu^T; if all u_i nonzero in characteristic zero and all root pairs/decks pass, off-diagonal rank-one shape is necessary. This separates sparse support obstruction, scalar normalization and actual interior-order identifiability.
