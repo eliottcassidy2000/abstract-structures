@@ -1,0 +1,7 @@
+# Compact matching carriers -> signed hook register
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/4eb3114a2a47e675c23be17ba0fca78670fb5c9d), transferring [S257](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/00-navigation/S257.md).
+
+Physical object: consecutive interval of 2r integers centered at q²/2 with q odd >=r+1; induced square edges give a disjoint matching. Relabel one shore to realize S_r of boundary pairings. Named seam completion -> class kernel on r-cycles -> hook character decomposition. Exact Q rank binom(2r-2,r-1), signed inertia from coefficients of (1-x²)^(r-1); physical label height quadratic. No positive Gram realization of this nonzero connectedness kernel. Seam labels are external, not required to be square sums; modular ranks not implied.
+
+Typed links: [Fox landscape](https://github.com/eliottcassidy2000/math/commit/a389367c34888892a78aefc06003bc1e57de58f0) (growth contrast); [two-regime moments](https://github.com/eliottcassidy2000/math/commit/d7a05bf5fee8923bb3fe1ae87ee5bd1f79cf725c) (physical achievability); [Witt minors audit](https://github.com/eliottcassidy2000/math/commit/777a38d857c631087c6b58ee80ee9dd69f550696) (rational/modular separation). [Prior exact matching sectors](https://github.com/eliottcassidy2000/each-problem/commit/2757ce20033504fbde48c0c081cd0e15cb8f0010) credited; full matching rank is classical.
