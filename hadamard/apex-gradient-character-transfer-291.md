@@ -1,0 +1,2 @@
+# Apex gradient character transfer
+A perturbation on new incident edges is an exact signed cut polynomial of the old discrete Hamilton gradient. Conditional variance decomposes into divergence norm and edge norm, not an independent approximation. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/da16fb66871d08588c1b8cd7120238f69ddece3c).
