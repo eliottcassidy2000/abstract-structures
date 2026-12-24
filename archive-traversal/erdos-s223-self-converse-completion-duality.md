@@ -1,0 +1,2 @@
+# Completion–deletion duality
+Minimum vertices added to make an induced tournament self-converse equals minimum vertices removed to leave a self-converse core. A minimal completion pairs every added vertex to a deleted shore vertex; the free cross seam is a symmetric k×k binary matrix, giving 2^{k(k+1)/2} choices for a named pairing/core involution. Largest typical reflected core is (4+o(1))log₂n by matching-constraint second moment. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/2f7aa18de0dc4d0a0eef4206a9a4bf257fc6d2eb).
