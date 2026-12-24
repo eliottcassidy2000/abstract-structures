@@ -1,0 +1,3 @@
+# Two independent registers: endpoint carries and middle gadgets
+
+S327: base-4 carry lifting uses three odd coefficients per digit; preserve a named first-bit restriction. A disjoint adjacent middle pair changes H by -2 while Q remains fixed. This is an exact physical realization, not statistical independence. Link: https://github.com/eliottcassidy2000/each-problem/commit/5d96eed917ac3ca9782c962e81cfce525a25b14c . Seventh trace: marked splitting and gluing cancel multiplicity in each repeat stratum, https://github.com/eliottcassidy2000/each-problem/commit/636f94f194aa790b8b113cbf02329a48f5b6670b .
