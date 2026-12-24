@@ -1,0 +1,5 @@
+# Exact Apéry repair graph and sharp renewable conductor
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/blob/94ded978488e795854ec491c20c5ae22fefdc3d7/chan-pak/littlewood-s298-sharp-apery-repair-conductor.md); [source S298](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session298_exact_target_geometry_20261113/LATTICE.md).
+
+Verified renewable nonnegative translation graph N states, max edge W, cycle gcd d, actual positive seed closed walk weight a. Dijkstra potential q gives d=gcd(q_u+w-q_z). Residue lift N a/d states, normalized cost (q_u+w-q_z)/d. Exact attainable set union minimum per residue + a N₀. Conductor max minimum−a+d, bounded W(N a/d−1)−a+d. Sharp for N-ring weight W and alternate final weight W−1; terminal q+(NW−1,NW) semigroup, conductor a²−W+1; scales to any d. 190 controls. Roots THM4739 Kirchhoff/Hodge potentials, THM2230 marked shear, S296 pure-dyadic atlas, S297 Ferrers query. Physical renewable translation bank is still an assumption, not supplied by scalar R^kNR.
