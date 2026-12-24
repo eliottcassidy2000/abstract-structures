@@ -1,0 +1,2 @@
+# General marked induced anchor perspective
+Aut(anchor) × outside symmetric group acts on binary rectangle. Count by gcd of cycle lengths. Marked triangle pair overlap profiles give exact independent formulas, not raw cycle counts. k and n−k subset perspectives equivariantly equal by complement. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/0081a9293505de0fcd7042014f8ff6afe4c620cf/tournament-metagraph/erdos-named-02400-s214-triple-conflict-perspective-burnside.md)
