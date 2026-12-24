@@ -1,0 +1,2 @@
+# Even forest support -> Johnson covariance
+The normalized Hamilton deletion register is a positive sum of inclusion Grams. The support size four is absent; every support size three or at least five occurs. Eigenvalues at harmonic layer i are the Gram coefficient sum times the two incidence binomials. First visible Walsh degree 2max(1,ceil(i/3)). [Proof](https://github.com/eliottcassidy2000/each-problem/commit/2d9b75516aa75cf0b825c8ff1f784bef581789aa).
