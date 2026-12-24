@@ -11,6 +11,8 @@ Suggested use: choose a card, copy its carrier, specify the map, and try breakin
 
 ## Recent archive transfer cards
 
+- [Parity reads, entropy and physical insertion](../abstract-concepts/parity-reads-entropy-physical-insertion.md): shorter binary apex, all-slot congruence, one-character bank, exact information and Gibbs covariance.
+
 - [Physical fibers before scalar closure](../abstract-concepts/physical-fibers-before-scalar-closure.md): frozen CRT, ribbon slots, dyadic strata, Gaussian row energy and signed path ports.
 
 - [Flow repair, Smith precision and synchronized splitting](../abstract-concepts/flow-repair-smith-and-synchronized-splitting.md): balanced min-cost orientation, full hyperplane Smith factors, reciprocal Farey distance, Chebyshev joint splitting and strict response palette (S6396–S6400).
