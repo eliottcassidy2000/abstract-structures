@@ -1,0 +1,9 @@
+# Erasure-invariant holonomy and Ferrers run compiler
+
+- [Robust holonomy](https://github.com/eliottcassidy2000/each-problem/commit/0d414d95497f33a00866b36fb125207105a3e61e): Moore transport on arbitrary nine branches transitive; one erased branch still primitive by subtracting known paths from literal route sum.
+- [Supported defect hypergraph](https://github.com/eliottcassidy2000/each-problem/commit/824cf0a8da9bf38d8db6bde867e945cc92f2bfd9): any nonflat permutation must move ≥2 sheets; every active triangle pair is supported by another actual branch. This produces a conditional global Petersen deficit gap.
+- [Marked angular Ferrers bank](https://github.com/eliottcassidy2000/each-problem/commit/41aab60bcf1b26f50779eb365137b870bcd664ee): retain a source-sink pair, singleton completions and a nested two-shore relation; exact every-grade failure polynomial.
+- [Run entropy](https://github.com/eliottcassidy2000/each-problem/commit/1c8d324f5afd9f20402eb356dd669d3bfaf9bcdf): two disjoint odd cycles occupying nearly all alternating sites force a sharp r log r leading height cost.
+- [Sparse chord compiler](https://github.com/eliottcassidy2000/each-problem/commit/34017b4afa59179d1484f35122658dc616de47b2): ordered backward edge runs plus inclusion-exclusion; independent eligible masks produce finite exponential-polynomials in physical gap sizes.
+
+Use as an input, not merely archive: ask whether sums determine individual missing maps (one erasure yes; two may cancel), which minimum supports actually certify a complete structure, and whether the excess cost is driven by two disjoint components. Translate to Gilbreath only after identifying actual prime-gap carrier and adjacency; to Collatz only with genuine path endpoints and affine carries; to shtuka only with proved local map identity and compatible descent, not a resemblance of logarithms or ranks.
