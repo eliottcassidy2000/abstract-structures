@@ -1,0 +1,2 @@
+# Physical repair distance
+The erasure/error repair cover of a named endpoint library is exactly a multicover of the positive masks, with required intersection 2e+s+1. Contrast the 91 marked apex banks (universal-coordinate count equals min active count) with unrestricted heights where three cores need nine physical coordinates for distance five. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/f3e712637d3294fc34be9567757e010f5bf35626).
