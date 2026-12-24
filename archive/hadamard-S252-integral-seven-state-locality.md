@@ -1,0 +1,2 @@
+# Integral seven-state glue and dyadic finite memory
+The S252 response lattice has index16, not48: seven transitive core cut states normalize to a unimodular basis. Optimal radius3 integer read bank has Smith factors 1,2,2,2,2,2,4. At modulus 2^k, the normalized Q corner is a sum over windows of length≤k+2; singleton-cut mixed difference proves sharpness. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/4d2b6fb4e0e6671cd43adf6d21c8b9bffd744f56).
