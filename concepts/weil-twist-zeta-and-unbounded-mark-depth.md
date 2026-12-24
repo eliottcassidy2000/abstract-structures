@@ -1,0 +1,2 @@
+# Divisor-lattice twist product and mark depth
+Constant abelian exponent e twist zeta product follows Möbius over d|e and base change d. Subgroup averages recover generator sums for cyclic dual subgroups only; torsor phases a vs a^u tie all quotient means. Full subgroup-mark inversion has unbounded rank, even physical strong tournament gap actions: any elementary abelian ternary action realized by quotient observer blocks and uninflated basis detectors. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/b85f5a59c0d2b2cb1a1580f13a3f3b9ac213e04f).
