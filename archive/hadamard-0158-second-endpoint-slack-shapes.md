@@ -1,0 +1,3 @@
+# Root slack as monotone run register
+For O=outneighbors of a, H−2e_a≥e_O+sum_(a-ending paths)(#O runs−1). Adding any vertex of I preserves that lower register by inserting before a. Pin first I vertex and an exit of last O vertex to retain strongness. For d=1, exact slack is H(I)+W with W a doubly marked cover sum, at least 2 binomial(|B0|,2). These two mechanisms classify the complete next slack level.
+https://github.com/eliottcassidy2000/each-problem/commit/6995d3406d6c8e0a5c9bf8fae1d72bb987163b12
