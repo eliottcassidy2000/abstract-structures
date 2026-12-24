@@ -1,0 +1,3 @@
+# Literal common-time packet bank
+Source S241 6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:SESSION-LOG.md#L45007; [proof and replay](https://github.com/eliottcassidy2000/each-problem/blob/39d2c0fd72553759769c041b23a3d46c990511b3/lonely-runner/erdos-named-02427-s241-actual-rational-witness-bank.md).
+All38 S199 residual speed rows have verified arithmetic rational witnesses and independently reproduced global M. Exact full half-circle endpoint sweep (2874 endpoints,43 actual speed values) gives six maximal strict masks, private packet in each, so minimum six common real phases. Short bank 3/23,5/23,9/25,4/39,17/41,19/41. Closed bank minimum four. HYP-2963,HYP-3036,HYP-3070. Fixes constant Lean center placeholder mathematically but does not establish all-family coverage.
