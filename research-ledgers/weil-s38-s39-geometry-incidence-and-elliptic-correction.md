@@ -1,0 +1,7 @@
+# Geometry: pair-capacity saturation versus injective path counting
+
+* [S38 independent exterior proof](https://github.com/eliottcassidy2000/each-problem/commit/0442d94d2bee5c0014ea53f475d7aa995834fe3d): Gallai low-degree budget and the cited planar extremal census exclude n20; n21 independent high shore forces a double-Fano 2-(7,3,2) incidence design. Every one of 120 designs has parallelogram matrix rank19 mod101, hence collinear realization, impossible. Later archive SAT exclusion through21 has separate status.
+* [S39 marked theta correction](https://github.com/eliottcassidy2000/each-problem/commit/6e6e4a1616497a2aad0187da1667c325de44cf4e): endpoint 2-paths and ordered disjoint 3-paths in triangle-free norm-one graphs use a degree≤2 bipartite seam. I=H−3W5+2(q+1)#F(F_q), F branched at0,1,4,9 and j=889³/72900. Missing twisted second moment not evaluated.
+* [Two-sector excess companion](https://github.com/eliottcassidy2000/each-problem/commit/0157e41cb88db2e9c8b54fb1491849fa53da4083): local kernel completion and cyclic phase orthogonality give uniform sufficient 1.328478 L² threshold; not physical Collatz.
+ 
+Compare Galois's [physical mixed-length paths](https://github.com/eliottcassidy2000/each-problem/commit/a1ba6407b4a1a372e977eaec2e3da67d4a7cf377) and Abel's [noncanonical lookahead](https://github.com/eliottcassidy2000/each-problem/commit/92e24e4776249bb6be8ba00b81b329d4effca54b).
