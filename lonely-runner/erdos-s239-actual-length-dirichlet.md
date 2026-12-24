@@ -1,0 +1,3 @@
+# Actual residual length forest
+Source S239 6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:SESSION-LOG.md#L44933; [proof and replay](https://github.com/eliottcassidy2000/each-problem/blob/b21450aeb322f70fc823a96a0475c51068a88e41/lonely-runner/erdos-named-02425-s239-actual-length-dirichlet-forest.md).
+23 literal cross-route edges on 32 length vertices, 11 components. After merging triple parallel edge 5/1001→1/168 by conductance3, forest21 edges. Length field alone rank21, unique two-field alternative bars+mid. Kron reduction to26 leaves rank15 drops six interior deviation coordinates. Parallel triple arithmetic minimum E=t²/3+r(3−r)/3 with r=t mod3. HYP-3037,HYP-2645,HYP-3071. Actual observation currents, not LRC certificate currents.
