@@ -1,0 +1,3 @@
+# Nested star: a third clock exposed by two colored paths
+
+[Proof and eleven-core bank](https://github.com/eliottcassidy2000/each-problem/commit/d888952ccddabea9739acd0dc7ddc5ef23745999). A root with cross matching number nu allows exactly 0..t+nu module runs across t labeled path colors. The inherited Laurent bandwidth gives the same highest Newton read. The S216 eleven adjacent-value cores share H's two-mode leading coefficient but have distinct Q2 third-run coefficients. Same-scale double nesting has sharp minimum spacing 72·2^k−14 at k>=5, no adjacent odds at k>=3. This is an exact architecture limitation, not a general Chan–Pak exclusion or a failure of cross-scale repair.
