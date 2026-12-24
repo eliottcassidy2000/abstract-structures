@@ -1,0 +1,3 @@
+# Hamilton polynomial is the cycle-deficit specialization
+
+[Transfer 320](https://github.com/eliottcassidy2000/each-problem/commit/c314a737bcac98f84263164e00da62d7b64303dc). With beta_j=sum 2^c over odd disjoint cycle packs of u−c=2j, W(r)=sum beta_j F_(n−2j)(r−1/2), F_m(t)=sum k!S(m,k)t^(k−1). Cut constant bridges, expand path-block H via Rédei–Berge, collapse packed cycles into atoms. Triangular inverse gives exact deficit histogram, not separate length and cycle count. F_m centered parity and tangent numbers; n7 w0=−17/4+2c3−c5−2d33+2c7. n6 masks16,83 same W and H but different full pack polynomials and |Pf| 1,7. Paley11 exact row. Connect grade-resolved flip generators, Hopf coproduct and determinant versus Hamilton ranking.
