@@ -11,6 +11,8 @@ Suggested use: choose a card, copy its carrier, specify the map, and try breakin
 
 ## Recent archive transfer cards
 
+- [Positive returns, fringe defects, and address screens](../abstract-concepts/positive-returns-fringe-defects-and-address-screen.md): positive-cycle parity separation, weak-cut cover read, sharp Latin defect, binary rank marginal and two-pair Moore screen (S6356–S6360).
+
 - [Marked injectivity, redundancy and symmetry witnesses](../abstract-concepts/marked-injectivity-redundancy-and-symmetry-witnesses.md): Pythagorean j-injection, spin Fourier degree, redundant charge checks, optimal contact parity and first-moment symmetry type (S6351–S6355).
 
 - [Quotient fibers, erasure and stabilizer censuses](../abstract-concepts/quotient-fibers-erasure-and-stabilizer-censuses.md): shifted-square coverage, physical signature erasure, subgroup inversion, tetrahedral reading budget and prime converse asymptotic (S6346–S6350).
