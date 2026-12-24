@@ -1,0 +1,3 @@
+# Golden critical point for odd self-converse 3-adic charts
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/eda0cb56673646884a2e975a59ab29e193c09e6f). Ordinary self-converse class ↔ unique conjugacy orbit of anti-involution; odd order gives fixed pivot. Normalize chart to binary-colored G with color-exchanging fixed-point-free anti-involution. Colored G A=S/(1−S), S=2x+(A³+2A(x³))/3; odd SC chart E=A/(1−A−A²), order2m+1. Counts 1,2,8,44,256,1536,9400,... . Same golden critical A=(√5−1)/2 as implicit derivative, inverse square-root rather than ordinary square-root: asympt E_m~0.257874·ρ^(−m)m^(−1/2), ρ≈.14940025. Roots S284 host grammar, S270 named anti-involution, S285 marked quotient, S27 pivot. Only chart subfamily.
