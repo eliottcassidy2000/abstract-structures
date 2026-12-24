@@ -1,0 +1,5 @@
+# Two factorials in set-root graft observation
+
+[S227 primary source](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session227_chan_pak_constructions_20261108/multiroot/PROOF.md). [New proof](https://github.com/eliottcassidy2000/each-problem/commit/14cf6c9d24e1c67d2646f4aa3e7d15bd6d3c90e3).
+
+Every coefficient c_l admits free permutation of the l−1 interior A runs, while ordered B covers admit independent free permutation of their l paths. Hence unordered cover observation lattice is exactly diag(l!(l−1)!) even with exclusively strong-compatible sources. Alternating TT_(2j) has unique top perfect matching and top coefficient j!, yielding a unit-triangular integer bank after normalization. Mod p^a exact congruence criterion uses b_l=max(0,a−v_p(l!)−v_p((l−1)!)); all later layers vanish. Formal rank lower bound differs from actual realizable cover profiles. Cross-links S215 nilpotent factorial truncation, S226 index-four scalar observer, S224 SCC retention, S227 word permutations. Hardy S293 one-time factorial excursion price is an analogous but distinct mechanism. 33,866 labelled source checks.
