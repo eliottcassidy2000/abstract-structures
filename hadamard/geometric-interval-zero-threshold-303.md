@@ -1,0 +1,2 @@
+# Geometric interval zero boundary
+q≤1 has all-order real-rootedness by Euler's sign dominance. For q>1 two canceled outer roots generate distinct exponential and 1/n zero scales, including nonreal zeros at every sufficiently large n. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/1347ac927b53604ee05bf4ffad749bb0c2d6a820).
