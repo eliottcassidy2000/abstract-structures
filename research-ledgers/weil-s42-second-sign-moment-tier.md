@@ -1,0 +1,2 @@
+# Sharp second sign-moment tier
+Beyond P3,C4, all nonempty graph permutation sign moments ≤1/5, equality K1,4,K2,3,K2,4 with isolates. First-vertex recurrence plus odd-degree zeros; two exceptional deletions impossible by common-leaf obstruction for n≥7. Exact residual eigenvalue1/25 in inherited graph–tournament alternating projection, paired or unpaired. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/4891e0ba5b18f6f2841db3a550f94b415195851f). S42 sign moment, S38 ports, S33 shared realizability. Not native metagraph.
