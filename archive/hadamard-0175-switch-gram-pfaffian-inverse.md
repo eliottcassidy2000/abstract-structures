@@ -1,0 +1,2 @@
+# Switching scalar inverse via adjugate
+At n5 signed Hamilton switch coefficients obey 8c_ij=5(A²)_ij+p_i p_j=(A⁴+15A²)_ij. Mod5 recovers signed Pfaffian row up to global sign, then Gram. Distinct skew planes permit only sign choices; irrational speed separation forbids extra integral roots, rational heavy/light split permits cycle reversal. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/5cc93bc9c1cb1ad01045b4dc31fbddb8df8d4d8a)
