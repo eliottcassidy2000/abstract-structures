@@ -1,0 +1,3 @@
+# Marked quadratic pullback, reciprocal moment image and weighted-walk lift
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/5dc95fc2582c47b6736dd9672958d21dde50e501). B(y)=(1−qy)^−1 A(y/(1−qy)^2). Positive compact Stieltjes inverse iff x^(-1/2)ν invariant under x↦q²/x; atom rank 2r−zero. Noether independently proved reciprocal criterion and further Hankel determinant identity b8b28d510fc974cfa5090b143af10b040f4adf50. Distinct extension: arbitrary entrywise nonnegative K lifts to [[qI+K,qK],[I,qI]], same marked u,v. Exact inverse kernel (−q)^(n−j)[C(2n,n−j)−C(2n,n−j−1)] signed ballot numbers; 1377 inverse checks. Roots S290 half-density operator, S279 positive cone, S286 legal inverse, S285 coherence. Weighted walks not tournament Hamilton realization.
