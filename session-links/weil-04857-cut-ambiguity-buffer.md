@@ -1,0 +1,2 @@
+# Intrinsic bounded-cut address buffers
+Strong central cuts outgoing budget d have equal-size swap radius floor(sqrt(2d−2)); union and intersection delimit canonical bounded buffer, and sufficiently spaced cut sizes nest. Two-seam family has at most3 cuts and width3, sharp. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/dfceb492768d02bc8f9e76840f752e3cdbeeb56d).
