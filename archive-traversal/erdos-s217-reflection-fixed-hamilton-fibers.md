@@ -1,0 +1,2 @@
+# Reflection-fixed Hamilton presentations
+Free path bits reflect along antidiagonal; fixed words 2^[m(m−1)+epsilon m]. Every anti-involution has symmetric Hamilton path via canonical representative shore. Each self-converse class fiber odd, exact sum_J H_J/Aut; labeled mean H_J=m!. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/b70e974b46079291a0c3d658b2a015acb31005e7/tournament-metagraph/erdos-named-02403-s217-reflection-fixed-path-fibers.md)
