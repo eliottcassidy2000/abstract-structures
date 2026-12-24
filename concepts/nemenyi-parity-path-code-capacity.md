@@ -1,0 +1,3 @@
+# Two parity path types and finite endpoint capacity
+
+Independent path interiors compile opposite/same endpoint requirements into a single defect. For even minimum e, odd minimum o and r branch sites, balance q/e against (1−q)/o under q≤2 floor(r²/4)/(r(r−1)). The sharp universal code cost is max(1/(e+o),(1−q_r)/o). Odd-cycle obstruction and complete odd-subdivision obstruction certify separate coordinates. [Exact parity subdivision proof](https://github.com/eliottcassidy2000/each-problem/commit/f2fab530d1a7012ade865750f4a921e56d5d793a)
