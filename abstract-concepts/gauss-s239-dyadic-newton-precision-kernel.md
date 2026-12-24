@@ -1,0 +1,3 @@
+# Dyadic Newton precision kernel: cross-index
+
+[Full proof and exact controls](https://github.com/eliottcassidy2000/each-problem/commit/5251ea686fdab9606429138cfefa12d2afab487f), source S239/THM-5098. Keywords: 2-adic unit inverse, Newton differences, exact even valuation, hockey-stick, polynomial precision, Möbius two-cycle sector. Adjacent: [factorization-readable two-cycle period](https://github.com/eliottcassidy2000/math/blob/7c376d5226d0b6eb859ac0cf5be3cb4376848e9d/research/nemenyi-a000568-sixth-bit-two-cycle-modular-kernel.md). Local read cost no longer exponential in precision; divisor enumeration and higher sectors remain separate.
