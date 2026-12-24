@@ -1,0 +1,2 @@
+# Cat return Smith and named fivefold shore
+A=Q²: A^k−I odd k Lucas pair, even k Fibonacci pair with factor 5 on second slot. Fixed point gcd and Möbius give complete modular cycles. For p5 primitive short-period line x+2y=0 mod5 accounts for 1/6 of points and half primitive cycles; other primes homogeneous primitive period. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/d5c89069c9535d062ec2f4b5f207e74ae36d2ba4).
