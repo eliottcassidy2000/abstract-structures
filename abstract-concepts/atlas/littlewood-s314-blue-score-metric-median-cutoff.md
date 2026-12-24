@@ -1,0 +1,5 @@
+# Exact blue score quotient metric and median transition
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/blob/0bf90d06c0bc6ddd86c99095ec8dfae9691771bd/tournament-metagraph/littlewood-s314-blue-score-metric-median-cutoff.md); [S314](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session314_metagraph_constraint_algebra_20261113/BLUE_PROFILE_SUPPORT.md).
+
+For distinct feasible score partitions a,b, distance ||a−b||_1+2·1[coordinatewise meet nonstrong]. Strong target directed corner removal via first tight prefix; if meet nonstrong no L1 path, parity plus strong neighbor of meet gives +2. Diameter floor((n−1)^2/4) by Chebyshev min≥product/M and common tight prefix contraction. Median graph through n9 (18750 triples), nonmedian every n≥10, explicit n10/n11 infeasible coordinate medians with strong pair meets, lift a→(a+1,0) preserves slack. 41,080 BFS pairs. Links S313 exact prefix targets, S296 named cards, S297 cyclic origins, S311 equal-Q metric, Young staircase topology. Score quotient only, not class-level graph or flip metric.
