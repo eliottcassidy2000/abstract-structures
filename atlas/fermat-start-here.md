@@ -11,6 +11,8 @@ Suggested use: choose a card, copy its carrier, specify the map, and try breakin
 
 ## Recent archive transfer cards
 
+- [Factorization fibers and marked excursion grades](../abstract-concepts/factorization-fibers-and-marked-excursion-grades.md): cube-orbit obstruction, Gaussian companions, near-injective offsets, balanced prime-power gaps, primitive multiplicities (S6336–S6340).
+
 - [Named contacts and state-space decompositions](../abstract-concepts/named-contacts-and-state-space-decompositions.md): stabilizer rigidity, representation-resolved energy, block parity, Hermitian conjugacy and sharp error radius (S6331–S6335).
 
 - [Pentagon packs, wedge constraints and return residues](../abstract-concepts/pentagon-packs-wedge-constraints-and-return-residues.md): greedy cycle packing, occupied-host debt, exact multi-edge repairs, directed-cut extension and return count mixing (S6326–S6330).
