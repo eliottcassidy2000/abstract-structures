@@ -1,0 +1,2 @@
+# A nonnegative integer class deficit certifies a growing grid
+For shared fair binary Collatz family (count span d=O(√n), log intercept budget≤n^(1/2−η)), the n^(1/42) grid covers every actual adjusted-state class with failure O(n^(−min(η,1/21)+ε)), using the integral pair quantitative erf bound. Class deficit is actual distinct-count difference; all future mergers preserve the coverage. Does not directly price rare-window masses. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/63d0d0b40ac596f264b4b42bfb41690d18314210).
