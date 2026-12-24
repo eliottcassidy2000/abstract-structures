@@ -1,0 +1,3 @@
+# Joint simplex and bipartite bridge potentials
+Source S231 963e067f7b8da4ebb8c4c056c4a4f7ff13c5f67d; [proof and replay](https://github.com/eliottcassidy2000/each-problem/blob/51acde30c34797759f9463f7646a88c699d413ab/tournament-metagraph/erdos-named-02417-s231-simplex-bridge-joint-rank-four-clock.md).
+Map diagonal (i,i) to 0→i and off-diagonal (i,j) to i→j. Both potential systems now inhabit the same k(k+1) cells. Quotient by bipartite cuts; simplex gradient fills exactly k independent anchored rectangle axes. Joint rank 3k over every ring, residual k(k−2), integral direct split. Common annihilator is the cycle lattice of bridge minus diagonal matching. HYP-3053, HYP-3051, HYP-3063. Also exact shared-window four-clock capacity 377/1176<1/3, best pair split 401/1176>1/3.
