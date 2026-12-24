@@ -1,0 +1,7 @@
+# Foreign-prime content forces a nonuniform cyclic seam
+
+[Proof and replay](https://github.com/eliottcassidy2000/each-problem/blob/ce7b684a57e2adc4a52de6e1534fcc95b8795365/chan-pak/shannon-s196-first-symmetric-five-prime-and-fourth-power-rigidity.md). [Historical S196 symmetry](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/session196/symmetry/PROOF.md).
+
+The regular pentagon bin polynomial d⁵+10d³+4d has content15, not merely its automorphism prime5. Every intact pentagon module forces the foreign prime3 into H. If 3∤H, an order-five automorphism must have two orbits with a genuinely mixed seam. Exact two-orbit chart spectrum and mixed-fixed-point extension bounds give an all-order classification below24525: 8245,15395,15505,15565,15745, with strong class counts1,2,1,1,1. First symmetric 5p (prime p≥5) is 15395=5*3079, exactly two converse cores. Every 5^j (j≤6) and every p^j (p≥5 prime,j≤4) is automorphism-free. Preserve full bin content and actual seam before scalar orbit aggregation; this can constrain prime witnesses without solving their existence.
+
+Links: [S76 tiling code](https://github.com/eliottcassidy2000/math/commit/5268de1cd863b2bbbe74994a8dda2fb834b13db3), [S7 unlock table](https://github.com/eliottcassidy2000/math/commit/7265ce85662aa4a764da83f1d92fd964c872e193), [Cauchy support zeta](https://github.com/eliottcassidy2000/each-problem/commit/ccc120f6c7c4d025a95debfafb1064cb3d5dd8eb).
