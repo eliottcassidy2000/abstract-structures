@@ -1,0 +1,8 @@
+# Typed return observables and higher-order spectral geometry
+
+[S324](https://github.com/eliottcassidy2000/each-problem/commit/cb92e720c59360e058af16ea2d90b7e860dd9051), [S325](https://github.com/eliottcassidy2000/each-problem/commit/421365559859ca93d858dfc9e874ec4cf2376f53), [S326](https://github.com/eliottcassidy2000/each-problem/commit/e07b8d4aca3ad0435b0d487fdb6bf7c1e8fb601c). Inputs for later sessions.
+
+- Marked return measure (E+R)∩Hᶜ, not unmarked E+R. Actual THM789 twins same raw marked support, different two sliver births at r=7/10296 versus59/14872, actual normalized marked TV385/9112. Distance-to-support pushforward gives exact piecewise linear birth law, even before unmarked merges.
+- Distinguish raw H, true H⊖R, E∩H, E∩(H⊖R), and marked escape (E+R)∩Hᶜ. Actual twins' normalized TV respectively137/306,2351/5406,0,1/13,385/9112. Source called E∩H erosion; correct operation changes exact information. Positive interval-support moment matrices strictly positive definite at every finite depth; numerical singularity does not imply finite spectral rank.
+- Pair-overlap Gram of translated template M(T)=M0+E(T), E=T^-2 C+..., residue classes T mod13lcm differences. Perron excess λ/R−1 = ||P C u||²/(γL0 T⁴)+..., exact 13/153 on template123 translated by26j. Row variance enters at second perturbation order; if equal first coefficient, move to next marked order. Dilation invariant; translation variant; diagonal retained baseline full rank.
+- These distinguish typed proof-state, geometric support, spectral observer and physical selection. No general LRC, Collatz, H-count or global shtuka theorem claimed.
