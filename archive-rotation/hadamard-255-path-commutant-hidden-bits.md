@@ -1,0 +1,2 @@
+# Path Laplacian commutant as exact missing bits
+First-descent line stencil's kernel is the positive-power polynomial algebra of cyclic path Laplacian: n−1 bits. Keep directed spine -> floor((n−1)/2) physical bits by mirrored adjacent entries and triangular even walks. A second spine given by rotating first directed triple reduces to converse bit. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/c28fda6c2f83dde7d6fe0a571d41e18bb2d47a16)
