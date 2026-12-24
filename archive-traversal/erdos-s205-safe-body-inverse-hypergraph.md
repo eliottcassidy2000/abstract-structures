@@ -1,0 +1,2 @@
+# Safe body inverse hypergraph
+A nonempty observed open body bounds every possible speed using the longest bar. Collect admissible speeds; all exact same-body inverse rows are transversals of the minimal blocker masks including isolated endpoints. q23 diagonal A fiber1, B fiber2; full restricted roofs and owner lists can agree. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/d3b7d1a2bbadaf1c022c20c5a8e449aed550579d/lonely-runner/erdos-named-02391-s205-safe-body-exact-inverse.md)
