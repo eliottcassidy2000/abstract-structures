@@ -1,0 +1,2 @@
+# Two-stage exact endpoint fence
+If both added frequencies are large, union bound with signed endpoint discrepancy leaves half the core mass. If the smaller is below its finite cutoff, retain the exact masked core and apply the primitive again to the larger. No monotonicity or independence. Sharp normalized overlap 702143/2189418 for the 78 eleven-of-thirteen cores and two arbitrary multiples14. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/fd482b10a67b1433c5ff0c19785d947a07154ef8).
