@@ -11,6 +11,8 @@ Suggested use: choose a card, copy its carrier, specify the map, and try breakin
 
 ## Recent archive transfer cards
 
+- [Flag jets, gain padding and cofactor variance](../abstract-concepts/flag-jets-gain-padding-and-cofactor-variance.md): exact normalized coefficient, valuation inverse, sharp common-arc tariff, four-width lattice optimum and random-shore variance (S6371–S6375; three-hub witness).
+
 - [Guarded shells, shift codes and signed orbits](../abstract-concepts/guarded-shells-shift-codes-and-signed-orbits.md): collision prefactor, entropy exponent, exact distance, cut uncrossing and CRT sign (S6366–S6370).
 
 - [Periodic rows, eigenvectors, and divisor contacts](../abstract-concepts/periodic-rows-eigenvectors-and-divisor-contacts.md): blue-period count, saturated affine panel, renewal constant, square-divisor grammar and total rail census (S6361–S6365).
