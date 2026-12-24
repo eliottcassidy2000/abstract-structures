@@ -1,0 +1,3 @@
+# Ready binary cuts ↔ radical-inverse address density
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/85605aeaa6897007c415506cb413d8e3c3a89b75). K(z) equals z times binary radical inverse up to O(log z). For A>B>0, count z with Az−BK(z)≤X is X log(A/(A−B))/B+O(sqrt X+log X); low k-bit guard r contributes integral over reversed cylinder [rev_k(r)/2^k,(rev_k(r)+1)/2^k]. S325 three ready tracks support at most 0.005143939 X+O(sqrt X+log X), versus 1/187; addresses not distinct. S317 seam decomposition excludes all within-block collisions when Bq>(A+B)M+B, hence short collisions below o(sqrt X) only near dyadic boundaries. S317 bit reversal, S325 99-digit bank, S313 named marks. No exact distinct density or Chan–Pak proof.
