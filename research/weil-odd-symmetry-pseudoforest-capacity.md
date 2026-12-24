@@ -1,0 +1,2 @@
+# Odd automorphism group forces exponential sparse carrier capacity
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/87a339084b6edd639edcd85fc72202b55bff64e7). For E=V−1, distinct rigid tree components pay for every excess edge above pseudoforest. Their count has t log₂t≤2N+O(t), so encoding pseudoforest+extra edges costs O(N) bits. Universal automorphism-preserving tournament carriers thus require Ω(n²) vertices.
