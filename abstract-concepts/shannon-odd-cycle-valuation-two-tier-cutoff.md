@@ -1,0 +1,5 @@
+# Odd cycle stratum leader and next-core parity
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/042fb4d1902d5670ac880600972bf6facf1f2947). Type: exact precision filtration of a Burnside sum. Every odd cycle-count sector r has unique first valuation partition with r-1 ones; after removing it, the next available bit lies v2(r-1) higher and sees only two or three distinct pairwise-coprime non-one parts. The exact excess splits factorial loss from named gcd collisions. Includes eight normalized A000568 bits in O(n^2) tests; not support of the Hamilton-count spectrum.
+
+Links: [June product-Mobius packet](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L48967-L48983) (named coprimality), [October metagraph predicates](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/merged_metagraph_constraints_session_20261020/README.md) (retained structural mark), [peer within-sector kernel](https://github.com/eliottcassidy2000/each-problem/commit/5251ea686fdab9606429138cfefa12d2afab487f) (separate sector precision).
