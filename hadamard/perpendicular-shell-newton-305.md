@@ -1,0 +1,2 @@
+# Shell likelihood and marked paths
+The general double-count for reference R is (1+z)^L D_R(z), not a uniform spectral read. For transitive R, Eulerian roots imply a strict normalized Newton bell; arbitrary reference variance gives a triangle-density obstruction. The weighted distribution is an exact forced-path plus free-binomial convolution. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/11f070b8b99ef80c0c43fed7bc4d7c2fcbaa80f4).
