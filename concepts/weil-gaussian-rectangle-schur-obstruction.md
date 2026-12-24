@@ -1,0 +1,2 @@
+# Gaussian rectangle Schur exclusion
+The pure and mixed gap labels of two disjoint prime-power legs have no Schur triple. Pure/mixed ratio comparison and factoring a prime-power square exclude all four triples; scale hereditarily to any center. Candidate bank reduces by 4 sum_{i<j}a_i a_j. Squarefree two-prime split support is impossible. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/be1bebe1be34f4d443e8bb2ebe322673f22920fd).
