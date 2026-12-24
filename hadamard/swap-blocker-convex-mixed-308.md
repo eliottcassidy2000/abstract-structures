@@ -1,0 +1,2 @@
+# Conditional linear/quadratic swap coupling
+Fix equal-port shore pattern. The signed Hamilton gain is a positive linear Rademacher form; total unmatched is constant plus a nonnegative quadratic form. Cov(U,D)=0 yet Cov(U,D²)>0 when >=2 active sites. Convex association follows pairwise finite differences. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/7781439bb92d706fafda21cf3924b3d1a1114649).
