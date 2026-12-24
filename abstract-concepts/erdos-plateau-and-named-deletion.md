@@ -1,0 +1,3 @@
+# Plateau-aware improvement graph
+
+Strict scalar descent is acyclic, and local traps are plateaus or separated sublevel components, not directed cycles. Minimax Dijkstra gives exact saddle barriers. Separately, a named deletion register for Hamilton paths counts valid insertions rather than assuming every deletion preserves a path. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/bce42744ae5e79e43f79b78f1d8d37d04a6ca2e6).
