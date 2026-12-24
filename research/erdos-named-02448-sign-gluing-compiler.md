@@ -1,0 +1,3 @@
+# Signed cyclic-triple transfer
+
+Demanded triples impose XOR equality edges on arc variables; delete those equations only by contracting connected components with a sign potential. Absent triples impose signed NAE on the contracted variables. Local card realization is insufficient: at five/six vertices there are 2/19 minimal obstruction isotypes. For one-apex carriers, the exact rim-link condition is chain graph, equivalently no induced K3,2K2,C5. Sharp six-card bound. [Proof/replay](https://github.com/eliottcassidy2000/each-problem/blob/25364efd78c721dbe28f901a10a63f501a732964/tournament-structure/erdos-named-02448-s259b-faithful-triangle-deck-gluing.md).
