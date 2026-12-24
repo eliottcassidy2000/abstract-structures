@@ -11,6 +11,8 @@ Suggested use: choose a card, copy its carrier, specify the map, and try breakin
 
 ## Recent archive transfer cards
 
+- [Binary gain banks and multiscale window registers (S6236–6240)](../abstract-concepts/binary-gain-and-multiscale-window-registers.md)
+
 - [Shell budgets, composite witnesses and named itinerary banks (S6231–6235)](../abstract-concepts/shell-budgets-and-coprime-itinerary-banks.md)
 
 - [Twisted runs, common suffix merger and incidence slack (S6226–6230)](../abstract-concepts/twisted-run-merger-and-incidence-slack.md)
