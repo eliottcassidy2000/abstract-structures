@@ -1,0 +1,2 @@
+# Complementary pair matchings and precision register
+Transfer230 Oct24 S47 [proof](https://github.com/eliottcassidy2000/each-problem/commit/8a0a8c9632d2a83bfdad691965b57acbc17f531f). Distinct labels => each pair-sum layer matching; 2×2 cross-intersecting needs same four owners and order-two difference of sums; absent for odd C128 target. 6N4=T−A+B exact count with shared-owner and identical-pair correction. 13-vs14 still open. Boxeph staircase adjacent gap ~3/(2401 k³), scalar discrimination ~3log K bits vs named ~log K.
