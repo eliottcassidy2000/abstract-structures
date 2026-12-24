@@ -1,0 +1,5 @@
+# Checked divisor-height tariffs and typical relation carriers
+
+Proofs [324](https://github.com/eliottcassidy2000/each-problem/commit/dc0ac6f53ecd9affca238d8e11aad3b0122a6a38), [325](https://github.com/eliottcassidy2000/each-problem/commit/ad60a41cf8f75605a78c2bdd0716ee0ed96ca723), [326](https://github.com/eliottcassidy2000/each-problem/commit/94d7d9f5c2e5c87de9a031a46406fffd445df968).
+
+Physical covering: partition seven named modulus obligations among added speeds, assign the least admissible multiple of each block lcm, and merge coincident owners. The exact minimum height/total-height tariff follows. Probabilistic residue model: primitive APs have a closed sieve criterion and direct safe witnesses; independent uniform residues yield an exact inclusion-exclusion baseline. Typical Bonferroni residual: average only small Fourier relations in the random-height model, retain a uniform deterministic dyadic tail. This proves that residual fraction is O_Q(log^5 H/H) even in prescribed fixed modular classes. Infinite primitive consecutive exceptions remain, so a finite deterministic closure does not follow.
