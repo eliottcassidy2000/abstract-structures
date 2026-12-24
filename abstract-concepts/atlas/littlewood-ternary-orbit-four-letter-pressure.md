@@ -1,0 +1,3 @@
+# Four-letter conical pressure / exact word-depth budget
+
+[S236 extension](https://github.com/eliottcassidy2000/each-problem/commit/1bb6cee3224504dd0bcd8102b16c1d9b45ab52f6). All fifteen ternary matrices dominate tower T entrywise, exact length-r minimum h=(6*2^r+c_r)/7, c=(1,-5,4) mod3; exactly four minimizing words for r>=1. For each four-letter product, certifiable growth ratio of L=h+2E+O from six cone rays. Exact rational-power ceiling cert sum 997984135/10^9 <1 at exponent1.53 across 50,625 products. Antichain cylinder weight then gives O(X^1.53) total words up to h<=X, not distinct scalar coverage. Links S236 cone, S225 clocks, S217 inverse, finite pressure, suffix cost, entropy-support distinction. Restricted fifteen alphabet only.
