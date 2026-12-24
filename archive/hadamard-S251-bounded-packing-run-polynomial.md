@@ -1,0 +1,2 @@
+# Fixed packing budget → finite run alphabet
+Cycle packing in a transitive inflation is capacitated triangle multiset packing on the template. Each visit to a block across any cycle packing yields a disjoint excursion cycle, bounding its visits by r. Signed nonempty-run assignments yield finite exponential-polynomial counts with bases 1−r..1+r. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/ed515d6c852a30eb0fe3190bb188589137f65467).
