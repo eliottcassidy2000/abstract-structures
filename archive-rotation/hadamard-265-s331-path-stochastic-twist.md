@@ -1,0 +1,3 @@
+# Local twist has full distributional monotonicity
+
+Binary path interlacement matrices with arbitrary diagonal word: changing 0→1 changes the nullity generating polynomial by (1−x)G(x), G coefficientwise nonnegative. Four-state forward and backward recurrences prove all cumulative cutoffs monotonic. Exact Hamilton extrema Fibonacci/tribonacci; only boundary-neighbor twists hide the maximal read. https://github.com/eliottcassidy2000/each-problem/commit/c1e4d711cbf7fdb26e2b1d7f2ed0db90eda3713b. Separate residual pair-histogram collision preserves every pair bin but loses fine triple count: https://github.com/eliottcassidy2000/each-problem/commit/0a4b40525953818a9c12f77218bb809fc8454780.
