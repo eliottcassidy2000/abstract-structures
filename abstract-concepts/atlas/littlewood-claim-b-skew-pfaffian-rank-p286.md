@@ -1,0 +1,5 @@
+# Claim B Cayley transfer and Pfaffian support rank
+
+[Opus S4c](https://github.com/eliottcassidy2000/math/commit/3f8c8e676e3d224ffa1ee0d57ddd4c79db0b1122); [proof](https://github.com/eliottcassidy2000/each-problem/commit/12d29fe7fddd9bc8c762db6df7d774876467d334).
+
+Squarefree path matrix P, H=1+1ᵀP1. Exact skew path kernel C=P−P11ᵀP/(H+1). With D=det(I−KX), H=(D+N/2)/(D−N/2), N=D 1ᵀC1; even D and odd N coefficients are Pfaffian squares (odd bordered). Named support U coefficient of DC is (−1)^(|U|+1) adj(K_U). Physical ±1 skew tournament: even U full rank, dyadic units; odd U rank one, primitive dyadic direction. Scale by 2^(|U|−1) to obtain integral cofactors. Bordered multiport minors preserve one open shore, not independent marginals. Connections: Claim B alternation, Cayley transform, Pfaffian and exterior forms, integer Smith and residual determinant, binary matrix↔geometric tiling, rank-one gluing/absolute shtuka analogy only.
