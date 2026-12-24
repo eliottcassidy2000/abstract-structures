@@ -11,6 +11,8 @@ Suggested use: choose a card, copy its carrier, specify the map, and try breakin
 
 ## Recent archive transfer cards
 
+- [Physical rail energy, birth fibers and contraction](../abstract-concepts/physical-rail-energy-birth-fiber-contraction.md): sharpened conditional rail exclusion, partial cubes, exact finite ambiguity, two-arc Hessian and slot identifiability.
+
 - [Residue, marked deck, cut spectrum and glue](../abstract-concepts/residue-deck-cut-glue-observers.md): prime-power cycle residue, reflection intersection, eight-site zeta deck, Fano two-optima census and block gcd gluing; half-defect deletion.
 
 - [Pair gluing, first exit, moments and coronal](../abstract-concepts/pair-gluing-first-exit-moment-coronal.md): arbitrary pair mass compensation, rational elementary-abelian bound, triangle-stack first-exit tariff, all-moment RH criterion and reciprocal spectral inversion.
