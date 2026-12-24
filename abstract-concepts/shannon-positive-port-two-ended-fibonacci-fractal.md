@@ -1,0 +1,5 @@
+# Two-ended Fibonacci fractal of the positive affine port
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/68f5278e3dc9db9e1917c61f935abf96fdb00788). Type: physical realization language versus group closure. THM-5096's legal A,C words have a high-end Fibonacci bit address and a low-end weighted reverse address. The joint affine state separates into those coordinates up to a deterministic O(n) defect in the unnormalized h, while Fibonacci middle completions make the ends asymptotically independent. Reachable port count Theta(X^log2(phi)), not a full interval. This is not all tournament values.
+
+Links: [far-element bisection](https://github.com/eliottcassidy2000/math/commit/59e361ddc88ac62888af1ab440a4a1e3c3fbcd21) (separated register), [fertility field](https://github.com/eliottcassidy2000/math/commit/7ae646f9866383ead8b16ed34c6d5b71c7ab4f6e) (completion-weighted growth), [peer cut rank](https://github.com/eliottcassidy2000/each-problem/commit/df193139b49a6b296fdf181d6d86664da45d3a87) (two-end completion count has rank two before asymptotic factorization).
