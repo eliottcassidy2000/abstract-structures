@@ -1,0 +1,3 @@
+# Strong cycle minimum as a physical interval grammar
+
+[Transfer 310 proof](https://github.com/eliottcassidy2000/each-problem/commit/64d706fca570b1fe098e70191aafeb31aecaa866). c_k≥n−k+1 by strong induced deletion and vertex pancyclicity. Minimum total odd cycles floor((n−1)^2/4), uniquely P_n for n≥6: equality c3 gives one ascending arc per cut, equality c5 forces only endpoint skips, removable by tied-score swaps. P_n has Hamilton sequence with generating function (1−x²)/(1−x−x²−x³), not a Hamilton minimizer in general. Additive alpha and multiplicative H give an ordered-component Dirichlet basis; exact all-order joint counts modulo alpha degree eight. Connect moving-root Tribonacci grammar, physical named cuts and multiplicative core fence.
