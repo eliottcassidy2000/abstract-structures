@@ -11,6 +11,8 @@ Suggested use: choose a card, copy its carrier, specify the map, and try breakin
 
 ## Recent archive transfer cards
 
+- [Collision-aware density and prime-kernel budgets](../abstract-concepts/collision-aware-density-and-prime-kernel-budgets.md): multi-mark cutoff, sparse affine guards, four-sheet capacity, low totient layer and zero-gauge spike families (S6301–S6305).
+
 - [Record-leg grammars and physical defect pricing](../abstract-concepts/record-leg-grammars-and-physical-defect-pricing.md): record run filter, weighted lattice prefactor, clone marginal ladder, pentagon tariff, full Sidon-anchor matching (S6296–S6300).
 
 - [Glide entropy, critical moments and final bits](../abstract-concepts/glide-entropy-critical-moments-and-final-bits.md): swap-frequency dimension, critical delay moment, Lipschitz entropy, synchronized final bit, record-bound lattice prefactor (S6291–S6295).
