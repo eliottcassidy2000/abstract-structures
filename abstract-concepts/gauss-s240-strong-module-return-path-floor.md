@@ -1,0 +1,3 @@
+# Strong-module return-path floor: cross-index
+
+[All-order 77 theorem](https://github.com/eliottcassidy2000/each-problem/commit/33458db92b97054116ecac46934468db9cc678b6); [ambient 11 equality supplement](https://github.com/eliottcassidy2000/each-problem/commit/2bd8205691622eea9b6e899215378c8e2c083fd8). Source S240, THM-5100/5102. Keywords: strong modules, shortest return path, physical Hamilton insertion, strict strong extension, mixed triangle tax, orbit profiles. Adjacent [weighted cyclic mixed-triangle ledger](https://github.com/eliottcassidy2000/each-problem/commit/95ac357c9750cb42df4e9167b26ebcfabf65eb38). Closes specified actual-element symmetry minima at all orders; not the unrestricted spectrum.
