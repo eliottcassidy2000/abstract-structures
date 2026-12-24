@@ -1,0 +1,5 @@
+# KPS Nov11 S24: rank-one Stein functional and Newton-face test
+
+[Archive](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/01-canon/theorems/THM-5138-stein-modules-of-keller-pairs-dimension-count-and-finite-chaos-criterion.md) · [Proof](https://github.com/eliottcassidy2000/each-problem/commit/7031d15ac217d94f30565524d57d7ce19d7f36fa)
+
+Potential W=x+x²y, exact quotient functional λ(x^a y^b)=(-1)^a b!/(2b−a+1)! with negative reciprocal factorial0. Charge=a−2b positive support implies full Mathieu radical. Unique highest-height a−b monomial with strict negative charge gives nonzero eventual λ(f^m) by explicit exponential asymptotic after factorial weighting. One-charge polynomials (including boundary) and phase-aligned complex supports satisfy the Mathieu implication. 3362 exact operator identities, all-order monomial proof. Tie/mixed Newton faces still open; potential not claimed Keller product. S249 positive vs signed diagrams, S250 moment asymptotics, S246 semantic rank-one carriers, Stein center genericity THM5138. No JC(2) proof.
