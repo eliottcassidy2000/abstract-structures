@@ -1,0 +1,7 @@
+# Repeated divisor harmonic bank
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/19690dbf8ef79e952dda3468311bc49fbe2f3fb6); [S254 phase-uniform attachment](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session254_four_frontiers_20261111/lonely_runner/PROOF.md).
+
+**Proved:** if r<=6 occurrences of a slope share a named first-r-harmonic bank disjoint from all other divisor contributors, then a seven-comb packet has phase-uniform safe measure >1/360 at radius3/40; for r<=3, >1/400 at radius2/25. Fejer positivity over r phase phasors yields a weighted energy >=r/2; one actual Fourier coefficient survives even if the fundamental vanishes. Integer occupancy converts that coefficient into positive safe mass. Affine physical attachment needs h>=140B and hL>=1 in the first case, or 3h>=175B in the second. The old isolated-single-slope condition fails at every slope of (1,1,1,1,1,1,7), now covered. No arbitrary seven-comb or LRC(14) theorem.
+
+**Archive comparison:** [solved-face cancellation menu](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/agents/broadcast/MSG-972-from-opus-2026-06-03-opus-s599f-mining-the-solved.md), [resonance ladder](https://github.com/eliottcassidy2000/math/commit/657c77846415430de603e501a042642a7e9a09c2), [operation-compatible guard](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/00-navigation/S72.md). No conjectural equivalences imported.
