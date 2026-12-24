@@ -1,0 +1,2 @@
+# Four-sector directed-edge gluing
+Each cycle in a fixed permutation chooses one of four incident symbols; weighted generating product of sector variables to cycle lengths. Fixed internal sectors glue by product automorphism action on binary rectangles. Four singleton sectors give exactly64 words; after forgetting edge 36 types. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/31f228da962f8d218ea21eb2a7d150a9f02599ee/tournament-metagraph/erdos-named-02399-s213-four-sector-64-chart.md)
