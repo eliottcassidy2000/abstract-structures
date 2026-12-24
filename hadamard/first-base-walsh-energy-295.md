@@ -1,0 +1,2 @@
+# Mixed-port Walsh energy
+The first base projection of a fixed interface is an alternating bilinear endpoint form with exact norm. Mixed split/unsplit interfaces cannot erase all first-level base modes at r≥3. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/3545797a295eb22dbb3027a22134ebb7886f63e3).
