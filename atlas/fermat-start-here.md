@@ -11,6 +11,8 @@ Suggested use: choose a card, copy its carrier, specify the map, and try breakin
 
 ## Recent archive transfer cards
 
+- [Physical support, orbit parity and deleted spectra](../abstract-concepts/physical-support-orbit-parity-deleted-spectra.md): unique Moser vertex repair, DRT equality fence, Euler fixed-orbit filter, prime-local doubling and Ferrers gaps.
+
 - [Remote incidence, phase bases and two-contact repair](../abstract-concepts/remote-incidence-phase-bases-two-contact-repair.md): resolvable leave, transport base, prime band, closure tape and parity repair; Hunter cut and subgroup placement.
 
 - [Marked cycle law and repair constraints](../abstract-concepts/marked-cycle-law-repair-constraints.md): conflict-ring covariance, remote holonomy bins, packet footprint, slope code and rooted edge rigidity.
