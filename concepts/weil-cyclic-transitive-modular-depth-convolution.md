@@ -1,0 +1,3 @@
+# Rotational canonical modular depth convolution
+
+A canonical block partition invariant under a specified full cycle consists of subgroup cosets. In a prime-root decomposition all children are identified by that rotation, rather than independently chosen. Thus named rotational prime-layer sequences correspond to ordered multiplicative factorizations, with exact depth-k count g^{*k}. The nonprime large-order mass is dominated by the smallest arithmetic divisor and its complementary size, despite arithmetic compositeness of the latter not implying modular nonprimeness. [Transfer 277](https://github.com/eliottcassidy2000/each-problem/commit/8e1d7ba3e0fe062848abc42ce1b8a6eccdbd463b).
