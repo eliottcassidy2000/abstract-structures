@@ -1,0 +1,3 @@
+# Double-factorial context congruence
+
+[S253 proof](https://github.com/eliottcassidy2000/each-problem/commit/1a3f53b50ef0a7c8846f2541e034f831d38134a6). In an unmarked module context, the c−1 internal corridors of a Hamilton path permute freely. The exact universal H-observable jet is G(c)=(c−1)!F(c), and matching-corridor probes recover it with a unit lower triangular system over every modulus. At p^a truncate by v_p(c!)+v_p((c−1)!)≥a; at 9 the three evaluations Q(1),Q(2),Q(3) are necessary and sufficient. Contexts with marked internal endpoints may require extra data. No integer-height bound.
