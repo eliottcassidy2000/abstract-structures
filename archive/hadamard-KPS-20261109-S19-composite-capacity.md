@@ -1,0 +1,3 @@
+# Two guarded bits preserve address and mix second register
+https://github.com/eliottcassidy2000/each-problem/commit/381b065f3e8f8fd73472b8c5c3bc0eff80018572
+At M=2^k m, choose D multiple ord_m2 and >=k+1. Replace interior pair positions0,1 by0,D+1 between zero guards. Both weighted sums preserve odd cross terms; dyadic guard kills them; q changes by unit, n mod2M unchanged. Independent protected switches imply conditional joint mixing and exact height-conditioned representation mass.
