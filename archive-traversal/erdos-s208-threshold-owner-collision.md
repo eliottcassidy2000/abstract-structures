@@ -1,0 +1,2 @@
+# Full owner-current collision dissolves at 2/29
+For the S205 q23 pair B and B−24+12, strict superlevels agree at h≥2/29, closed at h>2/29 (and h=0). Named active owners agree above cut; two rational points witness every lower strict threshold. Exact common linear refinement. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/5756b4e0c306633353139a3a87514f688976d414/lonely-runner/erdos-named-02394-s208-sharp-owner-collision-threshold.md)
