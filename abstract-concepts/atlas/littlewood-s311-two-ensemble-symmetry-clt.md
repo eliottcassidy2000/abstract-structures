@@ -1,0 +1,5 @@
+# Equal-Q wreath fibre: two quantitative symmetry CLTs
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/blob/5e3b6a5207a3b687d27f1c507d4c627a448bd8ee/tournament-metagraph/littlewood-s311-two-ensemble-symmetry-clt.md); [S311](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session311_recursive_symmetry_20261113/RANDOM_GROWTH.md).
+
+Exponent E=log3|Aut| at n=3^d leaves, all Q equal. Leaf-uniform weights A_d(e)3^−e, class-uniform A_d(e). In either law TV(E_(j+1),sum 3 iid E_j)≤(5/3)(3/4)^(3^j), class law via constant ordered triple mass 3/(C²+2) vs1/C². Exact inventory moments converge: leaf κ=.09583543106991 σ²=.05658834209467; class κ=.18537742067364 σ²=.11828686411912. Cut bottom b≈20 log n, recursive TV coupling to iid blocks, Berry–Esseen O(log n/√n) for standardized exponent. Exact BigInt floors at j5 plus variance tail<1e−26. Roots S303 class weights, S307 element vs group order, S310 contact, S306 relative observer; not random-edge Hamilton CLT or count coverage.
