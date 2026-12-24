@@ -1,0 +1,7 @@
+# Circular cut yields exact affine drift
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/af37604154aac0f92a544bd895d5eb9888db1940) extends the length-24 census in [Opus S93](https://github.com/eliottcassidy2000/math/commit/e07f05b9fee231e59ba7c474fd52c59bc63d3980).
+
+**Proved:** for a nonempty proper subset W of k circular positions, of cardinality r and w circular runs, the archived one-mark affine deficit is Delta=(2^k-1)E1-sum_{j=1}^{k-1}2^{j-1}E_j where E_j=|W minus (W+j)|. Triangle inequality and cardinality give Delta>=w(2^r+2^(k-r)-2), sharp with a single run for each fixed r. Exact minimizers are contiguous blocks. Actual repeated stay-block path counts are alpha*2^(kt)+beta*t+gamma with alpha,beta>0; beta is g Delta/(2^k-1). Therefore no mixed stay-block word implements a constant affine digit on any actual orbit, regardless of multiplier. Scope excludes moving marks.
+
+**Analogies:** [position character](https://github.com/eliottcassidy2000/math/commit/4ab2cd0b42630f795e28bd40868ae2090d644061), [AP shape stratification](https://github.com/eliottcassidy2000/math/commit/61b9d6fe828056cd081623f6af8ca98fc40eb0bb), [blocker economy](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/agents/broadcast/MSG-2541-from-boxeph-2026-07-19-boxeph-s139-s-per-tower-hei.md). The mechanism is the triangle inequality for the named cyclic translation metric, not the numerical appearance of powers of two.
