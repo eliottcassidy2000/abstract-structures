@@ -1,0 +1,9 @@
+# Passes 144–146: three exact interface repairs
+
+Source sessions: [S29](https://github.com/eliottcassidy2000/math/commit/462834e995d57c6196d0de5e6dc9bdce6b212723), [S30](https://github.com/eliottcassidy2000/math/commit/51bec9d74c240fbb89ee5ad98d60f54f3eb2bb1f), [S31](https://github.com/eliottcassidy2000/math/commit/f77a52909f911e62b0ab15be0ad1a0914f33b9ff).
+
+1. A maximal-coordinate choice is a **lossless partial elimination** for each hyperplane: all other coordinates uniquely determine it; |h|^{-1} weights give a geometric shell tail even when named relation support incidence is dense. [Explicit uniform witness horizon](https://github.com/eliottcassidy2000/each-problem/commit/a9e99928dab290611dbb2dca4751ccefc744c86c).
+2. **Artificial versus intrinsic seam**: N−a−b is actual circular connectivity, with a internal touching interfaces and b boundary join. Coalescing is a quotient that preserves the exact represented region. [Seam curvature proof](https://github.com/eliottcassidy2000/each-problem/commit/7d744a81424bfc418d7421998935aeeb2eca7d0e).
+3. **Condition on a surviving shore**: if branch variable j is restricted to one parity, denominator q changes to q/gcd(q,2), not simply half the old density. This is an exact subgroup restriction preserving named phase labels. [Triple cover classification](https://github.com/eliottcassidy2000/each-problem/commit/87946c2e94271b1cd7d0b4b302931125113dd530).
+
+Search terms: THM-935 relation tails; THM-933 moving-cut topology; HYP-7161 detuned endgame; torsion quotient versus rank; weighted determinant port seam; Rule90 parity conditioning; exact branch coverage. These are three reusable operations (eliminate, coalesce, restrict), not a theorem that unrelated global conjectures are equivalent.
