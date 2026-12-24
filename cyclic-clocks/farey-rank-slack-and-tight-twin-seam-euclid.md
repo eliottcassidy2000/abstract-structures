@@ -1,0 +1,5 @@
+# Rank-step slack, full Farey cells, and tight-twin seam
+
+[Rank-jump slack](https://github.com/eliottcassidy2000/each-problem/commit/57ce3304da8756720a58854f6486a688fef85268), [full Farey spectrum](https://github.com/eliottcassidy2000/each-problem/commit/45fd0043d0fadeeca0c795ff084eea0cdebd0782), [AP/GW separating seam](https://github.com/eliottcassidy2000/each-problem/commit/7343091f425da245b3d14c527ad19950246079bf).
+
+Consecutive speeds are difference closed: equally spaced points give an isolated equality peak. Just below threshold circular rank jumps are fixed, and inverse residues price the two physical gap lengths. At all thresholds a unimodular Farey basis keeps both positive coordinates and primitive denominator information. Replacing one speed (12 by 24) preserves the first threshold band but adds two local seam intervals at exactly 2/29. The geometry explains the first distinguishing observable without claiming the known tight families exhaust the locus.
