@@ -1,0 +1,7 @@
+# Module-converse equivariance, pin reflection, and finite relation boxes
+
+https://github.com/eliottcassidy2000/each-problem/commit/d6e738233075f7ed3db208fdd05208034f9fa3ec
+https://github.com/eliottcassidy2000/each-problem/commit/50d95ed7a35d44983b666ec1a7e0d2daecd56dda
+https://github.com/eliottcassidy2000/each-problem/commit/f92832a47defe839a389b433b0b510ce62de14cd
+
+Uniform module reversal preserves all named induced adjacency spectra and ordered path/cycle cover counts by reversing actual contiguous runs; regular modules preserve all ambient forest polynomials and row-sum tower. Two regular chiral modules in cyclic quotient generate nonconverse strong aliases all n≥23. Stationary pin breaks pointwise reflection: lift to unpinned missing sectors, reflect actual supports, then pin. A fixed index need not be fixed domain. Exact residue-six Bernoulli line and pair tables reduce dependence to finite mod7 residues plus reciprocal products; squared Fejér transfer yields a rigorous finite rank-two exception box. These three examples connect geometrical module symmetry, actual missing-site incidence, and Fourier support; never identify a named support with its projected index without a proof. Sources mac-mini S116–118; prior S317 chiral, S168 Haar, S314 endpoints.
