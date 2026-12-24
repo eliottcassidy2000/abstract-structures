@@ -1,0 +1,3 @@
+# Hodge-style named cycle bank for Fibonacci cubes
+Source S232 edfbf4c135bd05c97e9f8eb1d05babd17a72ccd5; [proof and replay](https://github.com/eliottcassidy2000/each-problem/blob/262e6bdf2489e2ff2f9cb724e4aaa802687c1a6d/tournament-metagraph/erdos-named-02418-s232-moser-lane-hodge-mixed-square-basis.md).
+Fill same-parity squares only. Each fixed opposite lane is simply connected, and their incidence graph has F_(n+2) compatible pairs, 2^ceil(n/2)+2^floor(n/2) vertices. Double-star tree supplies integral residual rank b=F_(n+2)−2^ceil(n/2)−2^floor(n/2)+1. One elementary mixed square per compatible pair with both lanes nonempty yields a unitriangular basis, so b necessary and sufficient. HYP-2887, HYP-2995, HYP-2530.
