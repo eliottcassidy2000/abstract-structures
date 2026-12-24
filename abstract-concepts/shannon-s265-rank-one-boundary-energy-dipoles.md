@@ -1,0 +1,5 @@
+# Rank-one boundary energy and endpoint dipoles
+
+Proved in [S265 continuation](https://github.com/eliottcassidy2000/each-problem/blob/3c87e626e3e28218f0941892c4abcbfe5f577996/chan-pak/shannon-s265-rank-one-shadow-tree-resistance-factorization.md). Type: exact structural translation (weighted Hamiltonian path incidence → electrical energy, not scalar path count → spanning tree count).
+
+A rank-one normalized boundary q p^T decomposes into Var_q(x)+Var_p(y)+(q·x−p·y)^2. On an ordinal chain, the marked mean differences can be taken as independent scalar coordinates by a determinant-one shear. The grounded cofactor is a product of local cofactors with endpoint covariance Laplacians added. The resistance dual norm breaks into boundary count plus local zero-sum dipole energies; internal p−q is the retained signed register. Singleton padding beyond an existing boundary preserves the normalized tree factor. Related: archive weighted path coefficients S29, alternating-group Fourier modes S699h and runner determinant regime S392 (see proof for pinned links). No implication for unrestricted Chan–Pak or Moore-57.
