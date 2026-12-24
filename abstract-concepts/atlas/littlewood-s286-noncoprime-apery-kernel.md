@@ -1,0 +1,3 @@
+# Noncoprime Apéry residue kernel and reflected boundary holes
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/6d00d7360ca1a88cfe6be66e850eab20c618933a). Arbitrary deletion h_i, L=lcm, w_i=L/h_i, completed capacities m_i>=h_i−1: exact bounded support Γ∩(M−Γ). Pairwise p-primary transfers generate the whole CRT kernel and change canonical height at most one period, giving connected residue fibres and constructive inverse. Hole count 2 genus, not F+1 without symmetry. Physical multiplier G=product h_i/L retained; repeated h15 six-bank gives normalized interval [0,7t] but scale 15^(t−1). Roots THM3703 Apéry, S281 paid phase, S264 CRT, S274 kernel basis. No absolute renewal.
