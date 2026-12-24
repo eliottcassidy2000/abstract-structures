@@ -1,0 +1,7 @@
+# Feedback-two vertex connectivity: sharp count floor and random boundary law
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/4abdadaf018101c1254dd41cfedf03200f2c0463). Transitive core n and two marked apices, 2-connectivity iff both beat first/lose last, at least one beats second/loses penultimate, and both apices have in/outdegree≥2. Exact sharp minimum cycle count for n≥6: 2^(n−4)+2^(n/2)+1 (even), 2^(n−4)+3·2^((n−3)/2)+1 (odd). The two boundary interior columns are mixed, earlier middle columns zero and later ones two, with one optional balanced center. The retained pair terms force the lower bound; all discarded terms nonnegative, precise ascents account for four extra. Fixed cycle count cannot have an unbounded order tail in this 2-connected feedback-two class.
+
+Separately under uniform independent apex masks, C_n/2^n tends to XY with independent X=(B U+D V)/2, fair bits B,D and independent uniform variables U,V. Atom 7/16 at zero, mean1/16, variance85/9216. Actual first/last-run boundary conditions separate across core halves, giving a quantitative coupling. No population-level claim about uniform general tournaments, nor general connectivity spectrum.
+
+Dictionary: endpoint run assignments → named degree condition → sharp lower cut → initial/final Bernoulli binary expansion → cycle-count limiting law. The source maximum and full strong-only cycle coverage are distinct theorems.
