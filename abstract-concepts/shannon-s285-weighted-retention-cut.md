@@ -1,0 +1,7 @@
+# Named retention cut
+
+**Exact structural transfer** from marked tournament operation paths to weighted minimum cuts. With arbitrary positive per-name insertion/deletion and per-pair flip costs, classify names that never leave. The direct stable-partition/sort/restore path saturates the named lower bound. Retention energy is quadratic with every pair coefficient strictly negative, hence optimum sets are nested even at ties. Scaling the deletion prices gives a monotone chain of optimal survivor sets.
+
+Source: [S285 pentagon and transport squares](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session285_five_web_20261112/holonomy/PROOF.md). [Weighted proof](https://github.com/eliottcassidy2000/each-problem/commit/ba0514ca8a11dc7340279b115bf2cb465480b8db). Unweighted broom distance is established in [Cardinal–Pournin–Valencia-Pabon](https://arxiv.org/abs/2211.07984).
+
+**Surviving information:** name positions, pair inversion, physical deletion and flip tariff. **Lost:** Hamilton count, general signature-changing moves, unmarked isomorphism. **Analogy:** [phase wall not global repair](https://github.com/eliottcassidy2000/each-problem/commit/4c031b09f91958f486c2406c31a2918979b5fc3f), where a scalar shortfall also lacks a global marked distance. **Next:** determine how changing signature costs modifies submodularity; no general tournament geodesic or Chan–Pak theorem.
