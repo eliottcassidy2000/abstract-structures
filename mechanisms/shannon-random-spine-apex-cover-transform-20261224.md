@@ -1,0 +1,7 @@
+# Random spine expectation as a path-cover observer
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/40366ad7526efe2dff3f497d49d72ab49c8b10e0) from [S94 architecture](https://github.com/eliottcassidy2000/math/commit/2b9e275785889b87c2da0a94c438e5f02930ea4f).
+
+**Proved:** for a fixed k-site apex board A and n-site transitive spine with independent equal-bias p contacts, the exponential generating function of mean Hamilton counts is (1+v+bv²) Σ P_r(A)(bv)^(r−1), v=e^z−1, b=p(1−p), P_r ordered covers by r actual directed paths. The k first means recover all k grades exactly by triangle inversion. Distinct shared biases add no more information. The first possible orientation-sensitive exponential mode has base k−1, proportional to directed triangle count. Distinct per-apex biases retain endpoint products across occupied gaps; exact formula in proof. This is a mean observer, not individual value coverage.
+
+**Analogies:** [named cycle deduplication audit](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L69002-L69014), [signed-head ledger](https://github.com/eliottcassidy2000/math/commit/4b9a78beadaca92f00d7164f70ca9049b30b7400), [characteristic-form fibers](https://github.com/eliottcassidy2000/math/commit/339deb1feb14018d9eba1d1b61c9612bdae257a1). The invariant here is precisely path-cover grades, not characteristic polynomial or full tournament isomorphism.
