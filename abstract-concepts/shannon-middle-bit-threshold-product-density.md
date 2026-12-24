@@ -1,0 +1,3 @@
+# Middle-bit transition
+
+An exact prefix quadratic can be decreasing in its high half and increasing in its low half, independent of other bits. All extremizers are then two-run words. At scale the forward and reverse binary addresses become independent continuous coordinates; product density has two middle breakpoints, while guarded dyadic modular coverage persists within the band. [S204](https://github.com/eliottcassidy2000/each-problem/commit/7ec71cc59e46ad2fd9392199fb236e46623091a0). Links: S200 guarded mixing, S201 joint net, physical multiport inverse, signed-coordinate cube.
