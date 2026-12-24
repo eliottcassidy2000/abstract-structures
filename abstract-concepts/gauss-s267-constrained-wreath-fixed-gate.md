@@ -1,0 +1,2 @@
+# Synchronized base fixed-sheet gate
+For K-invariant B≤F_q^m with regular additive fibers, N_fix(B⋊K)=(sum_i ker coordinate_i)⋊N_fix(K). Transitive outer K and nonzero B: code rank≥2 hides all inner rotations; rank1 hides none. The Paley7[C3] tournament admits both a passing full or zero-sum base and a failing diagonal base, with identical block geometry. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/009dcd199ee78ae854a23194710455f861f69f92). Not Keller realization. S267, S131 reflection basis, S169 guard rank, S126 linear controls.
