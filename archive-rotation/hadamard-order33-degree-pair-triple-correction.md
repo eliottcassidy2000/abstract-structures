@@ -1,0 +1,3 @@
+# Joint degree-pair overlap read versus closed wedges
+
+Order33 two circulants share the entire degree distribution and all degree-pair intersection counts, even stratified by shared sites, but differ in tr(B^3) by396. Fast local vertex and pair-star read computes the full histogram; cube trace needs an additional neighborhood overlap count. https://github.com/eliottcassidy2000/each-problem/commit/6f2e7212e3eb153c6e8ed400ebde11b48432d701.
