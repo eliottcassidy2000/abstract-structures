@@ -1,0 +1,7 @@
+# One backward arc per cut → interval packing (S327/S328 transfer)
+
+At minimum directed triangle count n−2 in a strong tournament, sort scores. The cut deficit is exactly one at every proper prefix, hence the backward arcs are a chain of breakpoint intervals. Each cycle uses a contiguous run of that chain and an increasing return path. The directed cycle support is injective into its endpoint + interior-subset chart; disjointness is ordinary interval disjointness. The optional-slot count is a weighted interval-scheduling recurrence. [Full proof](https://github.com/eliottcassidy2000/each-problem/commit/35014f3132b35729960723a9314c6d366ab25f1f).
+
+Transfer to near-transitive ordinal seam: ignore order where factors commute, pay the physical SCC weights, and count multiset partitions rather than labelled choices. Unlimited source grade still has subpower output; a prime target removes all odd nontrivial suffix components by an exact modulo-three gcd. [Full proof](https://github.com/eliottcassidy2000/each-problem/commit/cf378c0a6024cb5daecce42cdc4a5bada23a2d1b).
+
+Boundary: a general cyclic interval board is not a one-backward-per-cut board; it admits multiple windings per support. This abstraction suggests retaining named backward arcs rather than only aggregate cut size when extending the bank.
