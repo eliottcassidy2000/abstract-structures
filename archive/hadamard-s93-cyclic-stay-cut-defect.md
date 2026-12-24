@@ -1,0 +1,2 @@
+# Cyclic cut defect of a stay block
+With binary cycle w and shift distances E_d, 2D=(2^k−1)E1−Σ2^(d−1)E_d. The discrete path triangle inequality gives D≥F_k E1/2; equality at balanced contiguous cyclic intervals, F_(2r)=2^(r+1)−2, F_(2r+1)=3*2^r−2. A mixed physical stay block has affine offset falling Dg per iteration. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/48a9f36886817c13ab08ed7d150744216ae9f2dc).
