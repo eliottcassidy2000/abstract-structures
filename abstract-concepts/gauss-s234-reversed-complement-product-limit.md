@@ -1,0 +1,3 @@
+# Reversed complement product limit: cross-index
+
+[Proof and direct replay](https://github.com/eliottcassidy2000/each-problem/commit/bb6a8711ea764867ae5adc1f68098dff7a351c7a), source S234. Keywords: semicomplete resolution, reversed-complement register, signed seam correction, two independent end blocks, product distribution, masked digit series. [S233 mixed-scale endpoint](https://github.com/eliottcassidy2000/each-problem/commit/00268a5ab7e18a418e6b1d5a288c6c2910cb6b3a) is the adjacent operation with dyadic versus 2/3 weights. Both results retain a literal graph and separate random resolution from exact target occupancy.
