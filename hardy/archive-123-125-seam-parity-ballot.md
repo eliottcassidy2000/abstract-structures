@@ -1,0 +1,5 @@
+# 123–125: seam balance, odd-module nullity, inverse tariff
+- Distinct self-converse equal-Q children assemble a nonself-converse nonvertex-transitive strong C3 core whose endpoint decks balance. Arbitrary ordinal flips preserve arc usage, Q and symmetric score histogram. [123](https://github.com/eliottcassidy2000/each-problem/commit/b7e70f0733c94077a99297f9b4ad0f18b71770f9)
+- Monsky nullity under every uniform substitution is sum of child nullities plus nullity of induced odd-size quotient. All-even modules are exactly additive. Fixed equal-Q strong family realizes unbounded pure Selmer nullity spread. [124](https://github.com/eliottcassidy2000/each-problem/commit/b8ee44ddbf02f6327e58c7b43e94d0ade3257321)
+- Marked binomial transform inverse is signed Catalan ballot matrix; exact sharp l-infinity row error amplification has q=1 and q>1 asymptotic regimes. [125](https://github.com/eliottcassidy2000/each-problem/commit/23297cd4cbf904bdf4a394c5040d86d869e93784)
+These identify three different retained boundary structures, not an unrestricted proof.
