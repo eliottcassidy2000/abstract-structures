@@ -1,0 +1,3 @@
+# Exact two-round middle-level medianization
+Source S233 6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:SESSION-LOG.md#L45565; [proof and replay](https://github.com/eliottcassidy2000/each-problem/blob/c755482eba05c7bb10feda491a9f513807a9e506/tournament-metagraph/erdos-named-02419-s233-middle-level-median-completion.md).
+For Boolean support band [a,b], one majority closure moves lower bound to max(0,ceil((3a−n)/2)) and upper by complement. In odd n=2k+1 the middle two levels generate entire Q_n in exactly two rounds for k>=2; C6 one. Marked median completion needs all missing vertices. Desargues20→30→32; 160 missing triples need only12 new states. HYP-3060, HYP-3063, HYP-3056.
