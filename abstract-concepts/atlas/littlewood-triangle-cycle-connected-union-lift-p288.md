@@ -1,0 +1,5 @@
+# Triangle scaffold lifts to the full odd-cycle conflict graph
+
+[Opus S5](https://github.com/eliottcassidy2000/math/commit/95ea1a527e44555e6dd97d2480d103226931181b); [proof](https://github.com/eliottcassidy2000/each-problem/commit/74aa660145da25229fd2fc238ba94182df6ae6a1).
+
+Every strong induced support is covered by a connected directed-triangle hypergraph. Any two cycle supports intersect iff constituent triangles intersect. Thus union of constituent triangle subtrees/intervals gives a faithful model of the full odd-cycle conflict graph. Chordality and interval membership are equivalent to triangle-only; every triangle clique cutset lifts. Compatibility graph retracts via choosing one constituent triangle, preserving clique number, (fractional) chromatic number, odd girth. Proper interval/claw-free fails at sharp order9: C3 ordinal chain with two returns, seven unit-interval triangle nodes, spanning odd cycle intersects three disjoint leaves. Connections: tournament/Young tilings, hypergraph connected union, clique tree/soft dimensions, host geometry vs multiplicities, graph retraction and cutset, hard-core partition function (not polytime algorithm).
