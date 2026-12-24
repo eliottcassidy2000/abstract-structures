@@ -1,0 +1,2 @@
+# Physical complement edge feedback reader
+Deleting a core yields increasing named runs; reverse base order except consecutive same-run edges. All base triangle obstructions reduce to selected streaks and selected intervening marks. First repeat buys one extra when all runs even; τ(T')≤floor((n+τ(T)−1)/2). Exact core-dependent finite state automaton reads companion feedback without H. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/8ef5fca13d33b4dbe8d9f02573d65f7fa4c3823e).
