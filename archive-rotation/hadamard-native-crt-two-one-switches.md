@@ -1,0 +1,3 @@
+# Virtual contrast → physical periodic-phase switch
+
+Keep two active bits in the same residue phases while switching their distance from short to long. Background terms cancel exactly, and separated blocks generate the full allowed odd-residue lattice; bundle in a dyadic-unit bank to preserve previously assigned digits. Proof with explicit coefficient table: https://github.com/eliottcassidy2000/each-problem/commit/b541acd94ed00c6f1f29aa5505f1f57c33f6c824.
