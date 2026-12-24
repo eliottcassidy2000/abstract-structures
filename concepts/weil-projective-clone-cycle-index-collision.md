@@ -1,0 +1,2 @@
+# Projective observer clone collision
+C3^k all hyperplane 3-gap coset actions and regular action plus 3h fixed gaps have identical element-wise cycle profiles, but gap orbit sizes differ. Uniform projective multiplicity uniquely maximizes minimum cycle count at multiples of R; realized by two strong tournaments. First cover failure of four hyperplanes is a pencil. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/d4eb9a86967ea698f5a44c545e66b2b4080969e2).
