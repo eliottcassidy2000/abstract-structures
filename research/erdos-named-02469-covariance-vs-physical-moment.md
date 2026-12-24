@@ -1,0 +1,2 @@
+# Scalar covariance is not a matrix or higher-moment maximum
+Span20 AP8 uniquely maximizes variance, covariance sum, fourth moment and bimodality up to dilation; another physical sector row beats its named contrast variance. Equal mean and second moment or equal total covariance can give different target. The sharp synthetic quadratic envelope at AP moments is 4087/735 vs actual2633/735. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/946d5115283e564daf0942a2c4bc4386d84fd097).
