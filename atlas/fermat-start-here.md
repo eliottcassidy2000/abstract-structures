@@ -11,6 +11,8 @@ Suggested use: choose a card, copy its carrier, specify the map, and try breakin
 
 ## Recent archive transfer cards
 
+- [Spectral shells, marked conjugation and bounded-gain inverse](../abstract-concepts/spectral-shells-mark-conjugation-and-gain-inverse.md): Lee dual frequency, supportwise spread union, three-layer Paley trace, final two Fourier increments, eight-case apex inverse, Burnside next shell.
+
 - [Frobenius ports, quotient stabilizers and period fences](../abstract-concepts/frobenius-ports-quotient-stabilizers-and-period-fences.md): CM cyclic kernel scalar, cyclotomic resultant, maximal decoration gap, dihedral quotient clock, large-parameter dyadic period bound.
 
 - [Balanced suffix, valuation fibres and sign index](../abstract-concepts/balanced-suffix-valuation-fibres-and-sign-index.md): Dyck-area landing gate, common-sink response, divisor balance, Rédei tail rank, exact modulo-four index and marked shell energy.
