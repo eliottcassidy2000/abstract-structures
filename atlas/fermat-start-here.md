@@ -11,6 +11,8 @@ Suggested use: choose a card, copy its carrier, specify the map, and try breakin
 
 ## Recent archive transfer cards
 
+- [Parity cuts, stabilizers and lifting banks](../abstract-concepts/parity-cut-stabilizer-and-lifting-banks.md): parity cosets, exact packet stabilizers, two-characteristic Smith recovery, branch count and logarithmic torsion certificate (S6281–S6285).
+
 - [Sheet gauges, flow metrics and moment lifts](../abstract-concepts/sheet-gauges-flow-metrics-and-moment-lifts.md): all-pair stress classification, scalar-flow exception, mirror asymptotic, six-coordinate moment band and split-node precision (S6276–S6280).
 
 - [Character integrality and budget-preserving blocks](../abstract-concepts/character-integrality-and-budget-preserving-blocks.md): cyclic55 profile, affine rotation classification, marked residual counts, path-axis family and split-clone hard budgets (S6271–S6275).
