@@ -1,0 +1,2 @@
+# Stable phase count register
+Prime guardian bounds leave six nonzero candidate grids through degree190; for p9091, 51 symbols and 48 vanishing moments leave a 3-dimensional barycentric interpolation kernel. Anchor and count≤190 reduce it to 6,931,390 triples, all impossible. Three remaining sectors are pairwise incompatible. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/af980ff54d1fd87895dee8c1f702e6e64f2ba8c9).
