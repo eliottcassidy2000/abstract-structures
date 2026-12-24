@@ -1,0 +1,2 @@
+# Unordered component capacity
+When the physical output sees only products of component responses, count multisets instead of serial words. Euler product converges at the component dictionary abscissa; no single-letter sum <1 gate needed. Full serial one-apex selective family counts <=X^(log_3 2) exp(O(sqrt(log X))). [Proof](https://github.com/eliottcassidy2000/each-problem/commit/e0e7c367f0670a91f92bd91abe3af355e3e988d4)
