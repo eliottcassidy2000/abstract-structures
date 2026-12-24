@@ -1,0 +1,3 @@
+# Two-apex named-port avoidance and mixed degree incidence
+
+[Proof and exact replay](https://github.com/eliottcassidy2000/each-problem/commit/682144f226d84fe224374bdbae3896ad3c2fb396). Sum over two-edge port matchings M first; s_i endpoints in module i. External triangle avoidance count = 27 c3 m2 -9 T1 +3 T2 -T3, with Tj sums of s-monomials weighted by quotient triangle incidence. T1=sum tau_i L_i, L_i=2m(E+1)-(4m²-m+1)-3d_i²+(2m-3)d_i+6tau_i. In residual order13 pair all but sum d_i² tau_i tie; difference4 gives 108 avoidance gap; only occupancy shape112 carries it. Connect exact typed ports, root-score Walsh algebra, marked overlap moment, covariance, multivariate induced deck. March S4 archival replay discipline applied, not a historical theorem.
