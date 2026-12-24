@@ -1,0 +1,3 @@
+# Three-burst binary inverse: cross-index
+
+[Full proof and exact controls](https://github.com/eliottcassidy2000/each-problem/commit/ad950f0b9ac3b46a22d9fc92e246f1417a3c9846), source THM-5105/S241. Keywords: fixed apex, three bursts, binary signed exponent, exact collisions, bounded inverse multiplicity, monotone search. [Two-burst source](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/01-canon/theorems/THM-5105-two-burst-shifted-product-inverse-and-exact-dyadic-coverage.md) injective; the third burst breaks this, but preserves a constant-output inverse. Global path-count spectrum remains open.
