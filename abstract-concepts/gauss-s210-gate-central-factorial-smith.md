@@ -1,0 +1,5 @@
+# Central factorial gate closure and physical Smith lattice
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/94adf5eee6fb42045ad6d295611788a9c6dd6825). S210's closure operator L=q²+q(shift+−shift−) is tridiagonal on F_k=q^e ∏_{j=1}^k(q²−j²), e=1 odd order or2 even. The lower seam weight C_k=2k(2k+1)(k+e−1). A walk from k to0 must traverse every lower seam once, so observation columns are divisible by D_k=(k+e−1)!(2k+1)!, sharply at row k. Single-backward-arc tournaments padded with singleton SCCs generate the full even coefficient difference lattice via a unimodular binomial matrix. Exact Smith factors 2D_k, k<floor((n−1)/2). Every deeper row lies in the first d integer row lattice, so deeper observations modulo a fixed modulus cannot repair the factorial loss.
+
+Dictionary: physical cover-polynomial difference → central factorial basis → weighted Motzkin transfer → Smith factors → exact modular aperture. This is exact on the generated lattice, not a claim every congruence collision is a physical pair. Contrast S209's direct two-port XORs and source projective topology, neither of which is recovered by gate counts alone.
