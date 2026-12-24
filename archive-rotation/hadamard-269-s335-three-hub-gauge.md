@@ -1,0 +1,3 @@
+# Named tree completions map to a smaller binary gauge support
+
+Three hubs and four nonempty pieces have 144 ordered completions and 64 switch charts, yet maximal occupied support is 46. Gauge normalization leaves 18 endpoint bits, exact maximum has one orbit of48. A general full-slot h-hub palette loses at least2^h−1 charts from the named no-incoming hub obstruction. https://github.com/eliottcassidy2000/each-problem/commit/c39fe4e0206c10fb893a7321d6972b85fa41e871
