@@ -1,0 +1,3 @@
+# Barycentric pin S3 and incidence fiber
+
+[Transfer 324](https://github.com/eliottcassidy2000/each-problem/commit/80e04c4925bae8e458e0948437f8cb6bf47b1932). Coordinates (a,b,c) sum n−3; two sigmas permute actual positions, S3 orbit histogram and common fixed cube exact. Triangle parity depends only incidence syndrome of backward marks. Conditional XOR on pin-swapped pair, syndrome is graph incidence on connected a+b≤n−3 graph. Zero syndrome probability 2^−(n−3); other fibers split parity evenly. Pin preserves H mod4 with probability 1/2+2^−(n−2), polar rank2(n−3), positive bias. Three coset values exchangeable, all six residues equal with probability 1/4+(3/4)2^−(n−3). No integer H preservation claim.
