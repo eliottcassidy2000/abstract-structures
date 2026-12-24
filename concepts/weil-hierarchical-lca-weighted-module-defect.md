@@ -1,0 +1,3 @@
+# Hierarchical LCA weighted module defect
+
+Carrier rooted tree, leaves tournament, prescribed homogeneous child-subtrees, automorphism σ. Every leaf pair belongs to its LCA sibling pair. Pair orbit weight is product of child leaf counts, return sign controls parity. Minimum sum of squares over even child-monodromy cycles per internal node orbit. Full product enumerator. Odometer and divisor complement specializations; descending divisor-axis size optimum. https://github.com/eliottcassidy2000/each-problem/commit/60265dfe2fa55a70467a637586b33bf5d7d6b043. No inference about canonical modules or prime dynamics.
