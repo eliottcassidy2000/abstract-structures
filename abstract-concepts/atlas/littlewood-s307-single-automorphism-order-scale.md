@@ -1,0 +1,5 @@
+# Sharp single-automorphism order resource law
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/blob/0945385c4d45bd73e1ac3fef88e7c050e92e73ed/tournament-metagraph/littlewood-s307-sharp-automorphism-order-scale.md); [S307](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session307_symmetry_and_collatz_20261113/SYMMETRY_BUDGET.md).
+
+Regular cyclic orbit q=2d+1: count greedy partial paths q d!, average over binom(q,d), insertion injects each subset. R least odd ≥max(φ(q)/2,d!/binom(q,d)); H orbit≥qR. Majority concatenation all odd orbit sizes gives Σ q log q=O(log H). Allocate each exact prime power of ord(g) to one divisible orbit; Σ Q_p log Q_p≤Σ q log q. Chebyshev cut at sqrt(log H) gives log ord(g)=O(sqrt(log H)), sharp scale with strong apex-over-ordinal prime blocks and simultaneous rotations. q27 floor8397, q57 floor1155983743526073, q125 huge exact (table). Full group order is different (S303 C3^j product). Roots S293 cyclotomic cover, S289 ordinal pressure, S303 class fibre, 27/125 and Moore57 only numerical carrier. No Moore existence or prime-target coverage claim.
