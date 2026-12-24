@@ -1,0 +1,5 @@
+# Named exception position beats scalar defect
+
+In the physical S203 rooted-Z interface, D≤K with s>0 forces cyclic residual core H≤K. Many-outgoing singleton marks lie within first 1+floor(log₂(2K)) singleton ranks; sole-outgoing residual marks lie inside one floor(log₂K)+2 window, because spanning two-path covers independently distribute intervening singletons. Height B≤X bounds remaining singleton count to 1+floor(log₂X) after neutral tail deletion. Busch's strong minimum bounds internal-arc dictionary by exp(c*ln²K+O(lnK)), c*=9 ln2/(2 ln²5).
+
+Thus low-defect base image N(X,exp(β sqrt lnX))≤X^(c*β²+o(1)), density zero for β<0.91128713. Finite stagger shifts preserve density zero. This extends fixed defect sparsity to a stretched-exponential necessary scale, without proving or disproving unrestricted coverage. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/a7c407a2bcdb40c4b478d949a0023a988d1fdba3). S203 physical defect floor, divisor order cap, bounded-defect sparsity; Shannon S213 binary pair distance debt is the sole-exit transitive special chart.
