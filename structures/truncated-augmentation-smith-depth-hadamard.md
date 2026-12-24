@@ -1,0 +1,2 @@
+# Truncated augmentation Smith depth
+Anchoring identifies successive differences with the augmentation ideal. For periodic shift P=p^k, the ideal is the polynomial module with relation g=((1+z)^P−1)/z. The d-dimensional truncated convolution has determinant P^d and exact largest Smith exponent k+floor((d−1)/(p−1)), read by the unique minimum-cost composition in the inverse. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/b7ea3477bd83e6a713d5d6b3451fb29788973452).
