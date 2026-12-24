@@ -1,0 +1,3 @@
+# Reconstruction by joint link covariance
+
+[Proof and explicit nonisomorphic pair](https://github.com/eliottcassidy2000/each-problem/commit/6ac8c627fed93c9822fbef6ff604c73b676c41e2). In independent cyclic line orientations, two systems can have identical link partitions at every pair, yet adjacent incidence covariance recovers the complete triple system (0 for collinear triple, −1/16 otherwise). The two explicit systems have 81 sites and thirteen link hexagons per pair. A typed Walsh support cancels the incident-line variable, leaving the actual common pair of lines. This is an example of matched scalar marginals with distinct global gluing; no equivalence to ordinary Hamilton counts.
