@@ -1,0 +1,2 @@
+# Named register structures
+Squarefree path generating function factors into odd cycle packs; simultaneous marked-edge derivatives reduce to linear forest blocks. DRT vertex differences survive with full order in the n-primary critical group, separating each named vertex in all top-p Smith registers. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/b26075c86280b99bba671c541db0088263022d23).
