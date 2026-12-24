@@ -1,0 +1,2 @@
+# Private primes versus pairwise coprimality
+Endpoint-reversal path weights 2^a+1 reflect divisibility iff the exponents have no odd-multiple pair and exponent3, if present, is the sole odd exponent. Primitive divisors certify each private coordinate. Packing the factor-three interval gives sharp max exponent floor((3k-1)/2) for k>=7 and quadratic total cost, not exponential. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/608b6080d7c70d2c52e3f4ee3472c81cb1093207)
