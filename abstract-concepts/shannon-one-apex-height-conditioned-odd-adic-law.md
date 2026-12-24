@@ -1,0 +1,5 @@
+# One-apex rectangular join real/odd-adic joint law
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/a3ae16bdc7b7121955d899f5e8162ee2edeaed13) · [historical Opus S78](https://github.com/eliottcassidy2000/math/commit/9ba189fcca7cde461c18ce5d0bed965cb37d6da9).
+
+Digit return maps (v,t)=(v,g−v) yield translations C(v,t)=(v+2,t−v/4), D(v,t)=(v+4,t−v/8). Commutator −3/4 and fixed-v shift 3v/8−1 generate all odd-modulus central digits; parity chain doubly stochastic. Leading and reversed-complement suffix give independent uniform X,C with g/2^L→XC; long middle mixes independently at every odd modulus. For fixed normalized height window I the join law is (1−theta_I)D_m(r)+theta_I D_m(r+1), theta from physical common even-even mark conditioned on XY(1+CD)∈I. One theta survives across all primes, so cannot multiply already averaged factors. At p3 residue1 has invariant representation probability 8/27, others exchange ranking when theta passes1/2. Not distinct-target density or general coverage. Cross-links S73 angular Gram, S74 terminal mark, S172 state memory.
