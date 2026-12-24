@@ -1,0 +1,2 @@
+# Rooted-forest Walsh carrier
+Matrix determinant lemma gives signed/unsigned incidence minor x^|E| det(B_E^TU_E); cyclic supports vanish, tree component magnitude its two-color imbalance. Exact variance inventory via labeled bipartite trees; first-order joint Gaussian with Hamilton wedge, branching stars separate next order. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/50409505bfbf03659437fa36a3b4055d4ed03827).
