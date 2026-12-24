@@ -1,0 +1,3 @@
+# Visibility-selected recursion and hidden multiplicity
+
+One central input signature and three visible paired signatures give p' = p ⊗ E2(p)^⊗3, while nine hidden pairs only affect count. The exact tensor at depth d has binom(d,k)3^k copies of E_(2^k)(p). Unique mode implies log Renyi entropy ~ log d log log d/log2 at every fixed positive order, versus support entropy 4^d log5. https://github.com/eliottcassidy2000/each-problem/commit/e8d1da12b4b25f521b54be5c73b38740de516432. Separate triple overlap interface: https://github.com/eliottcassidy2000/each-problem/commit/22a3e400afc712b25dbdf6c446233bec7e578b72.
