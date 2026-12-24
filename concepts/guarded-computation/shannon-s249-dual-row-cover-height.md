@@ -1,0 +1,5 @@
+# Dual-row lower cover and sharp core height
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/951bf25f5ec9ec6ee7390a782af8ffe88a6823f3). In a nonnegative matrix grammar, lower covers of all dual readout rows propagate by coordinatewise domination. A small recurring lower cover with four explicit boundary rows gives exact 3-step minimum growth 5 for O/Z/J cores. Distinguish the artificial lower rows from attainable witnesses; explicit physical words attain every minimum. Remove terminal O padding to get exact one-pole fixed-count presentation fibers and optimal logarithmic core length bound.
+
+Typed links: [conditional clearance cascade](https://github.com/eliottcassidy2000/math/commit/27304c5c56c60077bf709f6da84aaad4755db701), [triangular hierarchy exposure](https://github.com/eliottcassidy2000/math/commit/68e357d00d13527d5039bf56dfd2d3e954c9467e), [conservative beat proxy](https://github.com/eliottcassidy2000/math/commit/f6d1c450455a12bf9dc521db2be0a05a93e1cb09). No uniform support guarantee.
