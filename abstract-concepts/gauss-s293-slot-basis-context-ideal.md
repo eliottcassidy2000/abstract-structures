@@ -1,0 +1,3 @@
+# Complementary slot masks create primitive-ideal debt under ordinal composition
+
+[S293 extension](https://github.com/eliottcassidy2000/each-problem/commit/1197aca0186232a1505721883d20b52accf36067): lower-unitriangular weighted transform equates I=gcd_k (k−1)!F_k with gcd_j (j−1)!Q_j, Q_j ordered slots allowing empties. Q_j multiplies under ordinal sum, so v_p I is min_j [v_p((j−1)!)+Σ v_p Q_j(T_i)]. Prime nondivisibility iff the factors' nonzero slot masks 1..p−1 intersect. Literal primitive A order4,B order5 have complementary mod5 masks {2,3}/{1,4}; ordinal C has I=5, all repeated powers I=5^r. Fixed repeated source valuation eventually r*min v_p Q_j plus least factorial intercept. Uniform context ideal, not a nonnegative construction semigroup or Chan–Pak result.
