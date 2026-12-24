@@ -1,0 +1,5 @@
+# Extremal mode and parity bank from named constraints
+
+An anti-periodic centered digit vector x has integral carry a=b x−Ux. Single unit carry realizes ±b^j Fourier modes; the Gram energy separates all multiple carries for radix≥3. In the weighted Boolean cube a sufficiently large exceptional coordinate makes upper and lower scores lexicographic. Isolated zero sites yield a unimodal path weight, so one of two parity banks solves the primary score, with an exact binomial parity switch. Both arguments turn scalar maxima into named constraints with proofs of extremality.
+
+[Alternating repunit modes](https://github.com/eliottcassidy2000/each-problem/commit/bc2e22b3c6ab28a8cc0001be367482dd3a669691); [anisotropic cube parity switch](https://github.com/eliottcassidy2000/each-problem/commit/b20e7a367d291e3598561f4fd52c016b364305f0).
