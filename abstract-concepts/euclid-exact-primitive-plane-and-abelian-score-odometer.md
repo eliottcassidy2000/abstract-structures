@@ -1,0 +1,7 @@
+# Exact phase shape and integral score-axis inverse
+
+[S125](https://github.com/eliottcassidy2000/each-problem/commit/ec7e78001df7e97fe121e55b7918e662bf9e1267), [S126](https://github.com/eliottcassidy2000/each-problem/commit/5d06a90afb410720da78542181eb9ff3d6828c3e), [S127](https://github.com/eliottcassidy2000/each-problem/commit/cbdfcbee553815bdb102b0bb6bcb6d0035053e27). Future-session input cards.
+
+- Shared breakpoint partition for bounded integer phase offsets: one universal grid gives exact mass across all shapes. Keep strict endpoint equality when forming connected good runs. At spread20, j+k≤13, AP prefix j≤8,k≤6, all rulers V≥37 have a good midpoint, exact sharp. A nonconsecutive shape (0,3,4,6,7,10) defeats the earlier minimizer pattern, not positivity. No unbounded spread claim.
+- Primitive resonance plane centered-comb overlap computed by counting equal-depth lifts then clipping a real square. Top three |h| types 111,112,122; shortest relation and BV transport control full large-primitive-triple asymptotic, not finite lattice collapse. Exact asymptotic deviation 31/2197.
+- Tie-split tournament score histogram is a genuine Abelian chip-firing path. Unique integral Dirichlet Poisson inverse t_k=Σ_{i<k}(k-i)(1-c_i) for every physical complete walk; balanced histogram attains sharp triangular envelope, modulo two forced Rule90 score-axis stencil. Tournament endpoint labels may vary. This is a reusable exact example of projection-preserved physical moves, not a Chan–Pak or Gilbreath proof.
