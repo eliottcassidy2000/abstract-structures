@@ -1,0 +1,7 @@
+# Passes 165–167: observer failures and exact repairs
+
+* [S128c32](https://github.com/eliottcassidy2000/each-problem/commit/7be430a454fc48956fa4c8a3c3ac6912556316b7): raw odd-cycle census AND count-only packing polynomial fail to determine Hamilton-path drift at n8 (literal twins). Length-resolved disjoint cycle packing has triangular highest-degree even-path forest map; invert and spectral generator yields all expected H times. Distinguish conditional scalar expectation from Markov lumpability.
+* [S128c33](https://github.com/eliottcassidy2000/each-problem/commit/74d26c1d84f22d0f88e5a4ecf01b07784e99fc61): directed arborescence Walsh coefficients = contracted forest weighted Prüfer count times signed bipartition imbalance of each named component; explicit rooted variant and spectral energy EGF. Odd claw directions invisible in H force the affine coupling obstruction n>=6. Undirected path-shadow resistance is distinct.
+* [S128c34](https://github.com/eliottcassidy2000/each-problem/commit/94b13c751d368f2d19acde66a5077f329bd4d956): full real-root geometry of count law fails as a low Bonferroni-truncation proxy. Actual arithmetic positive B5 with strongly failing Newton inequality; abstract real-rooted equal-marginal law has negative B5. Exact finite extremal cap in Poisson-binomial parameter space via pair smoothing.
+
+Search roots HYP-7090 raw cycle drift, THM-923 arborescence transfer, THM-927 quintic wall, S128cont30 generator, S29 relation-tail audit. These results repair local observables without asserting global Chan–Pak, LRC or a Markov theory.
