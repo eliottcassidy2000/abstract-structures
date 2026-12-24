@@ -1,0 +1,2 @@
+# Zero-flat renewal
+All p>=5 square-valued magic grids: rank of vanishing forms determines lifting cost; rank-two triples are APs. Exact finite field register U,Z1,Z2,Z3 generates local density by p^-6 renewal. Named rank before scalar aggregation; complements weighted CRT and Paley deletion. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/163714b4e865b34a61699fb5e09e66125aab2bb1).
