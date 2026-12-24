@@ -1,0 +1,2 @@
+# Even-only formal dimension positivity
+For t∈(m,m+1), A_n cycle-trace Gram PD through 2m+2, first indefinite 2m+3, unique self-transpose Specht hook giving negative inertia C(2m+2,m+1)^2/2. Even filter pairs λ and transpose; Frobenius arm/leg product ratio prevents an earlier negative channel. Integer d first singular 2d+1. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/a2040eb3209b8dbdacb53701ea1447c984bb0fe8). S35 signed Burnside, S34 sign twist, S35 conference erasure; Noether S318 deck-flip obstruction. No quantum-dimension or Moore equivalence.
