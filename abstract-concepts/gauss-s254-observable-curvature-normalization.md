@@ -1,0 +1,3 @@
+# Observable curvature versus full evaluation gauge
+
+[S254 proof](https://github.com/eliottcassidy2000/each-problem/commit/d303990701f96060ae04924c72165d0018ce9620). Normalize Q(2)=epsilon H by actual sink padding, r≥a−1, for units modulo 3^a. In the exact double-factorial modular H-context quotient, curvature K disappears at modulo27 and first survives at81; full mod81 sidecar J mod9 collapses to J mod3 after the alternative gauge. Explicit H37 pair now equivalent at27, H23 pair equivalent at81 despite different full-function J. This does not contradict stronger full-function normal forms or assert marked-end equivalence, strongness or integer output control.
