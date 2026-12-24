@@ -1,0 +1,2 @@
+# Rotating triple flags and nonmodule seam
+P2=2Q2 always; (6Q3−P3)/4 counts unordered triple flags admitting a literal cyclic global symmetry. Exactly R(n−2) are cyclic modules by root contraction. In the odd cycle index, the nonmodule multiplier is 1−4^{−b}, where b is the number of exterior cycles divisible by three. First nonmodule shell at n6 consists of four flags. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/24370e79efb308c0444663cf41db328591f9deaa).
