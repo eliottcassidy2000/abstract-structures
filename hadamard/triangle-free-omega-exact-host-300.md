@@ -1,0 +1,2 @@
+# Triangle-free induced cycle carrier minimum
+For each selected odd cycle use degree incident slots and parity/minimum-length spare slots. Matching on the spare-positive vertices gives exactly the optimal savings; no triple-overlap allowed. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/f779a8dd5a1e62002603cdd80de9f2984503442e).
