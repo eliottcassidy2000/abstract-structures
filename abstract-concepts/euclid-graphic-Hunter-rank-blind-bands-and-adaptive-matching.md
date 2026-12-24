@@ -1,0 +1,9 @@
+# Graphic-rank credits, phase blind bands, adaptive matching
+
+[S75](https://github.com/eliottcassidy2000/each-problem/commit/a425fb822f3d4115246594c96d2129672f825d8c): on each occupancy mask, graphic rank gives an order-free Hunter credit; cycle rank corrects the raw pair sum; excess sources over components equals ancestor-order slack. Universal equality order iff chordal; submodular edge-budget yields greedy bound. Exact prism/bipartite/book comparisons require actual mask weights.
+
+[S76](https://github.com/eliottcassidy2000/each-problem/commit/f546212f515689ba775b5c89c3dcfc65b4b9a20c): per-runner translated window extrema exact, but consecutive eight-speed union has four phase-forced blind bands regardless of base speed. Longest actual bad window tends 1/49; global positive mass does not imply every positioned window.
+
+[S77](https://github.com/eliottcassidy2000/each-problem/commit/d1ef3760065d380681ff1ababef82b5bfc3e9f20): shifted consecutive block exact clearance v/(v+b), maximizing phase unique up to reflection for v≥2, all reduced phases when v=1. Farey denominator multiple architecture explains the upper bound; safe phase strip is exact above clearance1/4.
+
+[#142](https://github.com/eliottcassidy2000/each-problem/commit/b1e0bc78fb8e7006a91871f392d6700f5ab098bf): balanced ternary seam digits choose adaptive center bank and a perfect matching of middle endpoints. Every sparse-model seam pays R/4 if centers retained; deleting them reduces charge to the number of zero-digit addresses, except sparse robust seams. Not an actual-extremizer result. Fixed-bank bound and adaptive matching use different quantifiers. This bridges the named contact graph to a three-uniform vertex-cover charge, with no asserted general proof.
