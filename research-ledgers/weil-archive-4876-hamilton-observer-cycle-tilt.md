@@ -1,0 +1,2 @@
+# Observer tilt of cycle grades
+Transfer231 Oct24 S48 [proof](https://github.com/eliottcassidy2000/each-problem/commit/f59a74104692e93c67da01c9eb72d9631296d11d). Fix path, expand sign of used fixed arcs, odd runs cancel; even runs contract. Exact positive covariance H,c_k for all k and H,disjoint triangle pairs; fixed-k relative tilt 1+2k/[n(n−1)]+O(n^-4). Score-square variance after mark 2(n−2)^2(n−3)+8(n−1), not uniform. Measure not Hamilton extremality. Peer W4 c82a0bec, KPS even-run Fourier 5290a34.
