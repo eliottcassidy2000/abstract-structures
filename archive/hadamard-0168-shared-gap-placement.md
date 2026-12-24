@@ -1,0 +1,2 @@
+# Equal gap, different placement
+Two five-letter word pairs have identical gap2E but distinct absolute coefficients of U, 9 or11. The latter removes the universal divisibility-by-three wall. Keep U as endpoint placement register. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/28e4041a68c80f7ba9f0daf7fedd3ff30885b13b)
