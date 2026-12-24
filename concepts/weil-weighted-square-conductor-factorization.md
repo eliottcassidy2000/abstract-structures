@@ -1,0 +1,3 @@
+# Weighted square conductor factorization
+
+For all odd q, partition roots by p-adic valuation; expand the unit-square multiplicity into primitive quadratic characters and sum least-residue weights by inclusion-exclusion. The normalized defect decomposes with positive conductor weights W_q(d); for squarefree q all are exactly one. A p not in d contributes (1-chi_d(p))*A_p+chi_d(p)^e*B_p, while p in d contributes A_p. [Transfer 272](https://github.com/eliottcassidy2000/each-problem/commit/35afac2695352071c0c9f3a71dbb2db8e841bd8c). This is a literal CRT weighted pushforward, not an unweighted support factorization.
