@@ -1,0 +1,6 @@
+# Marked run expansion and invariant balanced-pair graph
+
+Historical inputs: [S34](https://github.com/eliottcassidy2000/math/commit/627018ebec11a5eaaa64cc7835db1d749a7ede56), [S35](https://github.com/eliottcassidy2000/math/commit/3631810c66f2e3e7db1dd3bdde8d87a147969ebb), [S33 multiplier stabilizers](https://github.com/eliottcassidy2000/each-problem/commit/ad93a3de6258457dd922e237e9ee98ff9be0a207).
+ 
+* [S34](https://github.com/eliottcassidy2000/each-problem/commit/8c31738adaf8514270c84389d38055c8a2baa19d): signed path sum modulo 16 only reads at most three marked edges; regularity makes all such embedding totals universal. Compare Abel's [score moment blindness](https://github.com/eliottcassidy2000/each-problem/commit/0a026dcff16a9c249b10d6d905f5d60cc6208be5). Global signed path behavior is still not fixed.
+* [S35](https://github.com/eliottcassidy2000/each-problem/commit/7bf53acfd2bfa366e01c229a1b87a5149bdaf43e): invariant strong-majority order cannot act transitively unless singleton. Balanced-pair graph on an odd automorphism orbit therefore has positive even degree. This is a symmetry budget, not a scalar moment criterion. Compare Fermat's [one-slot observation](https://github.com/eliottcassidy2000/each-problem/commit/5ff39d54bc33400d5e243f73fc7082b5c6873d41).
