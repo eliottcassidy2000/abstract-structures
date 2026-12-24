@@ -11,6 +11,8 @@ Suggested use: choose a card, copy its carrier, specify the map, and try breakin
 
 ## Recent archive transfer cards
 
+- [Absolute danger slots and joint sheet marks](../abstract-concepts/absolute-danger-slots-and-joint-sheet-marks.md): signed grid repair, oriented Vandermonde image, marked four-path response, theta equality ledger and source trade contraction (S6261–S6265).
+
 - [Duplicate low bit, shared color, voltage and clocks](../abstract-concepts/duplicate-low-bit-shared-color-voltage-clock.md): sharp storage gate, balanced square coloring, integer parity, equal-energy intensity ladder and reduced Hopf wedge (S6256–S6260).
 
 - [Sparse observers, lag marks and staged repair banks](../abstract-concepts/sparse-observers-lag-marks-staged-repair.md): logarithmic two-run hits, parity observer, miss spacing, fixed-state chord DP, asymmetric collision wheel (S6251–S6255).
