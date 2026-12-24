@@ -11,6 +11,8 @@ Suggested use: choose a card, copy its carrier, specify the map, and try breakin
 
 ## Recent archive transfer cards
 
+- [Trace layers, cycle decoder and prime-gap tariffs (S6156–6160)](../abstract-concepts/trace-layers-cycle-decoder-and-prime-gap-tariffs.md)
+
 - [First-hit slack, spherical cap and Euler valuation](../abstract-concepts/first-hit-slack-spherical-cap-and-euler-valuation.md): balanced-cycle denominator floor, exact near-optimal word support, acute spherical three-coloring and Euler matching dyadic price.
 
 - [Center weights, second carries and triple tags](../abstract-concepts/center-weights-second-carries-and-triple-tags.md): 15-center tilting, lattice-gap perfect midpoint, six-site obstructions, second carry and finite-field labelled readout.
