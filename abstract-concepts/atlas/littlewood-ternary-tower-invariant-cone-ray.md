@@ -1,0 +1,5 @@
+# Ternary port tower: invariant cone plus inverse-ray gate
+
+[S18 source and audit](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/kps_s18_ternary_chains_digraph_weights_20261109/audit/AUDIT.md). [All-length extension](https://github.com/eliottcassidy2000/each-problem/commit/5737186dab3433be3fc7a4eab46cdbb242e855b8).
+
+Every arbitrary-size nonempty block at base b sends nonnegative inputs h>0 into h<=b(E+O), via an injection using colored cycles through the marked port and split paths through the bridge. At base3, 271 size<=5 matrices give inverse-ray categories 231 mixed,6 h=0,27 strict separators,2 outsider ray(45,1,5),5 tower powers. The outsider violates the cone; peeling valid inverse maps proves only tower powers can preserve v=(3,1,2) at ANY product length in this bank. This closes the source audit's depth-limited tower check, not general digit systems or Chan–Pak. Related S225 Perron return, S226 physical inverse, S228 state membership. Method: finite one-step gate plus all-order invariant cone, rather than exponentially growing product search.
