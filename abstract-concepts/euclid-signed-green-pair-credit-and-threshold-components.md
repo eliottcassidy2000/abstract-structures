@@ -1,0 +1,9 @@
+# Signed Green pair credit, narrow-cone staircase, threshold components
+
+[S69](https://github.com/eliottcassidy2000/each-problem/commit/c49148868750960afc513700e68290968401b97f): full-period interval danger-set overlap collapses to an exact signed Green kernel on folded reduced residues. The kernel is the inverse Dirichlet path Laplacian; gcd reduction is per edge. Coprime coefficient maximum has parity-dependent gap. Klein's [positioned arc CRT](https://github.com/eliottcassidy2000/each-problem/commit/fec2d08f6c0adf6c878aa7fec3479886abac21f2) generalizes widths/centers, but still not truncated physical time.
+
+[S70](https://github.com/eliottcassidy2000/each-problem/commit/15ab518946c9e83babd6ddff3e58be321d32e744): exact global floor 1/[q(2q−1)], and narrow ratio cone q7 optimizes at the first arithmetic gap2 residue; a step function, not a continuous ratio bound.
+
+[S71](https://github.com/eliottcassidy2000/each-problem/commit/1accab16df79258105993bb7d3421ac0c402347f): nested ratio-threshold graphs determine maximum possible tree credit for c,k,l; construct explicit dyadic chains in ternary groups linked by gap2 in dyadic valuation. This is an extremal *certificate* frontier, not an occupancy conclusion.
+
+[#142 mixed middle](https://github.com/eliottcassidy2000/each-problem/commit/ffc0be6e1306652aab7fbb814a953cad595c1e3f): once outer lift choices are fixed, two unlike middle positions have identical sum, so a reflected equality graph forces monochromatic connected components. Their size polynomial bounds balanced extensions; two-center five-site rails force actual missing sites. Intersections of named local clauses must be contracted before counting independent entropy losses, as in Weil's signed triple gluing. No unconditional asymptotic or LRC clearance.
