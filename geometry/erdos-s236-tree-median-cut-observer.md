@@ -1,0 +1,3 @@
+# Tree center spectrum and physical observer
+Source S236 6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:SESSION-LOG.md#L45026; [proof and replay](https://github.com/eliottcassidy2000/each-problem/blob/44eaf2d62d2699f04e3cc92fbfbcc2fcaa06569c/lonely-runner/erdos-named-02422-s236-route-tree-sharp-median-observer.md).
+At tree vertex v, e3 of branch marked-leaf counts gives exact center multiplicity. Actual S236 route tree: 455 triples, seven centers, spectrum 305,37,37,37,13,13,13. Six spoke cuts give optimal fixed and adaptive worst-case six; robust repeated budget 6(2e+f+1), not arbitrary coding bits. HYP-3067, HYP-3068, HYP-3069.
