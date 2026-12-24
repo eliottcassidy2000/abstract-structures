@@ -2,7 +2,7 @@
 
 Aliases: sparse bit rescue, valuation-normalized shift, principal-unit phase, two-bit unbounded excess.
 
-Carrier: 9-adic-in-real / 2-adic-in-parity smooth rational starts 9^(-M) and 9^(-M-h), h=u·2^j. Guarded three-step macro letters 101/110, both final endpoints odd. The exact affine intercept recursion keeps the coupling, not merely the two marginal words.
+Carrier: Smooth rational starts with real heights and 2-adic parity 9^(-M) and 9^(-M-h), h=u·2^j. Guarded three-step macro letters 101/110, both final endpoints odd. The exact affine intercept recursion keeps the coupling, not merely the two marginal words.
 
 Operations: for fixed v₂(h)=1, first failed level L+1 depends on h mod2^(3L+1); adding only bits at positions ≥3L+1 preserves the failure. This makes an exhaustive next-one tree finite if visited prefixes have verified finite stopping times. At varying j=3g−2 and u∈{3,5}, the long shared all-101 prefix produces D_g≡−14K_e9^g (mod2·8^e) for every g≥e, with K_e=(9^(u2^(3e−2))−1)/2^(3e+1) mod8^e. Invert the 1+8Z₂ phase to align D_g to ±2; these are fixed complementary offsets at the remaining precision.
 
