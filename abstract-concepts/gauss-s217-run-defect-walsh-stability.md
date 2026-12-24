@@ -1,0 +1,3 @@
+# Sharp binary run tariff and degree-two Walsh fluctuation
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/a1fe2f717ec3e762ce42f54e966dab8fee2ac421). For r one-runs the exact reversal defect max is 2r/3−2/9+2/(9·4^r), only alternating up to free leading/trailing zeros. Long one-runs and internal zero gaps cost at least 1/12 and 1/16. Fair m-bit delta has mean m/8+2^(−m−2), variance 7m/192+O(1), Gaussian limit; linear Walsh bulk cancels and adjacent pairs supply 27/28 of the variation. Actual three-core padding correction inherits the CLT with scale h. Neither independent exact target occupancy nor a prime-bit assumption.
