@@ -1,0 +1,3 @@
+# Shared missing-mask conditional independence
+
+Even independent far sector labels need not make full-coverage events factorize: the base mask is shared. Exact occupancy inclusion-exclusion gives the independent-tip limit; common fast phase with fixed gap requires a named triangular tent integral. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/5399fc440bf1c54f65df97b66373eb8496a7c9b8).
