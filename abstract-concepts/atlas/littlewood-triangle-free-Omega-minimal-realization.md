@@ -1,0 +1,5 @@
+# Exact minimum physical tournament carrier of a triangle-free intersection graph
+
+[Proof and replay](https://github.com/eliottcassidy2000/each-problem/commit/6ad5f8b52e64ae9f7e563e2217a55d98abaeee42). [March S12](https://github.com/eliottcassidy2000/math/commit/72dc1cf9843b3c4a9cf4d92ac4ab0cbfe61de6a9), prior universality credited.
+
+For triangle-free H let L_v be least odd >=max(3,degree), P=even-degree vertices plus degree1. Minimum tournament order for induced H in odd-cycle conflict Omega is sum L_v−|E|−ν(H[P]); arbitrary cycle lengths allowed. No site can host three cycles; reduce overlap multiplicity by two, double edges optimally by matching eligible sites; orientation consistent because at most one shared edge per chosen cycle. Connected H attains strong host. C_r ceil(3r/2), claw9, cubic Petersen15. 301524 comparisons. Reuse: exact physical port capacities, degree2/3 Moore, overlap hypergraph and cycle occurrence distinction, strong carrier. Perfectness already refuted; entire polynomial properties not determined by induced witness.
