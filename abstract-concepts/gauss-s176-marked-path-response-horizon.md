@@ -1,0 +1,5 @@
+# Nonuniform labelled Hamilton horizon via marked odd path
+
+[S176 source](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/00-navigation/S176.md); [proof](https://github.com/eliottcassidy2000/each-problem/commit/3ff672a5fc233d9787b8d2ee732880aa86626fce).
+
+For k exterior vertices, mark alternating path v,x1,u1,...,x_(k−1),u_(k−1),y of odd edge length. Mixed derivative contracts this path or reverse to an affine read D(c)=Σ_{j∈R}2w_{vj}(T−U)(c_j−b_j). All coefficients positive. Any collision at depth k must change ≥k arcs of EACH sign at each moved vertex, distance≥k(2k+1). At odd order n=2k+1 the only surviving possibility is regular T vs converse; delete k−1 outneighbors so v has one outneighbor. Incoming weighted total exceeds outgoing strictly, contradiction. Thus full labelled adjacency recovery needs at most floor(n/2) new vertices for n≥4, 2 at n3; exact minimum 2 for n3..6 by census. Uniform contexts are much weaker. No claim of universal depth2 or efficient Hamilton evaluation.
