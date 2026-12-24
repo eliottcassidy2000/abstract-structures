@@ -1,0 +1,5 @@
+# Defect cycles, apex contacts and rooted intertwiners
+
+A complement-symmetric determinant ratio becomes a parity pack bank after cancelling common cycles. For partial tournaments, each remaining cycle needs a literal missing or double pair; any disjoint pack selects a matching of defects. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/0a4b2b2a88e30d0673fbf8de2f9624e5f41483b6). When defects share an apex, the exact integer bank has at most one root cycle, weighted A(C)+(−1)^(|C|−1)B(C). This recovers the signed contraction [identity](https://github.com/eliottcassidy2000/each-problem/commit/31d02f49e6b259f9d2bb02f2bf7117db5b703604).
+
+The DRT [root chart](https://github.com/eliottcassidy2000/each-problem/commit/4d7860c78a87e8baf60b7b5dc4cae66466f12412) similarly separates shore Grams from an actual mixed equation AC=CBᵀ. In order 11 the two correct Grams leave ten charts, but only five satisfy the intertwiner. Exact physical contact conditions matter in both models. These are different mechanisms, not equivalent to each other. Next: two-apex disjoint cycle correction or larger DRT Gram aliases.
