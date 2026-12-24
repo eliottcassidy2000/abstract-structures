@@ -1,0 +1,3 @@
+# All-bad interval residue compression
+
+Consecutive grid points whose images under one multiplier are contained in a short circular arc lift to an arithmetic progression in one real interval. Thus the signed least residue is bounded independently of the actual multiplier and eventually of the grid denominator. [Exact application](https://github.com/eliottcassidy2000/each-problem/commit/cc116a3ebe5b915fbd9bf8758680d8742f36265b).
