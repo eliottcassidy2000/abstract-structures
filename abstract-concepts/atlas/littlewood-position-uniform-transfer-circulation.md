@@ -1,0 +1,3 @@
+# Position uniformity as an arc-incidence circulation
+
+[Transfer 316 proof and named profile](https://github.com/eliottcassidy2000/each-problem/commit/8abd69e7dde67786dbdf5804742fb27dd21c9080). Separate alternating successor and predecessor sums are D_v−E_v and B_v−D_v at odd order; uniform position implies both zero, not scalarity. Formal bipartite arc-incidence circulation rank regular n≥5: n(n−5)/2+1; Cayley translation-invariant rank (n−3)/2. Abelian pair-swapping anti-involution gives entire palindromic consecutive profile; nonabelian order21 witness has exact nonzero signed defect, every reflected pair differs. Even order uniformity impossible by Rédei parity. Distinguish physical transfer fields from formal circulations.
