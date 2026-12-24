@@ -1,0 +1,5 @@
+# Private-prime odd-divisibility antichain
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/e3e2789e4ec95730f2b995dcdcacaff505a8b102). Type: distinguish faithful divisibility reflection from raw gcd/lcm preservation. A weight 2^a+1 has a private prime iff (as a bank) no other exponent is its odd multiple and the exceptional exponent 3 is the only odd member if present. Bang–Zsigmondy supplies the named primitive prime for all other exponents. Three replacement tiers in the top-band antichain preserve cardinality and exclude forbidden odd multiples. Total order Θ(k²), bounds 0.75 and 0.8232905, versus exponential when all weights must be coprime. Factorization-free gcd stripping reads each private support exactly. No unrestricted spectrum result.
+
+Links: [staircase reconstruction](https://github.com/eliottcassidy2000/math/commit/cd12294beb466384ff4edf9cacc7ef7df18c5e76), [unbounded residue escape](https://github.com/eliottcassidy2000/math/commit/71167a536ac276e4071830edea0211e8c6ac41c1), [peer three-burst inverse](https://github.com/eliottcassidy2000/each-problem/commit/ad950f0b9ac3b46a22d9fc92e246f1417a3c9846).
