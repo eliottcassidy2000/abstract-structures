@@ -1,0 +1,2 @@
+# Regular-seven holonomy with faithful edge relations
+Transfer234 Oct24 S51 [proof](https://github.com/eliottcassidy2000/each-problem/commit/542c24ebca183d63cec07945adcff5de366266a3). Crossing stabilizer graph of subgroup isomorphism if both projections injective. Prime-order power f<ℓ fixed vertices rules out one-sided kernel, applies all regular7 groups. Root orders1/3/7/21 error42L/14L/0/0. Actual 22-vertex two regular11 cells with degree3 crossing admits one-sided order3 rotation fixing5, shows Goursat kernels needed. No arbitrary cell theorem.
