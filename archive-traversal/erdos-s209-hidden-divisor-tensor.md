@@ -1,0 +1,2 @@
+# Proper-divisor histogram kernel
+CRT top digits form tensor zero-line-sum lattices over independent lower blocks. Exact rank phi(M), primitive integer inclusion; min nonzero L1=2^omega(M), equality signed box. Physical positive and negative mass each 2^(omega−1). [Proof](https://github.com/eliottcassidy2000/each-problem/blob/625cc74bdff7e1d6cdb3f5a821d54fb5fccf025b/lonely-runner/erdos-named-02395-s209-divisor-lattice-hidden-tensor.md)
