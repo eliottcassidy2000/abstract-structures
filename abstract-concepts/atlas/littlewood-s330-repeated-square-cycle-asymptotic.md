@@ -1,0 +1,3 @@
+# Repeated square cycles ↔ Pythagorean parity lattice + dilation
+
+[Proof/replay](https://github.com/eliottcassidy2000/each-problem/commit/31525c1113e440565fa142d1e9b0de3808485fab). Actual simple four-cycles with repeated middle edge sum in square-sum graph [1,N] have count C N^(3/2)log N+O(N^(3/2)), C=2(log(1+√2)−π/4)/(3π²). Exact lift weight min(a²/2,N−c²/2)_+ up to O(1); scale primitive Euclid right-triangle lattice by k; density4/π²; radial integration produces silver logarithm and harmonic scale sum. N10^7 exact 2,287,523,953 repeated-label cycles. S330 96 layer/first99, S329 reflection height, Gauss circle and Fibonacci Euclid marks. Not spanning repair, arbitrary four-cycle count, or Pollock proof.
