@@ -1,0 +1,3 @@
+# Crossing continuant bounded product pressure
+
+[Proof with rational pressure brackets](https://github.com/eliottcassidy2000/each-problem/commit/ef085218d2471af6467dd64d549637b4bde07513). The positive crossing-matching gate continuants satisfy h(U)h(V)≤h(UV)≤(6/5)h(U)h(V). This produces a countable-alphabet pressure root sigma with exact pair/program count X^(sigma+o(1)), certified .635<sigma<.650. Scalar count support has the improved upper bound, not necessarily matching lower bound due continuation collisions. Transfer: a bounded physical product defect prices recursive combinatorial capacity by block pressure and a renewal stopping argument, while finite alphabet truncation has geometric tail. Not Chan–Pak completeness.
