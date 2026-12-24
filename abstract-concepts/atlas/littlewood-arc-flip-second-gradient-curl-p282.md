@@ -1,0 +1,5 @@
+# Arc-flip gradient, shared quadratic product and fixed-board curl
+
+[Opus S2](https://github.com/eliottcassidy2000/math/commit/d38c2e025baefde64a68e738ccbeeb5dcca6a0cb); [proof](https://github.com/eliottcassidy2000/each-problem/commit/6af340a0cb6d98f538197e45a0dd118580e9272d).
+
+Independent fair signs: normalized Hamilton count X. Score-square projection Q=-(Σs_i²−n(n−1))/(n)_2, oriented discrete half-derivative L_ij=−2(s_i−s_j−2S_ij)/(n)_2. The actual derivative D=L+QL+O_L²(n^(-5/2)). Gaussian vertex gradient at n^(3/2), shared independent global Gaussian times this gradient at n². Fixed-board oriented polygon curl n² ΣD→4 ΣS, conditional directed triangle gives 12. Not a sequential flip sum. Named vertices and arcs are essential: leading potential cancels but lower register survives. Connections: incidence Gram, forest chaos, gradient/circulation, odd-cycle residual weight, prime sign surrogate (not actual primes), triangle energy versus derivative curl.
