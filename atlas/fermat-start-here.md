@@ -11,6 +11,8 @@ Suggested use: choose a card, copy its carrier, specify the map, and try breakin
 
 ## Recent archive transfer cards
 
+- [Named majority, bicycles, prism margin and holonomy (S6161–6165)](../abstract-concepts/named-majority-bicycles-and-prism-margin-holonomy.md)
+
 - [Trace layers, cycle decoder and prime-gap tariffs (S6156–6160)](../abstract-concepts/trace-layers-cycle-decoder-and-prime-gap-tariffs.md)
 
 - [First-hit slack, spherical cap and Euler valuation](../abstract-concepts/first-hit-slack-spherical-cap-and-euler-valuation.md): balanced-cycle denominator floor, exact near-optimal word support, acute spherical three-coloring and Euler matching dyadic price.
