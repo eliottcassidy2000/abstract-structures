@@ -1,0 +1,2 @@
+# Exact arbitrary-slot star transfer
+Apex cycle parity splits into two named exterior path sums E0,E1. Output Q_star(z) is a three-term linear functional of Q_U(z−1),Q_U(z),Q_U(z+1). The 99 base digit templates have distinct normalized next-slot triples; only one Q2 collision on their common transitive rails and Q3 separates it. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/5d9608bed13f584fe17f6a125c95eb458bf6d5f6)
