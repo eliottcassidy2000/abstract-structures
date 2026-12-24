@@ -18,3 +18,4 @@ Suggested use: choose a card, copy its carrier, specify the map, and try breakin
 
 - [Marked energy, repeated glue and raw exclusion](../abstract-concepts/marked-energy-glue-and-raw-exclusion.md): named seam rarity, self-dual code support, coupled second chaos, exact forest energy and raw Collatz spacing.
 - [Physical port visibility and odd ownership](../abstract-concepts/physical-port-visibility-and-odd-ownership.md): equal-clock seams, normalized Smith torsion, punctured polar ranks and primitive exterior odd factors.
+- [Finite inverse descent and packing shells](../abstract-concepts/finite-inverse-descent-and-packing-shells.md): rational-target exit, exact DFA budgets, isolated trade density and valuation jets.
