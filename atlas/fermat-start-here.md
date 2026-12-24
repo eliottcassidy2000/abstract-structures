@@ -11,6 +11,8 @@ Suggested use: choose a card, copy its carrier, specify the map, and try breakin
 
 ## Recent archive transfer cards
 
+- [Marked prime gates, rainbow covers, ramification and cuts](../abstract-concepts/marked-prime-gates-rainbow-covers-ramification-cuts.md): five-form obstruction, Fano heptagons, mixed Leech moments, fifth-return classification, product cuts and period covers.
+
 - [Width defects, slot ratios, link parity](../abstract-concepts/width-defects-slot-ratios-link-parity.md): independent widths, repeated wrapper top slots, bounded edit residues, torus link deletion and affine orthogonality.
 
 - [Independent ports, carry residues, forest gcds](../abstract-concepts/independent-ports-carry-residue-forest-gcd.md): modular Mallows cluster criterion, truncated plane affine automorphisms, four-state gcd lanes, attachment forest and four-leaf coprime fan.
