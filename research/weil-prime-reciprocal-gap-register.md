@@ -1,0 +1,2 @@
+# Prime reciprocal gap register
+The [transfer proof](https://github.com/eliottcassidy2000/each-problem/commit/82b596441015be5ec4e12b32d6cb97373bbcfb7f) gives a Boolean cube in scalar rational positions whose signed gap bank is a ternary cube. Real multiplicities factor over unaffected coordinates. Circular projection merges exactly the two signed directions at the 2-coordinate; a literal carry recovers the physical gap.
