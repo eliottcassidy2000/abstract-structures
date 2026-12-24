@@ -1,0 +1,2 @@
+# Vanishing-rank arithmetic subset parity chart
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/22e152292b888c3c977e0baa47f2c410e2ddb14b). Mark prime columns by parity of every factor of p+1. As bank height y grows, the rank is o(pi(y)): large factor labels require simultaneous primality of two fixed linear forms. A logarithmic physical product cutoff becomes a Hamming-ball entropy bound after systematic pivot correction.
