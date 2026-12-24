@@ -1,0 +1,3 @@
+# Span-one transfer and rooted-class packet collisions
+
+[S286 result](https://github.com/eliottcassidy2000/each-problem/commit/8cc60782a7f1b5e43ba1329b295554502b0e9af4): literal two-state central Ising language has uniform local Gaussian approximation with variance per step 337/16 and O(1/k) pointwise error. The zero loop and directed two-cycle force spectral radius one only at Fourier phase zero. Maximum rooted-class fiber ~2^(k−1)/sqrt(2pi*(337/16)*k); packet collision probability ~1/(2sqrt(pi*(337/16)*k)). All fixed Rényi orders q>1 grow as half log k. Distinguish support width O(k), typical mass width O(sqrt k), and actual 13-adic path-count mesh, which remains exponential.
