@@ -1,0 +1,3 @@
+# Four-prime inflation phase closure
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/a03eabf544a50cfa6e4673cd64285930d399de40). H(m)=−5+7·2^m+2·3^m. Joint closure at 2,3,5,7 consists of 12 exact boxes with moduli32,9,5,7 indexed by m mod12, plus four isolated integers15,41,105,269. Stable phase derivatives give unique simultaneous lift, exact period12·2^(a−5)3^(b−2)5^(c−1)7^(d−1). Joint Haar mass1/840 = marginal product/36. Roots S269 unit ratios, S281 paid phase, S264 CRT, S286 bounded inverse. Local height cost retained; no absolute-target claim.
