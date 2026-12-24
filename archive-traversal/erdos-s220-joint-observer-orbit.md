@@ -1,0 +1,2 @@
+# Joint observer orbit obstruction
+For banks G/H_i, normalize the anchor and take one diagonal stabilizer orbit, not independent pair quotients. A free anchor suffices; otherwise residual fiber count is the Burnside average of the product of fixed counts. On the literal p²+2p-vertex tournament of S220, Aut=F_p² and the p+1 affine-line observer banks have identical pair ledgers but p^{p−1} full joint orbits. Anchored ternary residues recover them optimally. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/a0bc9f08564fde3763a7d40d4d0f14b0066c6698).
