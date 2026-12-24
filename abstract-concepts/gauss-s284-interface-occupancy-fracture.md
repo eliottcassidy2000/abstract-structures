@@ -1,0 +1,3 @@
+# Coupled occupancy and path-forest transition observer
+
+[S284 result](https://github.com/eliottcassidy2000/each-problem/commit/1a4d079e2fecf33f795703dbe94dde31d1215e9c): for uniform q-letter signatures on n old vertices in b chains, missing signatures M and equal adjacent edges Y have exact mixed transform E[(M)_r z^Y]=(q)_r(q−r)^b(z+q−r−1)^(n−b)/q^n. At n=q(log q+c), M tends to Poisson(e^−c) and Y is asymptotically independent: Poisson if (n−b)/q stays finite, Gaussian centered and scaled if it grows. With bounded b, even a fully shattered boundary retains approximately log q old contacts. Complete-fracture threshold is q of order n instead. Marked boundary and uniform-labelled extension only, not intrinsic maximum VC classification.
