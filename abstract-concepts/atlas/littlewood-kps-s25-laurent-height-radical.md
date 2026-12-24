@@ -1,0 +1,5 @@
+# KPS Nov11 S25: Laurent height reduction for rank-one twisted images
+
+[Prior THM5147 refutation](https://github.com/eliottcassidy2000/math/commit/920a6b615b312a08adbeb24588f2334bc577be9d) · [New proof](https://github.com/eliottcassidy2000/each-problem/commit/c4ac9ebbb6764d5579d4f39fba7a1e41d1864ab9)
+
+W=x^(ell+1)y+x, positive homogeneous height h=a−ell*b. f=x^h P(x^ell y), R=t^−h P(t−1). Exact λ(f^m)=(hm−ell)![t^−ell]R^m and x^ell multiplier reads zero coefficient. Full weak/strong radical classification for phase-aligned Laurent support (includes all binomials): straddling gcd divides ell iff infinitely many weak hits, otherwise residue obstruction; boundary semigroup; hull outside0 gives strong radical. Infinite examples f=x^k[1+(1+x^ell y)^(2k)] for k not dividing ell, all powers eventually killed while x^ell even powers survive central binomial. 400 exact controls. Pass152 status corrected, prior general property refuted, unique-face test valid. S249 signed positivity, S246 rank-one factor, S248 syndrome filter; no Keller pair excluded.
