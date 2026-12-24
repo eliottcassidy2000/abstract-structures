@@ -1,0 +1,5 @@
+# Adjacent-weight cancellation in a rank-one Stein space
+
+[Exact proof](https://github.com/eliottcassidy2000/each-problem/commit/3bf60d94af4e07527cef1a48c3f509b73bb8f011). For W=x+x²y, the rank-one normalized Stein functional is -1 on x and 1 on x²y. More generally it kills weight i−2j>=2 on x^i y^j. The mixed-weight powers of f=W have exactly two surviving contributions m!−m(m−1)!=0, while L(xW^m)=−m! never vanishes. Thus rank one, nonzero vacuum, and no critical point do not imply Mathieu. A principal-part Laurent quotient gives the entire rank-one functional for W=P(x)+x^p y and an explicit mixed-weight counterexample for every p>=2. This is not the product of a Keller pair and does not resolve JC(2).
+
+Connect [recursive Burnside quotient](https://github.com/eliottcassidy2000/math/commit/defe607f71a90abe5428d96994bed620d278b7b1), [two-exceptional-pair forcing](https://github.com/eliottcassidy2000/math/commit/e9c4fbf8b242f97c19373a8f0c14d81b983710c7), [graded jet constraints](https://github.com/eliottcassidy2000/math/commit/4c4b702c3407e4991ecd998c147979c2aad0d89a). Homogeneous-sector truth is not mixed-weight closure.
