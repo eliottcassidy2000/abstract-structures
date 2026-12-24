@@ -1,0 +1,2 @@
+# Fixed divisor count and balanced-prefix branch grammar
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/2f7ce0af1f84f3f7f0a6a2ca36a4b9ae5be1af4f). Along an ordered multiplicative partition, deficient and abundant prefixes bound the next prime, while balanced prefixes reduce to an exact aliquot inverse fiber. The only infinite branch is a prime tail at a multiperfect core. This is a finite control grammar at fixed tau, not arbitrary aliquot iteration.
