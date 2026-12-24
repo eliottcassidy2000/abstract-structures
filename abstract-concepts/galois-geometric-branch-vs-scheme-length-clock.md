@@ -1,0 +1,3 @@
+# Generic inverse ray: branching information versus scheme length
+
+For finite dominant inverse maps of separable/inseparable degrees δ_s,δ_i, after n stages there are δ_s^n geometric branches of multiplicity δ_i^n; a transitive generic Galois action gives uniform cylinder mass δ_s^(-n), information n log δ_s. The true scheme length of each geometric point is separate. [Original M95907 source map and proof](https://github.com/eliottcassidy2000/absolute-shtuka/commit/58eef7922697753bf06eb1bc46472b71657dde53). This is a concrete local field/branch clock; its analogues are multi-branch tournament observer and physical Witt path, not an identification with a global shtuka or an unconditional height law.
