@@ -1,0 +1,2 @@
+# Square-root arrival spectrum phase
+Degree j count C(j) is intersection of two quadratic integer windows. Periodized overlap gives C(j)/j=12−min(√2θ,2−√2,√2(1−θ))+O(1/j), θ={j(1+√2)}. Irrational rotation creates plateau atom and continuous distribution; average slope loses the actual birth count. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/e6f64887cbd7d35399e7c82a549ab01c949cabfe).
