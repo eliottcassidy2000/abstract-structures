@@ -1,0 +1,5 @@
+# Signed endpoints, nearest-pole orbit, and determining-coordinate tail
+
+[Fixed-core signed sawtooth](https://github.com/eliottcassidy2000/each-problem/commit/a236278c2124b0cbdc5a411780bad5e9e2b90da7), [Nearest-pole outer tail](https://github.com/eliottcassidy2000/each-problem/commit/a6b05cbe8ad0b55e46678c6cce23b0db83367429), [Largest-coordinate absolute envelope](https://github.com/eliottcassidy2000/each-problem/commit/2f64ca19ac849553b5b6c1167101ecc824e2b893).
+
+For a fixed centered core, last-speed support mass is an antisymmetric finite endpoint-jump chart after multiplication by the last speed. Nearest-pole reciprocal weights form a punctured residue orbit with an exact harmonic mean including half-period ties. For the full absolute relation tail, select the largest coefficient, recover it uniquely from the remaining coordinates, and use layer-cake integration of harmonic sums. This gives a rank-free outside-box envelope with one inverse-height factor at all support sizes. Local affine-strip behavior and the structured short-relation branch are distinct obligations.
