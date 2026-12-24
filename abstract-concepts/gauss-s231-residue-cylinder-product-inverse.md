@@ -1,0 +1,3 @@
+# Residue-cylinder product inverse: cross-index
+
+[Full proof and exact replay (each-problem)](https://github.com/eliottcassidy2000/each-problem/commit/6ccceb8d20a3cc4d8af3fb8a687831d3c251eed2). Source S231. Keywords: fixed low-bit cylinder, physical endpoint, product-dominated target inverse, exact nonmonotone carry. Adjacent concept: [named skew-set joint orbit coefficients (each-problem)](https://github.com/eliottcassidy2000/each-problem/commit/9a4b1fb5d23ad1af0362d69a3dc943633b071539). Both calculations retain boundary marks rather than discarding them in scalar totals. All substantive mathematics stays in each-problem.
