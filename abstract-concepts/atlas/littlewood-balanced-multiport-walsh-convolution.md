@@ -1,0 +1,3 @@
+# Balanced multiport parity and complete homogeneous polynomials
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/3c1908150adf82d31a89c98b2e43868f8798aa5b). Rooted path covers with balanced signed ports: odd free edge-length blocks cancel by reversal. Surviving blocks have odd vertex size, ordered placement contributes c!, and assigning them to ports contributes h_c(signs). For b positive and b negative ports its generating function is (1−z²)^−b. All surviving monomials have parity n−2b, proving converse symmetry and the marked two-port alternating convolution identity. Connections: skew Walsh forests, transfer matrix, complete homogeneous functions, free-block contraction, exact observer parity. Not ordinary endpoint counts or global extremality.
