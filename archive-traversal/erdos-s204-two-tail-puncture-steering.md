@@ -1,0 +1,2 @@
+# Two punctures and directional rescue
+Core AP(N−3) first safe component has two named rational punctures 1/(N−2),1/(N−1). The union measure bounds smaller tail; moving beyond the bad radius of the larger while preserving smaller identifies exact exceptional one-hole family, all N≥10. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/d7e422312782a3451a0e3904aceef932ff1aae46/lonely-runner/erdos-named-02390-s204-two-tail-puncture-theorem.md)
