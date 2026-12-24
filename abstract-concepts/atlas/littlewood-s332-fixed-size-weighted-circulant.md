@@ -1,0 +1,3 @@
+# Fixed-size Fermat phase ↔ weighted Apéry circle
+
+[Proof/replay](https://github.com/eliottcassidy2000/each-problem/commit/9ce9f3755a4c42d827a4a2a4573d66646093cab0). For literal multipliers3,5,17 at costs2,3,5, alpha=27/25, lambda=17/15, cyclic subgroup D, lambda²=alpha^w. Distances d(z)=min(3x+5s : x+(1−w)s≡z), C=max d. First full size f=2C+5, isolated failure f+1 then stable; odd M=2u+1 coverage F(u−1)+F(u−2); even F(u)+F(u−4). Dial O(D), exact missing residue decoder. n=9 f159 miss at160 is87; n25 f86547; coupled 512*7^k k1..3 f319,869,1981. S332 exact size/torsion, S298 Apéry renewal, S327 min-plus physical clock. Only scalar phase support in literal alphabet, not exact target coverage.
