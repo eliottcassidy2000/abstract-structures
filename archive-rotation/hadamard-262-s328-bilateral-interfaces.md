@@ -1,0 +1,3 @@
+# One-sided equivalence versus bilateral observational equivalence
+
+The four-coordinate rooted right seam interface extends to eight coordinates for arbitrary common ordered left/right attachments. Two directional marked response pairs and deleted-core Q at 1,2,3 close the exact representation. Eight explicit Q2 context reads recover all coordinates. A literal pair agrees under every right word but differs under the reverse triangle by 5868. https://github.com/eliottcassidy2000/each-problem/commit/3f833f82d76b576bef90dab83b80dcbab6cbfbda
