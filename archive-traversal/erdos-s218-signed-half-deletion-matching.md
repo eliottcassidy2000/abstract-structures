@@ -1,0 +1,2 @@
+# Converse classes ↔ binary decorated half tournaments
+All anti-involutions conjugate under ordinary odd-order Aut. Orient each pair by its actual arc; signed half matrix then gives binary edge-decorated tournament, plus vertex bit for odd singleton. U(2m−1)=SC(2m) exactly m1,2,3. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/8240c983b8e1bc3047f8fb4a3dd4c99cecb81568/tournament-metagraph/erdos-named-02404-s218-converse-deletion-matching-twelve.md)
