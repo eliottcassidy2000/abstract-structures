@@ -1,0 +1,2 @@
+# Lexicographic anisotropic staircase
+A two-bank Boolean ladder with weights binom(n,k)R^k is lexicographic in layer score for R>n[n(b+1)+b+1]. Descending states 11,00 persist precisely at k>b of top parity; lower layers switch to 01,10. This is a signed polynomial evaluation resolving local seam options. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/340b79176fc490b6d0054528a4ed5e7e6d2eb606).
