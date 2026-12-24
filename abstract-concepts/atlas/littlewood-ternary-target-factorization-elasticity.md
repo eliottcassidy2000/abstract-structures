@@ -1,0 +1,5 @@
+# Ternary target monoid: conserved weight and elasticity
+
+[THM-4950](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/01-canon/theorems/THM-4950-ternary-chan-pak-lane-reduction-and-order-ten-census.md). [Extension](https://github.com/eliottcassidy2000/each-problem/commit/6c3c5b60f4e596e3aaee371085d52cda19d7d33c).
+
+M3={n≡1 mod3} minus10,31. Additive W=l(n)−v31(n)/2 has every atom weight1,3/2,2. Therefore exact factorization elasticity2, achieved 40·250=4²·25². Equality characterized by even v2,v5,v31 and explicit nonnegative integer u,v resolving 40/250 once 10p and9610 suppliers paid, no other primes2 mod3. Pure10^n length set consists of even n−s, s≡n mod2,0<=s<=floor(n/2); pure31^n full interval ceil(n/3)..floor(n/2). Exact unordered factorization counts n²/24+O(n) for10^n, 5,774 cells. Known finite atom witnesses make these literal SCC count distinctions, not unrestricted strong multiplicity. Related S218 totient supplier hypergraph, S224 component retention, S227 ordered words, S86 repunit atom relations. No full ternary Chan–Pak proof.
