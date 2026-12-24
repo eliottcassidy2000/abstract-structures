@@ -1,0 +1,3 @@
+# Min-plus cost slope and charged residue clock
+https://github.com/eliottcassidy2000/each-problem/commit/1267f60c7f5da0b8f4dafe214c48226a023e9998
+Finite strong prime-power bank: subtract optimal order/exponent slope, then shortest paths on gcd of zero-defect letters compute eventual correction. Positive-defect letters are bounded on every residue and rational generating functions count exact births. Palindrome doubles first-half exponent; genuine optimal-bank entropy suppresses self-converse fraction exponentially.
