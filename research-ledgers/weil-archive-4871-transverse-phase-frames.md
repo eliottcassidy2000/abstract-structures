@@ -1,0 +1,3 @@
+# Transverse finite phase frames
+Source: Oct23 S43, transfer226. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/a2700b1050ee58902170ef0199087b1f077eb6d6).
+Two distinct cyclic actions in SL₂ may produce an infinite-order composite; exact monomial charge imposes all-degree Keller rigidity. Shared eigendirection retains exactly a one-variable shear family. Distinguish shared-charge averaging, finite conductor, common-line kernel, and actual multiplication of transport matrices. C8+C9 same axis permits degree71 alias; different specified frames force scalar. Peer conductor reduction f2191e096.
