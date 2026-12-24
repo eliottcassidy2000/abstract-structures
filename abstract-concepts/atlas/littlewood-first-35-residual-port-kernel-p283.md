@@ -1,0 +1,5 @@
+# Named 3–5 residual and the first arc-flip correction
+
+[Opus S3](https://github.com/eliottcassidy2000/math/commit/58028fa23f45ca4dd4f98784760129c63246e469); [proof](https://github.com/eliottcassidy2000/each-problem/commit/8bcf9f405b1143df507607ece9c048fd71522ac2).
+
+At n=8 the obsolete arc-flip simplification omits residual=4F, F=sum W_ab[J_a(1−I_b)−I_a(1−J_b)], where W counts three-site paths with cyclic complement, I,J named endpoints. With x=J−I,y=I+J−1, 2F=d·x+xᵀKy, d=(W+Wᵀ)1, K=Wᵀ−W. Conditional variance ||d||²/8+||K||²_F/16. Exact histogram on 2^27 rooted orientations: zero probability 1124475/4194304, failure 73.1904%, variance residual 255/2; sharp max 96 on C3[TT2,TT2,TT2]. Separate min-zero core. Bridges: tournament triangle pack complement, signed two-shore port transfer, bilinear matrix trace, fair-bit correction, 8-site threshold, order-two moment vs named state.
