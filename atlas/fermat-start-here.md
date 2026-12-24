@@ -11,6 +11,8 @@ Suggested use: choose a card, copy its carrier, specify the map, and try breakin
 
 ## Recent archive transfer cards
 
+- [Named erasures, asymmetric endpoints and prime masks](../abstract-concepts/named-erasures-asymmetric-endpoints-and-prime-masks.md): 56-row recovery, 71-cycle packing, projective parity, rational-period sieve and robust ordered-root probes.
+
 - [Named defect barriers and two-shore local gluing](../abstract-concepts/named-defect-barriers-and-two-shore-glue.md): global elementary LCD rigidity, common-prime evaluation, phase component tariff, finite deletion tail, all local isotropic allocations.
 
 - [Joint clocks, paired count reads and source-tagged prime packets](../abstract-concepts/joint-clocks-and-source-tagged-packets.md): repeated-unit prime tariffs, common Walsh modes, short guard bank, all-width packet inverse and exact mixed allocation fiber.
