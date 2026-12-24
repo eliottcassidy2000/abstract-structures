@@ -1,0 +1,2 @@
+# Cyclic multiplier voltage transfer
+For free order-d subgroup on Paley punctured vertices, actual coset transitions are polynomials over Z[C_d]. A transversal quotient cycle with primitive return voltage uniquely yields an invariant Hamilton cycle; Fourier Ramanujan filter extracts these, stabilizer Möbius inversion separates exact orbit types. Reverse+negate gives exact voltage symmetry. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/5a56f2e05080fa4c54895520043f9d9599e46d02).
