@@ -1,0 +1,3 @@
+# Renewal insertion conditional Gram
+
+For arbitrary full-support positive integer delay V, prepend 0^(V-1)1 and trim to L bits. The stationary renewal law is full-support; the adjoint is the conditional deletion of the next renewal block. After n blocks the unknown old tail starts after S_n. The Gram operator of the adjoint is a mixture of nested prefix projections at depth (L-S_n)_+, giving exact singular values sqrt(Pr(S_n<=L-j)) with multiplicity 2^(j-1). Dobrushin is Pr(S_n<L). All delay laws have the same Jordan ranks when mu(1)>0. [Transfer 269](https://github.com/eliottcassidy2000/each-problem/commit/a40d1d8a65b5a6eb98963745705e56600fc4038d).
