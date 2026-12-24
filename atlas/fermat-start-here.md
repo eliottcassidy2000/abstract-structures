@@ -11,6 +11,8 @@ Suggested use: choose a card, copy its carrier, specify the map, and try breakin
 
 ## Recent archive transfer cards
 
+- [Clean route decoder, integral panel and load envelope (S6196–6200)](../abstract-concepts/clean-route-decoder-integral-panel-and-load-envelope.md)
+
 - [Marked degree gluing, period lattice and parallel contacts (S6191–6195)](../abstract-concepts/marked-degree-gluing-period-lattice-and-parallel-contacts.md)
 
 - [Antipodal defects, growing budgets and triangular profinite sieve (S6186–6190)](../abstract-concepts/antipodal-defects-growing-budgets-triangular-profinite-sieve.md)
