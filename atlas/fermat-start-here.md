@@ -11,6 +11,8 @@ Suggested use: choose a card, copy its carrier, specify the map, and try breakin
 
 ## Recent archive transfer cards
 
+- [Component tails, orbit blocks and protected registers](../abstract-concepts/component-tails-orbit-blocks-and-protected-registers.md): second rarity coefficient, spine entropy, signed spectral split, joint flat residue and all-time torsion bank (S6286–S6290).
+
 - [Parity cuts, stabilizers and lifting banks](../abstract-concepts/parity-cut-stabilizer-and-lifting-banks.md): parity cosets, exact packet stabilizers, two-characteristic Smith recovery, branch count and logarithmic torsion certificate (S6281–S6285).
 
 - [Sheet gauges, flow metrics and moment lifts](../abstract-concepts/sheet-gauges-flow-metrics-and-moment-lifts.md): all-pair stress classification, scalar-flow exception, mirror asymptotic, six-coordinate moment band and split-node precision (S6276–S6280).
