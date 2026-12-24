@@ -1,0 +1,5 @@
+# Field/ring geometry and sphere defect (193–194)
+
+[S17](https://github.com/eliottcassidy2000/each-problem/commit/883bae39e22bccf4e2e5b15e95df41f3e622ecc3): odd residue determinant complex is a surface; reduction has degree (m/d)J2(m)/J2(d) and vertex ramification m/d. Finite-field extension instead glues disjoint prime surfaces at vertices, giving a free graph-of-spaces rank. The balanced divisor families p³ and p²qr distinguish class-two versus elementary abelian deck kernels. This retains the ring, not just cardinality.
+[S49](https://github.com/eliottcassidy2000/each-problem/commit/c643d69c264290c32fd3c57a8aa8cee8848af42f): invertible 3x3 matrices have exact quadratic simplex defect spectrum; zero and nonsquare coincide, nonzero square 2(p⁵−p³) smaller. Every next odd-prime target digit has p⁸ lifts. This is metric algebra before imposing the extra sphere condition.
+Bridge: congruence kernel action counts ramified vertex fibers; gradient functional counts smooth matrix fibers. Keep congruence, ramification, and isotropy distinct. No global shtuka or Fermat theorem.
