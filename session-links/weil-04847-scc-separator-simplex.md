@@ -1,0 +1,2 @@
+# SCC separator simplex
+Exact word-counting to conditional geometry: unique K1/C3/R5 SCC order; marks of R5 are uniformly scattered on tile slots conditional on C3 count, leading to a Dirichlet simplex at fixed degree 3^r. Positive-density entropy uses beta³=alpha tau². Distinguish actual merged nonpalindromic counts from all word counts and from uniform labeled tournament ensembles. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/4d0428e4f217b7b243576dede20043dba2740b56).
