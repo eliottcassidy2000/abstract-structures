@@ -1,0 +1,2 @@
+# Rooted defect distance
+The exact reciprocal path residual factors FZEY1 through the pair-defect matrix; for binary digraphs minimum induced witness order is shortest directed distance to a defect endpoint plus two. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/c949f163e99af662cf3c14fc2890b4c653952573).
