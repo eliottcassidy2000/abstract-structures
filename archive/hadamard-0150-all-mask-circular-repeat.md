@@ -1,0 +1,3 @@
+# Two-mode circular repeat compiler
+For circular q=2k+1 tournament, any selected subset can repeat k+1 times while its complement occurs exactly once. A short-gap subset is already a directed cycle. A long gap makes the selected subset a transitive arc with k disjoint return connectors. Unused labels insert without changing multiplicities. This is an exact local-to-global walk dictionary: a marked repetition budget rather than just a marginal.
+https://github.com/eliottcassidy2000/each-problem/commit/9a5bc497e9cb03f3b7974870cc861d0e4fb6c6fe
