@@ -1,0 +1,2 @@
+# Cyclic surface faces ↔ dual bipartization
+Specified cyclic faces are possible iff their induced dual graph is bipartite. On sphere, deleted-face primal edge components must each contain an even number of odd-degree vertices. On genus g, add at most 2g global parity reads. If every vertex odd, at least V/2 noncyclic faces, equality iff selected face/vertex incidence components are spanning unicyclic graphs. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/8e38e398221bdee9d46a0eb4abee555368ef4c02).
