@@ -1,0 +1,5 @@
+# Projective exceptional group as a local transport chart
+
+For the literal Q=[[11,4],[18,7]], B=[[5,2],[8,3]] source clock, R=QB^-1 squares to 5I. Dickson and the explicit commutator trace −6/5 exclude reducible, toric and exceptional projective groups at every p>=7 except11. Thus generic local commutator images are whole SL2; congruence lifting, perfectness and distinct simple factors give their full joint product. The actual exceptional base 8×3×11 has 7680 states; a p=11 S4 projective image and a four-vector parity predicate at3 lift via three explicit even loops B^8,R^20,Q^60. The mixed-prefix bank hits every compatible scalar residue modulo ANY N coprime5, yet exact counts remain O(X^σ) for every σ>.28452465. A local group chart and its arithmetic support must be kept distinct.
+
+[Proof and archive roots](https://github.com/eliottcassidy2000/each-problem/commit/827a048acad0bde1e0ea94e22217459d2114496b).
