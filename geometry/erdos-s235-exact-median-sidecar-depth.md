@@ -1,0 +1,3 @@
+# Sharp sidecar economy on actual route scaffold
+Source S235 6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:SESSION-LOG.md#L45039; [proof and replay](https://github.com/eliottcassidy2000/each-problem/blob/8efc31c3e82cf34e978f9c9fa7dd543a31674f53/lonely-runner/erdos-named-02421-s235-sharp-median-sidecar-read-budget.md).
+Twelve 19-bit route seeds: 220 triples→63 centers; fixed distinguishing bank unique size3. Majority closure 12→70→82; fixed bank size6, five compulsory plus one of three equivalent coordinates. Adaptive worst-case respectively2 and3. Actual singleton-difference witnesses rule out one-error/erasure protection with any no-reread bank. HYP-3057, HYP-3066, HYP-3068. The 82 masks are exactly the pair-projection feasible relation, not certified LRC realizations.
