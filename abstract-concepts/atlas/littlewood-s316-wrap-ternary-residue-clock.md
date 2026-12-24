@@ -1,0 +1,5 @@
+# Exact cyclic-wrap modular period and valuation-one traversal
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/blob/4120eccffc8bd6e202607b2fe804e42f878911e2/chan-pak/littlewood-s316-exact-wrap-ternary-residue-clock.md); [S316](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session316_hinge_and_signed_repairs_20261113/CYCLIC_WRAP.md).
+
+Physical W(T)=C3[T,1,1], Lf(z)=z²f(z)+z(f(z+1)−f(z−1)). On cyclic integer residue vector L²(L²−I)≡0 mod3 (rows 0 mod3 vanish, adjacent unit pair equal after two); odd seed Lf divisible3. E=L²−I; E^j L^t f divisible3^(j+1) for t≥2r−1,j≤r−1; binomial gives universal eventual period divisor 2·3^(r−2) mod3^r. Singleton mod27 cycle6,3,15,21,24,12, E read±9. Shorter-shift lift adds ±3^(r−1), hence exact full period and every valuation-one residue once for all r≥2. Minimal preperiod sharp finite r≤8 only. Roots S315 ray, S313 residue bypass, S312 precision clock, Weil cat-map Smith. Physical repeated strong wrap modular completeness not exact scalar coverage.
