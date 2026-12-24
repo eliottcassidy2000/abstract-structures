@@ -1,0 +1,3 @@
+# Averaged exceptional-divisor weights for a growing grammar
+
+In a bank of affine forms p, S_a p+T_a, the singular series depends on the exceptional prime divisors of S_a T_a. A uniform sieve controls each, then a weighted bank sum controls actual coverage. For aliquot cores the arithmetic split is composite S_a>=sqrt(a), prime S_a=1 and T_a=a+1. Expanding the latter weight over divisors and applying Brun–Titchmarsh removes a worst-case logloglog loss. [Transfer 271](https://github.com/eliottcassidy2000/each-problem/commit/76957a12337cc5528486f688c3576dcfaf534a59). This is a coverage upper bound, not a universal missing-target property.
