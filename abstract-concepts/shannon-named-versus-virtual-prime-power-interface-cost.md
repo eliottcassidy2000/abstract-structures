@@ -1,0 +1,7 @@
+# Named versus virtual prime-power interface cost
+
+Source: [S190 extension](https://github.com/eliottcassidy2000/each-problem/commit/070c07c43b351bdf833087c4b8e76086bd9aa3f6), [original S190](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/00-navigation/S190.md), [Argunov Corollary 6](https://arxiv.org/abs/2611.35291).
+
+For a nonsingular integer observation K and target f modulo p^r, arbitrary integer-linear queries on Kf have optimal worst-case p-digit budget Lr+v_p(det K). Named coordinate reads instead need Lr+sum delta_j, with delta_j the p-integrality denominator depth of K^{-1} e_j. Adaptive zero transcript forces a sublattice of p^r K Z_p^L, since any element outside K can be multiplied until first entry, which then contradicts output zero modulo p. Smith queries attain the virtual minimum; individually priced raw queries attain the physical minimum.
+
+Planar matching seams with k ports have rank-depth count ((2I+A_(2p^a-2))^k)_00-2^k, A the path adjacency; upstream Smith factors from Dyck heights. Extra precision jumps at k=4p^a-2. At k=10 and p=3 one transformed extra digit becomes 15 raw extras. Links: S186 tetrahedral twin contact receiver, S188 square-sum reflection skeleton, S190 Walsh loss and degree-pairing gluing; common optimal-cut budget in absolute arithmetic is motivation, not proof. Formal profile recovery, not universal physical graph realization or Hamiltonicity.
