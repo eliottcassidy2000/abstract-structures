@@ -15,3 +15,5 @@ Suggested use: choose a card, copy its carrier, specify the map, and try breakin
 - [Renewable gates and shared resultant](../abstract-concepts/renewal-gates-and-shared-resultant.md): tight port population, growing internal depth, renewable parity and incompatible shared precision.
 
 - [Rotation pins, diagonal arrangements and global image](../abstract-concepts/rotation-pins-diagonal-arrangements-and-global-image.md): exact selective stabilizer repair, real equality-block topology, parity-conditioned mass and complete formal cut fibers.
+
+- [Marked energy, repeated glue and raw exclusion](../abstract-concepts/marked-energy-glue-and-raw-exclusion.md): named seam rarity, self-dual code support, coupled second chaos, exact forest energy and raw Collatz spacing.
