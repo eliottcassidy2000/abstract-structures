@@ -1,0 +1,5 @@
+# Eulerian Hamming shell and the two fluctuation clocks
+
+[S16 archive](https://github.com/eliottcassidy2000/math/commit/3e8cdb4042cc2a2fbccace8e4293298cd6144361); [proof](https://github.com/eliottcassidy2000/each-problem/commit/91203856a1ee4da3c48898a5c760cec791e1548f).
+
+Full labelled tournament cube, backward bits against fixed order: C(N,k) mean H = [z^k] Eulerian_n(z)(1+z)^(N-n+1). Exact strict LC by Newton; two shells around center tie when N odd. Independent bias does not replicate fixed weight: the finite-population correction exp(-(mu-p)^2/[p(1-p)]) records the mismatch between path-descent density and whole-cube edge density. Near center shell-mean width n^(3/2), vs weight fluctuations n; limiting profile exp(-4a²/3) for p=1/2+a/sqrt(n). Central relative enhancement 2/(3n). Fixed Hamilton path charts, cut quotients, score-conditioned shells are different carriers. Connections: Eulerian/descents, Gaussian fluctuations, hypergeometric transfer, marked run entropy, Rule90 fair-bit conditioning.
