@@ -1,0 +1,4 @@
+## Same histogram, different literal values
+Four-coin Welter and XOR values have identical histograms at every deepest collision stratum. Their correction is one contiguous bit interval and equality probability tends to 1/7. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/a602aacaee1f5f190582f4a3e8a49e6416dda4e4).
+## Uniform remainder and forced local signs
+All Paley flip sets of k<=K with q>16K²+4K are geodesic in the merged quotient, by separation of Pfaffian intervals. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/9efffd32c2e774c69f373fa1c5a79f5261262628). Negative Pollock forced zero punctures form an anchored path constraint graph and exact fully forced run language. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/e9d47a37b3ffdf5e075ad51ffe0c6ad3fb126f0f).
