@@ -1,0 +1,3 @@
+# Strong gadget canonical cancellation
+https://github.com/eliottcassidy2000/each-problem/commit/7fe378a779208f6ab5313a8179adb28150667deb
+Known root t forces old root a to be the unique sink of induced N+(t). Least module closure of {t} plus all other outneighbors must equal any strong gadget, because omitted internal vertices would all beat closure. Canonical O(N²) peel; unique maximal strong-graft history, nonstrong gadgets outside scope.
