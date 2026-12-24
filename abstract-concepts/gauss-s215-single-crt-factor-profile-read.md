@@ -1,0 +1,3 @@
+# Single CRT factor read of a finite compositional alphabet
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/bae109ab41089200ca24c2560f1c95a839fb29ff). Factor finite seed polynomial bank into monic irreducibles. Schur supplies a prime root per factor outside pairwise resultants and discriminants; CRT puts exact valuation one at each named prime, making a single positive evaluation recover every exponent of any product, irrespective of length. An actual finite cap bank recovers the evaluation. For all tournament seeds through order five, only eight named factors; H(B) and H(C3[1,B,1]) suffice for complete profile, and J=3 is the least universal one-evaluation index. This reconstructs products not letter order; no general Chan–Pak coverage.
