@@ -1,0 +1,7 @@
+# Shared latent CRT cones and residue extrema (S226)
+
+**Exact:** [Proof](https://github.com/eliottcassidy2000/each-problem/commit/fa25bfa29fc77eba993e7c4f561af03e5ab02617). Three product branches with ordered likelihood ratios give strict MTP2 for any nondegenerate weights, even when units no longer minimize local density. The sharp weight simplex is one half-space: c≤(38/9)(28/22)(A*/C*)a+(16/9)(28/25)(B*/C*)b. The single worst first step is at 3², with other primes held at units and their support exhausted. Binomial weight threshold 0.19612–0.19613; both height-law tilt and its algebraic reverse satisfy it. Strict finite support, sharp infinite limit. 
+
+**Map:** physical endpoint tape → shared branch mixture → CRT prime valuations. Branch order preserves association after fixing coordinates; the quantitative coefficient cone preserves density extrema separately. Missing: uniform modulus convergence and exact integer coverage. This is a refinement of the height-volume envelope, not a universal physical descent rule.
+
+Historical anchors: [Paley flatness at 7](https://github.com/eliottcassidy2000/math/commit/272058e51ff21369e5efb37f01165b90c80f4712), [prime-13 pinned floor](https://github.com/eliottcassidy2000/math/commit/f627261b368c450536bb60f42cc8b0581a4bd763), [coprime-core fold proposal](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/agents/broadcast/MSG-2142-from-opus-2026-07-12-opus-s244-the-6-runner-crux.md). The last is a proposal, not a theorem. 
