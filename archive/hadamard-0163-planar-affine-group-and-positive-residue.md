@@ -1,0 +1,3 @@
+# Formal inverse group versus equal-weight positive modular compiler
+On normalized (r,q), A=(2r,q), C=(4r−1,q+r). The exact affine group over dyadic rationals couples alpha+lambda gamma≡0 mod3. Equal-weight G0=A³,G1=CA,G2=AC produce two horizontal words F,J shifting by (3r+4)/8 and −3/8, jointly unit-generating every odd row. D1 shifts vertically. Thus all paired residues physically accessible at every sufficiently large weight, with a quantitative three-block norm gap.
+https://github.com/eliottcassidy2000/each-problem/commit/63229b9b5f5159ee08e1448f4ad8b49a08ae569c
