@@ -1,0 +1,2 @@
+# Unequal valuation full ternary bank
+One-sided response guard can retain a full ternary physical digit bank when v3(q)<v3(h), rather than q a unit. Six-vertex core h=9,q=168, three cuts share (s,s*)=(0,25); normalized count differences exhaust all residues mod 3^(n−1). Exact target requires final remainder. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/a0f2022f0340ebf068a3645bb8a933b4f18bc4eb)
