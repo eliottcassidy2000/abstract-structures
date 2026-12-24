@@ -1,0 +1,10 @@
+# Two-ended marked invariants, reset profiles and arithmetic lift
+
+Connects the existing [equal-window parity clock](../concepts/marked-interval-union/equal-window-parity-clock.md) to the four sequential archive extensions. Its periodic savings apply only after the physical interval support is fixed. The same separation appears in three arithmetic charts:
+
+- [6060](https://github.com/eliottcassidy2000/each-problem/commit/a5e5830d49ae332a4d2b9c8d85088b9d3a48b570): dyadic prefix and ternary suffix read opposite ends of a legal packet word; joint incidence rank is the power of two corresponding to the actual overlap. Independent end residues cannot substitute for the actual common integer.
+- [6061](https://github.com/eliottcassidy2000/each-problem/commit/d6746d161dbc6b8907a989a248dcaa3b2334e960): a one-direction Singer repair has minimum degree d-1 because the odd permutation sign reads the top Boolean coefficient. The rank of a modification and its degree are distinct resources.
+- [6062](https://github.com/eliottcassidy2000/each-problem/commit/d2482d8dc2f0a69764437da996c122f8165e75c0): first unwrap the sparse slope register using a genuine uniform curvature bound, then unwrap the dense area-bit register; a half-turn alias survives small second differences without the extra mark.
+- [6063](https://github.com/eliottcassidy2000/each-problem/commit/2e94dad476315ef80c2372d8321e174c352d4d21): a bounded physical reset code has exponential mixing modulo every fixed modulus coprime to 9 yet zero density on the full integer rail. A primitive finite quotient does not certify arbitrarily prescribed words.
+
+General rule: local overlap separation, preservation of a witness under reset, and coverage in the unbounded ambient space need independent proofs. The quartet of examples establishes exact restricted mechanisms, not general Collatz/RH/Chan–Pak.
