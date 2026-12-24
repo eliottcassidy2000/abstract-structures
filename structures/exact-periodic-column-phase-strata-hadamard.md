@@ -1,0 +1,2 @@
+# Exact periodic column strata
+A companion on a protected rational grid can differ only in columns constant across every D-block. Each marked subset S and residue fiber gives a disjoint exact occupancy family; complement columns independently nonconstant. Dimension δ(1−e_k/D), where e_k is first support size yielding EXACT fiber k. Anchor counts are size biased. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/b4627a762dbc637ba37defb380db8b54626c3ef8).
