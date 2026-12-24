@@ -1,0 +1,5 @@
+# Seven-site anti-holes: corrected perfectness threshold
+
+[Opus S7](https://github.com/eliottcassidy2000/math/commit/f3a02a719c899c5d52ea60c684c5944133a95fee); [proof](https://github.com/eliottcassidy2000/each-problem/commit/f23756e42a1935cf0a35dd77f68c7a35aa9ddfe2).
+
+Perfectness of full odd-cycle conflict graph fails first at n7, not n8. Long cycles universal through7, compatibility induced in KG(7,3). Exact induced odd-cycle shapes C7,C9,C13; C13 nonorientable due inconsistent triangle sign triple, C11 absent. C7 from named cyclic order of missing labels, forced +2,+3 arcs; exactly 720 double-witness boards, one cyclic interval class, and 90720 single. C9 distinct shape, 13440 completions, no overlap. 104880 of 2²¹ labelled seven-tournaments (23 classes) imperfect. Bridges: Kneser odd graph and Moore parity; triangle hypergraph retraction; literal cyclic labels; odd holes vs antiholes; Fano/interval contrast; finite orientation compatibility. Does not change claw-free threshold n9 or imply general OCF/root claims.
