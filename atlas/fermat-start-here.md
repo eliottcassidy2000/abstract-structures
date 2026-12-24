@@ -11,6 +11,8 @@ Suggested use: choose a card, copy its carrier, specify the map, and try breakin
 
 ## Recent archive transfer cards
 
+- [Signed coloring, cut banks and tomography](../abstract-concepts/signed-coloring-cut-banks-and-tomography.md): multi-grid three-color criterion, eight-cut Fano, tree products, signed Hecke imbalance, wedge noise distance (S6391–S6395); checkerboard bank and 136-square Moore chart supplements.
+
 - [Three-sheet moments, regulator and defect spectrum](../abstract-concepts/three-sheet-moments-regulator-and-defect-spectrum.md): monodromy, split trace, height leading constant, 24-square conditional bound, cubic Thue reduction and multipoint energy (S6386–S6390).
 
 - [Critical tails, blue orbits and local prime barriers](../abstract-concepts/critical-tails-blue-orbits-and-local-prime-barriers.md): perpetuity tail, primitive necklace, totient sieve, seven-lane gcd, horizontal cubic (S6381–S6385); signed reflection and nondyadic return supplements.
