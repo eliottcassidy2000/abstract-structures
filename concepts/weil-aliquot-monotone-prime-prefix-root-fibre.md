@@ -1,0 +1,3 @@
+# Monotone prime-prefix root fibre
+
+Carrier: sorted prime factorization, exact pair A=s(C), B=σ(C). Appending prime q∤C with exponent k gives F_(k+1)=qF_k+B. Nonfinal prime and exponent choices are bounded by a minimal legal later factor; the last factor is a unique monotone integer root (or affine inverse at k=1). Exact complete seventh perfect number fibre {137438691328}, refuting HYP-9415/HYP-9417. Also odd prime power occurs only as 25→6 among all even perfect targets. https://github.com/eliottcassidy2000/each-problem/commit/3a38d2a11d2ece8e9819a8570242d8b7531296ad. This is an exhaustive finite inverse search, not a polynomial-time asymptotic claim.
