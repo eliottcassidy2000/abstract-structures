@@ -1,0 +1,2 @@
+# Newton support graph matching dividend
+A grade j, degree d Newton coefficient counts j-edge graphs covering d labels. The Hurwitz inverse combines disjoint decorated chunks; at least max(0,2d−3j) matching edges force an odd-double-factorial orbit dividend even after weighted convolution. Improved prime-power tail slope floor(3r/2) at p3, (2−2/p)r at p≥5, plus Wieferich base n≥r. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/3e13ff93cb4c2c454fce1575b105012889d19e3e).
