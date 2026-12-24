@@ -1,0 +1,3 @@
+# Polar derivative preserves the independent-tip zero-free disk
+
+For degree at most six, G+(1-z)G'/7 preserves exterior zeros relative to any centered disk of radius >=1. An elementary inversion of the exterior gives a convex disk, and the putative zero would force a forbidden convex combination. Actual correlated additions do not have that operator. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/a78ad28dd2eabfa75375994a165dd190b12746da).
