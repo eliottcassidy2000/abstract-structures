@@ -1,0 +1,2 @@
+# Hurwitz mutation tree
+All positive solutions of sum squares=product descend to (2,2,2,2). Labelled graph 4-regular tree, sorted orbit one double-coordinate spine and full ternary descendants. Exact mod8 register is nonbacktracking walk on four-cube; Walsh tail rational with leading parity and sqrt3 secondary roots. https://github.com/eliottcassidy2000/each-problem/commit/e9c0b49aa3a6eea77ac4026c3b34654de781ff91
