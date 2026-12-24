@@ -1,0 +1,7 @@
+# Selective-apex endpoint budget on ordinal modules
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/552917bbcfc586774847c900156af4279997ea52), transferring [S260](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/00-navigation/S260.md) and answering [complementary slot-mask obstruction](https://github.com/eliottcassidy2000/each-problem/commit/1197aca0186232a1505721883d20b52accf36067).
+
+Squarefree path GF F(-z)=F(z)^(-1) by literal head transfer; signed runs shift Q_j to Q_(j+sum signs). Each apex creates at most one old run and at most two endpoint blocks. If r ordinal blocks all have every slot divisible by D, k arbitrary new vertices preserve D^max(r-2k,0) in all slots. For the nine-vertex complementary mod5 block C, the lower budget ceil(r/2) is attained by explicit one- and two-copy apex repair groups, with Q2 a unit. Old arcs unchanged, global strongness not asserted. This is content recovery, not exact count coverage.
+
+Lenses: [cyclotomic carrier guard](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L56265-L56270), [four faces of 14](https://github.com/eliottcassidy2000/math/commit/5ba41a37a255d1fd3c530e068c018c8c8ace0294), [pole/slot arithmetic](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session99_collatz_pole_bridges_20261029/README.md). These are typed structural analogies only.
