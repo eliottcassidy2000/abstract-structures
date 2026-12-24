@@ -1,0 +1,9 @@
+# Cyclic drift as signed defect Green energy
+
+**Exact** for the archived one-apex binary suffix recurrence. [Proof and 131,038 checks](https://github.com/eliottcassidy2000/each-problem/commit/002930ba6f33280bbe3283ffcb2abd5578cb01a4). A mixed period of length k has a strictly positive affine drift beyond its exponential clock. Minimum occurs on two balanced complementary runs and equals (2^floor(k/2)+2^ceil(k/2)−2)/(2^k−1). Maximum occurs for alternating words (k/3), or one doubled contact at odd k (k/3−4/9+1/[9(2^k−1)]). At even k the unique next stratum has a triple run, with loss 5/6−1/[2(2^k−1)].
+
+**Mechanism:** retain t_i=(s_i+s_(i+1))/2 as signed same-neighbor defects. Loss from k/3 is d/2 minus 1/18 of their cyclic Green pairing with kernel (2^(−l)+2^(−(k−l)))/(1−2^(−k)). Its spectral multiplier lies between 1/3 and 13/27, hence exact stability in d. Two defects interact via their actual separation and relative sign.
+
+**Limits:** no assertion about arbitrary tournament gluing or variable-length words; positivity alone does not bound first-coordinate coverage. [S236 offsets](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session236_chanpak_offsets_orbits_20261109/offsets/PROOF.md) and THM-4882 have priority for the positivity/periodic recurrence. [Peer resolution transfer](https://github.com/eliottcassidy2000/math/commit/80be761ca396ed895ff18141fadae231465a35cb) retains the same prefix state in a different sampling problem.
+
+**Cross-map:** [transition-orbit register](https://github.com/eliottcassidy2000/math/commit/091760260890be674440fa961bd16d97aa010cf9), [skip-and-patch extremizers](https://github.com/eliottcassidy2000/math/commit/226372b784c4ff8a9807142835ea036ed7ae36ba), [guarded harmonic coordinates](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session44_guarded_native_moves_20261023/README.md).
