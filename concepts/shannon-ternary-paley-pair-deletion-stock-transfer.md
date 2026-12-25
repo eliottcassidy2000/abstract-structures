@@ -1,0 +1,3 @@
+# Ternary Paley pair-deletion stock transfer
+
+[Proof and exact recurrence](https://github.com/eliottcassidy2000/each-problem/commit/de92765b8fa920d51852542606618eddc0f12f0f). Named unordered pair depth j under lex wreath action; c_(N−2)=N(p−1)/2 Σ p^(e−j−1)h_j. On C3[A,B,C], ordered path cover stock P_k is coefficient contraction of L^k, L=(x+y+z+xy+yz+zx+3xyz)/(1−xyz). Hamilton cycles Σ_r P_r(A)P_r(B)P_r(C)/r. Polynomial-size arithmetic recurrence computes intact/single/two-deleted types; replay through N81. Marked p-Sylow divisibility and finite extra depth valuations separate from total H. Typed link to +2 module grammar: actual nontransitive stocks, no constant-response proof.
