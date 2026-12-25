@@ -1,0 +1,16 @@
+# Cauchy chronological transfer crosswalk 641–650
+
+Verified on each-problem/main Dec 25, 2026: 650/5,413 consecutive historical sessions, original S163 anchor preserved. Proofs and scoped certificates only.
+
+- 641 [proof](https://github.com/eliottcassidy2000/each-problem/commit/0372e375a69ac5c524e799e3ecc76759fc31e22c): Canonical odd carousel quotient, opposing module gap weights; regular GLMY projection/section via a single rotation prism gives all higher groups zero when H1 nonzero. Distinct paths excluded.
+- 642 [proof](https://github.com/eliottcassidy2000/each-problem/commit/8d1998f6f60bd6f792758e4e3fcbe7b9f82487ee): Complete eight-site H1-positive distinct-path census: 116 only H1, two additional H4, one additional H5 over Q,F2,F3; exact unit forbidden pivots and Euler certificates.
+- 643 [proof](https://github.com/eliottcassidy2000/each-problem/commit/c73a799fc3a329f409a76b13b5e4cc97c640f77e): Signed succession run law and uniform first factorial generating correction. No-unit-descent conditional law Poisson(1)+Bernoulli(1/n), weighted law Poisson(2)+Bernoulli(2/(n+1)), TV error O(n^-2). W(28) exact.
+- 644 [proof](https://github.com/eliottcassidy2000/each-problem/commit/26276fe77ac8f002a4110cabb3a379d2f9b0a8ba): Near-transitive Perron root grows n/(2log n), not n/3. Lambert W inversion with half-unit and inverse-radius corrections; spectators contribute zero eigenvalues.
+- 645 [proof](https://github.com/eliottcassidy2000/each-problem/commit/cc695df94c12b7a6c071fbdcb1d423454c516fcf): Two returns with shared tail: full cycle polynomial; Hamilton crossover halfway, Perron crossover near three quarters minus a square-root shift. Opposed physical gradients on roughly one quarter of contacts.
+- 646 [proof](https://github.com/eliottcassidy2000/each-problem/commit/29cb3c2a9ff9777553ee33c1031b0a2d4b4af705): Four actual rational Cayley orbit points; exact Smith invariants 1,5,50,750 for every degree cap >=4 and principal integer ambiguity ideal. Physical collision not established.
+- 647 [proof](https://github.com/eliottcassidy2000/each-problem/commit/85ac55b05e63ce8180cf2886b02b41dc05116b12): Integral Cayley matrix orbit iff unimodular and both I±A cokernels elementary 2-groups. Full transfer integral only fugacity ±1; complete GL2 trace/congruence cases.
+- 648 [proof](https://github.com/eliottcassidy2000/each-problem/commit/29c65b2c35c1742943a46d6fcf3743ce6edb8efc): Named path delete/reinsert graph of near-transitive board = hypercube plus a node joined to opposite corners; exact graph metric, bipartition and spanning-tree seam law.
+- 649 [proof](https://github.com/eliottcassidy2000/each-problem/commit/5e830a76a0c6a3d4b4ce9a045372fae7f79eb744): Diagonal Cayley dihedral action on projective odd composite windows; exact size 2,4,8 orbit inventory from local quadratic characters and prime-power orbit fibers.
+- 650 [proof](https://github.com/eliottcassidy2000/each-problem/commit/e43d6dff678fad97580629588b2ab2073b808d1a): Exact spectral phase parameterization and distinct area/relative Perron maxima at x≈6.088 and x≈1.262; additive gap supremum 1/2. Correct negative discriminant regime.
+
+Unrestricted Gilbreath, Collatz, Moore57, Fermat-prime finitude and Chan–Pak remain open.
