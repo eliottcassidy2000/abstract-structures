@@ -1,0 +1,3 @@
+# F6 three-moment coset compensation
+
+[Proof, explicit 64-root zero set and exact replay](https://github.com/eliottcassidy2000/each-problem/commit/b2899b66c5f786fb47cf6a851f3d7eb5cc94a4bf). Index320, palette 0,-255b,b. Singleton t=-256, full five-coset, 29 disjoint antipodal pairs. Exact pair square-sum -32896 gives zero moments 0,1,2, and leaves third nonzero; degree 317(q-1)/320=66649667360932. Four disjoint banks 7,7,7,8 allow exact split search. Structural limitation: odd moment t³ is invariant in this family. Typed links: previous 256-coset Smith chart, named finite moment register, even/odd resolvent fold, Collatz marked carry bank (candidate transfer only), not an unconditional prime cutoff.
