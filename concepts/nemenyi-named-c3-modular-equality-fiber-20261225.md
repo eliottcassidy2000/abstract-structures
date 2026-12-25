@@ -1,0 +1,2 @@
+# Named cyclic-triple equality fiber
+The 2004 Boussaïri–Ille–Lopez–Thomassé theorem identifies equality of named C3 masks with successive module reversals. The weighted run-reversal bijection gives equality of all induced H/W registers and named noncommuting Rédei–Berge data. The strong-module tree yields exact fiber product of factorials of linear quotient sizes and two per prime node. [Proof and primary paper](https://github.com/eliottcassidy2000/each-problem/commit/99df7ed63570f14487523d3a9098f55e11de5e67).
