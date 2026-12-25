@@ -1,0 +1,2 @@
+# Anti-orbital cancellation
+For odd-order tournaments, anti-isomorphisms act by -1 on the signed off-diagonal endpoint transfer register and by +1 on the diagonal. Aut-stable pair orbit under converse must therefore have zero off diagonal. Abelian Cayley inversion about a+b is an explicit partner on any fixed pair. Vertex transitivity makes diagonal uniform but by itself does not imply equal off-diagonal values. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/ed79ae0184bd86d8701f864ee9f8649988c31974).
