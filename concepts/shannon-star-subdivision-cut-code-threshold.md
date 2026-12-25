@@ -1,0 +1,5 @@
+# Star-subdivision cut code threshold
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/6191200c65467f1d179f9134abd5b23c7b7a9077). With d direct spokes and each leaf pair joined by a fresh length-three path, minimize the worst edge-defect probability over random cuts. Exchangeable spoke-defect count M compresses exactly to its mean and E[M(d−M)]. Optimal distribution lives on adjacent integer counts. Threshold 1/5 exactly at d≤5 (d≥2); d=6 gives 13/63. Limit (5−√17)/4<2/9. Stronger 4/5 cut code fails but 7/9 code and published high-density bound imply Erdős 23 for all homomorphic preimages.
+
+Typed links: named spoke defects → pairwise disjoint events at equality; exchangeable labels → adjacent integer moment interpolation; endpoint signs → odd path repair; weaker code plus density split → sufficient class. [Archive source](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/erdos23_session_synthesis_20261130/PACKING.md). No unrestricted conclusion.
