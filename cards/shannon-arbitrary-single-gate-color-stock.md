@@ -1,0 +1,2 @@
+# Arbitrary fiber single-in-neighbor gate
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/58faa2d8e85e9be084b0b79ce690118d5eda3ca1). For nonempty fiber B, H(A[B])=cH(B)+(s/2)W₂(B); at general q, W_q(A[B])=(Q_q−E_q)W_q(B)+[(O_q+E_q)W_(q+1)(B)+(E_q−O_q)W_(q−1)(B)]/2. Typed links: named run, parity filter, ordered color stock, affine dyadic ray. Six consecutive odds 41·2^(r+5)−11 through −1 are strong; the −5 slot uses a nontransitive fiber. Fixed-ray sparsity remains.
