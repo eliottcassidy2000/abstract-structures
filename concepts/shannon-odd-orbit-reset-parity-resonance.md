@@ -1,0 +1,3 @@
+# Odd orbit reset parity resonance
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/32f3f11b8721cf8e1a40ece82e4f5b5ec388c48a). The k-state run automaton at signed fugacity -1 has characteristic (t^(k+1)-(-1)^(k+1))/(t+1), so its trace at odd orbit length ell is 1-(k+1)1[k+1|ell]. Uniform odd-word conditioning leaves critical rare-run exponent unchanged for ell>=k+2; at ell=k+1 odd the exponent disappears. Exact link: paired inversion orbit and cyclic Jacobsthal clock. Contrast: central reflected orbit is open, not periodic. Conditional transfer to physical Collatz histories requires establishing their distribution; no descent theorem.
