@@ -11,6 +11,8 @@ Suggested use: choose a card, copy its carrier, specify the map, and try breakin
 
 ## Recent archive transfer cards
 
+- [Chern rank, complementary spectra and signed carries](../abstract-concepts/chern-rank-complementary-spectra-signed-carries.md): sphere-band rank, matching complement, signed annihilation, robust multiplicity, arbitrary carry and two lag clocks.
+
 - [Spectral shells, marked conjugation and bounded-gain inverse](../abstract-concepts/spectral-shells-mark-conjugation-and-gain-inverse.md): Lee dual frequency, supportwise spread union, three-layer Paley trace, final two Fourier increments, eight-case apex inverse, Burnside next shell.
 
 - [Frobenius ports, quotient stabilizers and period fences](../abstract-concepts/frobenius-ports-quotient-stabilizers-and-period-fences.md): CM cyclic kernel scalar, cyclotomic resultant, maximal decoration gap, dihedral quotient clock, large-parameter dyadic period bound.
