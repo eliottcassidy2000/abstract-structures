@@ -10,6 +10,7 @@
 Suggested use: choose a card, copy its carrier, specify the map, and try breaking the map before importing a theorem that needs it.
 
 ## Recent archive transfer cards
+- [Delayed moment and canonical stock allocation](../abstract-concepts/delayed-moment-and-canonical-stock-allocation.md): eight-entry delayed Collatz separator, entropy-sensitive sparse bank, higher prime dial, ray-density obstruction, and mixed physical tournament stock.
 - [Physical root and divisor credit](../abstract-concepts/physical-root-and-divisor-credit.md): sharp rotating mod-four core, exact pair divisor decoder, local cubic count, two-parameter anchor density, and aggregate cooling.
 - [Primitive factor and polar radical compiler](../abstract-concepts/primitive-factor-and-polar-radical-compiler.md): exact one-return minimum stock, parity obstruction, reverse rail covering order, and quadratic height cost.
 - [First mismatch and exact observer budget](../abstract-concepts/first-mismatch-and-exact-observer-budget.md): exact sevenfold rail saturation, robust port decoder, middle-layer circuit and three-probe square obstruction.
