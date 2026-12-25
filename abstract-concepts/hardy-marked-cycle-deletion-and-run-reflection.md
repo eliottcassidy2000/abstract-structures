@@ -1,0 +1,3 @@
+# Marked deletion and run reflection
+
+The [cycle-rich deletion classification](https://github.com/eliottcassidy2000/each-problem/commit/b8511da7e224a5d9c905ba6b25b6279631bc72ea) uses SCCs and cycle extension. The [minimum-triangle chain count](https://github.com/eliottcassidy2000/each-problem/commit/efe8f9cbd39533ff97df29b035d6af0683a6cc31) retains named gap interiors; deleting a shared chain endpoint can erase adjacent coverage. The [marked run palindrome](https://github.com/eliottcassidy2000/each-problem/commit/c933dc5c2ff4d3aad33151240bbd8715770cfbbb) instead has disjoint vertex segments and independent reversal operations, yielding exact conditional symmetries and a sharp root multiplicity. The distinction is shared endpoints versus disjoint blocks.
