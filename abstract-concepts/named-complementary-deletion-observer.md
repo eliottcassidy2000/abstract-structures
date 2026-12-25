@@ -1,0 +1,3 @@
+# Named complementary deletion observer
+
+For a skew conference matrix, a large complementary Pfaffian is determined by the small removed principal minor via Jacobi's identity. With a marked source, the three-deletion magnitudes read named cyclic triples exactly; forgetting names leaves a fixed histogram. [Proof and 701 checks](https://github.com/eliottcassidy2000/each-problem/commit/a07714ce05bde8d1cee99adf21634be08a62bb64). The complementary [relative star incidence lattice](https://github.com/eliottcassidy2000/each-problem/commit/72f5aa4d3a5b3887892667b3887169b67b47374c) is a different observer: it computes an actual free relative homology class, not a determinant proxy.
