@@ -1,0 +1,3 @@
+# Multi-stride Euclidean tape merger
+
+[Proof and replay](https://github.com/eliottcassidy2000/each-problem/commit/ccd800c0f83e36931106b42fb1d4f671a1a74da2). Binary difference tapes D_a,D_b, a=q b+r: R(i)=D_a(i)−Σ_{j<q}D_b(i+r+jb), exact D_r. Euclid to gcd g, reject nonzero zero-stride or out-of-alphabet remainder; final cyclic alternating signs are necessary and sufficient for simultaneous bank. Common period t preserved; F(T)=2^(c0 gcd(g,T)/gcd(g,t)) if t|T, else 0. Rational strips reduce to (10^g−1)x; g original digits certify membership, zero-lane count is exact decoding budget. Typed analogy: paired orbit caps, shared phase CRT, physical Collatz and Chan–Pak contact tapes only if equations realized.
