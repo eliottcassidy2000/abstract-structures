@@ -1,0 +1,7 @@
+# Primary projections, endpoint decks and subdegrees
+
+A local recurrence with unit eliminations gives exact primary Smith exponents rather than just their sum ([three-branch panel](https://github.com/eliottcassidy2000/each-problem/commit/ec5da5a6d3be6b7dcae8d4241c71d29540699aa0)). Complete primary projection may still be nonlocal ([Rule150 stencil](https://github.com/eliottcassidy2000/each-problem/commit/ad0f869b4b2fe2f231affd295955fd429dc04c2f)).
+
+A literal endpoint deck gives a three-term triangular transform of disjoint path covers, invertible from consecutive counts ([spacer proof](https://github.com/eliottcassidy2000/each-problem/commit/075f8579528fe3b81e0cb5ed82afd9b1e903ef8d)). Both-end parity plus total count does not determine first drop ([counterexample](https://github.com/eliottcassidy2000/each-problem/commit/673f239bbcc12bfaf0cb62ce9d117f667c2fb323)); retain the minimum prefix.
+
+Other gauges: [marked shore swap conjugacy](https://github.com/eliottcassidy2000/each-problem/commit/025b2549bb1e3dfa7150ee45b8a2baf9f0650de6) distinguishes four classes sharing one cycle type; [functional selector nullity](https://github.com/eliottcassidy2000/each-problem/commit/47df34b9781d54effb3f4af9b721da83aac105ae) sees all weak components; [primitive transport subdegrees](https://github.com/eliottcassidy2000/each-problem/commit/ea342cb2115f06898cdf9861de8edb6b766e408a) forces fifth-power augmentation polynomials and rank at most 12, conditional on Moore57. These are proof tools and restricted obstructions, not global conclusions.
