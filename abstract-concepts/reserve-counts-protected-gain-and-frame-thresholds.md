@@ -1,0 +1,7 @@
+# Reserve counts, protected gains and frame thresholds
+
+An untouched exchangeable reserve buys an adaptive bit budget only when its conditional count mixture is close to the fair count law; exact hypergeometric projection gives the worst-case distance. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/51d4f9a559d6585f69758919ae2a890624a91eda).
+
+A protected off-apex gain B identifies a dyadic width by disjoint intervals and recovers every suffix digit; [gain decoder](https://github.com/eliottcassidy2000/each-problem/commit/b92384b109d6c146614a015e8876eb14c72b19cf), not a lower-height inverse or global Chan–Pak proof.
+
+A [first-threshold panel](https://github.com/eliottcassidy2000/each-problem/commit/ee5120aa3c65d526d541b970f2a4b8ad56138144) ties rank loss to connected/bipartite components; [angle budgets](https://github.com/eliottcassidy2000/each-problem/commit/001b6f2b10d8e2cc657f74776a9e275b20dbe8b4) price homology, [rounding tolerance](https://github.com/eliottcassidy2000/each-problem/commit/b7d735bd4e7c6d573f4769374e8454b80708cad8) makes the missing interval quantitative, and [primitive-frequency cosets](https://github.com/eliottcassidy2000/each-problem/commit/87ef50a52f8596822035b447dfbe7c73b1f544f9) count the hidden switches. All conditional or restricted as indicated.
