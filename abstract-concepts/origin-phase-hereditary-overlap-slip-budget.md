@@ -1,0 +1,9 @@
+# Origin phase, hereditary overlap and actual slip budgets
+
+- [S6576](https://github.com/eliottcassidy2000/each-problem/commit/007b5735cf58f449500b099411e24d4e0c2d58c7): prime origin-marked circulant fiber contains exactly the primitive period length ℓ, including both rotate and complement-rotate, with parity census from cyclic disagreements.
+- [S6577](https://github.com/eliottcassidy2000/each-problem/commit/da806e378b5f5c9c6655e968c1cf70f28f824472): inverse history words have normalized overlap 1,1/2,0 depending on ternary depth; triple intersection can vanish despite identical pair overlaps. One named word plus a terminal bit recovers full optimal root memory.
+- [S6578](https://github.com/eliottcassidy2000/each-problem/commit/c7ebb6e7e9ae90d3f485c5a98e9bb21fc348d2bc): pooled last-odd transfer produces a stronger stationary blind-mass exponential bound 0.509^a, without assuming independence of successive residue arguments.
+- [S6579](https://github.com/eliottcassidy2000/each-problem/commit/e3244620066fb33c8058d3699b60b2e198f8f223): actual intercept and distinct odd sites constrain each other; never-crossing slip clock must exceed the tighter occupancy cap, and any K-slip coefficient-active prefix has seed-linear horizon for fixed K.
+- [S6580](https://github.com/eliottcassidy2000/each-problem/commit/b866bbe3955c010c609df93850d1d769d497d1a8): exact repeat budget of a fixed parity word from valuation of the signed affine fixed-point numerator, with physical positive start/height bound.
+
+The finite-state compression and stationary law are distinct from actual integer descent. A phase observer can forget an actual parity bit, a probability estimate can overlook a named witness, and a tight periodic prefix need not describe arbitrary future itineraries. Next: test separated mixed bridges and true residue/carry interactions rather than using stationary mean as a termination rank.
