@@ -1,0 +1,7 @@
+# Cyclic successor highway and signed wraps
+
+Affine block word -> prefix/suffix split -> cyclic successor: exact minimal physical address after a fixed number of blocks; [seven-block certificate](https://github.com/eliottcassidy2000/each-problem/commit/048ab3c89cca4a2aa9c378a3e4521617aa398f40). Store 66^3 suffixes while streaming 66^4 prefixes. Finite minima still move to infinity and no positive infinite trajectory follows.
+
+Strong wrap of a fixed founder with ordinal transitive padding has exact Q2 expression and any dyadic successes at m,n with n>m>=2 satisfy n-m>=2^(m-1). [Proof](https://github.com/eliottcassidy2000/each-problem/commit/b5e6c8a80ff30a695a061d8f9d617f512b13da0d). A new parameterized reservoir requires more freedom.
+
+Other carriers: [degree-four rational three-puncture collision](https://github.com/eliottcassidy2000/each-problem/commit/d33aa2e382ebed35a3ec160f2fad2f7cb1fa33a1), [two-square Pollock gap](https://github.com/eliottcassidy2000/each-problem/commit/fd1924d9f8169b988b2c05287ba7c917136c7a41), [minimal one-tag decimal FRACTRAN loop](https://github.com/eliottcassidy2000/each-problem/commit/b68b53908b70a21b7c4bc572993ac9e60eb78b44), [prime-defect midpoint ambiguity](https://github.com/eliottcassidy2000/each-problem/commit/787ae3e3d82a4d11cbcfee5baa83227cb1ee3912), [gain diamond Smith and information](https://github.com/eliottcassidy2000/each-problem/commit/01a61b479c417d6bf84f2ac3340eaacaca63c69a). No unrestricted conjecture is solved.
