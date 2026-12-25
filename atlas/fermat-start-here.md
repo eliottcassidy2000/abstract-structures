@@ -10,6 +10,7 @@
 Suggested use: choose a card, copy its carrier, specify the map, and try breaking the map before importing a theorem that needs it.
 
 ## Recent archive transfer cards
+- [Fixed-error shells, fair orbit sampling and marked valuation](../abstract-concepts/fixed-error-shells-fair-orbit-and-marked-valuation.md): exact finite error shells, fair-bit stopping tariff, exact composite prime-power windows, singleton obstruction.
 - [Two growing stocks, signed memory, and marked period costs](../abstract-concepts/two-growing-stocks-signed-memory-marked-period-cost.md): ternary-dyadic +2 rail, polar memory ranks, period and projection costs.
 - [Return stock, modular circulation and holonomy parity](../abstract-concepts/return-stock-modular-circulation-holonomy-parity.md): nontransitive strong dyadic +2 rail, mod3 fibres, stationary phase and parity moments.
 - [Opposite port cancellation and fixed query banks](../abstract-concepts/opposite-port-cancellation-and-fixed-query-banks.md): unbounded strong +2 rail, integral panel Smith form, sharp fixed query and defect shells.
