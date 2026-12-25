@@ -1,0 +1,12 @@
+# Physical windows, marking, and aggregate debt
+
+Carrier: a family of integer endpoints and their independent coordinates. The local observer in a small-form construction is a port gap, not a residue count; in an octahedral cover it is an ordered triple of *actual* holes with a quadratic gap identity. The tetrahedral five-row starts fit disjoint physical bands and yield a distinct-height lower exponent 5/9. In a mixed-radix polynomial, reduction mod p merges radices by weighted p-free parts, not their original prime valuations. For fixed Collatz horizon H, the first-order cut count on one signed sheet follows from nonproportional named prime forms and an upper-bound sieve (see [Green–Tao, restriction theory of the Selberg sieve](https://www.numdam.org/item/JTNB_2006__18_1_147_0/)); it is not uniform as H grows. A separate physical monotone odd-endpoint chain has bounded step sizes 2,4,6; count the named ternary residues by literal spacing to obtain an average cooling charge. A fixed-point comparison does not establish every orbit is eventually descending.
+
+- [Exact port-gap classification for the two octahedral forms](https://github.com/eliottcassidy2000/each-problem/commit/a5d0ecd37feb1ef05e507f53896fe556c488f291)
+- [A marked quadratic difference criterion for aligned octahedral holes](https://github.com/eliottcassidy2000/each-problem/commit/221c3dd4e38619202163b031ff2a6a2f233dbeb2)
+- [A lower density exponent for physically attainable five-row starts](https://github.com/eliottcassidy2000/each-problem/commit/276c2d2518ec8952a9a9844713b7885ed2ab20dd)
+- [Exact finite-characteristic loss in the mixed-radix cost register](https://github.com/eliottcassidy2000/each-problem/commit/9dce2c4132bdc06fd0acf69c0474e9785668ecbc)
+- [First-order fixed-horizon cut density on one signed Collatz sheet](https://github.com/eliottcassidy2000/each-problem/commit/06c1ab656d300d6fcdf8ff5f4cafe029c1536c13)
+- [Odd-endpoint average coolant charge](https://github.com/eliottcassidy2000/each-problem/commit/5d32f666abd183c021633b086af26e3137bd85e6)
+
+Next test: a long contracting non-descending macro chain requires repeated physical height increments while every individual suffix budget has nested CRT constraints. Retain actual endpoints and charge positive steps, not a stationary independent model. For Chan–Pak distinguish exact modular stock from absolute count and actual arc flips.
