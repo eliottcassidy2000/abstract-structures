@@ -10,6 +10,7 @@
 Suggested use: choose a card, copy its carrier, specify the map, and try breaking the map before importing a theorem that needs it.
 
 ## Recent archive transfer cards
+- [First mismatch and exact observer budget](../abstract-concepts/first-mismatch-and-exact-observer-budget.md): exact sevenfold rail saturation, robust port decoder, middle-layer circuit and three-probe square obstruction.
 - [Marked support connectivity and finite height fence](../abstract-concepts/marked-support-connectivity-and-finite-height-fence.md): actual-integer inverse tariff, strong triangle partition exponential regime, code stability and suborbit divisibility.
 - [Critical midpoint and physical cylinder budget](../abstract-concepts/critical-midpoint-and-physical-cylinder-budget.md): exact ternary Kraft toll, critical-prime lift, quantized predecessor signs and double endpoint orbit accounting.
 - [Truncated strongification and irreducible product seams](../abstract-concepts/truncated-strongification-and-irreducible-product-seams.md): exact binomial cutoff, prime-guarded products of arbitrary arity, physical suffix price, three-root witness budgets and non-equitable variance.
