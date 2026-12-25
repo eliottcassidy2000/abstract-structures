@@ -1,0 +1,9 @@
+# Cap ports, three registers and derangement shells
+
+- [S6556](https://github.com/eliottcassidy2000/each-problem/commit/7f1cf60e4e097bad499ad37837ea676ce7c6cdcd): for M≥20 derangement panels, shortest admissible odd cycle partition minimizes singular spread. The 3/5 transition is literal and no Moore graph realization is asserted.
+- [S6557](https://github.com/eliottcassidy2000/each-problem/commit/6ba3cbc0d44445776f83ebffde3e2eba1cd2491c): at height 7 a cross-component missing pair forces one singleton and one of two pointed five-site tournaments; ordinary tournament count gap still stands.
+- [S6558](https://github.com/eliottcassidy2000/each-problem/commit/6cff06cd5e07a5496c63192c8785e226a87a1261): prime-prefix product decoding works in each fixed relative window, for distinct septuple and protected +2 starts but not output primality.
+- [S6559](https://github.com/eliottcassidy2000/each-problem/commit/190baf8fc0a6b0262ec4a98159e5c2bce49579ec): arbitrary transitive cap subset uses three independent core reads H,L,E plus H(T−u), with explicit eligibility and complementary-entry corrections. For one mark, cap position gives powers-of-two gain valuations.
+- [S6560](https://github.com/eliottcassidy2000/each-problem/commit/f9d9697376efd490696f5b1603a7e1c13a070af4): the cross-contact count is a rank-three bilinear array. Three small pointed probes recover H,L,S; minors distinguish the actual interface from independent scalar changes.
+
+Failure tests: cap addresses with multiple reversals have a residual complement constraint; a prime-prefix bound on distinct heights is not primality; ordinary one-arc deletion differs from a true tournament return. The peer's named noncommutative observer captures full induced counts, while the rank-three dictionary is only for this one-contact interface. Next: preserve all profile registers while realizing a specified absolute lower height inside a strong tournament.
