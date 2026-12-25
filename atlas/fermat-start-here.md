@@ -10,6 +10,7 @@
 Suggested use: choose a card, copy its carrier, specify the map, and try breaking the map before importing a theorem that needs it.
 
 ## Recent archive transfer cards
+- [Binary rectangle and odd-wheel packets](../abstract-concepts/binary-rectangle-and-odd-wheel-packets.md): exact fixed-side inverse, trillion-scale witnesses, complete parity packet transfer on arbitrary odd strides.
 - [Marked two-shore selector and local clocks](../abstract-concepts/marked-two-shore-selector-and-local-clock.md): compact finite height certificate, integral affine centers and direction counts.
 - [Fixed-parameter run polynomial and width martingale](../abstract-concepts/fixed-parameter-run-polynomial-and-width-martingale.md): free path slots as an indeterminate, first carry widths, and integral duad cross incidence.
 - [Positioned return and all-mark compatibility](../abstract-concepts/positioned-return-and-all-mark-compatibility.md): a strong two-port gluing and exact joint radix compatibility.
