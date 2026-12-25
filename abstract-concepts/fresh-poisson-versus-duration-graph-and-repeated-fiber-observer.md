@@ -1,0 +1,11 @@
+# Fresh Poisson trials vs physical duration graph
+
+[Reflected parity extreme law](https://github.com/eliottcassidy2000/math/commit/582921881bd07dbfa7c602394f3c2a8999d7f4ae): the weighted compatibility start rate is determined by one fixed three-column statistic. A uniform rare-block coupling gives Poisson long-start counts even under a near-fair fixed parity count. Preserve the actual conditional law; a global o(1) probability estimate cannot simply be conditioned on a rare count bank.
+
+[Highway exponent graph](https://github.com/eliottcassidy2000/math/commit/4f0facce90e16335a645c99cf87f3ea575f95f42): the deterministic 2-adic isometry F(m)=−(9^(−m)+7)/8 has flat odd-character Fourier spectrum on a named congruence coset. Every prefix changes the exact start of that band. Rectangular discrepancy is of square-root order up to logs, while one fixed-coordinate duration scan has a clipped staircase, not a Poisson law. Two stride differences lie on a common multiplicative line, so marginal Fourier flatness alone cannot establish a three-point birthday law.
+
+[Repeated-fiber Kemeny observer](https://github.com/eliottcassidy2000/math/commit/c19c801b1e17d666cdd598db46659fb55af3199b): a full disjoint path-cycle register does not record a directed cycle intersecting a path at one vertex; a single clone exposes that missing configuration. Quadratic Kemeny gaps require a macroscopic skew-spectral mode, by splitting the triangular-order singular values against Frobenius mass. Inward substitution and outward dilation are different operations.
+
+**Transfer rule:** preserve the literal overlap or conditioning event before using uniform estimates. A common shift is not independent time, a repeated outer vertex is not a repeated physical vertex, and a fixed-count parity bank is not an arbitrary physical survivor. Adjacent cards: [record-gap small pool](record-gap-small-pool-and-mesoscopic-coincidence.md), [fixed-shell tail](geometry-matched-radix-and-fixed-shell-tail.md), [primitive trace branches](primitive-trace-branches-and-reversal-collision-banks.md).
+
+Keywords: Poisson clopen marks, microcanonical Bernoulli bridge, projected entrance isometry, 9-power Fourier spectrum, square root rectangle discrepancy, shared stride, Kemeny, separated repeat, rooted cycle/path intersection.
