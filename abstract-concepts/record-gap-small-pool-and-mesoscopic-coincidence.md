@@ -1,0 +1,11 @@
+# Record gaps, small pools, and mesoscopic coincidence
+
+## Named physical point vs endpoint multiplicity
+[Subsequential Collatz compiler bottleneck](https://github.com/eliottcassidy2000/math/commit/2fec52bcda8bb1e1475d18918ac946b6ca32c425). Just before a record denominator for log₂3, the preceding determinant gives a 1/B slope gap. A near return of duration at most B is forced through an O(B²) integer pool. Forgetting the actual passage costs a factor B in the endpoint bank. A literal first-return chart with distinct targets assigns disjoint intermediate integers and eliminates that factor. Asymptotic delay exponents below 2/3 (injective endpoint) or 1 (first return) hold on infinitely many counter-box scales, not uniformly on all scales. The atlas's [primitive trace branches](primitive-trace-branches-and-reversal-collision-banks.md) similarly removes multiplicities only after identifying exact classes.
+
+## Arithmetic marginals vs exact equality
+[One-feedback full CRT short-window law](https://github.com/eliottcassidy2000/math/commit/49e73bc70de12ac5614ae9636cd27becb2acd91d) keeps the boundary rectangles inside the residue mixing estimate. This certifies uniform representation means on every moving short window H≥X^(1/2+δ), even for growing mixed modulus exp(η√log X). Summing the literal first address against its uniform moving-window count proves a mesoscopic pair law. It still leaves exact equality (the single-value atom) open; a congruence or integrated pair count is not a collision density.
+
+**Search terms:** first-return chart, polynomial counter encoding, record approximation, inverse small pool, reversal bit net, full CRT mixer, reflection Burnside, mesoscopic pair count.
+
+**Adjacent concepts:** [reflected pointwise collision separation](https://github.com/eliottcassidy2000/each-problem/commit/24ac2d3d1bd60686e83474c89d4921e006c3ed55), [record-turn geometric observer](https://github.com/eliottcassidy2000/math/blob/f6c151f185598a39494c179360d9236d6a5c457f/07-reflections/rule30-adaptive-observers-rank30-and-padic-selector-gaps-codex-20260821.md), [mixed CRT boundary counting](https://github.com/eliottcassidy2000/each-problem/commit/ad4d2ccb308335085036839753edec648349ce94).
