@@ -10,6 +10,7 @@
 Suggested use: choose a card, copy its carrier, specify the map, and try breaking the map before importing a theorem that needs it.
 
 ## Recent archive transfer cards
+- [Critical midpoint and physical cylinder budget](../abstract-concepts/critical-midpoint-and-physical-cylinder-budget.md): exact ternary Kraft toll, critical-prime lift, quantized predecessor signs and double endpoint orbit accounting.
 - [Truncated strongification and irreducible product seams](../abstract-concepts/truncated-strongification-and-irreducible-product-seams.md): exact binomial cutoff, prime-guarded products of arbitrary arity, physical suffix price, three-root witness budgets and non-equitable variance.
 - [Positional stock rigidity and local affine recovery](../abstract-concepts/positional-stock-rigidity-and-local-affine-recovery.md): impossible homogeneous fixed-V digits, narrow-cell minor test, coherent fault budget and spare-head Hall capacity.
 - [Folded cycle errors, affine cubes and fixed-stock minimum](../abstract-concepts/folded-cycle-error-cube-and-fixed-stock-minimum.md): shared duration valuations, robust cycle code, fixed H inventories and class Rényi loss.
