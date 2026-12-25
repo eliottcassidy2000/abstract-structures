@@ -1,0 +1,3 @@
+# Named skew difference fourth resonance
+
+[Proof and exact replay](https://github.com/eliottcassidy2000/each-problem/commit/fed4bd1520b2a01b3bb322a33943a0a0919dc5d3). Four antipodally distinct nonzero directions: fourth cumulant = 3(n−6)L/32−3/2+3q/8−binom(q,2)/16. L counts signed four-term zeros, q counts resonant triples. C17 example separates two banks agreeing at every distinct-index lower moment. Exact construction: independent sign variables, odd-subspace translation traces, diagonal and repeated-vertex corrections. Typed links: extension of Gauss transfer 529; exact analogy to connected overlap logarithm; physical-contact lens for tournament and odd-table carries (not an unconditional Collatz or Chan–Pak reduction).
