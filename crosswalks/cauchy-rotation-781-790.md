@@ -1,0 +1,14 @@
+# Cauchy chronological math rotation: 781–790
+
+Original S163 anchor preserved; historical math is read-only, proofs in each-problem/main. These are scoped mathematical results, not global open conjecture resolutions.
+
+- 781: [opus:2026-03-16:S90bw](https://github.com/eliottcassidy2000/math/commit/537c0d5bb52718aa1396da5d53024cd05140b767) → [curvature denominator pivot rank](https://github.com/eliottcassidy2000/each-problem/commit/167247e7fe78d8af045aaddc829074a61ffbdd2d)
+- 782: [opus:2026-03-16:S90bx](https://github.com/eliottcassidy2000/math/commit/cdd7bfc3579cf847905af71cfafd25fd02427e0a) → [E8 A5 orbit obstruction](https://github.com/eliottcassidy2000/each-problem/commit/e095e61bd49ad7c24a0b5524bd5d6d8592b156ed)
+- 783: [opus:2026-03-16:S90by](https://github.com/eliottcassidy2000/math/commit/3e81b8657650234674de4893aa3acfe6108a29ac) → [Chebyshev time zero and CRT lifts](https://github.com/eliottcassidy2000/each-problem/commit/8cb9aa77b4faad674e340158003b7f88a11117e3)
+- 784: [opus:2026-03-16:S90bz](https://github.com/eliottcassidy2000/math/commit/a8134d6a0be854633b23e4f8618a07168c4beb7c) → [metallic quadratic conjugation and irreducibility](https://github.com/eliottcassidy2000/each-problem/commit/1c6cc42e980972dc6f4b460cdd6a44146e11aa6b)
+- 785: [opus:2026-03-16:S90ca](https://github.com/eliottcassidy2000/math/commit/dfbaf36f0b1e1432eb29c05ff59d51fc8154bd14) → [dyadic period of x²+x−1](https://github.com/eliottcassidy2000/each-problem/commit/25f6e7fa3dc32e3153dd53b99c618c1db9409172)
+- 786: [opus:2026-03-16:S90cb](https://github.com/eliottcassidy2000/math/commit/6aaeba7387114d09c61ef7046e8c016f372621a0) → [finite-field Chebyshev fiber entropy](https://github.com/eliottcassidy2000/each-problem/commit/8d33cd1eafb4282b9fd5413df3fc24421debf844)
+- 787: [opus:2026-03-16:S90cc](https://github.com/eliottcassidy2000/math/commit/48691f387f56908b691fc66a01bd8f00a1a78d07) → [quadratic rapidity residual and Böttcher correction](https://github.com/eliottcassidy2000/each-problem/commit/408846b9a0ce28235613d93bd82ff8e803dab716)
+- 788: [opus:2026-03-16:S90cd](https://github.com/eliottcassidy2000/math/commit/aa8cf9d67749538db82945618fd7b0c3c49701ba) → [42-radix CRT erasure/error code](https://github.com/eliottcassidy2000/each-problem/commit/ea6032ef0430c5ba4e0628f9ae5a40691b819c59)
+- 789: [opus:2026-03-16:S90ce](https://github.com/eliottcassidy2000/math/commit/60f1eea0fc572d492f3a346f32b06ed7a38efc78) → [log-odds curl and MLE ranking](https://github.com/eliottcassidy2000/each-problem/commit/5b62476676d1062dd16f52331052ffa6635324af)
+- 790: [opus:2026-03-16:S90cf](https://github.com/eliottcassidy2000/math/commit/139dcce7137afe7f08a744ede7d9f16fdb3845a6) → [marked k-nacci joint residue mixing](https://github.com/eliottcassidy2000/each-problem/commit/ec691627741ff745c8348fcd478302a70cc072dd)
