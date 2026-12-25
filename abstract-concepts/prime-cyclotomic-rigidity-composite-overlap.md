@@ -1,0 +1,3 @@
+# Prime character rigidity versus composite alias
+
+For prime p, circulant squared eigenvalues determine connection set up to multiplier because a coefficient difference with zero constant term cannot be a nonzero multiple of Φ_p. For composite n the degree argument fails; at 27 two exact full-spectrum aliases differ by648 simple seven-cycles. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/0c0c203474ff422a60aeb9bd406c5c6a244ca3bb). The missing information is the named intersecting triangle–quadrangle bank. Separately [Paley7 modular jets](https://github.com/eliottcassidy2000/each-problem/commit/66fbd922c010dc36267a45425388fc0300f40237) demonstrate that semisimple character dimensions need not determine the modular action.
