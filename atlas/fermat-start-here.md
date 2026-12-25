@@ -10,6 +10,7 @@
 Suggested use: choose a card, copy its carrier, specify the map, and try breaking the map before importing a theorem that needs it.
 
 ## Recent archive transfer cards
+- [Ternary walk-time, hexagonal alias count and chart-prime rank seam](../abstract-concepts/ternary-time-alias-shell-chart-prime-rank-seam.md): exact valuation, reversing cycle terms, shortest alias multiplicity, neutral height volume and primitive chart ladder.
 - [Earliest read, primitive affine transport and all-slot seams](../abstract-concepts/earliest-read-primitive-affine-transport-all-slot-seams.md): first lost modular bit, signed spine junction, exact jet saturation and higher-slot polynomial separation.
 - [Direction balls, residue shores and fresh reserves](../abstract-concepts/direction-ball-residue-shores-and-fresh-reserves.md): sharp arithmetic contact bounds, exact phase loss, local preimages and literal sixteen-prime growth.
 - [Marked ends, runner-up gaps and two-port fences](../abstract-concepts/marked-ends-runner-up-gaps-and-two-port-fences.md): delayed deck failure, exact suffix gap, sharp modular return clock, prime-target obstruction and nine-exit growth.
