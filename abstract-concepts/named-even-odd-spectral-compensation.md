@@ -1,0 +1,2 @@
+# Named spectral compensation
+A fixed square of a skew matrix fixes its even powers, but the physical endpoint can read an odd power multiplied by its original sign. Regular tournament pair counts exhibit exact compensation J5+3J4 even when each count varies. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/59c022caf1f285be0286bf61cdd8bae30c01c42d). The analogous signed multiplier stabilizers retain literal odd-order subgroups rather than a scalar rank. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/00d87da630c69b9f2c72e6ea3a6220bbd50916d4).
