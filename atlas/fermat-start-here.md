@@ -10,6 +10,7 @@
 Suggested use: choose a card, copy its carrier, specify the map, and try breaking the map before importing a theorem that needs it.
 
 ## Recent archive transfer cards
+- [Marked two-shore selector and local clocks](../abstract-concepts/marked-two-shore-selector-and-local-clock.md): compact finite height certificate, integral affine centers and direction counts.
 - [Fixed-parameter run polynomial and width martingale](../abstract-concepts/fixed-parameter-run-polynomial-and-width-martingale.md): free path slots as an indeterminate, first carry widths, and integral duad cross incidence.
 - [Positioned return and all-mark compatibility](../abstract-concepts/positioned-return-and-all-mark-compatibility.md): a strong two-port gluing and exact joint radix compatibility.
 - [Rooted observer and absolute-count loss](../abstract-concepts/rooted-observer-and-absolute-count-loss.md): named affine phase, fixed stress cut, rooted component formula, torsion type probe, and nested apex absolute sparsity.
