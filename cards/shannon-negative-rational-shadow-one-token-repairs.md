@@ -1,0 +1,2 @@
+# Unequal-duration one-token repair shadow
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/6df775472cfa18b01a69cdd5f614da6aa18d7cd9). Common prefix under shifted affine quotient induces u=(2^s w−z)/(2^s−1). For saving one it reaches negative fixed state −1; even savings contradict the slope cap by LTE; odd savings have exact inverse weight row maxima 11/21, giving mass ≤(2/3)(11/21)^j. Typed links: negative orbit, rational shadow, 3-adic inverse cylinder, unequal cost. Not pointwise convergence.
