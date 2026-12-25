@@ -1,0 +1,3 @@
+# Precision-shell cycle inventory
+
+A weighted orbit sum may contain exponentially many states but only a bounded structural shell contributes modulo a fixed precision. For tournament Burnside sums the number of odd-cycle parts is bounded by O(sqrt(k)) when retaining k normalized binary digits. In the [proved example](https://github.com/eliottcassidy2000/each-problem/commit/3b598cc8af235474dee4a1d16c27b70bf93b1d51), pairwise interactions increase the valuation quadratically while denominators cost at most linearly. Compare [conductor energy](https://github.com/eliottcassidy2000/each-problem/commit/141f4c4f0608fece73ff3def3a18e1f3e8fd8534): both use a shell indexed by a precision parameter, but real-energy suppression is not modular vanishing.
