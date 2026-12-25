@@ -12,3 +12,10 @@ December 25, 2026. **Proved finite certificate and iteration**, not Collatz desc
 * **Torsion / reflections:** [the archived 343-site affine clock](https://github.com/eliottcassidy2000/math/blob/8220b8771007c298a1da414377d0a6e65fd1192f/05-knowledge/results/square15_endpoints_and_343_split_clock_20261209.md) has distinct orbit, incidence, and endpoint-closure partitions. Analogously distinguish shadows, marked legal words, and true Collatz paths. In the dial the exact cyclic phase has size 3^k (division by four on principal units); in the square-sum board the phase eight and tick seven are independent, not the same action.
 
 Open: obtain a lower bound for uniform variable-length policy rate, find a sharper finite covering, and determine what additional information is needed to turn shadow legality into actual physical descent. A cost above log2(3) is not enough to contract the ordinary positive inverse orbit.
+
+
+## Stronger finite cover and exact valuation sheet
+
+[19/9 adaptive cover](https://github.com/eliottcassidy2000/math/commit/6b6ae108738086be8e4d43923a7a5728bc42585d) closes all residual cylinders at depth 26, improving 13/6 and the intervening 17/8 certificate. For standalone positive even u=2^e x, e=1 or 2, the shadow token is exactly I_t(u)=2^{e(t)}(2^{t+e−e(t)}x−1)/3, so the retained valuation sheet supplies a literal odd-to-odd inverse path. The telescoping physical halving sum is T+e_initial−e_final. Two reserve tokens calibrate total halving sum, but the multiplier remains expanding at this rate. This does not resolve the pair-difference/common-input or descending-rival issue.
+
+A related context-safe composition occurs in [the sparse tournament transfer](https://github.com/eliottcassidy2000/math/commit/96fc38a02675d171f2f263bd3c79fd09e29e825c): each skipped interval pays at least (5/4)^q in *any* surrounding positive boundary transfer context, via a 3-state entrywise inequality. The precise common structure is a local, verified substitution rule that remains valid under arbitrary compatible composition. Its exact minimum and the inverse dial cost are distinct quantities.
