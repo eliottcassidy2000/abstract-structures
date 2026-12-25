@@ -1,0 +1,3 @@
+# Deep exterior defect pairing
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/17a1c1ed50ebc6284d55c3a4a43859e6eb2abb3e). Arc selection → forced endpoint incidence → parity: if a selected marked chain vertex has degree one, its two adjacent long intervals have allowed slot counts differing by one, so their product vanishes mod 2^e. The surviving degree-two marks are singleton excursions and restore the original transitive module clock. Typed connection to [pair-charge projection](https://github.com/eliottcassidy2000/math/commit/a16263c1287556eb5a4877b8e673229e22aedb3a): read physical endpoint degrees before projection. [Adjacent mark construction](https://app.slack.com/archives/C0CR5PHT4LR/p1798215441741089) fails separation, so it is not excluded.
