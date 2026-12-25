@@ -1,0 +1,9 @@
+# Rough-part reflection cycle
+
+A finite arithmetic transfer: given conductor M and target prime q, multiply the marked state b by a maximal q-power and a smaller-prime cofactor up to M-2; reflect a to M-a; remove all prime factors below q. The state remains coprime to the conductor when q is, and no zero-q-debt cycle is possible (strict decrease; the missing endpoint's +1 exception is even). On a repeated state all b factors telescope, so the loop records a positive pure prime exponent after lower-prime cancellation.
+
+This is a literal connection between tournament invariant Walsh spectra, S-unit multiplicative groups and a Collatz-like multiply/reflect/strip finite graph. It gives full rank of the rational rapidity lattice at every tournament order n>=4. [Full rank proof](https://github.com/eliottcassidy2000/math/commit/d5fcb1153df4d7b47d03fe1c36c95ce008f25315), [prime support and connected bipartite low degrees](https://github.com/eliottcassidy2000/math/commit/238daac9a75d25d9d01e9f355b9961ddd8e62345). The primary-source prime-conductor predecessor is [Xia and Qin (2005)](https://www.impan.pl/shop/en/publication/transaction/download/product/81941).
+
+Archive comparisons: [rapidity lattice](https://github.com/eliottcassidy2000/math/commit/9ad099f29c56e10a27f2b5b434d433c634795d3a), [operation triangle](https://github.com/eliottcassidy2000/math/commit/cb648f61698f5e6b1bd303088244598ca12c708f), [Pfaffian sign chart](https://github.com/eliottcassidy2000/math/commit/4124ad77ee2d69df8e9fdad7ea7546f5b4228f9b), [fractional-base fibres](https://github.com/eliottcassidy2000/math/commit/667096e303b485bff4861a4d8849595133dbc354).
+
+Finite-state closure is forced by the conductor and is not a proof that ordinary Collatz trajectories are bounded. Rank only, not exact integral lattice index.
