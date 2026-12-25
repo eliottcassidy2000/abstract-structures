@@ -1,0 +1,2 @@
+# Missing arc signed cycle correction
+Carrier: tournament minus one arc, allowing a bidirected complement pair. Mark: exceptional unordered pair. Move: cut a complement cycle at exceptional arc and reverse path. Read: signed path count weighted by Hamilton complement, including isolated two-cycle penalty. Defect: positive odd-pack formula alone loses even exceptional cycles. [Proof and replay](https://github.com/eliottcassidy2000/each-problem/commit/92d4b7e3a668f07ca98adfb549b27d7ca62f9eff).
