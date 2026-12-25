@@ -1,0 +1,7 @@
+# Complementary addresses and endpoint adjoints
+
+A repeated signed affine word has complementary residues across the two rails: keep the actual positive height and interval, not just a word color. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/177af2e0412d9dae71c625507fa9b55b9ee76826).
+
+A layered endpoint-slot transfer with unique source for each output slot admits a reverse adjoint. Keep named live labels necessary for legality, propagate suffix survival through copies, then credit endpoint births by forward prefix counts times suffix weights. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/cfec00675b612fac998f1c4292bbf673c13e293f).
+
+Three controls: [forest lift sign](https://github.com/eliottcassidy2000/each-problem/commit/362a2d02545c9e46d1d3f1ca49e34ad79a8b7887) counts assignments by component roots; [two-graph distance](https://github.com/eliottcassidy2000/each-problem/commit/abd58e7d1f4fb8892d2f9032aaf679d38a1592dc) identifies the minimum edge-induced syndrome; [symmetric/skew bridge](https://github.com/eliottcassidy2000/each-problem/commit/0c1cf4ca69737e8cd678750a3dfde291d7d6ec26) keeps the two flow types separate. [Cohort second moment](https://github.com/eliottcassidy2000/each-problem/commit/c093709f03d6c26c111b75e80c28a430c82d1f39) converts named pair incidence into a population bound. The examples do not resolve Collatz, Chan–Pak or Moore-57.
