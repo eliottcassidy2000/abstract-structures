@@ -1,0 +1,3 @@
+# Anti-involution seam
+An odd automorphism group extended by converse has all reversing involutions conjugate. Choose representatives of swapped pairs pointing to their mate (even size) or fixed center (odd size); a Hamilton spine in the representatives is mirrored into a full invariant spine. Orbit classification uses the centralizer, whereas marked chart cardinality requires the central seam. [Tournament realization](https://github.com/eliottcassidy2000/each-problem/commit/31abcaf5ba47923d31de4c599bfa8b96e7755c35).
+The reflection code's syndrome marks independent physical pairs; its weight histogram alone does not classify the quotient.
