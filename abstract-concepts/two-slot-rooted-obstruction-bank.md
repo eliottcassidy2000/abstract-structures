@@ -1,0 +1,3 @@
+# Two-slot rooted obstruction bank
+
+[All-order proof](https://github.com/eliottcassidy2000/each-problem/commit/4671354c215e35c1c6f6b672f2b803285408f4d8). Uniform substitution returns satisfy a₂≥P c_v; equality is exactly absence of two triangles through v intersecting only at v, and absence of a root triangle disjoint from a cyclic triangle within one shore. In the matching-one case, the exact count is P times the sum over root cycles D of H(I_D)H(O_D). The matching register alone cannot see the shore term. Typed links: named edge-fixing → rooted split (analogy); offset-forcer → new prefix/suffix split (analogy); recursion audit → preserve finite branching (method); protected-cycle deletion → disjoint marked cycle compatibility (analogy).
