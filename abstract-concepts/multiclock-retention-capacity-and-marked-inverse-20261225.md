@@ -1,0 +1,7 @@
+# Capacity cuts versus separate marginal reads
+
+[Plasma joint thinning theorem](https://github.com/eliottcassidy2000/math/commit/6ec5f40d62b774b68a2157b1263fc0fa27004523): reference phase product measure, retention g∈[0,1], marginal masses require the exact transport cut ∫_A g1+∫_B g2≤τ+|A||B|. Many symmetric clocks yield binomial top-tail utility. This is a phase-matrix capacity, not independent orbit renewal. [Weighted CRT projection cover](https://github.com/eliottcassidy2000/math/commit/56b3e72bac53af69071f6c0c51cc16e15b5dd5d2) likewise constrains shared projection fibers.
+
+[Five-probe sparse carousel inverse](https://github.com/eliottcassidy2000/math/commit/4ac49e81c8beb27c2bf9e66f7fc07f5f14dbc10e): three literal prefix boundaries plus degree shifts encode individual flips; five fixed star probes are optimal, using binary parity to close a missing linear equation. A four-probe bank retains a ternary kernel. Related [local edit read atlas](../concepts/local-update-global-read/README.md).
+
+[Arbitrary-mark dyadic selector](https://github.com/eliottcassidy2000/math/commit/ec677c9a62a0ba7dce66c80972bfb563e1aed230): splitting a Hamilton word before its mark gives p≥h, a physical magnitude tariff on two appended modules. Fixed-depth width-two selectors with arbitrary marks remain sparse despite compatible CRT state coverage. Distinguishes exact inverse from profinite closure; an increasing-depth grammar is not excluded.
