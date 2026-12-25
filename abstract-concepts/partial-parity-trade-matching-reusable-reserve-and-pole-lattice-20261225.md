@@ -1,0 +1,11 @@
+# Actual marks versus reusable aggregate data
+
+[Partial parity-trade ladder](https://github.com/eliottcassidy2000/math/commit/cc13e491940f010ff94615c401698c9e6712875b): aggregate proper-subset marginals leave an integer parity character. Extra individual bit marks give the intersection graph of unread coordinates; a 16-matching realizes the competing even/odd histograms using the hypercube matching profile theorem. Tutte–Berge gives the exact sparse-bit thresholds 36,72,108,144,180. At 37 or more regular orbits some whole-orbit reads are unavoidable. Compare [old relation-code marginal hierarchy](https://github.com/eliottcassidy2000/math/commit/0f9d8ceeb4445daa2c9569b5c01224bd2c4e96df).
+
+[Reusable Plasma reserve](https://github.com/eliottcassidy2000/math/commit/53f8a490bcb3f4154041b0b8e7539670f720c12e): keep half the interval literally unexposed; update residual total after each distinct tested gap and charge exceptional reserve imbalance once. Rank-difference normalization buys this extra freedom in clustering, not backward valuation or conditioning on a full profile.
+
+[Cooling pole-lattice recovery](https://github.com/eliottcassidy2000/math/commit/732d90a035f5d5fb237b622254ca25badf64370c): generic Q-independent coordinates ensure every gap's rational pole ray contains positive noncanceling residues; its integral generator identifies the underlying gap. Initial curvature excludes a larger integer multiple and the two-sum path reconstructs order. Not a noisy analytic-continuation bound.
+
+[Aligned eventual clocks](https://github.com/eliottcassidy2000/math/commit/0bce9006a0af6a3841bd5d8c609b561cc835db84): unit coordinates give exact eventual equality, nonunit coordinates encode transient depth. Two literal strong five-site modules have identical eventual orbits but different transients modulo 8,16,32. Distinct absolute graphs can have identical eventual operational spectra.
+
+[LRC scale38](https://github.com/eliottcassidy2000/math/commit/9cccaa54063603a18704bc5e5d21bc99c1875969): large-prime constant valuation range + all-colour budget closes the restricted scale; dropping the range still admits a much larger mask census. Keep previously proved cuts before optimizing the latest exact observer.
