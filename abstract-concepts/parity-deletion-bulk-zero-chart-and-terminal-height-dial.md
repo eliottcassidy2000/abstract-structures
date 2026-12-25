@@ -1,0 +1,5 @@
+# Parity deletion changes the bulk root chart
+
+The ordered one-return triangle family has two limiting root charts: no singleton gives Cauchy imag scale 6 on Re=-4, while one or more fixed singleton blocks gives scale 9/2 on Re=-11/2. Proof: parity extraction deletes one exponential term, and two Möbius changes bring the resulting polynomials to bounded circle norm with nonvanishing leading/constant coefficient. Jensen and Newton sums imply uniform circle zeros. A single negative root at scale 10^(-m) is invisible to bulk measures.
+
+[Proof and pinned S11 provenance](https://github.com/eliottcassidy2000/each-problem/commit/c6d728fc7b34bb977605fc3981d1673667c02e84). [Exact central-height Collatz bank](https://github.com/eliottcassidy2000/each-problem/commit/f7e1b5d1e9035f09db135bfacf6e1452c832e498) is a separate transfer: a fixed terminal digit block changes the location guarantee while preserving count order. This is an analogy of bounded correction versus bulk count, not a common theorem about Collatz or tournaments.
