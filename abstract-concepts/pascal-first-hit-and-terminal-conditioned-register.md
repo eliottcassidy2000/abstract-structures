@@ -1,0 +1,2 @@
+# First-hit vs terminal balance
+Balanced words, their half ending +, and the subset which cross below zero are the three marked Pascal strands. Reflection through the first negative hit gives the third count without removing the mark. Uniform Dyck versus uniform balanced suffix likelihood is exactly (m+1)(h+1)/(m−u+1) on feasible reversed suffixes, zero on the others. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/d0168dfaaafd6b122a08066f889e36b19cbe1d36). The Doob transform emerges from the actual finite measure, not from a heuristic boundary.
