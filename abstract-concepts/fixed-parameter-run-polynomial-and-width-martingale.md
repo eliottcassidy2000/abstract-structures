@@ -1,0 +1,6 @@
+# Fixed-parameter path registers and radix widths
+
+Two complementary compressed observers:
+- Given a transitive deletion set S, assign each vertex of the rest either to a marked slot (three-state register) or to a purely transitive free path (indeterminate z). The entire ordered path cover polynomial is computable in fixed-parameter time in |S|, not only one evaluation. Named start/end ports survive by adjoining one mark. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/004da38d5965d1dca10669959c42bd1797e47e47). This does not make an arbitrary target height easy to realize.
+- A uniform residue in the 8/9 affine intercept chart has exact low-width histogram; nondecreasing widths near the bottom give a finite difference formula and the normalized width limit's small-ball exponent. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/63bbd430580804d680feab8fbafc3f855536c898). The unweighted fiber distribution is not binomial-weighted sums and not actual orbit frequency.
+- [Cyclic duad integral disjointness](https://github.com/eliottcassidy2000/each-problem/commit/c9dd3244b92f53089996983f0e79bb56a1700050): cross-block map is unimodular on sum-zero lattice and only cyclic scalar factor n−4 survives. This is a different kind of exact compression.
