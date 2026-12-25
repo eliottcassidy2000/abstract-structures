@@ -1,0 +1,2 @@
+# Signed matching and physical saddle
+A Pfaffian is a weighted disjoint matching sum on named backward edges with an extra crossing sign. This literally preserves endpoint order and is not an unsigned independence polynomial. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/4bad0f0fc72d3ded4976c034129a16ebafecfa22). In another graph, the affine quotient of a physical arc neighborhood permits an exact two-flip saddle certificate [here](https://github.com/eliottcassidy2000/each-problem/commit/058cc663f3675291e4139463823342f1b3fe8b8d).
