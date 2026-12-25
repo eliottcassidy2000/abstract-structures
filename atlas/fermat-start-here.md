@@ -10,6 +10,7 @@
 Suggested use: choose a card, copy its carrier, specify the map, and try breaking the map before importing a theorem that needs it.
 
 ## Recent archive transfer cards
+- [Two growing stocks, signed memory, and marked period costs](../abstract-concepts/two-growing-stocks-signed-memory-marked-period-cost.md): ternary-dyadic +2 rail, polar memory ranks, period and projection costs.
 - [Return stock, modular circulation and holonomy parity](../abstract-concepts/return-stock-modular-circulation-holonomy-parity.md): nontransitive strong dyadic +2 rail, mod3 fibres, stationary phase and parity moments.
 - [Opposite port cancellation and fixed query banks](../abstract-concepts/opposite-port-cancellation-and-fixed-query-banks.md): unbounded strong +2 rail, integral panel Smith form, sharp fixed query and defect shells.
 - [Repeat tariffs, physical ports and curvature observers](../abstract-concepts/repeat-tariffs-physical-ports-and-curvature-observers.md): exact repeat obstruction, four-step extension ceiling and curvature query cost.
