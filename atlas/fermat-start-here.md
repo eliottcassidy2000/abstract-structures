@@ -10,6 +10,7 @@
 Suggested use: choose a card, copy its carrier, specify the map, and try breaking the map before importing a theorem that needs it.
 
 ## Recent archive transfer cards
+- [Spanning-cycle only stock, correlated inflation and chiral inventory](../abstract-concepts/spanning-cycle-stock-and-chiral-inventory.md): pure one-visit response, near-diagonal obstruction, packet multiset and CRT idempotents.
 - [Swap-block routing, overlapping reflection and repeated-port obstruction](../abstract-concepts/swap-block-routing-and-repeated-port-obstruction.md): fixed odd counts, phase inventory, stock transform and two-pair census.
 - [Symplectic deletions and contracted stock Stirling transform](../abstract-concepts/symplectic-deletions-and-contracted-stock-stirling.md): supported radical, complementary cut signatures, contraction polynomial and marked prime exits.
 - [Fixed-error shells, fair orbit sampling and marked valuation](../abstract-concepts/fixed-error-shells-fair-orbit-and-marked-valuation.md): exact finite error shells, fair-bit stopping tariff, exact composite prime-power windows, singleton obstruction.
