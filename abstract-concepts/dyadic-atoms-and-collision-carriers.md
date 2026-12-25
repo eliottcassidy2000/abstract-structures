@@ -1,0 +1,7 @@
+# Dyadic atoms and collision carriers
+
+Physical dyadic reservoir: eight strong non-one-apex boards (8-9 sites) with exact pack polynomials; additional profiles 695,707,803,1957 enlarge the cited 5/19 bank. [Witnesses](https://github.com/eliottcassidy2000/each-problem/commit/bf031526538497d9e344604105cb5b52436f8274). Retain H and dyadic Q2 separately, not just residue.
+
+Metric orbit: [two octagons](https://github.com/eliottcassidy2000/each-problem/commit/8786b5d06c9933147b659c04b6eb7294d66340a2) have metric automorphism group of size 512 even though the marked regular quaternion action has size16.
+
+Collision surface: [rational-weight pole reduction](https://github.com/eliottcassidy2000/each-problem/commit/9a16d4d77682b0ec4d520a9bf498794d8b502b01), [three-pair factor budget](https://github.com/eliottcassidy2000/each-problem/commit/e6d33aefe3f1fa8813f60a9d54f09d1b224b7b25), [reciprocal-gap invariant ring](https://github.com/eliottcassidy2000/each-problem/commit/44858f26776cd55a3839180b69c43055d395d6b6), and [two-pole integration criterion](https://github.com/eliottcassidy2000/each-problem/commit/81a2056d7ea6319cf45c24afb14ae99dc9eb1976). Exactness is a finite differential test on an actual field or invariant carrier, not a proof of the Jacobian conjecture.
