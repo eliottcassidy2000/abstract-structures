@@ -1,0 +1,5 @@
+# Exceptional-coset ramified marked bank
+
+[Proof and archival provenance](https://github.com/eliottcassidy2000/each-problem/commit/fd31e2d13a2dee32529581c92f5cdf27ea46f5ab). Object: integer J-NI, named coset rows/columns. Exact Smith 1,N^(N-2),0; k proper named rows 1,N^(k-1). k-square minor depends only on s common marks: zero for s<k-1, ±N^(k-1) at s=k-1, ±(N-k)N^(k-1) at s=k. Refinement tensor J_r preserves nonzero Smith factors. Multiplicative vs additive translates of the F6 degree witness have very different spans.
+
+Typed links: exact realization = F6 base-16 256 cosets; integral analogy = Demjanenko character law at ramified clock primes; candidate transport = Collatz marked signed table seams and Chan–Pak contact slots (only if physical response equals this bank); contrast = LRC base-change clearance and tournament flip scatter. No global proof implication.
