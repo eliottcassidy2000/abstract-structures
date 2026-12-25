@@ -1,0 +1,3 @@
+# Arbitrary prime-power section filtration
+
+[Proof and exact replay](https://github.com/eliottcassidy2000/each-problem/commit/c00f21c63363ca9b7009b217255f6bd088ee3241). Period p^r mod p^e, unique arbitrary representatives of F_p with anchor zero. T_t=p^(t-1)+(e-1)phi(p^t); largest t with K≥T_t yields rank/word count p^(min(p^t,K-(e-1)phi)-1), or one constant. Weighted monomial reduction in Z/p^e[z]/((1+z)^(p^r)-1) has unique weight-preserving branch and forces period descent. Degree17 primary scan leaves exactly two necessary 101 fiber histograms, not an existence proof. Typed link: named ramified Smith and Paley depth, fixed section carry clock; physical Collatz/Chan–Pak realization still required.
