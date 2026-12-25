@@ -1,0 +1,3 @@
+# Compressed physical suffix decision tree
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/b5f423c096f0620a99a43689241fdb155bd5f907). For x=x0+Δi with Δ prime to3, 0≤i<K, the weighted Collatz reverse-cooldown budget Cx+W_d(x)≤B is counted by ternary renewal branching on i. Each node retains an affine inverse and exact discounted loss, then classifies from the literal first/last interval representatives. Stopping at singletons gives ≤2K−1 occupied nodes independent of ambient 3^d. A tiny budget forces a single initial 3^r class: count ≤ceil(K/3^r), including finite +1 correction. Typed link: CRT → occupied decision tree → primitive interval count. Scope: fixed contracting macro necessary test, not forward convergence.
