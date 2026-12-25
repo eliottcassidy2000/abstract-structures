@@ -1,0 +1,5 @@
+# Triangle-packing slot alphabet
+
+[Proof and replay](https://github.com/eliottcassidy2000/each-problem/commit/1beebd8f2d61f1738a0b5b0799d9dddf32dca19b). Any r eligible slots of an unanchored site, even nonconsecutive, force r−1 vertex-disjoint directed cycles via backward spine chords. Every such cycle contains a directed triangle. For triangle packing number k this gives r≤k+1. A maximum packing is a 3k-vertex feedback transversal, yielding H≤(3k)!(n−3k+1)^(6k)(k+1)^(n−3k). Strong examples give H≥(k+1)^(n−3k), hence fixed-k exponential base exactly k+1.
+
+Typed links: forest eligibility → directed cycle packing (certificate); maximal packing → feedback transversal (proof); shared interval → h! equal-weight marked frames (bijection); physical endpoint gap → nonconsecutive slot protection (mechanism). Source [S336](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session336_overlap_inverse_and_intercyclic_20261114/cubic/BALANCE_CUBIC_OVERLAP.md). Not unrestricted count coverage.
