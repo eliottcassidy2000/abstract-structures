@@ -10,6 +10,7 @@
 Suggested use: choose a card, copy its carrier, specify the map, and try breaking the map before importing a theorem that needs it.
 
 ## Recent archive transfer cards
+- [Primary projections, endpoint decks and subdegrees](../abstract-concepts/primary-projections-endpoint-decks-and-subdegrees.md): Smith recurrence, full stencil locality, prefix obstruction, cover transform and marked transport rank.
 - [Complementary addresses and endpoint adjoints](../abstract-concepts/complementary-addresses-and-endpoint-adjoints.md): unique birth transfer, signed repeat complement, center-edge sign, minimum distance and two circulation channels.
 - [Two-sided interval join, renewable matching and frame orbits](../abstract-concepts/two-sided-interval-join-renewable-matching-frame-orbits.md): clipped CRT, weighted crossings, actual exchange graph, pentagonal rotation and orbit/route ledger.
 - [Marked order contacts, paired transport and nonlocal projectors](../abstract-concepts/marked-order-contact-pairs-and-nonlocal-projectors.md): 112-triple swap mark, wedge six-cycle, integral mismatch rank, prime filter, nonscalar frames and exponential locality barrier.
