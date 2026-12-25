@@ -1,0 +1,3 @@
+# Zero-Regiment second reserve-parity seam
+
+[Proof and exact replay](https://github.com/eliottcassidy2000/each-problem/commit/ab58832124e58c491b0fc93a51f44260965b47e8). Bad plus rail n=2^(m+1)q−1, v=v2(3^m q−1), z=oddpart(3^m q−1), j=floor((v−2)/2), w=3^(j+1)z. After j true quarterings: odd v gives 4w+1 joining S(w), even v gives 2w+1 and half of next dyadic classes join w via good seam. Exact all-lift test Jq0>K certifies w<n. Remaining local least-counterexample gate profiles <6.3154% odd starts (not divergence density or unconditional termination). Typed links: source projected map requires real join, named dyadic reserve, parity/CRT, complementary phase; numerical density not a proof of Collatz.
