@@ -1,0 +1,6 @@
+# Marked two-shore selector and local clocks
+
+- A finite bank of independently marked one-apex shores realizes all odd heights through 1,000,001 except 7,21 after four explicit auxiliary witnesses and the triangle. [Reproducible certificate](https://github.com/eliottcassidy2000/each-problem/commit/3210c5c6974c3ea3a4b81c8b2a205508051beb58). The pair formula keeps endpoint vectors and product bound; density and unrestricted selection remain open.
+- [Affine return clock and free-row extremizers](https://github.com/eliottcassidy2000/each-problem/commit/9c0f8aadbab64154c7c6c4e24d49db455e0dc4dd): a local integral center changes fiber lengths, while finite-field direction sets control translation-free rows. Iteration of a local word is not actual Collatz dynamics.
+- [Golay pin rank](https://github.com/eliottcassidy2000/each-problem/commit/0296da40edecd7b11169a0653799a9f7ae0253d3): supported dual constraints determine pinned exterior dimension; nine is the last cubic pin depth.
+- [Moore singleton-parent divisibility](https://github.com/eliottcassidy2000/each-problem/commit/10118d075ff74367f49723e79bb61a5967001d7c): the actual equitable leaf-to-head cardinality forces block-size divisibility; conditional graph statement only.
