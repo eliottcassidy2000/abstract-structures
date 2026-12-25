@@ -1,0 +1,3 @@
+# Additive / multiplicative circular Bellman observer
+Source: https://github.com/eliottcassidy2000/each-problem/commit/fc079a8122e845cc2b7f3b7e590a68a60d679281
+The same finite cyclic target bank implements either min-plus additive price or max-times exponential reward by reversing the sweep and changing the semiring. Uniform revealed-trit conditional transitions average the lift-level optimum. A bounded integer potential certifies a mean cost interval; a positive potential certifies moment growth and a tail exponent. Exact b=12 mean [542780801,542780806]/300000000, moment upper 0.303881245 at x=1/2. Scope: a specified Haar observation model, not integer convergence. Related: min-plus ternary clock; lexicographic tie carry; prime chain branching; marked phase comparison.
