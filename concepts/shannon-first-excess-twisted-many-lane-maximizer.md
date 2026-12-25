@@ -1,0 +1,3 @@
+# First-excess twisted alternating maximum
+
+[Proof and exact replay](https://github.com/eliottcassidy2000/each-problem/commit/7468731ff1432feceec850edb2a375fc820d4bab). First odd excess m=2b-1, modulus b^r+1. High interval b consecutive digits gives unique high address; low paths price 3r E(C+E)^(r-1), where E=binom(m,floor(b/2)). Central carry states {-1,0,1}, h_r=-h_0. First nonzero carry support separates alternating adjacencies, remainder bounded by 6r²m² C^(r-2). For r≤2^(eta b), eta<.377443751, all large b, winners exactly 2 (odd r) or 2r (even), max anti-trace of L,J. Typed exact links: signed adjacency complement, root orbit parity; candidate physical Collatz signed page and Chan–Pak contact rail, not an unconditional reduction.
