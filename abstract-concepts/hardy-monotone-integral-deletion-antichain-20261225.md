@@ -1,0 +1,3 @@
+# Monotone integral deletion antichain
+
+A nested deletion gives a nested inclusion image; when the parent is free rank one, unit-pivot certificates can prove that maximal surviving masks give primitive images and minimal killed masks give zero. [Twenty minimal failures and twenty-five maximal successes](https://github.com/eliottcassidy2000/each-problem/commit/e6b3479668375c490a6ef327035b3f3f7f8f0405). This is stronger than Betti equality. [Weighted blow-up reliability](https://github.com/eliottcassidy2000/each-problem/commit/e228686ebdb09bd84c93de558ad479f2244fda92) substitutes per-fiber probabilities and turns weighted cuts into a minimum support problem. No unrestricted H3 claim.
