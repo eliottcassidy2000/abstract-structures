@@ -1,0 +1,7 @@
+# Reciprocal defect invoice, coupled quinary cores, nontransitive return residual
+
+- [Rooted Claim B](https://github.com/eliottcassidy2000/each-problem/commit/37a1e67eba7de5a6decacc41c8203c14539ca3df) exact over arbitrary commutative rings; reciprocal failure is a sum across one named defect bridge of two disjoint signed legs. Degree two already detects each defect, with no large-support converse asserted. S4c provenance [pinned](https://github.com/eliottcassidy2000/math/commit/3f8c8e676e3d224ffa1ee0d57ddd4c79db0b1122).
+- [Coupled four-site quinary bank](https://github.com/eliottcassidy2000/each-problem/commit/e4d74925ca0047310fe5868897de1e341288f423): all residues mod 5^r through r=8 using 4r+3 sites and H<4·32^r. Literal ordered composition of U,V,L,R,D tracks contact interactions; not all-r or absolute-height coverage.
+- [Common-fiber return residual](https://github.com/eliottcassidy2000/each-problem/commit/14f10763b7509aacde7e4c1ba607b5102d95857f): first named difference already six sites, first total difference at seven, 8b⁵(b−1) for arbitrary common b-site tournament fiber. Each unequal pattern has at most one adjacent two-run so the factor 1/2 is universal; two separated-revisit occupancy families are the surviving difference.
+
+Typed relations: reciprocal defect bridge, named complementary split, variable contact bank, physical noninjective return, signed cancellation. None proves unrestricted Chan–Pak or Collatz.
