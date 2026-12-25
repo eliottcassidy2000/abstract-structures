@@ -10,6 +10,7 @@
 Suggested use: choose a card, copy its carrier, specify the map, and try breaking the map before importing a theorem that needs it.
 
 ## Recent archive transfer cards
+- [Rooted observer and absolute-count loss](../abstract-concepts/rooted-observer-and-absolute-count-loss.md): named affine phase, fixed stress cut, rooted component formula, torsion type probe, and nested apex absolute sparsity.
 - [Physical windows and aggregate debt](../abstract-concepts/physical-windows-and-aggregate-debt.md): marked octahedral port gaps, sparse tetrahedral bands, finite-characteristic cost loss, fixed-horizon prime cuts, and deterministic odd-endpoint charge.
 - [Bounded debt and named scale allocation](../abstract-concepts/bounded-debt-and-named-scale-allocation.md): joint Collatz loss budget, integer exit transfer, controlled growing prime-scale bank, and lifted palette failure.
 - [Delayed moment and canonical stock allocation](../abstract-concepts/delayed-moment-and-canonical-stock-allocation.md): eight-entry delayed Collatz separator, entropy-sensitive sparse bank, higher prime dial, ray-density obstruction, and mixed physical tournament stock.
