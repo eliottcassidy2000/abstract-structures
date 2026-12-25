@@ -1,0 +1,3 @@
+# Cycle pairing and primitive stars
+
+[Integral cycle-pairing image](https://github.com/eliottcassidy2000/each-problem/commit/451907bd6aa08e2ed2d24a441fbb7c85eabb63e5) distinguishes a saturated edge-column span from the Euclidean evaluation on the integral cycle lattice. [Three-star read](https://github.com/eliottcassidy2000/each-problem/commit/93bcc35dd58ed080006c50a8ce423fd8a2941238) is injective over R by a positive determinant but not necessarily a unit decoder. [Positive-parent H1 deletion classification](https://github.com/eliottcassidy2000/each-problem/commit/fe468296bff80e06309854606a6d63c0ddcf6b1c) identifies zero deletion cards with cyclic apex vertices, whose count is at most two for n≥4.
