@@ -10,6 +10,7 @@
 Suggested use: choose a card, copy its carrier, specify the map, and try breaking the map before importing a theorem that needs it.
 
 ## Recent archive transfer cards
+- [Repeat tariffs, physical ports and curvature observers](../abstract-concepts/repeat-tariffs-physical-ports-and-curvature-observers.md): exact repeat obstruction, four-step extension ceiling and curvature query cost.
 - [Cyclic successor highway and signed wraps](../abstract-concepts/cyclic-successor-highway-and-signed-wraps.md): exact physical minimum, dyadic-wrap spacing, one-tag loop, gain lattice and prime-defect ambiguity.
 - [Dyadic atoms and collision carriers](../abstract-concepts/dyadic-atoms-and-collision-carriers.md): nonapex dyadic reservoir, metric group ambiguity, rational pole reduction and explicit invariant surface.
 - [Voltage fibres, gain sieves and clock multiplicity](../abstract-concepts/voltage-fibres-gain-sieves-and-clock-multiplicity.md): balanced coarse switches, finite digit mixing, padding obstruction and delayed lift multiplicity.
