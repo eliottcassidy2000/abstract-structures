@@ -1,0 +1,2 @@
+# Cyclic gap and primitive one-class
+For induced cards of an odd interval tournament, replace every short arc by consecutive edges via transitive-triangle boundaries. The marked cut survives exactly if the retained gaps are all at most half the circumference. The resulting primitive class is compatible with every surviving inclusion. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/8f361073b57da456bac126a903ce836d1079728d). This is a structural first-homology rule, not a claim about higher homology.
