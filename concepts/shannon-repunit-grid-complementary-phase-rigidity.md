@@ -1,0 +1,3 @@
+# Repunit-neighbor grid phase rigidity
+
+[Proof and exact replay](https://github.com/eliottcassidy2000/each-problem/commit/26923eade55754aed24a143ff7ef5cc9c2bc5174). Decimal 6/7 Cantor set on M=10^k±1 shifted grids: unique full packing 2^k at phase 0 or 4/9; otherwise at most 2^(k-1), sharp. Complementary prefix labels differ at every digit; signed difference expansion is injective and determines both points. Finite prefix length L forces phase precision M·10^(-(L-1)). Reduced physical radical phases exclude the canonical phase, giving half clock after L=ceil(log10(9q))+2. Exact arithmetic phase theorem; no pi approximation supply. Typed analogy: named marked inverse spectral moment, alternating signed-table carry, complementary Chan–Pak rail (conditional only).
