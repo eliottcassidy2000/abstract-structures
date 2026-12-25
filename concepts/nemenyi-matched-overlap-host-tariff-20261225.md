@@ -1,0 +1,2 @@
+# Matched overlap host tariff
+Carrier: triangle-free subcubic graph encoded by directed triangles. Mark: one or two shared sites per edge. Move: double a matching whose endpoints have degree at most two. Read: exact minimum number 3v−e−M of sites. Defect: two doubled edges at one port exceed its three-site capacity. Composition: selected triangle-free graphs permit no triple shared site; cycles in the target are permissible, triangles are not covered. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/807144df9adcbe7eb0b04befab24d1ccd8cd5f01).
