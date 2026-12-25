@@ -34,3 +34,5 @@ For a two-sheet cycle trade the largest-prime high slice sums to zero in the oth
 ## One hidden rational line in a Singer read
 
 Distinguish removing a phase from quotienting a coefficient direction. For a proper Singer row span, one hidden rational line creates no false core below codimension one. At codimension one it creates the entire visible core with no compatible nonzero lift. The transitive projective orbit forces any hypothetical intermediate lift to make a non-base-field multiplier act as a base-field scalar. [Exact theorem and replay](https://github.com/eliottcassidy2000/math/blob/2e4d45264fc0a560d9193037fea475ba87826933/research/project11_singer_one_hidden_line_false_descent_dichotomy.md). This is an observer theorem on supplied packets, not a claim about the selected Witt witness.
+
+- [Voter margins versus the marked top event](voter-margin-top-event.md): identical pairwise margins and all proper induced ranking distributions can miss the full winner event; sharp extremal constructions on the indicated fibers.
