@@ -1,0 +1,3 @@
+# Matching moment and equal-displacement compiler
+[Fixed anti-involution path law](https://github.com/eliottcassidy2000/each-problem/commit/9ce0373951bd883f9494c5fd79e7f0d894957344): shared signs average to pairings of adjacent seam factors, yielding an exact matching sum and relative variance 1/(2m)+O(m^-2). Typed link: fixed symmetry → named matching moment → concentration.
+[Binary palindrome dial](https://github.com/eliottcassidy2000/each-problem/commit/5636ae61cfaf34a07646dabc89142e036e77d6be): equal-displacement packet swap differences, second-order recurrence, ten-macro trit correction. Typed link: affine commutator → binary place values without repeated resets → shorter fixed-modulus near-height construction. Neither yields exact all-integer Chan–Pak coverage.
