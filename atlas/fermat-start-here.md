@@ -11,6 +11,8 @@ Suggested use: choose a card, copy its carrier, specify the map, and try breakin
 
 ## Recent archive transfer cards
 
+- [Wheel clocks, cyclic drift and mixed-base survivors](../abstract-concepts/wheel-clocks-cyclic-drift-mixed-base-survivors.md): positive prime discrepancy tariff, exact cyclic repeat drift, growing correction moduli, five-eighths flip bit, ternary switch decoder and two-piece mixed phase survivor.
+
 - [Cap ports, three registers and derangement shells](../abstract-concepts/cap-ports-three-registers-and-derangement-shells.md): 3/5 permutation spread, missing-seven cross-component classification, local prime-prefix windows and rank-three endpoint decoder. [Ordered lag obstruction](https://github.com/eliottcassidy2000/each-problem/commit/ed899302ee296d2ad7f164135e8600c5684be07b): homometric sections, exact linear budget and phase-sensitive marks.
 
 - [Chern rank, complementary spectra and signed carries](../abstract-concepts/chern-rank-complementary-spectra-signed-carries.md): sphere-band rank, matching complement, signed annihilation, robust multiplicity, arbitrary carry and two lag clocks.
