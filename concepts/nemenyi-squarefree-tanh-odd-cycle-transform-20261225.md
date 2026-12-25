@@ -1,0 +1,2 @@
+# Squarefree tanh cycle transform
+With x_v²=0, write L as singleton variables plus twice every named directed odd cycle support. The all-card skew path series is E=2tanh(L/2); inserting scalar bridges gives 1+E/(1-rE). Named ordered partitions are the exact coefficient mechanism. The nonlinear transform preserves the support before aggregating. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/beee05e302ef5b50ac3df7fdb930ba777ee247a9).
