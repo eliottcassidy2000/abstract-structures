@@ -1,0 +1,3 @@
+# Two distinct compression mechanisms
+
+[Support realization](https://github.com/eliottcassidy2000/each-problem/commit/2dce5c97f7731f689f38e9b9b5c7e46aa3a02055) shows a nonlinear sparse constraint need not have small linear span. [BCH-style observer](https://github.com/eliottcassidy2000/each-problem/commit/d094e9a971f8353093eb3c61b192ff41eb9ca651) identifies all weight≤3 supports using three field-valued moments. [Paley joins](https://github.com/eliottcassidy2000/each-problem/commit/94e44af5697e5be6108c48d5b9b1e7484f6420d2) instead tensor physical graded spaces, multiplying ranks. The first is a sparse decoder, the second a multiplicative obstruction to universal odd Boolean rank. Keep named supports and homological maps distinct.
