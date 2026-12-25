@@ -1,0 +1,2 @@
+# Even-run backbone moment
+Condition on a named Hamilton path. Expand each listing's shared backbone adjacency factors. Odd selected chains cancel under reversal, while even chains contribute two orientations. Contract selected runs, order blocks, count compositions of even run lengths. This gives exact conditional mean H and hence unconditioned second moment. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/f14271b59e70d48f4ba651a32b5c50fbd56b0f40).
