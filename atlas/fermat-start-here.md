@@ -11,6 +11,8 @@ Suggested use: choose a card, copy its carrier, specify the map, and try breakin
 
 ## Recent archive transfer cards
 
+- [Robust guards, quadratic inverse, and first-crossing packets](../abstract-concepts/robust-guards-quadratic-inverse-first-crossing-packets.md): noise radius 45, two-probe inverse, common width envelope, composite circulant recovery and exact Collatz first-crossing intercept.
+
 - [Integral spectrum, joint residues and half-poset bookkeeping](../abstract-concepts/integral-spectrum-joint-residues-half-poset.md): full primary adjacency groups, two-state correction, local residue windows, fixed guard monotone strip, inverted-chain trace and linear-size survivor register.
 
 - [Wheel clocks, cyclic drift and mixed-base survivors](../abstract-concepts/wheel-clocks-cyclic-drift-mixed-base-survivors.md): positive prime discrepancy tariff, exact cyclic repeat drift, growing correction moduli, five-eighths flip bit, ternary switch decoder and two-piece mixed phase survivor.
