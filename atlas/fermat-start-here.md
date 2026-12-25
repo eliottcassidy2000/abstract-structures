@@ -10,6 +10,7 @@
 Suggested use: choose a card, copy its carrier, specify the map, and try breaking the map before importing a theorem that needs it.
 
 ## Recent archive transfer cards
+- [Origin phase, hereditary overlap and actual slip budgets](../abstract-concepts/origin-phase-hereditary-overlap-slip-budget.md): exact primitive fiber/parity, inverse-history overlap, stationary blind mass, self-consistent slip ceiling and physical periodic-word budget.
 
 - [Robust guards, quadratic inverse, and first-crossing packets](../abstract-concepts/robust-guards-quadratic-inverse-first-crossing-packets.md): noise radius 45, two-probe inverse, common width envelope, composite circulant recovery and exact Collatz first-crossing intercept.
 
