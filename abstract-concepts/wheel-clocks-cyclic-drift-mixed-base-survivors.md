@@ -1,0 +1,10 @@
+# Wheel clocks, cyclic drift and mixed-base survivor registers
+
+- [S6561](https://github.com/eliottcassidy2000/each-problem/commit/fffa366cc3add9c7eb3ec6813db9601308362f10): nonnegative omitted-prime atoms, prime wheel spacing shortens the sufficient moment exponent to 11n/25 for large n. No zero-location proof.
+- [S6562](https://github.com/eliottcassidy2000/each-problem/commit/1e89787f83e8fb342fc58cca10677f36e0d91ee1): mixed periodic words have a positive sharp repeat drift, minimized by one zero run and one one run of nearly equal lengths. Growing periods escape this bound.
+- [S6563](https://github.com/eliottcassidy2000/each-problem/commit/22346b9f42c85e065cf38ceeee1ee12fd409514e): correction width controls the allowed modulus growth in below-cap interval witnesses. Modulus is smaller than the remaining shortfall, so no equality forced.
+- [S6564](https://github.com/eliottcassidy2000/each-problem/commit/0b4f8686d5ce4e544b24ff5abb84b207c5f4b1ef): for an almost-spanning odd path, two return-path indicators are independent conditional on the shared middle arc, giving exact 5/8 parity success despite fixed exterior.
+- [S6565](https://github.com/eliottcassidy2000/each-problem/commit/231fc0cb8163810a19fe4ed0b6171766c021452c): iterated kernel losses form a ternary valuation staircase followed by a five-switch terminal residue table; the full height is unnecessary.
+- [Mixed-base survivor](https://github.com/eliottcassidy2000/each-problem/commit/bbc9be8bb97c5728f77000fb859c68d4c0d77854): the integer multiplicative recurrence is exact under the injective image fence, and (1,2,6) versus (1,3,6) has minimax 2/7 versus 1/3. Two split survivor pieces can overlap after tripling.
+
+Failure tests: count a physical tail rather than a generic positive tail; distinguish fixed repeated blocks from varying lengths; retain the survivor components before a noninjective wrap. No full Chan–Pak, Fermat, Collatz or LRC conclusion.
