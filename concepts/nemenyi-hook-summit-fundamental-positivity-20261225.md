@@ -1,0 +1,2 @@
+# Hook summit register
+The F_{[k]} fundamental coefficient in a homogeneous symmetric function isolates the single standard tableau of hook (n-k,1^k). For Rédei–Berge, it counts listings with k ascending arc-descent positions followed by no descents, i.e. two paths ending at one summit. Thus every hook is nonnegative; no unrestricted Schur claim. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/437d7715873827e61df8f213185a7f23521b6c27).
