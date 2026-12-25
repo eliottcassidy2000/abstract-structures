@@ -1,0 +1,3 @@
+# Live triangle incidence and harmonic coordinates
+
+The [exact harmonic form](https://github.com/eliottcassidy2000/each-problem/commit/60e6fa559c82a6a97990b074f46dd3ba2c3282fd) of a positive-H1 tournament is the normalized live-triangle arc incidence m_e/n. Energy equals live triangle count/n, but the physical nonzero support is richer. [Minimum integral gauge support](https://github.com/eliottcassidy2000/each-problem/commit/9e163db89b42823bafe30487c1a6fc1e3e8e07c7) instead comes from deleting edges to make a gain graph balanced. [All-order carousel star-mass nonsingularity](https://github.com/eliottcassidy2000/each-problem/commit/248320034262780c1cf51bf948e4bb48e765b884) shows positivity and missing stars cannot alone bound hidden lift rank.
