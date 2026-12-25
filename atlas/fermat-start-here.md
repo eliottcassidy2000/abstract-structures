@@ -10,6 +10,7 @@
 Suggested use: choose a card, copy its carrier, specify the map, and try breaking the map before importing a theorem that needs it.
 
 ## Recent archive transfer cards
+- [Positional stock rigidity and local affine recovery](../abstract-concepts/positional-stock-rigidity-and-local-affine-recovery.md): impossible homogeneous fixed-V digits, narrow-cell minor test, coherent fault budget and spare-head Hall capacity.
 - [Folded cycle errors, affine cubes and fixed-stock minimum](../abstract-concepts/folded-cycle-error-cube-and-fixed-stock-minimum.md): shared duration valuations, robust cycle code, fixed H inventories and class Rényi loss.
 - [Rank transport, seam height and Perron allocation](../abstract-concepts/rank-transport-seam-height-and-perron-allocation.md): exact residue capacity, observable quotient, minimum modular-seam height, simplex limit and marked apex transfer.
 - [Bounded delay and higher score-jet compiler](../abstract-concepts/bounded-delay-and-higher-score-jet-compiler.md): affine matchings, strong wrap obstruction, golden ideal census, bounded Hall tickets and sparse rational latency.
