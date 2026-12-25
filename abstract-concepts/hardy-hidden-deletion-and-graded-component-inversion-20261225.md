@@ -1,0 +1,3 @@
+# Hidden deletion line and grading before inversion
+
+[Rank-two H3](https://github.com/eliottcassidy2000/each-problem/commit/56a4b7fec077769e3d89dbaed943ae92e05e84d8) has one primitive absolute quotient after summing all eight deletion images. [Connected matrix counting](https://github.com/eliottcassidy2000/each-problem/commit/cee88fff2566ba43a5b8d07a7ae2b4471f7861f2) needs two component-shore gradings, not only the diagonal. Both identify unrecoverable structure lost by a restricted register. The [bad-triple flip criterion](https://github.com/eliottcassidy2000/each-problem/commit/4cd453d23e9b1e01bf42d3bbfb5e571b45179fc7) gives the contrasting positive case: one cyclic quotient plus rank one proves new face redundancy integrally.
