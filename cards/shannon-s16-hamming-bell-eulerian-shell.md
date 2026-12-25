@@ -1,0 +1,2 @@
+# Eulerian shell bell
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/be9054f046024377790880801ee818c6a5bfd5ff). The labeled Hamming shell mean h_n(k) has generating polynomial (1+y)^(M−n+1) A_n(y) weighted by binom(M,k). Newton gives strict log-concavity and symmetry; at k=M/2+x n^(3/2), normalized mean tends to exp(−16x²/3). Typed links: Eulerian descent count, hypergeometric shell, real-root interlacing, finite-population correction. Not individual Hamilton coverage.
