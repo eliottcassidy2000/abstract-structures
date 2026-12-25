@@ -1,0 +1,2 @@
+# Quadratic packing equality
+If a full odd-cycle packing polynomial has degree two, the disjoint graph is triangle-free. Mantel equality requires balanced complete bipartite disjointness. Cyclic-triple connected components coincide with strong components, so equality is exactly two nontrivial SCCs of depth one and equal odd-cycle counts. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/44d390207b23dc6b097e453dc505e605d9b4718b).
