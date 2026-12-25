@@ -1,0 +1,7 @@
+# Contact lattice, mixed radix-49 stock, aspect-sensitive occupancy
+
+- [Strict arc-flip contact lattice](https://github.com/eliottcassidy2000/each-problem/commit/18076d568f3a051f0c5b9092ef38cbba4adc9d6c): fixed internal board W, exact odd-support endpoint matrix P, each ideal contact addition gains ≥2H(W−v), exact second optimum gap 2 min row/column sum. Mixed response uses the literal skew part of P. [Archive S4d](https://github.com/eliottcassidy2000/math/commit/81f49e30bc2829038c26f3a045f554490e688e4f).
+- [Mixed radix-49 stock](https://github.com/eliottcassidy2000/each-problem/commit/80fdcd01e7b886f432579dfb3b7b2c544fc2b2e2): two seven-site cores h=49 W=824,872, exact coverage modulo 49^r through r=4. The cheaper core alone has one missing residue on each tested rung r=1..3. This is finite modular coverage, no general exact-height proof.
+- [Aspect-sensitive duration cap](https://github.com/eliottcassidy2000/each-problem/commit/991e6c5012288a71529315f70a4968c9dc99e30d): short horizontal graph points are never collinear under integer lifts. For X,Y≤M, N≤min(X,Y,2L) where L least dyadic with 8L³≥XY. The sharper square rounding improves the earlier independent 2/3 cap for s≡0 mod3. Not a limit law or orbit descent claim.
+
+Typed links: nonnegative bilinear contact kernel, exact one-hole finite witness, p-adic divided difference, short physical interval, constrained rectangle area.
