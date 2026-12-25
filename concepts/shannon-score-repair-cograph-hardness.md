@@ -1,0 +1,3 @@
+# Signed score repair: zero graph tractability and hardness
+
+[Proof and replay](https://github.com/eliottcassidy2000/each-problem/commit/9da05ac226fc2bef3efd79bb55a10c6dd49b2d58). Objective m - [k(n-k)+Σs−3cut_Z]/2. Cograph cotree unions/joins yield exact O(n²) cardinality convolution for optimum and multiplicity, arbitrary oriented complement. Bounded modular-width extends; zero-cover h gives FPT by conditioning then effective score sort. Complete report NP-hard even with all s=0: L-sized zero cliques with K2,2 contacts per original complement edge, Euler-orient nonzero complement; every optimum constant/balanced via strict guards, encodes MaxCut. Typed link: named module port rather than scalar H; physical Collatz/Chan–Pak application conditional.
