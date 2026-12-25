@@ -1,0 +1,3 @@
+# Root TypeII flip-derivative cut
+
+[Proof and replay](https://github.com/eliottcassidy2000/each-problem/commit/87a482cbae014abf381b7d67f7db09093321cf34). A=TypeII aggregate, D=(H(T)-H(T-v))/2; C_ij=H(U flipped i→j)-H(U). Exact A−D=−1/2 Σ C_ij 1[v→i,j→v]. Conditional mean −ΣC/8, variance (Σ incident divergence²+ΣC²)/64. Uniform random mean zero every order; normalized by mean H(U) the residual tends N(0,1/4), root-score interaction; all higher even path forests controlled. 33864 root signatures. Typed link: actual insertion seam and marked +2 response, not score-only neutrality, not Collatz convergence.
