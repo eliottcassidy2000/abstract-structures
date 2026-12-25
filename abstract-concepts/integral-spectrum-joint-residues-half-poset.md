@@ -1,0 +1,10 @@
+# Integral spectrum, joint residues and half-poset bookkeeping
+
+- [S6566](https://github.com/eliottcassidy2000/each-problem/commit/8848806693c4cfdae62f4db1cc5f6c6e3f474355): isolated prime-divisible eigenspaces determine integral Smith primary groups. The complete degree-57 adjacency cokernel is conditional on existence.
+- [S6567](https://github.com/eliottcassidy2000/each-problem/commit/359c746828aa5bc00473b95d553c28a831b99c4f): a fixed-width binary correction controls U and F jointly; independent state is more informative than affine height.
+- [S6568](https://github.com/eliottcassidy2000/each-problem/commit/598df4a23dfa400892f6a1b13d5d167e7bf7d1d5): place correction before the free suffix so reversed suffix's leading digits remain tunable. Exact residue and local relative-window richness coexist, but prime outputs and absolute coverage remain unproved.
+- [S6569](https://github.com/eliottcassidy2000/each-problem/commit/d49c24ba7d4126062b9e494b7d3207ef26bfd7d9): fixed reflected guards leave a literal 1D strip whose absolute heights are strictly monotone and separated; small residuals must leave that strip.
+- [S6570](https://github.com/eliottcassidy2000/each-problem/commit/8280956f4deb63c90ea95a0e051faf32d163bb8d): inverted relative simplices count by half-poset Lefschetz contribution, including fixed centers in the boundary. No interpolated barycenter witness is needed.
+- [Four-speed survivor](https://github.com/eliottcassidy2000/each-problem/commit/6f6f43978af2740ed49078c9bb9120c5c761749d): three actual components already survive on the 1,2,4,12 chain; for given phases the exact arc register grows by at most one component per step. Adversarial phase optimization is separate.
+
+Failure tests: a prime collision prevents integral spectral idempotent, a height residue does not specify its two inputs, and an involution reversing a witnessed edge is not a fixed vertex. No complete Chan–Pak or Moore-57 proof is claimed.
