@@ -1,0 +1,2 @@
+# Gain quotient cycle lift
+Carrier: nonzero prime-order orbits of affine multiplier. Mark: per-edge shift in Z/ell. Move: compose shifts around quotient cycle. Read: nonzero gain lifts to one long odd cycle; zero gain lifts to ell disjoint odd cycles provided quotient length≥3. Defect: fixed uncolored packing evaluated at two does not count fixed two-colored packings. Composition: disjoint quotient blocks multiply, color fixed identically across a permuted cycle orbit. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/2c217b0fe35cebb4013e5e80bd1e1d64e7c95889).
