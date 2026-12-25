@@ -1,0 +1,3 @@
+# Safe-prime Paley packing orbit peel
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/d5f1bd7ad82c12b0f93d086c6067c264140ecc66). For p=2m+1 with m odd prime, affine QR action on directed odd packs yields P=1+mx+p[(1+(m−1)x/2)^2−1]+pmQ with nonnegative integer Q, Q(0)=0. Translation packs spanning elementary cycles; multiplier packs centered and two independent m-shores; rest free. H/(pm)=m+Q(2). p11 1729=5+768+788+168 from actual free orbit counts (384,197,21); c7 corrected to3960. General divisor inversion retains centered stabilizers, composite fixed banks not evaluated. No universal odd H coverage.
