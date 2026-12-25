@@ -1,0 +1,9 @@
+# Physical observation banks and local reset collars
+
+Two December 25 results sharpen the same dictionary distinction between a numerical quotient and a realizable observer.
+
+* [Binary quintic evaluation obstruction](https://github.com/eliottcassidy2000/math/commit/cbfe9d8452e2a61e2e31fc0a84e3ab1f2c03c296): six rational coordinates, integer index 72, but seven physical directions needed. Unit projective brackets form a constrained graph. Contrast [downward-closed all-prime interpolation](https://github.com/eliottcassidy2000/math/commit/74c91f961424bbcb754f52df6543cf22d2336836).
+* [Nested reflection all-depth coverage](https://github.com/eliottcassidy2000/math/commit/bd15a79ae597a4d96696c8b135442f1b9f65cae7): actual Hamilton count H=P(1) lies on two dyadic rails 1,5 mod16. An enclosing forward/return collar preserves arbitrarily many known digits of H while resetting the valuation of the separate physical register P(2) to 4 or 5. Subsequent length control toggles any chosen higher bit. Every allowed finite residue is realizable, but exact integer coverage does not follow. Contrast the marked Collatz [two-sided seams](https://github.com/eliottcassidy2000/math/commit/b2e25a42ce76b5c0a0b6957ad79e00d3e1ee1b5c), where the marked physical input cannot be discarded.
+* [Adjacent-pair mod64 clock](https://github.com/eliottcassidy2000/math/commit/639f1788dc191163b3c43625366f79dd0872e91c): the linear fixed-path selector has a quadratic named-pair Hamilton shadow; the exact product structure is noninterchangeable with a field-linear read.
+
+Transfer question: when a read is a lattice generator rather than an arbitrary functional, can a local reset change the missing coordinate without destroying existing physical data? Conversely, when the residue system is complete, a separate archimedean size argument is essential before asserting global coverage.
