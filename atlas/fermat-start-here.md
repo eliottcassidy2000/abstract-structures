@@ -10,6 +10,7 @@
 Suggested use: choose a card, copy its carrier, specify the map, and try breaking the map before importing a theorem that needs it.
 
 ## Recent archive transfer cards
+- [Dyadic atoms and collision carriers](../abstract-concepts/dyadic-atoms-and-collision-carriers.md): nonapex dyadic reservoir, metric group ambiguity, rational pole reduction and explicit invariant surface.
 - [Voltage fibres, gain sieves and clock multiplicity](../abstract-concepts/voltage-fibres-gain-sieves-and-clock-multiplicity.md): balanced coarse switches, finite digit mixing, padding obstruction and delayed lift multiplicity.
 - [Reserve counts, protected gains and frame thresholds](../abstract-concepts/reserve-counts-protected-gain-and-frame-thresholds.md): conditional hypergeometric law, exact gain decoder, component threshold, quantitative rounding and prime-power cosets.
 - [Primary projections, endpoint decks and subdegrees](../abstract-concepts/primary-projections-endpoint-decks-and-subdegrees.md): Smith recurrence, full stencil locality, prefix obstruction, cover transform and marked transport rank.
