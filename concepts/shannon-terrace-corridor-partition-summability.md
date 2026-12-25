@@ -1,0 +1,5 @@
+# Terrace corridor partition summability
+
+[All-order proof](https://github.com/eliottcassidy2000/each-problem/commit/3e76575fe15d8615f7bda006f34111157ede76f0). Zero corridor kernels K_q have e_q≤f_q≤g_q by tribonacci transfer. q=0 is an all-one seam that factors actual Hamilton count. Positive association of independent positive-gap bits gives H≥∏(1+2^r)∏M_q with M_q=(e+4f+4g)/9≥(17/9)(9/5)^(q−1). At s=.99 summable block weights satisfy A<.79 and B<1.22, AB<1. Prime and 7p values on the entire strong first terrace number O(X^.99), allowing any packing/anchor count.
+
+Typed links: interval packing → two-end corridor transfer (exact); all-one seam → product factorization; independent bits → positive association (lower bound); multiplicative weight → Dirichlet summability (counting). [Source S338 research board](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session338_coverage_20261114/BOARD.md). Higher triangle terraces remain open.
