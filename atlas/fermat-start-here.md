@@ -10,6 +10,7 @@
 Suggested use: choose a card, copy its carrier, specify the map, and try breaking the map before importing a theorem that needs it.
 
 ## Recent archive transfer cards
+- [Bounded delay and higher score-jet compiler](../abstract-concepts/bounded-delay-and-higher-score-jet-compiler.md): affine matchings, strong wrap obstruction, golden ideal census, bounded Hall tickets and sparse rational latency.
 - [Mixed-line compiler and golden return stocks](../abstract-concepts/mixed-line-four-register-and-golden-return-stocks.md): four-state mixed block transfer, scalar periods, fixed packs, rational compiler latency and gap-polynomial factorization.
 - [Primitive token swaps and multicolor stock](../abstract-concepts/primitive-token-swap-and-multicolor-stock.md): actual smaller quotient predecessors, all-color congruences, erasure panels, stabilizer histogram and affine moment pencil.
 - [Chord factors and marked congruence stocks](../abstract-concepts/chord-factor-and-marked-congruence-stocks.md): circle chord gcd, tetrahedral unit stencil, wrap tariff, stripe progression lane and nonblind dilation.
