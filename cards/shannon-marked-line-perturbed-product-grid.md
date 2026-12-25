@@ -1,0 +1,2 @@
+# Marked-line perturbed product grid
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/f633314efe8f833c6a033b3bc3e7ad1940eb1c37). Exact physical stock turns outer binary words into independent positive integers L,R, with H=wLR+VL+UR+h(F(L)+F(R))+parity guards+D. Binary recursion F(2x+1)=F(x), F(2x)=F(x)+x+(x mod2). Five consecutive odd Hamilton counts at every N≥1 via Ψ(N)=1920N²+1905N+30F(N)+461+15(N mod2). Typed links: product tables, dyadic carry, boundary stocks, quadratic ray of positive abundance. Not all odd counts.
