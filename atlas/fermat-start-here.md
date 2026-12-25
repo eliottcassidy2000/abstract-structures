@@ -10,6 +10,7 @@
 Suggested use: choose a card, copy its carrier, specify the map, and try breaking the map before importing a theorem that needs it.
 
 ## Recent archive transfer cards
+- [Swap-block routing, overlapping reflection and repeated-port obstruction](../abstract-concepts/swap-block-routing-and-repeated-port-obstruction.md): fixed odd counts, phase inventory, stock transform and two-pair census.
 - [Symplectic deletions and contracted stock Stirling transform](../abstract-concepts/symplectic-deletions-and-contracted-stock-stirling.md): supported radical, complementary cut signatures, contraction polynomial and marked prime exits.
 - [Fixed-error shells, fair orbit sampling and marked valuation](../abstract-concepts/fixed-error-shells-fair-orbit-and-marked-valuation.md): exact finite error shells, fair-bit stopping tariff, exact composite prime-power windows, singleton obstruction.
 - [Two growing stocks, signed memory, and marked period costs](../abstract-concepts/two-growing-stocks-signed-memory-marked-period-cost.md): ternary-dyadic +2 rail, polar memory ranks, period and projection costs.
