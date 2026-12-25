@@ -1,0 +1,13 @@
+# Weil math archive transfers 0331–0335
+Chronological source: revision 7aa86d85a019c1b5744e217af7c38e608234b470, S131–S135, 2026-10-31/11-01. [Canonical ledger](https://github.com/eliottcassidy2000/each-problem/blob/main/routes/weil-named-session-cycle.md).
+
+| Transfer | Preserved object and limitation |
+|---|---|
+| 331 | [Marked seam table](https://github.com/eliottcassidy2000/each-problem/commit/79a599a74b1084d06ac31db65e440ffd564b3f55). Run-order state retains four channel imbalances and connectedness: 68 of 512 cases pay four additional seams. Exact residue relaxation, not actual square-sum attainment. |
+| 332 | [Output/time clock](https://github.com/eliottcassidy2000/each-problem/commit/5300253b76e446bec0f947ee82e548784a58af8c). Narayana cubic companion gives pure-blue modular output period 2D, timestamp lcm(2D,M/gcd(M,8)), special ramification at31; 1229 primes tested. Not full A000568. |
+| 333 | [Second core floor](https://github.com/eliottcassidy2000/each-problem/commit/867a11c62fcab521b8b502155e7119d8756ec6fc). Discrete replacement ratios27/25,125/81 classify near-minimum SCC strata, not unrestricted strong spectrum. |
+| 334 | [Exponential induced-gap fence](https://github.com/eliottcassidy2000/each-problem/commit/8aabbd1a87dd39192a00e43fb375dc6cee800adf). Path cover merge with named colors yields H(A)≤Δ3^(Δ−1); logarithmic gap and O(X/log X) nested-ray count. Not arbitrary branching. |
+| 335 | [Two/three-control basin density](https://github.com/eliottcassidy2000/each-problem/commit/1505e4986df94e787662260a3f67feb535c56421). Fixed Conway PRIMEGAME: cap2 and cap5 preserve full basin labels at control counts2 and3. Exactly rational lower bounds and residual mass <0.001. No ordinary Collatz or general FRACTRAN theorem. |
+| Related | [Pair-budget classifier](https://github.com/eliottcassidy2000/each-problem/commit/6f8df2044600bba1d491ae2df7db29905c26ffa5) sharpens inherited polynomial step bound from exponent9 to6. [Applicability four-bit successor tariff](https://github.com/eliottcassidy2000/each-problem/commit/3afeff10181dfb22c9afe0fa53de45b3a81fdad8) distinguishes exact grade increment, terminal basin, and full successor. |
+
+The three machine observers are genuinely different: a static prime-threshold lattice describes enabled rules, a short finite lookahead needs named threshold information, and a proved invariant may compress terminal behavior without preserving the trace. S135 already proved the fixed PRIMEGAME basin theorem; earlier transfer329 independently rediscovered part of it. See source and proof links for exact scopes. Numerical echoes are not separate proof claims.
