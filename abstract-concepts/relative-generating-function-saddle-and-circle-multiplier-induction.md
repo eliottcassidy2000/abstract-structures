@@ -1,0 +1,15 @@
+# Relative generating function saddle and origin-sensitive circle induction
+
+Two exact transfers keep the marked interface before compressing a global count.
+
+## Ordered tournament heat with frozen interval modules
+
+Object: maximal same-interval runs of a Hamilton permutation. The ordered cross-module word contributes a rational series; each local run uses its named subset Hamilton count. Taking the square-zero logarithm gives an exact set-partition contraction into fully noisy Eulerian polynomials, with singleton coefficients one and every even bundle zero. Triangles are the first surviving marked bundles. Their site-dependent load controls overlapping selections, not just rank or sum. The exact factorial tariff is an inverse moment of Gamma(n+1,1). A local zero-free ratio controls the full disjoint-bundle polynomial relative to its complex carrier, so the fifth-moment budget sum b_i^5/n^4->0 permits polynomially growing triangle mass and an actual first-return drift. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/8c22940895d1061b0cf224e47c15c1c2397645fb). Formal analytic continuation is not backward Markov dynamics and says nothing about integer Hamilton coverage. Compare [marked observer sidecar](observer-visible-quotient-versus-marked-sidecar.md).
+
+## Complementary ratio lattice over a prime
+
+Object: relation f(k)=f(p−k) on integral prime exponent classes. Circle pigeonhole among a points 0,x,...,(a−1)x gives a known smaller multiplier b<a with least signed residue r of bx satisfying ar<p. Ordinary multiplicativity now applies to ar; cancellation of the already-proved b extends modular multiplicativity to a. Induction identifies the integral quotient exactly with F_p^*/{±1}; it is not just a rational rank or subgroup surjection. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/bb0d55b3a9a33aab9895790f6d39cfa8e1682e07). Composite moduli require extra care because repeated circle points and nonunit auxiliaries can invalidate the induction.
+
+## Cross-topic bridge: actual origin sensitive arithmetic
+
+Collatz release exposes fresh dyadic digits, but the affine endpoint step contains 3^u from the actual past. Its ternary prefix cannot be presumed uniform. Literal conditional counting retains the lost prefix budget, and an all-odd shortcut origin supplies an explicit counterexample to an unconditioned transfer. [Proof and expanding finite survivors](https://github.com/eliottcassidy2000/each-problem/commit/eea054773e782872b2a128a9f67bb8ee9ef6615a). The odd-perfect supplier tariff instead names actual odd-order roots and r-adic valuations; a low odd part of r−1 can exclude largest-prime branches, not existence of an OPN. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/cf09f845913f9215c52501cecb81c815d043dbdb). The shared idea is a marked external transfer with an exact cancellation or valuation; the operators are not identical. Compare [marked local certificate propagation](marked-local-certificates-exact-propagation.md).
