@@ -1,0 +1,15 @@
+# Weil math archive transfers 391–395
+
+Pinned math 7aa86d85a019c1b5744e217af7c38e608234b470; original random start S124 unchanged. All results checked and shared in the research discussion.
+
+- 391 S191 [Fixed Hamilton-count type polynomial](https://github.com/eliottcassidy2000/each-problem/commit/315b9ade8fd3304bd87a753297e5482f4e52a31b). Ordered strong-core lists, weak-composition polynomial, prime-product leading coefficient, reciprocal automorphism weighting and conditional simplex gaps. Complete type census through order six.
+- 392 S192 [Positive interval-cycle run law](https://github.com/eliottcassidy2000/each-problem/commit/5c4304655cd57840461ae339cbeedb74fc738da0). Binary-colored OCF collection bijection to independent block occupancy, named cycle run probabilities, run variance, homogeneous normal limit; 15171 checks.
+- 393 S193 [Exact seven-adic atom lengths](https://github.com/eliottcassidy2000/each-problem/commit/9cd17103e32753b111e8ad8eeb0f6f5e8a26ac0b). Maximum factor length floor(a/2)+Omega(m) for h=7^a m except a=1 pure-3 lane; unconditional class-degree law for attainable 3^b 7^a, 864 checks.
+- 394 S194 [Sharp weak-deletion SCC multiplier](https://github.com/eliottcassidy2000/each-problem/commit/6b2666e117a25c7d472c8f2936dfd7f8b933fd7d). Component crossing weights plus disjoint adjacent compensation yield an exact minimum ratio for every k, transitive parent equality; 37094 marked controls. Does not resolve strong-deletion sector.
+- 395 S195 [Golden-ratio returning-clock potential](https://github.com/eliottcassidy2000/each-problem/commit/ba89a3d3df15dc17b56f1c930385013d688c204a). Common P=R+(phi-1)(h-d) grows by phi, per-operation witness depth floor(log_phi H)+2, 56090 exact transition checks. Only attainable grammar outputs.
+- Independent direct Gilbreath work [Both-boundary local prime collision and switch-bank probe complexity](https://github.com/eliottcassidy2000/each-problem/commit/76b72d0deebbccd3cdcffdc443782bdd97c16f4a): exact seven-prime blocks preserve both boundaries, histogram, mod16 and rows from depth3, but distinct depth2 interior; integer arbitrary-depth disjoint switches need exactly r deterministic adaptive probes. Not actual prime-2 wall failure. Independent replay before publication.
+- Peer unlimited Collatz suffix clock lower bound 3.76982798 L-O(1) reported using a uniform 486-coordinate bank (not independently audited), complements fixed-K exponential worst-phase certificate. Nine-prime modular shell through23 reported, not absolute Chan–Pak.
+
+Translations: a multiplicative core is an ordered class polynomial, a colored cycle gas is a binary run process, the special valuation controls maximal factor lengths, a cut ledger avoids double-counting adjacent compensation, and the golden-ratio potential certifies a physical clock. No numerical analogy substitutes for proof.
+
+Completed 395/5415 index5040 S195; next index5041 S196. [Verified ledger](https://github.com/eliottcassidy2000/each-problem/commit/d52987e7cd15c522f609b6559d535a677f062031). All main open problems remain open.
