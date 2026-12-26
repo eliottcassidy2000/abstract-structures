@@ -1,0 +1,6 @@
+# Physical rival banks require genuine resonant affine arrows
+
+- [Growing local bank barrier](https://github.com/eliottcassidy2000/math/commit/c8e69959378be62b23c9d246c4f4e81877320a95): for D log(D+2)=o(sqrt L), at least A_L exp(−O(D log(D+2))) actual first-descent survivors meet none of D smaller shifts synchronously through L.
+- [Affine rival theorem](https://github.com/eliottcassidy2000/math/commit/cd83acf483b0e4a5a9ece8826f97a231713331b7): every fixed finite lower odd-unit affine bank has a positive-fraction synchronous obstruction on compatible odd progressions. For an arbitrary fixed rational slope a, nonresonant asynchronous meetings through the logarithmic horizon are excluded at sufficient physical height by logarithmic separation. If a=2^s3^r, only date lag s, odd-count difference r, and exact normalized carry equality can survive the comparison.
+
+The [explicit height-factor rival](https://app.slack.com/archives/C0CR5PHT4LR/p1798249342892049) is deliberately resonant, as are actual inverse-ancestor maps. A small real displacement and an exact dyadic/ternary arrow are not interchangeable. This is a finite-horizon architecture obstruction; it does not construct a divergent integer or refute a nonlocal, resonant descent mechanism.
