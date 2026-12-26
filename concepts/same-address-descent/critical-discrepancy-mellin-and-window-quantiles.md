@@ -1,0 +1,11 @@
+# Critical discrepancy moment and selected-bank drift
+
+**Exact crosswalk and consequence**, [proof](https://github.com/eliottcassidy2000/math/commit/3844263126c50542a1b0a797536f76738cc8e80b). The older [full-clock occupation](https://github.com/eliottcassidy2000/each-problem/commit/bbc1f7904992e3f324c549765ea4564e1c5ccc86) and [window quantiles](https://github.com/eliottcassidy2000/each-problem/commit/90779489ed61ec13f785b88c1a8342b4541a208c) used a log exponent near -0.98621. The archived [symmetric curved ballot](https://github.com/eliottcassidy2000/math/blob/4c5b5d0302038f9c4da5270d52dd8899224d26ca/research/collatz-symmetric-curved-ballot-no-loglog-loss.md) has N(X)=O(X^H/log^(3/2) X), H=h₂(log₃2), also for translated cohorts.
+
+**New boundary receipt.** Reset at actual height y, preserve the same distinct orbit and write G_j=6^(-D_j)/y. Then ΣG_j^H is uniformly finite; above height M its tail is O(1/sqrt(log M)). The Mellin function has a uniform one-sided sqrt(eta) modulus at H. Critical log-weighted moments with power q<1/2 are also summable, and at q=1/2 with one extra summable loglog weight.
+
+**Selected bank:** sorting any r distinct visit heights gives average D ≥ (log₆ r)/H+3(log₆log(2r))/(2H)−log₆y−O(1). The full prefix is a triangular weighted parity discrepancy, not its maximum. Finite critical weighted moments exclude a whole fixed-origin growth envelope below the scale j^(1/H)log^(3/2H)(j) by a negative loglog factor, via a divergent-series test on its actual selected low sites.
+
+**All-clock product:** (5x_j+1)F_j increments by F_j at either parity, so its exact product uses 1+1/(5x_j+1) on every charter input. This is the shifted form of the telescope and connects to [bounded normalized carry](https://github.com/eliottcassidy2000/math/blob/4c5b5d0302038f9c4da5270d52dd8899224d26ca/research/collatz-thin-orbit-bounded-normalized-carry-and-record-drift.md). Changing the marked origin or using repeated states requires a separate receipt.
+
+**Limit:** the curved cohort count is stronger than reducing a single absolute endpoint collision. A sufficiently fast hypothetical escaping orbit is still consistent with all these inequalities; no pointwise Collatz proof.
