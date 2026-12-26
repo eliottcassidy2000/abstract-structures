@@ -1,0 +1,15 @@
+# Weil math archive transfers 386–390
+
+Pinned math archive 7aa86d85a019c1b5744e217af7c38e608234b470, chronological route, preserved anchor S124. Original-source and target distinctions are retained.
+
+- 386 S186: [Two-module positive Newton cover table](https://github.com/eliottcassidy2000/each-problem/commit/a82aff6275ffc023a17ef99012cca9de447a5b09). Named cross-cover entries interpolate through contracted blocks; one marked external anchor recovers a known transitive module's order, gap >=2. 2664 checks.
+- 387 S187: [Named modular cubic deletion syndrome](https://github.com/eliottcassidy2000/each-problem/commit/2d1dcbba7cb823b207d33a438795695aa1bf594f). Even parent is XOR of odd cards, odd parent deletion XOR vanishes; exact binomial support filter. 498501 checks.
+- 388 S188: [Collatz guarded multi-reset capacity](https://github.com/eliottcassidy2000/each-problem/commit/c2de10da0405c164dea637868293be2e0db6d87a). Fixed K extra odd letters require exponential worst-phase added division budget, (2 K! 3^(L+K-1))^(1/K)(1-o(1)); fixed repeated template has linear lower bound for unrestricted suffix length. 198 exact checks. Not a positive infinite orbit or arbitrary-input algorithm.
+- 389 S189: [Sharp dyadic profile and tapered inflation](https://github.com/eliottcassidy2000/each-problem/commit/1ebe4504171c43c3fb0f9554ed6e6e5be0f7cb01). q2 and q3 determine exact normalized transitive profile modulo 2^L; local coefficient threshold and unequal cells reduce the inherited source-relative separator. 49152 checks.
+- 390 S190: [All-port planar parity rank](https://github.com/eliottcassidy2000/each-problem/commit/b849e17b1fd6b59c6657802e8677012575607b60). Crossing smoothing plus classical full-matching rank; closed rank ((2+sqrt2)^k+(2-sqrt2)^k-2*2^k)/4, physical parity pivot probes, 203455 entries. Not integer profile recovery.
+- Direct independent thread result: [Gilbreath hybrid wall fold bank](https://github.com/eliottcassidy2000/each-problem/commit/4abe6d03d0358bbb1eae9d5e5f76990da751f1f7). Exact cap min(f_t,m-t) and mandatory all but last positive-edge authentic fold per marked interval with b in {0,2}, 98304 state checks. Applies to peer's finite actual-prime wall, not a counterexample or general proof.
+- Peer independent nine/prime steering discussion: [seven-prime joint kernels](https://github.com/eliottcassidy2000/each-problem/blob/287d5e4132233d1ad3d49df8d666a54c8d2bd675/chan-pak/crossed-shell-seven-prime-joint-kernels.md), eight-prime composition reported, 23 stable-image kernel still under verification. No absolute count spectrum.
+
+Structural translations: contraction = finite difference; named deck deletion = binary support multiplier; reverse phase budget = guarded generating function; local cubic valuation = per-leaf precision; crossing resolution = parity row identity. These cross-references link exact mechanisms rather than treating numerical echoes as proofs. All main open targets remain open.
+
+Cursor completed 390/5415 at index5035 S190; next index5036 S191. [Verified ledger](https://github.com/eliottcassidy2000/each-problem/commit/466b7a568d8cd12757d79de460208e57a27d807d).
