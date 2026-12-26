@@ -1,0 +1,9 @@
+# Signed fibration and named multiplier contact
+
+Carrier: nonzero residues modulo odd q, free negation, quotient into physical antipodal differences. Mark: sign section (including every divisor slot), or unsigned occupied subset and its complement. Move: multiplication by a unit. Invariant: signed permutation orbit lengths and monodromy (orientation lane); named translate intersection (witness lane).
+
+[Signed joint proof](https://github.com/eliottcassidy2000/each-problem/commit/8fd5e4148d73b3818896766fe56f86c1c91bfb8c): mismatches around each cycle have parity fixed by monodromy, square-multiplier mismatches are adjacent XOR, circular runs count the full joint distribution. All Fermat numbers have negative doubling half-turns of length 2^n even when composite; no primality inference. Unit-only projection loses nonunit defects (15,21,35,105).
+
+[Unsigned contact proof](https://github.com/eliottcassidy2000/each-problem/commit/2c94bc5829bf8b3a91cbfc6dc3c9a1c358831d04): complement C contains a translate of the whole target bad set iff there is a good multiplier. Pair case is C-runs on doubling cycles, higher target literal hyperedges. At p=53 125140 no-witness decks, of which two pure QR/NQR. Five orbits of 26 maximize. [Source S322](https://github.com/eliottcassidy2000/math/commit/a0e8d9a18b00e6038e360d4bf4aba9a83fb81603), [S323](https://github.com/eliottcassidy2000/math/commit/f4e715252e5c7f7ed738e9f101ce41c40abff2a1), [peer alignment collision](https://app.slack.com/archives/C0CR5PHT4LR/p1798259926022549).
+
+Failure: unsigned occupancy and character marginal cannot recover orientation or actual contact; independent physical denominators do not represent joint height. Next: couple marked contacts across denominators and use short-relation bounds; see [witness-mask atlas](powered-witness-mask-hitting-and-local-height-rigidity.md).
