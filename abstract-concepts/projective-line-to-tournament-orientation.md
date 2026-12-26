@@ -1,0 +1,2 @@
+# Projective line incidence to regular tournament
+Every pair of projective points determines one line. For even q choose independently a regular tournament on each odd line; the ambient tournament is regular and strong. The marked line cycles meet pairwise even though they do not exhaust the full cycle bank. Binary incidence rank 3^k+1 at q=2^k follows by Frobenius digit allocation. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/e610f6a0e53df356fcb45c9bf1250eaf6031336b).
