@@ -1,0 +1,5 @@
+# Local winding span versus global neutral topology
+
+The [H37 integral winding image](https://github.com/eliottcassidy2000/math/commit/5e7dc010b62b56cafd1231dc34590a2c850f400f) has sixty independent primitive coordinates but only one common mod-two sign sheet: all parities agree. The [actual quotient collapse](https://github.com/eliottcassidy2000/math/commit/4eed26714c09e1d39f944bde77eec47db89fc613) is homotopy equivalent to a bouquet of 811 circles; the detected H1 quotient has rank60, with free kernel751. The transitive component has a different topology and winding dependence.
+
+The [collapse antimatroid](https://github.com/eliottcassidy2000/math/commit/82c6abb954677fac2ca3c802cb16a95f965f10aa) exposes the prerequisite rule. H37's 1170 squares form 90 disjoint nine-face packets and 360 free singletons, with exact valid face orders 1170!(187/315)^90. H43 has a different five-face packet shuffle and H23 has overlapping prerequisites. So the exact renewal-like factorization is an actual incidence statement, not a count of local witnesses. None of the finite topology results supplies an all-order homology theorem.
