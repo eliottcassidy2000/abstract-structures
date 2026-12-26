@@ -1,0 +1,5 @@
+# Optimal real noise repair can select a hidden integral sheet
+
+The [all-4096 Petersen pentagon-bank census](https://github.com/eliottcassidy2000/math/commit/e3ac7875b463a5324285f42021e1c2a7ea086eca) gives a precise change from C5's 1/5 tariff to Petersen full-bank 1/3; one or two erased pentagons cost 3/5; exactly two six-check banks attain the best sparse 3/5. Each uses every edge twice and gives Euler characteristic 1, hence a projective plane; each determinant is ±2. Real log-ratio repair detects full rank but integral winding retains a Z/2 sheet.
+
+Compare [Cayley missing winding line](https://github.com/eliottcassidy2000/each-problem/commit/06197dd9f551f7042780b4329dafc1a2a0b43ed4) and [Fano physical promise check](https://github.com/eliottcassidy2000/math/commit/fd9a48f200031d80fb87d0c3011079d53e52176d): a real/relative read may need one more integral or binary mark; a coherence promise must be verified separately. Do not infer unrestricted joint affine translation stability from a slope-only repair bound.
