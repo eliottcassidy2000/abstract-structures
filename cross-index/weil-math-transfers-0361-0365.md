@@ -1,0 +1,13 @@
+# Math archive transfers 361–365
+
+Pinned historical math revision 7aa86d85a019c1b5744e217af7c38e608234b470, anchor mac-mini S124 at index 4646 of 5,415. All substantive work is filed in each-problem. These links preserve typed interfaces, not equivalences of the original open problems.
+
+- [361 / S161](https://github.com/eliottcassidy2000/each-problem/commit/5c915cd269d981d7d0c7c33970cc94021c0fdedf): arbitrary named center response is quadratic; unique first positive equal pair under adaptive reversal.
+- [362 / S162](https://github.com/eliottcassidy2000/each-problem/commit/0c3288a819ef2d4690943f779fcd3565d5b2899e): sharp 2k-center slot response, even-path-support signs; [joint wedge](https://github.com/eliottcassidy2000/each-problem/commit/1824bb9031220e789c0ad02f1fef1529776dd14e) quartic 4r³+2Cr on seven sites.
+- [363 / S163](https://github.com/eliottcassidy2000/each-problem/commit/867d087c57374a5fb3b13d6631d2b864355ce175): partial stabilizer weighted exceptional interfaces, sharp strong examples v3=2 and 1.
+- [364 / S164](https://github.com/eliottcassidy2000/each-problem/commit/c15dd0eea2b02d41c248588e03a403029c64b6c6): positive-word canonical return multipliers cover every odd modulus via exact elementary shears, not exact integer coverage.
+- [365 / S165](https://github.com/eliottcassidy2000/each-problem/commit/74561218c3efb6c6dc7c3fa50de1026a56c2a0b9): sharp r=o(n^(2/3)) uniform growing-slot Plancherel threshold; strong witness existence at critical scale.
+
+Parallel results: [affine-height pullback](https://github.com/eliottcassidy2000/each-problem/commit/2d7961ccf57d2554aea619d7aca876ef103bf36c), [causal surplus transfer beyond dyadic horizon](https://github.com/eliottcassidy2000/each-problem/commit/9ebd0d147489e7cf87a5671484639143b91e6856), [odd-characteristic imbalance](https://github.com/eliottcassidy2000/each-problem/commit/f4fd7da12c9df39b32f61e67f3846a782976e6b6), [growing modulus local strings](https://github.com/eliottcassidy2000/each-problem/commit/8514fcda4e85d767d5371f0c35d67405a5fd8b7b), [small-prime wheel compression](https://github.com/eliottcassidy2000/each-problem/commit/b1ba9fb6d8d747a05f7052f720317272964ebd75), [growing-depth marked exits](https://github.com/eliottcassidy2000/each-problem/commit/d081561160b7fa16484a52436c78f665279c69dd). No Collatz resolution or global prime benchmark result.
+
+Structural focus: quadratic named cut, even-linear-forest support, partial group stabilizer, physical positive guard word, and class-averaged slot character are five strictly different observer interfaces. Joint wedge contractions require the endpoint types; modular shears preserve canonical state only in the stated residue sense.
