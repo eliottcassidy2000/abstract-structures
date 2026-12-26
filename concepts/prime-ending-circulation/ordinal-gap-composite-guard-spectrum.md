@@ -1,0 +1,11 @@
+# Actual consecutive gaps, composite guards, and conditional ordinal spectrum
+
+**Conditional theorem under specified marked uniform short-tuple HL.** [Proof](https://github.com/eliottcassidy2000/math/commit/743fa826a8d0cee716af682b7ef19ec5ea172ed0). Factorial moments at a sampled root prime yield a marked Poisson limit with independent uniform reduced-residue marks at every fixed wheel. Selecting first successive points retains the literal empty intervals, so all interior composite guards remain in the conditional model.
+
+For a prime p, half-gap divisibility observes equality of two consecutive unit residues. Equality indicators in an iid uniform-state chain are independent even though its full modular differences are dependent through the shared endpoint. Thus for chord powers the limiting local activation is 1/(p-1), not the uniform-integer activation 1/p. The two-variable characteristic function of adjacent half-gap residue differences instead contains three unit-residue Fourier factors, including their difference frequency.
+
+The unbounded chord read is justified by an unconditional sieve/spacing estimate: on gaps in a bin of height H, a high moment costs O(H/log X) by the all-pairs upper sieve; the actual consecutive spacing gives probability O(log X/H). Hölder makes the weighted dyadic tail summable, and the finite wheel cutoff can be removed. The conditional ordinal process is independent at leading order for this chord read, with centered white mixed spectrum at fixed ordinal lags.
+
+**Contrast:** [uniform-integer diffraction](https://github.com/eliottcassidy2000/each-problem/commit/224c4f76ba880ee09fc7f27436f6bc591f623944) is pure point and has a sharp denominator tail; [interior marked moment law](https://github.com/eliottcassidy2000/each-problem/commit/183f36aad30051ddeae2c9a59d6b380042b9346d) keeps the exact prime-tuple correction before interval exclusion. The distinction is physical sampling plus named gaps, not a different plot of the same spectrum.
+
+**Limit:** ordinary fixed-shift HL alone does not suffice; the marked uniform assumption is explicit. Subleading correlations, growing ordinal lags, actual prime bias and Hardy–Littlewood triangle deficit remain open.
