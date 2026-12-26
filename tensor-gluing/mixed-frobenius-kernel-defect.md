@@ -1,0 +1,7 @@
+# Mixed Frobenius kernel defect
+
+Carrier: finite-dimensional commutative k-algebras B_i with unital subalgebras A_i over perfect characteristic p, F^h Frobenius. Aliases: tensor pullback versus tensor of pullbacks, mixed nilpotent slots, branch–jet defect. Let n_i=dim B_i, r_i=rank F_i, a_i=dim(A_i∩im F_i).
+
+Operation: joint inverse image of ⊗A_i is ⊗F_i^(-1)A_i plus the sum of tensors with at least one kernel slot. Its dimension ∏n_i−∏r_i+∏a_i. Difference from separate pullbacks at two factors k1(r2−a2)+k2(r1−a1). Equality precisely if no distinct factors have a nonzero kernel and proper allowed image. Residue branch partition persists, yet independent saturation can miss mixed nilpotents forever. Example dual numbers tensored with two reduced branches, diagonal branch data: separate dimension 2, joint dimension 3, t⊗(1,0) enters only jointly.
+
+Preserves: exact joint Frobenius condition and named kernel grading; misses no nilpotent slots. Forgets: geometric global comparison, height inequality, actual descent. [Source/proof](https://github.com/eliottcassidy2000/absolute-shtuka/commit/556b5749c68e38a5132c5c2bea01b546550dfdff), [canonical filtration extension](https://github.com/eliottcassidy2000/absolute-shtuka/commit/d0de221672af1b5b4891dc2af2a1bb306bfcbac7). Independent [ramification degree hiding family](https://github.com/eliottcassidy2000/absolute-shtuka/commit/90136dd39c76b50cdd3dd5efbdbb2935d86df254) shows bounded degree can lose value-group/residue extension even with same uniformizer polynomial.
