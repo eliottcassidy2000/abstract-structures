@@ -1,5 +1,7 @@
 # Start with a mechanism, then choose a problem
 
+- [Cyclic wall interval logit floor](../abstract-concepts/fermat-wall-interval-logit-floor.md): exact one-apex linear coefficient, sharp fixed-wall Jensen bound.
+
 - [Run covers as cut placement](../abstract-concepts/fermat-run-cover-cut-placement.md): reversible descent histogram, repeated module visits, and exact prime-times-seven witnesses.
 
 - [Atom versus physical node mass](../abstract-concepts/fermat-harmonic-count-atom-versus-node-mass.md): no homogeneous spectral counting limit even with unbounded founders; heterogeneous renewal smoothing.
