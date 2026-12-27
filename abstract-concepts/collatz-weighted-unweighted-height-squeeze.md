@@ -1,0 +1,2 @@
+# Collatz simultaneous strip squeeze
+[Proof](https://github.com/eliottcassidy2000/math/commit/8ff71ba8faa27325d1a5d19e818971ba92e677b5). Use Y=x+W/3, W=Σ2^−S, X=log₂Y. Failure and no-repeat give (H−q)(X+B)≥log₂k−O(logB) and (1−H+q)X≤log₂(1/δ)+O(logB), q=(g−ε)/(B+1)^2. Variable-length level windows select good weighted endpoints with O(B) multiplicity, geometric weight sum converges. Critical constant 4.517899..., subsequently surpassed by stratified peeling. Extra terminal-factor exponent g/(H²c²)−(1−H)c. Repeat only, not cycle exclusion.
