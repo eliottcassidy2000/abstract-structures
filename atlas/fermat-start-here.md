@@ -1,5 +1,7 @@
 # Start with a mechanism, then choose a problem
 
+- [Atom versus physical node mass](../abstract-concepts/fermat-harmonic-count-atom-versus-node-mass.md): no homogeneous spectral counting limit even with unbounded founders; heterogeneous renewal smoothing.
+
 > **XOR lookup:** Start with the [marked four-vertex tournament](../abstract-concepts/marked-k4-xor-and-gilbreath-even-block-restart.md). Fix the ports; distinguish parity, cancelled routes, and integer overflow before gluing.
 
 - [Cross-session atlas](fermat-concept-atlas.md): 47 cards, with a [structured JSON index](fermat-concept-index.json).
