@@ -1,0 +1,6 @@
+# Periodic one-apex signed intercept extrema
+[Proof and exact replay](https://github.com/eliottcassidy2000/math/commit/e8945334f9a1d72e7d706e1a147c7480de966d1b).
+
+Typed connection: the fixed-period recurrence is a scalar bulk-plus-boundary projection. Nonconstant contacts have sharp positive wall coefficient. Constant contacts retain a literal odd-divisor split d e=m. The entire intercept set is H(w_{e-1})+H(w_d)-d, where w_k is little-endian binary and H(empty)=1. Maximum unique d=1; minimum unique d=m. Nearest minus and plus gaps are H(w_m)+1 and m-H(w_{m-1}); 7 uniquely has both gaps 2. At 21 gaps (10,2); at 63 (2,30). The plus deficiency is an exact sum of pair weights plus adjacency count. This is a theorem about a single apex with fixed boundaries and periodic spine, not general tournament path counts or Collatz.
+
+Links: June first-return/loop equation aaa4dae; Pascal boundary charge 41b5676; sharp discrete apex 1b2793f; modular apex universality d4fa713; Mersenne canonical gates 2af9d8e; ordered run translation 27e3536. Separate the projected exponential coefficient from the literal boundary and signed intercept.
