@@ -1,5 +1,7 @@
 # Start with a mechanism, then choose a problem
 
+- [Physical context complexity and marked prime slices](../abstract-concepts/physical-context-complexity-and-marked-prime-slices.md): exponential descending controls, two-axis non-cover, folded Gram Jordan decoder, finite source intersection (S6852–6856).
+
 - [Physical cheap-window scarcity and universal padding](../abstract-concepts/physical-cheap-window-scarcity-and-universal-padding.md): counterexample-side window scarcity, nine-read padding, local parity and root-selector multiplicities (S6847–6851).
 
 - [Weighted carry tariff and independent padding rigidity](../abstract-concepts/weighted-carry-tariff-and-independent-padding-rigidity.md): new joint legal-repair mode, exact bivariate gap and four-prime cover (S6842–6846).
