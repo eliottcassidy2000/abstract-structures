@@ -1,0 +1,3 @@
+# Joint dyadic–ternary–quinary–septenary wrapper image
+
+[Proof and exact register replay](https://github.com/eliottcassidy2000/math/commit/353c993a673e8a35341ac97cf8031ff6cf2c1b2b). At every 2^b3^a5^c7^d, b≥4, positive odd-prime exponents: exactly H=1 or5 mod16, 3∤H, 5|H implies H=2 mod3. Mod5 norm χ(H²+3F(2)²)=H mod3 as ±1; flag multiplies norm by 3, nonsquare. No new 7 wall. Mod9 long blank–flag gives F(2)=H mod9, reducing stable joint bank to 24,624 states with hub distances≤12. Each of 189 permitted low-clock triples has a predecessor with F(2) a unit at 3,5,7. Final exponent uses compatible shared order-three base and CRT at all higher powers. 79,380 joint targets replayed at exponents 5,3,2,2. Exact modular realization, not exact positive count coverage.
