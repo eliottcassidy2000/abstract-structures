@@ -1,0 +1,5 @@
+# Ballot dual carry register
+
+Carrier: first multiplicative descent word with fixed length k and odd count r. Mark positions j_i of odd pulses; the exact eligibility region is j_i≤floor(i log_2 3), with the endpoint r in [alpha(k−1),alpha k). Forward and reversed affine carries have termwise constant products; Cauchy gives C C*≥r²3^(r−1)2^(k−1). Moving a pulse later increases forward carry and decreases reverse carry. Earliest and latest ballot marks give both extremal endpoint vectors. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/ca8ece8dc2ebe7144258747c58d4bf751543ad34). Reversal itself need not be a first-crossing word; no existence of first crossing on arbitrary actual input is established.
+
+Related: [finite hit boundary CRT](https://github.com/eliottcassidy2000/each-problem/commit/a41451ea55635b1f81752c2204aeffbc065481c9) retains two literal fixed boundary integers to price exact hits of a rail; [sole-exit port](https://github.com/eliottcassidy2000/each-problem/commit/76b9bdbac80d46e8177881598c1bf19111cc7a61) keeps the nonempty excursion condition. All three require actual marked positions, not bulk multiplier alone.
