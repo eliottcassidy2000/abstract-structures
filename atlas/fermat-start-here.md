@@ -1,5 +1,7 @@
 # Start with a mechanism, then choose a problem
 
+- [Physical cheap-window scarcity and universal padding](../abstract-concepts/physical-cheap-window-scarcity-and-universal-padding.md): counterexample-side window scarcity, nine-read padding, local parity and root-selector multiplicities (S6847–6851).
+
 - [Weighted carry tariff and independent padding rigidity](../abstract-concepts/weighted-carry-tariff-and-independent-padding-rigidity.md): new joint legal-repair mode, exact bivariate gap and four-prime cover (S6842–6846).
 
 - [Renewable paired padding and shadow defect accounting](../abstract-concepts/renewable-padding-and-shadow-defect-accounting.md): strong gap-two rail, critical rotation disagreement lower bound, repeat tariff and moment-based geometry (S6837–6841).
