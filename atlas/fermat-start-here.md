@@ -1,5 +1,7 @@
 # Start with a mechanism, then choose a problem
 
+- [Score-preserving contacts and unbalanced carry](../abstract-concepts/score-preserving-contacts-and-unbalanced-carry.md): full-rank twin-height rail, quantitative five-block fence, rotor, hidden module Burnside and strong thresholds (S6872–6876).
+
 - [Tapered windows and exact interaction onset](../abstract-concepts/tapered-window-and-exact-interaction-onset.md): cubic denominator-localized error, all-order matching onset, noisy Fano, dyadic image and sharp block survival (S6867–6871).
 
 - [Gap run clock and joint topological degree](../abstract-concepts/gap-run-clock-and-joint-topological-degree.md): transitive module Stirling bank, signed address clock, arbitrary-order square-sum bridge corrections (S6862–6866).
