@@ -1,0 +1,7 @@
+# Top-degree omission graph and repeat-sector detector
+
+A forbidden face at top degree identifies one missing insertion; penultimate degree identifies at most two, whose augmented permutation parities are opposite. The associated bipartite graph gives unit Smith pivots. The relative regular/distinct complex at order seven retains one literal root coefficient, showing that different path conventions can reorder topological richness. Two fugacity reads fail once the third packing coefficient becomes possible.
+
+- [Top two distinct path chain groups reduce to square Hamilton paths and a bipartite graph](https://github.com/eliottcassidy2000/each-problem/blob/b9eca61b27909522debb5021fd7adfd12bd7d498/tournaments/nemenyi-top-two-distinct-path-chain-units-20261227.md)
+- [The middle regular seven-site tournament has a primitive regular H3 class invisible in the distinct complex](https://github.com/eliottcassidy2000/each-problem/blob/5b9b274cae27fcb8c770f9fb847a2ff56153df20/tournaments/nemenyi-order-seven-repeat-sector-h3-primitive-20261227.md)
+- [Two fugacity evaluations first fail at nine vertices](https://github.com/eliottcassidy2000/each-problem/blob/2717712bb7402a74859fc76429d3cb789d199a3f/tournaments/nemenyi-two-fugacity-collision-nine-site-20261227.md)
