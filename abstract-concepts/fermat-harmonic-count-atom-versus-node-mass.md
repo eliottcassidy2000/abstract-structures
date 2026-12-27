@@ -1,0 +1,5 @@
+# Atom size versus physical node mass
+
+Carrier: regular lexicographic tournament towers and orthogonal sibling-space spectral modes. Operation: a founder value σ at node mass w contributes wσ, and disjoint nodes contribute separate modes. In a homogeneous level of B nodes all masses are 1/B; its threshold jump in xN(x) is at least σ. Vanishing jumps force max σ→0, but the conserved founder squared mass makes max tN_founder(t)≥(1−1/n)/(2 max σ) diverge. Heterogeneous node masses defeat this obstruction: independent bounded 3/5 founders have an almost-sure renewal limit by a deep cutoff and concentration, then monotone interpolation. These are precise different carriers; changing the founder alphabet alone is insufficient.
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/b0a02c9b191dc4d18ce16ef959e286fa79d39f96). [Five-state marked parity observer](https://github.com/eliottcassidy2000/each-problem/commit/afc843455610ddd2cad549df36c61211eeb5a6fe) is a contrasting finite exact quotient: keep future output profiles, not a spectral average. Neither proves Collatz or Chan–Pak.
