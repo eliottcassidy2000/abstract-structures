@@ -1,5 +1,7 @@
 # Start with a mechanism, then choose a problem
 
+- [Renewable paired padding and shadow defect accounting](../abstract-concepts/renewable-padding-and-shadow-defect-accounting.md): strong gap-two rail, critical rotation disagreement lower bound, repeat tariff and moment-based geometry (S6837–6841).
+
 - [Physical range, derivative spacing and prime-port extension](../abstract-concepts/physical-range-derivative-spacing-and-prime-port.md): no-repeat linear seed tariff, sharp signed derivative separation, actual two-apex twin-prime witnesses (S6832–6836).
 
 - [Spacing-tagged projected sum and induced section](../abstract-concepts/spacing-tagged-projected-sum-and-induced-section.md): hard-core parity repairs, top-bit carry-safe prefix banks, one-apex graph-section obstructions and conditional order filters (S6827–6831).
