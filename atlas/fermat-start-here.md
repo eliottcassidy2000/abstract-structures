@@ -1,5 +1,7 @@
 # Start with a mechanism, then choose a problem
 
+- [Ballot dual carry register](../abstract-concepts/fermat-ballot-dual-carry-register.md): exact forward/reverse carry endpoint vectors and joint product bound.
+
 - [Cyclic wall interval logit floor](../abstract-concepts/fermat-wall-interval-logit-floor.md): exact one-apex linear coefficient, sharp fixed-wall Jensen bound.
 
 - [Run covers as cut placement](../abstract-concepts/fermat-run-cover-cut-placement.md): reversible descent histogram, repeated module visits, and exact prime-times-seven witnesses.
