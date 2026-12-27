@@ -1,5 +1,7 @@
 # Start with a mechanism, then choose a problem
 
+- [Ordered ports and marked carry registers](../abstract-concepts/ordered-port-and-marked-carry-register.md): exact factorial-weighted three-port Chan–Pak contact, ternary inverse address bank, third-moment carries.
+
 - [Score-preserving contacts and unbalanced carry](../abstract-concepts/score-preserving-contacts-and-unbalanced-carry.md): full-rank twin-height rail, quantitative five-block fence, rotor, hidden module Burnside and strong thresholds (S6872–6876).
 
 - [Tapered windows and exact interaction onset](../abstract-concepts/tapered-window-and-exact-interaction-onset.md): cubic denominator-localized error, all-order matching onset, noisy Fano, dyadic image and sharp block survival (S6867–6871).
