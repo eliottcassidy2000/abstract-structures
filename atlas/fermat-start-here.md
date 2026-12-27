@@ -1,5 +1,7 @@
 # Start with a mechanism, then choose a problem
 
+- [Weighted carry tariff and independent padding rigidity](../abstract-concepts/weighted-carry-tariff-and-independent-padding-rigidity.md): new joint legal-repair mode, exact bivariate gap and four-prime cover (S6842–6846).
+
 - [Renewable paired padding and shadow defect accounting](../abstract-concepts/renewable-padding-and-shadow-defect-accounting.md): strong gap-two rail, critical rotation disagreement lower bound, repeat tariff and moment-based geometry (S6837–6841).
 
 - [Physical range, derivative spacing and prime-port extension](../abstract-concepts/physical-range-derivative-spacing-and-prime-port.md): no-repeat linear seed tariff, sharp signed derivative separation, actual two-apex twin-prime witnesses (S6832–6836).
