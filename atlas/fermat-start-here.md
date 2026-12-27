@@ -1,5 +1,7 @@
 # Start with a mechanism, then choose a problem
 
+- [Physical distinctness and residue strongification](../abstract-concepts/physical-distinctness-and-residue-strongification.md): one-sided log excursion barrier, cyclic module wrapper; local image pairs, split-prime indices, two Frobenius traces and quadratic covariance taper (S6822–S6826).
+
 - [Ballot dual carry register](../abstract-concepts/fermat-ballot-dual-carry-register.md): exact forward/reverse carry endpoint vectors and joint product bound.
 
 - [Cyclic wall interval logit floor](../abstract-concepts/fermat-wall-interval-logit-floor.md): exact one-apex linear coefficient, sharp fixed-wall Jensen bound.
