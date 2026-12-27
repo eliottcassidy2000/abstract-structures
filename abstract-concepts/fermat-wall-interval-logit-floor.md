@@ -1,0 +1,5 @@
+# Wall intervals and a cyclic logit floor
+
+Carrier: periodic binary word with 2T marked walls, run lengths l_i and period p. Translate interval deficit floor(k/2) for k walls to alternating consecutive wall-pair sums with geometrically decaying distance. The endpoint responses u_i=2^(-l_i)(1-u_(i+1)) encode the cyclic seam, satisfy product odds 2^(-p), and have sum B equal to the linear Hamilton-path term in the one-apex periodic grammar. Strict concavity of logit on (0,1/2) gives B≥2T/(1+2^(p/(2T))), equality iff all lengths equal. This keeps more than period length alone. Fixed outer contacts do not alter B; two apices are not covered. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/098bf206ba841e34b3364b01a3dcd7ee72d4a010).
+
+Parallel: [fixed-count Collatz height](https://github.com/eliottcassidy2000/each-problem/commit/2ca99e9f2a37c20032c34215bf18e14f7bfb1326) retains the exact positions of odd steps to price accumulated debt; slope alone only identifies the denominator of the descent threshold. No universal Collatz or Chan–Pak conclusion.
