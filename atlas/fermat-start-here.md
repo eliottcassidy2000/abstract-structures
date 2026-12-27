@@ -1,5 +1,7 @@
 # Start with a mechanism, then choose a problem
 
+- [Physical capacity, convergent fence, and certified prime contacts](../abstract-concepts/physical-capacity-convergent-and-certified-prime-contacts.md): first-repeat capacity, giant twin Hamilton counts, local axis clocks and feeder twists (S6857–6861).
+
 - [Physical context complexity and marked prime slices](../abstract-concepts/physical-context-complexity-and-marked-prime-slices.md): exponential descending controls, two-axis non-cover, folded Gram Jordan decoder, finite source intersection (S6852–6856).
 
 - [Physical cheap-window scarcity and universal padding](../abstract-concepts/physical-cheap-window-scarcity-and-universal-padding.md): counterexample-side window scarcity, nine-read padding, local parity and root-selector multiplicities (S6847–6851).
