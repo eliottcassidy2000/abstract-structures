@@ -1,0 +1,9 @@
+# Tapered windows, exact onset, and dyadic image
+
+Tapered major arcs price each rational denominator separately and integrate error against the actual decay envelope; this improves the archived fixed-phase six-tetrahedron exceptional exponent to 3/4+ε: https://github.com/eliottcassidy2000/each-problem/commit/04feda5387175307cf8a1b0c0383339b6d254d9d.
+
+Full mixed response first becomes visible on 2k+1 vertices for k disjoint tournament marks: odd-cycle packing excludes it on 2k, while a named even path forces an extension. https://github.com/eliottcassidy2000/each-problem/commit/b9fe46773c523889d46f35eb80fdf39e60eb9f22. This mirrors proper-marginal agreement on the peer mixed-radix circuit; the mechanisms differ, but both distinguish support from the first nonzero joint coefficient.
+
+A geometric signed block address has exact exponential prefix-survival rate, via tilt and cyclic minimum rotation: https://github.com/eliottcassidy2000/each-problem/commit/ab2de9b860676dcf628ec4c7976273bc7d9eea78. Dyadic cover compiler visits every allowed residue through 2^19 with two repeated double-flag rails, not every actual height: https://github.com/eliottcassidy2000/each-problem/commit/c6d66459c7ec2b5d60edaa65636e91df07e57e56.
+
+Related: cyclic tripartite run bank https://github.com/eliottcassidy2000/each-problem/commit/2a8673293609e074626284cf0fedc810dba55875, center shift cubic-root divisor barrier https://github.com/eliottcassidy2000/each-problem/commit/70739f1103faf3951fde44147d9fb2c175dd5ced, nine-read noisy Fano syndrome https://github.com/eliottcassidy2000/each-problem/commit/75b775fb1417c9c56dfbbc78848cf941fe29662c.
