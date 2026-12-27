@@ -1,5 +1,7 @@
 # Start with a mechanism, then choose a problem
 
+- [Spacing-tagged projected sum and induced section](../abstract-concepts/spacing-tagged-projected-sum-and-induced-section.md): hard-core parity repairs, top-bit carry-safe prefix banks, one-apex graph-section obstructions and conditional order filters (S6827–6831).
+
 - [Physical distinctness and residue strongification](../abstract-concepts/physical-distinctness-and-residue-strongification.md): one-sided log excursion barrier, cyclic module wrapper; local image pairs, split-prime indices, two Frobenius traces and quadratic covariance taper (S6822–S6826).
 
 - [Ballot dual carry register](../abstract-concepts/fermat-ballot-dual-carry-register.md): exact forward/reverse carry endpoint vectors and joint product bound.
