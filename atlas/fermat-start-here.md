@@ -1,5 +1,7 @@
 # Start with a mechanism, then choose a problem
 
+- [Tapered windows and exact interaction onset](../abstract-concepts/tapered-window-and-exact-interaction-onset.md): cubic denominator-localized error, all-order matching onset, noisy Fano, dyadic image and sharp block survival (S6867–6871).
+
 - [Gap run clock and joint topological degree](../abstract-concepts/gap-run-clock-and-joint-topological-degree.md): transitive module Stirling bank, signed address clock, arbitrary-order square-sum bridge corrections (S6862–6866).
 
 - [Physical capacity, convergent fence, and certified prime contacts](../abstract-concepts/physical-capacity-convergent-and-certified-prime-contacts.md): first-repeat capacity, giant twin Hamilton counts, local axis clocks and feeder twists (S6857–6861).
