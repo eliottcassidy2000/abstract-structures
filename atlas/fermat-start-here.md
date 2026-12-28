@@ -1,5 +1,7 @@
 # Start with a mechanism, then choose a problem
 
+- [First-hit physical port budget](../abstract-concepts/first-hit-physical-port-budget.md): sharp cap43, Θ(√X) one-apex heights, signed cooling-arm period.
+
 - [Ordered ports and marked carry registers](../abstract-concepts/ordered-port-and-marked-carry-register.md): exact factorial-weighted three-port Chan–Pak contact, ternary inverse address bank, third-moment carries.
 
 - [Score-preserving contacts and unbalanced carry](../abstract-concepts/score-preserving-contacts-and-unbalanced-carry.md): full-rank twin-height rail, quantitative five-block fence, rotor, hidden module Burnside and strong thresholds (S6872–6876).
