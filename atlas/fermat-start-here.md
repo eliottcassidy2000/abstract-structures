@@ -1,3 +1,5 @@
+- [All-radius path-cut polynomial](../abstract-concepts/all-radius-path-cut-polynomial.md): exact signed joins and factorial precision cutoff.
+
 - [Guarded quadratic unit window](../abstract-concepts/guarded-quadratic-unit-window.md): count normalized square marks by split-prime ownership and physical cubic guard.
 
 - [Affine kernel flag versus static rank](../abstract-concepts/affine-kernel-flag-contraction.md): classify literal contraction and reversible information storage.
