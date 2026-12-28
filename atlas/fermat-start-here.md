@@ -1,3 +1,5 @@
+- [Mod-four physical arc sensitivity](../abstract-concepts/mod4-physical-arc-sensitivity.md): count the named live edges via complementary path cuts.
+
 - [Shared clock and phase spectrum](../abstract-concepts/shared-clock-and-phase-spectrum.md): common mod-12 exponent sheet and exact jump spectrum of first retreat.
 
 - [Named asynchronous rejected dips](../abstract-concepts/named-asynchronous-rejected-dips.md): retain each physical rail's first-crossing time instead of only synchronized width.
