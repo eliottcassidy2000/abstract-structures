@@ -1,0 +1,3 @@
+# Integral scalar-block continuant
+
+Equal odd m-sized scalar blocks reduce integrally to l(m−2) scalar m directions and a 2l core [[mI,K],[0,m(I+K)]]. K's nullity gives exactly two primary m factors at odd l instead of a unit and m². Fitting decomposition modulo all prime powers, not a real spectral projection, preserves the integral primary factors. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/68d44aaf95bdd9cfa3e450a63643c0d9d0235ecc).
