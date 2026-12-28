@@ -1,0 +1,2 @@
+# Pfaffian bit as a cycle parity
+For all even tournaments det S≡1+8c3 mod16. Expand Pfaffian relative to transitive order through two flipped edges; disjoint pairs vanish on squaring and intersecting pairs plus long flips give the triangle parity. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/98bb3dbaeea7b95d37946b010076d3fcb117090c); [S25f](https://github.com/eliottcassidy2000/math/commit/745d2f9883cfe5fe780a1d374e670b98d86d2dd7). At odd order the deletion determinant deck reads the rooted triangle parities; a single determinant forgets them.
