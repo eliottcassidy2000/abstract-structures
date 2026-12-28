@@ -1,3 +1,5 @@
+- [Dyadic reciprocal triangle and ghost handoff](../abstract-concepts/dyadic-reciprocal-triangle-ghost-handoff.md): shared-prime valuations and physical difference force a unique triangle; a second signed run retains an exact logarithmic clock.
+
 - [Non-greedy adaptive contact and ordinal tariff](../abstract-concepts/adaptive-nongreedy-ordinal-read.md): optimal pair choice changes with horizon; literal time comparisons have distance one.
 
 - [Farey determinant Fermat circle](../abstract-concepts/farey-determinant-fermat-circle.md): exact inverse from a norm point to determinant-one column words.
