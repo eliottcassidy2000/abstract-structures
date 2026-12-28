@@ -1,0 +1,3 @@
+# Marked Newton interpolation lattice
+
+A scalar center imposes a linear relation on two evaluations of an integer polynomial. The true reachable formal lattice is the image of integral Newton interpolation, not independently chosen pair residues. For evaluations at 1,4,9, require 3 | (A-r) and 120 | 3(B-r)-8(A-r). These are sufficient via the degree-two Newton basis. Intersect with B=-A for the even tournament register: A=55r mod 120, producing ΔG₂=440r mod960. This is formal algebraic reachability, not realization by tournaments. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/116f3cd4b86d8f24e51860bd757eb19843fda416).
