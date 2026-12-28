@@ -1,3 +1,5 @@
+- [Farey determinant Fermat circle](../abstract-concepts/farey-determinant-fermat-circle.md): exact inverse from a norm point to determinant-one column words.
+
 - [Signed defect adaptive contact](../abstract-concepts/signed-defect-adaptive-contact.md): reciprocal chooses separation, empty chooses a wedge; leading feedback gain.
 
 - [Conditional sieve gate debt](../abstract-concepts/conditional-sieve-gate-debt.md): literal collision variance and deterministic local worst-bucket bound; translated sieve is not a physical square-shell proof.
