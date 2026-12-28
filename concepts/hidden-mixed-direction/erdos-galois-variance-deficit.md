@@ -1,0 +1,3 @@
+# Galois degree as a variance-to-minimum register
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/5370535755f366a9ff0606a1d80a0e2387ca439c). For binary core in Z/p, the nontrivial Fourier moduli squared are e distinct real conjugates, equally repeated, where e divides (p−1)/2. Their variance is p/(p−1) times the exact squared deviation of nonzero integer difference counts. Thus a nonflat spectrum has deficit at least sqrt(variance/(e−1)); integrality certifies a positive variance. This converts an unmarked gap into a named degree correction. At p=13 the maximum is exactly 3, attained by 52 four-element difference sets and 52 complements, not by the balanced cardinality.
