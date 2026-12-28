@@ -1,0 +1,3 @@
+# Injective residue gap cylinders
+
+When the allowed affine translation digits occupy distinct residues mod q, a normalized physical gap has at most one successor. Exact depth-j cylinders have unique residues modulo q^j and can be continued on integer representatives, rather than enumerating infinitely many seed pairs. For 30 ballot words, p=2187, q=2048, there are 405 digits and 405³ leaves; the largest legal transient at gap ≤4q³ has 13 blocks and only one nonphysical fixed gap. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/6b76f52313a78e141e56066ce2bd6312111d9113). Distinguish cylinder count, physical representative, and infinite survivor.
