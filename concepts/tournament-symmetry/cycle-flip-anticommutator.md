@@ -1,0 +1,2 @@
+# Odd-cycle flip and Fourier anticommutation
+For odd directed Hamilton cycle C, off-cycle reversal C+R → C-R preserves signed Gram only if CR+RC=0. The simple Fourier spectrum forces every skew R to vanish; hence DRT Gram invariance excludes isomorphic off-cycle reversals. Unique regular completion transfers to even-order deletions. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/ba730c8a25fd6e4d9bfccd2cad3caff46ac1ac9b); [archived S7 kernel](https://github.com/eliottcassidy2000/math/commit/4309986ad80b5899ad16e5d6516eeb70f3f075ec).
