@@ -1,0 +1,3 @@
+# Weighted cyclotomic gap: norm lower bound, pigeonhole upper bound
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/blob/df663921b7b12121c87e3c229b21fb574071bd8f/lonely-runner/erdos-named-02553-klein-s9-weighted-cyclotomic-gap-exponent.md). Nonnegative weights on the p-phase core with minimum zero and mass ≤N have min nonzero squared character gap Θ_p(N^{−(p−3)}) for odd prime p≥5, normalized Θ_p(N^{−(p−1)}). Keep full coefficient multiplicity and total mass: all-ones translation changes neither nonzero character nor signed coefficient relation but can change physical multiplicities. The lower bound pairs conjugate embeddings; the upper constructs signed differences then translates by the all-ones kernel. Binary subset gap is a distinctly restricted result.
