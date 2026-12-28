@@ -1,0 +1,2 @@
+# Opposite-sheet pair peak forest
+On a dyadic lift with odd speeds b,c reduced to coprime, cross-sheet danger mass is 4δ²+(||δ(c−b)||²−||δ(c+b)||²)/(bc). For radius 1/(2q) the largest value is 2/[q(q+1+1[q odd])]. At q=7 exactly ratio9 attains peak. A physical bank's peak edges form paths, not arbitrary pair counts; there are at most k−1. This supplies an unconditional failure measure, not a conditional safe-set guarantee. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/c857fa2320517682adabe0ea1c2c7f154a3b0200).
