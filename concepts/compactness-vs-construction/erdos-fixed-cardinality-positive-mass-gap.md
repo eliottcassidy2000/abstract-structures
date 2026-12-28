@@ -1,0 +1,3 @@
+# Uniform positive mass and finite zero-relation tree
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/a7d88eb4f754144173e2948de5f966fbeac9cb91). Integer slope Haar measures have Fourier coefficients that are exactly 0/1. Stabilize coefficients by subsequence; the limiting annihilator is finitely generated, so every late circle lies in the limit torus. Positive open-set masses cannot converge to zero. At rational cutoffs a continuous bump and finite trigonometric approximation either certifies a positive floor or forces a new short relation. Branch on that finite support; strict dimension reduction terminates and computes a finite union of rational zero subspaces. No claim of efficient constants or pointwise weak feasibility.
