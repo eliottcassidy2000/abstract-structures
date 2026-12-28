@@ -1,3 +1,5 @@
+- [Guarded quadratic unit window](../abstract-concepts/guarded-quadratic-unit-window.md): count normalized square marks by split-prime ownership and physical cubic guard.
+
 - [Affine kernel flag versus static rank](../abstract-concepts/affine-kernel-flag-contraction.md): classify literal contraction and reversible information storage.
 
 - [Finite-window rational proxy](../abstract-concepts/finite-window-rational-proxy.md): a long finite prefix is enough when precision outruns rational height.
