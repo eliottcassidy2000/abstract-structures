@@ -1,3 +1,5 @@
+- [Gaussian annulus size-biased orbits](../abstract-concepts/fermat-gaussian-annulus-size-biased-orbits.md): uniform marked CRT, growing multiplicity and the collision penalty obstruction.
+
 - [Signed cut, Pfaffian seam and prefix depth](../abstract-concepts/fermat-signed-cut-pfaffian-prefix-depth.md): ordinal multiplicativity, arbitrary-apex finite cut bank, and physical return balance.
 
 - [Harmonic switching and erasure core](../abstract-concepts/fermat-harmonic-switching-erasure-core.md): sharp physical difference-reader law from component sizes and cubic cores.
