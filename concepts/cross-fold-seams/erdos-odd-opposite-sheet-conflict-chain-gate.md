@@ -1,0 +1,3 @@
+# Marked chain bonus for opposite-sheet conflicts
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/143a981a389a568cd63c08fdb4f02d522e620db0). Two distinct odd speeds have worst opposite-lift collision mass 4/63, exactly reduced ratio 1:9; runner-up 4/77. The ratio-9 graph is a union of paths, so at most r−1 maximizers coexist in an r-speed bank. The exact count-aware union upper bound K_r=(r−1)4/63+(binom(r,2)−r+1)4/77 yields K_5=56/99. This physically certifies positive safe mass on the 5-odd/3-even branch, beyond a scalar bound that charges all ten pairs as maximal. The residual bigger banks remain open.
