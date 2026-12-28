@@ -1,3 +1,4 @@
+- [Signed depth and alternating phase](../abstract-concepts/fermat-signed-depth-and-alternating-phase.md)
 - [Score energy and high ordinal window](../abstract-concepts/score-energy-ordinal-window.md): conditional product likelihood versus literal carry margin.
 
 - [Dyadic reciprocal triangle and ghost handoff](../abstract-concepts/dyadic-reciprocal-triangle-ghost-handoff.md): shared-prime valuations and physical difference force a unique triangle; a second signed run retains an exact logarithmic clock.
