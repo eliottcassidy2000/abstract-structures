@@ -1,0 +1,3 @@
+# Two-adic skeleton versus physical lift
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/256cbe228d41f5b72a0e9aae826759178c698c76). A finite list of nonempty mod-seven residue sets at specified levels has exact minimum speed budget equal to sum of their cardinalities; additional speeds may repeat represented residues. Empty level factors are 1. In the family odd core {1,b}, b=3 mod14, even speed 2, the skeleton remains fixed but opposite-lift conflict mass is 2(b−3)/(49b); the genuine conditional safe ratio varies with b mod28 and converges to 77/72. Thus the residue chart loses named phase and height.
