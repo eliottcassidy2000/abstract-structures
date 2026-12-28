@@ -1,3 +1,5 @@
+- [Near-spanning pack register](../abstract-concepts/near-spanning-pack-register.md): contracted named cycle blocks leave a low-precision radius law.
+
 - [Marked Pell projective return](../abstract-concepts/marked-pell-projective-return.md): couple the norm-one clock, active cubic guard, and parity to get literal ray hits.
 
 - [All-radius path-cut polynomial](../abstract-concepts/all-radius-path-cut-polynomial.md): exact signed joins and factorial precision cutoff.
