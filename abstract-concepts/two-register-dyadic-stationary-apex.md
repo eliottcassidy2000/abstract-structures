@@ -1,0 +1,3 @@
+# Finite stationary residue compiler
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/de013002c52c1a0a959c804f70b0e47125616f4c). A physical update with two named counts can yield a residue-uniform stationary law without exact-height universality. In the strong transitive-apex Hamilton family, two fair-bit maps on M²/2 states (M=2^k) have indegree two everywhere. A reset word and a B→B+2 loop establish irreducibility, and a self-loop gives aperiodicity. Strongness is exactly the first/last bit constraint. Keep the endpoint condition, parity subspace, and finite-state transition rather than generalizing a rank proxy. Distinct from Collatz terminal residues: no inference about integer trajectories.
