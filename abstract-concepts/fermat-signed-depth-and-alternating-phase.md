@@ -1,0 +1,2 @@
+# Signed depth and alternating phase
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/8145845f6f91bcc812dd1e0531c0fd375b58a5dc). Raw odd-order inclusion-exclusion becomes negative when depth 2r+2 <= (1-epsilon) log log n on an odd square shell. A separate analytic signed split Y(u),Y(-u) preserves all odd/even moments of a Rademacher sum; positive coefficients certify a signed alternating remainder. Both distinguish physical support from projected sign, without claiming identical underlying objects.
