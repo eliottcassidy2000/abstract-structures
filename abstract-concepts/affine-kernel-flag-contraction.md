@@ -1,0 +1,3 @@
+# Affine kernel flag versus static rank
+
+Image/fiber factorization describes one step only. Iterated kernel flag records genuinely lost coordinates; rank drops are nonincreasing. An affine map on a finite space is metrizable as a strict contraction exactly when its linear part is nilpotent. Coalescence time gives the explicit ultrametric, while the successive kernel coordinates implement a reversible coding lift. At F2² static ranks 0,1,2 refine to nine functional graph types; 16 of 64 maps contract. The rank-one square-tiling case splits into nilpotent, fixed-image, and cycling-image behavior. No claim that Collatz admits this structure. https://github.com/eliottcassidy2000/each-problem/commit/e4eeeb648277d617b90bd9e802a98c7e9ed868d1
