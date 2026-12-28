@@ -1,3 +1,5 @@
+- [Higher-moment stopped affine intercept](../abstract-concepts/higher-moment-stopping-intercept.md): use positional Minkowski summation to bound the full affine height.
+
 - [Mod-four physical arc sensitivity](../abstract-concepts/mod4-physical-arc-sensitivity.md): count the named live edges via complementary path cuts.
 
 - [Shared clock and phase spectrum](../abstract-concepts/shared-clock-and-phase-spectrum.md): common mod-12 exponent sheet and exact jump spectrum of first retreat.
