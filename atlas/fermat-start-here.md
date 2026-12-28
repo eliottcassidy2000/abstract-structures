@@ -1,3 +1,5 @@
+- [Conditional sieve gate debt](../abstract-concepts/conditional-sieve-gate-debt.md): literal collision variance and deterministic local worst-bucket bound; translated sieve is not a physical square-shell proof.
+
 - [Physical pair bank crossover](../abstract-concepts/physical-pair-bank-crossover.md): exact forest variance and matching/star transition.
 
 - [Subdominant cycle profile gates](../abstract-concepts/subdominant-cycle-profile-gates.md): exact next bit via gcd charge and repeated-three seam.
