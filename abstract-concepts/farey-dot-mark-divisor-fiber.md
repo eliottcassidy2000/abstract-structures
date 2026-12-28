@@ -1,0 +1,3 @@
+# Farey dot-mark divisor fiber
+
+[Exact proof and replay](https://github.com/eliottcassidy2000/each-problem/commit/af983a5ec6052b945045743ae6609e314e50b6cf). Nonnegative SL₂(Z) column pairs form the free binary column-addition tree; the dot mark S enumerates exactly every divisor D of S²+1 once by the squared length of its first column. At even S the reflected Gaussian point gives both factors by gcd, and primitive points correspond to unitary divisors. At Fermat rungs the nonconstant tree words are exactly the missing witnesses; the two-run pure-dyadic first-length obstruction is exact, but does not exclude all long words. See archive's seven-depth Farey seam, Bott marked integral frame, curved Farey content.
