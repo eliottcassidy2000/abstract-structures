@@ -1,0 +1,5 @@
+# Two Smith ledgers determine all-prime independent-fiber inflation
+
+For a connected d-regular graph G, replace every vertex by k independent vertices and every edge by K_(k,k). Preserve the separate Smith valuations of A and L=dI−A, degree and fiber count. Rational averaging erases the nontrivial pair extension at primes dividing k. A unimodular reference/difference presentation gives [[kdI,0],[-A,kL]] plus (k−2)m scalars. Its mod p^j kernel reduces to p^h AM+p^s LM; A+L=dI collapses the sum to a single shifted Smith image plus a scalar lattice. Thus full abstract torsion, even at p|gcd(k,d), follows from the two separate ledgers, but no equivariant splitting or cubical complex descent is implied. Next test: nonuniform k or a group action. Related [Petersen-to-K6 transfer](https://github.com/eliottcassidy2000/math/blob/42475faa2bb9d4d493ff61068f4913c0dae9c312/research/petersen-opposite-triangle-vertices-critical-group-transfer.md).
+
+Proof and replay: https://github.com/eliottcassidy2000/math/commit/797e7093cc54184997b7723ca836768aeea598ac
