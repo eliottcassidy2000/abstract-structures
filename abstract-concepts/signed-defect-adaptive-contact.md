@@ -1,0 +1,2 @@
+# Signed defect adaptive contact
+One observation can change the best next contact by its sign, not just its support. For the independent signed tournament defect model, reciprocal first pair selects a disjoint pair, empty or ordinary selects a wedge. The resulting mean-square variance gain is order n^-3, whereas fixed two-contact cross terms are order n^-4. [Exact derivation](https://github.com/eliottcassidy2000/each-problem/commit/29c70cb88018a4be9c054d072133b6731704cd6d).
