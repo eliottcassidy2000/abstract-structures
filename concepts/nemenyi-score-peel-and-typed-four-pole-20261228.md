@@ -1,0 +1,3 @@
+# Named contacts and terminating repair
+
+Score peeling reverses incoming arcs at an active maximum-score vertex, with strict triangle descent and at most floor((n−1)^2/4) flips ([proof](https://github.com/eliottcassidy2000/each-problem/commit/61a7f03a0d234e4c6e23f4e7b0c5f4178f89a146)). The Petersen four-pole gives a typed colour constraint and transfer 2J₃, not multiplication of arbitrary snark objects ([proof](https://github.com/eliottcassidy2000/each-problem/commit/f3f16888fba0aedcff1e51d682f72afbf893a2ef)).
