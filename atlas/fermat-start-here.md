@@ -1,3 +1,5 @@
+- [Harmonic switching and erasure core](../abstract-concepts/fermat-harmonic-switching-erasure-core.md): sharp physical difference-reader law from component sizes and cubic cores.
+
 - [Unsupported-factor matching and sign-cut duality](../abstract-concepts/fermat-unsupported-factor-matching.md): sharp grade loss for repeated unavailable factors and symmetric/antisymmetric port reads.
 
 - [Flag clock and pentagon reader](../abstract-concepts/fermat-flag-clock-pentagon-reader.md): 3/4/5 named flag fibers, exact 128-element permutation bank and robust scalar count queries.
