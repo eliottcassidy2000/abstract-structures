@@ -1,0 +1,3 @@
+# Complement defect parity in squarefree cycle calculus
+
+[Transfer 314 proof](https://github.com/eliottcassidy2000/each-problem/commit/acb1a3ba47b6ba01173c18d857392affb89dcfeb). For any zero-diagonal A, put B=J-I-A; the exact path generating function in x_i²=0 is product(1+x_i) det(I+BX)/det(I-AX). Every physical cycle receives weight w_A(C)-(-1)^|C|w_B(C). Along A(t)=A0+tE with complementary A0 and symmetric E, reversing the cycles groups the weight into W(t)-(-1)^|C|W(-t), so odd cycle activities are even and even cycles are odd. Mixed derivative order forces a matching parity of active even cycles. The marked first derivative is a single even-card endpoint path channel. This algebra requires no inversion of arc weights.
