@@ -1,3 +1,5 @@
+- [Affine kernel flag versus static rank](../abstract-concepts/affine-kernel-flag-contraction.md): classify literal contraction and reversible information storage.
+
 - [Finite-window rational proxy](../abstract-concepts/finite-window-rational-proxy.md): a long finite prefix is enough when precision outruns rational height.
 
 - [Cycle-cut parity radius](../abstract-concepts/cycle-cut-parity-radius.md): factorial closure kills all cut ranks beyond two.
