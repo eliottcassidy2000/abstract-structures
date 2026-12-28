@@ -1,0 +1,2 @@
+# Bernoulli support lattice
+Meet intersection and join closure; explicit nondistributive triple at minimal indices 40,72,10, missing 41 port. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/dbf801f85f8797bd2362a269bea3aa28933b2330).
