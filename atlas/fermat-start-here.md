@@ -1,5 +1,7 @@
 - [Shared clock and phase spectrum](../abstract-concepts/shared-clock-and-phase-spectrum.md): common mod-12 exponent sheet and exact jump spectrum of first retreat.
 
+- [Injective residue gap cylinders](../abstract-concepts/injective-residue-gap-cylinders.md): exact normalized gap addresses and bounded physical pair exclusion.
+
 - [Finite inverse merger-gap graph](../abstract-concepts/finite-inverse-merge-gap-graph.md): exact bounded signed gap state, first aligned join, and physical dyadic lift.
 
 - [Marked Newton interpolation lattice](../abstract-concepts/marked-newton-interpolation-lattice.md): shared tournament center, exact evaluation lattice and parity-dependent gap residue.
