@@ -1,0 +1,5 @@
+# Two division certificates that retain a physical mark
+
+[Consecutive-factor height](https://github.com/eliottcassidy2000/each-problem/blob/27dbbf38386e97703da8f85751dbcd269f7016c1/exponential-factorial-equations/nemenyi-triangular-factorial-smooth-multiples-height-audit-20261228.md): norm-one Greek coordinates fix all finite unit caps. Both global orientations have to be averaged, not selected prime-by-prime. Exact multiplicity weights sharpen the exclusion to n≥5957.
+
+[Module division](https://github.com/eliottcassidy2000/each-problem/blob/0061ca6a0734690445bd43ea9b1c3c14899d32a7/chan-pak/nemenyi-collatz-first-exit-and-triangle-division-threshold-20261228.md): H(module C3)/3 is a count after replacing by TT2 exactly when the third return is absent. A matching of size two supplies the named obstruction, with sharp cost 99. This is a finite combinatorial divisor certificate, not an application of cyclic height.
