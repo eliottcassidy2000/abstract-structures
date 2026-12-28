@@ -1,0 +1,1 @@
+Equal Fourier power and cyclic gap histogram do not recover named triples; contiguous inflation gives a linear gap at every size 12t. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/cb76e9403210abd3f4131d51e4712f5e3e8de6e7).
