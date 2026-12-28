@@ -1,3 +1,5 @@
+- [Growing height clocks and summability](../abstract-concepts/fermat-growing-height-clock-summability.md): distinct orbit occupation per band gives uniform reciprocal-product correction, not descent.
+
 - [Affine converse and synchronized rail phase](../abstract-concepts/fermat-affine-converse-rail-phase.md): exact prime affine Burnside counts, relative-phase fiber loss, Fermat prime equivalent baseline.
 
 - [Gaussian annulus size-biased orbits](../abstract-concepts/fermat-gaussian-annulus-size-biased-orbits.md): uniform marked CRT, growing multiplicity and the collision penalty obstruction.
