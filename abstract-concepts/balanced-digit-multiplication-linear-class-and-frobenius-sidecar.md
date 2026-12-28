@@ -1,0 +1,3 @@
+# Exact linear window versus coherent polynomial action
+
+[Proof and replay](https://github.com/eliottcassidy2000/each-problem/commit/12b9cf135c687053281ace0900bcb2d42dd24f7f). In balanced base p, digitwise linear unit multiplication iff u≡±1 mod p^(r−1). The first internal nonzero carry yields a degree-p mixed polynomial. Triangular unit maps have determinant b_0^r; the principal generator polynomial has exact order p^(r−1), not just on F_p points. At p=3, depth 3, F³ has top increment a³ whereas its canonical reduced representative increments a. The sidecar a³−a is invisible to the finite field. Related to the mod-9 shear, cubic odd-table wedge, and prime-state affine reconstruction, but none proves global dynamical descent or an unrestricted Jacobian theorem.
