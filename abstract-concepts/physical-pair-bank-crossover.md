@@ -1,0 +1,3 @@
+# Physical pair bank crossover
+
+The observed Hamilton conditional variance is a sum over actual linear forests, with a component weight 2(1+(2θ−1)^l). A two-edge path dominates two isolated edges at small defect density; the order reverses at θ=(√3−1)/2. At and above that point a matching maximizes the full variance for k≤n/2; at equality disjoint paths of length at most two also attain. This is a deterministic observer geometry with a stochastic loss functional, different from an exact error-correcting card bank. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/d364b76fe4976c3a30c926526294ee996955fd07).
