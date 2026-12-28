@@ -1,0 +1,3 @@
+# Finite image membership vs universal coverage
+
+A fiber over a fixed Hamilton count h reduces to strongly connected components, with total reduced order ≤h. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/0dc3126c15ddaa4f6ef88de29340272dbc9d6ebb). This makes membership decidable, but the universal coverage question remains. A separate cyclotomic image intersection with binary repunits has only four seeds, by Nagell ([proof](https://github.com/eliottcassidy2000/each-problem/commit/5e360593385d25f2d33ba8ec5a1750d153559598)). Neither implies an unrestricted finite cutoff on prime-count realization.
