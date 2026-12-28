@@ -1,0 +1,8 @@
+# Simple hexagon bank is a squared-return observer
+[Proof and replay](https://github.com/eliottcassidy2000/math/commit/a1208bb6555ec1d76adebd31230b880ae2ef33a2).
+
+Root a diameter-two degree-d Moore graph. Branch matching transports define T_k around the fixed oriented edge's triangles. The simple six-distinct-branch loop sum satisfies
+H=(d-3)(d²-10d+26)J+(2d²-19d+40)I−sum T_k².
+For d=57 this is 146070J+5455I−sum T_k²; exact matrix replay at Petersen and Hoffman–Singleton. The 41 equality partitions separate canceled spurs, retained inequalities and twice-traversed triangle; the surviving term is not determined by the first triangle moment J−I alone as a formal matrix expression. A full simple-loop observer thus detects a hidden repeated-return term even though lower centered banks are scalar.
+
+[Rooted Moore chart](https://github.com/eliottcassidy2000/math/blob/main/research/moore-branch-holonomy-exceptional-six-name-dynkin-chart.md), [individual pentagon return](https://github.com/eliottcassidy2000/math/blob/main/research/moore-pentagon-flatness-triangle-holonomy-square.md), [spin clock](https://github.com/eliottcassidy2000/math/commit/b21ac137bd04695574f6c3253e88a603f8789e62), [tiling reflection registration](https://github.com/eliottcassidy2000/math/blob/main/research/lagrange_overlapping_tilings_perpendicular_diagonal_holonomy_20261212.md). Distinguish directional projection, named transport, collision constrained product and aggregate matrix. The result is conditional on Moore existence and supplies a coupled bank constraint, not a nonexistence proof.
