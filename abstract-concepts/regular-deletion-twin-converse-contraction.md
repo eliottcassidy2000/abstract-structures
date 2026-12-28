@@ -1,0 +1,2 @@
+# Intrinsic twin contraction
+For a self-converse even tournament having a regular deletion, the opposite-score deletion vertices form a unique transitive twin pair. Contract to a rooted regular tournament admitting a root-fixed converse. This is an equivalence of isomorphism classes and orientation-preserving automorphism groups. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/688a569c7580e2e4075c2737412b26ee0c8a130e/tournament-odd-cycle-conflict-graph/regular-deletion-twins-and-complement-cycle-register.md).
