@@ -1,0 +1,3 @@
+# Slowest-wall localization with common resonant tails
+
+For AP core [1,q−1] only denominator-q Farey cusps survive strictly above 1/(q+1). If every tail is q k_i, the named phase u=q|t−a/q| gives ||k_i u|| independently of the unit a. Core ≤(1−u)/q, realized at t=(1−u)/q. Thus all cusps reduce to a single physical wall, without summing probabilities. For two tails the nearest forbidden center has exactly one winning escape, due to integrality. [Proof and exact extremum](https://github.com/eliottcassidy2000/each-problem/commit/83e1d255ac399452bb71b17f02098ddf63db5148). Nonzero residue tails break this quotient.
