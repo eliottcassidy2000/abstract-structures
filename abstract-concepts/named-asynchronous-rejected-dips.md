@@ -1,0 +1,3 @@
+# Named asynchronous first-dip register
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/3d0818db2e949a6ec6af07133bc2d337be951be5). A rejected synchronized return need not be a failure of each rail. Retain every rail's first qualifying affine prefix threshold independently; take max of the three minima, not min of the simultaneous maxima. The difference is exact on physical dyadic residue cylinders. Entry-height caps and the count of consecutive free lifts price the conditioning. The companion total-bit Perron stopping law counts the accepted population separately. No infinite trajectory claim.
