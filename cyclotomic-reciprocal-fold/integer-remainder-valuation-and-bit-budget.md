@@ -1,0 +1,3 @@
+# Reciprocal fold and Eisenstein remainder
+
+For W=(1+ζ)^2/ζ at conductor 2^s the real minimal polynomial obeys F_2=w−2,F_s=F_(s−1)((w−2)^2). Reduce the reciprocal fold Q modulo F_s; different residue-basis terms have distinct valuations modulo the ramification degree. Hence the minimum term is exact and a W^t congruence has precisely t independent binary bits. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/8a23abb933defdfbb12956a7284101486602e7a0).
