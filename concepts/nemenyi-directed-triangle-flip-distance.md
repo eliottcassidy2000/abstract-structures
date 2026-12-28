@@ -1,0 +1,2 @@
+# Legal directed triangle reversal
+A directed ℓ-cycle needs exactly ℓ−2 legal triangle reversals even with auxiliaries; score classes are connected. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/e3dd77e6449e11f84888923757fe2b41b9aa4054).
