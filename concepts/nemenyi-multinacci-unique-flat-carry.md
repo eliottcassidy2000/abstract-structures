@@ -1,0 +1,2 @@
+# Flat multinacci binary expansions
+Only (1^(k−1)0)^j1^k represents one; reverse carrying is forced at the last bit. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/6a50cfd6f500b2d7e323a99cc6d5d296aada3e3d).
