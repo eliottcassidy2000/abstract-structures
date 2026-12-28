@@ -1,0 +1,3 @@
+# Logarithmic witness and parabolic clock
+
+[Hamilton reduced witnesses](https://github.com/eliottcassidy2000/each-problem/commit/4971e1d03c04244348acda0304d149b2782ed73a) have sharp logarithmic order by Busch's strong lower bound, and the Sylvester map [parabolic clock](https://github.com/eliottcassidy2000/each-problem/commit/db9e94a591f6bb296bd90fe4095f4b7a48585744) has exact p-power periods while integer heights grow. A finite fiber is not an unrestricted proof; likewise an exact period on a finite chart is not an integer return.
