@@ -1,0 +1,9 @@
+# Four-tournament signs: rank two versus orthogonal complex structures
+
+Carrier: eight-stage isometric orbit with v4=−v0 and third perpendicular. Its span is the four-axis cross-polytope. Observer: six signs of a skew form on first four marks; normalized operator norm 1; read precision m=min |entry|.
+
+Self-dual and anti-self-dual vectors x,y give signed Pfaffian terms x_i²−y_i² and two singular rates ||x||+||y||, | ||x||−||y|| |. Same-sign terms (16 patterns, H=3) admit orthogonal-complex realization with optimal margin 1/√3, not rank 2. Mixed (48 circular patterns, H=1 or 5) admit rank 2 with margin 1/(2√2), and general skew with margin √2−1. Full-rank least condition number for requested margin m is 1/(1−2m). A commuting orthogonal complex structure cannot orient all six contacts of the signed shift.
+
+Disjoint-support integer rank-two examples require a²+b²=c²; consecutive legs 3,4,5 then 20,21,29 arise by multiplying 2a+1+c√2 by 3+2√2. These are independent of the archived Petersen flow assignments, although the exact recurrence supplies a useful bridge.
+
+[Proof and replay](https://github.com/eliottcassidy2000/each-problem/commit/87649fac3422663ea171515c07dae90bbc36aee8); [boundary quaternion atlas](https://github.com/eliottcassidy2000/math/blob/06161de58ab1ab6cd8fbda9ed432eeb360da8625/05-knowledge/results/micro_macro_descent_atlas_20261205/FOUR-VERTEX-BOUNDARY-QUATERNION-ATLAS.md); [Petersen incoming port](https://github.com/eliottcassidy2000/math/blob/06161de58ab1ab6cd8fbda9ed432eeb360da8625/05-knowledge/results/micro_macro_descent_atlas_20261205/PETERSEN-QUATERNIONS-AND-THE-INCOMING-PORT.md); [previous circular wall cost](https://github.com/eliottcassidy2000/each-problem/commit/2645ba122f888770ee96851711a96faf04441abc). Next: higher-order orthogonal-skew sign feasibility and margin by tournament class. This is metric linear algebra, not literal psychological, Bott or unrestricted Hamilton count classification.
