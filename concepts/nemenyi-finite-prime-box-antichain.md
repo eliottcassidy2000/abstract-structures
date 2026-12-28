@@ -1,0 +1,2 @@
+# Prime box residual antichain
+Toggle smallest prime to cancel all pairs below X/p. Residual is an antichain with sharp middle-layer bound. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/3b441558312421e9ea19233af9837b129a3bf9b8).
