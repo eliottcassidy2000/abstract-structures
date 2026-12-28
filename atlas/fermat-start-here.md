@@ -1,3 +1,5 @@
+- [Exterior incidence and four-reflection translation](../abstract-concepts/fermat-exterior-incidence-reflection-translation.md): integral loss versus normalized projection and literal parity rails.
+
 - [Marked adjacent swap and two-apex register](../abstract-concepts/fermat-valuation-swap-two-apex-register.md)
 - [Signed depth and alternating phase](../abstract-concepts/fermat-signed-depth-and-alternating-phase.md)
 - [Score energy and high ordinal window](../abstract-concepts/score-energy-ordinal-window.md): conditional product likelihood versus literal carry margin.
