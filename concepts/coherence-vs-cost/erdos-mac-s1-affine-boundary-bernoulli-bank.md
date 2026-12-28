@@ -1,0 +1,2 @@
+# Moving-boundary Bernoulli bank
+Partition the slow circle at rational crossings of affine fast-sector boundaries. Each marked boundary of slope −a contributes an exact B₂ endpoint difference divided by 2(M+a). Thus a fixed cluster's physical-minus-frozen mass is Σ_a P_a(M mod L)/(M+a), with finite rational periodic banks. For two adjacent speeds, a convex quadratic per residue certifies every height; no Fourier convergence or sampled maximum needed. [Proof and exact maxima](https://github.com/eliottcassidy2000/each-problem/commit/9be89693999d8f32dbfd5c6a025b08cc3b66dae2).
