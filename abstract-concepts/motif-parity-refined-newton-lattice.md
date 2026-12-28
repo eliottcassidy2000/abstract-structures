@@ -1,0 +1,3 @@
+# Motif parity refined Newton lattice
+
+For two ten-site equal-score tournament fibers, the difference polynomial Q for G_q has degree at most two. A common 9G₂+4G₃ center intersects its integral evaluation lattice in one affine parameter k. The quadratic coefficient Δ(c₅+2p₃₃)=−5r−11k remembers cycle/pack type, with ΔH=2r. Equal c₅ forces k≡r mod2, refining mod960 to mod1920; a scalar count is not the full motif register. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/69e928599411d3b111f671a4ba59c2a87437b4bc). Formal necessity only.
