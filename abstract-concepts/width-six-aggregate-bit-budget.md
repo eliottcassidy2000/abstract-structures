@@ -1,0 +1,3 @@
+# Tilted pressure with an aggregate physical bit budget
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/a52b8a59c76aeffbe9c6392abc0152eb99af5d88). A restricted three-shape return interpreter has 753 disjoint residue cylinders with word lengths 11…18. Three separate matrices count cylinder mass, height slope, and exponential length penalty. Rational Perron-vector inequalities control both the suffix additive height and the discarded long-word mass; use total length 14K instead of requiring each step short. Integer lifting needs chromosome modulus below physical interval size. The resulting exponent is conditional on the retained sector, not ordinary Collatz.
