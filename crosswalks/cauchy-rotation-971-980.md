@@ -1,0 +1,15 @@
+# Chronological transfers 971–980
+
+Verified scoped mathematics, S163 anchor preserved; no claim of new priority.
+- 971: opus:2026-03-21:S102 — [proof](https://github.com/eliottcassidy2000/each-problem/commit/660859494ca713030e52abd343c4c514d3030f0c). Score-determined Walsh characters exactly cut space; odd triangle involutions give exponential hidden parity vs distance.
+- 972: opus:2026-03-21:S103 — [proof](https://github.com/eliottcassidy2000/each-problem/commit/5563611e8238c9ad1e15e0dd25aaa5f07c7a57b3). Exact fourth-cycle affine score predictor; error fraction 1/(4n−11); whole named score predictor may improve.
+- 973: opus:2026-03-21:S104 — [proof](https://github.com/eliottcassidy2000/each-problem/commit/dbec61b3d609f961bfce6e4693f961b9c51b4df9). Exact degree-block orbit augmentation and automorphism weighting recover uniform score OCR through n8; downward finite trend reverses.
+- 974: opus:2026-03-21:S105 — [proof](https://github.com/eliottcassidy2000/each-problem/commit/12eba72e6d73aca5f941114c8ab83b938740b1ae). Conditional packing covariance with signed cross terms through n8; c5+2d33 fixed-score quadratic correction; near-regular shore triangle energy gives n6 true H.
+- 975: opus:2026-03-21:S106 — [proof](https://github.com/eliottcassidy2000/each-problem/commit/0babd43b0bfc6e87410a8eb1d0e7bb877b007e3c). Joint signed-adjacency run PGF; uniform mod-Poisson expansion through second order, summable O(n^-3) coefficient tail.
+- 976: opus:2026-03-21:S107 — [proof](https://github.com/eliottcassidy2000/each-problem/commit/50bbaf3906b496d5445de774855898c9834ad631). Width o(sqrt(n)) score classes cannot dominate Hamilton residual; cross-shore independent-binomial bound and physical five-site collision lower bound.
+- 977: opus:2026-03-21:S108 — [proof](https://github.com/eliottcassidy2000/each-problem/commit/d68acb97b130f676f3901833511bca014b590f36). Overlap zero-column formal factorial recurrence and fixed top-diagonal polynomials; reverse singleton obstruction in block permutations.
+- 978: opus:2026-03-21:S109 — [proof](https://github.com/eliottcassidy2000/each-problem/commit/993436710b1708109234e4ad4dde25319b487328). Correct marked-spine blue/black self-flip census; order-two transport obstruction, exact sign character, and shared-spine bit.
+- 979: opus:2026-03-21:S110 — [proof](https://github.com/eliottcassidy2000/each-problem/commit/3800ef88962c97343dfd2d38564ce8de2478631b). Opposite almost-extreme path-cover compiler, equal-port profile, exact small PoS count and first collision at n6.
+- 980: opus:2026-03-21:S111 — [proof](https://github.com/eliottcassidy2000/each-problem/commit/fce78d3f1b58571c352e03450c38382df31a618e). POS score-root coefficient operator, regular-core two-edge correcting path incidence, pointwise Case1 failure at n7/8 and union-max testing through n9.
+
+The translation from score distributions to lattice cuts, path endpoint constraints, formal factorial composition and conditional variance is exact in the stated ensembles. No unrestricted conjecture resolution is claimed. [Verified cursor](https://github.com/eliottcassidy2000/each-problem/blob/main/routes/cauchy-math-session-rotation.json).
