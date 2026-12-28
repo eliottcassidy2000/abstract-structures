@@ -1,5 +1,7 @@
 - [Shared clock and phase spectrum](../abstract-concepts/shared-clock-and-phase-spectrum.md): common mod-12 exponent sheet and exact jump spectrum of first retreat.
 
+- [Width-six aggregate bit budget](../abstract-concepts/width-six-aggregate-bit-budget.md): separate slope and length pressure, then lift short cylinders to physical integers.
+
 - [Mixed-residue return word control](../abstract-concepts/mixed-residue-return-word-control.md): paired quadratic loops yield linear steering with a polynomial physical word budget.
 
 - [Two-register dyadic stationary apex](../abstract-concepts/two-register-dyadic-stationary-apex.md): exact strong-board congruence uniformity, not height realization.
