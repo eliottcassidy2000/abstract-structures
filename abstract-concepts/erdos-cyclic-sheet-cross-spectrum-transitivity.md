@@ -1,0 +1,3 @@
+# Transitivity versus cross-mode sign
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/blob/7b6411372f276ed6c06583af045f3d0ecac46e25/lonely-runner/erdos-named-02551-klein-s7b-cyclic-sheet-cross-spectrum.md). With odd unit speeds a,b modulo odd P, a physical danger shift is unique. The joint law is automatically cyclically invariant, but its entire cross-spectrum is nonzero and can have negative signs. The determinant is (ab/gcd(a,b)^2)^(-(P−1)), distinguishing exact rank from numerical mixing. A Gram of all speed/sheet indicators remains PSD; its individual cross-blocks need not be. This supplies a hostile test for a symmetry-only proof of uniform floor, not a no-go theorem for all marked Gram methods.
