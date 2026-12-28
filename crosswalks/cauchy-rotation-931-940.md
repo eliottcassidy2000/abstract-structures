@@ -1,0 +1,15 @@
+# Chronological transfers 931–940
+
+Ten verified scoped mechanisms, S163 anchor retained. No unrestricted open conjecture claimed.
+- 931: kind-pasteur:2026-03-21:S18k — [proof](https://github.com/eliottcassidy2000/each-problem/commit/0307488d686b2df317bc249a3d9076c04b8cdbc4). Exact dyadic +1 order classes via Zsigmondy; 9 uniquely perfect power; no second prime forced on pure Fermat rungs.
+- 932: kind-pasteur:2026-03-21:S18l — [proof](https://github.com/eliottcassidy2000/each-problem/commit/8880d065e78ff68993e297e98ad7b3be3292b575). Score-equivariant deterministic section iff distinct scores; entropy is minimum orbit logarithm; exact regular families from classical maximum orders.
+- 933: kind-pasteur:2026-03-21:S18m — [proof](https://github.com/eliottcassidy2000/each-problem/commit/f3f417cc18f04007da91e2d2cd6a86469187c2eb). Nine-site packing real-root threshold, opposite discriminants on two induced-claw boards.
+- 934: kind-pasteur:2026-03-21:S18n — [proof](https://github.com/eliottcassidy2000/each-problem/commit/09ded259ac32cb910b6f12243b71feeaa7e30e1b). All 20736 lifts of specified 17-atom category action, exact orbit profiles; not an intrinsic atom enumeration.
+- 935: kind-pasteur:2026-03-21:S18o — [proof](https://github.com/eliottcassidy2000/each-problem/commit/252c177d81e52a82fe26627cec3fd5c0ecdd928d). Principal modular cusp inertia generates deck; fundamental-group surjection/H1 injection; trace split guaranteed at odd degree.
+- 936: kind-pasteur:2026-03-21:S18p — [proof](https://github.com/eliottcassidy2000/each-problem/commit/dd602ba6d9b48cc842afcfb5b6c61abf09a3b051). Bipartite score fibers connected by directed squares; two-row Johnson chart; multinacci cascade distinct from Hamilton identity.
+- 937: kind-pasteur:2026-03-21:S18q — [proof](https://github.com/eliottcassidy2000/each-problem/commit/d46a0cba0ce3e4e57a8f1a6931f934e7d03ea3cc). Natural multinacci index logarithm quotient, algebraicity dichotomy and convergent positive Lagrange series.
+- 938: kind-pasteur:2026-03-21:S18r — [proof](https://github.com/eliottcassidy2000/each-problem/commit/c65dd92d9789f0a40b7d627b48737c222c4445ef). Ordinary complete multipartite graph algebraic evaluation aliases, sharp degree d+k+1; no automatic conflict-graph realization.
+- 939: kind-pasteur:2026-03-21:S18s — [proof](https://github.com/eliottcassidy2000/each-problem/commit/3c1b6499d74df121d7205db58fb7d8fc739366e0). Rational powers of 2 have transcendental intrinsic index; exact ordered Bell additive-chart expansion.
+- 940: kind-pasteur:2026-03-21:S18t — [proof](https://github.com/eliottcassidy2000/each-problem/commit/178236c5a178ecf80b47875ff8608d1f5c27b064). Two-thirds transitivity only orders 9,10,11; universal pair-deletion retention iff transitive or doubly regular.
+
+The common thread is preserving arithmetic and named-action structure when scalar coincidences alone lose the obstruction. See [verified route](https://github.com/eliottcassidy2000/each-problem/blob/main/routes/cauchy-math-session-rotation.json).
