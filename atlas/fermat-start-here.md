@@ -1,5 +1,7 @@
 - [Shared clock and phase spectrum](../abstract-concepts/shared-clock-and-phase-spectrum.md): common mod-12 exponent sheet and exact jump spectrum of first retreat.
 
+- [Two-register dyadic stationary apex](../abstract-concepts/two-register-dyadic-stationary-apex.md): exact strong-board congruence uniformity, not height realization.
+
 - [Motif parity refined Newton lattice](../abstract-concepts/motif-parity-refined-newton-lattice.md): equal-cycle constraint doubles the even-center modulus.
 
 - [Injective residue gap cylinders](../abstract-concepts/injective-residue-gap-cylinders.md): exact normalized gap addresses and bounded physical pair exclusion.
