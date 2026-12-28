@@ -1,0 +1,3 @@
+# Common cusp displacement primitive and exact mass minimizer
+
+At target 1/(q+1), the dense AP [1,q−1] has positive-mass cells only around primitive q-grid points. A covering tail W=q(q+1)m integrates the same periodic indicator across each named half-cusp of size 1/[q(q+1)s]. The normalized primitive at m/s is minimized at m=1 for each s≥3, constant for s=1,2. Thus the global minimum mass is exact and unique when q≥4. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/e381394b9cf1b748dc4cd526be12c2c8443aae59). Finite semiconvergent banks can all be blocked even while the mass stays positive.
