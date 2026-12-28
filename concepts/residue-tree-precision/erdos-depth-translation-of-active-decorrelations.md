@@ -1,0 +1,3 @@
+# Translating a valuation depth need not change its physical state
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/5ad14cab3db4e760230d44cf326d7222194502e6). Multiplying every speed in T by 2^j moves its exact active decorrelation to level j. Add P of lower-valuation speeds without changing this active state; the occupied-layer cost is one new speed per occupied earlier level. The source's empirical deeper 0.56 floor fails with 13 speeds and rho=17815/77824. A nominal depth is not an information-bearing state; keep residual cardinality and literal remaining speeds.
