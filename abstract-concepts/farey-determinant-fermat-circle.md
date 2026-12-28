@@ -1,0 +1,2 @@
+# Farey determinant circle compiler
+A positive even/odd norm-circle witness recovers a rank-one positive integer rectangle YR=LM with L-M=1. One gcd decomposes it into (gt,gv;st,sv), giving a determinant-one Farey edge and dot height u. Column addition increments by squared norm and builds exactly the unimodular charts. The actual prescribed dot height must still be realized. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/2cb27426de25c297deba49c056095e8c15142bc0).
