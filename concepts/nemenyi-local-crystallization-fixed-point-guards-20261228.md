@@ -1,0 +1,3 @@
+# Local crystallization needs a real potential
+
+Weakest triangle flip loops at four vertices. Restrict to edges with nonincreasing score order in the direction of reversal to make triangle count drop ([proof](https://github.com/eliottcassidy2000/each-problem/commit/37bfbda30cb2b643cae47fc663e39427946ed73d)). Symmetric binary clustering has only two homogeneous fixed graphs, while one-sided P3 closure produces connected-component cliques ([proof](https://github.com/eliottcassidy2000/each-problem/commit/8daece076d3529e0a29583118f77355a98a5e4af)). A stable state and a desired structure are distinct invariants.
