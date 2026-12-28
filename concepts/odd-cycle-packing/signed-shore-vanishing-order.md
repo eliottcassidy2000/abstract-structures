@@ -1,0 +1,2 @@
+# Signed shore allocation
+The subset convolution B_T(t)=sum_S t^|S| H(S)H(V-S) equals sum over odd-cycle/singleton packings of 2^k prod(1+t^l). Since all l are odd, the order at -1 is exactly the minimum block number; positive leading terms cannot cancel. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/6f5dfbcac0255533adffef0f519bf0e762e35d2e); [archived S6 trace](https://github.com/eliottcassidy2000/math/commit/530404982e62dff84566efeaf7a3a1ba4cbb2ba1).
