@@ -1,3 +1,5 @@
+- [Cycle-cut parity radius](../abstract-concepts/cycle-cut-parity-radius.md): factorial closure kills all cut ranks beyond two.
+
 - [Higher-moment stopped affine intercept](../abstract-concepts/higher-moment-stopping-intercept.md): use positional Minkowski summation to bound the full affine height.
 
 - [Mod-four physical arc sensitivity](../abstract-concepts/mod4-physical-arc-sensitivity.md): count the named live edges via complementary path cuts.
