@@ -1,0 +1,3 @@
+# Near-spanning packing register
+
+A disjoint odd-cycle packing F on n sites with k cycles and total support L contracts to m=n-L+k objects. The partition observer P_j=Σ_F 2^k S(m,j) retains this exact rank. In J=Σ_F 2^(k+m) low precision kills all but a finite deficit: modulo16, only cycles spanning n or n−1 sites remain, yielding 4c_n+8c_(n−1). An all-radius Hamilton-flip read depends on this quantity, H, and n mod4. This is a precise named packing register, not a full scalar reconstruction. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/4f317189adac51a3075a868d6e969a26a17cb127).
