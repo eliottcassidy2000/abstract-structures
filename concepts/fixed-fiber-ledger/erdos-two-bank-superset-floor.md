@@ -1,0 +1,3 @@
+# Two-bank physical safe-mask ledger
+
+[Exact 9,657,674-board certificate](https://github.com/eliottcassidy2000/each-problem/commit/6c23a2611420c02e0f75e3e2206cb25800963b81). Split a common rational time grid at every speed's interval endpoint. Record low-bank and multiplied-bank masks at each cell, weighted by integer length. Filtering the second mask followed by a superset zeta transform on the first computes all joint safe masses for the fixed high-bank subset. The full grid has 2641 cells, not a heuristic sampling mesh. Cardinality alone loses the physical masks; the exact minimum differs when the consecutive high-bank constraint is removed.
