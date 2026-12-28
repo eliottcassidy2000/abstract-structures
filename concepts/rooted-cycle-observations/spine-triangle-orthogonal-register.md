@@ -1,0 +1,2 @@
+# Orthogonal boundary and interior registers
+Uniform Hamilton-spine triangle count decomposes into a linear endpoint Walsh bank and quadratic interior bank. Antipodal flip negates the first and preserves the second; exact variance and covariance follow. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/348e0930fdc3455864af6b3c0c41dd3282df1309); [opus S1](https://github.com/eliottcassidy2000/math/commit/a9f451f4d37dfabc2c1c9559ded48b33c5e87c74).
