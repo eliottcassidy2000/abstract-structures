@@ -1,5 +1,7 @@
 # Start with a mechanism, then choose a problem
 
+- [Rank-priced migration and hidden residue](../abstract-concepts/rank-priced-migration-and-hidden-residue.md): exact two-migration join, fork's 13 wall, balanced-radix first hole.
+
 - [First-hit physical port budget](../abstract-concepts/first-hit-physical-port-budget.md): sharp cap43, Θ(√X) one-apex heights, signed cooling-arm period.
 
 - [Ordered ports and marked carry registers](../abstract-concepts/ordered-port-and-marked-carry-register.md): exact factorial-weighted three-port Chan–Pak contact, ternary inverse address bank, third-moment carries.
