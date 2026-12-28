@@ -1,0 +1,3 @@
+# Distinct physical obstructions
+
+Lines on smooth cubic hypersurfaces satisfy four normal conditions, with a surjective derivative; 27 lines on a smooth cubic surface are the exact top Chern number ([proof](https://github.com/eliottcassidy2000/each-problem/commit/e7acceea4fed0a9538a8eeb22fd629e2d756e82c)). Cubic modular flows distinguish Z3 bipartiteness from order-four three-edge-colouring ([proof](https://github.com/eliottcassidy2000/each-problem/commit/c39b3b4105834096655897795bacc9eb54e71d5c)). Numerical overlap does not identify their underlying structures.
