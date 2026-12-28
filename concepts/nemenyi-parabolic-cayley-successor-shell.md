@@ -1,0 +1,1 @@
+Projective translation clock: v-valuation s gives p^max(k−2s,0), fixed shell p^floor(k/2). [Proof](https://github.com/eliottcassidy2000/each-problem/commit/3fa75d8940459b2421674f783d172ab2a48237d9).
