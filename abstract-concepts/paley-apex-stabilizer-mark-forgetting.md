@@ -1,0 +1,2 @@
+# Apex mark forgetting at Paley optima
+Balanced apex masks maximize every fixed prime Paley wing's Hamilton count. All except one twin class have unique regular deletion. Burnside followed by Möbius inversion gives the entire automorphism-order census; twin forgetful fiber has size two. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/7fefc7aa74f5d83b294135c3e0a3b8624dfec71b/tournament-hamilton-extremality/paley-apex-optimum-stabilizer-and-cycle-census.md).
