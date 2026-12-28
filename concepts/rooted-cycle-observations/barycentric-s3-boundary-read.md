@@ -1,0 +1,2 @@
+# Barycentric S3 and three side-sum observations
+The two tile reflections are swaps of three nonnegative address coordinates. Their global-flip triangle reads recover all three boundary sums with one parity guard but forget the interior. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/b8ae9317505f1254bd5f0912f210317362fc2e5b); [opus S2](https://github.com/eliottcassidy2000/math/commit/ee1b454dcbb62cd948871f193eb26322f47b54f2).
