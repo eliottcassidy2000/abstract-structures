@@ -1,0 +1,3 @@
+# Pure prime-power Pell coefficients force prime index
+
+For two positive tetrahedral values p^(3e), balanced divisor routing yields u=p^e and 3w²−2u²=1. Writing U_m for the odd-index √2 coefficient, if m=a b composite, U_a and its symmetric quotient must both be pure p powers; modulo p the quotient is b, so p|m. But U_p is a p-adic unit by the freshman's-dream identity, contradicting divisibility. Thus m is the odd prime order of 5+2√6 modulo p. At each fixed prime at most one cubic exponent succeeds. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/7e87f7dad0c210e29ab5756a554d8d8b95cbaf40). This is factor ownership plus rank, distinct from modular two-sum coverage.
