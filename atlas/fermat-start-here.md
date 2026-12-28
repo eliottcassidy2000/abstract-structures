@@ -1,3 +1,5 @@
+- [Marked Pell projective return](../abstract-concepts/marked-pell-projective-return.md): couple the norm-one clock, active cubic guard, and parity to get literal ray hits.
+
 - [All-radius path-cut polynomial](../abstract-concepts/all-radius-path-cut-polynomial.md): exact signed joins and factorial precision cutoff.
 
 - [Guarded quadratic unit window](../abstract-concepts/guarded-quadratic-unit-window.md): count normalized square marks by split-prime ownership and physical cubic guard.
