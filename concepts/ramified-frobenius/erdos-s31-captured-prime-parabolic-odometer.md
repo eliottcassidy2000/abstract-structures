@@ -1,0 +1,3 @@
+# Captured-prime parabolic odometer
+
+For F(y)=y+y² and a=v_p(y)≥1, actual time increments obey v_p(F^i(y)−F^j(y))=2a+v_p(i−j). The derivative congruence mod p^a for odd p and mod 2^(a+1) at p2 proves exact p-fold valuation lifting. The normalized difference defines a compatible isometry of every Z/p^k, not merely a periodic chart. At multiple captured Sylvester primes, time CRT realizes full cosets simultaneously. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/35b6efac6abc639f28d3f353fe160b4022fc6319); [Riemann-8K ultrametric lemma context](https://arxiv.org/html/2612.32252v1#S2.SS2). No global descent.
