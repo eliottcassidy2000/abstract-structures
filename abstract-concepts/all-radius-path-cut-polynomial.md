@@ -1,0 +1,3 @@
+# All-radius path cut polynomial
+
+Cut r arcs of a Hamilton order into r+1 named directed paths. Expand the signed joining factors, then merge k actual-forward joins back: the remaining unordered path cover carries a factorial (r+1−k)! and binomial choice of k internal edges. This is a literal finite-difference observer, not an approximation. The 2-adic valuation of each coefficient is at least r+1−floor(log₂(r+2)), so fixed precision needs finitely many path-cover levels. Mod8 the third cut vanishes as well, and converse makes the two remaining corrections opposite. Proof: https://github.com/eliottcassidy2000/each-problem/commit/d3bcec24758ec14f41589795810326aea8e228b6
