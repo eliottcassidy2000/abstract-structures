@@ -1,0 +1,3 @@
+# Score energy / physical ordinal window
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/e53ac9d8861adc016805eb7d5ad7c6ed90798321). A scalar conditional likelihood projects the full likelihood; independent product errors telescope in squared norm. Hamilton planting at k=O(n) needs only one energy Σs_i² per sample asymptotically. In contrast, a Collatz comparison is exact when a physical high-site carry error is smaller than the Diophantine gap. The same-orbit self-feeding bound supplies a uniform logarithmic correction to the horizon. Distinguish statistical equivalence, deterministic local certification, and open global questions.
