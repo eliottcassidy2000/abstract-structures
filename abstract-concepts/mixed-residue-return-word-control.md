@@ -1,0 +1,3 @@
+# Mixed residue control by paired return loops
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/76c7ade18c1c19c23c6e7b2ea382f83dc79e968d). On a reset slice, Q shifts X while feeding B; P doubles X. The loop L_a=Q^(−2a) P Q^a returns X to zero and charges a quadratic f(a). Pair its opposite parameter inverse to cancel the quadratic and obtain f(a)−f(−a)=a/2. This is exact odd-factor steering; dyadic zero slice preserves its own counter under the odd moves. A constructive length bound O(k²+dk+d²) for modulus 2^k d coexists with a much weaker distributional mixing scale. A zero padding word is neutral after both slices reset. Neither gives absolute height control.
