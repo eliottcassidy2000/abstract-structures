@@ -1,0 +1,5 @@
+# Tapered height clocks turn finite occupancy into summability
+
+Carrier: distinct forward trajectory of a deterministic map, per-depth minimal inverse representatives. If for each X one finds r(X) with #reps<=X ≤ C X^θ(log X)^(-γ) and r(X)=O(log X), then any distinct prefix has at most that bound plus r+1 points <=X. Apply different clocks on disjoint dyadic height bands; reciprocal powers s>θ are summable uniformly in seed and length. The Collatz bound θ=.96538444 follows from Shannon's finite-height estimate; reciprocal product is uniformly bounded. Missing: deterministic first-hit drift beyond this constant. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/a6acd776ea94923c3027db78ab6a59c25dbf7826).
+
+Other named-cut transfers: Lipschitz derivative ramp requires B>=3 and peak B−sqrt(B(B−3)); uniform Hamilton binary sketch losing more than reversal has nonzero error at least 2^(−D−1); two split Gaussian ideals yield a double inverse checkerboard with dual support only on both nontrivial coordinates. Different carriers, same need to bound the discarded piece in physical scale.
