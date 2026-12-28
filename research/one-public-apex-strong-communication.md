@@ -1,0 +1,8 @@
+# Single public apex, total count, full communication rate
+[Proof and replay](https://github.com/eliottcassidy2000/math/commit/08e2604809b62a1f26bd57df50257a9ac48fb365).
+
+In an ordinal sum of k pentagon/pentagram private-edge blocks, one public apex pointing to the first block and receiving arcs from all later blocks makes it strong. For E=first block, L=later blocks, the actual count is (3H(E)−G(E))H(L)+(G(E)−H(E))G(L), where G is ordered two-path-cover count including empty paths. Both H and G multiply across ordinal blocks.
+
+In the literal 32×32 matrices modulo seven, D=H∘H is invertible, V=G∘G has rank28, the square of 3H−G has rank31, and all algebraic eigenvalues of D^-1(H∘G) have multiplicity at most4. Restrict the first-block minor: tensor eigenvalue multiplication bounds the first two squared-output terms' rank below by (7/8)*31*32^(k−1); subtract the third term's rank <=31*28^(k−1). The resulting rank exceeds 2^(5k−1) for k>=9. Therefore exact deterministic interactive cost 5k bits and simultaneous 10k on strong 5k+1 vertices. One public vertex is minimal for the ordinal-block family. No reversal-fixed count substituted for H.
+
+[Threshold rank product](https://github.com/eliottcassidy2000/math/blob/main/research/nemenyi-chan-pak-threshold-communication-rank-product.md), [strong modular gate](https://github.com/eliottcassidy2000/math/blob/main/research/gauss-chan-pak-strong-tournament-communication-and-tate.md), [four-party path gate](https://github.com/eliottcassidy2000/math/blob/main/research/chan-pak-four-party-six-vertex-intersection-gate-and-communication.md). This is a spectral multiplicity repair of a nonlinear one-output rank observer, not a universal Hamilton-count representation or a complexity-class separation.
