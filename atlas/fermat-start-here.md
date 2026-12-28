@@ -1,3 +1,4 @@
+- [Marked adjacent swap and two-apex register](../abstract-concepts/fermat-valuation-swap-two-apex-register.md)
 - [Signed depth and alternating phase](../abstract-concepts/fermat-signed-depth-and-alternating-phase.md)
 - [Score energy and high ordinal window](../abstract-concepts/score-energy-ordinal-window.md): conditional product likelihood versus literal carry margin.
 
