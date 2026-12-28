@@ -1,0 +1,3 @@
+# Guarded quadratic unit window
+
+For odd N coprime to3, the Eisenstein square-mark equation N²+3q²=4s² with odd 0<q<N is equivalent after gcd removal to a primitive norm ±2N' in Z[√3]. Ideal-side choices give the count; the fundamental unit window and conjugation select exactly one positive normalized address per pair. The cubic floor nonzero guard is a separate valuation test 3(e−f)<e at some split prime. The split-prime exponents, not just total divisibility, determine the physical marks. Proof: https://github.com/eliottcassidy2000/each-problem/commit/4beb1e80a578a0f620c7e138acf5ea88c6196f0f
