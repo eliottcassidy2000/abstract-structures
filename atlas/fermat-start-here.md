@@ -1,3 +1,5 @@
+- [Flag clock and pentagon reader](../abstract-concepts/fermat-flag-clock-pentagon-reader.md): 3/4/5 named flag fibers, exact 128-element permutation bank and robust scalar count queries.
+
 - [Periodic-word drift and change of core](../abstract-concepts/fermat-periodic-word-drift-core-transfer.md): actual finite match, strict zero-run drift excludes synchronized repeated-word transfer.
 
 - [Gaussian ownership and minimum area valuation](../abstract-concepts/fermat-gaussian-minimum-valuation-parity.md): exact first nontrivial conjugation layer, prime-power ownership and triangle-area detector.
