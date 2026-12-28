@@ -1,0 +1,1 @@
+Multi-outcome odds group is zero-sum log-ratio space; ordinary fixed lift compatible with product iff equal-size uniform fibers, marked-prior law works for any positive weights. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/38c375f2ba4683588f937b355b783d4d0743bd5f).
