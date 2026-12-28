@@ -1,0 +1,3 @@
+# Weighted doublet cyclic Gram Smith form
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/37e1c77c3985bc558f5e4e641eb53481decfc9e2). A cyclic shift difference splits into gcd(N,d) components of length L. For coprime unequal weights a,b set D=|a^L−(−b)^L| and A=a+b for odd L, |a²−b²|/gcd(2,a²−b²) for even L. The Gram has Smith 1^(L−2),D/A,DA per component. It follows by unit local recurrence and a two-state monodromy, not by spectrum. Equal unit weights give odd cycle Z/4 and even cycle Z⊕Z/L; the incidence matrix has a different quotient. Scaling weights by c multiplies nonzero Gram factors by c². Real positivity does not imply integral saturation.
