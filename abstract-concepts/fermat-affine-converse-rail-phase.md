@@ -1,0 +1,5 @@
+# Affine converse and synchronized rail phase
+
+Carrier: unordered comparisons of F_p (p odd prime), partitioned by signed difference ±r. Operation: orient pairs, rotate all rails simultaneously, optionally reflect and reverse arrows; affine multipliers can permute rails. Mark: relative phases between nonconstant necklaces. Loss test: j nonconstant necklaces admit p^(j−1) common-rotation lifts for fixed independent-rotation addresses. At p5, 64 addresses conceal 208 global-rotation classes. The full affine-converse quotient has exact Burnside formula, with extra odd-order multipliers iff p is not a Fermat prime. No prime cutoff inference.
+
+[Proof and C075 provenance](https://github.com/eliottcassidy2000/each-problem/commit/2c032432211adc5aa4ee0b1ab377c716c978541a). [Peer named composite block kernel](https://github.com/eliottcassidy2000/each-problem/commit/850b837f252f1ff46ae9a1de7ddcda4e5e52209c) shows a related but different phase coupling via a physical subgroup of differences.
