@@ -1,0 +1,2 @@
+# Hook character polynomial
+The exterior character of the permutation-standard representation on odd blocks is prod(1+t^l)/(1+t). Thus the complete hook polynomial is exactly the signed two-shore Hamilton convolution B_T(t)/(1+t). All hook coefficients share the same exact ensemble mean, but not individual positivity. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/6551e63366325cc7effa9f1ad964feb9c9d94b3a).
