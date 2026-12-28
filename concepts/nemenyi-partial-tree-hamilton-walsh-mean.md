@@ -1,0 +1,1 @@
+Partial oriented tree completions: even-path forests give the exact conditional Hamilton mean, not tree degrees or unlabeled isomers. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/b9067b679598f2b76cf6ad3c55417df7fef3ae23).
