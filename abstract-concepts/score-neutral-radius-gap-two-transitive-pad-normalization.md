@@ -1,0 +1,5 @@
+# Normalized exponential center bank for score-neutral radius-gap-two
+
+Strong marked scaffold pairs with one-run difference 2 and other run counts fixed yield H=C(U)±H(U), C an integer combination of ordered q-color path counts. Ordered-join transitive padding leaves radius H unchanged and multiplies G_q by q^t. Align final order N, scale at cap N=15, and retain exact integer coefficients d_q of the exponential center. Unequal d vectors meet only finitely often by largest-base dominance; equal d and distinct radii would persist. For all robust scaffolds and original fibers through eight, 181,365 records, no identical normalized d with radius-gap two; all common orders reduce to ≤74, exact replay maximum order22, center54,251,424 and radii129/131. No result beyond this finite base architecture. [Four-prime marked compiler](https://github.com/eliottcassidy2000/abstract-structures/commit/9c54f9f331eb6044a4643f8ebf8170dfea562555).
+
+Proof and replay: https://github.com/eliottcassidy2000/math/commit/82884d6c0bd022a767c371f12e4e4e5cdbb97019
