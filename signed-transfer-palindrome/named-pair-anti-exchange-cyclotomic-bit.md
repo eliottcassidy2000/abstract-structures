@@ -1,0 +1,3 @@
+# Complement transport yields full polynomial palindrome
+
+A named pair-exchanging anti-involution maps ordered path splits by reversing both paths and swapping their roles. Complementary support sizes thus match, preserving every coefficient of the reciprocal polynomial. At odd order this yields even unsigned counts and exact first binary cyclotomic valuation controlled by the count divided by two. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/aa2279228fa9d2a9fda5b34071250e2d3156c5de).
