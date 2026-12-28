@@ -1,0 +1,3 @@
+# Curvature and intrinsic successor
+
+Ordered joins permit independent adjustment of C modulo any L with fixed H residue modulo 42-smooth moduli ([proof](https://github.com/eliottcassidy2000/each-problem/commit/0ca6fba22771e2b7193f07ee75a6be958031a968)). Conversely the cyclic interval tournament has an intrinsic successor from the transitive outneighborhood, forcing Aut=C_n ([proof](https://github.com/eliottcassidy2000/each-problem/commit/7fe63e09e1e8f44a325f3dc0e6147e039b24c121)). The first keeps a scalar and loses shape; the second uses a physical named arc to recover symmetry.
