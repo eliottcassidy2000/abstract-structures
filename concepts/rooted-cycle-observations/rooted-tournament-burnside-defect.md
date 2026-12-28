@@ -1,0 +1,2 @@
+# Rooted/unrooted symmetry defect
+Burnside marks each fixed vertex. For tournaments all vertex permutation cycles must be odd. The 3-cycle, 5-cycle and two 3-cycle terms give exact first two asymptotic scales for nA−P. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/25f7b24aeda6f8e4d80c7ad6d6b67b5cedfbf2fa); [S25g](https://github.com/eliottcassidy2000/math/commit/d8f3d98a2b1440b68565bbca07f06cdfa0918ecc). This prices the loss of the root in an unmarked quotient.
