@@ -1,0 +1,3 @@
+# Marked Pell projective return
+
+A scalar correction on a rational ray can be tested by a norm-one orbit together with a finite projective congruence return. For odd coprime t>u, D=(t²+3u²)/4 nonsquare, write N=tg,q=ug. A corrected paired cubic floor is square exactly when s²-Dg²=1, g odd, t|g². If epsilon=a+b√D is the fundamental integral unit, and h is its order modulo scalar units in the pair ring modulo product p^ceil(e/2), then the ray survives iff b,h odd, with exponents h(2l+1). This is a coupled arithmetic and physical return, not just a unit-group count. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/0be5ef056cf938f99d7c05d49254bde731f7e3b2).
