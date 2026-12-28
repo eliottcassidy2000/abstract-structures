@@ -1,3 +1,5 @@
+- [Signed cut, Pfaffian seam and prefix depth](../abstract-concepts/fermat-signed-cut-pfaffian-prefix-depth.md): ordinal multiplicativity, arbitrary-apex finite cut bank, and physical return balance.
+
 - [Harmonic switching and erasure core](../abstract-concepts/fermat-harmonic-switching-erasure-core.md): sharp physical difference-reader law from component sizes and cubic cores.
 
 - [Unsupported-factor matching and sign-cut duality](../abstract-concepts/fermat-unsupported-factor-matching.md): sharp grade loss for repeated unavailable factors and symmetric/antisymmetric port reads.
