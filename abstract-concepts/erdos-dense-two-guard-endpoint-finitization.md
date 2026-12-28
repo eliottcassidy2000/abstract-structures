@@ -1,0 +1,3 @@
+# Two-stage endpoint finitzation of an unbounded pair
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/blob/87c5107bd78e24ac57406e442e357291f6a11c04/lonely-runner/erdos-named-02552-klein-s8-dense-two-guard-floor-counterexample.md). For a fixed finite interval union E, the periodic discrepancy gives a cutoff on the smaller of two guard heights. Intersect with each surviving small guard and repeat the endpoint bound to obtain a cutoff on the larger. This proves a sharp infinite-domain optimum with only 144 exact residual comparisons for thirteen dense R templates. In contrast a fixed Q scan cannot license a universal floor. The logic transfers to positive-mass periodic guards when each partial survivor exceeds the desired relative threshold.
