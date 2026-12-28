@@ -372,3 +372,5 @@ Suggested use: choose a card, copy its carrier, specify the map, and try breakin
 - [Marked denominator merge and prime-field normalization](../abstract-concepts/marked-denominator-merge-prime-field-normalization.md): S7032–7034, exact 90-arm merge clock, split vertex links and six-line quotient repair simplex.
 
 - [Least inverse-fiber density and product fence](../abstract-concepts/least-inverse-fiber-density-and-product-fence.md): R000, exact finite-depth Collatz residue DP improves deterministic multiplicative correction; mixed proof portfolio observability.
+
+- [Obstruction pair spectral budget and divisor sign clock](../abstract-concepts/obstruction-pair-spectral-budget-and-divisor-sign-clock.md): S7035–7037, eleven-facet obstruction, proper-divisor carry and Fibonacci weighted signs.
