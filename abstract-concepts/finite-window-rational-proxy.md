@@ -1,0 +1,3 @@
+# Finite-window rational proxy
+
+A literal sequence is observed through an aligned two-block window. The actual scalar evaluation remains rational at all physical tails; subtract the first periodic block baseline and divide by the first-difference block. The resulting proxy has bounded height linear in block length, but error valuation proportional to window length times block length. Auxiliary polynomial leading coefficients survive this error; a periodic compactness limit then forces exact equality of the proxy, and injective 2-adic evaluation forces the entire physical tape. No assumption of exact rationality of an arbitrary hidden selector is needed. Proof: https://github.com/eliottcassidy2000/each-problem/commit/a9d3e1d5b37fd94b173d08a19356de54ba3c439e
