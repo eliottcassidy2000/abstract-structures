@@ -1,0 +1,3 @@
+# Normalized fiber variance vs mass
+
+For integer N in [0,b] with E N=b m>0, 1/(bm)−1≤Var(N)/(E N)^2≤1/m−1. Thus variance blowup is equivalent to arbitrarily small positive m, not a zero fiber or failure of a sufficient threshold. [Short-relation compactness](https://github.com/eliottcassidy2000/each-problem/commit/0611b37cfdcc6cdb8c3d421f0e57563e837a4ee4) bounds positive m at fixed runner cardinality; one-cutoff collision lemma additionally localizes zero mass using the preceding runner theorem. With unbounded cardinality increasing odd speeds show blowup. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/768e4155a7c4a6da8e8e8a8e4eb18ca1a9b75657); [archive](https://github.com/eliottcassidy2000/math/commit/ad4f6d40b982969f10126b9fa563a0850c71b049).
