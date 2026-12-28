@@ -1,3 +1,5 @@
+- [Score energy and high ordinal window](../abstract-concepts/score-energy-ordinal-window.md): conditional product likelihood versus literal carry margin.
+
 - [Dyadic reciprocal triangle and ghost handoff](../abstract-concepts/dyadic-reciprocal-triangle-ghost-handoff.md): shared-prime valuations and physical difference force a unique triangle; a second signed run retains an exact logarithmic clock.
 
 - [Non-greedy adaptive contact and ordinal tariff](../abstract-concepts/adaptive-nongreedy-ordinal-read.md): optimal pair choice changes with horizon; literal time comparisons have distance one.
