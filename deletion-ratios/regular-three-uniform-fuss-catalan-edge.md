@@ -1,0 +1,3 @@
+# Marked deletion ratio to a scalar cubic
+
+For 3-uniform matching polynomials, the exact ratio of deleting v telescopes into two adjacent ratios, conditional on the actual edge containing v. Nearly uniform degree and negligible pair codegree make all fixed-order ratio jets converge, after degree rescaling, to R=1/(1+wR²). The bound |R|≤3/2 gives nonvanishing for |w|<4/27; the branch singularity and normal-family argument force zeros toward -4/27. The named deletion order cannot be erased at finite degree. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/1d485b4778019d943967848a3e832877eb6a2e29).
