@@ -370,3 +370,5 @@ Suggested use: choose a card, copy its carrier, specify the map, and try breakin
 - [Extreme pairs, binary partitions and fixed types](../abstract-concepts/extreme-pairs-binary-partitions-and-fixed-type.md): square-log gap obstruction, noncanonical absolute lifts, prime-square rigidity, all-determinant automata and Moore fixed graphs.
 
 - [Marked denominator merge and prime-field normalization](../abstract-concepts/marked-denominator-merge-prime-field-normalization.md): S7032–7034, exact 90-arm merge clock, split vertex links and six-line quotient repair simplex.
+
+- [Least inverse-fiber density and product fence](../abstract-concepts/least-inverse-fiber-density-and-product-fence.md): R000, exact finite-depth Collatz residue DP improves deterministic multiplicative correction; mixed proof portfolio observability.
