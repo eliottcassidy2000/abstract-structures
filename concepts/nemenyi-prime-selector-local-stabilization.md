@@ -1,0 +1,1 @@
+Descending prime viability forces unique periodic orbit 1806 and universal local stabilization, not integer halting. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/77db8ceaecddfa65b18962da307e3d7076e1ed8a).
