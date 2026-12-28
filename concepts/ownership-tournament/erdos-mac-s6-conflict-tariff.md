@@ -1,0 +1,3 @@
+# Ownership tournament and exact local demand-conflict tariff
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/c1f1d205109fab0b082b464b58fcca907553c92b). For anti-involution pair orders, the owner of each physical 2x2 contact determines one endpoint sign. A backward contact followed by a forward owned contact may collide at the shared pair; terminal demands can collide too. With ownership outdegrees d_i and x_i owned bits matching the terminal bit, total contradictory marks over all pair orders are (m-2)! sum_i(x_i²+(d_i-x_i)²-d_i+x_i). The sharp minimum is (m-2)! sum binom(d_i,2), attained at x_i=floor(d_i/2). Mark counts are not failed order counts; divide by floor(m/2) for a uniform lower bound.
