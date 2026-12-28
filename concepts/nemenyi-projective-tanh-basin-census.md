@@ -1,0 +1,1 @@
+Over odd p^k, tanh doubling conjugates to projective squaring: unit order 2^e d yields preperiod e and period ord_d(2); nonunits double valuation to endpoint. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/4f57f946db54b7e99fe9b4c051c08e038b823e6e).
