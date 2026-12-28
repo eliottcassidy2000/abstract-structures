@@ -1,0 +1,3 @@
+# Dyadic reciprocal triangle / double handoff
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/60213fc96ea260f2e5e344bf8b10aa148aeb570d). Pairwise shared-prime factorization a=xy,b=xz,c=2^v yz gives y+z=2^v xL, hyz=1+4^v L. The physical triangle inequalities force x²L<16/3; integrality yields only (1,1,2). Compare one exact signed parity block followed by a logarithmic second block: T_- on 1+2^(2^j) has consecutive odd runs 2^j and j+1, separated by an even step. Shared structure: retain the valuation coordinate before collapsing to an aggregate; distinct problems, not an implication.
