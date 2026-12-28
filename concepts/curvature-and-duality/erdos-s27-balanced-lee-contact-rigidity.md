@@ -1,0 +1,3 @@
+# Balanced contact rigidity in perfect Lee tilings
+
+For n=2m²+2m+1, any extremal perfect two-cycle matching for minimum g(d1)+g(d2) must have minimum L1 distance 2m+1 and every such pair balanced (m,m+1). Radius m integer diamonds tile the entire n×n torus. Each cardinal port forces one of two centers, adjacent ports determine chirality, and the reverse port propagates it. Thus all centers form one translate of a signed rotated Gaussian lattice, P(x)=±(2m+1)x+b. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/fdb1b9e280217023f6a38cb766329d13889752b8). Area packing by itself does not force these balanced short contacts; the physical weights do.
