@@ -1,0 +1,2 @@
+# Marked adjacent swap and two-apex register
+[Proof and census](https://github.com/eliottcassidy2000/each-problem/commit/ae7ed50960c26ac2a07379e85744d2f2ed3f125e). Adjacent exponent permutations in ordinary accelerated Collatz can share a named endpoint iff the exponent gap is divisible by 2·3^(i+1). A separately exact 18-state directed path compiler counts two-apex boards by endpoint legality. Both keep the port's name and its order; they are not equivalent dynamical systems.
