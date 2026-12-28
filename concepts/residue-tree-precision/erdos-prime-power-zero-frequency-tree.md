@@ -1,0 +1,3 @@
+# Cyclotomic zero masks on a residue tree
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/b60bbee16bb9ff461f833899b65d3026c45b0703). At order p^j the Fourier zero condition is equality of the p child counts at every mod-p^(j−1) node. For any prescribed zero-level family, recurse upward from 1+t, choosing convolution F^p at unrestricted levels and coefficientwise pth powers with powers t^(pr) at constrained levels. Inclusion-exclusion computes the true union and zero-mask distribution. The coarsest level dominates asymptotically for fixed p; the higher-level constraints are dependent, not independent local events.
