@@ -1,3 +1,5 @@
+- [Finite-window rational proxy](../abstract-concepts/finite-window-rational-proxy.md): a long finite prefix is enough when precision outruns rational height.
+
 - [Cycle-cut parity radius](../abstract-concepts/cycle-cut-parity-radius.md): factorial closure kills all cut ranks beyond two.
 
 - [Higher-moment stopped affine intercept](../abstract-concepts/higher-moment-stopping-intercept.md): use positional Minkowski summation to bound the full affine height.
