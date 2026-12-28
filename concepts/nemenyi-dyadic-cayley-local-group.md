@@ -1,0 +1,2 @@
+# Dyadic Cayley local group
+Even residues modulo 2^k with tanh addition identify with 1+4Z modulo 2^{k+1}; the extra bit is forced by the difference formula. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/ddf7eb956e5e143607250368365cf091c7ab5db4). Literal projective substitution has determinant 2 and degenerates globally.
