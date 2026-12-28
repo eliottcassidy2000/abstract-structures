@@ -1,0 +1,3 @@
+# Reflected path, marked centralizer
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/3abd2f85d02e7d29c9efc708fbebcb69bab6eb4c). Every self-converse tournament admits an anti-involution tau, with k pairs and at most one fixed site. A symmetric Hamilton path is one chosen vertex per pair in the first half, an eligible middle edge, then the reflected reverse. The fixed path count F_tau is computed by a subset DP on pairs; the tiling multiplicity is F_tau/|C_A(tau)|, not F_tau/|A|. Rédei parity on path orbits forces odd positive multiplicity; no non-SC class has one. This supplies the exact named endpoint test missing from a spectral or unmarked reflection count.
