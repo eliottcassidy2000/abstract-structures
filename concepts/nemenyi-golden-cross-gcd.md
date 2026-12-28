@@ -1,0 +1,2 @@
+# Golden symmetric/antisymmetric cross-gcd
+Cross-index gcd is L_g exactly at even/odd normalized index quotients, otherwise a 3-divisibility parity bit. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/ee2c7f66b58c221c0ac0c000608c6b011d208552).
