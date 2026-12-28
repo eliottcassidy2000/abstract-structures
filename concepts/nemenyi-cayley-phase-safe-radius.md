@@ -1,0 +1,2 @@
+# Complex Cayley phase budget
+The commutative addition is only partially closed on the disk; m radii are universally safe iff sum arctan r_i<π/4. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/ecbe1006281726f79e7ab02fae44f890dad9a9e6).
