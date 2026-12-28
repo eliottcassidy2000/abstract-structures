@@ -368,3 +368,5 @@ Suggested use: choose a card, copy its carrier, specify the map, and try breakin
 - [Positive defect and named refinement composition](../abstract-concepts/positive-defect-and-named-refinement-composition.md): exact contact ratios, receiver-side sieve, shape-dependent TV, valuation packing, and Boolean cut-cover gluing.
 - [Graded multiplicity and finite local aliases](../abstract-concepts/graded-multiplicity-and-finite-local-aliases.md): named seam budgets, two-hole factorization grammar, same-grade twisted-prime detector, local-only density and a unique Golay scalar alias.
 - [Extreme pairs, binary partitions and fixed types](../abstract-concepts/extreme-pairs-binary-partitions-and-fixed-type.md): square-log gap obstruction, noncanonical absolute lifts, prime-square rigidity, all-determinant automata and Moore fixed graphs.
+
+- [Marked denominator merge and prime-field normalization](../abstract-concepts/marked-denominator-merge-prime-field-normalization.md): S7032–7034, exact 90-arm merge clock, split vertex links and six-line quotient repair simplex.
