@@ -1,0 +1,2 @@
+# Pair ownership
+A cross contact between two two-cycles of an anti-involution fixes exactly one selected sign. An ordered transversal plus terminal constraint yields 0 or 2^D GS paths, D equal to the number of double demands. A random owner tape has binom(m,2d) words with d runs. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/8c0ccf1891803bf8309e0ba6bfccdcded57e6586).
