@@ -1,0 +1,1 @@
+For n≥4 the acyclic transitive-triple core is exactly transitive or one extreme reversed arc; label probability 2n!/2^binom(n,2). [Proof](https://github.com/eliottcassidy2000/each-problem/commit/eea88730431c04dbe7d0c32f212543432fdf75e4).
