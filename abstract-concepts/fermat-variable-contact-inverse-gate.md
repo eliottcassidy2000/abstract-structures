@@ -1,0 +1,3 @@
+# Variable contact and dual continuation read
+
+For two apices surrounding a transitive chain, the literal 36-state sum over two apex orders has prefix P and terminal suffix Q. A single contact replacement has exact height P T_s Q, so an arbitrary scalar target can be tested without recomputing a full graph. The formal affine shadow or a fixed periodic multiplier is not a physical selector. https://github.com/eliottcassidy2000/each-problem/commit/bd4abc11ea618af5460fdf9f0eb3e3deac200761 provides verified witnesses for the first eleven exceptional inverse values (7*4^k−1)/3, not an all-k claim. The dual continuation register is necessary for target search and supplies independent endpoint constraints. 
