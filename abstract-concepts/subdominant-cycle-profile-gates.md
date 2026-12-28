@@ -1,0 +1,3 @@
+# Subdominant cycle profile gates
+
+Relative to the dominant unit-cycle Burnside term, valuation splits into the factorial budget for the count of nonunit slots and the excess gcd cost net of repetition rebates. The first nontrivial gate at g=v₂(k−1) sees two or three distinct coprime nonunit lengths. The next gate also sees a repeated pair of 3s, and four/five distinct coprime slots only when k=1 mod4. Retain the odd units modulo four at the first gate to compute the next bit correctly. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/288d77cfc68aab29d5dae9325f0111f4ccccca91).
