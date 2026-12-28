@@ -1,0 +1,1 @@
+Natural address induced Farey graph is a triangle cactus, critical group (Z/3)^r, odd-spine resistance 2|i−j|/3. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/8626f976556f5057f4460b19673862e2b0363367).
