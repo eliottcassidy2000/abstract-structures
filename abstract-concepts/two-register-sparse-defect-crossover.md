@@ -1,0 +1,3 @@
+# Two-register sparse defect crossover
+
+When nθ→λ, exact second moment and orthogonal degree-one defect/degree-two orientation projections leave O(n⁻²) residual variance. Replace the rare missing orientations by independent Rademacher signs in the wedge bank, costing O(n⁻²). The two registers become exactly independent and converge separately to Gaussians of variances 2λ and 2. At λ=1 their contributions balance. At fixed θ>0 the product observer instead gives lognormal. This is a fluctuation-scale transition rather than equality of realizable scalar outputs. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/28830157f5a67ac095ee1f25a9fdb8206952ac0b).
