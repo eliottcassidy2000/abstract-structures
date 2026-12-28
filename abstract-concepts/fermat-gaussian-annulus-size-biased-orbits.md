@@ -1,0 +1,5 @@
+# Annulus size bias and growing marked sieve
+
+Carrier: lattice point in strict adjacent-square shell; erase orientation by eightfold dihedral quotient, then erase norm collisions only after counting. Primitive odd points have density 4/π² in the unit-shell area. CRT with Q≤n^(1/20) gives independently marked split-prime hits 2/(p+1), up to O(n^(−8/105)). Each norm then has a Gaussian primitive orbit multiplicity 2^(ω−1). Size-biased norm sampling makes this multiplicity grow, forcing the naive penalty to −Ω(n loglog n) despite exact local control. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/f62ece5020829f94cd62162ba189426e3765f0ca).
+
+The mechanism is growth of a hidden multiplicity under a physical sampling measure, not merely an equality of scalar counts. Compare the finite Chan–Pak cut bank only after retaining actual witnesses and the nonuniform residue lift.
