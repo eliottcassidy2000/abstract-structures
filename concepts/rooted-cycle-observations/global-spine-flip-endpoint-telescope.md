@@ -1,0 +1,2 @@
+# Global spine flip collapses to two endpoint degrees
+Reversing every non-spine arc changes directed triangle count by n−outdegree(first)−indegree(last). The one-contact triples telescope. GS symmetry makes the boundary row an exact independent-bit count, proving odd-order bipartiteness. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/470748cc9d9e1ff0491404ad54b81ff3876b763f); [S25h](https://github.com/eliottcassidy2000/math/commit/ff54f4c4b00e08b4fd8278e93da7856e2453987d). This is exact for triangles only.
