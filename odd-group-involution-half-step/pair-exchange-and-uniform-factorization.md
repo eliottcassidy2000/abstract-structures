@@ -1,0 +1,5 @@
+# Odd-group involution half-step
+
+For involutions s,t in the reversing coset of an index-two extension of an odd group, r=ts has odd order. Its cyclic square root q yields qsq⁻¹=t and qs is an involution. On a vertex-transitive self-converse tournament every reversal involution has one fixed vertex. Consequently every pair admits an exchanging involution and the signed transfer scalar theorem follows. The reversible bijection t↦qs yields uniform multiplicity κ and a κ-fold near-factorization. Order seven shows identical midpoint and all named involutions do not reconstruct orientation.
+
+[Theorem](https://github.com/eliottcassidy2000/each-problem/commit/dbe1ea6d56771b97991daafad6e4d0ca1def1d19), [multiplicity](https://github.com/eliottcassidy2000/each-problem/commit/22575f1bb75d1d31732f61ff84c866d08529c117), [collision](https://github.com/eliottcassidy2000/each-problem/commit/8a4aba3e76bf3d142ab0ec3dd5c2a3c73f43a0be).
