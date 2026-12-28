@@ -1,0 +1,3 @@
+# Cycle-cut parity radius
+
+A cyclic arrangement with r cut edges becomes r named paths. Reclosing them gives (r−1)! choices. Modulo two only ranks one and two survive; this exact truncation is different from an approximate tail cutoff. Multilinear Boolean radius convolution substitutes a shared variable y=z/(1+z). In the odd-cycle Hamilton observer the surviving two coefficients both equal n mod2. See https://github.com/eliottcassidy2000/each-problem/commit/8ddda492d085a93c1b569087703cb77910d0b2b8. This is a parity transfer, not an absolute realization.
