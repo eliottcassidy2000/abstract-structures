@@ -1,0 +1,3 @@
+# Cusp character versus cusp localization
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/blob/7ff2c42918aca5047d272f42a06cd3beb1337bc0/lonely-runner/erdos-named-02554-klein-s10-cusp-character-obstruction-audit.md). On X0(14), the normalized AL orbit transports the one-dimensional weight-two cusp form by signs (+,+,−,−). Hence its normalized quadratic tail mass is identical at all cusps. The full M2 character dimensions (++,+−,−+,−−)=(0,2,1,1), since residue hyperplane is three nontrivial characters and cusp is (+−). A signed component and a localized positive scalar are different; no LRC map is asserted. The archive already withdrew the conjectural identification (MISTAKE-233).
