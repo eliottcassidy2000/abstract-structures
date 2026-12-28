@@ -1,0 +1,3 @@
+# Rectangular ballot words versus cyclic run legality
+
+S25 [source](https://github.com/eliottcassidy2000/math/commit/3de2d987a1977a862a403b9a1b102c1dbee3acd3): the A2 dominant words count 2(3r)!/[r!(r+1)!(r+2)!]. A directed cyclic 3-shore quotient with equal run counts admits only one word per starting shore, before lifting. The ordered nonempty path-cover profile F_i(j) supplies the lift count; merely knowing balanced multiplicity or chamber legality loses ordering. [Exact three-shell and pure sevenfold obstruction](https://github.com/eliottcassidy2000/each-problem/commit/c6be97e9ee9e6eef8b063260711cf043822d4ae5). No LRC covering transfer.
