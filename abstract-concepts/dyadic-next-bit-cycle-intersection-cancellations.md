@@ -1,0 +1,8 @@
+# Second dyadic seam: joint-mark cycle cancellation
+Definition: second bit of transitive inflation Hamilton count above the k+3 valuation threshold; keep named fiber multiplier u_i.
+Preserved data: unordered cycle pairs at one joint or two joints, mixed cycle-length parity, three-cycle star/chain, directed triangles, exterior Hamilton parity and exact mod-four value.
+Loss / sidecar: Rédei's parity alone cannot replace exterior Hamilton counts modulo four; a third odd exterior cycle survives intermediate gluing. Equal fiber multipliers cancel two-joint terms; unequal multipliers retain them.
+Proof move: decompose the other repeated label into four cases relative to two rooted return blocks and exterior. Third-cycle correction cancels disjoint odd cycles, leaves triple-stars, path-joint triples and marked two-intersection pairs. Uniform quotient mod4 becomes B+2(M+T_star+c3) times u. 2,332 independent modular tests checked.
+Repeat cutoff: with e other excess visits and r corrected-label visits, block permutation orbit gains v2((r−1)!)-floor(e/2), so at output precision h requires v2((r−1)!)+ceil(e/2)<h−2. This is a linear-sized physical cutoff before finite-difference refinements.
+Typed links: [first seam](https://github.com/eliottcassidy2000/math/commit/17f5d4aacd00cd5d1a76ae9d5655f41971fe9675), [shared endpoints](https://github.com/eliottcassidy2000/math/commit/15fcf38e15836b9bcb7b661e0f108e28ec0ae943), [Rédei telescoping](https://github.com/eliottcassidy2000/math/commit/43e4ca54032283f98fd55a9fe700c9dea7312b9e). Next test: sharper cutoff by combining finite differences with block orbits and explicit higher digits.
+Source proof: https://github.com/eliottcassidy2000/math/commit/880912e8c270f406e2cd45b3f41da1a4799ffc40
