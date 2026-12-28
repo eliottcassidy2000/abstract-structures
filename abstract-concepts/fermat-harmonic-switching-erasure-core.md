@@ -1,0 +1,5 @@
+# Harmonic switching, component sizes and fault-tolerant core
+
+Carrier: root-pinned gradient on n perspectives, q-state edges; residual divergence/holonomy ambiguity is (Z/g)^(n−2), g=gcd(n,q). A named edge bank G measures literal differences. Missing modes are component constants constrained by one weighted sum. Two components are recoverable iff their sizes are coprime to g; three are never recoverable. Thus p=min prime divisor of g limits the length of a degree-two path which can be isolated by two deletions. The optimal suppressed core is cubic with no small branch cut; one leaf can fill the last place.
+
+[Full proof, explicit optimal banks and finite replay](https://github.com/eliottcassidy2000/each-problem/commit/39c697afba4a7bb0c4f3dcad609a4fe16b30e337). This gives sharp size n+ceil((n−1)/(3p−1)) for two erasures if p<n, n if p=n. One wrong modulus-g symbol has the same cost. This does not translate to arbitrary actual Collatz integer carries without a new realization theorem.
