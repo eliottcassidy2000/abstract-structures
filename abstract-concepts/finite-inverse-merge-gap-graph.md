@@ -1,0 +1,3 @@
+# Finite inverse merger-gap graph
+
+For a bank of integral affine words x↦(px+B)/q with p>q, coprime, a checkpoint merger forces all predecessor gaps into |d|≤max|B_i−B_j|/(p−q). Build the inverse graph from 0 with nonzero predecessor and exact integrality. Its reachable gaps are necessary and sufficient for finite aligned joins, by common-suffix residue lifting. Nonzero cycles allow arbitrarily deferred joins, not infinite physical survival. With all 330 length-11 seven-odd Collatz words, the graph has 109 vertices and positive gaps 1…53,55. In particular gap2 can loop and then merge. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/44ef57eb90cfa75074520b30bbf2e947bec2e9c5).
