@@ -1,3 +1,5 @@
+- [Non-greedy adaptive contact and ordinal tariff](../abstract-concepts/adaptive-nongreedy-ordinal-read.md): optimal pair choice changes with horizon; literal time comparisons have distance one.
+
 - [Farey determinant Fermat circle](../abstract-concepts/farey-determinant-fermat-circle.md): exact inverse from a norm point to determinant-one column words.
 
 - [Signed defect adaptive contact](../abstract-concepts/signed-defect-adaptive-contact.md): reciprocal chooses separation, empty chooses a wedge; leading feedback gain.
