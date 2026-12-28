@@ -1,0 +1,3 @@
+# Positive run-word transport
+
+For a tournament substitution, record the ordered child runs and output-path boundaries. Appending a forward quotient edge permits a cut or not (1+q); backward or same child forces q. Weight a word by the product of its named child ordered covers. This gives every parent cover coefficient and its first deletion jet by the product rule. The seven-site interval/Paley full vectors differ only at C1, so every regular quotient produces a growing strict H ladder. R monotonicity is exactly checked through 189 sites. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/5548e254dadd570136967fed05500eb55748681c).
