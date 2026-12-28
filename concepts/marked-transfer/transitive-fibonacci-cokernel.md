@@ -1,0 +1,2 @@
+# Transitive marked transfer
+The matrix is integrally sign-conjugate to a path tridiagonal with alternating diagonal ±1, and its square is I+A². Bipartite elimination leaves a unit-adjacent continuant with determinant F_(n+1) and unit penultimate minor; cokernel is cyclic. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/bc3237bc71af4df09a142ffc03187b68b1795416).
