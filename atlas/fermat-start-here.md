@@ -1,3 +1,5 @@
+- [Gaussian ownership and minimum area valuation](../abstract-concepts/fermat-gaussian-minimum-valuation-parity.md): exact first nontrivial conjugation layer, prime-power ownership and triangle-area detector.
+
 - [Variable contact and dual continuation read](../abstract-concepts/fermat-variable-contact-inverse-gate.md): exact prefix–suffix height cut, finite exceptional odd inverse witnesses.
 
 - [Exterior incidence and four-reflection translation](../abstract-concepts/fermat-exterior-incidence-reflection-translation.md): integral loss versus normalized projection and literal parity rails.
