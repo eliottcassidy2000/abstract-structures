@@ -1,0 +1,3 @@
+# Six states and eight named histories
+
+For c=3ε₁+2^aε₂ with a∈{1,2}, ε_i=±1, the six constants ±1,±5,±7 give injective marked residue codes mod 8 and mod 9, and two named histories only at ±1. Exact endpoint multiplicities 2^j, with binom(k,j)2^j4^{k−j} of the 6^k words at depth k. Distinct sources never merge inside this block system; same source and target can have a signed diamond. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/517635e12efd95a4a75d75c5561d155266d68645).
