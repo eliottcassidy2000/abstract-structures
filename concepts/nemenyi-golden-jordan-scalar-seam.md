@@ -1,0 +1,1 @@
+Golden finite-field matrix: split p−1, inert A^(p+1)=−I, ramified p5 projective order5 full20. Exact proof [here](https://github.com/eliottcassidy2000/each-problem/commit/82b3843bcbd3a450f6307e7feb5ff5ade1a7a6dd).
