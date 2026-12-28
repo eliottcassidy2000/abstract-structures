@@ -1,3 +1,4 @@
+- [Fixed-base dyadic digit lift](../abstract-concepts/fixed-base-dyadic-digit-lift.md): exact marked size increment toggles the next bit without absolute-height coverage.
 - [Conditional cylinders and positive gap pressure](../abstract-concepts/conditional-cylinders-and-positive-gap-pressure.md): finite-height arithmetic progression TV and per-gap Dirichlet charges.
 - [Marked burst versus gate register](../abstract-concepts/marked-burst-versus-gate-register.md): first-burst heavy tail, residue address coverage versus sparse heights, named cycle gradient.
 # Start with a mechanism, then choose a problem
