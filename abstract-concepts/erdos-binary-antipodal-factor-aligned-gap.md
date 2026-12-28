@@ -1,0 +1,3 @@
+# Binary antipodal products with named common frequency
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/blob/f11eff4b94cd8ffc4daa5cc4b3302baa51df5329/lonely-runner/erdos-named-02555-klein-s11-binary-gap-antipodal-product.md). For e_i=2^(i+1)−1 and a_i=(p−e_i)/2, a superincreasing guard Σe_i<p proves the subset-sum carrier is a true binary set in Z_p. Its circulant Gram factors into commuting shifted cycle matrices on the same vertices. Their small modes align at character 1, giving exp(−log²p/log2+O(log p)) gap upper bound. Multiplying unrelated minimum eigenvalues would not preserve common marks.
