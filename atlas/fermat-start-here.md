@@ -1,3 +1,5 @@
+- [Subdominant cycle profile gates](../abstract-concepts/subdominant-cycle-profile-gates.md): exact next bit via gcd charge and repeated-three seam.
+
 - [Two-register sparse defect crossover](../abstract-concepts/two-register-sparse-defect-crossover.md): linear signed defects and quadratic orientations split at nθ≈1.
 
 - [Signed defect product observer](../abstract-concepts/signed-defect-product-observer.md): exact run overlap and lognormal defect law, separate binary rank.
