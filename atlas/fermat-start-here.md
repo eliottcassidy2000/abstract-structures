@@ -1,3 +1,5 @@
+- [Two-register sparse defect crossover](../abstract-concepts/two-register-sparse-defect-crossover.md): linear signed defects and quadratic orientations split at nθ≈1.
+
 - [Signed defect product observer](../abstract-concepts/signed-defect-product-observer.md): exact run overlap and lognormal defect law, separate binary rank.
 
 - [Near-spanning pack register](../abstract-concepts/near-spanning-pack-register.md): contracted named cycle blocks leave a low-precision radius law.
