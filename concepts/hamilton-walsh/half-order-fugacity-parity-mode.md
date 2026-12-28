@@ -1,0 +1,2 @@
+# Half-order fugacity parity mode
+Two algebraic singularities at ±1 compete after first-order disjoint-wedge cancellation. At s=1/2 the first residual retains both smooth and alternating Gaussian components, producing distinct parity variances. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/62d3752057bba69f750d99b1adbee75320c36c66); [archived Hopf transfer](https://github.com/eliottcassidy2000/math/commit/3c8057bd2a987c9ec902a4a4c3373a50cd25ba71).
