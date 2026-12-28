@@ -1,0 +1,8 @@
+# Persistent table factor ownership: density spectrum
+[Proof](https://github.com/eliottcassidy2000/math/commit/1aa809fc22898379457bb698b3e775e69b5d53de).
+
+For finite L signed accelerated steps with labels m, G_L=gcd of all labels. Exact dyadic cylinders and independently uniform starting label modulo each named odd return modulus give dens{G_L>1}=sum_e C_e f_e^L, f_e=2^-e/(1−2^-2e), C_e=odd-divisor Möbius inversion of 1−phi(2^e+1)/(2^e+1). First C: 1/3,1/5,0,1/17,2/33,4/65. The absent third rate reads repeated 3-prime support, not absence of order-six prime-power clock. On the conditional exact dyadic exponent bank all j odd multiples of 2^r, gcd of exponents equals 2^r with probability tending to one; the nontrivial G probability tends to 1−phi(F_r)/F_r, exactly 1/F_r iff F_r prime. This is a finite-horizon density limit, not a proof of uniform proper factors or of orbit statistics.
+
+For every retained q>3 with half-order e, L marked steps plus first loss have credit >=(4e−7)L−3. One step at e>=3, three at e=2, pay that loss. The missing obligation is a disjoint cover of the actual trajectory and control of the 3-only rail. No double count of a factor after its loss.
+
+[Exact table quotient](https://github.com/eliottcassidy2000/math/blob/main/research/ramanujan_signed_collatz_table_common_quotients.md), [Fermat square-class lift](https://github.com/eliottcassidy2000/math/commit/b21ac137bd04695574f6c3253e88a603f8789e62), [credit-tail cylinder transfer](https://github.com/eliottcassidy2000/math/commit/1c4454b3e7c721bc568cf6dfcaaf3c63d4ae39aa). Three typed invariants are named factor ownership, a normalized spin lift and time-priced forward credit.
