@@ -1,0 +1,3 @@
+# Perfectness and real-rootedness cutoffs for odd-cycle overlap
+
+[Transfer 316 exact proof](https://github.com/eliottcassidy2000/each-problem/commit/06030021e446e6b5e176b16137430ffcb6a1aa48). The disjointness graph is a matching at n<=6, making the overlap graph perfect; at n=7 the seven translates of the cyclic-interval triangle {0,1,4} have disjointness C7, an induced complement-C7 obstruction. At n<=8 the disjointness graph is triangle-free, so Mantel's bound proves nonnegative discriminant of the degree-at-most-two pack polynomial. At n=9 a strong witness has Z(z)=1+85z+24z²+2z³ and negative cubic discriminant -733364. Thus perfectness cutoff is 6, real-rootedness cutoff 8. Odd-cycle collection identity remains valid; log-concavity question is not settled.
