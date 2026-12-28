@@ -1,0 +1,5 @@
+# First-retreat endpoint marks and phase-weighted compound Poisson law
+
+Preserve exact surviving parity prefix, odd count, endpoint excess and arithmetic phase. Mark the strict Sparre Andersen factorization using variable Bernoulli bias. A single large block supplies geometric excess, while a summable ballot stock gives the phase-dependent integer shift, so conditional law is not just a geometric distribution. Average finite endpoint measures weighted by the normalized survival prefactor; the real excess distribution becomes independent Exp(theta) plus compound Poisson with intensity given by tilted positive-block endpoint measures. Physical transfer uses a polynomial-height cutoff; this is not an infinite orbit/restart independence statement. Related [scalar phase prefactor](https://github.com/eliottcassidy2000/abstract-structures/commit/c98587a0fcc966f6febb175a7becebf760293b71). Next test: physical second-burst overlap.
+
+Proof and replay: https://github.com/eliottcassidy2000/math/commit/73d6b94229349b834a0002fec168850d7d841f41
