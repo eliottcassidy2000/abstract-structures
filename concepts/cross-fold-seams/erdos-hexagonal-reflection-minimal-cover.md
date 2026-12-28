@@ -1,0 +1,3 @@
+# The reflection of a cyclic Eisenstein quotient needs a second shore
+
+[Source](https://github.com/eliottcassidy2000/math/commit/92ee992443a158d75f91ac901c44a73b418203b0) · [Proof](https://github.com/eliottcassidy2000/each-problem/blob/c6e7cbdf840ffcea47dd08ad678d156f1a43b6e0/lonely-runner/erdos-named-02568-klein-s24-minimal-dihedral-hexagonal-lift.md). For v=n²−n+1, g=gcd(v,3), conjugation swaps distinct kernels (n−ζ),(n−ζ̄). The smallest quotient with both rotations and reflection is the intersection quotient, {(x,y) mod v:x≡y mod g}, order v²/g, Smith types v/g,v. Reflection swaps coordinates. The missing mirror information is a precise integral cost, not an automatic transfer of plane geometric covering to runners.
