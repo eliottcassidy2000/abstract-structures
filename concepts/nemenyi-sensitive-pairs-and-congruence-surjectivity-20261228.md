@@ -1,0 +1,3 @@
+# Sensitive pair and surjective residue observer
+
+An exact named triangle diagnostic must read every non-twin edge; uniform expected cost is quadratic. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/7f71e6f0d18abc5c94143674bd8b41ac03d6fd96). Conversely an observer retaining all CRT coordinates mod any 42-smooth modulus still cannot detect missing Hamilton counts because every odd residue occurs. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/8dd8f372e1a05a61a4306b2fe1ec5c9ab687fbfc). Two complementary failures: physical information is expensive, whereas finite scalar information is insufficient.
