@@ -1,0 +1,2 @@
+# Odd Hurwitz triangle carrier
+Finite odd surface actions satisfy sharp 15(g−1) bound, first attained at genus 6 by C5²⋊C3. Same group acts on a regular Cayley tournament. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/b8f622cbf7dd13b094edf90003b0d4760c620b2d). Not a tournament embedding theorem.
