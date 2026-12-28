@@ -1,0 +1,3 @@
+# Local support witness as a uniform observation tariff
+
+An invariant energy distribution on nonempty forest supports admits a uniformly random marked wedge. Containment in the observed graph implies containment of that wedge. This yields a universal upper energy fraction equal to wedge density; the degree-two stratum supplies the matching leading lower bound. It is an L2 statement, distinct from worst-case or adaptive observation. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/8a609d8f27e6efa6fe938a5f3b5940a7ece387e5); [archive](https://github.com/eliottcassidy2000/math/commit/5726967785b8358c95b6552b6c9834ec04725d22).
