@@ -1,3 +1,4 @@
+- [Marked burst versus gate register](../abstract-concepts/marked-burst-versus-gate-register.md): first-burst heavy tail, residue address coverage versus sparse heights, named cycle gradient.
 # Start with a mechanism, then choose a problem
 
 - [Rank-priced migration and hidden residue](../abstract-concepts/rank-priced-migration-and-hidden-residue.md): exact two-migration join, fork's 13 wall, balanced-radix first hole.
