@@ -1,0 +1,3 @@
+# Exact metric mismatch under Eisenstein projection
+
+On Z[ω]/(n−ω), ω at 60 degrees, the correct squared norm is a²+ab+b². Let D=n²−n+1, r=a+nb mod D; shortest lift uses only R=r or r−D for 0≤r≤D/2 and b nearest (2n−1)R/(2D). The phase distance numerator and Euclidean shortest lift have sharp distortion ~2n/√3; the exact formula involves the largest odd b≤floor((n−1)/2). [Proof](https://github.com/eliottcassidy2000/each-problem/commit/452160aebd47d788c294b6fdfb43b37a7c85565d). Rotating by ω preserves quotient norm but not phase distance; no uniform similarity of carrier metrics.
