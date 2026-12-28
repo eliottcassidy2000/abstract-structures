@@ -1,3 +1,5 @@
+- [Signed defect adaptive contact](../abstract-concepts/signed-defect-adaptive-contact.md): reciprocal chooses separation, empty chooses a wedge; leading feedback gain.
+
 - [Conditional sieve gate debt](../abstract-concepts/conditional-sieve-gate-debt.md): literal collision variance and deterministic local worst-bucket bound; translated sieve is not a physical square-shell proof.
 
 - [Physical pair bank crossover](../abstract-concepts/physical-pair-bank-crossover.md): exact forest variance and matching/star transition.
