@@ -1,0 +1,2 @@
+# Marked circular run clock
+A companion gives exactly the circular indexed binary words avoiding k zeros, and its binary matrix order k+1 can collapse to scalar period 1. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/167cbbe9660042045439b69114b61429b286e939). A distinguished start set, not the scalar trace, controls run exclusion.
