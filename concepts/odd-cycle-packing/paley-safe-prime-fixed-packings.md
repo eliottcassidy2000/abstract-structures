@@ -1,0 +1,2 @@
+# Paley safe-prime orbit congruences
+At p=2q+1 prime with q odd prime, translations and square multipliers force I(x) modulo p to 1+qx and modulo q to (1+(q−1)x/2)^2. Every alpha_k for k>=3 is divisible by pq. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/d622489a95673e7ce9f920bf8ff9690fef58069f).
