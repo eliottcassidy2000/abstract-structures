@@ -1,0 +1,2 @@
+# Non-greedy contact and ordinal read tariff
+Three-read variance can select a disjoint second contact where a two-read observer selects a wedge. The same observed physical mark has a horizon-dependent value. The Collatz time-ordinal observer admits fixed adversarial error correction only with repeated adjacent reads; longer comparisons cannot separate zero and a single odd step. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/b46207f050003f34619e0940382d18a844b0cedd).
