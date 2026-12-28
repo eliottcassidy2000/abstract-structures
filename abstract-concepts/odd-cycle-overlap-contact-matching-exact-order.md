@@ -1,0 +1,2 @@
+# Odd-cycle intersection minimum
+For triangle-free graph G, let b_v be smallest odd >= max(3,d_v), J induced by degree-one and positive even-degree sites. Minimum physical tournament order is sum b_v-|E|-nu(J), attained strongly. Shared contacts are literal matching resources after excess capacity is stripped. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/d993f7b22bf4db48240bd9fd60ede95f0bd9c4e8/tournament-odd-cycle-conflict-graph/triangle-free-overlap-exact-odd-cycle-realization-order.md).
