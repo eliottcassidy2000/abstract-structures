@@ -1,0 +1,3 @@
+# Literal chamber compatibility
+
+Hamilton permutations form an independent set of the permutohedron, but each disjoint-swap square has at most one selected vertex, and a full cyclic-triple hexagonal selection requires uniform endpoint contacts. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/78068da00e585ea91ef2e6bdddcf4dbe61922f10). Arbitrary independent chamber sets of seven exist, so the actual score and odd-cycle constraints are necessary ([seven exclusion](https://github.com/eliottcassidy2000/each-problem/commit/b4c0efaa33fc70da667527f7cf69217348926f7e)).
