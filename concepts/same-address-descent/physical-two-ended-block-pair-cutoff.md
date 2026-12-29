@@ -1,0 +1,3 @@
+# Equal-clock endpoint pair: CRT plus literal height
+
+[Physical cycle cutoff](https://github.com/eliottcassidy2000/each-problem/commit/eb212223a4d6a6cd5af5e5b216eb4b8ec837f6dd). Previous and next block types determine residues mod 3^h and 2^K; the actual endpoint range is shorter than their product, so a primitive orbit never repeats an ordered pair. With p types q≤p²; binary order q≤2 by cyclotomic divisors. Difference inside one block may be arbitrary; convergence not inferred.
