@@ -1,0 +1,2 @@
+# Radius-two multiplicative clock
+[Proof](https://github.com/eliottcassidy2000/each-problem/blob/0a80c0d3c2a039927b18061f6fd3b8e65ae5c13f/lonely-runner/erdos-named-02616-klein-s38-radius-two-cycle-cover-three-lift.md). On odd modulus D, radius-two unit coverage without multiples of D is an edge cover of cycles of multiplication by 2 on units modulo sign. Exact cost is index times ceil(orbit length/2). Unlike radius-one sign-pair cover, odd orbit carries a parity surcharge. A three-lift consecutive core uses this and one separate nonunit gate.
