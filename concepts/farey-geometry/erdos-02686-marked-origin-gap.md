@@ -1,0 +1,3 @@
+# Marked origin gap
+
+For the orbit {0,t,...,(n−1)t}, the Farey neighbors a/b<e/d at order n−1 supply x=bt−a and y=e−dt, with dx+by=1. The origin-containing forbidden arc [c−h,c+h] mod one, h>c≥0, requires x≥h+c, y≥h−c. Thus a physical two-edge mark turns the entire observer constraint into one determinant-one affine segment. Its interval length is [1−(b+d)h−(d−b)c]_+/(bd). The chart loses its sufficiency when the forbidden arc no longer contains the named origin. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/91f65369b85ab86ca6d967754f8a70539e242838).
