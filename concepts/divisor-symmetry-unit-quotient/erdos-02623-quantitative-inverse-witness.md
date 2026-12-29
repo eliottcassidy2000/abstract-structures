@@ -1,0 +1,3 @@
+# Quantitative inverse witness with a separate fast clock
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/0e66bc45eee34396cea5d6b4dfc9cb1f10ba2b1f). For h≥5, 6∤h, choose j=2 if odd h, else 3, and ja≡−1 mod h. Let T=(h+3)/[(h+3)(h+2)+1]. At t=a/h+T/(2h)+T/[8h(h+1)] every speed in [1,h−1]∪{h+1,2h,(h+3)(h+2)} has clearance at least T(1+1/[4(h+1)]). The fast clock's residue is 6 mod h and its phase remains near 1/2. Thus unlike the 6|h family the inverse certificate has positive width.
