@@ -1,0 +1,2 @@
+# Subdivided converse Lefschetz
+Fixed class trace A differs from fixed graph Euler A+M−F (midpoint and incidence orbits). For even tournament order M=F; for odd order M=F/2. Odd graph Lefschetz vanishes at five and is negative at every odd order ≥7. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/044bff97846358f4189ca5f29445afa3f38b71ea/tournament-metagraph/erdos-named-02602-mac-mini-s23-lefschetz-fixed-graph.md).
