@@ -1,0 +1,3 @@
+# Clearance is uniform within each Farey chamber
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/blob/627104795c46adfd07d29647d8f70fb4c7c6dd0e/lonely-runner/erdos-named-02643-mac-mini-s38-farey-clearance-tail-boundary-layer.md). The consecutive runner minimum has a literal two-slope tent on the Farey cell; conditional Haar clearance is uniform up to its mediant height. The normalized survivor law converges uniformly with O(log²N/N) absolute discrepancy. Near its continuous top the tail is ε² log(1/ε), but at microscopic scale 1/n² actual mass has the arithmetic φ(n)/n factor. Conditional log-scale endpoint denominators become uniform. Preserve the named chamber and the sampling law; no generic Hardy or LRC implication.
