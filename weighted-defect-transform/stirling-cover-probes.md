@@ -1,0 +1,3 @@
+# Weighted defect Stirling transform
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/f1d1612aee8d8d5dcea149ef3b8ba3d1d03682d9). The full centered weighted Hamilton polynomial is equivalent to the weighted disjoint-cycle histogram by defect d=used sites−number of cycles. Ordered covers are its Stirling transform. A strong uniform cyclic three-module probe with t exterior sites on each shore reads j≤t+1 runs and has top coefficient (t!)², with optimal exterior size for the highest run. Given H, floor((n−1)/2) such probes recover the entire histogram. Odd-subset H deck additionally recovers named odd-cycle support multiplicities.
