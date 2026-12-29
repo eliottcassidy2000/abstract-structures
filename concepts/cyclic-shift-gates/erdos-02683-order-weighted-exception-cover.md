@@ -1,0 +1,3 @@
+# Order-weighted exception-cover gate
+
+On q cyclic shifts, a mode of order l forbids at most ceil(2hl) distinct phase residues repeated q/l times. Summing their exact fractional charges gives a sufficient shift criterion. Disjoint prime-support components can be certified separately then joined by CRT. This is an integer-rounded generalization of a uniform prime-grid gate. [Proof and census](https://github.com/eliottcassidy2000/each-problem/commit/6a6aed17053a3d834dc71b4b98c902b26b48321e).
