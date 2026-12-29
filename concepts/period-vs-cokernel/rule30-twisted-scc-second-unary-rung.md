@@ -1,0 +1,3 @@
+# Twisted return, not just a closed walk
+
+The [Rule 30 two-track graph](https://github.com/eliottcassidy2000/each-problem/commit/84cc2a5acdea8c263bb0b9c4589f8cedd107df5a) forces two unary edges after each doubling except 4→8. Of six cyclic SCCs only one contains both a track swap and a nonzero difference mark. Contrast [Gilbreath paired seams](https://github.com/eliottcassidy2000/math/commit/fa17171e05b978e78d065bbd6797f77f9ce24343), where paired return action forces a different no-doubling law. Neither is a central-column or prime-gap proof.
