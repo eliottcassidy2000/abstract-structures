@@ -1,0 +1,1 @@
+The Busch size fence makes each low-height nontrivial SCC a finite core. Ordered first-SCC convolution with binomial label allocation gives exact labeled counts at arbitrary order; singleton padding is a distinct recurrence term. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/2acd742dd688d8fe0f117ae8e10296ce160805eb).
