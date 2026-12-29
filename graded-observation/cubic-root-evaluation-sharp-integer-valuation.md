@@ -1,0 +1,1 @@
+Odd-cycle inventory gives an integral lattice of Eulerian correction columns. A cubic-root evaluation turns the shift into a factor −3 and Bernoulli phase valuations into a minimum over conductor depths, so the sharp universal divisor has discrete log-size drops. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/df3df68658f6c5df34b2a790ee78a41e8267b70d).
