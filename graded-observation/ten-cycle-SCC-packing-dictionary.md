@@ -1,0 +1,1 @@
+Long-cycle lower bounds reduce every core with at most ten odd cycles to order≤7. The twelve core packing polynomials multiply to an exact all-order dictionary of 108 polynomials, not merely a sampled scalar spectrum. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/323fcf523a8f3552a27e5ab2493d06b94e1d8994).
