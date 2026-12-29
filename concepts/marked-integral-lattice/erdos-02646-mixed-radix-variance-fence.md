@@ -1,0 +1,2 @@
+# Collision-free mixed-radix variance fence
+[Proof](https://github.com/eliottcassidy2000/each-problem/blob/03026ace650bcd6adb87874aef4f5691c32d9cf2/lonely-runner/erdos-named-02646-mac-mini-s41-mixed-radix-product-gap-sharp.md). Multiply the small radices by their LCM so every physical digit address is a distinct integer. The variance of K distinct integers is at least (K²−1)/12; this forces the sorted least-residue step budget and sharpens real Fourier gap lower bounds while Smith factors remain units.
