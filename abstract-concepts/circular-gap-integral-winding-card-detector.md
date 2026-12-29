@@ -1,0 +1,3 @@
+# Circular gap as a natural integral detector
+
+For cyclic interval tournament n=2m+1, a retained support has H1=Z iff no cyclic gap exceeds m. Forward-edge short-arc subdivision reduces its cycle lattice to the consecutive cycle. Forbidden-shortcut differences have zero winding; exact winding detects the primitive class and acts identically under all surviving inclusions. A long gap yields a transitive card, hence zero H1. This identifies the exact marked deletion bank rather than an isolated rank. [Historical S51m](https://github.com/eliottcassidy2000/math/commit/93373ec23f27eeed7aee592b05b03947e73443b8); [proof](https://github.com/eliottcassidy2000/each-problem/commit/d6e10897a0f386e5cdc27c9987687e94194d7b10).
