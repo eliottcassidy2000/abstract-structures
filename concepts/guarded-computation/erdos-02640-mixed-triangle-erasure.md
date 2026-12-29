@@ -1,0 +1,3 @@
+# Mixed physical and observational deletion
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/blob/bd6377d6cf609ce0618de1ebf5622c2d398311db/tournaments/score-classes/erdos-named-02640-mac-mini-s35-triangle-erasure-connectivity.md). SCCs equal the connected components of the vertex cyclic-triangle hypergraph. For a k-vertex-strong tournament s vertex deletions and r positive triangle erasures cannot disconnect when s+r<k. Choose named endpoints on distinct shores and replace each erased crossing face by deletion of a third vertex. Equality forces pairwise disjoint contacts outside a singleton anchor, or disjoint triples for a genuine two-shore cut. This uses literal supports, not homology inclusion. A two-carousel matching construction attains all mixed budgets.
