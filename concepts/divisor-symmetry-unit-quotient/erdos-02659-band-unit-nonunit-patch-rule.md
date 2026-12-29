@@ -1,0 +1,3 @@
+# Unit inverse classes and nonunit order obligations
+
+At radius one modulo D, a nonunit time of order q must be killed by a speed divisible by q. A unit time instead needs v=0 or ±x^(-1). For a single outlier, one missing inverse-sign class gives a three-choice congruence; two missing classes force a zero speed residue. For [1,n−1] with one missing i the whole composite band reduces to n|b, i|b if 2i>n−1, and b=0,±i mod D for n+i<=D<=2n−2 coprime to i. [Proof and infinite band aliases](https://github.com/eliottcassidy2000/each-problem/blob/cdc30494014bc355ca38094d3311a7d225c621b0/lonely-runner/erdos-named-02659-mac-mini-s54-radius-one-band-exact-one-hole-classification.md).
