@@ -1,0 +1,3 @@
+# Short-gap chains and marked Jacobsthal successor
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/7b33dd6c5f19173adad1a1324e13decf46c91a54). For P=[1,m] minus k, if 2k≤m the exact clearance is 2/D where D is the first integer ≥m+k+1 coprime to k. Every gap shorter than the claimed clearance has named index difference k; chains of k advances are physically adjacent, and the final gap to 0 bounds the allowed shift. Reflection exchanges k and m+1−k with the same complete Fourier modulus but different maximum. For 2k>m the value is 1/k.
