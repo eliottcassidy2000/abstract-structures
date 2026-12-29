@@ -1,0 +1,4 @@
+# Typed links
+[Matrix orbit support](https://github.com/eliottcassidy2000/each-problem/commit/8545b297d89ca9548a5d593de93ba1ad319c4b33): row/column and alphabet actions differ by an asymptotic k! factor; exact rare-support interval retains action.
+[Euler certificate rigidity](https://github.com/eliottcassidy2000/each-problem/commit/202339fcec964e487529967c70b6c6398055a9f8): two LTE reads rule out all higher power-of-two degree variants of a specific Fermat divisor template; not a global Fermat bound.
+[Unit-response source register](https://github.com/eliottcassidy2000/each-problem/commit/61f8797fde13222edcf69affbdf931cf3a3b84ac): physical reset face fixes sign modulo58, and paired-row search excludes opposite heights through depth53. Modular relaxation is a distinct read.
