@@ -1,0 +1,2 @@
+# Observation Laplacian limit
+For a deterministic revealed graph G with W→∞ wedges, the Hamilton posterior fluctuation is asymptotically its Gaussianized quadratic form with matrix 2I−DᵀD. It is normal iff Δ=o(√W); other limits are Gaussian plus negative centered chi-squares. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/4dc68b81efa8799fe9a6eb9f82b51630b7d278b3/tournament-metagraph/erdos-named-02600-mac-mini-s21-hamilton-observer-limit.md).
