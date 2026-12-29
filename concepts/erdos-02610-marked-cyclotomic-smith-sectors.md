@@ -1,0 +1,3 @@
+# Marked cyclotomic Smith sectors
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/blob/05dcc9197bb14fae633d746f4c1e138942844968/lonely-runner/erdos-named-02610-mac-mini-s31-cycle-product-smith-collision.md). For odd cyclic n and A=prod(I+P^d), 2-adic CRT separates e|n sectors of rank phi(e). A has exponent r_e=#{d:e|d}, Gram A^T A exponent 2r_e; named-sector inverse by divisor Möbius inversion recovers the gcd multiset. Unmarked quotient loses the sector label, e.g. e=7,9 share rank six. On primitive shifts the Gram cokernel is cyclic of order 4^h whatever the real gap. Hypotheses: odd cyclic carrier, commuting factors; do not infer either a real minimum or an integer descent for actual runners.
