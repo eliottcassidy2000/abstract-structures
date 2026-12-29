@@ -1,0 +1,2 @@
+# Progression-aware ballot tariff
+On a progression of H sites at odd stride q, every k=⌊log₂H⌋ parity word costs at most two source sites, but its image interval has physical length qH times its multiplier. The symmetric moving-barrier cutoff balances q^θ 3^{-dθ} against (1+d)3^{dη}. This yields q^{θη/(θ+η)}(1+log q)^{θ/(θ+η)} rather than q^θ in the uniform orbit bound. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/4859844c384843ec61053a28c0f0ddf182e3fcbc). This is partial packing, not convergence.
