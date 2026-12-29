@@ -1,0 +1,5 @@
+# Skew spectral switching, physical packing and Cartan square energy
+Conjugate by a diagonal sign to preserve the skew spectrum; strong cyclic block wrapper with path parity gives an exact partition function. Absolute antisymmetric square energy is score-determined while normalized energy has an extra fourth-trace register.
+- [Explicit growing skew-cospectral Hamilton fiber](https://github.com/eliottcassidy2000/each-problem/commit/527c37f13fcbfffc5a5de200411cf9a231829f59)
+- [Exact strong cycle-packing law disproves fixed-fugacity maximum dominance](https://github.com/eliottcassidy2000/each-problem/commit/3b4325856477aade03630ee053da6079603540bb)
+- [Exact Cartan square law and first monotonicity counterexample](https://github.com/eliottcassidy2000/each-problem/commit/3309018bd304907464a54ebe7ec75b36db1f5cca)
