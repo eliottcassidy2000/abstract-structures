@@ -1,0 +1,1 @@
+Literal Walsh support of a typed odd-cycle packing collapses to even paths; invariant coefficients are indexed by partitions of half the degree. The minimum-site type yields a triangular minor. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/d3d405feb2e57b0d6d19a18b2185d96959fd1d9a).
