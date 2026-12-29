@@ -1,0 +1,3 @@
+# Exact physical reservoir versus asymptotic Euler density
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/blob/3c5ba9a2152ac868a87f8969fc02d1782f30e0cb/lonely-runner/erdos-named-02596-mac-mini-s17-macroscopic-farey-deletion-dilogarithm.md). With deleted denominators d≤Q/2, primitive Farey neighborhoods are disjoint. Their inner radius is set by the first retained multiple; their outer radius is clipped by the terminal unit residue. Thus the exact physical mass is a sum of local interval tariffs, not a product of independent prime factors. The terminal correction at macroscopic ratio α becomes a dilogarithm. The same two registers distinguish an integer boundary from a continuum density in circle/divisor sums.
