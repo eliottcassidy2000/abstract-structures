@@ -1,0 +1,3 @@
+# Cyclotomic block digit-sum valuation
+
+In an ordinary directed path-cover expansion each j-block term carries j!. Evaluating at a primitive odd pth root makes the edge contribution have uniformizer valuation n-j, and factorial valuation j-s_p(j). The combined lower bound is n-max s_p(j); reversal forces even valuation. At n=p^k-1 the unique maximal digit-sum term is the singleton cover, so valuation is exact. Compare the ternary Sylow tree, where factorial valuation measures symmetry capacity rather than cancellation. [Proof and S35 source](https://github.com/eliottcassidy2000/each-problem/commit/28baba49dda39d86d3989daa95c2a6d7c1960251).
