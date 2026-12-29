@@ -1,0 +1,3 @@
+# Heptagon common-mode spectrum versus integral prime split
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/blob/138dbe7538bc717a9a405e432f93574408e680a9/lonely-runner/erdos-named-02641-mac-mini-s36-heptagon-coherent-smith.md). Proper masks modulo seven factor in Z[ζ7] into units and the conjugate pair α,β satisfying α+β=−1, αβ=2. Counting their chirality separately gives augmentation cokernel (Z/2^a)^3⊕(Z/2^b)^3. Squared singular modes recover only a+b plus two doublet exponent differences. A balanced three-step unit product cancels all nontrivial magnitude loss, despite small separate minima. No physical dyadic runner convolution is assumed.
