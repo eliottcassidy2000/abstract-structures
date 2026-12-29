@@ -1,5 +1,7 @@
 - [Projective return axis and Frobenius balance](../abstract-concepts/fermat-projective-return-axis-and-frobenius-balance.md): full dyadic clock, opposite local axis behavior and exact divisor sign balance.
 
+- [Ramified ternary sign and binary isometry](../abstract-concepts/fermat-ramified-ternary-sign-and-binary-isometry.md): exact Pell selector distance, mod108 quotient, two physical prime-index addresses.
+
 - [Growing height clocks and summability](../abstract-concepts/fermat-growing-height-clock-summability.md): distinct orbit occupation per band gives uniform reciprocal-product correction, not descent.
 
 - [Affine converse and synchronized rail phase](../abstract-concepts/fermat-affine-converse-rail-phase.md): exact prime affine Burnside counts, relative-phase fiber loss, Fermat prime equivalent baseline.
