@@ -1,0 +1,2 @@
+# Named path-forest contraction → polynomial content
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/67ee710a676411fbee315cf6de3d729e8b8ef8f3). A path-forest monomial contracts to independent ports, not an unmarked block count. Boolean Möbius inversion recovers the exact gcd of all realizable graph evaluations. Distinguish bidirected from strictly oriented ports. This connects mixed Rédei, determinant cycle weights, and Chan–Pak target arithmetic; does not solve unrestricted coverage.
