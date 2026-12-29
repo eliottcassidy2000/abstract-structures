@@ -1,0 +1,3 @@
+# Regular skew defect square fence
+
+A regular skew tournament sign matrix has a constant null line and real squared-mode pairs. Every principal cofactor is a square of a Pfaffian, so after grouping paired eigenmodes the product of shifted defect roots is constrained arithmetically. At quartic defect energy 8 the small rank and squarefree possible sizes force a contradiction. [Proof and S39b transfer](https://github.com/eliottcassidy2000/each-problem/commit/a1fc50e1ec65af4c3efb2ba2773e33938b52eba2). This is not a Hamilton extremality or DRT uniqueness theorem.
