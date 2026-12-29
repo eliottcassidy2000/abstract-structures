@@ -1,0 +1,3 @@
+# Monotone finite nearest-projection sweeps
+
+Circle nearest projection onto a finite union of closed intervals is a nondecreasing discontinuous lift with clockwise tie rule. A composition maps every nonidentity input to a marked endpoint. If a common feasible point exists, its lift traps the iteration and rules out full-sweep cycles beyond fixed points. Within-sweep excursions can remain infeasible. Exact basin measures follow from the finite endpoint/midpoint partition. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/b14e30e000b976ab6c2eefaf78b505576679c5a8).
