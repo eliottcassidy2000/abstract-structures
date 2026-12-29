@@ -1,0 +1,4 @@
+# Typed links
+- [S51 promoted](https://github.com/eliottcassidy2000/proven-conjectures/commit/edf7e1046fa7b65e4b33008c6f72973131873ca9): primitive integral gluing; [relative H2](https://github.com/eliottcassidy2000/each-problem/commit/c7935984e2b30c386e2776581c3da173fc515c40) exact rank one via diamond elimination using actual distinct 3-paths.
+- [Fixed simplex filling](https://github.com/eliottcassidy2000/each-problem/commit/1a61d92b2b8a6088a01f3891eecb7c8540c330df): named forbidden rank lower order; triple overlap carries first fluctuation, not absolute homology.
+- [Five-anchor decode](https://github.com/eliottcassidy2000/each-problem/commit/48f092bc89c4b339def6fbc4adbf982d817b1f0a): prime-power arithmetic zeros resolve a full nilpotent XOR kernel, exact rank t. No absolute Gilbreath claim.
