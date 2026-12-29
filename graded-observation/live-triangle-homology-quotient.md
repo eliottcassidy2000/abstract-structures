@@ -1,0 +1,1 @@
+Forbidden two-path fibers yield equality of cyclic triangle generators; single-cycle tetrahedra kill a component. At most one live component, by the 3×3 double-incidence obstruction. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/9476c795b62b5c06d26c81f50ca6590fc5992b74).
