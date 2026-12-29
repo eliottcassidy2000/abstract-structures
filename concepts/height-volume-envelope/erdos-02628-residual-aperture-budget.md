@@ -1,0 +1,2 @@
+# Residual aperture bounds the next ordered height
+If h remaining periodic bad sets of duty cycle 2T cover an open length-L interval and r1 is their least speed, then L≤2hTL+2hT/r1. For 2hT<1 this bounds r1, and exact open interval intersection recurses. An empty intermediate safe set is a separate surviving branch, never discarded. [Proof and order-14 certificate](https://github.com/eliottcassidy2000/each-problem/blob/1b9202d19d29b914c3a1007beb1fe303c9e7f131/lonely-runner/erdos-named-02628-klein-s50-four-patch-all-height.md).
