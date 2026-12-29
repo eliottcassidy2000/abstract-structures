@@ -1,0 +1,3 @@
+# One-hole cyclic invariant collapse
+
+For a cyclic interval of m+1 sites with missing site h, D>2m, energy is (2m³+m)/3−4s(m−s−1), s=min(h,m−h). At even m=2r>=6, holes r−1 and r have exactly the same full difference-count histogram and cyclic gap multiset, but are not affinely equivalent: the maximal nonzero difference counts fix ±1, and the uniquely large outside gap fixes the interval origin up to reflection. Named lags r,r+1 are swapped. Thus all autocorrelation moments plus unordered gaps still do not determine the geometry. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/6fe54b54d6665dc020516aecee8b5325dea8fce6).
