@@ -1,0 +1,3 @@
+# Deformed Eulerian sign-variation fence
+
+A correction row A_(f+1)(x)(x-1)^(d-f) has exactly d-f coefficient sign changes, ignoring zeros, by Descartes and real-rootedness of the Eulerian factor. For differences of physical tournament histograms, the least differing weighted cycle defect is the exact zero order at x=1 and forces at least that many sign changes. [Proof and S32 transfer](https://github.com/eliottcassidy2000/each-problem/commit/913c77032908a21115bbbef108c5a0e7a06c603d). This gives a necessary realization constraint; not all such signed vectors occur.
