@@ -1,0 +1,1 @@
+A squarefree observation decoder has no mixed response on overlapping named supports. The odd-card Hamilton decoder has an odd mixed coefficient for every disjoint fault pair; its single coefficient is the complementary support's tanh cycle polynomial. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/7a09aa28c46b0528b3b8b3092c451693ec763b44).
