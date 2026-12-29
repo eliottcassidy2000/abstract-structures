@@ -1,0 +1,3 @@
+# Integer lift, deck commutator and finite prime components
+
+[Dihedral prime graph](https://github.com/eliottcassidy2000/each-problem/commit/3f076e1c3459a2eb50ee752b0bc91ea884ae33b0) lift of mod24 cube gives D_infinity and marked ±12 commutator. Mod5 makes a chain of elementary squares, 210-wheel breaks it into six finite components. Sharp 11 above7, 14 including exceptions. [Dickson conditional 28 run](https://github.com/eliottcassidy2000/proven-conjectures/commit/bc6daef7b03690915f1cdf6fb7454ff14e879eb6) adds exact excluded-position CRT.
