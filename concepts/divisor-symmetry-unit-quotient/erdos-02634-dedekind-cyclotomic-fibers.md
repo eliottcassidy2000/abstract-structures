@@ -1,0 +1,3 @@
+# Special-value correlation rigidity and CRT ambiguity
+
+[Proof and exact replay](https://github.com/eliottcassidy2000/each-problem/blob/db3facec0a16731bdf0e5a214ca99d4092a5022d/lonely-runner/erdos-named-02634-klein-s56-hexagonal-dedekind-rigidity.md). At every modulus D, classical Dedekind sum s(h,D)=0 iff h²+1=0 modulo D, and s(h,D)=∓(D−1)/(12D) iff h²∓h+1=0 modulo D. Congruence 12D s≡h+h^-1 handles necessity; the hexagonal sufficiency is a three-sawtooth sum of ±1/2 followed by squaring. The CRT fiber has 2^r named roots for a product of r primes 1 mod3. Thus the scalar can classify the polynomial type without reading the root. No identification of a global runner obstruction with a cusp form.
