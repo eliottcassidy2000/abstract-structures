@@ -1,0 +1,3 @@
+# Primitive-power tensor register
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/bc54d5002bade3775abde4a9b7cfb0c1b3b1c7d2). Unit directions of prime-power order p^e form disjoint size-p zero-sum groups for e≥2. Choosing p−1 per group lifts to literal ordinary power-basis coordinates. Their tensor across CRT slots is saturated; its rank is ∏(p−1) for exponent 1 and p^(e−2)(p−1)^2 otherwise. Gram matrices tensor independently. Prime trace lattice √p A*_(p−1) separates integral rank, metric conditioning and covering radius. At 14 conjugate pairs mean three real two-planes, not a canonical 3+3 split.
