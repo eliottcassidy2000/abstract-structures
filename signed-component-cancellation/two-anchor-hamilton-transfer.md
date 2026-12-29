@@ -1,0 +1,3 @@
+# Two-anchor signed component cancellation
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/c5150a67a9474228e24360bbd2a0f0123282b78b). Expand around t_ij=1/2. Free selected path components with odd edge length cancel by reversal; the remaining odd-sized components have assignment signs and q! equal ordering multiplicity, so only even q survives. Gives M_T=M_T^transpose and converse parity for all reciprocal weighted tournaments. At arbitrary cut marker y retain the sizes of individual components. Source: [S19b](https://github.com/eliottcassidy2000/math/commit/e74850474cdb206bf3365ca333c353bacf51f5ad).
