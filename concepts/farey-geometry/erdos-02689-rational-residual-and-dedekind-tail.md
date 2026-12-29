@@ -1,0 +1,2 @@
+# Rational residual and Euclidean tail
+For k/D∈(1/n,1/(n−1)), the exact residual of its reciprocal is r/k, D=(n−1)k+r, not necessarily 1/k. The unit residual is the Farey-neighbor condition r=1. Dedekind reciprocity transfers the residual to the smaller pair (r,k); it does not ensure existence of a physical speed set. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/4c86ef84d02eb61358f7f895e8416542a39c1485).
