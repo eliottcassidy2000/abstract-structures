@@ -1,0 +1,3 @@
+# Adjacent relative shelves and physically marked phase chambers
+
+[S484](https://github.com/eliottcassidy2000/each-problem/commit/6843b95fae3b0c873c3dc6f6ca1cf1cb214df70e): invisible map between equal absolute groups creates two adjacent relative groups; tensor amplification keeps the complete relative pair. [Collatz low-run](https://github.com/eliottcassidy2000/each-problem/commit/1178317134037e703493157d6553ef1c8c11cf99): tiny physical additive drift forces consecutive low-state tapes into adjacent mechanical chambers, then exact residue lift produces sharp run-length cutoff at a fixed height cap. Shared principle: a scalar register must be supplemented by a named map or phase boundary. No global convergence or absolute adjacent-Betti implication.
