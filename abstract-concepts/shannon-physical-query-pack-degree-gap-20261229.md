@@ -1,0 +1,4 @@
+# Typed links
+[Physical Walsh support](https://github.com/eliottcassidy2000/each-problem/commit/987191fe7382d6461528c6d38ed8b19fc66a33b7): signed even-path forests characterize Fourier support, physical arc certificate needs C(n,2)-floor(n/2) in transitive case. This distinguishes representation compression and observation complexity.
+[Pack-degree tariff](https://github.com/eliottcassidy2000/each-problem/commit/1e3264ede03aef697c540202b4d5adef27624145): three exact lowest Hamilton heights per q≥2; all formal contractions fail from m=3. This separates polynomial and scalar realization.
+[Symmetric H audit through213](https://github.com/eliottcassidy2000/each-problem/commit/43cb5f4280b52fb5c3bd3464f570ffe00e315ef2): exact finite normalized witness bank. No ordinary Chan–Pak nonattainment inference.
