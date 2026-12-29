@@ -1,0 +1,6 @@
+# Typed cross-links: stable orbits and remaining aliases
+
+- [Odd-modulus Collatz universality](https://github.com/eliottcassidy2000/each-problem/commit/3f617cd09a2a36ce15a70551e99d680c69c04271) — proved in research copy, independent audit requested: stabilized ternary orbits + affine steering + suffix reset give actual ancestors at fixed depth. [Even-modulus extension](https://github.com/eliottcassidy2000/each-problem/commit/601c382feed43546b4d3c433846236270cac9723) consumes binary prefix bits. **Conditional equivalence**, not unconditional convergence.
+- [Projective incidence Smith](https://github.com/eliottcassidy2000/each-problem/commit/dd6443d598f81b49dd54d08b50fa9e1b580600d8): exact all-dimensional Walsh tensor profile; nonsplit mod-2 augmentation extension. Rational equality hides the integral module.
+- [Forward cumulant alias completion](https://github.com/eliottcassidy2000/each-problem/commit/685eb03561d38ec0781a7a64e9bd8acb73318f09): exact convergent correction to the finite moment jet. Formal coefficient proof for the archived longest odd cycle term.
+- Common mechanism: identify the precision where quotient fibers stabilize, then preserve physical witnesses on the remaining register. The Collatz actual inverse lift has a separate positivity proof; neither of the other analogies substitutes for it.
