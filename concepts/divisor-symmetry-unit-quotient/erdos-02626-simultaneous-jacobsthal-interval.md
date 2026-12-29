@@ -1,0 +1,3 @@
+# Simultaneous Jacobsthal interval
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/5757f9f6793ba1725ff11df708fd2ba697e0bac6). At ordinary tight threshold 1/N, multiple even holes h=N−r with N>3 max r and every d∈[r,2r−1] nonunit mod h can all be doubled without changing the maximum. The inverse d of the near-rational phase is odd, as is h+d for d<r, so both candidate ports survive. This yields genuinely multiple residue duplications, not just multi-hole covering ties. Fixed single replacement g with M≤1/(m+1) satisfies g≤m² from interval width.
