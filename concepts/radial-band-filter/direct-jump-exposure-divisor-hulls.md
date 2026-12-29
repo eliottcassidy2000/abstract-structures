@@ -1,0 +1,3 @@
+# Same-sign endpoint count versus true exposed jump
+
+[All-radius theorem](https://github.com/eliottcassidy2000/each-problem/commit/9247f622d6aeba2f5dbb7551f7d5cd256a8ba002): exact arithmetic pair counts by divisors of speed difference/gcd; genuine zero↔k jumps are multiway strict-side ties on lower envelopes of increasing and decreasing distance lines between centers. A pair collision can be hidden by a third runner. Every consecutive AP bank has zero direct-jump loss. Complements exact finite local moment mesh, not a general LRC floor.
