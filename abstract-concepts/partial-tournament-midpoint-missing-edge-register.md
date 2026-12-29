@@ -1,0 +1,3 @@
+# Missing adjacencies as a third centered coordinate
+
+Orientational weights have centered signed coordinate B=(x-1)/2 and neutral A=(x+1)/2. For a missing adjacency introduce unsigned C=y-A, not signed B=0 alone. Reversal kills odd B-power and leaves every C-power. The j-block factorial prices the surviving digits at each odd prime power. Midpoint C=0 restores reciprocity and equals fair completion expectation. [Proof and S37 transfer](https://github.com/eliottcassidy2000/each-problem/commit/651f5cbf83404031297df2c33f425f37b9fc03a0).
