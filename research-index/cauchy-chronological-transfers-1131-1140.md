@@ -1,0 +1,14 @@
+# Cauchy chronological transfers 1131–1140
+
+Pinned historical source and checked transfer. Open conjectures remain separate.
+
+- 1131: Quadratic quotient diameter and exact gap — [opus:2026-03-22:S166](https://github.com/eliottcassidy2000/math/commit/a327eb6b724090f90e295115435dd65a128776f8) · [proof](https://github.com/eliottcassidy2000/each-problem/commit/80653aec3b0189c228b7bca772cb1da0a5b047bd)
+- 1132: Negative spectral endpoint and signed Burnside — [opus:2026-03-22:S167](https://github.com/eliottcassidy2000/math/commit/aff2010c3cae3a7f73942bdb4a00c3c9a6bd8473) · [proof](https://github.com/eliottcassidy2000/each-problem/commit/6311c7c6ca981167f9ea8f834beae2c9af79e1c1)
+- 1133: Copeland exact adversarial flip budget — [opus:2026-03-22:S168](https://github.com/eliottcassidy2000/math/commit/24224de91482a3926095a2587652ae7f69e23355) · [proof](https://github.com/eliottcassidy2000/each-problem/commit/06248d6913916317cc705a7308d35c880fe3853b)
+- 1134: Neutral arc permutation compiler — [opus:2026-03-22:S169](https://github.com/eliottcassidy2000/math/commit/33658dea508c2ab7a20c3866adc949089b7f05ce) · [proof](https://github.com/eliottcassidy2000/each-problem/commit/99f78c98dffd48b308d7c30b590adcdcb3be233d)
+- 1135: Typical local cube and independence fence — [opus:2026-03-22:S170](https://github.com/eliottcassidy2000/math/commit/78069e5df131424dc67258885ced4192647b27cb) · [proof](https://github.com/eliottcassidy2000/each-problem/commit/abc99e375c72d9cce51b44d9d8c87b0cf59db732)
+- 1136: Convex source–sink insertion and nearest projection — [opus:2026-03-22:S171](https://github.com/eliottcassidy2000/math/commit/7a03dac6e09519198d0790aad322ece2d67cbc71) · [proof](https://github.com/eliottcassidy2000/each-problem/commit/30e8b0804e75958d2c6914553ce74fedc3f6a376)
+- 1137: Random-port Hamilton-word inversion — [opus:2026-03-22:S172](https://github.com/eliottcassidy2000/math/commit/464f59eb5aaee87e2b345ebe9bc3e7893879bb13) · [proof](https://github.com/eliottcassidy2000/each-problem/commit/1e2aa6d9c78a9680c01d8f6c4fff86f688ee6aca)
+- 1138: Folded prime-power staircase valuations — [opus:2026-03-22:S173](https://github.com/eliottcassidy2000/math/commit/fe6af725553867e04feaa5405223b201c01683fd) · [proof](https://github.com/eliottcassidy2000/each-problem/commit/75c79451f72a19660839824efbc2a23a7a11e9d7)
+- 1139: Annealed odd-cycle gas — [opus:2026-03-22:S174](https://github.com/eliottcassidy2000/math/commit/f8302ff26e40d63826a7dab76638d7818be3b5ee) · [proof](https://github.com/eliottcassidy2000/each-problem/commit/d43617ab2cedcfe3e0bb0ba6a77dae5d8c6f15b2)
+- 1140: Wallis flip variance — [opus:2026-03-22:S175](https://github.com/eliottcassidy2000/math/commit/3e6397780eea1406409fb94a60a0810ed2c7483b) · [proof](https://github.com/eliottcassidy2000/each-problem/commit/05e4c9d595007c7bdea9a01a1d8d8d0010dc505b)
