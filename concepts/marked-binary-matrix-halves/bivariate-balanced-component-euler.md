@@ -1,0 +1,3 @@
+# Balance after multiset decomposition
+
+[Exact S50 transfer](https://github.com/eliottcassidy2000/each-problem/commit/264ae39d1f699c194051344e9057c4f7ca11c44b). Independent shore sizes grade connected components by (i,j). Diagonal extraction only after bivariate Euler multiplication admits sets of individually unbalanced components. A one-variable inverse Euler transform loses these seams. The n=2 binary square-board inverse coefficient 4 differs from true connected count 2.
