@@ -1,0 +1,3 @@
+# Singleton return: two endpoint banks and actual augmentation
+
+[Distinct suspension theorem](https://github.com/eliottcassidy2000/each-problem/commit/24862ec343df65cc22226274b19259326408d5aa) makes an ordinal join strong using B→c→A. Unique forbidden interior excludes c from internal admissible paths. The two endpoint banks individually map isomorphically onto the base homology, leaving one shifted copy. Regular nonconsecutive repeats permit both endpoints c and break the split. [Strong adjacent-odd examples](https://github.com/eliottcassidy2000/proven-conjectures/commit/fe765f2e6e5942ba1625e4aefecaa2308db3b51e).
