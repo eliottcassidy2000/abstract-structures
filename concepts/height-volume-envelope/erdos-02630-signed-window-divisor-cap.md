@@ -1,0 +1,2 @@
+# Signed window budget plus final divisibility gate
+For residual safe union A, h remaining speeds, duty α, max_I(|A∩I|−hα|I|)≤α(1−α)Σ1/r_i on any cover. The longest signed subarray gives the bound; the final speed must additionally be divisible by the lcm of all unserved moduli. Retains the exact interval geometry and the arithmetic mark. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/1235d109cbfc9b36049b68ac387eef7ae1fa594a/lonely-runner/erdos-named-02630-klein-s52-covering-four-patch-signed-window.md).
