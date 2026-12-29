@@ -1,0 +1,5 @@
+# Round covers and antipodal rank fences
+
+[Regular GLMY theorem](https://github.com/eliottcassidy2000/proven-conjectures/commit/0d0a0359d5b095123d7b1a6d43e9a4d4f733ca22): H1-positive tournament has only H0,H1, using canonical quotient, shift homotopy, and contractible monotone integer-lift chain complex. The distinction from distinct-vertex paths is the physical no-repeat constraint. [Peer winding audit](https://github.com/eliottcassidy2000/each-problem/commit/279a69befa30136e34382ec38dabeb2bd4c6d20f): finite cover projection multiplies by k. [Distinct H2 extension](https://github.com/eliottcassidy2000/each-problem/commit/ac52db3aef827cc1c603529495a39a702d9152e9) repairs added repeated rectangles.
+
+[C003](https://github.com/eliottcassidy2000/each-problem/commit/2f886e30d13a93127ba4a1e65c36b630378d9c85): a signed shift with R^m=-I forces reflection of Gram coordinates; minimal orthogonality bank and sharp spectral tolerance follow. This is a cyclic orthogonal representation, not automatically a Clifford module. Typed connection: lift/quotient and signed periodicity keep the named seam, but the homology and Gram rank statements are independent.
