@@ -1,0 +1,3 @@
+# Prime apex relative odd-rank witness
+
+Paley7 plus a losing-to-six apex beating only site0 is prime and strong. In the distinct-vertex convention, exact rational and mod-2 allowed/forbidden-boundary ranks give H4(child)=6, H4(parent)=2, H5(parent)=0. The stacked constraints-plus-image matrix certifies rank two inclusion. LES gives relative H5=4. This refutes the universal relative odd Boolean rank bound within prime strong boards, with no claim about degree three. [Source S52](https://github.com/eliottcassidy2000/math/commit/f22f76c31092bfbf790d177a1c96917ef4ba75c6); [proof/replay](https://github.com/eliottcassidy2000/each-problem/commit/55a7db72b9493657c713ca4f3c136fe8e230b6cb).
