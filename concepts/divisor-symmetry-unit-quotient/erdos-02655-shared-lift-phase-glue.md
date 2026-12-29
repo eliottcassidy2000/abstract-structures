@@ -1,0 +1,3 @@
+# Shared residue lift as a two-port alignment
+
+On a base phase a/q and scale g, an exception b has lift period r=g/gcd(g,b). Its good residues L are a named subset of Z/r. Two separate good counts are not the joint count: for d=gcd(r1,r2), joint fraction is sum of the products of class counts modulo d divided by lcm(r1,r2). Coprime periods genuinely decouple. At g=2,q=8,a=1,h=1/4, b=1 and 9 individually succeed but no shared lift; b=1 and 17 succeed together. This is a cyclic CRT carrier parallel to double coset alignment, not tournament reconstruction. [Proof and one-hole runner application](https://github.com/eliottcassidy2000/each-problem/blob/22e4e3efef1e81dc9353a965c8f68a0a1521607f/lonely-runner/erdos-named-02655-mac-mini-s50-primitive-one-exception-lift-fence.md).
