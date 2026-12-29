@@ -1,0 +1,3 @@
+# Fractional danger-cover separation
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/131ec7e3302b592784fb8b5f1c90968d8acb21a2). For V=n(n−1), h=n/(V+1), at least n distinct v≤V satisfy ||vt||<h for every t; equality in the initial pigeonhole forces an AP of indices and cannot give only n−1 bad speeds. Uniform weight 1/n covers every phase but misses q=n. Transfer one fractional unit from speed 1 to speed n repairs all divisibility and primitive cuts and retains strict cover for n=3,...,24 by exact weighted order-statistic breakpoint audit. Consequently the full LP is feasible at the construction scale; genuine integer certificates remain necessary.
