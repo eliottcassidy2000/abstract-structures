@@ -1,0 +1,3 @@
+# Connected-overlap support bound
+
+Cycle occurrence of odd length 2k+1 has weight k. In the logarithm of the disjoint packing inventory only connected occurrence graphs survive. A spanning-tree ordering forces each new occurrence to share at least one physical site, so total connected support is at most 2h+1 at weight h. Thus the entire induced (2h+1)-deck recovers P_h and forward moments through order 2h+1, even though a disconnected pack may occupy 3h sites. Fourth rung sharp on a six-site four-deck pair. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/8ac0f4bcac5519a5a595ded233bf04899008c66e). The normalization by falling factorials in the forward cumulant jet is a separate operation.
