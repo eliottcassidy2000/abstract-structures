@@ -1,0 +1,2 @@
+# Shifted block upper-tail phase law
+[Proof](https://github.com/eliottcassidy2000/each-problem/blob/f8340121b44d33bae703af11ecd2a5f95c4a2020/lonely-runner/erdos-named-02648-mac-mini-s43-shifted-block-exact-phase-law.md). Paired velocity interval and its negative give exact cardinality fence at rational peaks; no-wrap yields one-dimensional lifted intervals. M=m/(2m+d), unique reflected pair for m>=2, exact upper-tail width. There are primitive covering sets with unbounded min and spread but M=1/(n−1), so spread alone is not a reduction.
