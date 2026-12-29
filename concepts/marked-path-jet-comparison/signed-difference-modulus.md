@@ -1,0 +1,3 @@
+# Factorial normalization and the sign orbit
+
+The signed forward factorial coefficients are (n-b)!b! times c_b, whose parity is universal. The integer factor carries the global absolute binary gcd; taking a difference gains one further bit. Odd relabeling reverses the signed vector, proving that the difference gcd is exactly twice the absolute gcd. The signed character retains label orientation, unlike ordinary Hamilton counts. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/1014db8ff17efb2a23921f5f1fd99b2c991bc7de).
