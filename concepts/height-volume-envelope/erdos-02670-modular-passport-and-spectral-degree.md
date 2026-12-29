@@ -1,0 +1,3 @@
+# CRT coset product and spectral degree
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/6332d2a92cc125b0b49a023664d851fed4baf5bb). The modular coset product P1(F2) x P1(Fp) has branch orders 2,3,2p; its four parabolic cycles have lengths 1,2,p,2p. The degree-three forgetting map gives a four-sector genus correction with two quadratic characters. Separately the odd-cycle least signless eigenvalue lies in the real cyclotomic field, norm one, and its prime-order polynomial is an inverse min(i,j) path Gram. These are rigorous linked arithmetic registers, not a map from arbitrary runner sets into the modular curve.
