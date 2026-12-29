@@ -1,0 +1,3 @@
+# Prime almost-dominant apex singleton observer
+
+Take a positive-H1 carousel or one-deletion carousel base, apex beats all except u. Rooted triangle coordinates are all edges y→u; a cone sink z with y→z and u→z grounds their one common variable integrally. Two disjoint such witnesses preserve the grounding through every undesired deletion. In even order use a prime base; in odd order choose u in its unique opposite twin pair, thereby breaking the module. Exact singleton bad indicators at every n≥7, in prime strong boards. [Source S51o](https://github.com/eliottcassidy2000/math/commit/4df5d6f598c5d3c4c660762f66fe1fde8099614b); [proof](https://github.com/eliottcassidy2000/each-problem/commit/47bc4ef3c3f5dacf8d8324a93eb33d6425641fec).
