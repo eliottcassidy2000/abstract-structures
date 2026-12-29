@@ -1,0 +1,2 @@
+# Consecutive core and outlier exact envelope
+[Proof](https://github.com/eliottcassidy2000/each-problem/blob/6a334aa8674f5fd7746a679fb783f18653d3b929/lonely-runner/erdos-named-02618-klein-s40-dense-core-all-height-binding-aperture.md). All slopes at the core's unit peaks are named Farey denominators. A multiple W of b turns each side into an independent tent intersection; the bound W/[b(W+d)] is sharp at d=1. Global maximum and full high-clearance mass follow by summing literal intervals, not optimizing a sampled grid.
