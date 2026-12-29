@@ -1,0 +1,5 @@
+# Self-calibrated clock and integral cycle section
+
+[Proved Cassidy constant](https://github.com/eliottcassidy2000/proven-conjectures/commit/16e0f2c8d66b712c86e4f932e9e68075cd5608d1): unique angular-scale equality K C=2π(1−C)/arccos(1−C). Gelfond–Schneider excludes algebraic C for rational K except 6; [algebraic K exception law](https://github.com/eliottcassidy2000/each-problem/commit/f5543c585348a81b3e6782487b91eb9568727a52) retains exact cyclotomic turn. A calibrated identity is not an arithmetic discrepancy bound.
+
+[S448](https://github.com/eliottcassidy2000/each-problem/commit/3b9055623c64edf5eef30cea4cab89e15934ecde): Ω₂ split into transitive triples and cancellation coordinates has a named signed tetrahedral boundary section for every cancellation. Z₂ splits by that section and a transitive cycle lattice. Ω₃ forbidden constraints are literal endpoint incidence blocks. Full P11 Omega dimensions certified by unit ranks all characteristics. Typed connection: selecting a precise marked representative resolves a projected ambiguity; the number-theoretic branch and boundary section are distinct mechanisms.
