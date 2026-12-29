@@ -1,0 +1,1 @@
+A multiplicative objective on ordered SCC factors reduces to the local integer trades 5+3→4+4, 5+4→3+3+3, 5+5→3+3+4 and 4+4+4→3+3+3+3. The Busch size fence strictly excludes larger factors. Thus equality is a unique residue-class partition, not a scalar estimate. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/464d0520fadb1abd6b7d44a09690def806364430).
