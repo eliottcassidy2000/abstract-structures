@@ -1,0 +1,6 @@
+# Typed links: literal circuit vs boundary image; signed Burnside; repeated valuation clocks
+
+- Integral marked cycle lattice: [S454](https://github.com/eliottcassidy2000/each-problem/commit/c675125d22a8e4d59aada9f05f7fd7aeef2dff02); fixed endpoint Ω3 admits arbitrarily long primitive circuits. Boundary images may still have smaller generating sets.
+- Signed orbit register: [C036](https://github.com/eliottcassidy2000/each-problem/commit/c3fdd20e0ac56f365da00b85f8d46a6c5783d3fc); converse Burnside uses cycles 2 mod 4, first rare orbit length 6; SCC conjugate pairs contribute Hamilton-count squares. Exact theorem, not Chan–Pak coverage.
+- Arithmetic orbit register: [Collatz prime-power clock](https://github.com/eliottcassidy2000/each-problem/commit/9b73c05847291a2994b6b431614556de46b12ed9); same period/gcd stride operator on zero's orbit, nested valuation precision, physical seed cylinder. Exact theorem, not descent.
+- Typed analogy: a marked orbit can support a long literal circuit, while scalar aggregate ranks/periods lose its named support. These are different objects, not a proof of equivalence.
