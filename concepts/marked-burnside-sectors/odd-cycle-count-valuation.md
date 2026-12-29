@@ -1,0 +1,3 @@
+# Odd cycle count: unique lowest Burnside partition
+
+Count c odd permutation cycles at size n>c. A nonunit repeated part pays an extra gcd penalty greater than its factorial denominator gain. For odd c>=1 any two nonunit parts additionally pay v2(c-1)>=1 when c>=3, so the only lowest term is (1^(c-1),n-c+1). [Exact valuation](https://github.com/eliottcassidy2000/each-problem/commit/cd6a8ede41e96136858e0e0cacac1496e75055e0).
