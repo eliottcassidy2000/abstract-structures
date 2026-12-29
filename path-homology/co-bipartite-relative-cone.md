@@ -1,0 +1,2 @@
+# Co-bipartite relative cone
+[Source](https://github.com/eliottcassidy2000/math/commit/23f9620b3aae0781335bd04214fe973be17b0d38); [proof](https://github.com/eliottcassidy2000/each-problem/commit/4559c129c01409a3009c0d05386207dd135cb6b1). The graph of transitive faces through a marked vertex has two clique shores. Its cycle lattice maps onto the kernel of degree-one deletion inclusion. Chordless 3/4-cycles read 0 or primitive ±1. A killed degree-one class thus has a sharp four-face relative detector. No absolute H2 claim.
