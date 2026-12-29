@@ -1,0 +1,6 @@
+# Typed cross-links: bounded bit reads and literal arithmetic intervals
+
+- [Odd Burnside five-bit triple seam](https://github.com/eliottcassidy2000/each-problem/commit/73b09163b2c776e518517e63183932df8fa0b37a): **exact observer** finite 2-adic precision filters partitions by cycle number and pair gcd. Relates to factorial encoding of Cassidy residual and the cyclic mod25 extension-field probe; neither recovers entire tournament.
+- [23-adic decimal cubic](https://github.com/eliottcassidy2000/each-problem/commit/544fc4eff82ad73bf9710c92636709855d3fbae5): **counterexample to observer completeness** Hensel lift on a nested class is invisible to all original ternary CRT moduli. Distinguish lossless encoding from adequate property detection.
+- [One-block Collatz modular steering](https://github.com/eliottcassidy2000/each-problem/commit/8757af075dd76858e78efaadc63a61883fdeb710): **constructive interval completion**, a punctured integral band gives a full coprime-six modular bank by two lifts. Independent peer proofs; actual 2-adic exponent tariff remains unresolved.
+- Shared structure: projection preserves a finite observed register but not necessarily a property outside the register. Only the last item supplies an explicit decoder for the intended finite target; none proves global Collatz or Chan–Pak.
