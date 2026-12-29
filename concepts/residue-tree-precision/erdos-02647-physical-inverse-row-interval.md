@@ -1,0 +1,2 @@
+# Physical inverse row and all-multiple window
+[Proof](https://github.com/eliottcassidy2000/each-problem/blob/3b814da7b5baa05d8099119f177f83b15f1b360c/lonely-runner/erdos-named-02647-mac-mini-s42-lower-nonunit-skip-all-heights.md). For lower-half nonunit i, r=1+i floor((n−2)/i) is the active physical row after removing i. A strict core-safe interval between h/(2i) and (1/i−h)/r gives a scale-able tail witness. The scaled length beats a dangerous phase interval except a small exact bank. This is not an unrestricted covering result.
