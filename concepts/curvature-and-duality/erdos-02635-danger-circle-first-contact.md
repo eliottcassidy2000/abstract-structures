@@ -1,0 +1,3 @@
+# Danger-circle Euler characteristic and first contact
+
+[Proof and replay](https://github.com/eliottcassidy2000/each-problem/blob/fb935b2c382d5f2efd3225624985b10f97f4c2bd/lonely-runner/erdos-named-02635-klein-s57-first-curvature-jump.md). For distinct speeds S, the danger interval union U(T) contains 0. χ(U)=0 iff full coverage. Cut at zero and split wraparound arcs; χ equals the number of merged interval components minus one. Folding by t↦−t subtracts the two covered fixed-point indicators from twice the quotient Euler characteristic. First merger τ=min gcd(u,v)/(u+v), and χ jumps by 2Σ gcd(u,v) over minimizing pairs from C=Σ_{d|some speed}φ(d). This is one-dimensional geometry, not a genus or curvature identification.
