@@ -1,0 +1,3 @@
+# Reflected cyclotomic remainder and named high-phase boundary
+
+[S486](https://github.com/eliottcassidy2000/each-problem/commit/6a26061dec5df33ce3b42f7b17371e81be53ee9b) computes full staircase major-index hook valuations. Odd order depends only on reflected remainder, even order on total area. Classical evacuation fixed points vanish for every nontrivial staircase, unlike literal pin reflection. [Collatz phase compiler](https://github.com/eliottcassidy2000/each-problem/commit/1fa21220d2f47faa16f860523a54a2bc8594a755) adjusts cumulative floor words by the mark E0−Ei and recovers exact finite high-count boundaries. Both preserve the boundary register before collapsing to bulk counts, but the two computations are not equivalent. No unrestricted Collatz or Chan–Pak claim.
