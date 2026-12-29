@@ -1,0 +1,3 @@
+# Residual site budget gives analytic domination
+
+For an odd-cycle packing weight h at order n, the normalized coefficient retains (d)_q with d=n−2h, q cycles. It is bounded by [z^h](1+B(z))^d rather than n^h times a constant. Evaluating at z=1/2 yields 2^h (5/3)^d; this is what fits the alias denominator exponent d+1. The small-disk Cauchy estimate is uniform over the entire physical grammar, not just fixed support. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/76b7826103ced3d7c8a63b4ee810db39864da021). The same weight-dependent resource distinguishes fixed-degree from uniform analytic bounds.
