@@ -1,0 +1,3 @@
+# Named triangular symmetry factorial law
+
+Distinct homogeneous directed triangular modules are disjoint. In a labeled random tournament choose r of them: contracting yields uniform quotient, internal cycles fair. Inclusion moments are (n)_(3r)/(6^r r!) times 2^[-2r(n-r-1)]. Thus the unmarked Burnside double-cycle event splits into independently rotating modules and coupled rotations (one quarter vs three quarters). [Proof and S39 transfer](https://github.com/eliottcassidy2000/each-problem/commit/fc0f9fd65881527daf7ca3ba99cccf15c38c39bf). The exact distribution follows by finite binomial inversion.
