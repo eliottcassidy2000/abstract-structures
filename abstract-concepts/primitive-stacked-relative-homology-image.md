@@ -1,0 +1,3 @@
+# Primitive stacked relative homology image
+
+Stack parent forbidden constraints, child raw-cycle constraints, and a common boundary-plus-embedded-cycles output. If the stacked integer image is saturated then its intersection with the output-only coordinate lattice is saturated. On the prime eight-site rank-two H3 witness, both single marked and joint stack matrices have signed unit pivots with zero residual. The two child images are exactly the same primitive line in Z²; quotient is Z, independent of field. [S53](https://github.com/eliottcassidy2000/math/commit/22f936885a4c1f7275d79326be363e3efbc558c9); [proof](https://github.com/eliottcassidy2000/each-problem/commit/e9414128d1f7f6e8bb33353c90c981af2d00a23c).
