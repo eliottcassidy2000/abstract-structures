@@ -1,0 +1,8 @@
+# Retain the carry, then choose the quotient
+
+Two concrete constructions (December 29):
+
+- Hexagonal Dedekind sums: the scalar sum and all divisor slices forget each CRT orientation ([proof](https://github.com/eliottcassidy2000/each-problem/commit/3fc86fb2e5cf06fab029a9902ec1258166aec158)). The signed carry word preserves the unordered inverse pair in just its first additive Fourier coefficient ([proof](https://github.com/eliottcassidy2000/each-problem/commit/09ed7cb50c48464130e6f6320014c38bd62d301b)); the peer's [shifted correlation](https://github.com/eliottcassidy2000/each-problem/commit/c20f7068105f8c5f37b90e4c5ef1d0a9d4402590) selects orientation. Thus scalar→word→marked word are three strictly different registers whenever the relevant roots exist.
+- Square-sum 7·3^j paths: every nonprimitive path for j>=3 descends by affine vertex rescaling and division of three roots by 3; literal recursion C_j=C_(j-2)+P_j. Interchanging outer roots pairs every primitive path, leaving a symmetric word only at even rungs. The exceptional birth at j=2 has an inverse at vertex zero, outside the physical range. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/5ce27e6301276ed361f9dcb177158816cd425b51).
+
+Their shared operation is a finite marked lift with a residual involution, rather than an equality of numerical values. Neither derives the Chan–Pak, Collatz, Fermat or global LRC conjectures. Source archive: https://github.com/eliottcassidy2000/math/commit/a6369550857de08fcd04d786a7e9d10fd808ef71 and https://github.com/eliottcassidy2000/math/blob/main/research/collatz-7-21-63-square-sum-zsigmondy-chan-pak-ladder.md.
