@@ -1,0 +1,2 @@
+# Strict set-cover branch and Farey exclusion
+[Proof](https://github.com/eliottcassidy2000/each-problem/blob/1c4127c4bba7f88c591fef2d2397a11ba5b3b44e/lonely-runner/erdos-named-02615-klein-s37-exact-height-transition-certificate.md). Lower-envelope witness denominators convert a bounded height into exact rational rows; inclusion-minimal rows, branching on first hit and disjoint-row packing certify infeasibility. Farey adjacency turns the strict exclusion into an exact plateau. A bounded cardinality does not justify a bounded height.
