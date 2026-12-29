@@ -1,0 +1,5 @@
+# Cyclic independent fibers and guarded prime states
+
+[S449](https://github.com/eliottcassidy2000/each-problem/commit/bd5db12f170118be1270d53a3330a873d8e2b673): tripartite cyclic independent blowups have regular circle homology but distinct H2 carries a special integral Z/2 at (2,2,2), a product free rank when one fiber is singleton, otherwise vanishing. Coordinatewise product of augmentation kernels isolates the actual missing-edge distinction.
+
+[C032](https://github.com/eliottcassidy2000/each-problem/commit/ef0f107e9538ff076159f2de6ebb6c6586169ded): 16-address class fibers permit a unique quadratic simultaneous swap, with all other nontrivial permutations cubic. Guarded order-p field multipliers have degree n−ord_p(2)+1; isolated Mersenne cycles attain the support bound, and isolated Fermat-prime cycles cannot attain the naive bound. Typed connection: repeated or redundant labels have local algebraic constraints, but the path quotient and the Boolean guard are different constructions. No proof of unrestricted tournament H2, Chan–Pak or Fermat cutoff.
