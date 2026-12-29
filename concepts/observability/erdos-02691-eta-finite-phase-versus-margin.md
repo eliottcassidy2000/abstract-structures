@@ -1,0 +1,2 @@
+# Eta is a finite phase register, not the rational margin
+On the canonical Farey-rung matrix [[−(n−1),−1],[k(n−1)+1,k]], the full eta multiplier is exp(πi(k−n−2)/12). Exact cancellation of the isolated Dedekind term leaves only k−n modulo 24, including constant phase at construction k=n. Rungs k and k+24 differ in geometric margin. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/57b1289c85dc1900863b0f42d78ad11ba6b81988).
