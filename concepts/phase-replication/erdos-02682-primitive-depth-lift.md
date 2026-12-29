@@ -1,0 +1,3 @@
+# Primitive phase replication with a filtering speed
+
+Dilate a finite speed set by prime P and add a speed w divisible by all old optimal denominators, P coprime to w. Each old optimal atom at height H<1/2 lifts to P phases, precisely P−2ceil(PH)+1 survive. The low-denominator lift is killed and all survivors have denominator multiplied by P. The max is unchanged, gcd is one, and each new inward slope is scaled by P. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/0ecf9d60cbaf40224c7bc30eeb3d20de5a4bebf8).
