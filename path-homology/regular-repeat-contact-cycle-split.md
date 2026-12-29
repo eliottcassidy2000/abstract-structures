@@ -1,0 +1,2 @@
+# Regular Ω3 repeat split
+[Source](https://github.com/eliottcassidy2000/math/commit/17c632fd33fac3c69e9b65933c7ddad211799375); [proof](https://github.com/eliottcassidy2000/each-problem/commit/8d5f0b14310f8d26ccdbf75c580816287c2463c7). In a tournament the only possible length-three repeated paths return to the first vertex. Their forbidden rows form signed contact incidence, hence the extra regular chain lattice splits as a direct sum of rooted integral contact cycle lattices. The extra boundary need not lie in DT span, smallest demonstrated at seven sites.
