@@ -1,0 +1,2 @@
+# Two lifted observers cannot cover a primitive dense-core peak
+Each outlier samples q=d/gcd(w,d) equally spaced phases on a d-fiber. At T<1/8 its bad fraction is <1/2 for q≥3 and ≤1/2 for q=2. Two can cover only the joint q=2 case; primitivity forces d=2, where unit numerators distinguish the two lifts. Exact M for d[1,b−1]+two outliers, b≥9. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/003a80a03ff341d8950ccdc67eb2e81e05fc8ef3/lonely-runner/erdos-named-02631-klein-s53-dilated-two-outlier-exact.md).
