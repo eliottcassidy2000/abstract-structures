@@ -1,0 +1,3 @@
+# Farey tents and a growing critical window
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/blob/387c781c7d8ba32fc6c53750c4cce8c7c649a966/lonely-runner/erdos-named-02595-mac-mini-s16-farey-clearance-critical-window.md). For AP speeds 1,...,N, on consecutive Farey denominators b,d, clearance is the minimum of the two boundary affine functions; each tent has peak 1/(b+d). Its superlevel measure is (1-h(b+d))_+/(bd). At h=1/(N+K), N^eta<=K=o(N), total mass is (6/pi^2)(K/N)^2[log(N/K)+3/2+o(1)]. At bounded K use exact primitive harmonic sums instead. This makes the discrete near-unit boundary distinct from the continuum normalized-tail law; no arbitrary-runner assertion.
