@@ -1,0 +1,5 @@
+# Signed hinge / prime-factor cutoff
+
+Carrier: primitive increasing square progressions or primitive Pythagorean triangles. Mark the signed displacement ratio r, not merely its square gap. The sign involution r↦(r+1)/(r−1) has exactly one integer double orbit {2,3}. The normalized gap N=area/6 is a product of four pairwise coprime Euclidean factors after one 2 and one 3 are removed. If N has three distinct primes, at least one factor must disappear. If N is even and the highest exponent is ≤2, the even surviving factor sets a height cap; exact bound m≤27 for the F=U+S family. Eight primitive boards survive. The only prime-power N is 5, at the 5–12–13 triangle.
+
+Transfer: a literal factor budget combined with the parity mark transforms finite enumeration into a proof; the odd-load case and prescribed tournament height are independent. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/7fc5b868a00048ea4cdaaf25adf54dfe27af5501); [direct replay](https://github.com/eliottcassidy2000/each-problem/commit/cf25e27aaf861b7bc03f87c76b8f3df3b9f3244b).
