@@ -1,0 +1,2 @@
+# Odd Burnside-sector reduction
+[Source](https://github.com/eliottcassidy2000/math/commit/8fcad820401c5470f088d979f8b533a4b3fb1d2f); [proof](https://github.com/eliottcassidy2000/each-problem/commit/c557738ddc20e36f7b7c216a9f5ece820034f8d1). Factoring out the unique minimum valuation, the next low bits of any odd sector with c≥5 are determined by the three- and two-cycle sectors at reduced n plus rational corrections. The first omitted bit is parity of five distinct pairwise-coprime odd parts. This is exact 2-adic support, not an all-bit formula.
