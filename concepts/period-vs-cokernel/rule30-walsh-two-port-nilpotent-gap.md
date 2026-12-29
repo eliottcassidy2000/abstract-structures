@@ -1,0 +1,3 @@
+# Walsh light cone versus effective detection radius
+
+[Exact two- and three-step threshold](https://github.com/eliottcassidy2000/each-problem/commit/e8dbbace39a5a4ea00350cc9f56f08149f1f68e8). At three ticks the longest raw legal gap is 6, but its rank-two seam sends all cheaper-than-two-deficit separators to a square-zero matrix. Two consecutive cheap blocks kill a cyclic trace, forcing total gap deficit ≥ number of 6 gaps. Effective average gap ≤5; exact witness for every ring except the four-site small exception. Contrast Euler's one-step Walsh run factor (https://github.com/eliottcassidy2000/each-problem/commit/aa552ca724e79a48b65c606285f1ee19505529a9). This is an observer theorem from random input.
