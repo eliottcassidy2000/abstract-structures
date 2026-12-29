@@ -1,3 +1,5 @@
+- [Four-line Pell prime-axis memory](../abstract-concepts/fermat-four-line-pell-prime-axis-memory.md): four coprime factors per odd exponent rung and exact axis-debt bound.
+
 - [Two-step Smith prime-axis memory](../abstract-concepts/fermat-two-step-smith-prime-axis-memory.md): exact alternating norm and coinvariant registers through divisible rank ladders.
 
 - [Projective return axis and Frobenius balance](../abstract-concepts/fermat-projective-return-axis-and-frobenius-balance.md): full dyadic clock, opposite local axis behavior and exact divisor sign balance.
