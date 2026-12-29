@@ -1,0 +1,3 @@
+# Master polynomial edge-root scales
+
+The Eulerian Möbius transform sends negative simple roots to the interval (-1/2,1/2), with reflection and interlacing. Fixed edge rank j has distance to the half-boundary asymptotic to (j/(j+1))^(f+1), with quantitative exponentially small relative error. The first two bases are 1/2 and 2/3. [Proof, classical root source and S31 transfer](https://github.com/eliottcassidy2000/each-problem/commit/10f65b1f99c5ec8b7ecde90b8c0f7cac18a16644). This is a root-location law, not a physical descent theorem.
