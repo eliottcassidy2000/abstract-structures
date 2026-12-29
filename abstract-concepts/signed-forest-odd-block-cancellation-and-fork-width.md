@@ -1,0 +1,8 @@
+# Signed forest contraction and corridor width
+
+Two exact finite/infinite interfaces:
+
+- [Signed forest moment](https://github.com/eliottcassidy2000/each-problem/commit/398aadd2ccdf7591430bb8d9db04d3c5233246da): shared path/tree edges must retain their sign. Contract selected path edges to blocks. Fixing sinks and summing signed completions annihilates every even-size block; weighted Prüfer leaves a Fibonacci polynomial in n^{-2}. Carrier: uniformly oriented complete graph, not arbitrary degree class. Mean-in-fiber covariance follows from conservation, not independence.
+- [Bounded Collatz inverse width](https://github.com/eliottcassidy2000/each-problem/commit/496ea97411059053244ff2f56c3f15f208cb779c): preserve named sibling paths and count exponent excess on every physical prefix. A finite corridor budget and positive height imply an unbounded count of distinct histories, at least linear after any fork. The positive-integer intersection of the forced survivor remains open. The [rStation cap-four avoidance paper](https://rstation.ai/problems/collatz/papers/96) supplies prior sibling geometry.
+
+A common method is to preserve the actual mark before summing or contracting. The signed block law is exact because the sink choices are complete; the inverse law estimates an actual constrained path instead. Neither asserts the other's invariant or solves Chan–Pak/Collatz. Compare [weighted Helly junction census](https://github.com/eliottcassidy2000/math/commit/2e7c1553246edbaff522e44f1d0e0a5098d04d58), [set versus group Schmidt split](https://github.com/eliottcassidy2000/math/commit/615dfd6e8b666ed65841eee54bcafd04d7796b72), [guarded seven-clock](https://github.com/eliottcassidy2000/math/commit/c1af9fc9f1899228051c9a75e6df590ed64e57fd).
