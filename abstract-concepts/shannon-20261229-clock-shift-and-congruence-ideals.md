@@ -1,0 +1,6 @@
+# Exact registers: compact clocks and packing ideals
+
+- [Reciprocal loop](https://github.com/eliottcassidy2000/each-problem/commit/4766dfbdf46b3562481ae5bea7c1925ede64775d): continuous inverse-height compression is only Hölder, and the accelerated map has an infinite singular fiber. Retain literal dyadic branch labels.
+- [Full compact clock shift](https://github.com/eliottcassidy2000/each-problem/commit/218f3e00ef07caf3424ec1712d4f6d500e0d24c3): inverse contraction turns an entire compact boundary into a full symbolic shift; finite periodic rational points require a separate integer divisibility gate. Ternary precision is exactly a cyclic exponent progression, not a bounded descent certificate.
+- [Forward position congruence ideal](https://github.com/eliottcassidy2000/each-problem/commit/68beb7cbcfeaa43682b5059a88b6ce7622b981c7): literal packing coefficients and alternating spectator padding recover the full arithmetic ideal. Aggregate capacity-free assignment becomes surjection/Stirling count. An ideal of differences is not an attainable-value image.
+- [One-apex description ceiling](https://github.com/eliottcassidy2000/each-problem/commit/f9a4212a8638600aad1962868f456de8d27f4453): dyadic mantissa cancellation gives log 2 coefficient for description counts, not equality of image density.
