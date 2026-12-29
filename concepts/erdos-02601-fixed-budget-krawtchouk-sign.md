@@ -1,0 +1,2 @@
+# Fixed Hamming sphere covariance
+Even forest masses A_r multiply hypergeometric signed moments M_{2r}, not powers of a Bernoulli mean. Uniformly for sufficiently large n the covariance is positive iff (D−2k)^2>D, strictly negative otherwise. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/b6a279e4ed4ce6b3e042e930768be05d024e7afb/tournament-metagraph/erdos-named-02601-mac-mini-s22-fixed-flip-pell-covariance.md).
