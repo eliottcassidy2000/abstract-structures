@@ -1,0 +1,3 @@
+# Critical-height jump decoder
+
+A periodic piecewise-affine function with nonzero slopes has a signed atom c_t=1/s_left−1/s_right at each slope change, pushed to the function height. Its Laplace transform times z is the finite exponential sum of that signed height spectrum. Its moments give a finite Hankel/Vandermonde decoder. The highest height has positive weight; the overall signed distribution does not encode phase locations. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/3b65b04cc1b9a8e3aa1f6d4acd543742a4331941).
