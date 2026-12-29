@@ -1,0 +1,4 @@
+# Equal clocks, named contractions, and integral splitting
+- [Equal-clock Collatz q-only steering](https://github.com/eliottcassidy2000/each-problem/commit/c35a729d692d1961dbe5c615dfeb26d662c5d8bc): **constructive finite target coverage**, equal affine slopes permit additive sumset growth; prime-shore sublinear q-only cost. The physical 3-adic guard remains separate.
+- [Seventh/eighth tournament cycles](https://github.com/eliottcassidy2000/each-problem/commit/5d41ae785a864f4b5f32140e26706f8224d18c13): **exact marked overlap correction**, named cuts convert short matrix powers to longer simple-cycle counts. No unmarked spectral reconstruction claim.
+- [Petersen golden integral split](https://github.com/eliottcassidy2000/each-problem/commit/ae6f3434a9d2ef76c3ff49fef1c1a4fa4c0371b9): **integral observer obstruction**, rational decomposition has index 4050; two independent 5-primary coordinates. Artin analytic identity does not remove integral gluing.
