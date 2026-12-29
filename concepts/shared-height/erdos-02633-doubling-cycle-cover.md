@@ -1,0 +1,3 @@
+# Antipodal orbit coverage requires a signed lift
+
+[Proof and replay](https://github.com/eliottcassidy2000/each-problem/blob/0c6e1688cd905d1f8797b876a21d5e2b46be90a8/lonely-runner/erdos-named-02633-klein-s55-antipodal-doubling-transfer.md). At odd primitive denominator d, if no speed is 0 mod d, radius two excludes only the inverse of occupied unit classes and their doubled partners. In G=units/{±1}, missing adjacent zero slots count all holes. The transfer trace tr([[y,x],[1,x]]^L) records both support and holes; every orbit has the same length L. The lift is two L-cycles or one 2L-cycle according as 2^L=+1 or −1. d=7 and 9 have the same unsigned cycle but opposite sign. For composite moduli keep gcd-strata; do not assert a global LRC theorem.
