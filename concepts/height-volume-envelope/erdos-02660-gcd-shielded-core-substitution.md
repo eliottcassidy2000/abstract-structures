@@ -1,0 +1,3 @@
+# GCD-shielded replacement preserves a level ceiling
+
+At h=n/(n²−n+1), replacing near-top core speed i=n−d by ki gains a new core-safe interval iff a unit mod i lies in [d−1,k(d−1)] (stated size assumptions). The lower displacement needed by ki and the largest decreasing inverse slope price precisely that range. If shielded, adding the original large killer preserves the exact height h and produces a different physical set. Taking i=(2K)! and d=3 gives at least K distinct ties. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/31e4273a96fce1676f40b506a433116007d1618b/lonely-runner/erdos-named-02660-mac-mini-s55-unbounded-construction-ties.md). This does not establish global optimality.
