@@ -1,0 +1,3 @@
+# Marked root-orbit residue budget
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/blob/fb1ff848c1484e32966a40b3e27a4de48ce2fa50/chan-pak/erdos-named-02589-mac-mini-s10-drt-divisibility-failure-root-orbit-ledger.md). For a tournament automorphism group A, root orbit representatives r have H/|A|=sum H_start(r)/|A_r|. Each term counts full path orbits of its initial vertex type, not merely a spectral count. Order 15 DRT has orbit sizes 7,7,1 and rooted residues 6,0,3 mod15; the weighted sum vanishes although roots differ. Order 19 non-Paley DRT has 6 triples and a fixed point; weighted sum 12 mod19 disproves universal DRT divisibility. Start counts exactly distinguish its seven actual orbits. Regularity/pair data alone cannot recover this residue.
