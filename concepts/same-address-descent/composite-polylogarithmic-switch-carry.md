@@ -1,0 +1,3 @@
+# Simultaneous modular steering by exact rational carries
+
+[Uniform Collatz switch theorem](https://github.com/eliottcassidy2000/each-problem/commit/a0141d05b313c7c365e1236f279559b97c8e701e). Complete Fourier address from 128x_{i+1}−243x_i, with divisibility 128^{L−1} forcing two matching carry words to agree. Sparse carry count and Hölder yield O(log M log log M) switches uniformly over all moduli coprime to 6. [Paired tournament address source](https://github.com/eliottcassidy2000/math/commit/2e612cb9663ff0b307240840f62332ae8ab7456e). Neutral slope-one padding and physical common-seed problem are distinct remaining costs.
