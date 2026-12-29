@@ -1,0 +1,3 @@
+# Disjoint prime menu capacity
+
+A family of independently shielded substitution menus has literal prime-bank disjointness: a shared prime p≥d_l−1 cannot divide the nonzero difference d_l−d_j. The endpoint ratios telescope, giving O(log n) choices despite unbounded rank; the order is sharp. Even parity preserves inverse probes in the simultaneous construction. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/480b8085fba1650e1b80f83b733ec646fe3f3537/lonely-runner/erdos-named-02661-mac-mini-s56-shielded-choice-logarithmic-capacity.md).
