@@ -1,0 +1,2 @@
+# Fixed-height finite core, infinite padding
+[Transfer 363](https://github.com/eliottcassidy2000/each-problem/blob/8b4c3304c6025950618bf94b4598d6edc8a3318b/tournaments/score-classes/erdos-named-02645-mac-mini-s40-fixed-height-complete-fibers.md). For fixed odd Hamilton count h, Busch bounds strong component order; the finite strong-class polynomials C_d(z) produce B_h(z,w)=w sum_{d|h,d>1} C_d(z) B_{h/d}(z,w), B_1=1. Substituting w=1/(1-z) and multiplying by 1/(1-z) counts arbitrary singleton gaps. Exact bank for h<75. Prime factorization alone is not a core decomposition.
