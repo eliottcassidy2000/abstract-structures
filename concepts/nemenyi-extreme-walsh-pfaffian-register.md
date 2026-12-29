@@ -1,0 +1,2 @@
+# Extreme Walsh and Pfaffian registers
+[Middle zero-mode converse parity](https://github.com/eliottcassidy2000/each-problem/commit/05df673a9c35cacade3c830e575d140d75289e2a), [minimum spectral eigenvalue and skip](https://github.com/eliottcassidy2000/each-problem/commit/959c1e07e158fc99ab8dabfb6bc3b5a09b52f87f), [unique explicit Pfaffian bottom mode](https://github.com/eliottcassidy2000/each-problem/commit/96dedbfbf075e795cef270942edd905ccdad239a). The complement sign-isotypic matching is the physical bottom mode, not a Hamilton-count exclusion.
