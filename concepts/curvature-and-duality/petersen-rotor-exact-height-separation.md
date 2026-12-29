@@ -1,0 +1,7 @@
+# Threefold / fivefold rotor and exact-height separation
+Carrier: ten pairs of five tetrahedral frames, Petersen disjointness graph. Mark: the relative C3 and C5 subgroups of A5. Move: reverse complete-tournament arcs to change invariance, not the edges of the underlying graph.
+The marked rotational stabilizer is 1, C3 or C5; unlike an unmarked spectrum, the orientation charts cannot have both marks. All edge orbits are odd; majority projection is unique. The nearest-distance bank factors between physical Petersen edges and complementary edges, with minimum 3+5=8. The complete attainable exact Hamilton height sets are disjoint (9 vs 142 values, closest 8265 versus 8277). This is a finite certificate for the ten-duad carrier only.
+The distinction between compatible local phases and exact height parallels the directly strong modular one-apex construction, which realizes every compatible residue but does not exhaust exact heights. A lift that forgets the branch label cannot repair this obstruction.
+[Proof and replay](https://github.com/eliottcassidy2000/each-problem/commit/cad9309a38d8064d1dd6265d9aa274e8e8157380).
+[Marked phase and curvature atlas](README.md); [projective collar atlas](../../atlas/weil-foundations.md).
+Next: determine whether adding a genuinely marked fiber can preserve exact H while replacing a 3-rotation by a 5-rotation. No Fermat-prime or unrestricted Chan–Pak conclusion.
