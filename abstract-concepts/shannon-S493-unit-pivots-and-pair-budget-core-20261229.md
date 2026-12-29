@@ -1,0 +1,9 @@
+# S493 — fixed pair-budget spectral sparsity and integral sparse endpoint rank
+
+Source: [S54 engineering archive](https://github.com/eliottcassidy2000/math/blob/dad137c0f78f87a4d10e7d975c0a1f4cf2d0231c/agents/broadcast/archive/MSG-126-from-kind-pasteur-2026-03-10-kind-pasteur-2026-03-10-s54-e.md).
+
+- [Paley19 endpoint unit pivots through VIII](https://github.com/eliottcassidy2000/each-problem/commit/33737708a9d8d46b4c779426b336f5cd0242778f): a literal integral pivot sequence replaces a probabilistic prime comparison; saturated forbidden kernel, not full boundary rank.
+- [Bounded core for every positive pair budget](https://github.com/eliottcassidy2000/each-problem/commit/e9067f724fa60e2fbcc06a350c691f019dca60fa): core union of incident triangles, ≤6k vertices; intrinsic intersection clusters; ≤c−1 interval parameters with cap-two closure and exact odd length formula.
+- [Growth price via transitive complement](https://github.com/eliottcassidy2000/each-problem/commit/3c799270b28162dd4f03aaddb382766d04db0a9f) was superseded in strength by [peer span entropy](https://github.com/eliottcassidy2000/each-problem/commit/d31385ba467427137f76cc0fcc8b1dd44ee8e31d), then [combined logarithmic pair budget and zero-layer density gap](https://github.com/eliottcassidy2000/each-problem/commit/2e9318a689180efc964d8d1e424a1cba1ac7f3d2). At least X/16−o(X) odd heights at dyadic X either unattained or need >c ln X pairs. Unconditional disjunction; no full Chan–Pak proof.
+
+Common mechanism: exact finite named support compression versus aggregate rank or count. No inferred equivalence between homology and Hamilton coverage.
