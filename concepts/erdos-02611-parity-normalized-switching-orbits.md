@@ -1,0 +1,3 @@
+# Parity-normalized switching orbit
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/blob/3736e5d8e2b9a52a8e52ef265262875bdba57482/tournament-metagraph/erdos-named-02611-mac-mini-s32-parity-normalized-burnside.md). Outdegree parity is equivariant. Odd n gives unique cut switch to uniform parity, since BB^T=I+J; even n leaves n−2-dimensional cut/cycle intersection. The orientation quotient is not equivariantly the even-graph set: empty even graph has transposition stabilizers, no normalized orientation does. For fixed permutation the cycle-bit boundary rank equals c−1 if any vertex cycle length is odd, else c. The resulting two Burnside sums give exact third-scale class-ratio corrections; physical flip multiplicity and Hamilton height are different registers.
