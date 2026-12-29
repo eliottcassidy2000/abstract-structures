@@ -1,0 +1,3 @@
+# A root-star quotient turns TT columns into a grounded line graph
+
+[All-order integral rank-critical test](https://github.com/eliottcassidy2000/each-problem/commit/94fb35fdf8a35a71ad86cdba844759a5f9c7e9fe). Choose all root TTs as unit columns, leaving eligible cross arcs from outshore to inshore; TTs away from root are equality or ground constraints. Spanning forests and one ground each form a primitive basis, and a named critical TT is sole ground or separating bridge. Indicator cocycles give integral witnesses. The three-bad-vertex hypothesis still requires an all-order proof. [Archive S51b](https://github.com/eliottcassidy2000/math/commit/bcbdbf95fe64e6974093414dfa7971f7b714932e).
