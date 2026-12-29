@@ -1,0 +1,2 @@
+# Signed Walsh quotient clock
+[Ordinary Burnside corrections](https://github.com/eliottcassidy2000/each-problem/commit/1f57cfa532f7c3068ad359b2f113e1e38e5331c9), [exact eigenvalue denominator](https://github.com/eliottcassidy2000/each-problem/commit/b20f11e80a846143d66865e12242d6786755b434), [nonlazy cutoff](https://github.com/eliottcassidy2000/each-problem/commit/b08919dd171854768bd7efb15d597af6d425d0dd). A complement Walsh coefficient is an alternating permutation average; two untouched vertices kill that mode. This is separate from mere orbit-counting or score estimates.
