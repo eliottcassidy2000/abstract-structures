@@ -1,0 +1,14 @@
+# Cauchy chronological transfers 1141–1150
+
+Pinned historical source and independently derived transfer. Open conjectures remain separate.
+
+- 1141: Global score-cube symmetry — [opus:2026-03-22:S176](https://github.com/eliottcassidy2000/math/commit/bbf953fb21378a22384bcf2c3a706c4ddb482e36) · [proof](https://github.com/eliottcassidy2000/each-problem/commit/f014857713271d5220ee26bfbd9e416575c04589)
+- 1142: Fractional simplicial denominator and categorical collision — [opus:2026-03-22:S177](https://github.com/eliottcassidy2000/math/commit/8391737ca96e0211ef6cb74f803c3c4e3f252ce6) · [proof](https://github.com/eliottcassidy2000/each-problem/commit/af12c112b14f759a2c3deb279117b27d54eafe34)
+- 1143: Universal deletion contraction — [opus:2026-03-22:S178](https://github.com/eliottcassidy2000/math/commit/0f700a8e2aefd4bf9444da70d3e55f953a43789c) · [proof](https://github.com/eliottcassidy2000/each-problem/commit/8745573d4c2339ba0f181fb6ac6d9fbca65506b3)
+- 1144: Score zonotope forest Ehrhart law and D4 projection — [opus:2026-03-22:S179](https://github.com/eliottcassidy2000/math/commit/206f582e4573991d52b9715dc11f008d4309837e) · [proof](https://github.com/eliottcassidy2000/each-problem/commit/ef6536f7447f2b4e7ada006ba360a0cd7eaf80d6)
+- 1145: Hereditary closure and source-coning — [opus:2026-03-22:S180](https://github.com/eliottcassidy2000/math/commit/9bf3844ee6284c85688c9ee119dbdd09e8c3b79c) · [proof](https://github.com/eliottcassidy2000/each-problem/commit/aa1ebf080a1d81f1c5ee71569c0e9102309f59cc)
+- 1146: Full staircase Tribonacci grammar — [opus:2026-03-22:S181](https://github.com/eliottcassidy2000/math/commit/bebb8572d03be3a68678209c6b6fe6b7cde8f200) · [proof](https://github.com/eliottcassidy2000/each-problem/commit/e093443be2cd6010307991cd0a3e011b6d35b3fc)
+- 1147: Rare automorphism and first Burnside correction — [opus:2026-03-22:S182](https://github.com/eliottcassidy2000/math/commit/5156d3f1bd54f63685fb2b8d42882acaf29110e6) · [proof](https://github.com/eliottcassidy2000/each-problem/commit/2e37915350f6fc98add58f98cdcbe553c8f84f04)
+- 1148: Self-converse symmetric chart and centralizer census — [opus:2026-03-22:S183](https://github.com/eliottcassidy2000/math/commit/6b4e23170f7a6de6fe439a9da410205e91b7aeaf) · [proof](https://github.com/eliottcassidy2000/each-problem/commit/092ee1a9e75d0afd26cac2802a1aa7ae35c9bd75)
+- 1149: First simple metagraph edge deficit — [opus:2026-03-22:S184](https://github.com/eliottcassidy2000/math/commit/81f9d14c7ee79472cddcf10466c4bc6130b5a38f) · [proof](https://github.com/eliottcassidy2000/each-problem/commit/b4fb5af71a1ff5b6d187b841210002dabe892f82)
+- 1150: Twin contraction edge-orbit census — [opus:2026-03-22:S185](https://github.com/eliottcassidy2000/math/commit/bdb1566fa8436f4d06c814df65fd219b96a05b0c) · [proof](https://github.com/eliottcassidy2000/each-problem/commit/99d2106f74cfeb5b08eb99188d2b13092dd835b4)
