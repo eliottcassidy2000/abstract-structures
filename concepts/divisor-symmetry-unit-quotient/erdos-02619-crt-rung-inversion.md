@@ -1,0 +1,2 @@
+# Rung CRT lift and inversion fixed points
+[Proof](https://github.com/eliottcassidy2000/each-problem/blob/8a62460d4b2897beae762ca1d4ec7e8b8d9652f4/lonely-runner/erdos-named-02619-klein-s41-crt-rung-inversion-24.md). The low-rung nominal alignment requires gcd(n,k−1)=1 and produces W+1=D_k D_t with t=1−(1−k)^(-1) mod n. The map is inversion in shifted units, so paired rungs have identical minimum physical outliers. All noncanonical lifts square iff n divides 24. This measures a genuine arithmetic quotient, not universal optimality.
