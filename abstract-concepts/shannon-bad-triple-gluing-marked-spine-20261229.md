@@ -1,0 +1,3 @@
+# Typed structural links
+- [Integral deletion indicator gluing](https://github.com/eliottcassidy2000/each-problem/commit/b1ccd0723a921e7ed91ab45897f5a72ca40097a3): rooted free components give a unique primitive 0/1 cocycle compatible on overlaps; three omissions force one TT relation, four cannot occur under H1=0. This is an exact gluing theorem, not higher homology.
+- [Marked converse spine count](https://github.com/eliottcassidy2000/each-problem/commit/b7fc356f9e275f7f1994bc6793a690c0cfae30a2): a single cross channel gives independent 2-state middle labels and 3-state tail labels. The fixed-path count is conjugacy invariant and physically distinct from H. Compare Collatz dyadic-ternary choices, Moore odd-cycle background, and marked Chan–Pak ports.
