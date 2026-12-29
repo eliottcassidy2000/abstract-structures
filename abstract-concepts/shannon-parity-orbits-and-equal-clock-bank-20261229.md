@@ -1,0 +1,5 @@
+# Three typed exact carriers
+[Euler parity orbit expansion](https://github.com/eliottcassidy2000/each-problem/commit/4bba124bcb1e28ff08eb55567ef1d79a42d3f327): even cycles have private antipodal parity pivots; odd cycles have one incidence dependency. Rare permutations give certified tail control.
+[Rule90/150 joint observer](https://github.com/eliottcassidy2000/each-problem/commit/a886894e62fa25665edff97ba3d9aa8c7f89ad15): coprime operator factors give exact reconstruction, even with nontrivial nilpotent losses.
+[Collatz equal-clock word bank](https://github.com/eliottcassidy2000/each-problem/commit/9e48eef9d5754e05d9b04b7a6d4f10e5cb296c98): same slope, unit intercept switch, full modular translation by finite positive words. Separate physical seed cylinders preclude a descent inference.
+Typed bridge: preserve common clock and retain named residual; these are exact distinct carriers, not equivalent open problems.
