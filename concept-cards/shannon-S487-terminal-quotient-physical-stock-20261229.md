@@ -1,0 +1,3 @@
+# Terminal quotient and physical SCC factor stock
+
+[S487](https://github.com/eliottcassidy2000/each-problem/commit/2e9e4119e64b16d91c108bf35d1cd79b7d2812b4) proves exact image of degree-one port deletion is τ(Z)/τ(B), preserving the raw terminal-prefix boundary rather than only a degree or cone rank. [Physical mixed Hamilton fiber](https://github.com/eliottcassidy2000/each-problem/commit/8f55db891eb9e745c0721094eb866490c7d4025d) uses a strong carrier per numerical factor and singleton SCC padding; ordered SCC words are recoverable and at n=3b,H=3^b yield a central trinomial count. Common lesson: recover actual compositional pieces, not just scalar rank or atom factorization. No general Chan–Pak or ordinary homology conclusion.
