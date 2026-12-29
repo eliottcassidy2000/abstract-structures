@@ -1,0 +1,3 @@
+# Reciprocal lag ambiguity versus actual port depth
+
+[Dyadic lag theorem](https://github.com/eliottcassidy2000/each-problem/commit/368a77ae28ae21c738c7fa9b15a1e08896823c70): unique nontrivial swapping multiplier for two unsigned unit lags modulo 2^k sends 1 to near-antipodal lag. Exact power difference uses antipodal minus projector. Marked set blind iff one parity, opposite parity detection depth exact minimum of two circular distances. Holding lag3 fixed gives a fourth-return read once N≥16; changing the lag to N/2−1 maintains ambiguity. No empirical or Bott inference.
