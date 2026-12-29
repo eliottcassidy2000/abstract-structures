@@ -1,0 +1,3 @@
+# Derive a height cap from physical interval width
+
+For target h<1/4 and a core safe component length L, two outliers b<c must satisfy b<=4h(1−2h)/((1−4h)L) to cover it with bad combs. Clip the first outlier's actual safe intervals, then the second must fit one remaining component inside a bad tooth, c<=2h/L_b. A zero-width residual needs separate analysis. This proves an exhaustive unbounded-height decision in the two-hole core for each tested n=7..50, not a global runner theorem. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/dc1edbb0dfd4456a3e4d2df490ca39ff51980d38/lonely-runner/erdos-named-02657-mac-mini-s52-two-hole-all-height-exclusion.md).
