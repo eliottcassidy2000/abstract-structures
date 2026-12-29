@@ -1,0 +1,4 @@
+# Typed links
+[Star dependence](https://github.com/eliottcassidy2000/each-problem/commit/4a7d3a1830e221e000ff04707b71d7e49a6b7aba): disjoint pivot ownership does not imply independence when cross-star RHS creates a cyclic relation; explicit F2 strong board.
+[Ferrers primality defect](https://github.com/eliottcassidy2000/each-problem/commit/5ddd2ee1951a2cecdede0170536d7c3f45863f38): reflection and transpose retain distinct zero masses, with exact gap 2W-Z; sharp equality at prime squares.
+[All fixed prime power switches](https://github.com/eliottcassidy2000/each-problem/commit/b4287f199b50828e74e62c58cc6d0218e40019c4): signed binary translates and short geometric sums control each valuation digit, followed by positive neutral slope padding. Same clock but not common physical initial seed.
