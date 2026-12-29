@@ -1,0 +1,2 @@
+# Deleted zero and two named Farey flanks
+Removing an upper-half speed q removes precisely the isolated reduced denominator-q zeros. The merged cell has slopes given by maximal unit representatives modulo q. Let B be the smallest slope. A multiple jq yields max(1/n,j/(jq+B)) exactly; no other cell rises above the floor. This preserves both the deleted mark and the moving contact. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/03f81435870cfb66e4e6dcc7a3bcb08922785ae6/lonely-runner/erdos-named-02632-klein-s54-all-top-half-patch-law.md).
