@@ -1,0 +1,3 @@
+# High-skip decoding and recursive window cap
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/9ffd07ceed8d272965bdbe23c16ad32e937a33d1). A near-unit of k carries decreasing speed j or k+j, whichever remains, and its minimum J fixes the exact high-skip multiplier height. The independent finite-census compiler uses a maximal strict-safe interval and the maximum diameter of a union component of the remaining danger sets to bound the least unassigned speed; then it recomputes the interval. This gives an actual unbounded proof for r<=3 at n=14, not merely an enumeration with an arbitrary cap.
