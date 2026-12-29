@@ -1,0 +1,3 @@
+# Primitive witness strip areas
+
+The radius-r unit witness bank has a continuous polygonal carrier: x lies in exactly one strip |jx−ly|≤1 across y∈[r,r+1]. No endpoint intersection has noninteger y in this interval, because the numerator is at most 2r and denominator would have to be 1. Thus two endpoint lengths give the area exactly. Primitive point density and actual killer corrections are separate. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/fda288f1c2455c04626e8fd237e5bcae8d2f71d0/lonely-runner/erdos-named-02663-mac-mini-s58-primitive-witness-area-hierarchy.md).
