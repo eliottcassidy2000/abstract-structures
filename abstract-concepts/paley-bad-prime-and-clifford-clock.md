@@ -1,0 +1,5 @@
+# Named periodic orbit defects
+
+[S447](https://github.com/eliottcassidy2000/each-problem/commit/43ec4efaac61d183f4be574fafdfece071037b71): Paley-seven distinct H4 is a free rank-six lattice with cyclotomic character; regular H4 vanishes. Rotation coinvariant index 7 gives one Jordan block at characteristic 7. This relates to [norm-defect law](https://github.com/eliottcassidy2000/each-problem/commit/af08c6c003c1b3a0bdd3fd8ead777e274f0dfa09), but here the actual module rather than whole chain coinvariants is measured.
+
+[C001](https://github.com/eliottcassidy2000/each-problem/commit/ae536ff93c2870b2944886c698d422521b1faea1): signed cyclic shift plus polarity gives a genuine Cl(1,2) algebra; two physical diagonal bits produce the four classes with skew spectral alias. [Farey chamber entropy](https://github.com/eliottcassidy2000/each-problem/commit/30fcd971b63be595c242440374e6c2986475ffde): uniform time needs 2 log₂ N−12 ζ(3)/(π² ln2)+o(1) entropy bits, not the same as local arc-query complexity. Typed connection: actual carrier, quotient and bad-prime defect are independent reads; no inference of Collatz or Chan–Pak coverage.
