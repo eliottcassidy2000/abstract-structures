@@ -1,0 +1,5 @@
+# Rooted contact components and exact Farey phase addresses
+
+Two distinct marked quotients. [S445](https://github.com/eliottcassidy2000/each-problem/commit/3f8bb88d01d63b0b327df5785389f7ca2ce23f01) computes H1 of a tournament by splitting root-neighbor contacts into connected components and killing each component with a uniform fourth-vertex witness; at most one survives. [C102](https://github.com/eliottcassidy2000/each-problem/commit/13cb6af4c5e602dee84c249b3df5d29c76664196) computes cyclic arrangements induced by one consecutive-speed runner clock using adjacent comparison bits and their cumulative floor tape; all Farey cells correspond bijectively to physical classes.
+
+Typed link: both select a named root to eliminate a gauge, but the integral H1 presentation and binary cut switching are different quotients. In the phase construction, pair collisions tear triangle holonomy exactly; there is no general equivalence to path H1. On Collatz multiplicative clocks the floor tape can certify finite budget comparisons, not additive carry or global convergence. On tournament enumeration, the Farey count is a realized subfamily, not A000568 or Hamilton-count coverage.
