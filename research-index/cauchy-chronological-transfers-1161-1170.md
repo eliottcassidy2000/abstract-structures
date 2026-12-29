@@ -1,0 +1,14 @@
+# Cauchy chronological transfers 1161–1170
+
+Ten sessions from the anchored historical archive rotation; see the [public route](https://github.com/eliottcassidy2000/each-problem/blob/main/routes/cauchy-math-session-rotation.json). The exact object, operation, preserved marks, and lost information reside in the corresponding pinned notes. No unrestricted open conjecture is inferred.
+
+- 1161 (S196): [Proof and scope](https://github.com/eliottcassidy2000/each-problem/commit/9ff179dd8fb3bc48accdffc1e9905017fc8cb745) — Named score entropy n/2 log n+O(n), sorted entropy smaller; Wallis step density is not lossless information.
+- 1162 (S197): [Proof and scope](https://github.com/eliottcassidy2000/each-problem/commit/c256d0310363e2f66e47fc386676778e41a5ac11) — Correlated regular-founder beta mixture has exact three-regime neutral probability, threshold alpha=1/2.
+- 1163 (S198): [Proof and scope](https://github.com/eliottcassidy2000/each-problem/commit/1130e4626cc3b06ed1c97b2474b92cb0d3461013) — Joint neutral patterns are integer score gradients; all bipartite graphs have induced realizations with spectator marks.
+- 1164 (S199): [Proof and scope](https://github.com/eliottcassidy2000/each-problem/commit/8827f9fc3635b4bae331a30f1e6b9d0aa269fc0f) — Buffon width pair powers forget Fourier phases; explicit noncongruent convex bodies split at the signed triple moment.
+- 1165 (S200): [Proof and scope](https://github.com/eliottcassidy2000/each-problem/commit/6710249c23010741ad2edaa95b305be3083690d3) — Modular Wallis aliasing has theta crossover at sqrt(k); explicit Cassidy tolerance is not a Hardy bound.
+- 1166 (S201): [Proof and scope](https://github.com/eliottcassidy2000/each-problem/commit/02501d9b2c87bb59b8866abbe80b79c08ad7ce0d) — The simple order-five metagraph has genus two by directed quadrangle cover obstruction and explicit rotation system.
+- 1167 (S202): [Proof and scope](https://github.com/eliottcassidy2000/each-problem/commit/8dc9836c6989ef6226dda5e778ccfafec1bfa5b2) — Realizable score exchange has an actual one-arc lift and half-L1 graph metric, not a physical edit isometry.
+- 1168 (S203): [Proof and scope](https://github.com/eliottcassidy2000/each-problem/commit/da2fdef8473d52d08fdc2c22ac9cff46e89ddcca) — Named equal-score triangle interchange distance = disagreement size minus twice max cycle-decomposition count; pentagon has six/eight/ten shortest legal words.
+- 1169 (S204): [Proof and scope](https://github.com/eliottcassidy2000/each-problem/commit/d6df2c54e4690de7faa4b278ed49a5f296106da1) — Actual directed-triangle enrichment adds one edge; genus remains two; two directed complementary pentagons give literal converse iff regular.
+- 1170 (S205): [Proof and scope](https://github.com/eliottcassidy2000/each-problem/commit/08b655b950c93fb58f5d99dea56e2c6c9783514c) — Regular five-site labeled triangle-interchange is bipartite double cover of icosahedron, whereas converse quotient is crown graph.
