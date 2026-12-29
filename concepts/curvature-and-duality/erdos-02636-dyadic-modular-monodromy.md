@@ -1,0 +1,3 @@
+# Dyadic modular cover and physical doubling are different maps
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/blob/1cdd7c5354dbad766ae4d9a451f14062341f5774/lonely-runner/erdos-named-02636-klein-s58-dyadic-modular-monodromy.md). The generic modular fiber of X_0(2^k p)→X_0(p) for odd prime p is P^1(Z/2^k), cardinality 3·2^(k−1). At a cusp, [x:1] gives one translation cycle; [1:y] with y even gives orbit length 2^max(k−2v₂(y),0), plus the fixed y=0. Elliptic order-two and order-three generators supply explicit cycles. The circle map underlying even runner dilation is instead degree two and unramified. Odd additions can make its Euler defect negative, so the modular ramification is not that defect.
