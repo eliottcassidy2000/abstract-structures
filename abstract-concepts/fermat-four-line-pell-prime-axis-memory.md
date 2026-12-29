@@ -1,0 +1,3 @@
+# Four-line Pell prime-axis memory
+
+For the archived paired-negative-norm trace T_k, T_k/24=W_k. Write A+B√2=(1+√2)^k. At odd k, W_k=A B (2B−1)(2B+1)/3 comprises four coprime marked factors after dividing the appropriate one by 3. At each odd prime-power step all four component ratios divide their matched new factors (the two affine factors switch by q mod8), and only q could repeat an old prime. It does not remove a fresh axis at q=3 because the total q-adic growth is one. Thus ω(W_k)≥(v₂(k)+1)1[2|k]+4Σ_{q odd}v_q(k). Strong divisibility separates prime-power indexes. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/3d467f3809b9b769b4f18b5eb6a28219abfe30ba). Distinct from prime-cover resource counts and from the full Chan–Pak spectrum.
