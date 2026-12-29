@@ -1,0 +1,2 @@
+# Nested frequency clock and first deviation
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/7fd7e8a17fe24de0d42157a4456c4e44361f7195). For P-power conductors in binary inverse macro bank, closest frequency grid path uniquely maximizes Fourier product up to sign; one first deviation outweighs all subsequent factors. Exact log-depth lower coefficient, matching upper cutoff not proved. Modular mixing is not physical escape.
