@@ -1,0 +1,3 @@
+# Two nonunit parts govern the initial even-sector bits
+
+For even c>=4, all partitions with >=3 nonunit parts vanish after normalization modulo 2^v2(c-2). Remaining one/two nonunit parts reduce to the two-cycle harmonic sector at n-c+2, up to an explicit odd multiplier. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/3e60ce7c0d4039c3987bb8b83fb35b5b0017667f). This is a precision-dependent projection, not full equality.
