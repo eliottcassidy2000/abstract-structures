@@ -1,0 +1,2 @@
+# K-ary matrix second orbit correction
+[Source](https://github.com/eliottcassidy2000/math/commit/df9f69a7a0b1ba69a35168d840dea11aac29e729); [proof](https://github.com/eliottcassidy2000/each-problem/commit/60a9dde810d06abd0d080329a640e6b466b8346a). A simultaneous row/column transposition has cell deficit 2n−2, versus 2n on one shore. The normalized Burnside count has exact second terms and an O(n^6 k^(−3n+4)) remainder for fixed k. Alphabet symmetries are exponentially negligible. This is independent row/column/symbol action, not tournament isomorphism.
