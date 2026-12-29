@@ -1,0 +1,3 @@
+# Two-sided signed peak response
+
+At a unique rational peak t₀ of clearance g, slopes 2 and c compete with the added fast speed w. Its signed phase r determines exact loss min{2(g+r)/(w+2),c(g−r)/(w+c)} when |r|<g. The far peak is separated by a strict fence. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/2e182a8a4c87984cd37a03316ad5bb96c9ffa398/lonely-runner/erdos-named-02662-mac-mini-s57-exact-missing-one-crt-defect.md).
