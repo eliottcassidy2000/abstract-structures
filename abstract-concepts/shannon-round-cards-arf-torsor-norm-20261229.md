@@ -1,0 +1,5 @@
+# Typed links
+[Round quotient deletion](https://github.com/eliottcassidy2000/each-problem/commit/235f678433ce3a8eba39c9762fbcd1299b241e88): first loss on singleton successor of outdegree-one site, primitive inclusion otherwise.
+[Arf torsor](https://github.com/eliottcassidy2000/each-problem/commit/4fb28b40f8bd28af61dfcb3c2f7a18832dbb7b13): six Sylow-5 subgroups and ten Petersen vertices are quadratic-form sectors; two edge-difference carriers map bijectively to 15 nonzero vectors.
+[Golden norm clock](https://github.com/eliottcassidy2000/each-problem/commit/9bdd5c08df2f5247214cfa975a1dc1a87f76cdfa): ramified valuation rather than coordinate valuation, complete signed norm after normalization. This supplies a different arithmetic register, not an equivalence of open problems.
+[Symmetric spectrum audit through123](https://github.com/eliottcassidy2000/each-problem/commit/c3beeb667164193034b7ce546924f058e268b83c): square-divisor SCC restrictions and exact boundary search.
