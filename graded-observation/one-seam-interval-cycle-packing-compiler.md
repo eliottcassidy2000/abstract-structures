@@ -1,0 +1,1 @@
+A unique backwards arc across each ordered cut forces every cycle to consist of one descending marked interval and an increasing subset of unmarked sites. Conflict becomes interval overlap, yielding an exact weighted scheduling transfer. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/cd17a6c833643f8031e707ecace02753fa9387c7).
