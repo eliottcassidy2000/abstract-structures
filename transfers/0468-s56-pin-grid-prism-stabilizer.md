@@ -1,0 +1,2 @@
+# Pin-grid prism stabilizer
+[Public proof](https://github.com/eliottcassidy2000/each-problem/commit/124049f178ea714158b792b6462ccb0381012685): exact weight-polynomial stabilizer decomposition of S3×C2 using coordinate-orbit counts; complemented permutations have no fixed tapes. Hamilton count does not descend.
