@@ -1,0 +1,2 @@
+# S55 map versus rank
+[Public proof](https://github.com/eliottcassidy2000/each-problem/commit/4a7196829164f368bc062613eba6988047796b33): unique ordinal run segmentation gives the augmented tensor complex. At most one deletion per block, the positive and primitive-inclusion counts differ. Scope: distinct-vertex paths, not strong.
