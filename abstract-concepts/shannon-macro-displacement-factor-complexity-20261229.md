@@ -1,0 +1,2 @@
+# Physical displacement → factor complexity
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/c7553a9e07dd5b72bc70084035d4b39996182d23). Identical word intervals in a fixed expanding rational-affine trajectory force a nonzero separation divisible by Q^k. Physical height bounds yield factor complexity and automatic-state lower bounds. This differs from generic collision counting, where the source may vary. L9960/L9961 remain open.
