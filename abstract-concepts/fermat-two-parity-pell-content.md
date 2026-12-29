@@ -1,0 +1,3 @@
+# Two parity contents and ramified period histogram
+
+In Z[√D], D=b²+1, β=b+√D and L=β². For mark a=c+d√D, content((L^k−1)a) is 2A_k gcd(c,d) on odd times, 2B_k gcd(c,Dd) on even times, where β^k=A_k+B_k√D. A norm-one multiplication clock can therefore be decoded by two reduced moduli and the time parity. For odd ramified p and primitive mark, order loss is exactly p^j with j=min(e,v_p(D),v_p(c)); Pr(j≥u)=p^(1−u)/(p+1). Unramified primitive marks never lose period, even split zero divisors. [Proof and replay](https://github.com/eliottcassidy2000/each-problem/commit/8cafd2367616c02b3d84bd2dad165e21e892ae40). This is distinct from an index prime-axis debt or global Collatz descent.
