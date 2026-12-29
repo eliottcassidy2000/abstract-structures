@@ -1,0 +1,2 @@
+# Nilpotent quadratic lift
+For b²=0 mod D, g=gcd(b,D), the exact integer Dedekind register is 12D s(1+b,D)=g²−3D+2. The proof partitions residues into g cosets of size D/g and counts the uniform internal cyclic shift. The congruence alone identifies a kernel, the gcd identifies the exact lift. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/afde48fc0d5012c2be2ffa84fac85bd867c78468).
