@@ -1,0 +1,3 @@
+# Hidden deletion curls form a unit-minor bank
+
+[All-order proof](https://github.com/eliottcassidy2000/each-problem/commit/bc81529fa23b93a44992e0b9f2a3b9fb90089), transferring [S51d](https://github.com/eliottcassidy2000/math/commit/bb20cadff37ffcf466508ee2c082514169c63b05). Normalize primitive card cochains at a common root, zero-extend, and retain actual TT curls. At k≤3, noncoincidence of supports plus the critical TT yields a unit k×k minor. Cocycles modulo gradients require a common gauge; arbitrary SVD zero extension is not canonical.
