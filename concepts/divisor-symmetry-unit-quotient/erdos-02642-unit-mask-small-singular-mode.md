@@ -1,0 +1,3 @@
+# Unimodular cyclotomic mask with tiny weakest mode
+
+[All-order proof](https://github.com/eliottcassidy2000/each-problem/blob/56aec8af3f54336c87a80455491ec7084223ca82/lonely-runner/erdos-named-02642-mac-mini-s37-four-root-gap-and-unit-collapse.md). Four distinct sites on an odd n-gon (n≥7) have minimum root-sum magnitude 4 sin(π/(2n))sin(3π/(2n)), with cyclic gaps (1,m−1,2,m−1) for n=2m+1. Product of distinct factors 1+ζ^a with superincreasing odd doubled steps forms an actual 0/1 mask, not an arbitrary signed polynomial. At prime order the augmentation lattice map is unimodular, yet the squared weakest mode is at most exp(−log² p/log 2+O(log p)). A finite lattice certificate is different from a uniform spectral margin.
