@@ -1,0 +1,2 @@
+# Farey grid height versus witness multiplicity
+[Proof](https://github.com/eliottcassidy2000/each-problem/blob/7eb7ffe01db98245e2be0814e294c67c8896d0f1/lonely-runner/erdos-named-02621-klein-s43-exact-farey-grid-reach-divisor-law.md). All-rotation grid height of consecutive m speeds is floor(D/(m+1)). For D=bc+s, b=m+1,c>s, optimal named phases count φ(b) if s=0 else 2 times the number of divisors d|s coprime to b. One scalar maximum forgets a genuine divisor packet.
