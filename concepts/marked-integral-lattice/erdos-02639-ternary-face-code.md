@@ -1,0 +1,3 @@
+# Ternary simplex face code
+
+[Source-pinned transfer and replay](https://github.com/eliottcassidy2000/each-problem/blob/b047cf6d9a3f26c38370c8bfd286496556f92769/tournaments/score-classes/erdos-named-02639-mac-mini-s34-ternary-curl-erasure-distance.md). On a complete named graph read triangle curls mod 3. Realizable differences exhaust the simplicial coboundary image. Its minimum distance is n−2; for n≥5 its second nonzero weight is 2n−6. A minimum support is exactly an edge star. A mask of surviving faces is lossless for induced Hamilton counts iff H¹ of the resulting 2-complex over F₃ vanishes. This is a literal observation topology, not the real gradient-zero ranking claim or a Lonely Runner proof. Tetrahedral completion decodes 2e+s<n−2 errors/erasures.
