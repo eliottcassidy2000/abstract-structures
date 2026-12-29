@@ -1,0 +1,2 @@
+# Missing-site prime-price certificate
+[Proof](https://github.com/eliottcassidy2000/each-problem/blob/d963f05e3bd609884813cc7ce628d5c9606b57c3/lonely-runner/erdos-named-02617-klein-s39-three-factor-prime-band-prefix.md). A missing dense core site h triggers unit contact rows at all band primes p>m+h. Every such prime must divide an outside speed factor x(x−h)(x+h). At quadratic height each factor carries at most one such prime. Exact forced prefix and weighted set-cover dual retain overlapping obligations rather than paying them repeatedly.
