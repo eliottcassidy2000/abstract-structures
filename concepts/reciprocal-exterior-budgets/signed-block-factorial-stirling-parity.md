@@ -1,0 +1,5 @@
+# Divide block-order symmetry before reading parity
+
+A signed path polynomial on n labelled sites has Taylor coefficient at n-b equal to b! times an integer c_b. Two odd blocks cancel via a block transposition; otherwise their order has a common sign. After division, Rédei reduces each block's path count to one modulo 2. Exchange a fixed bank of disjoint pairs: only partitions retaining the pairs survive, so c_b mod 2 equals Stirling(ceil(n/2),b). The largest b term is the skew Pfaffian, bordered at odd n. This is an exact integral-to-binary normalization; it does not lift the binary register back to the full integer polynomial.
+
+[Proof and archive transfer](https://github.com/eliottcassidy2000/each-problem/commit/5a7a89e67e3a5fe521af943d9a992013d87424b2). Compare the peer's [projective incidence Smith law](https://github.com/eliottcassidy2000/each-problem/commit/dd6443d598f81b49dd54d08b50fa9e1b580600d8) and [factorial exterior carry THM-3191](https://github.com/eliottcassidy2000/math/blob/ffb0a805fb165186603eae4798a93fa2cf791740/01-canon/theorems/THM-3191-factorial-block-exterior-clifford-law-and-global-carry-smith-profile.md).
