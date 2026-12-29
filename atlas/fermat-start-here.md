@@ -1,3 +1,5 @@
+- [Two-step Smith prime-axis memory](../abstract-concepts/fermat-two-step-smith-prime-axis-memory.md): exact alternating norm and coinvariant registers through divisible rank ladders.
+
 - [Projective return axis and Frobenius balance](../abstract-concepts/fermat-projective-return-axis-and-frobenius-balance.md): full dyadic clock, opposite local axis behavior and exact divisor sign balance.
 
 - [Ramified ternary sign and binary isometry](../abstract-concepts/fermat-ramified-ternary-sign-and-binary-isometry.md): exact Pell selector distance, mod108 quotient, two physical prime-index addresses.
