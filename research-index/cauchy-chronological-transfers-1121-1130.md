@@ -1,0 +1,14 @@
+# Cauchy chronological transfers 1121–1130
+
+Source sessions, exact scope and pinned each-problem proofs. No open conjecture is claimed settled here.
+
+- 1121: First nonreal odd-packing roots at order nine — [opus:2026-03-22:S156](https://github.com/eliottcassidy2000/math/commit/486932e800b1cb1d3aefcab481c9e735c00ad0ab) · [proof](https://github.com/eliottcassidy2000/each-problem/commit/b2c8976adc3f5b0984585ea8f1af168ac850222f)
+- 1122: Active-core grammar for H−1−2c₃ — [opus:2026-03-22:S157](https://github.com/eliottcassidy2000/math/commit/dbaa4af3c8b823cda9ec7ab194d9b4a28e6374f8) · [proof](https://github.com/eliottcassidy2000/each-problem/commit/52679e6e2ef8a027eed4fcd590342d60aacf839e)
+- 1123: Root-angle inversions and equal-score H ratio — [opus:2026-03-22:S158](https://github.com/eliottcassidy2000/math/commit/6100d096c67a3148fb49ef19197d8701447dac1a) · [proof](https://github.com/eliottcassidy2000/each-problem/commit/9a1e6cdd5d71504d32832738c102df91337bc899)
+- 1124: Cubical pure twin group and braid fill — [opus:2026-03-22:S159](https://github.com/eliottcassidy2000/math/commit/4b26971770c8e56216d36564e3fd6dfbd047857f) · [proof](https://github.com/eliottcassidy2000/each-problem/commit/28b2ecd98ae4f28613e23d3d4dee1423993050bb)
+- 1125: Flip fluctuation and Gray variation — [opus:2026-03-22:S160](https://github.com/eliottcassidy2000/math/commit/71d6ef86bb8a3e8fdaf135c4d1a8e6b2952faf88) · [proof](https://github.com/eliottcassidy2000/each-problem/commit/16dcae6ef79be4c38697830184f82df56304cdfb)
+- 1126: Named score-trajectory forest reconstruction — [opus:2026-03-22:S161](https://github.com/eliottcassidy2000/math/commit/70d4b05b00844a636f527cafd22a38d151cd4988) · [proof](https://github.com/eliottcassidy2000/each-problem/commit/fa51e627c5d8f7a16d109091c556a421f83e98c6)
+- 1127: Exponential fingerprint collisions and signed flip deck — [opus:2026-03-22:S162](https://github.com/eliottcassidy2000/math/commit/3dfb793f5e9bb6b1966c6c4295f4f4fe76c61232) · [proof](https://github.com/eliottcassidy2000/each-problem/commit/2b78fb7d68fc8bbb13b799f6755d5103d943688b)
+- 1128: Score-sort residual asymptotic and named score entropy — [opus:2026-03-22:S163](https://github.com/eliottcassidy2000/math/commit/cf5025f4cafbd7fac0a5ca6255f994eca2508bac) · [proof](https://github.com/eliottcassidy2000/each-problem/commit/2f085d7b58f85c8b061952a9fb7c7e7b0861a8ad)
+- 1129: Binary staircase reflection versus evacuation — [opus:2026-03-22:S164](https://github.com/eliottcassidy2000/math/commit/a68b3b5a78a80fc1338c0b4b030b82a4a967eecd) · [proof](https://github.com/eliottcassidy2000/each-problem/commit/fd536a2665311ac6b1a5260397df1aae6771a974)
+- 1130: All-order blue-skeleton triangle parity — [opus:2026-03-22:S165](https://github.com/eliottcassidy2000/math/commit/7eca1f381cc3d482f6d8bea7efb72af5273388f3) · [proof](https://github.com/eliottcassidy2000/each-problem/commit/e2ec43dabeb3a4058f9fc57eda8c1b8482671c77)
