@@ -1,0 +1,3 @@
+# Named forest overlap certificates
+
+For indicator cover sets D_i, every forest T gives 1_union <= sum 1_Di - sum_(ij in T)1_Di 1_Dj. The proof is the induced forest edge bound on each active set. Maximizing positive certified edge weights gives a maximum spanning tree and a deterministic union bound. The gcd graph of seven rational combs is a concrete instance, allowing large local pair periods without one global divisor. [Proof and source transfer](https://github.com/eliottcassidy2000/each-problem/commit/253a9e2d721792a613792307f28635a5a5061c04). This concerns the conditional-core measure, not general independence.
