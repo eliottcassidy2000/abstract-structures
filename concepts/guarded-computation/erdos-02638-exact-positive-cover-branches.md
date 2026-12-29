@@ -1,0 +1,3 @@
+# Positive set-cover exclusion with a literal primitivity guard
+
+[Proof and code](https://github.com/eliottcassidy2000/each-problem/blob/220b2cb021283263f50803048194a8f68eaf59ab/lonely-runner/erdos-named-02638-klein-s60-exact-covering-branch-proof.md). For bounded speeds every strict clearance threshold has an exact rational-grid positive clause bank. Add divisor coverage and one nonmultiple row for each prime to encode primitivity. Remove subsumed rows, branch disjointly on the shortest available row, propagate singleton rows, and lower-bound needed selections by pairwise disjoint clauses. Exact census reproduces 4n boundaries and extends n=12 through height 60. Without primitivity the all-even false beater passes; no unrestricted covering-min proof.
