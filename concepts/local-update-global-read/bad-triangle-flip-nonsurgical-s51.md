@@ -1,0 +1,3 @@
+# Rank-critical is not surgical
+
+[Seven-site extension](https://github.com/eliottcassidy2000/each-problem/commit/096134733038ceec26e97a330224d5eb513de33f) of [S51](https://github.com/eliottcassidy2000/math/commit/2fb49f36b6b176316215a00c54f43a447d417e76). At n=7 bad-triangle omission loses one rank and reversal still gives H1=Z in all 592 normalized examples, but a new transitive triangle can be created (up to two). Its boundary is already in the primitive surviving span. Distinguish a basis-change identity from literally deleting one column.
