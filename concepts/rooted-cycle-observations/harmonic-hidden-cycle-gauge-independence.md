@@ -1,0 +1,3 @@
+# Harmonic gauge and the tautological boundary telescope
+
+[Integral/root-gauge contrast and harmonic proof](https://github.com/eliottcassidy2000/each-problem/commit/05a7dbe5e4d2a6a098ce1af17ba3ace4b1c9a08a): local harmonic zero extensions preserve divergence, hence all are boundaries in H1-zero parent regardless of dependence. Exact marked curl relation has factor (n−3)/(n−1), forcing independence at three bad vertices. [S51e source](https://github.com/eliottcassidy2000/math/commit/43e4ca54032283f98fd55a9fe700c9dea7312b9e). This is distinct from common star-gauge unit minors.
