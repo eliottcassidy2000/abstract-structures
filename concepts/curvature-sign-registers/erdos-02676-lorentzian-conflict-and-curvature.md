@@ -1,0 +1,3 @@
+# Two exact failures of unmarked convexity
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/9bc4be1c4be9d70a7b1d6db45e585cb61e4f3b0a). The reciprocal ladder has self-concordance ratio 3√x/(2√2), unbounded. A logarithmic repair and rotated 2×2 PSD lift give actual convex geometry. A homogenized marked independent-set polynomial is Lorentzian iff its conflict graph is a disjoint union of cliques, by support exchange and linear factorization. This holds for arbitrary positive reweighting in the obstruction direction. Scalar specialization can be real rooted despite the marked obstruction.
