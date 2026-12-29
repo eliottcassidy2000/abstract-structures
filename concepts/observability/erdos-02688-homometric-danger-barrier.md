@@ -1,0 +1,2 @@
+# Homometric barrier alias
+Two anchored supports X=A+C, Y=A−C+max(C) have identical power spectrum by reversal of one factor. With A={0,1,3}, C={0,5,12}, the positive-speed gaps are 2/9 and 2/11 respectively. At height 1/5 the former has holes and the latter covers. This disproves transfer from full spectral magnitude alone to the log danger-multiplicity barrier. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/c15bed3cdebf929838d50b02eff34b20047b810c).
