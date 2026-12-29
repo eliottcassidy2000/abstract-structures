@@ -1,0 +1,2 @@
+# Integral/real carousel winding dual
+[Source](https://github.com/eliottcassidy2000/math/commit/9a4e45cb39478e7edfcdc07a2e641d65d1aaa7df); [proof](https://github.com/eliottcassidy2000/each-problem/commit/ffa71ad11e83eff439746e95979edf55ba87881c). A normalized cocycle assigns positive winding to every directed cycle. Its zero arcs are acyclic, yielding exact minimum support m(m+1)/2 from regular scores. Integral minimizers are the n seam cuts. Rotation averaging gives the real p-energy minimizer s/n; at p=2 the exact integrality energy ratio is 3.
