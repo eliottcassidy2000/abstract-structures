@@ -1,0 +1,5 @@
+# Two exact finite reductions: shared blank columns and shift generation
+
+For fixed b, compare affine histories with bounded binary carry. A zero carry implies equal event counts by ternary valuation. Nonzero excursions are bounded in span by O(b²), so sufficiently long gaps have a shared blank middle for every competitor. Deleting these columns preserves the entire competitor ledger. The canonical transfer is rational, including all lengths. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/43b1925796d8c84e4abf50c363ec68b56c055627).
+
+For a set saturated under doubling in Z/q, the deficit of saturation after x→3x+1 controls translation by 1/3, then every shift using binary addition. Averaging symmetric differences yields an expansion inequality, and the shore fills after O(log² q) steps. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/13a5fe3e55f1104ddf3d8ca6eda47e19df0f8292). These are distinct operations: shared blank columns preserve a comparison, while conjugate shifts grow a reachable set. Neither proves descent of an ordinary integer.
