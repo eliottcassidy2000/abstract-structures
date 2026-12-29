@@ -1,0 +1,1 @@
+Deletion budget factors additively by ordered SCC; every strong component of size≥4 has at least two strong deletions by insertion and pancyclicity, whereas a triangle contributes zero. The sharp global minimum depends only on order mod3. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/9d8592b27f78dedea904d1553dcd80d2f689fb97).
