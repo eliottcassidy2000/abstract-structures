@@ -1,0 +1,3 @@
+# Marked relative deck diagonal and ramified quotient
+
+Paley7 relative H4 deck has kernel W=A⊗site permutation lattice, A=H4(P)=Z^6. Its parent diagonal map is primitive; quotient is free rank36. At characteristic seven, A≅I⊗χ², W≅2k[G]. The quotient has explicit decomposition χ²⊕2P⊕2(P⊗χ)⊕P⊗χ², P the affine projective cover. Translation coinvariants erase the diagonal map, because the cyclic norm annihilates the length-six block; invariants still see it. [Source S54](https://github.com/eliottcassidy2000/math/commit/de30198be2b3ac17ceece4bfbeb184b717db6753); [proof](https://github.com/eliottcassidy2000/each-problem/commit/316677e02dbb16d8eea5c08472df61a9a0bc9a79).
