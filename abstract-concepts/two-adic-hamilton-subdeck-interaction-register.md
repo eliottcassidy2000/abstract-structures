@@ -1,0 +1,3 @@
+# Two-adic Hamilton subdeck interactions
+
+Unordered path-cover counts are sums over vertex partitions of products of odd induced-Hamilton counts. Replacing H_U by 1+2e_U separates r-fold disjoint interactions with exact price 2^r, multiplied by the j-block factorial. Mod4 the full ascent polynomial reduces to H mod4; mod8 H mod8 plus one proper-subdeck bit suffice. [Proof and S38 transfer](https://github.com/eliottcassidy2000/each-problem/commit/eebf41108bdfaabed1c727af4f8a2ff6b754c6b3).
