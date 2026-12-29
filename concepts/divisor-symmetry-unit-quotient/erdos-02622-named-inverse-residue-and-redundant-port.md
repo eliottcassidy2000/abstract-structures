@@ -1,0 +1,3 @@
+# Named inverse residue versus radius capacity
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/bacacf41133e4292381592675858ceb91b8d3179). At h divisible by 6, threshold 2/(2h+5)<η<1/(h+1), the clearance guard of [1,h−1] plus h+1 and 2h implies the omitted h guard. If h fails, a/h+δ has |δ|≥η/(2h); nonunit a fails a divisor port, and the inverse j of −a lies among 1..4. Only j=1 is a unit, and h+1 then fails. This is a joint physical implication, not a coverage count. At general modulus Q, rotation capacity depends on gcd(s,Q): d min(Q/d,2 floor(r/d)+1).
