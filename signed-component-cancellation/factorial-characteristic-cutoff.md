@@ -1,0 +1,3 @@
+# Exact characteristic-p baseline cutoff
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/581a29ce9d77bb059384409d4267dee99c797666). In the two-anchor transfer with constant symmetric baseline r, each surviving linear forest has q even free components and h nontrivial free components; its coefficient is ±2^h q! r^q. Mod p (odd), the exact maximal r-degree is min(2 floor((n−2)/2),p−1); mod 2 only the two-anchor spanning forest q=0 survives. This closes the archived general even-r-power gap without assuming spectral regularity. The exact coefficient valuation is v_p(q!)+h v_p(2).
