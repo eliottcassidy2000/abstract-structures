@@ -1,0 +1,3 @@
+# Full signed-group quotient: centralizer separates achiral counts
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/blob/dc38238d10f4c2c6510e2f0e7efe7b1699fab728/chan-pak/erdos-named-02588-mac-mini-s9-semilinear-paley-and-prime-square-counterexample.md). For an odd automorphism subgroup A normalized by an anti-involution s, paths form a free A-set, and s induces an involution on path orbits. Stabilizer of a palindromic path in A is trivial. Every anti-involution in As is A-conjugate, and their number is |A|/|C_A(s)|. Thus achiral A-orbits count f_s/|C_A(s)|, signed quotient (H/|A|+f_s/|C_A(s)|)/2. Finite-field Frobenius enlarges both normalizers for Paley prime powers. Quotient size does not fix the residual p-adic valuation: p=13 cyclic counterexample.
