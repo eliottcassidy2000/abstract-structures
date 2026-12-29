@@ -1,0 +1,3 @@
+# Maximal-gap clusters retain one common image line
+
+[Rule 30 threshold proof](https://github.com/eliottcassidy2000/each-problem/commit/76e15dc9c5e9d95a87bfa221dc317052e801d899). All maximal cut transfers are of form u v_i^T with the SAME u=(1,−1), by left permutivity. The cyclic trace factors exactly into cluster traces. At ticks 3,5,8 small-deficit clusters all vanish, giving n≤(2t−1)k−h, sharp fifth/eighth detection thresholds. This measures named random-input observability, not single-seed convergence.
