@@ -1,0 +1,3 @@
+# Stratified orbit covariance
+
+A common unit-group action on a tuple of orbit types produces a clock witness count. Pairing two clocks by their ratio gives the exact second moment as a sum of products of orbit autocorrelations, with the same ratio in each orbit. For prime folded groups, multiplicative Parseval and elementary interval completion control generic failure. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/9bb735fa11a2adcf1f529a1a854ab7b8f92b08d6).
