@@ -1,0 +1,3 @@
+# Two-outlier interval obstruction
+
+[Full proof](https://github.com/eliottcassidy2000/each-problem/commit/bbfb0725a222e4e4151773d3eeb577cf0a2e6367). For a core with a closed safe interval I, two outliers have open danger intervals of width 2h/v. For s<t,h<1/4 a t-interval cannot bridge adjacent s-intervals. One connected component pays at most one slow interval and either one fast interval or two endpoint extensions; the latter requires 2h/s >= (1-2h)/t. Thus maximum extent <=2h/s+max(2h/t,8h²/[s(1-2h)]). If |I| equals or exceeds this bound, a physically safe point survives. This is a continuous interval obstruction, not a finite CRT covering condition.
