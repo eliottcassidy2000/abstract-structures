@@ -1,0 +1,3 @@
+# Joint short-inverse guard under many deletions
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/7fc2e329cbdfa4d12174e8fdf7da6fb758225c6c). Choose offsets r_i≥3 nonconsecutive with primorial P_i through 2(r_i−1), h_i=n−r_i divisible by P_i, n>3 max r_i. Replace all h_i by their doubles in the dense covering family. Every removed speed is even, so the inverse port j of a unit is odd and remains in the board; the divisor port h_i/g also remains. The short-inverse bound forces j=1 and retained h_i+1 excludes a false high window. Hence arbitrarily many simultaneous punctures preserve exact maximum and maximizing pair.
