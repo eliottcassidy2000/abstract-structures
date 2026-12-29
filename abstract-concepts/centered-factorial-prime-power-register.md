@@ -1,0 +1,3 @@
+# Centered factorial finite register
+
+An invertible homogeneous coordinate change x±1 separates the signed forest coordinates. At odd p^a, the j-block coordinate needs only a−v_p(j!) digits, and reflection removes the wrong parity. Consequently the formal count is p to the sum of these surviving precisions. For p=3,a=2, the maximum counts are 81 (odd n) and 27 (even n), regardless of n. These are formal upper bounds, not realizability claims. [Proof and S36 source](https://github.com/eliottcassidy2000/each-problem/commit/eee35e3d3408ae76364ed354c5f84f87c81951b6).
