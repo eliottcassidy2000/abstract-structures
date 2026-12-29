@@ -1,0 +1,2 @@
+# Primitive spectral mode → exact full-fiber switches
+[Proof and n15 witness](https://github.com/eliottcassidy2000/each-problem/commit/3117b58454098363ce10ab4e32621cd178483bf8). At prime order one algebraic magnitude is a complete unit orbit certificate. At composite order matching labeled modes of orders not dividing d gives coefficient difference divisible by (X^n−1)/(X^d−1); uniform residue cosets are the only switches. Primitive-only H collision at 15. Distinguish labeled cyclotomic layers from unmarked complete spectra.
