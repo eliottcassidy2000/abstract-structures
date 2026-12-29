@@ -1,0 +1,2 @@
+# Commensurate finite observation alias
+A piecewise constant rational-grid observable has exactly the same joint law with every fast clock completing an integer number of turns on each cell. For finite rational height bank H and core speeds B, w a multiple of every v den(h) makes the entire marked danger-bit bank factor. No limit or random-independence assumption. A pointwise maximum can still vary even when additive energy and every histogram agree. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/53ebb17de4346f09174bc0165a3ad5a7e924ccf3).
