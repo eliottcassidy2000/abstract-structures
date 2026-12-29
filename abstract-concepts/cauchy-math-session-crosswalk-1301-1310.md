@@ -1,0 +1,20 @@
+# Cauchy chronological math-session crosswalk 1301–1310
+
+Ten verified transfers under the pinned [canonical named-session manifest](https://github.com/eliottcassidy2000/each-problem/blob/6c686aa7249418d685356f94ec9855da92417b0b/research-index/shannon-reconciled-math-session-manifest-20261223.tsv), preserving original randomly drawn S163 anchor. This is a mechanism crosswalk, not an assertion of solving the ambient conjectures.
+
+| Transfer / source | Operation | Exact retained observer | Lost information / next test |
+|---|---|---|---|
+| 1301 S281 | [Deterministic converse transport](https://github.com/eliottcassidy2000/each-problem/commit/519a9203615871ec1c0da733f590884135a5ff82) | Negative signed triangle at n=6,7; symmetric padding every n>=6 | Deterministic step does not imply flat bundle; larger prime family open |
+| 1302 S281b | [Odd sheet spectrum](https://github.com/eliottcassidy2000/each-problem/commit/0235d9406aab3b559da24055b52b3bb6bb356c57) | Unique degree-three signed star, score cube; exact gap 6/M and late TV law | Regular scores erase first odd mode |
+| 1303 S282 | [Tile alphabet cover](https://github.com/eliottcassidy2000/each-problem/commit/94dbdc442fe9ad5da6eb8e3647f33e0740e7461d) | Transitive incident edges force all ordinary letters or one per reflected merged orbit | H counts span not position; strong-only minimality open |
+| 1304 S282b | [All-span neutral correction](https://github.com/eliottcassidy2000/each-problem/commit/66d8ea7f2243ee9d4cbe0e7640c3d4591330eeb3) | Exact four-site module probability, disjoint bank, universal longer-span second coefficient | Remaining six-support and higher-scale position effects |
+| 1305 S283 | [Size-biased chart measure](https://github.com/eliottcassidy2000/each-problem/commit/ce2ed57c84e76aab9c45d3b7894ff3f5a7649a92) | Exact likelihood H/EH, TV~1/sqrt(pi n), two-way KL~1/n | Typical class law not worst-case reconstruction |
+| 1306 S284 | [Fiber-weighted Hamming algebra](https://github.com/eliottcassidy2000/each-problem/commit/7ef2fe8de16213bad0ab90197aa410f0c39e5437) | Exact W_r L^-1 W_s product; one-step weights determine distance histograms | Named orbitals lost; H,Aut,SC positive-weight collisions persist all n>=5 |
+| 1307 S285 | [Same-chart dual resonance](https://github.com/eliottcassidy2000/each-problem/commit/c6a5bcc5b5f9062f42a9bf84291358795de8a97c) | Signed affine pair-orbit compiler, quadratic-exponential upper | Aggregate dual edge overlaps differ; [peer sharp exponent](https://github.com/eliottcassidy2000/each-problem/commit/3bebf939be7c35f832ddbce28aaaec624a779766) refines bound |
+| 1308 S286 | [Petersen edge repair](https://github.com/eliottcassidy2000/each-problem/commit/73b8593d72fd040581095bbf27cb93309d6afb4e) | Max overlay 13/15; unique 2-add repair, union needs one | Ten-node equality not graph embedding |
+| 1309 S287 | [Exact simple metagraph automorphisms](https://github.com/eliottcassidy2000/each-problem/commit/297bdaf43eb53eebf58671dcae7ffc26bfce91f8) | WL to converse pairs, deterministic connectivity, merged rigid and ordinary global converse only at n=5..8 | Not all-order rigidity |
+| 1310 S288 | [Petersen path encoder](https://github.com/eliottcassidy2000/each-problem/commit/6bf9fbeea339effbc612ca0d557a7f1dd6e1bdea) | 240 paths = 2×120 literal orders; H6961 and scores tie but unique low-score neighborhood separates chiral pair | Palindromic scores do not certify self-converse |
+
+Related event results: [primitive metagraph content witness bank](https://github.com/eliottcassidy2000/each-problem/commit/45af5d0c3f7690fc2b83a4a58f502beaae0cdb49) has asymptotic size n/log n by literal Sylow module obstruction; [deepest Sierpiński guard axes](https://github.com/eliottcassidy2000/each-problem/commit/7bdd0d919b745ff081be25fc40ddddff442fd201) require q distinct guards with top q-adic order valuation for every period axis q. Both are exact resource obstructions, not general conjecture proofs.
+
+Reconciliation: 1310/5412 verified unique chronological entries. Next S289. Original Proth-Gilbreath conjecture remains open.
