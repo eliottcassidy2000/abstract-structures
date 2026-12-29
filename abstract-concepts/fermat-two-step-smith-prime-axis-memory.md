@@ -1,0 +1,3 @@
+# Two-step Smith prime-axis memory
+
+Carrier: divisible cyclic tensor zero-sum lattice, actual finite groups T=tors coinvariants and B=invariant lattice/norm. Operation: adjoin a divisible clock, scale old norm by q. Exact update: B_new=T_old, T_new=q·padded(B_old) as Smith factors. The two groups retain alternating fresh-prime supports; one alone forgets intervening axes. At 72, 144 and 288 the rank-(2,3,6,18,36) link has successively (Z/2)^160+(Z/6)^2, (Z/2)^5780+(Z/4)^8, and (Z/2)^416500+(Z/4)^160+(Z/12)^2 as torsion groups. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/49ee6f8e8a266dfddde901dfe506237de37ca445). Nondivisible next clocks require a different norm; no Collatz or Fermat implication.
