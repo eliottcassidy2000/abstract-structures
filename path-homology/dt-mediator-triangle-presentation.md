@@ -1,0 +1,2 @@
+# DT-only mediator presentation
+[Source](https://github.com/eliottcassidy2000/math/commit/ca78083c7b478f04d4b531f86461d0046b01fa48); [proof](https://github.com/eliottcassidy2000/each-problem/commit/00e2d8f2c860e0cf84680042fe6383a27977ff46). Each reversed shortcut has a complete mediator graph. Its spanning tree eliminates all forbidden cancellation coordinates with unit pivots. Remaining DT relations are ordinary transitive tetrahedra and five-site suspensions of directed mediator triangles. Six-site DT deficiency has two distinct integral orbit types, not one.
