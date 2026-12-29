@@ -1,0 +1,3 @@
+# Coupled physical phase localization
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/16240083b2d8d20d691090b130800e1c1c8991cb). Group rational frequencies of common X/n phases. Their spacing is O(V^-2) from below and pair covariance has gcd(n,m)^2/(nm) envelope. A squared-sinc majorant localizes to intervals of natural X-scale, and dyadic prefix decomposition yields moving-cutoff joint mean-square O(X^(3/2)log²X). Cassidy's decreasing epsilon tower gives averaged Hardy-scale outside vanishing exceptional sets, not pointwise. The [apex context ledger](https://github.com/eliottcassidy2000/each-problem/commit/91a0c232f5943bb6dc6179600b5ab02dc0da7319) is a separate named-observer problem.
