@@ -1,0 +1,2 @@
+# Composite odd-orbit strata
+An antipodal sign action of (Z/N)^× for N odd admits a fixed selection exactly for odd-order elements. Even-order elements have a CRT-local involution reversing a supported residue; odd-order elements have paired orbits over each additive-order stratum. Fixed sets have 2^e elements, e=½Σ_{d|N,d>1} φ(d)/ord_d(u). Free action iff φ(N) is a power of two. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/b3289bd5a7b914e9f3fdc807f13692dd4fc30029/tournament-metagraph/erdos-named-02599-mac-mini-s20-composite-circulant-fermat-mass.md).
