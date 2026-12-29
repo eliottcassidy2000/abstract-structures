@@ -1,0 +1,16 @@
+# Cauchy chronological crosswalk 1191–1200
+
+All source IDs were individually read and results published and verified on each-problem/main. These are scoped structural or finite results, not proofs of Gilbreath, Chan–Pak, Collatz or Hardy.
+
+- 1191. [Common reversing frame, odd order](https://github.com/eliottcassidy2000/each-problem/commit/6eeff511a8a8a2b13386ee2e16c701f51c6ae3cc): Preserve a literal anti-involution and the noncentral marked pair; the odd and even constructions together remove every non-twin obstruction.
+- 1192. [Common reversing frame, even order](https://github.com/eliottcassidy2000/each-problem/commit/b9ca9be49b66c786a0cf9ccc8eb5ab39ba3ac8f8): Greedily insert named tails into the half-path and reflect; only antipodal twins prevent a genuine flip.
+- 1193. [Exact score-neutral flip](https://github.com/eliottcassidy2000/each-problem/commit/ddfe28ab50783eb33de3362fdc370c5e552a0d3a): The score difference exactly detects neutrality; same-score strong stacks still have exponentially separated H.
+- 1194. [Anonymous neighboring Hamilton multiset](https://github.com/eliottcassidy2000/each-problem/commit/c09e681a38efe7043ac65067f949cf1662d6ad64): A multiset of H values determines all merged classes at orders seven and eight; set-only misses one pair per order.
+- 1195. [Explorer reversal vs transpose](https://github.com/eliottcassidy2000/each-problem/commit/1b162f307b08d8214789ff0ed070972ab850ca3d): Correct reflection swaps the last two barycentric coordinates; the wrong map can retain classes with no anti-automorphism.
+- 1196. [Symmetric-path SCC product](https://github.com/eliottcassidy2000/each-problem/commit/e6cb89dc163c55ba53a9f1a558b0ea7177a43d60): Opposite components contribute independent ratios Aut/H; the central strong component is a distinct residual.
+- 1197. [Path-transitivity classification](https://github.com/eliottcassidy2000/each-problem/commit/c686f387085616456af2159e06cec14aed7a0248): Exactly singleton and C3 strong components permit H=Aut; all larger paired components incur at least a factor-three penalty.
+- 1198. [Blue complement loop fence](https://github.com/eliottcassidy2000/each-problem/commit/18d596b38cadc965672f758417b217c59efa34a2): At odd order every blue complement changes triangle count; at even order the endpoint score is necessary, and the order-ten census breaks doubling.
+- 1199. [Self-converse class asymptotic](https://github.com/eliottcassidy2000/each-problem/commit/9c365d88944366bafe4809ad748fb4da9613dc7b): The literal anti-permutation coset count plus touched-edge orbit penalty proves almost-everywhere rigidity and an unlabelled asymptotic.
+- 1200. [Single-arc loop orbit correction](https://github.com/eliottcassidy2000/each-problem/commit/e5406d8e12c926e72916d5ddea38e71ab9b32774): One even isomorphism cycle, antipodal flip; exact twin loops and a general partition fence distinguish physical flip orbits from simple adjacency.
+
+Crosswalk to translation: named frames and physical edge orbits are the common coordinate register. Scalar score, aggregate H, fixed-grid reflection, and simple adjacency deliberately project away different data. The anti-permutation count is an actual orbit identity; it cannot be substituted for a count of physically marked arcs. No unrestricted Hamilton spectrum or class-count recurrence is claimed.
