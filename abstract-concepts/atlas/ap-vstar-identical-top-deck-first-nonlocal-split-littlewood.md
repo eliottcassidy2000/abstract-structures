@@ -1,0 +1,3 @@
+# Identical critical deck versus first nonlocal threshold split
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/6f48440133cd085b260aa4650d470b822b70810f). AP and V* share every safe-time set above2/29 (including their six maximal points at1/14). V* acquires two new isolated points at2/29, adjacent slopes +5,−24; for 2/31<θ<2/29 exact extra volume=(29/60)(2/29−θ). Named remote peak is lost by purely local critical-wall profile. Exact continuous phase register, not full LRC.
