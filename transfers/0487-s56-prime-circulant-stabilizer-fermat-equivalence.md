@@ -1,0 +1,3 @@
+# 487 — prime circulant stabilizers and signed normalizer
+
+[Source S56](https://github.com/eliottcassidy2000/math/commit/272058e51ff21369e5efb37f01165b90c80f4712) · [proof](https://github.com/eliottcassidy2000/each-problem/commit/acd00225981bea63e71ae2709372c3b19f4bb7df). Prime cyclic tournaments have affine automorphisms C_p⋊H with H odd, and signed normalizer C_p⋊(±H). Negation reverses every cyclic tournament, not only Paley. The exact divisor-inversion stabilizer census preserves named orbits.
