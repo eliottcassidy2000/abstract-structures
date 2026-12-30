@@ -1,0 +1,3 @@
+# Unit-deletion fixed-center corridor
+
+[Archive S569](https://github.com/eliottcassidy2000/math/commit/6d693deb7f292d9b6c0cc036262bceb3a5f5b62e); [reviewed two-swap sectors](https://github.com/eliottcassidy2000/proven-conjectures/commit/25dec95e5683b6fd847c0df771fc2bb5be7d3a2d). AP unit deletion exposes actual corridor j/n−δ, δ≤1/[n(n−1)], all original retained phase safe. Both replacement multiples n, or larger divisible and two unit deletions, or smaller divisible≥2n with one unit deletion, are proved. Residue2 extended corridor sharpens uniform interval. Remaining b=n and no-unit cases open; no general two-swap conclusion.
