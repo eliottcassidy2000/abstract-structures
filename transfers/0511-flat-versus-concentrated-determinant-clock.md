@@ -1,0 +1,3 @@
+# Flat versus concentrated determinant clocks
+
+Normalize the fugacity half determinant of a regular tournament. Its degree variable is a sum of independent Bernoulli variables, not a Hamilton path count. Flat (doubly regular) spectrum maximizes expected degree by Jensen; its deficiency tends to Poisson(2/t). Cyclic interval spectrum translates to an anchored forest whose mean and variance are linear with constants sqrt(t/(t+4)) and 2sqrt(t)/(t+4)^(3/2), hence Gaussian with O(m^-1/2) Kolmogorov rate. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/a58ae555e73997c5144ef84c959c7634c4ca2787), [source](https://github.com/eliottcassidy2000/math/commit/3564d8cbed535ffb1a7a803687bbd3256e3e17d9).
