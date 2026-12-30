@@ -1,0 +1,3 @@
+# Doubled-odd mod-8 triple law
+
+[Exact proof](https://github.com/eliottcassidy2000/each-problem/commit/ab1bd32d88b3950279518dff31ec13177c3af58c). For half-circle sign X and odd p,q, reduced coprime a=p/gcd,b=q/gcd, E X_p X_q X_2q=chi4(b)(chi4(a)−chi_-8(a))/(ab). Joint safe mass=[1+chi4(b)(2chi4(a)−chi_-8(a))/(ab)]/8. Sole zero-measure family p=3q; centered triple contribution −1/12 here. Any centered monomial with odd multiplicity of lowest v2 vanishes by half-turn; distinct dyadic levels yield independent signs. This is an exact mod-8 extension to the pairwise mod-4 ledger, not unrestricted LRC or a zeta-value identification.
