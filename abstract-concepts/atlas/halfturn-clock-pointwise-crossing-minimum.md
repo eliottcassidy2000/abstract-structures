@@ -1,0 +1,5 @@
+# Half-turn clock pointwise crossing minimum
+ 
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/c0161880d71e1efa60f53297076f55581cfd3692); [Oracle S24](https://github.com/eliottcassidy2000/math/commit/28c41a051291df75e01e9c9652b0a7cbc3e94983).
+
+At reduced t=a/q, the integer speed clock flips exactly Σ choose(b_j,2) physical arcs, b_j counts residues mod r=q/gcd(q,2). Consecutive speeds simultaneously balance each r and minimize every wall multiplicity. Their wall set is compulsory for any n-speed bank; 2Σ_{d≤n−1}φ(d) walls and n(n²−1)/3 physical flips, attained uniquely up to translation. Diameter n adds exactly 2φ(n) event times. Distinct quotient state counts do not follow. A single primitive CRT four-speed clock provides both directions of nonmonotonicity of observer clearance versus Hamilton count. Generic Euclidean median walls from [the Johnson graph theorem](https://github.com/eliottcassidy2000/proven-conjectures/commit/3c0aa5810b14f62748a5dee776857002b65719dc) contrast with these compelled multi-edge batches.
