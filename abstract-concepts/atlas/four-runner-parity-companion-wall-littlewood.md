@@ -1,0 +1,3 @@
+# Four-runner parity companion at a marked wall
+
+An odd-speed quarter wall is invariant as a safe equality under the half shift. At an even speed c its phase coset covers the half-band unless 4a|c for the odd wall owner a. For two odds and one even, a wall hit permits choosing the companion shift for the remaining odd; if both grids fail, t=1/2+1/(4c) solves the divisibility residual. One odd and two evens use two-speed center grid and companion shift; all odds use1/2. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/bf07147921cc5a97ef69fdac3d78298d192b6da7). Known n=4 solved by elementary geometric parity argument; general LRC open.
