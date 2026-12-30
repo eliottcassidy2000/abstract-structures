@@ -1,0 +1,3 @@
+# Minimal module port and factorial context ideal
+
+[S80](https://github.com/eliottcassidy2000/math/commit/b70fe974facbb0bf51a7ac12044c124eabf0642f) → [proof](https://github.com/eliottcassidy2000/each-problem/commit/c010a56b97d6a58ecd95e71e1ad568ac74d5457b). Extend the prior exact power-of-two factorial register to every modulus. Each intermediate excursion freely permutes, forcing factorial divisibility, with exact minimum exterior width 2(r−1). At that width the top coefficient is (r−1)! times the bipartite port permanent; fixing actual row margins makes its normalized second moment tend to one instead of exp(1/p−1).
