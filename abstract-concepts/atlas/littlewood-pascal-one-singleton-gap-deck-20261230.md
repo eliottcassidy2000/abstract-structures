@@ -1,0 +1,3 @@
+# Pascal one-singleton gap deck
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/558e44e29da470be0826e537260a03ffddfa229e). On H=3^k saturated ordered triangle cores, a one-singleton card with r triangles and j preceding the singleton reads Σ_g a_g binom(g,j)binom(k−g,r−j)+3 binom(k,r+1). Equal reads iff the signed gap polynomial is divisible by (1−x)^(r+1). At r=k−1 the exact least collision padding is 2^(k−1); at r=k−2 it is the central binomial coefficient binom(k−1,floor((k−1)/2)), attained by (1−x)^(k−1)(1+x). These are restricted named-type deck thresholds, not equality of all induced types. Higher deficits give integer-polynomial L1 minimization with moment cancellation, directly linking the Ferrers/Pascal and Prouhet constructions.
