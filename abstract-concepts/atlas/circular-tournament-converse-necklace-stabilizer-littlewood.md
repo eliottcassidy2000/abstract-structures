@@ -1,0 +1,3 @@
+# Circular tournaments and complemented shift necklaces
+
+[Reviewed S591 extension, with classical Brouwer attribution](https://github.com/eliottcassidy2000/proven-conjectures/commit/37edfda8f04c89d46dfcb681ad8d89a5ff00ae66). A physical half-turn tournament is a switching-equivalent transitive tournament, encoded by a complemented cyclic shift on a binary projective angular word. The self-converse locus has exactly 2^(ceil(n/2)−1) classes; odd-divisor Möbius inversion resolves the count by actual automorphism order. The 4-card Pfaffian defect detects failure of this chart and guarantees a repair of at most floor(4B/n) arcs for B forbidden cards. Local tournament necklace counts are not unrestricted A000568.
