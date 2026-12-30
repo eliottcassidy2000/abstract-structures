@@ -1,0 +1,7 @@
+# Diagonal cubic and conductor-wise phase coherence
+
+Operation: on an odd cyclic group, send a rational mask f to the folded three-point correlation D(s)=Σ_(x+y−2z=s) f(x)f(y)f(z). A nonzero Fourier conductor d has a phase ratio in Q(ζ_d); doubling forces it to be an odd-order root of unity and therefore a translation mod d. D recovers the pair correlation but allows separate phase origins on distinct conductors.
+
+Exact marked recovery for binary masks at primes and semiprimes: integer fiber counts force the origins to agree. First failure n=27, with all unit positions. The obstruction is two disjoint supports: a full p²-fiber can shift by p while a non-full progression retains its top conductor. This is the same kind of lost coherence as a trace transfer versus a mixed word, rather than the same theorem. [Proof and replay](https://github.com/eliottcassidy2000/each-problem/commit/731893dfcd32f17c2e9b647a715cded63e137abf).
+
+Adjacent actual finite-field geometry: [Paley translation-Frobenius](https://github.com/eliottcassidy2000/each-problem/commit/95a8513bb005584f80c75bbc08f2bb2f72538cab) retains additive labels; the twisted zeta code reconstructs otherwise hidden signs. [Fixed unsigned translation label bank](https://github.com/eliottcassidy2000/each-problem/commit/1752d7395e9e3130fa5408b82e3305207a049f04) has exact expected collision count under sampling without replacement. Neither finite structure provides the missing aperture-to-Lonely Runner or global Langlands occurrence theorem.
