@@ -1,0 +1,3 @@
+# Integer interpolation lock at the negative root
+
+[Fixed-deficit theorem](https://github.com/eliottcassidy2000/each-problem/commit/3d8a8f56794829ed0ea2dbeec06872b31475da85). For each fixed degree s, the minimum nonzero L1 norm of (1−x)^d Q(x) with integer deg Q≤s is eventually attained only at Q=±(1+x)^s. Walsh character orthogonality bounds the candidate by 2^(d+s)/sqrt(C(d+s,s)). Sampling a unit-circle arc of width 1/sqrt(d) near −1 and interpolating makes every integer Taylor coefficient below degree s smaller than one; those coefficients must vanish. The sharp asymptotic half-norm is 2^(d+s−1)d^(−s/2)E|He_s(Z)|. This resolves fixed deficits in the saturated ordered-triangle one-singleton gap bank, not growing deficits or full induced decks.
