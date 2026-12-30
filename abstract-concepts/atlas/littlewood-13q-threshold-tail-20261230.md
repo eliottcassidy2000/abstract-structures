@@ -1,0 +1,3 @@
+# (1,3,q) threshold curve
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/c1b4a0bcde4b4c50b7d0df5194c0ae7ee39033ed). Safe 1,3 window comprises central interval and two wings for h≤1/4; integrate periodic q indicator by clipped floor primitive. Odd q: unique t=1/2 maximum 1/2, all bind, terminal slope 2/q. Even q≥4: max q/(2(q+3)), two reflected phases t=1/2±1/[2(q+3)], binding 3 and q; terminal slope 2(q+3)/(3q). AP q=2 extremizers on zero-measure wings. No unrestricted triple assertion.
