@@ -1,0 +1,3 @@
+# Integer spectral residual budget
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/afaded59fa98d3f1929e2b30afed07ed89473d01). Exact marked spectral projectors give nonnegative diagonal weights; ceiling their measured sums gives a minimal multiplicity bank. At k missing vertices the residual pair slots are <k/2; the first D even moments then recover the D residual frequencies by Newton identities. At four missing sites one universal trace moment suffices. This is independent of vertex transitivity; compare the hidden seven-block witness.
