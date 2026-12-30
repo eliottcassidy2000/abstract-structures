@@ -1,0 +1,3 @@
+# Polygon rim/diagonal cycle extension
+
+Cycle restriction to diagonals omits exactly one rim bit: 0→F2·rim→Z→diagonal coordinates→0. Odd n admits full dihedral splitting by short rim arcs; even n fails through diameters. Every subgroup splits exactly when it lacks half-turns and vertex-axis reflections; if split, the number of sections is 2^#diagonal-orbits. Cut restriction instead gives even-parity rim words. This is an exact marked analogue of the midpoint symmetry obstruction in spherical refinement. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/2cfd9098193d44711b5b75641450824eae82ea7a).
