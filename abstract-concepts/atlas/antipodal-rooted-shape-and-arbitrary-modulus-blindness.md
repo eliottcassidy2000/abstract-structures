@@ -1,0 +1,7 @@
+# Antipodal rooted shapes survive arbitrary denominator loading
+
+[Proof and exact replay](https://github.com/eliottcassidy2000/each-problem/commit/a696d0573271162a05bc8fef3ca54126fb2a73dd); [archived source S551](https://github.com/eliottcassidy2000/math/commit/60498f8e01937042f084066dcf8db0985716167c).
+
+A strict circular half-turn tournament is a switched total order: reduce positions modulo one half and retain the half-turn bit. For any named observer and n≥5, the entire shape has a primitive integral strict safe realization at a common denominator q=4n ceil(n/(2(n−4))), using v_i=4k+i+(q/2)b_i. The same pattern survives arbitrary denominator exclusion by lifting one speed to a multiple of LCM(2..Q) at a new sufficiently fine prime p; lift a second to 1 modulo the first. The first witness denominator can therefore tend to infinity while every marked arrow stays fixed. The source's near-regular slice is a sample property, not structural exclusion after allowing all speed banks.
+
+Related: [finite Cayley sign words](https://github.com/eliottcassidy2000/each-problem/commit/8cf9a169b0608163f30c5bcf6f6e8333d4b89cbf), [round path-chain contraction](https://github.com/eliottcassidy2000/each-problem/commit/f2b0f83c0d5cc9a2872377b75e9286cdf43dc6b8). The transfer is from signed actual order to affine residue lifting, and fails as a detector of smallest witness denominator. Does not prove loneliness of arbitrary prescribed speeds, nor a finite witness bank.
