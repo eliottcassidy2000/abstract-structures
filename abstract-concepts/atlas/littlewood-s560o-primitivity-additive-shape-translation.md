@@ -1,0 +1,3 @@
+# Additive shape and translated metric clearance
+
+For fixed pattern W_0 with diameter W, difference gcd d and primitive translation a, large a gives exact clearance1/2−W/[2d(2a+W)] if d odd, and1/2 if d even. Bezout forces contenders into d-anchored no-wrap strips. Wheel shifts preserve full sum-pair multiplicities and divisor bits yet change clearance dramatically; minimal restricted sumset plus maximal sieve coverage does not imply a floor. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/729ea9d441c7f96306e74f5a4638ddad84801a4d).
