@@ -1,0 +1,3 @@
+# All-owner gap race
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/0a520f7d94b74928cf8410a79a4176038200d9d1). In wrap cell with floor labels f_i, safe interval [max(f_i+h)/v_i,min(f_j+1−h)/v_j]. Cell maximum H=min_ij (v_i(f_j+1)−v_j f_i)/(v_i+v_j); maximizing phase (f_i+f_j+1)/(v_i+v_j), all ties Cartesian owner bank. Safe mass max(0, lower envelope of affine pair lengths); terminal slope minimum reciprocal sum over active pairs; global terminal slope sums winning cells. Exact closed witness criterion for fixed speeds, not all-speed proof.
