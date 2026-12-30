@@ -1,0 +1,3 @@
+# Prime gear as signed doubling cycle cover
+
+For 2n<p<3n a runner's forbidden signed times are two successive labels x,2x, where x is its signed inverse speed. Thus obstruction is vertex cover in cycles of multiplication by2 on Fp*/±1. Minimum cover charges each odd orbit separately; independent-set polynomial and Stirling surjections count all named banks. A finite exact link to cycle covering rather than a claim of an arbitrary covering-system theorem. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/main/lonely-runner/prime-gear-double-cover-cycle-polynomial-littlewood.md).
