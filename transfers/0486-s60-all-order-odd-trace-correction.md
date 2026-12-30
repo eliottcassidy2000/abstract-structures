@@ -1,0 +1,3 @@
+# 486 — rank-one marked runs in all odd traces
+
+[Source S60](https://github.com/eliottcassidy2000/math/commit/aef7d8714390088e3cdee60d4bee57832fe8e1e0) · [proof](https://github.com/eliottcassidy2000/each-problem/commit/43d7944a1a8c10789bb3daa28953354bb5e804d3). Write centered adjacency C=(J+B)/2. Marking one occurrence of J in a closed expansion yields k/ell times a sum of products of actual open skew-walk moments. This gives every odd trace without spectra. In regularity every positive-length skew moment vanishes, leaving the all-J term. At seventh order the new Krylov moment ||B³1||² and nonlinear score square occur.
