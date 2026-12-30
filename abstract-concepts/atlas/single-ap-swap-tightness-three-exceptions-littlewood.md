@@ -1,0 +1,3 @@
+# Full one-swap equality classification
+
+[Archive S612](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L68975-L68980). [Reviewed complete classification](https://github.com/eliottcassidy2000/proven-conjectures/commit/9cba9275d1a4f2f4c18b972a6f59d397f6a8869a). High deletions tight exactly in multiplier prime-cover class; low deletions tight exactly at (n,a,b)=(3,1,4),(5,2,7),(6,2,9). Comparing named unit endpoints forces a|2b; the surviving integer seam budget forces a=2 except degenerate a1. This is a complete restricted-family classification beyond the archive's n14 lattice.
