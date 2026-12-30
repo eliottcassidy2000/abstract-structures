@@ -1,0 +1,5 @@
+# Antipodal interval pairing as fractional matching
+
+An antipodal event order identifies each elementary interval with its opposite. Original-point gaps become graph vertices and paired intervals become edges. For n points the graph is an odd cycle with attached leaves. The sharp normalized minimax gap is the reciprocal of twice its fractional matching number. Marking which cycle sites bear leaves reduces this to integral path matchings, with an alternating odd cycle as the only attained lower endpoint. A larger Hamilton path count need not imply a better gap capacity: at n=9, H=2715 gives 1/8, H=2721 gives 1/6.
+
+Source [S26](https://github.com/eliottcassidy2000/math/commit/941832a281a5fa23be5cf3a3cf67bb86e88ac06c); [proof](https://github.com/eliottcassidy2000/each-problem/commit/a04db8891f28fb68bfb4f396e3b320db8ef3c6ce). Analogy: [named secant Hermite constraint compression](https://github.com/eliottcassidy2000/each-problem/commit/ebb37f8d7903351d89b7ae2c468868576a1b74ae). No unrestricted Lonely Runner claim.
