@@ -1,0 +1,3 @@
+# Multi-swap two-line retained safe-box chart
+
+[Archive S568](https://github.com/eliottcassidy2000/math/commit/60366681dc79b2490ad0bfa3745f524eabc36bee), [reviewed exact compiler](https://github.com/eliottcassidy2000/proven-conjectures/commit/263bc38a6d58febcc2f279f328858a4dff3f9068). Every candidate time is either the AP regular n-gon grid or a missing-speed cylinder. Nonunit gcd g forces all g multiples of reduced denominator to be deleted. Retained distance envelope is exactly min of two affine lines from least/largest residue and marked extremal speed. Two periods of new-runner gcd clock suffice to certify each chart; primitive ratios may remain large. This is exact threshold decision for given multi-swap, not full LRC.
