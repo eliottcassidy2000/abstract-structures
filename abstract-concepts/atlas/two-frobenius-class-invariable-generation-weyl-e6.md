@@ -1,0 +1,7 @@
+# Two-class Frobenius forcing as an invariable-generation detector
+
+[Proof and two independent exact replays](https://github.com/eliottcassidy2000/each-problem/commit/bf55928df5df4daffd9b7b710f494457e8abea5f).
+
+W(E6) acts faithfully on the 27 cubic-surface lines. Cycle types 9+9+9 and 2+5+5+5+10 each determine a single conjugacy class. Any pair of representatives generates W(E6), independent of relative labelling. Enumerate centralizer orbits of the second class after fixing the first (576), using a five-line ordered base to certify full subgroup order. Thus two good-prime line-scheme residue degree multisets force the full line group, optimally among pure class-only tests. Relative labelling is the hidden state; centralizer conjugation is the exact physical quotient. 
+
+Cross-links: [two-row graph-line local selection](https://github.com/eliottcassidy2000/each-problem/commit/e322afb3019407da34e22505e3de523a70f5e355), [Astra geometric monodromy](https://github.com/elliotglazer/astra-6-3-math/blob/ac3fe6a13173d0ddde1ccba7588583a0d5f36a86/cubic-surfaces/manuscript/cubic-surfaces.tex), [finite incidence covering menus](https://github.com/eliottcassidy2000/math/commit/d54729fd335b37bc2914cec7dbd304c50e14aa64). The finite-group theorem alone does not give effective geometrically connected reduction cutoffs, positive rational-point witness height, or unrestricted PR correctness.
