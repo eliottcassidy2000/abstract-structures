@@ -1,0 +1,3 @@
+# Marked local maxima versus global witness
+
+[Proof and exact replay](https://github.com/eliottcassidy2000/each-problem/commit/54292781234c743a6fb4a2c2254b64cda743a4e9). At n>=4, d=n−1, q=nd+1, the marked phase t=n/q maps the bad slots to the pairs jd,jd+1, j=1..d. This produces an exact Ferrers band of d(d−1) safe nonzero sites. Keeping speed 1 and nd fixes opposite slopes; independently replacing k by nk for k=2..n−2 gives 2^(n−3) covering boards sharing one strict local maximum. The global extremum is a different invariant. Exact open-interval intersection on 32766 boards through n=17 finds equality only for the untouched core. No universal covering classification follows.
