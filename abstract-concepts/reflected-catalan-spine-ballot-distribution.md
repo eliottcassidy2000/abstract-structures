@@ -1,0 +1,3 @@
+# Mirror-stabilized Catalan trees have a ballot spine
+
+In the literal plane-tree encoding of sharp quadratic Gaussian spectra, complex conjugation reflects child order; the fixed nonroot vertices form a central spine. The count of mirror-fixed trees of size n and fixed spine k is the ballot number (k+1)/(n+1) binom(n+1,(n-k)/2). The tail telescopes to a binomial ratio, exact finite moments follow, and the spine divided by sqrt(n) tends to Rayleigh. [Proof and replay](https://github.com/eliottcassidy2000/each-problem/commit/1172dc7a01d828cb88d80ce2e7fb832613ce74b9). This is a geometric reflection correspondence, not merely a Catalan numerical coincidence.
