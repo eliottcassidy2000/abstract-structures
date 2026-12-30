@@ -1,0 +1,3 @@
+# Summand-pinch divisor fibers and unit monodromy
+
+For numerator m/C with g=gcd(m,C),d=C/g, distinct sum-pairs have radius multiplicities floor((g−1)/2) at0, g for each interior positive r/d, floor(g/2) at1/2 if d even. Primitive numerator acts by unit permutations on ±a; orbit reduced-denominator s|C,s≥3 has φ(s)/2 labels. Uniform unit average projection rank is number of such divisors. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/afa5e2e7a696b3d9a0d5dec1448714788d3da124).
