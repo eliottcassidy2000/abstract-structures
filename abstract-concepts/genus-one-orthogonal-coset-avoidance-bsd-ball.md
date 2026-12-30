@@ -1,0 +1,5 @@
+# Orthogonal coset avoidance
+
+Carrier: free Mordell–Weil lattice and a marked rational image coset. Mark: independent short vectors or covering radius, the annihilator q of the isogeny kernel, and the number b of excluded geometric points. Move: nearest-plane branching along Gram–Schmidt axes or Voronoi-volume counting. Read: at least ∏m_i distinct vectors of squared norm ≤q²Σ m_i²||e_i*||²/4; alternatively b+1 distinct coset points within qμ+q((b+1)V/v_r)^(1/r). Defect: rank times a worst height gap can be avoided; actual integral duplication telescoping contributes one-third of the one-step log error, producing a single power of the resultant-free coefficient factor in the optimized squared radius. Composition: a finite genus-one covering transports the distinct image values to disjoint rational fibers. Scope: conditional numerical BSD for the target elliptic curve, with the geometric map supplied; does not solve arbitrary cubic rational solubility.
+
+[Proof, exact radius and comparison](https://github.com/eliottcassidy2000/each-problem/commit/321b18dd84cba99ad3e280f702d2c8b8ef2c4cab).
