@@ -1,0 +1,3 @@
+# Pfaffian extremality transports to centered log determinants
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/ed43bb342f270218ac878840d4e408ffba9172b6). Coefficientwise Pfaffian minima give the carousel's exact minimum determinant and maximum closed-walk log; AM-GM gives the flat DRT opposite bound. A uniform geometric tail turns the all-length inequality into the archived finite truncation sign. This is a spectral aggregate, not Hamilton or simple-cycle counting.
