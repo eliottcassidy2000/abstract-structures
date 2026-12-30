@@ -1,0 +1,5 @@
+# Petersen polar incidence recovers a five-site trace form
+
+Carrier: generic smooth cubic surface. Mark: ten rank-two polar directions, including collinear triples. Move: recover five maximum star cliques in the line graph of K5 (Petersen complement); span each complementary six-edge set to recover its plane. Read: quintic étale algebra and trace-zero cubic coefficient form. Defect: 10-point Galois transitivity does not imply a 10-cycle; only seven S5 pair cycle types occur. Composition: pass to a prime-to-three Sylow fixed field, where the algebra splits or becomes K² × cyclic cubic field; the mixed trace terms remain. Scope: pentahedral open, not a uniform arithmetic seed.
+
+[Proof and compiler](https://github.com/eliottcassidy2000/each-problem/commit/01d217c4a44d2f87dd83294d6859482630ad1357).
