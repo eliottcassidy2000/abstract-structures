@@ -1,0 +1,3 @@
+# Dual flag Möbius spectrum of additive phase quotients
+
+For marked K<=G finite abelian, all feasible minimal-or-larger additive phase types are precisely the conjugate partitions between the marked and ambient socle-height flags, coordinate by coordinate. A top/socle matching proves sufficiency; dual subspace Möbius inversion reduces exact counts of quotient kernels of every type to a Gaussian-binomial sum over flag dimension profiles. [Complete proof and replay](https://github.com/eliottcassidy2000/each-problem/commit/efa44592a9712825bbe91450e06a7ab48e22e049). The minimum phase theorem is the lower endpoint; the original set-chart cost is only |K|.
