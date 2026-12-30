@@ -1,0 +1,7 @@
+# Selfdual spinor presentation: multiplicity polarity and degree-intersection obstruction
+
+[Canonical proof](https://github.com/eliottcassidy2000/each-problem/commit/432a055b8c92c89f01eddfaf030939a8780cfe52). For a rank-one reflexive selfdual cokernel on a smooth quadric, the two dual spinor resolutions have unique lifts because Hom(Sigma,O)=Ext^1(Sigma,O)=0. A constant multiplicity isomorphism T and its transpose induce the same sheaf endomorphism up to scalar. Odd multiplicity excludes an invertible alternating T, forcing a symmetric form. The kernel then becomes a Lagrangian in the symplectic spinor tensor. This produces a projected cubic Pfaffian and an anisotropy test by symplectic reduction.
+
+A separate index obstruction: the same Brauer class is realized by actual degree-four and degree-six CSAs, so its index divides two, not merely its exponent. Compare [the correlated star Lagrangian multiplicity register](https://github.com/eliottcassidy2000/math/blob/6f45613c38976837b0177edb457e7579e2e0d583/research/gauss-star-u-monic-correlated-constant-twist-exact-lagrangian-count.md) and [group-order index audit](https://github.com/eliottcassidy2000/math/blob/6f45613c38976837b0177edb457e7579e2e0d583/04-computation/experiments/tc_fibres_n12_20261027/audit_thm4812/REPORT.md).
+
+Boundary: neither a quaternion obstruction nor a Pfaffian on the projected quadric supplies a rational point on the original cubic; the full cubic extension requires additional data.
