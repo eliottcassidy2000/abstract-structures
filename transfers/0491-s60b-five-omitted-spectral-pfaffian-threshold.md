@@ -1,0 +1,3 @@
+# Joint spectral rank and odd Pfaffian completion
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/0b400a12f8371e03a25ab800157c4712bf4b9b46). A full compressed resolvent retains ranks of projected marked vectors, so five omitted sites leave at most four invisible dimensions. At four invisible dimensions the hidden space is exactly sum-zero on a regular five-carousel. For singleton observations on a simple parent or a fully hidden block, the residual factor x⁴+10x²+5 is fixed even against a repeated-spectrum competitor by the odd Pfaffian square ratio. This is an actual joint-read vs scalar-read separation.
