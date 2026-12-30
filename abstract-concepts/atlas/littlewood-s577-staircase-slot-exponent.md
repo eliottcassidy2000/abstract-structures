@@ -1,0 +1,3 @@
+# Staircase slot exponent
+
+A ranked matching reversal creates disjoint high/low endpoint slots. With s extreme pairs per shore and k−2s free pairs, the exact construction has (s!)²s^{2(k−2s)} Hamilton paths. The scale s≈k/log k gives leading entropy 2k log k; scalar norm/Markov echoes cannot generate this growth with a fixed linear recurrence. Connects marked pair reversal, Ferrers staircase, independent slot words and support entropy. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/e1ca56934a3c6a8d348b7eb73b099dd4c08723c9).
