@@ -1,0 +1,7 @@
+# Median metric switch: universal classes, Johnson walls and linear dimension
+ 
+[Proof and independent audit](https://github.com/eliottcassidy2000/each-problem/commit/41c17aae9a52e1ea2b143bca2c0d9fe3f5c18e68); [Oracle S23 source](https://github.com/eliottcassidy2000/math/commit/d2c9a5cc0a84a2feb8f2939264c8759218742f7a).
+ 
+Exact upper-median comparator: at distinct distances precisely k=floor(binomial(n,2)/2) arcs reverse against a fixed base order. Every k-subset occurs. Every tournament admits such a base by adjacent swaps between an order and its reverse. A concrete Euclidean ordinal lift is D=W+λ(J−I) with λ largest eigenvalue of PWP on 1⊥, which realizes every strict ranking in n−2 dimensions (the general distance-order result is known). Fixed-base generic median walls are exactly Johnson adjacency; the equality wall has k−1 flips. This is not the unlabeled metagraph or simultaneous-wall rule. Warren count shows d=o(n) realizes only 2^o(n²) labelled graphs even after choosing base orders; worst-case dimension is linear. Exact scalar ranking is transitive, but the source's EPS tolerance allows precisely the three-point short-gap cycles described in the proof.
+ 
+Cross-link [two-class Weyl detector](https://github.com/eliottcassidy2000/proven-conjectures/commit/7ca6ba1620895f2065ca0f37b02521ede86dd887): small register can determine a structured Galois group; unconstrained metric-switch masks require high dimension. The explicit Johnson graph keeps named arc changes before quotienting.
