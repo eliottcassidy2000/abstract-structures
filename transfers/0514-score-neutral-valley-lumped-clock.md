@@ -1,0 +1,3 @@
+# Score-neutral valley and lumped hitting clock
+
+A directed triangle reversal leaves every named score unchanged. On regular seven-site tournaments the Hamilton path count has a literal three-state quotient under uniform triangle flips: 189→171, 175→175 or171, 171→189,175,171. The suboptimal plateau needs a fall of 4, then a two-switch route to global. The killed hitting time means 12 and 10. This is a strongly lumpable marked-move quotient, not a general theorem about single arc flips. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/76b4079cbf96fc3dfc8afd97e9e8155bb57d02fc), [S67j](https://github.com/eliottcassidy2000/math/commit/e7c1201b4e6ed4b79a97f531a800fcb29a51cbec).
