@@ -1,0 +1,3 @@
+# Matching flip cube and score-level forest
+
+For each matching arc, its two endpoints have baseline degrees with that arc omitted. The resulting multigraph on degree values converts bit settings into selected-endpoint indegrees. Its forest count equals the number of distinct sorted score histograms, via integral zonotope deletion-contraction. All bits recover exactly iff the multigraph is a forest. An explicit transitive cross-frame and long matching builds 2^floor(n/2) score-separated nonisomorphic completions every n>=4. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/a5a626017638761ea983496d8ceeea9783ae0f83).
