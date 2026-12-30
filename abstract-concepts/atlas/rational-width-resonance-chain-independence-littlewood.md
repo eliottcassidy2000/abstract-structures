@@ -1,0 +1,3 @@
+# Rational-width resonance chain
+
+[Archive S605](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L68939-L68944); [reviewed proof](https://github.com/eliottcassidy2000/proven-conjectures/commit/50ca49e7390b53e5b8a3f0f2899e69761384f932). At common rational width r/Q, all zero-shift pair covariances vanish iff the prime valuations at every p|Q form the same strictly ordered chain with gaps at least v_p(Q). This exact pair read forces even all shifted full-mask independence by sequential grid averaging. The shift covariance is a Bernoulli-polynomial seam with sharp interval-overlap extrema. Links rational phase fences, CRT/valuation towers and exact versus approximate independent named masks.
