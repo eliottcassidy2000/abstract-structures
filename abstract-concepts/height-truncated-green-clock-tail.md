@@ -1,0 +1,3 @@
+# Height-truncated Green clock tail
+
+When a killed recurrent mark has bounded occupation Green function and the sum of physical holding charges below height H is O(H), stop at H rather than truncate by time. A gambler's-ruin charge O(1/H) and stopped physical cost O(H) give O(1/H+H/N), hence O(N^-1/2). This needs only finite expected number of initiated excursions, not independent lengths or exponential excursion-count tails. The [sharp sparse-minus joining tail](https://github.com/eliottcassidy2000/each-problem/commit/ee8af5662415779091513011c961ef87b672ea5e) uses the exact 2-adic valuation sum, which eliminates an otherwise spurious logarithmic factor. Matching lower bound comes from the embedded walk. This is a Haar clock theorem, not pointwise Collatz descent.
