@@ -1,0 +1,3 @@
+# Mixed-parity substitution determinant
+
+An even skew module has invertible skew block and zero rank-one charge 1ᵀ(J+S)^−1 1, so Schur elimination removes it transparently. An odd module has a one-dimensional skew kernel normalized by sum 1; congruence retains one coarse address. Thus D(B[H_i])=D(B[odd modules]) ∏D(H_i). This is a named parity projection, not a count of Hamilton paths. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/bc4834ab1d303f63008d4423b71263f46a835804), [source](https://github.com/eliottcassidy2000/math/commit/b84afeba39c2e1176522ec348463ce1393e2ee13).
