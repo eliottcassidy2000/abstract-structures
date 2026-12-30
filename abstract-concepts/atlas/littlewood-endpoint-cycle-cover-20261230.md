@@ -1,0 +1,3 @@
+# Marked endpoint-cycle cover
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/9c3ebebb0e5d7c9f20271ec3da74454ba6ab4912). Proper circular arcs: edge means next lifted start lies inside (or on the boundary of) current arc, and next right endpoint advances. Full circular cover iff directed cycle; shortest/cheapest cycle equals smallest/cheapest cover with nonnegative per-arc weights. Open vs closed edges preserve isolated threshold witnesses. Directed girth can be arbitrarily large despite no triangular wedges. Do not complete the sparse graph to a tournament. A given LRC speed bank has a finite cycle test; no all-speed theorem. Related S548 directed weighted peeling chronology and S549 conditional-clearance wedge debt.
