@@ -1,0 +1,5 @@
+# Weighted unit-cylinder block norm
+
+Carrier: actual intermediate inverse residues modulo powers of an odd multiplier. Mark: the geometric valuation cost, and whether a predecessor remains a unit. Move: concatenate blocks with a common moving terminal state; the supremum generating norm is submultiplicative. Read: an upward-rounded nine-step norm over 39,366 ternary unit states is below 5.11 at t=.69. Combine it with the inverse endpoint window and recursive prefix excess bound to prove an all-depth exponent .285. A terminal inverse root is permitted to be nonunit; that last step is paid separately. This sharpens the suffix count without a deterministic height argument.
+
+[Proof and integer replay](https://github.com/eliottcassidy2000/each-problem/commit/6d302a05e9b072eb55f29da03d8f0b24991825e8).
