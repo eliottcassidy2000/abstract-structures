@@ -1,0 +1,3 @@
+# Pinned half-cap guard and divisor tariff
+
+[Reviewed proof](https://github.com/eliottcassidy2000/proven-conjectures/commit/eb380ec5b1910e104bf8c26aada98ce3791a47b9). For each reduced denominator d of a normalized endpoint nt, retain the largest adjacent safe-component width H_d. A multiplier w passes every individual pinned-half-cap guard iff w≤1/(n² H_d) for each d|w. This summarizes all pin constraints as exact divisor tariffs. Folding upper/lower side regions can beat separate-cell budgets, but their aggregate capacities and positive overlap obstruction are already implied by the individual half-width checks. No independent cut remains here; unpinned center placements and their CRT correlations are the residual.
