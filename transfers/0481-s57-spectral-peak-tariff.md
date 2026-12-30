@@ -1,0 +1,3 @@
+# 481 — antipodal weighted Hamming chart
+
+[Historical S57](https://github.com/eliottcassidy2000/math/commit/11f2dd247d88f6cf32811868cdae25e16e9c97ff) · [proof](https://github.com/eliottcassidy2000/each-problem/commit/7c23affb43c18030eb55277e9d576a74b1153e6c). For each unit Fourier character, the signed choice cube has a unique maximizing antipodal orientation up to overall sign. Diagnosis at exact Hamming radius k costs the sum of the k smallest positive sine weights. This is a literal weighted-distance geometry and not a trace-to-H inference. Composite modulus nonunit frequencies have strictly smaller spectral ceilings. The first two distinct conjugate-pair magnitudes of the interval have asymptotic ratio 3, not infinity.
