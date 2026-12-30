@@ -1,0 +1,3 @@
+# Integer-ratio fiber parity
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/a79a2dcad0f505a58b0177cda837b3896b3a67d1). Coprime a,b and integer r≥2: M(a,b,rb)=|S_r|/2 if b even; otherwise |S_r|/2+χ4(b)[M(a,1,r)−|S_r|/2]/b. Literal b-preimage sign sum kills even b, preserves one signed rescaled bit for odd b. For ratio 3 exact δ mod12 correction; all integer-ratio pairs with primitive base b≥2 have M≥1/18, unique equality {1,3,9}. Ratio three base1 has AP zero and 1/24 additive case, all other distinct rows at least1/18. Does not settle arbitrary ratio pairs with b=1 or unrestricted triples.
