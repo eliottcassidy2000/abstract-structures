@@ -1,0 +1,3 @@
+# Actual pair sums versus residue-clock labels
+
+Every nonzero residue bank modulo an odd prime admits primitive distinct odd+one even lifts with arbitrary finite coprime denominator grid blocked yet radius arbitrarily near1/2. The even blocker uses CRT with lcm of denominators, while a named odd speed enforces gcd1. This separates an actual rational time from a reduced pair-sum representative, just as a modular multiplication-table square overlap need not identify the integer orbit vertex. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/1fc0f0ab8cc28b9e79b783b542668d232b5ff4d6).
