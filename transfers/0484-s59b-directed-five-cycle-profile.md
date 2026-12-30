@@ -1,0 +1,3 @@
+# 484 — directed pair incidence versus support incidence
+
+[Source S59b](https://github.com/eliottcassidy2000/math/commit/8dd609fc4225d291f371cfa02ae3ceaca4bdae00) · [proof](https://github.com/eliottcassidy2000/each-problem/commit/f5614b131611e40bac9eb68c074ea81919322c42). Two marked vertices split a closed walk into two paths. At length five the positive trace expression counts cycles exactly, since repeats require length≥6. Its bounded-composition formula is cubic in cyclic distance, while occurrence of any cycle on a support is linear. The extra winding has exactly one flat step.
