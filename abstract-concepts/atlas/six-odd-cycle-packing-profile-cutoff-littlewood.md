@@ -1,0 +1,3 @@
+# Low odd-cycle packing profile cutoff
+
+[Archive S616](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L68998-L69003); [reviewed all-order profile](https://github.com/eliottcassidy2000/proven-conjectures/commit/ff5cc136eccce8793ea94b3517a8d82a83b134e3). Elementary strong deletion builds n−2 triangles and all odd lengths, giving n≤floor((2k+8)/3) for strong α1≤k. At k6 only six strong packing factors survive, and α2∈{0,1,5,8,9,12,13,14,15} globally. This closes the archived 6 cycles/2 disjoint pairs forcing question, beyond previously known H21 exclusion. Ordered SCC products give a general finite coefficient-budget compiler.
