@@ -1,0 +1,3 @@
+# Cyclic twisted-swap orbit graph
+
+A half-turn chart is a binary word with complementary opposite half. Generic antipodal walls swap neighboring unequal bits; at the boundary, equal endpoint bits flip. Two parity components are joined under one-slot rotation. The vertex quotient is odd-run necklaces and the action on indexed edges is free for m≥3, hence 2^(m−3) edge orbits. Odd m is loop-free: even rotations preserve parity-slot mass while an antipodal swap changes it by two. For a regular carousel on 2k+1 points, the exact distance to transitive in the geometric quotient is k(k+1)/2 from score l1 lower bound and marked arc shrinking. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/5ea382b38e2f839a4eba9d03da3276ee3a062e3f).
