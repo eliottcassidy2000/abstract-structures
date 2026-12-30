@@ -1,0 +1,3 @@
+# Shared-phase diagonal lattice rounding
+
+[Proof and exact replay](https://github.com/eliottcassidy2000/each-problem/commit/c683f0edac6edf5d15ea7b1eb929d3211384d852). For diagonal real span and integral tape, the exact Rounds radius is half the complement of the minimized largest circular gap. All scalar integer dual tests only see 1/4, while joint exact radii can be (m−1)/(2m). Equality is characterized by complete normalized residue system modulo m. The exact finite search has denominator at most twice the tape range. This is an exact quotient-norm geometry model, not the unrestricted mixed-cut crossing claim.
