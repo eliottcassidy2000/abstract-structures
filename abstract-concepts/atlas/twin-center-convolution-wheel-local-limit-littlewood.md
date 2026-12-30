@@ -1,0 +1,3 @@
+# Twin-center convolution: local support versus global additive coverage
+
+The two twin signs share one center set A. For m≥2, lower/lower and mixed sums are equivalent to m∈A+A, upper/upper has additional rescue m∈A using the prime 3. Therefore exact exception clusters are either full triples or leading pairs. For p≥5 the local pair count is p−2 at 0, p−3 at ±2·6⁻¹, p−4 otherwise; CRT preserves positive support in all residue classes, so a finite wheel cannot by itself explain global convolution holes. [Proof and exact replay through 1,200,002](https://github.com/eliottcassidy2000/each-problem/commit/5e6d4f7c02028ae3c61dbeb3dbef39af3501357b).
