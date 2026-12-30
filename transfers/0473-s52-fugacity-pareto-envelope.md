@@ -1,0 +1,2 @@
+# Fugacity envelope versus Pareto front
+[Public proof](https://github.com/eliottcassidy2000/each-problem/commit/b9ddf1c68ae6e7389d531c42017c57a1aaf69bf4): on seven vertices, one Pareto-undominated cycle-packing pair is never optimal at any positive fugacity. The two supported endpoints cross at λ=3.
