@@ -1,0 +1,3 @@
+# Commuting wall square and first-shell source
+
+In the binary antipodal chart half-word 010…0, an internal swap and the disjoint seam flip commute; their four odd-run necklaces are (1,1,m−2),(1,2,m−3),(2,1,m−3),(1,1,1,1,m−4). These are distinct and nontransitive for all m≥6, so the simple geometric menu minus the transitive leaf always contains a square. Actual finite positive speed clocks nevertheless always bunch at the start: first transitive chamber t∈(0,1/(2D)), exact early observer source iff 2D<n v_min (boundary iff ≤). This distinguishes topology from fixed-bank arithmetic. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/cee1b37df6c6bb5819ebd24e68748671258a92dd).
