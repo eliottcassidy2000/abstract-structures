@@ -1,0 +1,3 @@
+# Dyadic resonance-debt counterexample
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/2d96a5fc4427d6b083ac773806c856ba413e532f). n=2^k, speeds1,2,...,2^(n−2) as powers of2: safe mass exact binary-word count avoiding k consecutive equal digits. At n16 count71780/2^18>2 independent credit. Marked run-start inclusion-exclusion gives mass→e^−1, credit→e^−2, absolute debt/credit→e−1>1. NonAP zero measure examples n5 {1,3,4,7}, n6 {1,3,4,5,9}, closed wall witnesses verified. Distinguish signed destructive interference from absolute deviation. HYP-2009 false, general LRC not refuted.
