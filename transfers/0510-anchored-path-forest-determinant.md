@@ -1,0 +1,3 @@
+# Anchored path forest determinant
+
+The Fourier conjugacy pair of the odd interval tournament is the inverse rooted-path Laplacian Q^{-1}. The half determinant det(Q+tI) is exactly the forest polynomial Σ binom(m+k,2k)t^k, where k named root contacts cut the path into k+1 intervals. The full determinant is (1+m²t) times its square. This is a realization transfer preserving every weighted coefficient, not just the Fibonacci evaluation at 1. See [proof](https://github.com/eliottcassidy2000/each-problem/commit/f8454d34ba1a3aa98cdf9ea207ad1d9770a2b04c) and [S67f](https://github.com/eliottcassidy2000/math/commit/b828c0dfed84ee0c215daf221ffff75d62a9f52a).
