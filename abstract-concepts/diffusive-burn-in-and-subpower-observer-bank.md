@@ -1,0 +1,3 @@
+# Diffusive burn-in of a drifting coordinate
+
+When an affine process has exponential deterministic-time contraction of a fractional offset but its recurrent mark has second-moment growth at most one per step, burn in the offset for O(log initial size) physical steps before applying the stopped-tail theorem. The gap debt is then only O(sqrt(log initial size)). The [exact shortcut theorem](https://github.com/eliottcassidy2000/each-problem/commit/9a77d71e3e6c2f307e36350e6c12b2f1246f0d3d) upgrades the growing residue bank from exp(o(sqrt(log X))) to X^{o(1)}, with full empirical total variation, no limiting basin distribution. A shift 2^N gives a literal N-step nonjoining barrier, so the distinction between time horizon and offset height remains essential.
