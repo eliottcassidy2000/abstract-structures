@@ -1,0 +1,3 @@
+# Additive-return triple measure gap
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/52bbb82770c8c027f33ac42c38fd9d27f762e605). At threshold 1/4 for coprime a,b, speeds a,b,a+b: safe domain in T² comprises two triangular patches; pushforward by bx−ay gives a triangular tent; sample at integer levels. Periodic B2 correction is entirely quarter-grid. Both odd equal/opposite mod4: (1+3/(ab))/16 or (1−1/(ab))/16. Even e with odd o: (1+1/(o(o+e)))/16 for e=0 mod4, (1−3/(o(o+e)))/16 for e=2 mod4. Unique primitive zero 1,2,3 and unique positive minimum 1/28 at 1,6,7. Exact additive family, not all triples. Related adjacent S552 and mod-8 S551; retains named geometric sides rather than raw tournament counts.
