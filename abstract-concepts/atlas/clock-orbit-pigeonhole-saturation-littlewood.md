@@ -1,0 +1,3 @@
+# Finite clock orbit saturation
+
+[Archive S606](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L68945-L68950). [Reviewed exact identity](https://github.com/eliottcassidy2000/proven-conjectures/commit/918b9375f42f1d107d0aabe6978630364ced9951). A q-fold marked orbit converts missing mass to q minus total forbidden multiplicity plus repeat excess. In the saturated prime-q case, one simultaneous pair collision within the surviving bank certifies positive mass. Above saturation the entire excess threshold matters. This is a physical pigeonhole and signed subset-pivot bridge; no universal nerve collapse or unrestricted LRC conclusion.
