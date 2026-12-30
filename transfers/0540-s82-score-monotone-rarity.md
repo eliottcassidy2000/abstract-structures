@@ -1,0 +1,3 @@
+# Conditional row exposure and Eulerian pairing lower bound
+
+[S82](https://github.com/eliottcassidy2000/math/commit/da4672e25abb97455c5a5b377f34229e178e25bd) → [proof](https://github.com/eliottcassidy2000/each-problem/commit/faf94132c0300f3626fb0cc435e7dd93d8b20a02). A marked Hamilton path fixes adjacent arcs, then sequential row exposure bounds the probability of a named score vector by C^n/sqrt(n!). Eulerian halfedge pairings supply a matching lower bound for the regular score vector after one dummy edge. This yields sharp annealed factorial rarity of score-monotone paths, not a quenched lower bound.
