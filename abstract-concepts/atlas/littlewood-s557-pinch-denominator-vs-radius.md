@@ -1,0 +1,3 @@
+# Pinch denominator versus radius
+
+A named opposite active pair constrains the reduced radius denominator but does not force the pair sum to be small. Pairwise coprime primitive banks can approach radius 1/2 while every pair sum exceeds an arbitrary threshold. At exact radius 1/n and reduced time u/q, all active speed gcds are q/n, making the phase denominator and radius denominator genuinely different registers. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/2fca301184933a05c7ef1477d6a1601ae6522b27).
