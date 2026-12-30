@@ -1,0 +1,3 @@
+# Dyadic prime bridge mass and owner law
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/a3f16459b6f022980042e0c59b3b2bc19dbc3f98). For coprime odd p,q, N=p+2^kq, threshold quarter safe mass is (1−3/(pN))/16 at k=1, (1+1/(pN))/16 for k≥2. Prime-distinct Lemoine branch minimum 3/52 at p=3,q=5; repeated p=q is scaled AP zero at k=1. Fixed-N total deficit 3/(16N) Σ1/p. Mod3 equality/opposition selects maximal-clearance binding type independently. S554 namespace mapping recorded with pinned mathematical identities. No prime representation existence or unrestricted runner claim.
