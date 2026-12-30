@@ -1,0 +1,3 @@
+# Self-converse odd round tournament score-span walk
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/b6638949a5589a620dea14f6be57cfd4f882c5c9), S578 archive. Canonical reflection-symmetric antipodal winner words at m=2r+1 correspond exactly to r-step binary walks from zero. The score span ≤2h iff the walk stays in [-h,h+1]. Exact span distribution is path-adjacency recurrence difference, stabilizer profile via Möbius on odd divisors preserving the half-window range. At m13 the 64 classes split 1,20,21,12,7,2,1 by even span. One transitive, 63 strong. The walk is intrinsic tournament combinatorics; an arithmetic realization still needs separate physical time data.
