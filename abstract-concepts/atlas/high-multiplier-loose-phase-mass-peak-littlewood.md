@@ -1,0 +1,3 @@
+# Above-floor phase mass and rational peak
+
+[Archive S613](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L68985-L68990); [reviewed measure theorem](https://github.com/eliottcassidy2000/proven-conjectures/commit/6287ee515bee4c7076b090c34295850fd20b4974). Exact high multiplier strict-safe mass via clipped periodic lengths, doubling piecewise-linear tail and uniform-mixture conditional excess. Even a=n−2 loose cases mass1/(3an), excess uniform on [0,1/(n(2n−1))]; peak distinct from geometric midpoint. Captures physical phase vs a bare lattice. No identification of UD exponent and Clausen constant.
