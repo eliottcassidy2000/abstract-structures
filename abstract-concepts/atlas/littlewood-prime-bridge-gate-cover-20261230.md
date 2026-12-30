@@ -1,0 +1,3 @@
+# Unit fan and disjoint prime bridge banks
+[Exact proof](https://github.com/eliottcassidy2000/each-problem/commit/70e479795f0799e0d8d39bff75e8dfe62535ba50).
+At a gate speed n with lower candidates v<n, positive endpoints indexed m reduce to vm=0 or -1 mod n. Units force inverse labels; nonunit rows with gcd p force a separate bank of multiples n/p. Prime-support disjointness gives full product of nonempty-subset polynomials. The additional divisor ledger forces the upper half literally and already pays every odd prime bank; only the half-gate remains when n even. This is an exact local cover, not a global Lonely Runner certificate. Compare the named divisor lattice and the phase-specific rather than scalar gcd register.
