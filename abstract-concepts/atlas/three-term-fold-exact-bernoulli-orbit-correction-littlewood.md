@@ -1,0 +1,3 @@
+# Three-term folded phase and exact Bernoulli arithmetic correction
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/ce661fbb69a3ec10e4fc9ae8c0e7137ab71d6b79). The independent-coordinate safe region for x,y,x+y consists of two triangles, area (1−3θ)^2; actual primitive arithmetic orbit (p t,q t) selects signed Fourier multiples (qk,−pk). Exact correction is a weighted periodic B2 combination, absolute≤1/(4pq). At θ1/14 the only distinct primitive folds escaping the usual negative penalty relative to all-independent are (1,2),(1,3),(1,4),(2,3). Arbitrary speed heights cannot replace reduced primitive ratio. Exact volume, not full maximin.
