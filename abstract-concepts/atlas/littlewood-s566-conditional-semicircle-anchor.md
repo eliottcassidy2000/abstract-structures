@@ -1,0 +1,3 @@
+# Conditional semicircle anchor occupancy
+
+For k independently uniform phases conditioned to avoid an observer's open forbidden arc, the strict runner tournament is strong or transitive, with no intermediate SCC. Its transitive probability is [1+2k(L−1/2)](1/2L)^k+(k−1)((L−1/2)/L)^k, using the unique marked clockwise anchor. The conditional phase law is not first-hit selection and not an arbitrary integer-speed subtorus. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/969c2f5b471979e762ff7c35ebef0c6ec0731b86).
