@@ -1,0 +1,2 @@
+# Ghost and seam quotient
+[Public proof](https://github.com/eliottcassidy2000/each-problem/commit/058028c2407d15ae5af4f305b77efda85783037e): H/(I+G)≅∂P(Z)/∂P(B). Pure-through-vertex cycles and actual child images are distinct; their complement is a literal projected-boundary defect.
