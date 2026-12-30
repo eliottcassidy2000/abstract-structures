@@ -1,0 +1,7 @@
+# Two-modulus handoff and exact worst completions
+ 
+[Proof and exact six-core table](https://github.com/eliottcassidy2000/each-problem/commit/c301bc2a166fa4a38a552f1ca286a5677262f99c); [S555](https://github.com/eliottcassidy2000/math/commit/cff22f81a37c375a499797b961abbb15aba4fe17).
+ 
+If no even speed is divisible by 2d, all even distances at unit numerators of denominator 2d are ≥1/d. Each odd speed excludes at most one antipodal unit pair. At equality of odds and unit pairs, odd d supplies a second grid: an odd multiple d blocks the d-grid but consumes no unit numerator on 2d. Thus r≤φ(2d)/2 works when d odd and strict inequality works always. This extends the [existing consecutive-core phase-cover criterion](https://github.com/eliottcassidy2000/each-problem/commit/1737bff9eca0047f30fa3094b628849986ea4857) beyond consecutive cores. Optimizing d for doubled AP lengths k=7..12 with 13 total speeds gives sharp arbitrary-height worst values 1/13,1/11,1/11,1/11,1/12,1/13. The endpoint plateaux k10..12 hold for every odd completion. General even-heavy potential tight/counterexample banks need named multiples 26 (e≥7), 22 (e≥8), 18 (e≥10), and others. This does not settle arbitrary cores.
+ 
+Related [nonunit-block atlas](https://github.com/eliottcassidy2000/abstract-structures/commit/6c47fd50de4c427e452869102be3dac417deb793) and [strong-fold counterfamily](https://github.com/eliottcassidy2000/proven-conjectures/commit/1e722b24869151ec9620fe0661719155beadccec) distinguish a true exact phase cover from an unjustified independent-parity average.
