@@ -1,0 +1,3 @@
+# Signed controller quotient
+
+Source: [S78](https://github.com/eliottcassidy2000/math/commit/6452ad8b92171158d8a769947d59168aabb8f42a). [Proof](https://github.com/eliottcassidy2000/each-problem/commit/f58e6d5606257c545ffab1947acf55f3fa2f2747). A fixed reversing involution compresses every pair-to-pair block into one controlling endpoint and a sign label. Along an ordered transversal each contact demands one Boolean value. Count by zero on inconsistent repeats and 2^f on free variables. The all-distinct demand layer is exactly the Hamilton path bank of the controller tournament; all-positive labels attain it sharply. The quotient retains marks, not the unrestricted isomorphism class.
