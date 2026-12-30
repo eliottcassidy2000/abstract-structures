@@ -1,0 +1,3 @@
+# Shared outer clock / marked inner ledger
+
+All relative observer frames generate the same Z-subgroup of speeds, hence identical Q-rank and reset horizon. Normalized wrap multiplicity is the sum of absolute label differences, minimized by medians. Distinct wrap events are a divisor union; endpoint events at 1/n are counted by Σ_d |S_d|φ(nd)/φ(n), S_d = union of inverse residues ±(w/d)^−1 mod n on eligible differences. This splits absolute periodicity, grid size, and actual occupied sites. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/9ef1007dafed0207a6dac31b718e7c95c7557553).
