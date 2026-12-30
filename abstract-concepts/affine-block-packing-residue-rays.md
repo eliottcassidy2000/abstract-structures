@@ -1,0 +1,5 @@
+# Affine block packing residue rays
+
+Additive witness matching in a periodic stream produces a continuous tariff bound, but an actual clock needs disjoint labeled ingredient and target ranges. For the restricted two-lane richer attack-only streams, the 98/27 lower slope is attained via mixed binary and ternary arithmetic blocks. A denominator-27 template has affine endpoints along k=27m+r. Verifying each gap at one base rung and its difference at the next proves all higher rungs; this establishes 44 of 54 channel/residue rays exactly and the remaining ten within one move for m>=4. The binary shifted pairing may leave one hole; it is a literal local obstruction, not a failure of the aggregate lower bound.
+
+[Proof and table](https://github.com/eliottcassidy2000/each-problem/commit/a32aa7318d10c5442e2086c86677301d508be9f4). [Independent exact slope and rigidity tariff](https://github.com/eliottcassidy2000/each-problem/commit/c7aee65e7229509d1bc02df652bd6f2f77777513). Related: [guarded ternary allocation](../concepts/guarded-ternary-allocation/README.md). This is not shared-pool minimax or a Collatz result.
