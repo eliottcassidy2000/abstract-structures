@@ -1,0 +1,3 @@
+# Pointed batch wall law and distance polynomial
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/b24b88142e8adb169c13ac56edf670661080cab3). At a/d, runner flips are cliques of residue blocks mod d/gcd(d,2); observer flips are marked star with reduced speed phase denominator n and residue ±1. Wall safe set union of adjacent safe sets; isolated sources preserved. Total individual flips 2(sum speeds+sum pair differences). Abstract pointed metagraph distance to source exactly observer indegree; polynomial via Burnside odd partitions, runner edge orbits Σ(ℓ_i−1)/2+Σgcd, observer factors ∏(1+x^ℓ_i). Actual walk batched, not always single-arc, and abstract distance not uniform LRC certificate.
