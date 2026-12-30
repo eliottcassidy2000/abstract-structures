@@ -1,0 +1,3 @@
+# Pinch denominator and finite residue collision
+
+[Archive S607](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L68951-L68956); [reviewed theorem](https://github.com/eliottcassidy2000/proven-conjectures/commit/ebb72edf04078b2b3b0e9c485bc613842cf4328e). Actual optimizer belongs to pair-sum denominator bank, but this is height-dependent. Any fixed finite residue bank has gcd-one collision between AP tightness and open safe mass arbitrarily near phase1/2; nested intervals choose large lifts with prescribed residues. Physical realized masks can be linear in sum speeds while ordinary nerve is full. Distinguishes exact height, phase and combinatorial abstractions; no general LRC claim.
