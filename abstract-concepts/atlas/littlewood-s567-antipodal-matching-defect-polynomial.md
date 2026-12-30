@@ -1,0 +1,3 @@
+# Antipodal matching defect polynomial
+
+Delete marked observer from even regular n-gon; remaining q−1 antipodal ties have one regular carousel completion. Wrong choices have triangle deficit their Hamming weight and generating polynomial (1+z)^(q−1); geometric reflection folds flags into pair orbits, giving (1+z²)^floor((q−1)/2) times (1+z) iff q even. This is named binary tiling data, not full polygon automorphism or LRC proof. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/10ab35d5fbe78b1b074f0bc5eb0a5b6dbeb7726e).
