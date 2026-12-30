@@ -1,0 +1,3 @@
+# Adaptive finite-clock blindness to absolute floor
+
+[Archive S612](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L56543-L56549). [Reviewed theorem](https://github.com/eliottcassidy2000/proven-conjectures/commit/33092c9312e3d8c443d0b88f13b9d440890b4c62) shows exact floor vs uniform strict LRC14 gap can be identical on all queried rational phases, modular residues, named pair gcds and orders even for adaptive algorithms. Randomized almost-surely terminating query algorithms have a lift with balanced error at least (1−ε)/2 and MI≤ε. Absolute height/carry register is essential. This is an observer model impossibility, not noncomputability from the full speeds.
