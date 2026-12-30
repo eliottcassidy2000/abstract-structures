@@ -1,0 +1,5 @@
+# Named cubic arm, quartic discriminant
+
+Carrier: a rank-zero quadratic jet with one nonzero cubic arm ax²y. Mark: the arm's x,y modes and all lower terms. Move: freeze complementary modes; solve linearly in y or complete its square. Read: a monic degree-four discriminant, not the separate scalar Hessian ranks. Defect: a quartic squarefree part of degree 4 forms a genus-one double cover with two rational infinity points; Hasse guarantees a nonzero-square value for q≥13. Prime fields 7 and 11 pass exactly; at 5, x⁴+2 is an explicit obstruction. Composition: for nonsplit conjugate modes use a trace-paired binary quadratic completion, not independent scalar arms. Scope: third-order local lifting after the divisibility checks; no global rational point or cubic PR decision follows.
+
+[Proof and exact replay](https://github.com/eliottcassidy2000/each-problem/commit/1c02eeee76dcfa0f79245dc176f84de6985ac35d). Related concept: [marked path and jet comparison](../concepts/marked-path-jet-comparison/README.md).
