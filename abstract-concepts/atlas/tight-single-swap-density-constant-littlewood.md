@@ -1,0 +1,3 @@
+# Tight swap prime-cover density constant
+
+[Archive S612b](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L68981-L68983); [reviewed asymptotic](https://github.com/eliottcassidy2000/proven-conjectures/commit/6129ca99a2eabbc31f9e6edd3ec6682f25c39f78). Count all tight one-swap AP triples through n≤X (replacement height unrestricted): T(X)∼CX, C between .2717278443772 and .2717278444573. Exact CRT expectation of prime-cover clauses, forced prime product domination and integer replay produce the first numerical bracket. The most prominent C contributions are 1/6, two 1/30, 1/70, not merely finite sporadics.
