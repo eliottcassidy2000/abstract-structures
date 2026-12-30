@@ -1,0 +1,3 @@
+# 483 — triangle incidence variance and named reversal
+
+[Source S59](https://github.com/eliottcassidy2000/math/commit/ab6349af890af1e5a4bfdac816b0f09c4cc11783) · [proof](https://github.com/eliottcassidy2000/each-problem/commit/06fb88dbd4bf64aaaa35b969fbee307ed228c58e). On every regular tournament the disjoint triangle-pair deficit equals half the sum of rooted shore cyclic triples. A single triangle reversal in an interval tournament has exact three-gap cost 2Σ(m-d)(d-1). The physical flipped arrows retain their cooccur counts; the only contribution comes from the two differing incident counts at each exterior vertex.
