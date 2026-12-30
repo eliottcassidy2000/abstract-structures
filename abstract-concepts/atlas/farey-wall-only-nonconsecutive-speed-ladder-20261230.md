@@ -1,0 +1,3 @@
+# Farey wall-only nonconsecutive ladder
+
+A chamber can collapse on a whole primitive unit orbit without its speed set being an initial segment. For V_n = [1,n-1] minus n-2 plus 2(n-2), n>=8, the only wall-only orders are n=2 mod 6; all safe points are primitive k/n. The physical exclusion is from the exact neighbor denominator sum, not an aggregate coverage histogram. Coprimality and divisibility by 6 force both denominators >=5 except the single endpoint case. This is a marked parity/ternary sieve, analogous to 2,3-local cut protection and Farey wall gates. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/1fe02badfff614ab76f7ae833872e65fc7c1b463).
