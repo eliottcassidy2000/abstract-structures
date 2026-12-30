@@ -1,0 +1,3 @@
+# Marked socle filtration controls the minimum quotient
+
+At each prime, the sequence D_j=dim(K[p] intersection p^jG) completely determines the cost of an additive phase injective on a named hidden subgroup K. The minimum quotient type has D_(j-1)-D_j factors of order p^j; the adapted dual-basis lift counts give a closed formula for all distinct optimal phase partitions. [Proof and exhaustive tests](https://github.com/eliottcassidy2000/each-problem/commit/aca43d547ef74980f7eef2e81d4afb8606bcd888). This is stronger than a rank or subgroup-order read, and supplies all-rank closure to the hidden-diagonal entropy-debt theorem. An ordinary set chart always has just |K| phase labels.
