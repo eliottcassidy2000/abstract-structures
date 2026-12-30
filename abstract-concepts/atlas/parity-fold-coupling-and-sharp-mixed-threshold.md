@@ -1,0 +1,7 @@
+# Parity fold does not preserve the optimal individual threshold
+
+[Proof and exact mixed masks](https://github.com/eliottcassidy2000/each-problem/commit/8e86e688ceddf981ffb509823563aa2e424ce6e0); [archived S554](https://github.com/eliottcassidy2000/math/commit/d4e9f2092c11866e54ca0394427d89abe004258e).
+
+The fold even-good set can split completely under odd antipodal preimages: [1,14] minus 6 already fails at 1/7 vs 1/14; six evens and three odds give a fixed obstruction, with four arbitrary 1 mod 46 odd speeds added to retain a strict ordinary witness at 4/23. This yields an unbounded primitive counterfamily to the stronger certificate. Exact all subsets [1,26] with e≤6: 15,851 failures of the strong fold; sharp surviving even threshold 8/91 with odd threshold 1/14. The unique worst bank has a named odd13 boundary and even12 residual at 29/182. No unrestricted statement at 8/91.
+
+Transfer: enumerate endpoints for both thresholds, preserve physical safe masks, distinguish strict even and weak odd. [Finite residue-cube certificate](https://github.com/eliottcassidy2000/proven-conjectures/commit/8fbabbfb764662cfada7937a8df46d7d1d4626b7) establishes ordinary finite LRC without demanding the optimal individual threshold. [CRT full-label independence](https://github.com/eliottcassidy2000/abstract-structures/commit/36aadd0baadb741b3f6e2ecf5012231e242dfeeb) identifies why marginals alone cannot settle the coupled fold.
