@@ -1,0 +1,3 @@
+# Oriented double-round-robin matching and voltage
+[Exact theorem](https://github.com/eliottcassidy2000/each-problem/commit/f37b40f8d38fcaabec51b6ea42dcba18fc229aba).
+The cross-block voltage triangle gauge forgets internal fiber arrows. With internal direction δ, the gauge invariant κ_uv=σ_uv+δ_u+δ_v is complete. Doubled adjacency [[A,J−A],[A^T,A]] has intrinsic high/low shores by scores n and n−1; distinct columns of A recover the unique matching. Thus unlabeled doubled boards correspond bijectively to base tournaments, preserving automorphism and converse. Fixed-internal coboundary changes can change H (six-site 41 vs45). Keep the physical fiber orientation when comparing marked lifts; the smaller triangle-parity gauge only describes inter-fiber matching data.
