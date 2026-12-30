@@ -1,0 +1,3 @@
+# Singular midpoint sum correction
+
+For the carousel tropical spectrum, splitting the endpoint logarithm and summing it by Gamma gives an exact −log2 constant (no log n); the regular midpoint sum contributes a cancellation at 1/n, with residual π√3(1/12−Δ²)/n. The offset Δ is the named residue class mod6. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/395159b5151891b25c15ed3f7ceb9fd58557d4df), [historical source](https://github.com/eliottcassidy2000/math/commit/58ef3967b451589ea4ab9e1d5140b5dbc6099114).
