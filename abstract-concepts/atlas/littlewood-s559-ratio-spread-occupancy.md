@@ -1,0 +1,3 @@
+# Ratio-spread occupancy
+
+The parity-matched 2q affine obstruction is precisely the occupancy event in which 2(q−1) independent letters hit all q−1 nonzero directions, with zero exempt. A required zero in a marked even row modifies the inclusion-exclusion without confusing the two readouts. Sharp saddlepoint base 0.8359057675 and Poisson conditioning link the phase coverage problem to named overlap words and sampling. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/4231eae31f97fe5537d8c4d737beef40dd554b88).
