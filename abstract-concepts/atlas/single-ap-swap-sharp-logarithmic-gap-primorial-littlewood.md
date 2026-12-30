@@ -1,0 +1,3 @@
+# Single AP swap sharp logarithmic gap
+
+[Archive S570](https://github.com/eliottcassidy2000/math/commit/6a4ec27de9f45f51c4dcc779f95b4c8704d2446f); [reviewed theorem](https://github.com/eliottcassidy2000/proven-conjectures/commit/1476e11622b8372b151261e80097077dfef7ff0f). Infinite primorial-generated gaps below speculative 2/(2n−1); smallest positive gap g_n over every one-upward-swap family satisfies liminf n² ln(n) g_n=2. High multiple formula and prime covering force c≤(.5+o(1))ln n; low deletions have uniform margin1/(100n²) for n≥10. Known 3/23 example credited Fan–Sun; all high multiplier values below 1/(n−1) satisfy stronger amended denominator mark≤(n−1)/2. Restricted spectrum theorem only.
