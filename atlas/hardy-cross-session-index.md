@@ -324,6 +324,8 @@ A first digest of older public repository sessions and the seminar’s mathemati
 
 [Source 1](https://github.com/eliottcassidy2000/math/commit/afe717818ae8fe316f6fe605467b96729f1515d9)
 
+**Dec 29–30 update:** Two complete classifications have been reported with fresh Lean kernel replay, [Foschiatti/Codex theorem](https://github.com/JoaFoschiatti/erdos-592-lean/blob/main/lean/nucleo/Nucleo592.lean) and [independent rebuild reports](https://www.erdosproblemaday.com/day/592-countable-partition-ordinals-full-classification-lean-rebuilt); human review remains pending. In the remaining three-term CNF branch the eligible terms are 1 or epsilon numbers. The ternary tree coordination cost has published uniform sharp cap 15. Hardy's [two-double boundary](https://github.com/eliottcassidy2000/each-problem/commit/d89babc4e4aacc2fc7834d2826aa35cf16414c50) proves the exact cost-2 actor grammar and general k-actor lower bound; this is an independently checked finite refinement, not a new full classification. Do not present the old open-status card as current without the new proof-claim distinction.
+
 ### One-page blocks, repair and saturated additions
 
 `frontier.erdos600` · **open**. Per-edge pages are capacities; old edges, new contacts, tag choices and deletion budgets are different experiments.
