@@ -1,0 +1,3 @@
+# Free-root chain vs homology quotient
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/d1786ed6604631aa0f35a8abf640cb3dd39dff50). The bounded free cyclic chain with H0 trivial and one torsion-free positive homology group has exactly one nonprojective modular Jordan block, prescribed by the parity of its degree. Orbit quotient loses one cyclic group of order m, as top projection cokernel in odd degree or kernel in even degree. This is a degree-marked version of [lens-space carry Smith](https://github.com/eliottcassidy2000/math/commit/fd08b9691d7d6f4707b37b0c9e4a22e2a950e8ba), not a general assertion about multi-row homology.
