@@ -1,0 +1,5 @@
+# Moser direction-mask projection tariffs
+
+[Reviewed proof](https://github.com/eliottcassidy2000/proven-conjectures/commit/e2e3e4e0c12d0171e478f76930b314c02638e7fb). Nine physical antipodal unit-directions in the rank-four Moser lattice have three dependent triples. Four-mask types are independent, triangular prisms or rank-three index-three relations. For five masks, ordinary projection averaging plus the exceptional three-coset fiber/line-pair matching bound gives exact uniform upper bounds 16,19,22,26,28,31 on n=9..14. Each is below the unrestricted planar maximum. Two full triangular families give a sharp product layer-cake bound 18,20,23,27,29,32; the mixed six-mask case remains a separate optimization. This converts width-limited search into a global carrier-specific obstruction, not a universal planar bound.
+
+Lenses: lattice compression; three-coset mark; non-cancellation across distinct projected directions; bipartite port matching. Source S622 and successor S623 in the chronological math archive.
