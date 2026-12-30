@@ -1,0 +1,3 @@
+# Initial-segment Farey polygon peaks
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/6c2c3e45658f25b18eb8d1333e521b15ff4b7e68). Speeds 1..n−1: all local maxima exactly 1/s, n≤s≤2n−2, marked phase a/s with ar=1 mod s, s−n+1≤r≤n−1, gcd(r,s)=1. Binding owners r,s−r. Farey mediant cell correspondence. At 1/n−ε with ε<1/[n(n+1)] only regular unit phases survive, intervals [a/n−ε/r,a/n+ε/(n−r)], mass 2εΣ_unit 1/r. Stability all gaps ≥1/n−ε since difference-closed family. Not arbitrary speeds or Goldbach proof.
