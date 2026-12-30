@@ -1,0 +1,3 @@
+# Literal interval cascade
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/5a9833783895745ce1967c01202ce5c1f3c6e7af). Periodic safe intervals length q=1−2h, bad gaps b=2h: input closed interval L≥b guarantees a safe interval of length min(q,(L−b)/2), sharp under arbitrary phase. Normalize retained single interval width by current speed; next w≥min(q,(λw−b)/2). Every ratio λ≥2 gives closed LRC witness because w_i≥q−(i−1)h and final input≥b; strict ratio yields positive mass. Aggregate scaled length not image surjectivity (prefix1,2 at n4 then5), coprime not independence.
