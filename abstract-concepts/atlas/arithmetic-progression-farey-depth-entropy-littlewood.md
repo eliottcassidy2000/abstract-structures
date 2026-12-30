@@ -1,0 +1,3 @@
+# Farey geometry, AP covering depth and zeta(2) entropy
+
+[Reviewed S602 theorem](https://github.com/eliottcassidy2000/proven-conjectures/commit/ba8c30bf6da44902f89aa5d9b60841014bb9837d). At AP threshold1/n, primitive centers' large arcs overlap only in first layer, in pairs with determinant one and denominator sum>n. All deeper arcs are disjoint from other centers. Set T_r=2/(nr) Σ_{b≤(n−1)/r} φ(b)/b; P(depth≥1)=1, P(depth≥2)=T1+T2−1, P(depth≥r)=T_r for r≥3. The exact limiting tail is 12/(π²r²); entropy tends to 1.2502954552 nats with O(log³ n/n) rate. This is a literal Farey arithmetic-to-continuous-depth dictionary, not a proof that AP entropy is minimal for all runner banks.
