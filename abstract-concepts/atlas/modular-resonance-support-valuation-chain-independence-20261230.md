@@ -1,0 +1,3 @@
+# Full-support residue gate and valuation-chain independence
+
+At fixed lonely-runner threshold 1/n, the live Fourier frequencies are precisely nonmultiples of q=n/gcd(n,2). After speed gcd normalization, modular nonzero-residue solutions lift by Bezout to actual resonances. Exact count is divisor character sum; for q>=3 the only absence is one unit and all other speeds multiples of q. For q=2 it is the odd-sum bit. A joint valuation chain with gaps at least v_p(q) at every prime of q recursively peels independent flags, giving exact independence for q-adic ladders. This is a named residue-support theorem rather than a sign claim about surviving terms. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/9e9bd9d67daebc26cdff9c933f96fc5f3835edbf).
