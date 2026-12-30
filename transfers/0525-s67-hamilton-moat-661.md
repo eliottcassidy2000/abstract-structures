@@ -1,0 +1,2 @@
+# Complementary subset endpoint tensor
+Cut an extended Hamilton path at a named apex, keep its predecessor/successor types and sum over complementary subsets; then one precomputed tensor evaluates every apex row. Combined with strong deletion and SCC products this gives an exact finite spectrum and minimal carrier orders. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/f84c06af57a3d426ae63fb58a46dd8310ba0c62f).
