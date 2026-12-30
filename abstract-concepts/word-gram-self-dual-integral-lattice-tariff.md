@@ -1,0 +1,5 @@
+# Word Gram self-dual lattice tariff
+
+A full named matrix word bank has trace Gram determinant valuation D twice its lattice-index valuation. If its largest Smith exponent is d, then the stable order contains pi^d End(L0). Any stable lattice has relative exponent spread <=d; self-duality halves the radius to b=floor(d/2)<=floor(D/4). Finite lattice marks can be enumerated in pi^{-b}L0/pi^b L0. This refines mere characteristic-zero orbit equality. For split G2, coroot conjugation of four simple root-group generators produces Zariski-dense, exactly word-trace-equivalent tuples whose integral reduction depths differ by arbitrary 2k. The first nontrivial residue is not a character invariant.
+
+[Proof and scope](https://github.com/eliottcassidy2000/each-problem/commit/d5ac8abfc626a1be2b41d70089a8c68778ed9d0a). See also [marked integral lattice](../concepts/marked-integral-lattice/README.md) and [Tate thickness](../concepts/tate-thickness/README.md). The bound is local algebra, not an automorphic occurrence or motivic lattice comparison theorem.
