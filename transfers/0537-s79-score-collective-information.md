@@ -1,0 +1,3 @@
+# Pair information versus collective closure
+
+[S79](https://github.com/eliottcassidy2000/math/commit/c6cd7a20784600770d69ceaf1b3b750076ce883f) → [exact theorem](https://github.com/eliottcassidy2000/each-problem/commit/faa8a2dca3dcb20f4dd2a2d3288e6354c4fa1be9). Shared endpoint edge gives two-score product-density 1−a_s a_t. Every pair correction is order n^-2, so their sum tends to 1/4 nat, yet the fixed global score sum forces total correlation ≥ln n+O(1). Exchangeability identifies joint relative entropy with the score-histogram relative entropy against a multinomial. This preserves joint compatibility, unlike additive pair observers.
