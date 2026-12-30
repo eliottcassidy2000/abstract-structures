@@ -1,0 +1,3 @@
+# Height, density and coupling are different observables
+
+[Exact S534o theorem](https://github.com/eliottcassidy2000/each-problem/commit/6ef66050a7fd35e1f380cd04efa46d337858f50c). A modular harmonic exclusion can be exponentially rare among primitive residue patterns, have an exact minimal height even under denominator coverage, and coexist with mutually independent fixed-threshold events. The n=18 case separates the 144 cutoff, six minimum-height covered banks, and density ~6.12e−15. The same model suggests testing finite-register absence via realizable height rather than a random small-box census.
