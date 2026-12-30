@@ -1,0 +1,2 @@
+# Top chain affine reflection gate
+[Public proof](https://github.com/eliottcassidy2000/each-problem/commit/1fca3caa5de5656eb0b6aaa0709934cb574eb8bd): maximal-degree invariant paths are 2-monotone. Reversal-negation admits fixed affine orbits only when 2 is a quadratic residue, because the central skip arc is mandatory.
