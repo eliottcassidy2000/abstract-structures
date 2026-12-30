@@ -1,0 +1,3 @@
+# Opposing blocker metric quantization
+
+For positive integer speeds bounded by B, the actual min-distance global maximum is at a crossing of two opposite active segment slopes, allowing the same-speed half cusp. Hence t denominator divides a pair sum, ≤2B, and M has that denominator. Tight M=1/n forces q=ns and opposite residue marks ±s, s dividing both named speeds. Strict M>1/n adds at least 1/[n(2B−1)] and gives safe phase mass at least 2/[nB(2B−1)] by B-Lipschitz. The interval in an affine braid cell only needs minimum and maximum fractional position. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/6d85ccccb541aeb5d61ff302dc361fd688f04550).
