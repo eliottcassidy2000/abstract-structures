@@ -1,0 +1,5 @@
+# Weighted homogeneous moment cutoffs
+
+Actual Gaussian charge alpha=Rac has zero constant. For Exp radial law, alpha coefficients have weight 2, beta coefficients weight 1. A complete modular rank certificate on a weighted homogeneous monomial layer guarantees powers of every coordinate lie in the rational ideal, excluding every complex solution, including points at infinity. A separate residue-field zero test can give a smaller rational cutoff via weighted local normalization, using a ramified quadratic extension when the least half-integral valuation comes from alpha. Actual rational witnesses distinguish field-specific sharpness. For cubic alpha and quadratic beta the cutoffs are five over Q and six over C; earlier quadratic alpha was four/five.
+
+[Proof, witnesses, and standalone modular rank checks](https://github.com/eliottcassidy2000/each-problem/commit/77538fa0fe70791710caa7db5e8f9ee98d812bfc). Related [quadratic physical cutoff](https://github.com/eliottcassidy2000/each-problem/commit/e8a72b549dfb8678f0e3f57eca3971a6a298d3db). Scoped Gaussian charge family, not all GMC or general rational cubic decision.
