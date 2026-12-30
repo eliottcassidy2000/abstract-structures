@@ -1,0 +1,3 @@
+# Additive-return all-threshold mass and two-phase maximizers
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/ecf3a71a9b2c2b03a4ffb716b710b8a63b7b8609). For coprime a,b, c=a+b and h≤1/3, normal projection tent has ends L2=(b−a)h−a(1−3h), L1=(b−a)h+b(1−3h), apex L0=(b−a)h. Safe mass (1−3h)^2 plus explicit B2 correction. Max h exactly 1/3 if b−a=0 mod3, else subtract 1/[3(b+2a)] for residue1 and 1/[3(a+2b)] for residue2; exactly two reflected phases, binding owners determined by selected extremal vertex. Bézout read t=u_a x+u_b y. S553a archive priority for quarter-threshold formula credited; all-threshold/owner result extends it. No global runner proof.
