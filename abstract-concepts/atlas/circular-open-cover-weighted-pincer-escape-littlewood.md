@@ -1,0 +1,3 @@
+# Open circular cover pincer, exact cost and failure site
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/52e18b6ab37540c12c57d8d3809d174e73511060). For any proper open arcs with individual nonnegative costs, anchor one arc and unwrap others; legal DAG edges strictly overlap and advance. Terminal endpoint must strictly exceed anchor start+1. Shortest path over anchors gives exact minimum weighted circular cover; unit greedy from inclusion-maximal anchor either covers or returns actual uncovered frontier point. Grouped costs by runner are different. Boundary isolated good points remain valid witnesses; strict overlap preserves them. This implements the archive's two certificate fronts but does not prove all banks have positive clearance.
