@@ -1,0 +1,3 @@
+# Seven fixed unit-shell speeds and unbounded owner fibres
+
+[Archive S610](https://github.com/eliottcassidy2000/math/commit/b18e547a841eee019cff6c28d9697850077adffb) identifies the open lift/CRT seam. [New proof](https://github.com/eliottcassidy2000/each-problem/commit/9ff87835a0487cb76ebf941c80fbe1defd33fed6) proves all fourteen-runner banks containing 1,2,4,5,7,8,10 with six arbitrary additional speeds; only AP and V* attain floor, uniform strict gap 10^-12. Exact infinite-tail pruning transfers a finite owner certificate without falsely assuming residue lifts are conservative. It does not prove arbitrary lifted seven-shell banks.
