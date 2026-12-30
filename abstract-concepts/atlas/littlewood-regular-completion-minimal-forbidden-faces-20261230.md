@@ -1,0 +1,3 @@
+# Regular completion forbidden faces
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/dfecbabb6c8f8c68c3caf8d20cd0d28cc2031820). At n=2m+1, partial arcs extend to a regular tournament iff every outward forced cut has at most half its possible cross arcs. Hall matching on free-edge tails proves sufficiency. Minimal forbidden faces range from smallest m+1 to largest m(m+1)/2+1, both attained. A near-balanced cyclic block allocation on m and m+1 shores makes the largest obstruction minimal: removing any one arc leaves internal target score sequences obtainable by at most one reversal of regular/near-regular tournaments. It also shows the sharp universal forced-degree cap floor((m+1)/2). This is a parity/capacity result, not Hamilton extremality.
