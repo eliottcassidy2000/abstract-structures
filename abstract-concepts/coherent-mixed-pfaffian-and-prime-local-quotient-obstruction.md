@@ -1,0 +1,17 @@
+# Coherent mixed Pfaffian and all-prime quotient obstruction
+
+**Carrier.** Order-four character pairs on split orthogonal planes, and the square-affine heptagon groups over Z/7^b.
+
+**Marks.** For SO, each plane keeps its two inverse characters; a tuple of group elements supplies a common set of evaluations. For the heptagon, retain the named translations and affine action, not just each prime-local quotient group.
+
+**Move.** Swap one hyperbolic pair (det -1), or pass to all maximal pro-l quotients. In the diagonal reflection family these operations exhibit precisely quantified information loss.
+
+**Exact surviving information.** A common SO conjugator for a k-tuple exists iff at least one named character is selfdual on that entire tuple. For every k the sharp minimum number of hyperbolic planes hiding the orientation bit on ALL k-tuples, but not globally, is 2^(k+1)-1: all nonzero linear functionals of an F2^(k+1) parity register. A greedy hyperplane cut proves minimality. Thus SO6,14,30,62 are the first four arity rungs. The joint Pfaffian of Σ t_j(ρ(g_j)-ρ(g_j)^-1)J^-1 recovers the missing bit as a polynomial, and a degree-size integer grid reads a nonzero evaluation. This extends the concrete source SO6 leaf rather than claiming a new general acceptability classification.
+
+For the affine carrier G_b=(Z/7^b)⋊square units and H_b=square units, all maximal pro-l group quotients agree for every prime l, but one action is transitive and the other fixes zero. At b=1 both appear as automorphism groups of actual strong 7-tournaments; their next Aut orders are 42 and 2. Formal Collatz maps x/2 and (9x+5)/4 generate G_b, not its prime-local images' missing translations.
+
+**Sources and repaired scope.** [SO coherence proof and conditional shorter G2 transfer](https://github.com/eliottcassidy2000/each-problem/commit/cf4b1f61baa8199c7f31633eb6375455672773c0); [ProjectDXAI/gl n audit and further scoped transfers](https://github.com/eliottcassidy2000/each-problem/commit/09cd987f80157d860a3bd65318448da743e58466). [ProjectDXAI finite Lean leaf](https://github.com/ProjectDXAI/math/blob/897e3a53fd001b332306ad39259065e3571e6c1a/lean_bundle/gln_rh_cone_and_arena_capacity/SO6PointwiseVsGlobalConjugacyObstruction.lean) checks exponent tables, not arbitrary complex representations; the paper supplies that algebraic lift. The anabelian theorem's actual hypotheses include compatibility and marked inertia, so the finite example is not a counterexample to it. In G2's *toral* family the product-one relation on three inverse character pairs repairs global sign ambiguity; no arbitrary G-packet construction follows.
+
+**Related concepts.** [Literal signed multiplication table overlap](https://github.com/eliottcassidy2000/abstract-structures/blob/856e86eb0c6ddfd7bbe3dc5c7eefceb8f86a1377/abstract-concepts/collatz-signed-table-overlap-and-return-quotient-spectrum.md); [named Smith alignment](https://github.com/eliottcassidy2000/math/commit/ecdd62099fc73c63f0deb757d3d81fcdc37a585e); [six-site Pfaffian deck](https://github.com/eliottcassidy2000/each-problem/commit/bccd6bbd95c811b089e4d0c9eaf50ff364751e6d).
+
+**Next test.** Is there an actual tournament representation whose orientation-twist coherence obeys the same arity ladder? Can a higher-rank finite character bank be learned from mixed traces with fewer adaptive evaluations? In arithmetic, require coherent G-codes plus automorphic occurrence, and distinguish legal Collatz prefix from abstract affine action.
