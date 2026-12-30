@@ -1,0 +1,3 @@
+# Active opposite shells at rational local maxima
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/c8c17ec14ab13ce9018bd7fc0b4f5a77cb06b7d7). At primitive q-clock identify the minimum occupied antipodal residue shell; positive peak iff both signed sides occupied, or all antipodal. Actual left and right slopes are maximum velocities of each named side. If all unit shells appear and no multiple of q, exactly twice the count of oppositely occupied unit shells gives the local peaks at height1/q, q≥3. Perfect transversals have no such peaks. Every local maximum comes from pair-sum denominator for two or more speeds. Exact physical owner read, not universal LRC.
