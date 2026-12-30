@@ -1,0 +1,2 @@
+# Exact hereditary height grammar
+Strong-deletion growth plus monotone Hamilton count gives an all-order finite cutoff for any height with an empty layer. Crucial distinction: valid insertions into old Hamilton paths give only a lower bound, not all new Hamilton paths, since deletion can break adjacency. Strong-component factorization gives all-order product closure. [149 cutoff proof](https://github.com/eliottcassidy2000/each-problem/commit/071d1eea8adacbd4de20934b022509f5fa1126ae).
