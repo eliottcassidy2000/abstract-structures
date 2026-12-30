@@ -1,0 +1,3 @@
+# Cyclic-site budget and marked singleton gaps
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/fc0f5fb5c3d1e44508ada9e1cda9a61d9f4afe9d). For every tournament with H=h, R vertices in nonsingleton strong components satisfy R≤3 log₃ h, sharp for ordered cyclic triangles. The full R-card with R cyclic vertices uniquely reads the sequence of strong cores. An (R+1)-card with R cyclic vertices adds exactly one singleton, and its type marks its gap; multiplicity tells the gap length. Thus a logarithmic-size full deck reconstructs arbitrary Hamilton-height fibers, independently of n. The marked terminal path polynomial depends only on the final component and the preceding path-count product.
