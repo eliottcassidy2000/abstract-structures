@@ -1,0 +1,5 @@
+# Sliding two-coordinate seams and the five-torsion exception
+
+Carrier: consecutive three-coordinate windows of a tape over an odd residue ring. Mark: one global decoder A/B/C. Move: overlap adjacent windows in two named coordinates. Read: compare the entire decoded tape with another. Defect: distinct raw tapes can agree for three or more windows only on the B/C reversal, satisfying 5v=0 and the four-clock -2 on the nonzero torsion component. At prime 3, actual prime adjacency already excludes the remaining two-window exception; at prime 5, an eight-pixel actual consecutive-prime witness survives. This is a physical example of rejecting seam signs only after composition rather than by a one-site histogram.
+
+[Proof, exact modulus-three finite census, and actual prime witness](https://github.com/eliottcassidy2000/each-problem/commit/b17c5609a92fb417f587e21b7d4b82d2b7bf21e3). The argument retains the original gap residues, not full magnitudes or the leading Gilbreath boundary.
