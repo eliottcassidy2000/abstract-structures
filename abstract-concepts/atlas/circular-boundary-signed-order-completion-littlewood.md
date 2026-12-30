@@ -1,0 +1,3 @@
+# Boundary signed-order completion
+
+Each coincident/antipodal phase component has complete tied graph. Keep same-shore arcs, reverse opposite-shore arcs; a completion is physically perturbable iff the resulting order constraints are transitive. Component with a+b vertices has (a+b)! valid labeled completions (not independent bits); n=4 antipodal safe endpoints impose upper-before-lower offsets, giving a!b!. At n≥5 boundaries lie in distinct antipodal components so every perturbable source completion can be moved strictly safe across chosen banks. The apparent larger boundary menu is tie convention or incomplete graph, not an additional circular class. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/191071dfc1d47eb77a7e6b678b4a19feae88ef63).
