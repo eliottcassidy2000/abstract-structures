@@ -1,0 +1,3 @@
+# Marked one-hole phase intervals
+
+Pigeonhole forces the missing index d to be near integer. Coprimality of its numerator follows because all smaller index differences are present. In the local coordinate t=a/d+ε only the −1/d residue has an adverse upper endpoint, and its largest named speed M_a suffices. The doubled missing index gives the lower endpoint when present. On t=j/(ns) the exact compiler is one congruence and three linear inequalities in R=dj−ans. Every proper divisor hole d|n has least cofactor d+1. [Proof and 405 checks](https://github.com/eliottcassidy2000/each-problem/commit/6812d63eb75c7e4664c6f0cd43979fe43078a3c6).
