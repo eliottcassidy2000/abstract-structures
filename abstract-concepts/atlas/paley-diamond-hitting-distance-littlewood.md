@@ -1,0 +1,3 @@
+# Local diamond hitting bound for Paley-to-circular distance
+
+Circular tournaments forbid a vertex attached uniformly to a cyclic triangle. In Paley q≡3 mod4 both neighborhoods are regular order k=(q−1)/2, so D=q k(k²−1)/12 original forbidden four-sets. Arc transitivity makes each arc meet (k²−1)/2 diamonds; any circular repair must hit all originals and thus needs ≥ceil(q(q−1)/12) reversals. q7 exact nearest circular distance4, nearest carousel distance5. [Reviewed proof](https://github.com/eliottcassidy2000/proven-conjectures/commit/5b6112a54f4b76db72fe6c76e6e25c45948e0913).
