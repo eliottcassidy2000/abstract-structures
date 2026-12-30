@@ -1,0 +1,3 @@
+# All 36 lower seven-unit-spine owners
+
+[Archive S611](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/agents/broadcast/MSG-976-from-mac-mini-2026-06-03-codex-s611-n14-carry-fiber-co.md) tests finite +27 carry rows. [New unbounded theorem](https://github.com/eliottcassidy2000/each-problem/commit/c7cfadfffdeba23f2cea063e7e96c11ac44b5a19) covers every lower seven-subset of nine mod27 unit representatives with six arbitrary heights, only AP and V* tight, uniform strict 10^-12 gap. Two independent exact 19,224,347-node replays match. Gives arbitrary carry magnitudes at at most two unit owners and all four other speeds, provided distinct positive, not all CRT lifts or general LRC14.
