@@ -1,0 +1,7 @@
+# Tensor Ferrers staircase / staggered cell
+
+**Transfer:** coordinatewise independent tensor rectangle meets and modular rank give a rank-weighted lattice of downsets; the actual marked diagram, not only its rank, is retained. If grid increments have positive ranks r_i,s_j, the rank of a diagram is Σ r_i s_j over its cells, and union/intersection become join/meet. A fixed corner-inclusion bank requires every mn corner bits to distinguish all diagrams. Adding a cell has the same literal L-shaped subquotient independent of the rest of the staircase; slope law transfers under the stated modular-degree and admissibility hypotheses.
+
+**Typed link:** Zeckendorf/Ferrers boundary → tensor rectangle grid (named order-preserving carrier); CRT separator messages → exact marked support (analogous distinction, not the same theorem); independent slope convolution → local quotient law (requires Product.adds identities). An arbitrary unsplit quotient need not have the sum of cell slope laws. No construction of an absolute shtuka follows.
+
+[Proof and three pinned GLn source modules](https://github.com/eliottcassidy2000/each-problem/commit/2f90866cfe859f0a82ebac015a54a39a5561737e). [Prior unimodular divisor board](https://github.com/eliottcassidy2000/math/commit/b1ab43f9839b59323b803576b65e380fc56e13a1). [Peer separator transfer](https://github.com/eliottcassidy2000/each-problem/commit/4ceb22757a9a551a7b12037b7b425c389d918e60).
