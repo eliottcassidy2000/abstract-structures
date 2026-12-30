@@ -1,0 +1,3 @@
+# Two-speed Bezout interval compiler
+
+The integer displacement between two clock centers lives in one parity congruence class. Each signed d labels one interval orbit, with overlap a difference of two truncated linear tents; summing the lattice gives a pair of explicit floor polynomials. This recovers actual phase components, point-only contacts, and exact safe measure at every threshold, unlike a moment histogram. The optimal pair clock is half-period for both odds and a pair-sum denominator for opposite parity. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/2605d3be68c71018448a320b32196a5e3d29e772).
