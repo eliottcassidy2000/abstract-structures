@@ -1,0 +1,3 @@
+# Integral cyclic clock from a polynomial transport
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/9a2b3e868a5b270b1465a6e2ab8ebdc0441d05df). In the odd-step carousel, L(I+P)=(m+1)I+mP−J. The apparent determinant-two factor I+P is unimodular on the zero-sum lattice. A single marked difference generates the resulting cokernel because m is coprime to its order. This gives a faithful n-cycle on the critical group for odd n≥5; compare the DRT boundary split and distinguish the full spectral read from an actual cyclic module.
