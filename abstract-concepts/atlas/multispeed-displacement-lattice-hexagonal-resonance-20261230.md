@@ -1,0 +1,3 @@
+# Multi-clock displacement lattice and cubic hexagon
+
+Actual center coordinates of m normalized clocks encode m−1 parity-marked integer displacements, with compatibility residue-line index A^(m−2). A threshold is the polytope of all pairwise interval-overlap constraints. For three clocks this gives a literal hexagon; signed interval intersection lengths recover the complete safe mass. The first cubic resonance on {1,2,c}, c odd, has exact octal sign register (0,−2/c,+2/c,0) and mass (1+λ/c)/8. This is an arithmetic realization of named signed wedges, not a fixed polygon count. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/4268418468bde06e53ef56a0a68163acaeea6ea6).
