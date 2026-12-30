@@ -1,0 +1,3 @@
+# Round tournament necklace symmetry
+
+Literal antiperiodic binary circle (w[i+m]=1−w[i]) encodes every round d-vector exactly once after fixing first vertex. Rotation orbits are tournament classes, reflection is converse. Primitive period2e at order m gives cyclic Aut of odd order m/e and count (1/(2e))Σ_{d|e odd}μ(d)2^(e/d). Self-converse stratum count Σ_{d|e odd}μ(d)2^(ceil(e/(2d))−1), total2^(ceil(m/2)−1). For m9: aut strata28,1,1 and self-converse14,1,1. Complete class/symmetry split for round tournaments only. [Proof](https://github.com/eliottcassidy2000/proven-conjectures/commit/e49067a5c348e06a88db68f774afe24ad2fb5a65).
