@@ -1,0 +1,3 @@
+# Ratio eigenvalue versus full companion clock
+
+For a nonsplit Fibonacci companion modulo odd p, α^(p+1)=−1 and β=−α^−1. The full clock π is ord α while the ratio clock z is ord(−α²). Thus π/z=4 for p≡1 mod4 and 2 for p≡3 mod4. Raising a period matrix I+p^e B to p lifts its exact valuation by one. These are distinct projective and integral operator registers. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/24adce8986e163ace057b7fd4c37dfdd9dd7dd9f), [source](https://github.com/eliottcassidy2000/math/commit/6de2886923304c550f9da612ae34d883b1d1b5aa).
