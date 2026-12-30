@@ -1,0 +1,7 @@
+# Composite grid: unit pairs and prime-order blocks
+
+[Proof/counts](https://github.com/eliottcassidy2000/each-problem/commit/02f1932eb566077e10a58698faa793b1e2f33941); [S553b source](https://github.com/eliottcassidy2000/math/commit/3a619b4901c9874885fa26b99f14c5575727e9ef).
+
+At q=2n−1 odd and zero-free residues, grid blindness is exactly hitting every unit antipodal pair and every nonzero order-p block for each p|q. Nonunit numerators reduce to proper denominators d≤q/3<n, so only maximal proper divisors q/p need be checked. This is a disjoint covering-board model, not a coprime-transversal assumption. The product of nonempty subset or exponential generating functions gives exact counts; q27 has 181,760 distinct blind sets, with 173,568 outside the transversal bank. Residue CRT lifting preserves all these masks with primitive distinct speeds but says nothing about other safe times.
+
+Cross-links [section-label CRT atlas](https://github.com/eliottcassidy2000/abstract-structures/commit/36aadd0baadb741b3f6e2ecf5012231e242dfeeb), [rooted geometric shape blindness](https://github.com/eliottcassidy2000/abstract-structures/commit/4bdaa9295fe1eb7ab7ec16b3865c403a44031fe4), [joint resonance prime screen](https://github.com/eliottcassidy2000/each-problem/commit/38561361fd450b0bd9f1aeae51b61627ed1ef4d6).
