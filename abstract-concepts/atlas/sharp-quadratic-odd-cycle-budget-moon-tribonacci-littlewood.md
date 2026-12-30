@@ -1,0 +1,3 @@
+# Moon cycle counts and quadratic odd-budget compiler
+
+[Archive S617](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L69004-L69009); [reviewed application](https://github.com/eliottcassidy2000/proven-conjectures/commit/960367a1a59dbf539376f29cd7ebaf3745178c78). Moon’s classical simultaneous minimum c_k=n−k+1 implies exact strong odd-cycle minimum floor((n−1)^2/4), so fixed α1 budget s gives SCC order≤1+floor√(4s+3). The common path extremizer has all cycles consecutive, giving odd-interval weighted Tribonacci H. This makes the archived H21 residual finite and already excluded, no new general Chan–Pak claim.
