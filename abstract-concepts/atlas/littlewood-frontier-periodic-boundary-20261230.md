@@ -1,0 +1,3 @@
+# Boundary frontier as periodic affine lift
+
+Core closed boundary witnesses B and strict-safe breaker endpoints are disjoint. Under the q-cover, their total count equals (1−2/n)|B|q plus a correction periodic in q modulo nr, bounded by |B|+2r. The longest gap divides by q; hence normalized gap × boundary tends to a constant and exactly equals it for r=1,n|2q (no core-safe 0 or half). The historical products 5/11,225/136,1 persist for every eligible scale. This is distinct from mere prime factorization. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/aa7260a4d93a20787ec33f073352ed80110cd77b).
