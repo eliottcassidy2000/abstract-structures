@@ -1,0 +1,3 @@
+# Metric gap loss in marked round tournaments
+
+A regular carousel at every odd runner count≥5 has two reflection-symmetric rational realizations: uniform gaps with zero safe observer rotation measure and distorted gaps with positive safe measure, even the same full labeled observer tournament after a shared-side perturbation. The exact safe rotation measure is sum(gap−2/n)_+. Discrete Burnside fixes do not recover metric phase elongation. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/2de95c73164ed6f84f8f46998b099b5fb0a0d5fc).
