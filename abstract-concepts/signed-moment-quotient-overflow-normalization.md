@@ -1,0 +1,5 @@
+# Signed moment quotient overflow and normalization
+
+A marked prime-power collision is a polynomial D=(X-p)A with a high-order zero at 1. The weight of the actual difference is not determined just by quotient mass: it equals (p-1)m-k+Omega_p(P)+Omega_p(Q) for disjoint signed quotient partitions P,Q. Descartes sign changes price run endpoints, while the side avoiding exponent one pays a count/mass tariff. At a minimum one quotient side necessarily includes part 1, since shifting a pair down preserves the moment and evaluation equations and strictly reduces weighted height. Thus only the normalized opposite-side moment bank need be searched. For moment marks through degree five the exact tariff is 54p+60 for p>=5; p2,3 remain open here.
+
+[Proof and exact banks](https://github.com/eliottcassidy2000/each-problem/commit/015e509e493835f6895043f0f5d39c3d9adb176e). [Uniform compiler](https://github.com/eliottcassidy2000/each-problem/commit/c6646c54c95d65edfb8580fcb175333b522c6807). See [marked integral lattice](../concepts/marked-integral-lattice/README.md). This is not a general arithmetic decision theorem.
