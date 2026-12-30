@@ -1,0 +1,3 @@
+# High-entry multipliers and primorial sporadic tower
+
+[Archive S609](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L68963-L68968), [reviewed formula](https://github.com/eliottcassidy2000/proven-conjectures/commit/1351cea23e9b6c64d6b143ff48d774a624608ce4). Replacing high AP entry a by any c*a has exact max(1/n,c/(ca+Bmin)), so for a=n−2 tightness iff n−2 divisible by primorial of primes <2c. Moduli 6,30,210,210,2310 emerge as c increases. The moving prime threshold is sharp; finite modulus powers alone do not add new obstructions. Genuine solved restricted family, not full LRC.
