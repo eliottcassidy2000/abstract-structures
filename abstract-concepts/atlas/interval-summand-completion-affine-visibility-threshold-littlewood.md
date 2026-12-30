@@ -1,0 +1,3 @@
+# Distinct-summand interval renormalization
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/973ae367e406e39cfbf79bddb6d52e585aaf4c32). Distinct pair sums map interval(q,k) to (2q+1,2k−3), preserving affine ratio λ=(q+1)/(k−3). Exact visible fold count is floor(max(0,2^r(k−q−4)+4)^2/4). At λ=1 exactly four folds persist forever; λ>1 visibility permanently disappears after finite depth; λ<1 visible count grows quadratically. Hidden pair collision count grows cubically and ignores q. Precise structural index transition, not continuous maximin or arithmetic convergence.
