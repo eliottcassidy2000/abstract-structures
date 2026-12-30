@@ -1,0 +1,3 @@
+# Translation-invariant canonical modules are cosets
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/108ad29dda0805c2e01786fac757994938c78e73). For a cyclic regular action, an automorphism-invariant equivalence relation is exactly cosets of a subgroup. The live-edge quotient of a positive-H1 tournament is canonical; its locally transitive and regular quotient is a carousel. Recover the literal successor from maximal common-outneighbor count to identify a modular unit. This closes the additive H1 classification, not Hamilton or higher homology.
