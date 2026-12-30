@@ -1,0 +1,3 @@
+# Residue transversal versus global clearance
+
+Consecutive speeds a,...,a+k−1 with 2a>k−1 have exact maximum a/(2a+k−1), uniquely at ±1/(2a+k−1). Lifts a=(2n−1)L+1,k=n−1 have the same antipodal residue bank as 1,...,n−1 but clearance tends to1/2 rather than floor1/n. Thus even the full residue bank never certifies exact tightness across arbitrary lifts. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/338cbce60315b67397ebd73ebc2bbf87b68577bf).
