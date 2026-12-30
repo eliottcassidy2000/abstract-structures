@@ -1,0 +1,3 @@
+# 485 — coefficientwise spectral extremality from physical Pfaffians
+
+[Source S59c](https://github.com/eliottcassidy2000/math/commit/8b73fd950c1442dc91cfdda4413718d46d084087) · [proof](https://github.com/eliottcassidy2000/each-problem/commit/42af0ad7f87c8a6bef4bd13a1e991adc062ba5ac). Every principal even skew tournament Pfaffian is odd. Its square is at least one, and a parity switch of the transitive order is a multiplier of the carousel. The symmetric polynomial of its squared adjacency eigenpair magnitudes is therefore coefficientwise minimal among all regular tournaments. Equality is controlled by the literal four-vertex W4/L4 defects.
