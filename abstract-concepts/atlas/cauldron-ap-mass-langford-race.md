@@ -1,0 +1,5 @@
+# Cauldron progression mass, Langford seam and attack clocks
+
+[S619 archive](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L56437-L56444); [exact theorem](https://github.com/eliottcassidy2000/each-problem/commit/55f99a28910e4c5007feecf7bcd5a6e1e607bc3b).
+
+For x_j=u+d(j−1), distinct allowed arities, least compatible r satisfies d|(r−1)u. Minimum k-death time r≥3 equals ceil(((r²+1)k)/2+(r−1)(u/d−1/2)); follows by sum of smallest rk witness ingredients versus largest k death targets, and complementary block permutations. For r=2 dense regime k≥2u/d−1, 3k plus parity exception from perfect/hooked Langford; sparse regime attains ceiling mass. Odd stream with triple arity has exact 5k, even binary stream 3k or 3k+1; weak two-term odd stream cannot boil. Attack-only winner is a deterministic comparison of independent clocks, A wins iff 5b≤3a+epsilon(a) when A attacks odd and moves first. Named optimal odd triple bank yields label/filler factor k! k^k. Shared-state minimax and longest-removal questions remain distinct.
