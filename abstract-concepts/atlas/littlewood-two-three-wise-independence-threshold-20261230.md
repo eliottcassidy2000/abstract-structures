@@ -1,0 +1,3 @@
+# Pairwise/triple-wise independence threshold
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/4e680cb19f49bf46945d0888101dfe6384af6c34). n−1 bad-event bits marginal p=2/n. Pairwise independent count support1,2,4 with explicit probabilities gives full cover. Triple-wise independence forces P0≥(n−2)^2/n³, sharp via support0,1,3,4 for n≥6. Cubic dual (1−C)(C−3)(C−4)/12. At n14 P0≥18/343. Actual moment sufficient inequality M3<12−12M1+5M2; not a claim of arithmetic independence. Links exact within-class B2 covariance and general adaptive moment LP.
