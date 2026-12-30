@@ -1,0 +1,5 @@
+# Hidden diagonal stabilizers and exact mode width
+
+Carrier: named pure-period p-by-q torus. Mark: exact joint translation stabilizer, not only its two axis orders. If both pure periods are full, the stabilizer is the graph of an isomorphism of two cyclic subgroups of equal order d|gcd(p,q). There are phi(d) named choices; total mode header is ceil(log2 gcd(p,q)). Quotient Smith factors are gcd(p,q)/d and lcm(p,q); total independent symbols p q/d. Elementary-subgroup Möbius inversion counts exact primitive quotient colorings. Higher prime grids use axis-free subspaces with a Gaussian-binomial inclusion-exclusion, not cyclic graphs. This is a concrete torus carrier for marked gluing and dimension compression.
+
+[Proof, uniform rare-event law, and exact replay](https://github.com/eliottcassidy2000/each-problem/commit/33dd313aedc5062f5e0eaad63da305c5c9709748).
