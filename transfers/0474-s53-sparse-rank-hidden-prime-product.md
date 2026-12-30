@@ -1,0 +1,2 @@
+# Sparse relation circuit hides arbitrary prime products
+[Public proof](https://github.com/eliottcassidy2000/each-problem/commit/99d046f06c398f18271a4209946b763781c2dbce): binary doubling with copied registers gives a three-sparse signed square matrix with Smith form diag(1,…,1,N). Modular rank agreement is not integral certification.
