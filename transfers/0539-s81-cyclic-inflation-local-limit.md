@@ -1,0 +1,3 @@
+# Cyclic module run local limit
+
+[S81](https://github.com/eliottcassidy2000/math/commit/2b50eaca19ddb36afd2e4b6ec8e313125bd619e2) → [proof](https://github.com/eliottcassidy2000/each-problem/commit/0231a2dd7d2449cb75831beb3ba1fd09ed52d5e6). Equality of the lex product baseline holds iff only singleton SCCs have nonsingleton fibers. For triangle blowups with transitive fibers, the ordered path-cover distribution has simple-pole exponential generating function and uniform local Gaussian limit. The triple overlap of the run-count distribution, not just its exponent, determines the sharp Hamilton asymptotic.
