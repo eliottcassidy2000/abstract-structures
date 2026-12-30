@@ -1,0 +1,3 @@
+# Directional residue and divisor cluster lift
+
+At anchor j/n, preserve literal signed lower/upper margins. A missing unit residue gives one unwound strict interval of width≥1/(nX); proper-divisor anchor 1/d widens it to (n/d−1)/(nX) if all unmarked speeds avoid d-divisibility. Marked cluster [A,B] of multiples of n clears simultaneously in displacement (1/(nA),(n−1)/(nB)). Overlap gives actual strict witness without LRC(n−1). [Proof](https://github.com/eliottcassidy2000/each-problem/commit/3849855a78fca29cfca26e9874f8203284db5bff).
