@@ -1,0 +1,7 @@
+# Antipodal wall SCC endpoint word
+
+[All-order proof and 299,520 phase tuples](https://github.com/eliottcassidy2000/each-problem/commit/8e7d8a48277e25f8d5986f8f4a17fb02900f2b53), [S538](https://github.com/eliottcassidy2000/math/commit/56b22bd49b860c34b4e7551fe99c0d7495043586).
+
+A cyclic runner SCC with outside vertices forces all phases into a closed semicircle with both antipodal endpoints occupied. Under the archive's label tie convention, merge the endpoint labels into one x/y word, with every y beating every interior and every interior beating every x. Its unique cyclic SCC consists of all interiors and the endpoint interval from first x to last y (if x precedes y); prefix y and suffix x are singleton sites. Away from antipodal walls only transitivity or strong connectivity is possible. For n≥4 full augmented boards have exactly n−1 possible SCC partitions; lonely boards n−2. Every intermediate block and shore position is attainable n≥5 with strictly safe but tied phases. This is an exact finite geometric carrier, not an LRC proof.
+
+Crosslinks: [marked extension factorial law](https://github.com/eliottcassidy2000/each-problem/commit/27f6440a6893ec7085e3e739ea64f8aa13339986), [apex reduced universality](https://github.com/eliottcassidy2000/each-problem/commit/bd0f3a35505ad0d8db4b5a38e87c86da26875688), [whole-movie blindness](https://github.com/eliottcassidy2000/each-problem/commit/f96f170d299b74979e74f2606c260df3ce2d69fc).
