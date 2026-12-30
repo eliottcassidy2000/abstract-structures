@@ -1,0 +1,2 @@
+# Degree-one apex cone
+[Public proof](https://github.com/eliottcassidy2000/each-problem/commit/4bc8675aee804c603aea92370ccb813e37c92a9d): if v beats only u, appending v cones T−{u,v}, so its image in H(T−v) is contained in the deletion inclusion kernel. Exact integral 128-board aperture deck.
