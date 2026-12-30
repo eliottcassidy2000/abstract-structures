@@ -1,0 +1,3 @@
+# Exact labelled half-turn body
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/f23decaf1ae31c1cafb7e21636529666803647ad). Generic m-runner positions split into sign bit and order modulo 1/2; tournament=cut-switch of transitive. Fixed labelled runner source normalization rotates order, gives bijection 2^(m−1)(m−1)! distinct labelled states. Observer-marked union over actual speed systems has m!≤count≤m!2^m binom(m+2,2), hence Θ(m log m) log count. Rational position chart is realized via denominator Q at t=1/Q, adding whole Q multiples for ordering then gcd scaling. One orbit's small state count is not a universal dimension.
