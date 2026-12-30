@@ -1,0 +1,3 @@
+# Depth entropy does not order tight versus loose
+
+At ten moving speeds and threshold1/11, set {1,2,4,5,6,7,8,9,10,11} is strictly loose (zero-depth mass9744/304920) yet its depth entropy is smaller than the tight arithmetic progression1..10. The exact entropy order is integer product ∏n_j^n_j, certificate bitlength gap960. Identical first moments do not impose scalar order of zero-cell mass. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/8f906a1ee5ae89eefa9434e9817b3eb30a57849b).
