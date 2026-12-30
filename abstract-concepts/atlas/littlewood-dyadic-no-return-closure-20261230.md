@@ -1,0 +1,3 @@
+# Dyadic no-return closure
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/b5eab75db40a4b5bb819b69bce81b04a3849c613). For a finite loopless directed graph, simultaneous transitive closure by two-hop inference has round r reachability exactly distance ≤2^r. First opposing-edge conflict at ceil(log2 directed girth)−1; minimal underlying input contact count equals girth. Acyclic completion iff no conflict. Complete tournament collapses to one round (triangle); sparse circular endpoint-overlap graph can require unbounded rounds. Open and closed contact versions retain isolated thresholds. Related S549 endpoint-cycle cover, S550 THM-392, prefix/first-return duality.
