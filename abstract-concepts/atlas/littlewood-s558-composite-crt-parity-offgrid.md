@@ -1,0 +1,3 @@
+# CRT paired parity off-grid gate
+
+At modulus 2q, repeated residue pairs are antipodal on every grid phase and block strict sectors. A single multiplier q turns parity into a half-turn, and a nonconstant doubling orbit exposes a boundary; invariant masks instead contain a small or large odd orbit representative that constructs a safe open chamber. This connects the prior odd-table/CRT clock, S556 Farey interval width and named parity orbit. Uniform length 1/[2q²(2q−1)] transfers to all larger auxiliary prime grids. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/b7a75e95f271ff5ba391f99e1c6b32f08ec3838c).
