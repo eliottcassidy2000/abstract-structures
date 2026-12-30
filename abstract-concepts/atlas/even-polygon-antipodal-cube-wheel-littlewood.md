@@ -1,0 +1,3 @@
+# Even-polygon antipodal completion cube
+
+At even n=2k the initial bank's strict half-turn relation lacks k−1 disjoint diameters. Of its 2^(k−1) completions exactly one is regular, the cyclic interval tournament. Each flipped diameter changes two scores by ±1 and lowers cyclic-triangle count exactly one. A uniform completion gives a binomial deficit. On q=2p^e, the indexed unit difference counts are 0 for odd d, p^(e−1)(p−1) for even p|d, and p^(e−1)(p−2) otherwise; the equal order-six unit groups at 14,18 have different physical d=2 counts 5,3. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/a2265879250011365fad42499e9c59189641273e).
