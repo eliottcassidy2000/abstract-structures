@@ -1,0 +1,7 @@
+# Marked symplectic splitting: exponent rather than degree
+
+Carrier: unimodular symplectic lattice Lambda of a Jacobian, marked primitive sublattice U from a complete-intersection curve's map to the Albanese. Move: take U-perp and factor multiplication. Read: Lambda/(U+U-perp) ≅ U*/E_U(U). The largest invariant factor is the smallest scalar that lifts through the orthogonal complement, not its determinant. A rank-two diagonal family has exponent 1+m² and degree (1+m²)².
+
+Composition: the homology diagram, cup product, and finite trace divisor yield a PR multiplier M=delta·e for the degree-zero Albanese image, uniform over a bounded smooth projective format. Separate Betti numbers cannot read the kernel. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/06aaaa4e968a138019cf5cacb6840fa7ae6b9169).
+
+Connections: [close-block lattice isogeny cost](https://github.com/eliottcassidy2000/math/commit/fea29c621eb9ad6b58446446f1d2ee569b694d93), [same normalized packing and different integral exponent](https://github.com/eliottcassidy2000/math/commit/f4790d0033121676ba35ff210fa6f7af34fede90), and [adaptive exact wild ramification price](https://github.com/eliottcassidy2000/math/commit/d1ea2c9320675b4a779d45398998009ac781a1d3). These are marked-integral comparisons, not claims that the respective geometric objects coincide. Scope: actual H supplied; no general cubic rational witness height yet.
