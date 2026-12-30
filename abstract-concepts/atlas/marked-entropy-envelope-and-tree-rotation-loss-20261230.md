@@ -1,0 +1,5 @@
+# Marked entropy envelope and all-depth tree rotation loss
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/f9e398e8e71ac9e91f8991323f4828ff305d20ef), [S547](https://github.com/eliottcassidy2000/math/commit/1d1e3f55a1c416805e0bdf16a87a1e3fc0a18d41).
+
+With m=n−1 chips, exact max strictly-safe section entropy is log m−2log2/m, whereas overall maximum log m implies one or two chips in danger bins. Fixed b danger chips: maximize by balancing b in two marked bins and using distinct safe bins when b≥1. Every desired safe occupancy can be realized in one primitive bank all v≡1 mod n via CRT; time shift k/n permutes the entire n-ary tree at every depth and moves a chosen occupied bin into danger. Identical unmarked marginal and conditional entropy data, opposite safety. Correct chain rule sums increments, not absolute entropies. For blocker count mean λ, sharp no-zero entropy bound is log Σ_{j=1}^m r^j−λlog r with r determined by mean; exceeding it certifies positive mass, but AP isolated witnesses cannot. No general proof all exceed this.
