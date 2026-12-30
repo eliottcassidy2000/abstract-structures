@@ -1,0 +1,3 @@
+# Odd necklaces and converse powers of two
+
+Circular tournament class count B(m)=(1/m)Σ_{odd d|m} φ(d)2^(m/d−1), and self-converse SC(m)=2^floor((m−1)/2). Odd carousel run reversals are the cyclic necklace reflections; each reflection has one fixed part and paired remaining parts. Exactly B−SC classes occur in genuinely chiral pairs. First circular chirals at m6, (1,2,3) vs (1,3,2), m5 all self-converse. For dyadic m, B=2^(m−1)/m. Exact verification through m16. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/6c699e4a69474cd9b735f55e7b40d631bb8a905f).
