@@ -1,3 +1,5 @@
+- [Dead returns, integral seams and pairing registers](../abstract-concepts/fermat-dead-return-smith-pairing-register.md): missing prime-power return restored by repetition, exact Smith seam, paired-row rank and physical witness budget.
+
 - [Two parity Pell contents](../abstract-concepts/fermat-two-parity-pell-content.md): exact marked-period decoder and ramified prime loss distribution.
 
 - [Four-line Pell prime-axis memory](../abstract-concepts/fermat-four-line-pell-prime-axis-memory.md): four coprime factors per odd exponent rung and exact axis-debt bound.
