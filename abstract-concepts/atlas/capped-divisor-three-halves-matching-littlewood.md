@@ -1,0 +1,3 @@
+# Capped divisor three-halves sharing
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/f7e2f24fcb364f50d4faaafec1758c980db94be9), [archive S573](https://github.com/eliottcassidy2000/math/commit/94f3bd918cfc4d0c4818ce76d96339513b595b3b). The all-small-denominator gate through k reduces to the upper half antichain. At height≤2k, sharing is possible only as (2t,3t) via 6t, t in (k/4,k/3]; these pairs form a matching. Exact minimum ceil(k/2)−floor(k/3)+floor(k/4) and full size polynomial follow. The literal 3/2 rail resembles the Collatz exponent clock but is an exact finite cover only. The two other clocks reduce to conditional unit-shell coverage; the correlations and continuous contacts remain open.
