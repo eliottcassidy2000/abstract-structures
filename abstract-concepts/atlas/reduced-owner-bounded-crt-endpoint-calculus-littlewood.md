@@ -1,0 +1,3 @@
+# Exact endpoint CRT plus global physical width cap
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/10c36fd04ffdce17544f3946311715bfecef79e7). Adding v=nw to a fixed core at threshold1/n, strict failure iff each endpoint e=A/(nM) has wA modM in signed range floor((M−1)/n) and longest safe interval L has w<2/(n²L). For n≥4 these endpoint and length conditions force the same danger arc. Reduced denominator M rather than raw owner speed controls exact pin. CRT state pruning by least positive representative≤W avoids enormous full-period bitset. Zero residue always exists formally; actual height excludes ghost multipliers. Nonempty isolated-only core can always be killed by large common multiple. Exact fixed-core algorithm, not LRC.
