@@ -1,0 +1,3 @@
+# Physical hidden support versus residual spectral budget
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/40b712f62e8f5f1b056c43afd11d76e44d642272). A DRT's missing frequencies in any competitor must live wholly on the omitted sites. Their characteristic factor divides the induced skew matrix, so AM–GM on the remaining integral factor prices the exact physical dimension. For five omitted, two competitors each with an entirely hidden frequency are reduced to the odd-square ratio 7(a−7)/(3(a−3)), with first nontrivial sum 2530.
