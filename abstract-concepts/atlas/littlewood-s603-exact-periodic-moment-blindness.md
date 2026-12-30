@@ -1,0 +1,3 @@
+# Exact modular independence and moment blindness
+
+At θ=1/4 actual speed sets {1,2,3} and {1,2,6} have P difference (1−z)^3/12, matching M1,M2 but not safe mass. Taking a new block at a multiple of the full endpoint lattice makes its named danger vector independent in Haar measure of prior blocks. Parity ensembles across independent blocks match arbitrarily many moments at fixed threshold; single tuples at natural threshold remain separate. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/fdb54b8f28f84cd1221c30b81cb17cadc577192a).
