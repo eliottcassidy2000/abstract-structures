@@ -1,3 +1,5 @@
+- [Critical trace and terminal clock register](../abstract-concepts/fermat-critical-trace-and-terminal-clock.md): local critical period d or pd, third divisor clock and full Collatz terminal law.
+
 - [Dead returns, integral seams and pairing registers](../abstract-concepts/fermat-dead-return-smith-pairing-register.md): missing prime-power return restored by repetition, exact Smith seam, paired-row rank and physical witness budget.
 
 - [Two parity Pell contents](../abstract-concepts/fermat-two-parity-pell-content.md): exact marked-period decoder and ramified prime loss distribution.
