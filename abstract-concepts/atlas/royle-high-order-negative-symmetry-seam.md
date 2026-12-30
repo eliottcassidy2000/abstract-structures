@@ -1,0 +1,5 @@
+# High-order orientation-sign seam
+
+[S617 source](https://github.com/eliottcassidy2000/math/commit/252a61208178cffc28037e90fd169f245d210cf5); [proof](https://github.com/eliottcassidy2000/each-problem/commit/1fcf9d758c457754615b9819ec5af123cccce040).
+
+The least number of vertices supporting first negative automorphism order k=2^a≥4 is k+6. Below it, the largest orbit's reflection extends across all residual orbits (1,2, or one 4), so either reflection or its product with the negative rotation is itself a negative involution. At k+6 a 4-orbit and a 2-orbit share a parity seam incompatible with reflection. Their marked neighborhoods recover a k-cycle with antipodal matching; automorphism group exactly C_k and only odd powers have negative sign. For k=2 use K2. Test order2 through nine vertices, then the largest power of two ≤n−6; isolated padding shows sharpness. This shows that checking involutions can miss full stabilizer character, and a proper subgroup can pass every sign test. A finite graph symmetry result rather than a type bijection or Moore existence argument.
