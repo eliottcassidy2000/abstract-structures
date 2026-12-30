@@ -1,0 +1,3 @@
+# Single AP swap: named tent compiler and full bound
+
+[Archive S610](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L68969-L68974); [reviewed all-one-swap theorem](https://github.com/eliottcassidy2000/proven-conjectures/commit/3595b1ac7cfeb61ac1d9d2cad969ae5df4f0235d). Every upward replacement b≥n of one runner a in 1..n−1 satisfies LRC, strict when n|b; high a and nonmultiple b exact1/a. Low a reduces to a signed unit-residue tent; the new runner's period translates the optimum into a clipped two-period window, yielding O(a) rational candidates irrespective of b. This is a complete family, not arbitrary multi-swaps.
