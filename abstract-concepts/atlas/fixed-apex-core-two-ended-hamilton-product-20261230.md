@@ -1,0 +1,3 @@
+# Fixed-apex two-ended Hamilton product
+
+For k named apices and m transitive base vertices, assigning base vertices among k+1 increasing blocks factors Hamilton counts at the low/high endpoint registers, with uniform exponentially small error for fixed k. Individual core flips affect ≤(k−1)!k^m paths. In iid fair ports the limiting product has relative variance A_k²−1 where A_k is a finite binomial sum of simultaneous first-occurrence matches; sequential k→∞ limit e−1. k=2 mean 1/8, variance441/25600. This is a q-ary extension of the binary inversion observer and preserves named endpoint coincidences. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/cf8389018339a8b43c869f76c9493244107e9d21).
