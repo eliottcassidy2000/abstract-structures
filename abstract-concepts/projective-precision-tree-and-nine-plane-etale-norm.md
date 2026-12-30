@@ -1,0 +1,5 @@
+# Local precision trees and finite étale plane-grid descent
+
+[PR precision tree](https://github.com/eliottcassidy2000/each-problem/commit/e39ce9bad5d4744e681f1d13231a6f993a225cf2): carrier is an integral projective polynomial system; mark a nonzero smooth-chart minor and two algebraic inclusion identities. The residual child is lower dimensional. Read is an exact finite local existence test with prime-independent precision, not a rational-height bound or full affine solver.
+
+[Étale incidence norm compiler](https://github.com/eliottcassidy2000/each-problem/commit/f607562f54037e7d0eea2ac258f4fc6dada18f31): nine slots, six cliques, two shores and eighteen incidences retain the Galois action through multiplication, rank idempotents and norms. Only slot-factor class groups are killed; S-unit ratio equation and cube absorption become actual norm operations. Compare [Euclid's independent chart](https://github.com/eliottcassidy2000/each-problem/commit/8cc55584ec0ba5f2485e2bf7dec97d88961e8db5). These are bounded modules of the conditional cubic Boolean theorem; global positive witnesses still require the two non-torsion seeds and middle geometry.
