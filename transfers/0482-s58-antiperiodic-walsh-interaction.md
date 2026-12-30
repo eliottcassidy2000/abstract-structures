@@ -1,0 +1,3 @@
+# 482 — signed cyclic operator with one antiperiodic seam
+
+[Historical S58](https://github.com/eliottcassidy2000/math/commit/388d05231e0dfbcb3a27c1e86fcf8979403d616e) · [proof](https://github.com/eliottcassidy2000/each-problem/commit/d8452718f7ecbba557f972b86f90d277d5060033). The multiplier action in primitive-root coordinates is a signed cyclic shift T with T^m=-I. Every quadratic Walsh interaction matrix commutes with T and is diagonal in its simple antiperiodic Fourier frame; conjugate modes pair, and the even midpoint coefficient vanishes. The odd-m real mode is the Paley sign vector. This operator structure does not certify a full Boolean maximizer.
