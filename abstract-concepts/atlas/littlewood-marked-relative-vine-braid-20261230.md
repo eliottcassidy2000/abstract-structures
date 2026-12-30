@@ -1,0 +1,3 @@
+# Marked relative persistence vs unmarked topology
+
+[Theorem](https://github.com/eliottcassidy2000/each-problem/commit/add37b340660f3987babb072ff1344148d920274). True radial annular braid class cannot determine fat angular channels; sequential and synchronized representatives share the same homotopy but opposite fat-channel property. Circular-geodesic finite H0 barcode omits maximal gap, union H1 birth restores it. Relative H0 against deletion of the observer retains exactly its singleton duration, with tight-wall read via left limit. This gives a model for marked topology that distinguishes observer data from an ordinary barcode.
