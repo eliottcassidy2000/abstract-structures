@@ -1,0 +1,3 @@
+# CRT pair covariance sign
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/b32698543802518f9d8d51a0095c78ed8ca099f4). Reduced coprime speeds a,b: safe pair mass=(1−2h)^2+[B2((a−b)h)−B2((a+b)h)]/(ab), fractional arguments. At h=1/(2p) with reduced difference multiple p, aligned lift diff 0 mod2p gives +x(1−x)/(ab), opposite lift p mod2p gives −(x−1/2)^2/(ab), x={(a+b)/(2p)}. Initial n=14 six paired CRT marginals near independence but full mass zero; not 7-way proof. Division by gcd preserves named parity only in appropriate reduced coordinate.
