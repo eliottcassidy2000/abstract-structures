@@ -1,0 +1,3 @@
+# Sieve coverage density and maximal modulus panel
+
+Only upper-half moduli need be covered. Primitive coverage density at fixed runner count is exact finite CRT count divided by its local primitive fraction; it is positive, yet decays exp(−Ω(n/log n)) as n grows by independent prime panel. Primitive square-offset lifts maintain coverage, non-AP shape and clearance→1/2. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/8df76de88931312c4da8af99fac6d55d88434f6f).
