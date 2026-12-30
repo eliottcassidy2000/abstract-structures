@@ -1,0 +1,3 @@
+# Three-tile synchronization
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/4e132aece34b7aadd063b67c83631189398aea12). Difference half-turn signs A,B with reduced d,e have EAB=1/(de) if both odd, 0 otherwise. Sync a.e. iff equal differences. Reversal complements both while preserving apex. Conditional independence if two distinct lower dyadic valuations than slow speed. Same primitive speeds1,2,3,4,6 at1/5 vs7/40 produce identical joint bits(1,0,1), but safe vs unsafe respectively. No three-bit sufficiency.
