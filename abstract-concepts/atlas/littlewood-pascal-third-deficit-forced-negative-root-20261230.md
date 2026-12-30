@@ -1,0 +1,3 @@
+# Forced negative root in Pascal collision budget
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/3e376a0f30021bfe05d2a126690dc12375b4f2e3). In saturated H=3^k one-singleton bank at r=k−3, the gap polynomial is (1−x)^d Q with d=k−2 and deg Q≤2. A nonzero Q(−1) costs at least 2^d coefficient L1 mass. If Q(−1)=0, write Q=(1+x)(A+Cx), then symmetry and convexity reduce the entire integer optimization to 1,1+x,(1+x)^2. The exact least padding is min(2^(d−1), central binomial(d), 2 max_i[binom(d,i)−binom(d,i−1)]). The third term is total variation of the first binomial-difference wave. This is a marked partial deck price, not full deck equality.
