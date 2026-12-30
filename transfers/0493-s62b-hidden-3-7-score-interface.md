@@ -1,0 +1,3 @@
+# Exterior sign alphabet → genuine module or antipodal seam
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/94a61babe0afc762e1ef8cd015f97f329190d932). Hidden squared frequency 3 on five sites forces a directed triple module. Hidden 7 has a unique equal-exterior pair whose difference spans the hidden plane with its skew image, forcing a named transitive triple between opposite contacts. Regularity detects the two cases by existence of a marked induced score of magnitude three. This is a physical additional mark, not a diagonal spectral implication.
