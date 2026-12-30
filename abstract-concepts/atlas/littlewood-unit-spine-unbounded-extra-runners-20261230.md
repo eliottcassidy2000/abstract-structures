@@ -1,0 +1,3 @@
+# Bounded core, unbounded added runner escape
+
+For n14, eight of nine canonical mod27 unit labels plus four bounded slack multiples3 admit one arbitrary added speed; with three bounded slacks they admit two arbitrary distinct extra speeds. Core gap minima 5/1848 and13/2772, one-extra intermediate minimum9/3920. Above respective thresholds53 and two-free86/63, connected gap or measure escape proves strict witnesses; exact bounded endpoint checks finish all lower heights. Source's same-shell and full-cover guards removed. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/b899da90310f381928f76dee90b9934d037d2e82).
