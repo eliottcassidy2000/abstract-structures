@@ -1,0 +1,5 @@
+# Fixed-divisor budget and complementary cycle residual
+
+Carrier: smooth cubic surface and a named closed point. Mark: its degree and the common fixed divisor of the quadratic ideal. Move: choose two generic quadrics, then subtract the supplied point from the length-12 intersection. Read: residual degree 12-d when the moving intersection is proper. Defect: common divisorial support has degree at most four, and Hodge index bounds the remaining self-intersection; a rank-one invariant Picard lattice forces the fixed part to be a plane section, incompatible with noncoplanar seeds. Composition: degrees 7 and 8 feed the bounded 5 and 4 witness decoders, respectively. Scope: a supplied seed, not a uniform seed producer.
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/35302deff0678d988678e44fb475dc14dfaeb6de).
