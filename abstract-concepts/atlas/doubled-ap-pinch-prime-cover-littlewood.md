@@ -1,0 +1,3 @@
+# Single doubled AP entry: exact pinch and prime cover
+
+[Archive S608](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L68957-L68962). [Reviewed full classification](https://github.com/eliottcassidy2000/proven-conjectures/commit/9042007b9be6a94394d48145821002f8131b90f2). Let h=n−a, B_min=min of coprime b=1..a−1 padded by a iff b<h. The exact maximum is max(1/n,2/(2a+B_min)); tight iff a≥2h and no coprime site in [h,2h−1]. The abstract additive interval prime cover emerges from the real antipodal residue with the largest marked speed; for h=2,3,4 this gives moduli 6,30,70 and infinitely many tight families. All single-entry doublings of AP are proved, not general LRC.
