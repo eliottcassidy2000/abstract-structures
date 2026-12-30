@@ -1,0 +1,3 @@
+# Conference overlap graph and square parity
+
+[Proof and nine-clock census](https://github.com/eliottcassidy2000/each-problem/commit/b0f160df7f975fda8c1e29ee5e483845fd52518e). For quasi-doubly-regular T of order n=4k+1, mark common-outneighbor count k−1 by A. If A has conference parameters, the skew Gram law is SSᵀ=(n−2)I+J−4A and the two nonzero eigenvalues are n±2√n. The marked Pfaffian square is n^(k−1)(n−4)^k. Hence n must be a square for even k, and n−4 a square for odd k. At order 9 exact enumeration gives two classes with the same pair histogram; the rook-overlap class has H=3333 and the nonconference class H=3357. Their difference is 24. This is a conditional arithmetic obstruction on the overlap graph, not an unrestricted existence theorem.
