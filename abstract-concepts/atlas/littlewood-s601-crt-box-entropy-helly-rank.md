@@ -1,0 +1,3 @@
+# CRT box entropy versus Helly rank
+
+Point congruences compatible pairwise have a single coset, entropy log₂lcm=sum e_p log₂p. A single prime supports general set constraints of unbounded minimal obstruction size. Nonnegative weighted CRT reads factor on a period M and have relative box error≤M/X, so log₂M vs log₂X is the resource boundary, not simply number of primes. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/f0079c91c319765db3fcd419709f578be75a0fe7).
