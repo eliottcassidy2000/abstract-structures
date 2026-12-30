@@ -1,0 +1,3 @@
+# Hidden common sum as a conditional safety register
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/3394ccbca95746102001e975d46a2b56c9d1e525), [independent base-A coupling](https://github.com/eliottcassidy2000/each-problem/commit/cacbf6b395a7bb17f58c43fb3b4c8d93e3f79984). For r pairs sharing sum s, conditional visible safe mass F(s)^r where F=1−2b+(b−||s||)_+, b=2θ<1/2. Exact integration gives visible mass I and augmented J; J/I decays exponentially with r. Four-term visible dependence positive versus iid, hidden node insertion negative. Primitive physical realization through powers A, independent leading digits yield explicit O(r/A) volume bounds. A virtual node's pressure is real yet not a maximin certificate.
