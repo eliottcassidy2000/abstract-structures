@@ -1,0 +1,5 @@
+# Common resolution and marked principal-function compiler
+
+Carrier: geometrically rational smooth resolution Y, common blowup W over P^m. Marks: total exceptional divisor classes, actual prime divisors and their conjugates. Move: push to P^m, subtract known homogeneous hypersurface factor ratio, and read residual exceptional valuations. Read: integral Pic(Y) quotient and principal relation functions without searching any Riemann–Roch space. Composition: finite generic-resolution atlas on each fixed-format cubic parameter stratum; specialize the finite étale splitting cover and restrict its actual Galois action. Scope: classical existence of a fixed-format PR compiler conditional on BM sufficiency for rational-solubility decision, not explicit executable atlas or witness height.
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/9c106a5b92d74dac777f1d813de069ffaca5581a).
