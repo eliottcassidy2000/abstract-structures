@@ -1,0 +1,3 @@
+# Marked zero mode and scale separation
+
+Conditioned on all required nonzero directions having appeared, the unused neutral symbol count converges to Poisson(λ), λ/(1−exp(−λ))=2. Marked and unmarked physical half-shores split independently with means λ/2. The per-tuple fraction decays exponentially but the actual count grows superexponentially. This is a direct bridge between entropy, repeated occupancy, and marked CRT cuts. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/a2c4ee196880ae8d130566be2cf2b04ebe0342cc).
