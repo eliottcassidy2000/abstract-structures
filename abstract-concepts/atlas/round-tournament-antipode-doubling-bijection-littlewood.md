@@ -1,0 +1,3 @@
+# Round tournament doubling by intrinsic antipodes
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/1f66d97e6bbbb810ef2482f041dedc7006b26e2a); S577 archive. Any even polygon diameter completion on 2m sites maps to its m winners; inverse reconstructs successor from out-neighborhood source, then inserts formal antipodes after the last consecutive outneighbor. Monotone insertion yields exactly m−1 events separating each antipode pair. Equivariant with rotation and converse. The 2m-site simplex mesh and m-site round tournament have identical abstract class and stabilizer profiles. On m13, 316 ordinary, 64 self-converse, 190 merged; no implication about actual physical lonely runner realizations.
