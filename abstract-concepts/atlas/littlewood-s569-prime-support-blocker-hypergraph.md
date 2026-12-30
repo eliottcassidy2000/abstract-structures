@@ -1,0 +1,3 @@
+# Prime-support hypergraph and private unit pinches
+
+For a pair's sum D with reduced sum≤n, every unit pinch makes the pair safe. Other runners' bad residues live on divisor slots d=D/gcd(c,D); units with d≤n are safe except d=1 shields. Prime-support hypergraph components factor the exact safe fraction; a componentwise union bound and unit residue prefix-antichain lane count recover certificates missed by global addition. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/52abe474a1837de2ae80c6204bab60bcc6bbeab4).
