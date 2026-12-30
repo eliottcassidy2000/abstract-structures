@@ -1,0 +1,5 @@
+# Finite affine mark index versus actual Picard torsor
+
+Carrier: (sum=1) words over F3 modulo the constant line, with a full symmetric action, and sizes divisible by 3. Mark: counts of all three symbols modulo cyclic rotation. Move: orbit enumeration, then signed trace/Bezout. Read: orbit size multinomial; minimum degree d, index exactly 3^v3(d). Two independent factors multiply both minimum degree and index. Defect: a finite affine cohomology class may remain nontrivial even when its image in an abelian-variety torsor vanishes by a nonzero Kummer lift. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/9eef1f16dc53c15e572a02e931a4ffcac87673de). Scope: finite branch marks only; no obstruction to the actual curve having index 1.
+
+Companion finite chart: [Krylov primitive/action comparison](https://github.com/eliottcassidy2000/each-problem/commit/037a0741bfb175564664c82de16b63ef3414f9e7). A single separating generator recovers named functions through the same power-basis determinant. Keep coefficient and denominator marks; generic rank alone does not produce a good integral model.
