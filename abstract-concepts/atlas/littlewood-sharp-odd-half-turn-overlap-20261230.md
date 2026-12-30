@@ -1,0 +1,3 @@
+# Opposite-rail overlap extremum
+
+For reduced odd a,b and threshold1/n, n≥5, half-turn mixed overlap =4/n²+(||(b−a)/n||²−||(b+a)/n||²)/(ab). Unique maximizing ratio 1:B for least odd B≥n/2+1, aside n5,9 where B=3,5. At n14 maximum2/63, ratio1:9, unlike same-rail minimum ratio1:13. Exactly two odd runners leave a positive safe set whenever the even-good mass exceeds 4/63. Pair interval histogram reduces to the difference of two squared phase distances, while a global multi-owner cover still needs extra data. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/d2d02f17134ed5721a6ecebcd52e75086558135c).
