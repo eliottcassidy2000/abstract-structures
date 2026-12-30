@@ -1,0 +1,3 @@
+# Three-speed finite measure-gap cutoff
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/0c8e765c63dd5cf781285a42447fe10502a8cfec). Positive Jackson kernel m=337, Fourier box K=672. Compare actual uniform-marginal orbit to rank-zero/one reference torus, with product L1 cost ≤9/m. Reference mass≥1/16 by literal rank-one character sums, so mass>1/28 unless two independent resonances in box. Primitive speed cross product then max≤2K²=903168. Additionally noncoprime pair and anything other than two odd speeds are eliminated. Finite residual NOT checked. This gives explicit quantitative transfer from low-degree arithmetic marks to an unrestricted-size result.
