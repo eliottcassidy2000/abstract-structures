@@ -1,0 +1,3 @@
+# Four-runner parity-cancelled mass and tightness
+
+At threshold 1/4 the half-period kills a product precisely when the number of odd clock speeds in it is odd. The pair correlation is a signed reciprocal of the reduced speed product, zero for opposite reduced parities. Three odd speeds give sharp safe mass 1/18 at 1:3:9; one odd gives 1/12 at even-pair ratio 3. The surviving triple mode (two odd) is resolved geometrically: every c-safe wall of larger odd a would need the smaller odd b to share it, forcing both reduced moduli to be 3, hence the unique primitive tight bank {1,2,3}. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/1bd2d9e228a57e7fbf3f3e21da72a90f36621bbc).
