@@ -1,0 +1,3 @@
+# Cyclic run closure: cut at internal or external contacts
+
+[S83](https://github.com/eliottcassidy2000/math/commit/1cef150d26a1b19f515e3a28a203478a90a5638a) → [proof](https://github.com/eliottcassidy2000/each-problem/commit/fb49eaf9cd8be16de526b369a083e5d1e43b0d94). A directed cyclic maximal-run word in C3[TT_m] has equal r visits in all three fibers. Each cycle is counted r times if rooted at a first-shore run, and its 3r cross cuts all close in the equal-run mode; its other cuts give one-extra paths. Two-extra mode cannot close. Gaussian run local limit gives the exact limiting closure fraction.
