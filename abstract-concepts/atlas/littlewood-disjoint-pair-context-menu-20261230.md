@@ -1,0 +1,3 @@
+# Four-vertex disjoint-pair context menu
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/a4919b6ccb50a202dc30dacab32cb474a85260e9). Two disjoint variable arcs, fixed 2×2 cross matrix. Odd weight gives all four classes once; 0 or4 weight all transitive; weight2 permutation or complement all strong; weight2 adjacent gives transitive/strong twice. Histogram size1:4,size2:4,size4:8 across 16 contexts. With fixed Hamilton path, aligned apex weight3 yields all four classes; closing apex weight2 permutation collapses to one. Matching size floor(n/2) in skip graph is not statistical independence; n14 distinct CRT classes speeds1,2 covariance5/98.
