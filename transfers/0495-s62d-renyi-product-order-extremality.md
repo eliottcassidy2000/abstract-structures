@@ -1,0 +1,3 @@
+# Product order versus entropy majorization
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/de896a748bc7310918851e5b40ddcf8fdee0f7f3). Coefficientwise Pfaffian extremality gives a product order. Positive integral representations transport it to all Rényi entropies through α=2 and an exact Shannon gap integral. Ordinary majorization fails at n=9, so this is strictly different from cumulative-eigenvalue domination.
