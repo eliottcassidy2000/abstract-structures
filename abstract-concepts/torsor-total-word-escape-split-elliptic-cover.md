@@ -1,0 +1,5 @@
+# Total-word torsor escape
+
+Carrier: projective abelian torsor and a forbidden closed set of degree D, dimension s. Mark: the actual rational starting witness and its subgroup orbit, optionally a supplied mark-stabilizer. Move: intersect translates over an L1 word ball, not a rectangular grid. Read: degree-weight potential D(D+1)^s bounds the radius at which stabilization is invariant under every direction. Defect: a real spanning set need not generate the lattice, but subtracting only those same integral directions ensures its orbit still contains the original outside witness. With covering radius μ, the target bound is kqμ(√r+2L), no exponential generating set. Composition: product elliptic targets have sum-of-squared covering radii, so conditional numerical BSD on the elliptic factors suffices for a supplied cover witness compiler. Scope: finite morphisms of actual torsors, not general cubic varieties.
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/1d2267fbabdb6c90da80b918d6cfddfbaafd8b7d).
