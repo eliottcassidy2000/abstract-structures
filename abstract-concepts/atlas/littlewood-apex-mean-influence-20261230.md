@@ -1,0 +1,3 @@
+# Conditional apex mean influence
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/3f96b303b3ca023b41bbbaa0c41bb23437f708d5). Fix directed Hamilton base. Closing apex anti-aligned changes H by positive mean exactly 2^−(n−2)Σ_proper F (1−(−1)^(l+r))(n−|F|−1)!∏inside(1+(−1)^L). Formal coefficient A(x)Σ(k+1)!B(x)^k with A=4x³/(1−x²)^2 and B=x(1+x²)/(1−x²). Individual H can decrease: n5 reverse all other free arcs gives11→9; first order with decrease. Distinguish average conditional tiling from pointwise proof/runner arithmetic.
