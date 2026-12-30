@@ -1,0 +1,3 @@
+# Strong local tournament insertion gap
+
+[Archive S615](https://github.com/eliottcassidy2000/math/commit/7506846fccecda5c0d9fc19d8c24b85fd3110ba3). [Reviewed proof](https://github.com/eliottcassidy2000/proven-conjectures/commit/45fafa052e2a2387417b409dcd439b98bf56f115): two transitive shores imply at most one path of a deletion card has a unique insertion site; every other has ≥2. Strong card induction gives exact H≥2^(n−2)+1, equality only C3[TT_(n−2),1,1]. Ordinary tournaments can have much smaller H, so this is an all-order local gap certificate, not unrestricted Chan–Pak. Preserves the marked insertion word rather than counting scalar spectra directly.
