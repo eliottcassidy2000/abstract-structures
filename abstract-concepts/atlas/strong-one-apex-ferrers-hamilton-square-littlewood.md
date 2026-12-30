@@ -1,0 +1,3 @@
+# Transitive-deletion Hamilton Ferrers extremizers
+
+[Archive S615](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L68992-L68997); [reviewed formula](https://github.com/eliottcassidy2000/proven-conjectures/commit/71cd536aec5882c20a6a6989a97b26973f80ef61). Exact path split at apex gives a weighted binary inversion statistic plus 10 count. Every internal 01→10 strictly decreases H, fixed-composition Ferrers antichain; balanced minimum at m=2t+2 is (2^t+1)^2, giving Fermat squares when t=2^j. Sharp structural strong subfamily excludes 7,21 and sees H63 on two converse words, not all Chan–Pak.
