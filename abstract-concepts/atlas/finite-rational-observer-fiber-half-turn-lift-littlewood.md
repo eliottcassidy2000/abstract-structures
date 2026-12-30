@@ -1,0 +1,3 @@
+# Finite rational observer fibers with full half-turn supremum
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/5348e07b38f87c0061eca110d89aed1386c58171), [S574 private pivots](https://github.com/eliottcassidy2000/math/commit/70e7729f4082c794a282d2169e4a73c8bcee1c48). Any primitive labelled tuple, any fixed finite rational phase register, even fixing one speed, admits congruent geometric height lifts with maximin arbitrarily close to 1/2. The Lipschitz drift is bounded by 1/(2(R−1)). All incidence and private owner marks remain unchanged. Finite phase read cannot bound the continuous observable above without height or adaptive contacts. This is a precise resource-bound separation, not LRC.
