@@ -1,0 +1,5 @@
+# Cauldron homogeneous divisor cover
+
+[S618 source](https://github.com/eliottcassidy2000/math/commit/f9009fc7a7f3b000639350002b5fefb0a70018ca); [new theorem](https://github.com/eliottcassidy2000/each-problem/commit/b8262e245ac042eb5fca5426c285fc1fa10dce6a).
+
+For k colors in a staged removal game under a homogeneous additive equation, every monochromatic triple's target is the color maximum. At a prefix T before the final boil, at most k−1 death targets exist; each dilated forced interval d[1,B] must contain a target divisible by d. So the death-product is divisible by lcm(1,...,floor(T/B)); at least one death≤B. Gives effective all-order upper O(k B log(k B)), improved finite exact mask checks, while complete-tape witnesses give Rweak(4)≥71 and Rclassical(4)≥61. The latter refutes the small-rung formula S(k)+2^k−1. The small finite cover condition is necessary only; actual chronological color constraints are stronger. Connects first-hit marks, homogeneous dilation, and removal stages without treating a scalar Schur bound as the whole schedule.
