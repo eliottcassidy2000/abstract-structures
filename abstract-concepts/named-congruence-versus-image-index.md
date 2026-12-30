@@ -1,0 +1,9 @@
+# When an image index measures a different congruence
+
+**Carrier:** an integral two-coordinate image with complete odd saturation. **Mark:** the actual linear form θu+v, not a freely chosen primitive direction. **Loss:** a covolume 2^k does not say this particular form vanishes mod 2^k.
+
+* [First unequal run](https://github.com/eliottcassidy2000/each-problem/commit/87c537ed13778e2bd2447fe00bdc2813974828d4): at one contact, normal order at least three, a difference filter gives an even-first-coordinate witness attaining the last guaranteed bit and an odd-first-coordinate companion. At order two the integer 493 loses a bit despite the same determinant bookkeeping.
+* [Hankel quotient comparison](https://github.com/eliottcassidy2000/each-problem/commit/7886af23563981e37b1d2a00076ae4973bd71784): an adjacent-column operation keeps the target specifically as a pair of classes, a terminal tail and a geometric direction. A finite minor controls when the tail dies. The analogous real difference operation bounds the cost; the integer index alone cannot do so.
+* [Seven-conjugate test](https://github.com/eliottcassidy2000/each-problem/commit/994a87e473b8cf1019f093122f0a34a6a759f28f): a different marked determinant loses a winding parameter if only consecutive triangles are retained. An exposed pole on a five-cycle restores it. [One exceptional parameter](https://github.com/eliottcassidy2000/each-problem/commit/ddfdc94df9cad4b8442a9480fabab2b65ccf1407) can pass while generic ones fail. [Two local successes](https://github.com/eliottcassidy2000/each-problem/commit/8c2ffe376c6b8321e5732d6a55000aba5025fbbf) can still miss another prime's veto.
+
+The common test is to keep the named functional or parameter before changing coordinates. This is a comparison of proof strategies, not an equivalence of the arithmetic problems. Next: bound the last elementary divisor of the Hankel window using its run structure rather than a determinant-size bound.
