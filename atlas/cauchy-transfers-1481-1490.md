@@ -1,0 +1,26 @@
+# Transfers 1481–1490: exact physical window codes, quotient clocks, and integer extraction
+
+| Transfer | Mechanism | Verified proof |
+|---|---|---|
+| 1481 | departure shell exact gcd gap, linear congestion | [proof](https://github.com/eliottcassidy2000/each-problem/commit/75d1f4be2d01895dfc3cc0b1a15c898d6775d13f) |
+| 1482 | cycle-count rooted integer safety | [proof](https://github.com/eliottcassidy2000/each-problem/commit/e9d726587a39a70859c8781a6a3a11c9dcc3b299) |
+| 1483 | deterministic carousel packing-mode bound | [proof](https://github.com/eliottcassidy2000/each-problem/commit/0bbe693f108fe9e73d771d7c7875565432d5f212) |
+| 1484 | touching-window run gas and diagonal-seam subtraction | [proof](https://github.com/eliottcassidy2000/each-problem/commit/c4c953cd942703b8aa594277ec4d1554a7918bbe) |
+| 1485 | normalized subset convolution and parity capacity | [proof](https://github.com/eliottcassidy2000/each-problem/commit/18f649c2b8df45ad6aca3a16d6e87d663feccbf9) |
+| 1486 | Lah complement transform and all forest parity | [proof](https://github.com/eliottcassidy2000/each-problem/commit/09d75ed6aa01afaf2b7ce76bef08747ed4bb65d7) |
+| 1487 | physical-radius nested extremizer | [proof](https://github.com/eliottcassidy2000/each-problem/commit/a7c471c922520c4668f31ff5066966fa4eed3e7b) |
+| 1488 | isolated q-Burnside product | [proof](https://github.com/eliottcassidy2000/each-problem/commit/5dbe66df495ff99bad468e1518aff9322566abff) |
+| 1489 | mirror-word ternary seven-clock and entropy | [proof](https://github.com/eliottcassidy2000/each-problem/commit/ffb4e36c25c02c2d4ab9da4216767b16c93a82a0) |
+| 1490 | injective before-after code and overlap penalty | [proof](https://github.com/eliottcassidy2000/each-problem/commit/17d2910396fb12a4eefd39a2da9af641ea720f18) |
+
+## Reusable mechanisms
+
+- **Preserve arcs before mixing.** A physical backward tile in a total-order chart gives a binary before/after code for every strictly intermediate vertex. Selecting the tile carries one active/inactive mark. Pair overlaps impose relative-order consistency, and the greedy precedence reconstruction shows why this is a genuine injective code for Hamilton paths. [Exact bound](https://github.com/eliottcassidy2000/each-problem/commit/17d2910396fb12a4eefd39a2da9af641ea720f18): product capacity, equality iff interior-disjoint windows, exponential loss for a matching of named conflicts. In the equality subclass, selected tiles break into consecutive runs, so the weighted cycle count remains correct even when adjacent windows touch. The same physical run allocation gives the leading fixed-radius H term; [strict rearrangement at second coefficient](https://github.com/eliottcassidy2000/each-problem/commit/342a4d038965bc8e2e2353debcf434d6789f5cc0) forces nested matching, and [explicit threshold](https://github.com/eliottcassidy2000/each-problem/commit/33880762ed4902e228718c7348b7eb917c54b75b) lets the radius grow sublinearly. Compare [marked-path-jet-comparison](../concepts/marked-path-jet-comparison/README.md), not an identification of scalar Hamilton depth with graph distance.
+
+- **Two different quotients of binary words.** Adjacent-pair grouping preserves the two-state Fibonacci transfer. First-last pair-sum forgets orientation; the run-start count restores the fiber exactly (2^r), terminal middle bit matters. The weighted quotient gives phi^2 at y=2 and the real seventh-root eigenvalue 1+2cos(2pi/7) at y=1. This is an exact quotient of a word language, not a geometric mirror or tournament isomorphism. Compare [cross-fold-seams](../concepts/cross-fold-seams/README.md).
+
+- **Canonical normalize before reading residues.** Rooted cycle support counts are transported by translations of the actual circulant, not abstract stabilizer size. For modular SSC the division by step must occur before CRT; the unordered pack injects into even permutations of I+A, giving the exact worst-case two-prime bound at n<=25. The ordered factorial-scaled count is a different register. For general directed path forests, complement expansion yields the signed Lah involution; even off-diagonal factors force all forest coefficients to preserve parity, and the next Hamilton gap bit needs 2- and 3-component counts. Compare [marked-integral-lattice](../concepts/marked-integral-lattice/README.md).
+
+- **Relative shells and numerical coincidences.** [Linear congestion strip](https://github.com/eliottcassidy2000/each-problem/commit/8154f5f426f8abd5a4fd2df9f03c107d7472b9a9) controls the lost gcd between good/bad orbit lengths and the first near-capacity transition. In the q-Burnside product comparison, the isolated 3*7=21 is not a multiplicative recurrence or an H-spectrum model. Deterministic carousel mode bound disproves the archived claim that maximum packing size eventually dominates; a finite saddle crossover is not a global spectrum theorem.
+
+These transfers give exact scoped relationships or obstructions, not proofs of unrestricted Chan–Pak, Gilbreath, or general cubic witness bounds. The [relative cubic Sha gate](https://github.com/eliottcassidy2000/each-problem/commit/a29ff459ed463e29e5c81144be461db1628d2787) likewise needs rank stability plus a torsion-neutralizing local condition, not just a shared splitting line.
