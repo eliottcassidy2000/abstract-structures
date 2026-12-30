@@ -1,0 +1,2 @@
+# Literal projected-boundary inclusion rank
+[Public proof](https://github.com/eliottcassidy2000/each-problem/commit/f856e87063500ade1f189bb74e69dc6d4b4dbf74): all 3192 seven-vertex cards have saturated relevant matrices; projection of the actual parent boundary to words containing a deleted vertex reads the kernel without a ghost-cycle surrogate.
