@@ -1,0 +1,3 @@
+# Native-threshold cut and universal marked menu
+
+[Theorem and audit](https://github.com/eliottcassidy2000/each-problem/commit/9852379e751a8cab8e06c2f1d315c7eff67c2a23). At radius 1/n on n points, the largest gap cuts a circle to a proper interval graph. The exact phase charts have a denominator n²; integer CRT combines the entire rooted menu into one primitive bank. This is a useful example where a strong object-level restriction coexists with complete saturation of the allowed menu. Counts 9,21,55 at n=4,5,6 are classical proper interval counts; actual every-bank reachability remains the conjecture.
