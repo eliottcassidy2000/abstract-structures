@@ -1,0 +1,3 @@
+# Continuous frame rigidity versus quantized occupancy energy
+
+[Theorem](https://github.com/eliottcassidy2000/each-problem/commit/127eaa04e7d2de0eb6cd238b17a247cf9bc695a2). For n−1 unit-circle phases the sharp max of first n−1 Fourier sums is at least 1, equality exactly the missing regular n-gon; near equality has an explicit Dirichlet-kernel stability bound. Strictly lonely quantized vectors have energy ≥3n−1, whereas the closed regular wall has n−1. Tie range includes zero only at exact polygon, all positive allowed counts realizable. This separates continuous rigidity from discontinuous cell-energy and threshold registers.
