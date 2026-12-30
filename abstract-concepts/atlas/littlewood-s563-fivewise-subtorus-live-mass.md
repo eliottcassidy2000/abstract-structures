@@ -1,0 +1,3 @@
+# Five-wise orbit subtorus live mass
+
+Nonreset means orbit rank≥2, not full torus density. Short-support rational relation exclusion through support5 gives exactly five-wise Haar-independent phase reads. Fifth Bonferroni gives strict live time density >1/15 even in a rank-five proper subtorus with many longer relations. The distinction between full carrier and named low-dimensional projections matters. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/789cd3b7ce40a3c8768f5e7c2d8e41110848d2f7).
