@@ -1,0 +1,5 @@
+# Announcement schedule versus partition poles
+
+[Archive S616b](https://github.com/eliottcassidy2000/math/commit/3ce7367831b6b03f4520e9b5be9814f9ca40b1b4); [exact counterfamily](https://github.com/eliottcassidy2000/each-problem/commit/01e67bdd01b73654d52fea07ecfd022fb278cc5c).
+
+For r fuel coordinates and any ordered composition into g consecutive announcement blocks, the full multivariate completed-play polynomial at any named cutoff is q^r times the product of truncated geometric packets. Each tape has identical duration; all finite maximum heights agree. However unbounded well-founded tree rank is ω·g. The r−1 adjacency cuts are exactly the schedule mark, with 2^(r−1) possible schedules; just the rank needs ceil(log2 r) bits. Pole order r counts coordinate choices, not serial stages. Transfer to proof recursion: record the choice/dependency schedule separately from final witness counts. No claim that these abstract trees occur as literal Go positions or prove arithmetic orbit convergence.
