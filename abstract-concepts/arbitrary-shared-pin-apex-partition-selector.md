@@ -1,0 +1,3 @@
+# Arbitrary shared-pin apex partition selector
+
+Carrier: tournament core with one distinguished re-entry vertex, an ordered transitive spacer bank, and an arbitrary apex tournament. Mark: exactly one shared return pin. Read: H_A, Z_A and the three core counts H,h,R. Composition gives H_A H+(Z_A-H_A)R2^s-(Z_A-2H_A)h. The Q=Z_A-H_A selector must divide 21 on the 21-clock and satisfies Q>=2^|A|-1; only transitive sizes 1,2,3 and triangle plus ordered extreme are possible. The physical block partition governs slope and intercept separately. [Proof and eleven all-height sixth-level witnesses](https://github.com/eliottcassidy2000/each-problem/commit/71a1a871bd35891266fa38f9bc367e9e73711c71). Not unrestricted Chan–Pak.
