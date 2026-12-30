@@ -1,0 +1,7 @@
+# Composite grid finite witness cover and first-denominator histogram
+
+[Complete finite theorem and exact certificate](https://github.com/eliottcassidy2000/each-problem/commit/3ff81733dd11f23a603cb18d597a76fc0720cc5e); [S553c source](https://github.com/eliottcassidy2000/math/commit/38b4bb111b298d087713d4f1eeed066c51a6ff8e).
+ 
+The q=27 obstruction compresses 10,400,600 sets to 181,760 named masks. Use the ten compulsory pair groups, then the six free sites. A 29-time certificate covers all but AP, even AP and one sporadic. On the primitive residue cube M≥2/27 except exactly the two tight banks at 1/14. Sharp second-threshold witness cutoff 35, uniquely needed by {1,2,3,5,7,9,10,11,13,19,23,24,25}. This preserves the whole incidence, not a probabilistic or continuous mean. First hit and maximum are distinct; no assertion for arbitrary lifts or unrestricted LRC. 
+ 
+Links: [composite grid block dictionary](https://github.com/eliottcassidy2000/abstract-structures/commit/6c47fd50de4c427e452869102be3dac417deb793), [arbitrary modulus blindness](https://github.com/eliottcassidy2000/abstract-structures/commit/4bdaa9295fe1eb7ab7ec16b3865c403a44031fe4). The latter is why this finite cover cannot be asserted for the entire unbounded problem.
