@@ -1,0 +1,3 @@
+# Squarefree decoder: complementary card and cubic coverage
+
+[Historical S84](https://github.com/eliottcassidy2000/math/commit/536be738d2c2c230866d83d152056b25f966cae2) → [all-order proof](https://github.com/eliottcassidy2000/each-problem/commit/4ff45314344c7f4ab053ed157f62bbd0c82bae54). Expansion of sqrt(1+O²) at odd-card data splits errors by pairwise-disjoint supports. At fourth binary bit, mixed pair coefficient equals H(complement) mod4; triple coefficient is odd iff complement has one vertex. tanh and sech³ derivatives yield the single/pair weights, not merely global reversal. This is formal-report fault structure, not actual tournament realizability.
