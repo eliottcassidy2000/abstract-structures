@@ -1,0 +1,3 @@
+# Determinant language Helly obstruction
+
+[Reviewed proof](https://github.com/eliottcassidy2000/proven-conjectures/commit/f89493308e484083a2aaf1ce64355b80384251a8). Narrow intervals near reciprocal primes impose exact divisibility on bounded candidate multipliers. A width anchor gives a minimal empty family of π(n−1)+1 constraints on the unbounded multiplier domain, seven at n14. The class is abstract exact cap geometry, not necessarily a common runner-safe set. In 91,032 genuine bounded/sample bases no empty intersection required three constraints; any true pair-Helly theorem must use the shared origin of those intervals. Closed integer-center tests are necessary in general, but equivalent to strict bounds if no base owner is divisible by n.
