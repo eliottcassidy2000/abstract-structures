@@ -1,0 +1,2 @@
+# Equivariant width contraction
+[Public proof](https://github.com/eliottcassidy2000/each-problem/commit/9067e2ee49fdeb3d0823cf492663f953de27a3ff): select a face by the positional first missing forward arc, then invert the unimodular selected-row matrix. The resulting chain homotopy commutes with every graph automorphism without averaging, even in modular characteristic.
