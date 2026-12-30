@@ -1,0 +1,3 @@
+# Reflected tree leaf marginal collapses to two binomial products
+
+The real-spine/leaf Narayana array of conjugation-fixed quadratic Gaussian spectra can be summed over the entire spine. For m=floor(n/2), a=floor((n-1)/2), odd leaf counts have binom(m,r)binom(a,r), even leaf counts binom(m,r)binom(a,r-1). The exact parity-mixture law pulls out the geometric fixed-leaf bit. [Proof and replay](https://github.com/eliottcassidy2000/each-problem/commit/5047ceb5da892ea103d5bc38c40890825f71b4c7). It yields symmetric leaf histograms and explicit finite variance, not an identification with other hypergeometric carriers.
