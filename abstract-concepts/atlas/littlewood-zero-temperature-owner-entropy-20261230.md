@@ -1,0 +1,3 @@
+# Zero-temperature owner entropy
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/f7315b98e409f659d2c8807f9a42a368c44f9081). For H=max min gap and Z_p*=min sum d_i^−p, H^p Z_p* converges to min over H-maxima of min_s Σ_active exp(−σ_i s/H). If H=1/2 coefficient k. For one clockwise and one counterclockwise owner a,b, log coefficient is Bernoulli entropy of a/(a+b),b/(a+b). The log-product energy average is k(1+log2), not a simultaneous certificate. Uses actual active slopes; zero-temperature limit is equivalent to H but finite temperature not LRC.
