@@ -1,0 +1,5 @@
+# Erdős 592: sourced classification and independent coordination audit
+
+The countable-ordinal classification is a public result of Joa Foschiatti's [formal development](https://github.com/JoaFoschiatti/erdos-592-lean/tree/b6c438f) with [reported independent kernel replay](https://www.erdosproblemaday.com/day/592-countable-partition-ordinals-full-classification-lean-rebuilt). It is not a new independent proof of the full classification by this repository; human expert review remains separate.
+
+[Detailed audit and extensions](https://github.com/eliottcassidy2000/each-problem/commit/23ac7b4444fef9f75cae4d0c094e4306bfab1edc) · [independent executable finite-word replay](https://github.com/eliottcassidy2000/each-problem/commit/d43ae70b8726433b281b9659a41230fd6fecec0b). The exact cost-15 witness is independently reproduced. The general fixed-arity, fixed-height, fixed-redundancy profile regularity lemma generalizes the finite coordination compiler; the split-only obstruction also extends to finitely colorable dependency graphs.
