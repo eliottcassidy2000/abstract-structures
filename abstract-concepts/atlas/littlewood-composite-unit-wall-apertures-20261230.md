@@ -1,0 +1,3 @@
+# Composite unit-wall aperture
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/6c1c458917eff08de539160b0c167564a6acfc4a). At unit wall a/n, aperture directions correspond to missing unit residues ±a⁻¹, not arbitrary missing nonzero residues. With B zero-residue speeds universal aperture iff B≥n−φ(n); at n145 threshold33, budgets1..32 can load all units. Exact first-pass embryo interval [1/(n z_min),(n−1)/(n z_max)] intersect literal nonzero margin cap; sufficient scale comparison and necessary within first-turn route. Later wraps and unrestricted LRC not settled.
