@@ -1,0 +1,2 @@
+# Top path module and forbidden insertion
+[Public proof](https://github.com/eliottcassidy2000/each-problem/commit/44a173245a870fcfe984935b69257fe65f89e3ef): a forbidden face at maximal degree determines its unique missing vertex and position. Top Ω has a literal integral basis of 2-monotone full paths. At Paley 11 the six affine orbit copies cannot be identified with the one regular arc module.
