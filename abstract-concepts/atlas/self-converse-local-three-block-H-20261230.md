@@ -1,0 +1,3 @@
+# Complemented necklace to cyclic run partition
+
+Source S609: [archive](https://github.com/eliottcassidy2000/math/commit/2898fd35689124e156ad8795512310d1f248ed31). [Reviewed finite theorem and analytic family](https://github.com/eliottcassidy2000/proven-conjectures/commit/2d4e580876b031076f4e45726e3ef7a051d881de). Self-converse local Hamilton counts are distinct within orders ≤16. C3[TT_a,TT_b,TT_c] compresses exactly into cyclic run words weighted by ordered partitions r!S(s,r). The c=1 chart gives H=2^(a+b)−2^a−2^b+3 and reads the unordered binary exponents exactly; repeated equal blocks provide a growing separated range. This is neither full tournament injectivity nor all-order SC local injectivity.
