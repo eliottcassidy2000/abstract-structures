@@ -1,0 +1,3 @@
+# Finite shift-orbit occupancy and paired middle states
+
+Fold speeds divisible by q; each unmarked speed v blocks at most gcd(v,q) ceil(2θq/gcd(v,q)) marked shifts. A deficient total gives strict good measure; at equality any folded-window collision also certifies a safe shift. For exactly two odd speeds, strict-safe measure is half the sum of the two middle-state measures plus simultaneous-low overlap. Zero forces opposite extremes. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/94116e1212e24c7a9222251a8ec8a5a0bf33d626).
