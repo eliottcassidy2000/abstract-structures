@@ -1,0 +1,3 @@
+# Mixed-parity thinned occupancy
+
+A unit-affine 2q grid has one apex obstruction of probability1/(2q), then independently sampled homogeneous and affine residue rows. Choose one surviving ratio using homogeneous data before reading affine values. Thinned occupancy bounds the nonapex failure by O(0.561736632^(q−1)). This is a concrete sequential named-witness/conditional-information principle, not independent testing of ratios. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/3ffc72a545deb400130bd5a38c0c07b61c5c084e).
