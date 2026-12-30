@@ -1,0 +1,3 @@
+# Carried log at the weak-L1 boundary
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/46e7268d69620e77dfbfee64b9baba97f9603ef2). Under D2 strict-prefix count and Haar return conservation, store accumulated log loss rather than seeking a uniform positive contraction at exponent one. The discounted resolvent has exact mean order (1+ell)^(1-b), only for b>1. The 7/4 critical first-hit tail can pay a sharp sub-half-order logarithmic bank size. [Two actual first sites](https://github.com/eliottcassidy2000/each-problem/commit/ba41bb363701ccf8f1547ad925fb552df254243c) identify a separate semantic birth tariff; the missing bridge is a bound on the marked labels or physical joins, not a formal smoothing identity.
