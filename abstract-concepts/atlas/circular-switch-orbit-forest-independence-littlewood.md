@@ -1,0 +1,3 @@
+# Circular switch orbits and forest independence
+
+Circle antipodes toggle every incident arc. Hence strict circular tournaments are exactly vertex-switchings of transitive orders. Each free switch orbit contains m transitive members (prefix cuts up to complement), so labeled count is (m−1)!2^(m−1). Prescribing f forest arcs fixes f binary differences; every orientation occurs exactly (m−1)!2^(m−1−f) times. For a Hamilton spine the circular tile count is (m−1)!, one per switch orbit. Cyclic edge banks retain parity constraints. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/103c3b719ae35545a65112f87310e34e0ad724f1).
