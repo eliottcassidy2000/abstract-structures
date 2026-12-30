@@ -1,0 +1,3 @@
+# Three exterior roots and critical charge
+
+[Exact 7/4 first-hit tail proof](https://github.com/eliottcassidy2000/each-problem/commit/51057ee140e09559914abc3495c807d60d038abd). At the critical exponential tilt the increments have variance 21 and bounded overshoot in three slots; exterior-root martingales give a three-by-three interpolation. A double root at 1 produces the exact square-root singularity and hence an N^(-1/2) tail. The physical marked integer endpoint is not determined by aggregate mass. Compare the prior [five-slot phase law](https://github.com/eliottcassidy2000/each-problem/commit/eadb10a) and [cyclotomic mode separation](https://github.com/eliottcassidy2000/math/commit/82e8288001ac5fca56f083c779cb77942e890a0a).
