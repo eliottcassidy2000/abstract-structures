@@ -1,0 +1,3 @@
+# Least-positive C27 shell: complete second spectral level
+
+[Reviewed certificate](https://github.com/eliottcassidy2000/proven-conjectures/commit/c75ef4f4ebca5f4a593b002e3eb0730e318d59a5). Exhausting every 13-subset of [1,26] via complete reduced witness denominators ≤52 determines exactly three floor and three second-level (2/27) banks among 10,400,600. All others strictly exceed 2/27. The three next banks open linearly across the whole gap 1/378, with coefficients 27/13 or 27/70 and floor mass 1/182 or 1/980. The finite least-positive quotient is classified; arbitrary lifts are not, as [fixed residue-and-gcd counterexample](https://github.com/eliottcassidy2000/proven-conjectures/commit/7dd00de13b88cca2e779c1f983f4f074e80068bd) demonstrates.
