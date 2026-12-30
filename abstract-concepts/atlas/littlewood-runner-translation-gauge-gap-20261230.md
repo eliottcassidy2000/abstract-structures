@@ -1,0 +1,3 @@
+# Runner translation gauge and outer gap
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/923ed24c350c5edb1a0fd7b425319298815ca5ee). Add common integer M to speeds, entire runner-only timed half-turn path invariant, observer source phases change. At fixed polygon free observer rotation mass Σ(g_i−2h)_+, existence max gap≥2h, max clearance half largest gap. At rational time a/q discrete translation count Σ max(0,G_i−2ceil(qh)+1), G=qg. Isolated midpoint retained; initial segment at 1/n has one safe translation residue. Inner diagonal richness not sufficient to identify outer phase.
