@@ -1,0 +1,3 @@
+# Half-cut cycle-spectator clock
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/05466c9d413d86aaf1b8da981cbe61e94824a8e4). Every split a+b odd has a minimally forbidden regular-completion face of ab/2+1 arcs, using a near-balanced bipartite cyclic allocation. For a,b≥2 the support is connected and cycle rank (a−2)(b−2)/2. With two rows, every pair of m-element neighborhoods in 2m−1 columns yields a minimal face. Their overlap t gives exactly t−1 isolated spectators and t−1 independent cycles, with labeled count C(2m−1,m)C(m,t)C(m−1,m−t). This is a literal cycle/spectator conservation law in partial regular tournament orientations, connected to the separate GLn anchored forest tariff without asserting the same source hypotheses.
