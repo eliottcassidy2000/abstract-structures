@@ -1,0 +1,5 @@
+# Distinct-source fan-in on a subpower window
+
+The compact inverse-gain bank marks a sparse ternary residue family. The uniform additive-shift joining theorem marks an independent dyadic failure family. Complete-period counts preserve a *relative* error for the sparse product, then Markov gives density-one anchors retaining cH/t² synchronized inverse targets in a subpower window, provided H exceeds the inverse period. The common iterate is lower than all source heights.
+
+The extra injectivity is an integer affine height separation: two selected close odd depths from one source would force a difference of distinct powers of two and three, giving Y≤2^b H+C despite Y being of shell height X. Thus there is no logarithmic source multiplicity loss. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/0747a47e51f555aba7b71720e7276082c1c6db1b); see [same-address descent](../concepts/same-address-descent/README.md). Distinct starting sources are not assumed to have disjoint forward paths; exceptional roots remain.
