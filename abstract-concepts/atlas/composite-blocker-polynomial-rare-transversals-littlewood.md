@@ -1,0 +1,3 @@
+# Finite blocker polynomial versus perfect transversal sparsity
+
+[S572 theorem](https://github.com/eliottcassidy2000/each-problem/commit/8e48a6377f280d19a39391628dd5c10997dd3996). Unit shells and disjoint proper-divisor classes give an independent generating polynomial. For C=2m+1, canonical m-subsets have exactly one nonprimitive exception, all evens. On composite C the proportion of exact clock blockers that are perfect antipodal transversals decays uniformly at least exponentially in sqrt(C) up to polynomial factors. On prime C every blocker is a perfect transversal. Grid-only scope; actual continuous maximizers are not counted. The prime/composite transition is a finite information loss analogue of the marked ternary owner register.
