@@ -1,0 +1,3 @@
+# Totient deficiency and signed CRT orbit depth
+
+[Archive S613](https://github.com/eliottcassidy2000/math/commit/10a25f484b885cfaf010fb3b8352817baa7048a0). [Proof](https://github.com/eliottcassidy2000/each-problem/commit/b97fb6aff956123c27b508d3b967aa6011c2b09f): exact coefficient formula for raw unit-shell rows; composite C≥15 preceding prime C+2 has more rows, infinitely often with exponentially divergent ratio; signed CRT return length requires common local sign and matches 2-adic order-depth criterion. Prime reset counts rows, not orbit transitivity. No claim about physical lifts or later pinch gates.
