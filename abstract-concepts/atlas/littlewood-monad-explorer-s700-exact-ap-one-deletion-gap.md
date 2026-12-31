@@ -1,0 +1,3 @@
+# AP deletion gap via Farey inverse neighbor
+
+Explorer S700 [reviewed theorem](https://github.com/eliottcassidy2000/proven-conjectures/commit/9c646d6c1871ae4856996c4d5b12aaafe5671759). Delete j from AP1..n−1. If 2j>n−1 exact clearance1/j on unit j-clocks. Otherwise b_j least integer in [n−j,n−1] coprime j, exact 2/(2j+b_j) from two tent intersections, complete maximizers at inverse-center ± displacement. Even half-turn deletion exactly doubles clearance and omitted runner is at origin for all deletion maxima; thus inert-on-primary-grid does not make runner redundant off-grid. 352211 exact candidate comparisons. No unrestricted LRC.
