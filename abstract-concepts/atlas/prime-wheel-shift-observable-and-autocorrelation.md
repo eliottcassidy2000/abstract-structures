@@ -1,0 +1,3 @@
+# Prime-wheel shift observable and exact autocorrelation
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/f4160adf76a4dc7b9fa5f5d4fba69ba0e5431a58). CRT Goldbach surrogate product of p−2+divisor flags collides already at prime 11 because (4/3)=(6/5)(10/9). At least p_max−1 fixed shift reads required; sum(p−1) consecutive reads suffice by annihilating prime-period zero-mean log contrasts with the product of cyclotomic polynomials, then separating distinct frequency supports. Lower bound attained by consecutive tests through p=17, exact finite census only. Normalized autocorrelation factor 1+(p·1_{p|h}−1)/(p−1)^4 retains each marked prime. This concerns local wheel counts, not actual prime existence.
