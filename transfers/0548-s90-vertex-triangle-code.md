@@ -1,0 +1,3 @@
+# Vertex-plus-triangle register as a named code
+
+[S90](https://github.com/eliottcassidy2000/math/commit/f40dd9d76ce2bb027ecf652942338830c260de3a) → [proof](https://github.com/eliottcassidy2000/each-problem/commit/7e3f64098cbbd1ae8c03193af6ea733022e15574). Full n score plus binom(n,3) signed curl reads of binary tournaments have exact Hamming distance n for n>=4. Small curl support forces a single-edge star by tetrahedron identities; divergence-free integer differences cannot realize this star. Pure gradient differences have two levels, changing all scores. Unmarked triangle counts and modular ambiguity are distinct. Thus 2-error correction at n=5 length15 is a literal finite register.
