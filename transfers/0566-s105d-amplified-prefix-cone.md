@@ -1,0 +1,3 @@
+# Amplified prefix cone
+
+[Source](https://github.com/eliottcassidy2000/math/commit/678c69a0fd4d578c281b40bad9d11e99eec1c855); [proof](https://github.com/eliottcassidy2000/each-problem/commit/d16d3396517a4b5256e1cf32756c75924553e08d). The weighted signed shell difference D_j=2^j(E_j(n)-E_j(n+1)) has nonnegative every prefix, proved by termwise low-degree comparison and uniform geometric high-degree bound, with 990 exact small cases. Dual cone is all nonnegative nonincreasing filters, by Abel summation. This distinction is stronger than comparing totals and weaker than marked-support domination; related archive first-collision shell germ THM-2505 and one-sided Hasse no-go THM-3136.
