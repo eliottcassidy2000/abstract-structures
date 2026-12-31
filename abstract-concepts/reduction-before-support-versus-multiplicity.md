@@ -1,0 +1,9 @@
+# Counting first, or identifying first?
+
+**Two operations.** Start from a list with repeated labels. Count ordered pairs by their difference, then reduce the histogram modulo m. Alternatively, reduce the labels modulo m first, replace every positive occupancy by one, then count differences. With multiplicities retained, reduction commutes with differencing the two independent copies. With support indicators the second procedure can carry strictly different data, even if we know the entire sorted occupancy list at every modulus.
+
+**Physical test.** [Two nine-consecutive-prime windows](https://github.com/eliottcassidy2000/each-problem/commit/9a44610b66c0e9be4a1e08937890d9da93503b90) give the same distance deck and every sorted occupancy histogram. One mod-17 support contact recovers which of the two reflection classes was used, and hence which interior half-gap apex (3 or 1). The Hamilton path count at 1/46 also separates them. This is weaker than the [S640 collision](https://github.com/eliottcassidy2000/proven-conjectures/commit/7f18f257578cb87e11ad89c37729379ed82a8b90) on the support observation, but stronger on actual prime occurrence.
+
+**A different loss.** In [full prime wheels](https://github.com/eliottcassidy2000/proven-conjectures/commit/362ce90a52207b3f3cfbe3577a37c1af4b42b1b7), each local column can have almost all labels represented yet a scalar product of the flags loses exponentially many distinct inputs on every fixed schedule shorter than (2−ε)P, for all sufficiently large P. Here the lost information is the name of the prime, not the multiplicity at one residue.
+
+**Open test.** Can actual consecutive-prime windows with opposite unit/non-unit interior half-apex outcomes match the complete binary support two-point test at every prime as well? A singular-series match alone does not answer this.
