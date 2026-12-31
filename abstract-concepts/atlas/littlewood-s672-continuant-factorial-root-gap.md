@@ -1,0 +1,3 @@
+# Recursion as a spectral boundary carrier
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/df6cd0568fe02af1a09ddffdb4f2bf9be247289a). Zhou–Markov's recurrence is a finite symmetric weighted path determinant. Strict principal interlacing and locally uniform cosine convergence produce decreasing algebraic roots for all fixed odd multiples of pi squared, with the factorial-small displacement read from an actual integral. Separates root order, coefficient growth, and the marked analytic residual. No new transcendence claim.
