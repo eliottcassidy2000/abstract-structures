@@ -1,0 +1,3 @@
+# Spectral match versus integral repair
+
+[S92](https://github.com/eliottcassidy2000/math/commit/24716b78bdee8283478208c700f20842ac8990a0) → [proof](https://github.com/eliottcassidy2000/each-problem/commit/35cd31fb5ea16039ba636ca41fddfea10491efb5). The path fugacity λ*=4^(2/3)−4^(1/3) solves λ³+12λ−12=0 and matches the Pascal exponential rate exactly, but the sqrt(n) envelope forces a log(n)/n correction. For PG(2,q), odd prime power, t disjoint switches in parallel lines trade determinant factor ((q−2)/q)^t for removal of precisely t full q-primary Smith factors; add t cyclic q−2 factors, leave q+1 factor. Real spectrum and digit repair are separate resources.
