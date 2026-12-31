@@ -1,0 +1,3 @@
+# Named Hamilton edge derivative
+
+[Proof and explicit certificates](https://github.com/eliottcassidy2000/each-problem/commit/e64a742cc5f49f3a2ff4d84a4442af60bd3d104c). Each potential consecutive directed edge u→v corresponds uniquely to a prefix subset ending u, and remaining suffix starting v. Contract two endpoint subset-DP tables over complementary disjoint sets. Flip derivative H'=H−C(u,v)+C(v,u), exact even when v→u was absent, since each factor excludes opposite endpoint. All edge neighbors at same DP cost O(n²2^n). Applied to normalized SC n10 bank, all 237 odd heights 2883..3355 have verified strong witness at ≤1 flip from self-converse; 103 direct SC,134 flips. Archived S9 ordinary existence credited, explicit structural witness refinement new.
