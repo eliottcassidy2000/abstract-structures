@@ -1,0 +1,3 @@
+# Endpoint transfer replaces SCC multiplication under ties
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/1413bc6d4b2373f1a7221fc5f57de555a1b772e0). Incomplete oriented graph paths must traverse SCCs in the unique feasible condensation order. Internal endpoint-path matrices and literal bridge incidence replace scalar products; a single missing cross edge subtracts the named endpoint-count product. Minimal one-tie H7/H21 strata have 5/12 asymmetric strong classes, on 5/6 sites. This proves specific gap-closing, not unlimited one-tie spectral coverage.
