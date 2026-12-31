@@ -1,0 +1,5 @@
+# Two discrepancies and signed orbit price
+
+Carrier: ordinary tournament edit graph, tagged signed conjugator. Mark: each ordered return orbit's length and sign. Move: prescribe two flipped edges in the return consistency equations. Read: physical two-flip slots per class via transporter double counting. Defect: with zero negative returns the two changes must share one orbit; with exactly two negative returns they lie one in each. Other types impossible. Composition: sum the physical zero, one and two-defect banks to bound every class whose converse changes its local neighbor incidence. At paired transposition types the exact two-defect factor is h(h−1) or h², depending on parity. Scope: exact finite sum and sharp asymptotic for that physical bank, not an exact count of simple parallel-edge excess.
+
+[Proof and replay](https://github.com/eliottcassidy2000/each-problem/commit/faceae856b3c2b677ce6511b1a2db94d09187c79), [signed one-defect law](signed-converse-single-defect-cycle-types.md), [two-sided local read](../concepts/local-update-global-read/README.md).
