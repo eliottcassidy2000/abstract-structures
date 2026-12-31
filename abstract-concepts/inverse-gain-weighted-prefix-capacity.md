@@ -1,0 +1,5 @@
+# Unequal-letter prefix capacity
+
+Carrier: actual 3-adic inverse odd-return digit, with minimal costs 1 and 2. Critical weights are 3/4 and 3/16 (Haar cylinder mass times squared gain). The unique sigma solving sum of these sigma powers =1 gives an exact Kraft budget. Transform to biased Bernoulli cylinders and allocate disjoint target-scale intervals. Follow the head by the actual full-tree first-crossing rule. This yields a sharp log-loss infimum gamma*=1/sigma≈1.12460118 for the two-stage separated-head architecture, with log-log summable correction; convolution with overshoot and subadditivity proves the critical lower-power obstruction.
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/973e80f39ae2acb9b926f24319213a5fae209d78). [Independent effective code](https://github.com/eliottcassidy2000/each-problem/commit/1165cbbfd9253251ab835c4d62f9b6ba59252d8e), [joint depth/weight frontier](https://github.com/eliottcassidy2000/each-problem/commit/e9ec48dc9b7bf7bcc90dacd4445d3e42a0725351). General direct first-hit allocators need not pay this head price. No universal positive-integer descent follows.
