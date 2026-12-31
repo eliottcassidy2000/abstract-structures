@@ -1,0 +1,3 @@
+# Binomial entropy prime-carry register
+
+Carrier: a fair binary residual of length k, conditioned on its weight J. Read: e_k=E log2 binom(k,J). The coefficient of log2 p is the sum of borrow probabilities P(J mod p^a>k mod p^a). It vanishes exactly when k+1 has a single nonzero base-p digit. At prime-index k=p a new nonzero prime coordinate is born; rational span dimension through N is exactly pi(N). All layers k>=3 and cumulative conditional costs from n>=5 are transcendental by prime factorization and Gelfond-Schneider. [Proof and integer replay](https://github.com/eliottcassidy2000/each-problem/commit/37dfbeaf116efe301607dc925d63066f9f992560). This is an exact arithmetic read, not an equality with a unrelated angle or a proof of prime infinitude.
