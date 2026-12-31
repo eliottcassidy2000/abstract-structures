@@ -1,0 +1,3 @@
+# Crossing-wedge energy of simultaneous interventions
+
+Carrier: normalized Hamilton count on the independent-sign full tournament cube. Mark: flip support F, all physical wedges with odd intersection. Move: Walsh character changes sign exactly on odd intersection; split even paths into named wedges. Read: 16 W_boundary/(n)_2² + O(W_boundary/n^5), uniformly in F. Defect: observing a matching is distributionally invisible, but flipping the same bank changes Hamilton count. Composition: higher supports require at least one crossing wedge, yielding a relative O(1/n) tail. Scope: mean-square intervention, not deterministic smoothness or pinned-spine conditional law. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/ad50590c96c82b71b5865ed1c6cf1ec0e858dd18).
