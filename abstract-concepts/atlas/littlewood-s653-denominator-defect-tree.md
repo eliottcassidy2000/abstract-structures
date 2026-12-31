@@ -1,0 +1,3 @@
+# Denominator defect tree
+
+The von Staudt map D(m)=product p with p−1 dividing m converges primewise to 1806 for every even seed. A prime's shortest descending factor path to a nonsquarefree p−1 determines an exact universal absence deadline. Infinite defect depth occurs only for 2,3,7,43. Any orbit not reaching the kernel must escape numerically; finite-coordinate convergence is not global termination. [Reviewed scope and proof](https://github.com/eliottcassidy2000/each-problem/commit/9f7a515908321d5e894146082ac8b35be7a4311f).
