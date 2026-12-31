@@ -1,0 +1,19 @@
+# Exact Eisenstein norm fibers on the ternary residue tree
+
+Let R=Z[ω], ω²+ω+1=0, and π=1−ω, so Nπ=3 and π²=−3ω. This extends the [centered-hexagonal norm map](https://github.com/eliottcassidy2000/each-problem/commit/10708eb4c4c36946406b24a7a885fee7320504fb) from a named physical shell to the full residue tree. The tree here is rooted by reduction modulo π^h (delete the high digit). Multiplying a shell address by π and adding its new low digit is the other rooting convention; digit reversal exchanges the two abstract trees. No physical norm identity on shell lifts is silently transferred by reversal.
+
+## Minimal input depth and every fiber
+
+For s≥1 the smallest depth determining N modulo 3^s is h=2s−1. There are exactly 3^(s−1) addresses above output zero. Above a nonzero output z there are exactly 2·3^(s−1) addresses if the first nonzero ternary digit of z is 1, and zero otherwise. In distribution, the norm is exactly a uniform residue modulo 3^s folded by pairing z with −z and choosing the member whose first nonzero digit is 1. Zero stays alone. This is an output-law equality, not a canonical identification of individual input fibers with a sign variable.
+
+Proof of precision: N(α+δ)−N(α)=Tr(ᾱδ)+Nδ. A shift δ divisible by π^(2s−1) is 3^(s−1)π times an element of R. Tr(πR)⊂3Z, by the basis 1,ω, and Nδ is divisible by 3^(2s−1). This proves sufficiency. For s≥2, the lifts 1 and 1+3^(s−1) agree modulo π^(2s−2) but not in norm modulo 3^s. For s=1, norm modulo 3 is not constant.
+
+For fibers: the reduction modulo π is the field of three elements, so a unit has norm ≡1 mod3. For any b≥1, unit norms are onto every unit congruent to 1 modulo 3, modulo 3^b. Indeed a rational-integer representative of a 3-adic square root gives each such value: starting at root 1 modulo 3, the digit at each higher level is a bijection because its derivative is 2 times a unit. Thus, whenever h′≥2b−1, the multiplicative norm homomorphism on units modulo π^h′ has image size 3^(b−1), and all fibers have the same cardinality. Now for z with valuation j<s, write the input as π^j u with u a unit modulo π^(2s−1−j). We must prescribe one unit norm mod 3^(s−j); that ring of inputs has 2·3^(2s−2−j) units and image size 3^(s−j−1). The ratio is 2·3^(s−1), independent of j. For norm zero the input is divisible by π^s, giving 3^(s−1) choices.
+
+## Local observability
+
+On the unit subtree the edge from depth 2r to depth 2r+1, r≥1, exposes one new norm digit and all three children expose different digits. Representatives can be taken as α+d3^r for d=0,1,2. Modulo 3^(r+1) the linear term is d3^r Tr α and the quadratic term vanishes. Tr α mod3 is twice its nonzero residue modπ, so the map on d is invertible. The intervening edges from odd to even depth expose no additional digit to this observer. On a fixed stratum of valuation j, divide by π^j and shift the physical and observable clocks accordingly. A bare norm label does not specify how a future *low-digit* shell update changes the norm: the trace term still matters.
+
+Finite replay: expanded every address through depths 1,3,5,7,9,11 with (a,b)→(a+b+d,2b−a), and checked all 1,092 output residues across s=1,…,6 against the theorem. The proof is uniform.
+
+Related marked carriers: [Baer cyclotomic sheets](https://github.com/eliottcassidy2000/math/commit/30df586b1bb75216a2d2f6136524faba4b356c16) distinguish an actual fiber count from the raw factor 3; [Ferrers solid paths](https://github.com/eliottcassidy2000/math/commit/0119cde603ec76580d1de3ffb7afa162e6963df9) distinguish a changing total from a retained row; [Berggren intrinsic addresses](https://github.com/eliottcassidy2000/math/blob/6f45613c38976837b0177edb457e7579e2e0d583/05-knowledge/results/ternary_berggren_20260925.md) retain enough data to recover the parent. Here the scalar norm explicitly loses a digit at every other step. This neither identifies physical Collatz histories nor realizes Hamilton counts.
