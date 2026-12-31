@@ -1,0 +1,5 @@
+# Labelled near-isomorphism: contact-difference register
+
+Carrier: physical one-arc cube edges, not quotient edge orbits. Mark: exact endpoint differing-contact set. Move: conjugating permutation with one even cycle, reduce odd outside cycles by a suitable power. Read: twin carrier on two sites, pure four-cycle carrier on four sites, pure six-cycle carrier on six sites. Defect: the ordinary class-weighted physical count weights labeled orbits inversely; it is not the labeled edit probability. Composition: all sites outside a pure marked carrier have identical profiles to the carrier, and its contact-difference set determines the two or four additional sites. Exact region densities are equal per unordered pair by relabeling. Scope: first three labeled probability scales with remainder, and exact counts through seven, not all-order simple edge counts.
+
+[Proof and replay](https://github.com/eliottcassidy2000/each-problem/commit/463602cff32482effe76164fac8ac6f2433118b2); [ordinary slot/orbit distinction](colored-twin-orbit-single-even-loop-tariff.md); [two-defect price](two-defect-signed-orbit-return-price.md).
