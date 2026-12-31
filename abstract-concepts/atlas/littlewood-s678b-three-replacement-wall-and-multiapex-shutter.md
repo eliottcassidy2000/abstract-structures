@@ -1,0 +1,3 @@
+# Multi-outsider clipping and simultaneous apex windows
+
+S678b [reviewed result](https://github.com/eliottcassidy2000/proven-conjectures/commit/aa933952b9a0d0ce968ceda5201f3d9971ae2c62). Arbitrarily high triple replacements in AP and Vstar preserve positive strict aperture except those two multisets. For j≤6 pending outsiders, smallest speed threshold 6j/[7(7−j)W] yields finite recursion; use a tighter single-tooth cutoff at j1. The simultaneous clock aperture keeps min and max apex speeds as a joint mark: b<13a and one non-apex cone wider than 1/(14a). Direct 414-probe replay increases clock coverage 235→257. Scope: original teeth only, not all clocks or unrestricted LRC.
