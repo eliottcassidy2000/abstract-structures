@@ -1,0 +1,3 @@
+# Height 343 at the Busch ceiling closes odd-seven support capacity
+
+Monad S6 [reviewed result](https://github.com/eliottcassidy2000/proven-conjectures/commit/1858887bdf9888ac5282716d6ba4c2373513e2cf). Strong 11-site H343 attained by two flips of the overlap-chain founder, independently replayed. Combined with H49/order8 etc., sharp nontrivial support W−1 for all odd a≥3,c=0, closing smooth 3/5/7 height capacity. Last-lane max-support type inventory reduces to H343/order11 and H16807/order19 exceptional odd-seven factors; latter is a near-minimum six-4-leaf decomposition target. Actual support budget distinct from unrestricted Chan–Pak or minimum order.
