@@ -1,0 +1,3 @@
+# Marked coordinate versus unmarked quotient
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/8e7f4ea81d09d9625a30a17d73ca23bc204c1a66). Principal Boolean filters in the descending-spine tournament chart fail to descend at every tile for n≥4. Independent local relabeling banks force coordinatewise mixing exponentially often in the chart; path-count size bias and Burnside transfer the property to almost every ordinary isomorphism class. Distinguish a marked choice of chart from an intrinsic invariant and coordinatewise flexibility from joint flexibility.
