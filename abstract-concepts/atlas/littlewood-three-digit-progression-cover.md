@@ -1,0 +1,3 @@
+# Three-digit progression cover and sign-robust mutual floor
+
+For each base-m difference a+bm+cm², three AP terms −bm−2cm², a−cm², 2a+bm belong to three two-digit sets. Union translated positive gives ≤3m² primitive speeds, covers every d<m³. Dirichlet plus two-sign pigeonhole gives mutual Gstar≤2/m³, uniform inf O(n^−3/2); so conjectural positive n·inf limit is false. Folded alternating sorted signs optimize exact pair gap per time in O(m logm). [Reviewed proof](https://github.com/eliottcassidy2000/each-problem/commit/ac0fe1ad4701c2b5e3d535e1b12202e7ad9c8d63). No implication for ordinary LRC.
