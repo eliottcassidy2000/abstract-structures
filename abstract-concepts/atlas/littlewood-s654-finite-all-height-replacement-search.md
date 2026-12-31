@@ -1,0 +1,3 @@
+# Finite all-height replacement bank
+
+A strict interval of width W at threshold h=1/14 loses at most W/7+1/(7u) to a new speed u. For j<7 remaining speeds, a failing completion must have smallest speed <= j/((7-j)W). This turns an unbounded replacement search into a finite exact interval compiler. For either standard thirteen-speed floor bank, preserving nine sites forces strict improvement unless the full bank equals one of the two floors. [Reviewed proof and 1,430-core exhaustive compiler](https://github.com/eliottcassidy2000/proven-conjectures/commit/PLACEHOLDER).
