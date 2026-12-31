@@ -23,3 +23,8 @@ The [zero-regiment handoff audit and cap-free density proof](https://github.com/
 ## Geometric shell Banach reserve
 
 The [exact multiplier reserve](https://github.com/eliottcassidy2000/each-problem/commit/027d77980d975714d2e31d96ba0fc01360afb9b9) keeps a real integer in a marked dyadic shell of width 2^K, then uses exactly its K available parity bits. Odd multiplication permutes the residue register; a factor 2^v prepends v zero letters, shifting the running 7/4 debt threshold by 4v. Geometric shell mixing produces a Banach contraction on the debt tail, with exponential tilt and bounded overshoot. The actual 2000 case is certified by directed-rounding integer enclosures. The horizon is finite and chosen by the shell, not an all-time or natural-density statement.
+
+
+## Joint tile/debt clock and physical height cut
+
+[Marked heptagrid reserve](https://github.com/eliottcassidy2000/each-problem/commit/bb30bc4cb43dc5edf166a32c202aaf712ed89c69): a completed binary tile address of physical length L has geometric shell mass (rho/2)^L; retain every interior prefix debt and the residual horizon. Conditional continuation uses the same Banach tail, not a fresh physical integer. A separate geometric height cap gives an exact mean coverage O(1/M) for the fixed six-rail minimum witness bank with M classes. This is the distinction between named residue availability and affordability, and does not establish all-time descent.
