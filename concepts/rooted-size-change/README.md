@@ -17,3 +17,8 @@ The [old modular-tree atlas](https://github.com/eliottcassidy2000/math/blob/cfcc
 ## Positive fibers preserve triangle witnesses
 
 [Four-vertex rounding at every intermediate blowup size](positive-fiber-four-vertex-rounding.md) keeps each witness fiber nonempty and uses induced P₄ or 2K₂ blocks to make the rounding correction positive for the first gap in Erdős #600.
+
+
+## Two endpoint marks versus physical repair incidences
+
+[Exact full-tiling parity and protected repair law](https://github.com/eliottcassidy2000/each-problem/commit/08ec16468a1f13e2f7e7f7676a6886948d02b8a8) reads the full off-spine flip's triangle increment from the two endpoint marks alone. But arbitrary selected repair chords carry a quadratic parity term from shared physical sites, with polar rank determined by the connected component sizes of the bank graph. Interval inclusion-exclusion combines the exact binary Gauss sums at size weight one. Do not conflate single-arc repair, full tiling flip, self-converse status and strong connectivity.
