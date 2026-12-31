@@ -1,0 +1,3 @@
+# Smooth height support capacity via prime cost and ordered SCCs
+
+Monad s5s6 [reviewed result](https://github.com/eliottcassidy2000/proven-conjectures/commit/4ba87ab01b842a8b6b662bece97d0226a25b7cd4). For height 3^b5^c7^a let W=3b+4c+4a. The maximum nontrivial SCC support equals W for even a, W−1 for odd a with c≥1, W−2 for a=1,c=0,b≥2; 7/21 absent. For odd a≥3,c=0, W−2≤S≤W−1. Sharp witnesses H35/7,H49/8,H63/8,H343/10, Busch cost inequalities and exact ordered SCC multinomial counts for even a and single-seven cases. A capacity constraint distinct from full multiplicative height spectrum or strong concatenation.
