@@ -1,0 +1,7 @@
+# Marked cut products versus hereditary interpolation
+
+Ordered component seams can be treated by actual witness products rather than aggregate scores. [Strict cross-component gain](https://github.com/eliottcassidy2000/each-problem/commit/d22bd57c6a0b4dcb186d79702ac7588764161221) injects original Hamilton paths and independent cuts into gained paths using the reversed seam, yielding the literal one-strong-core fixed-height obstruction kernel. [Gauss exact factorization](https://github.com/eliottcassidy2000/each-problem/commit/67ed1e2149c04173dfb95cdd5ed377c5d20af57c) adds the one-backward-adjacency surplus; [first-defect circular count](https://github.com/eliottcassidy2000/each-problem/commit/70e5e71a90f46665503a95d300753600f79a91f2) identifies it with two circular defect shells and gives a marked deletion lower bound.
+
+In [hereditary Pfaffian interpolation](https://github.com/eliottcassidy2000/each-problem/commit/0b06882b42250d6a7cfcf56eb25d5640c8df7612), independent vertex retention prices the physical union size of two witness packings. The exact positive slack is a named support-count effect, not a scalar spectral approximation. In [direct cover-net multiway sum](https://github.com/eliottcassidy2000/each-problem/commit/39517648ce1513518467440fa80b73e1ad93e7f0), one forced shared selector avoids a recursive tariff: the inactive pieces have unique pinned assignments, not an extra multiplicity.
+
+All three separate witness-preserving combinatorial gluing from a marginal count; none proves general flagness, H≥|Pf|, or GLN's arithmetic target.
