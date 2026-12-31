@@ -1,0 +1,5 @@
+# Score sorting and two-port gradient
+
+Carrier: tournament with actual ordered vertex names. Move: reverse one arc. Exact minimum feedback-arc distance is 1-Lipschitz; sorting by wins is not. On a regular carousel, arbitrary ties achieve the sharp subclass approximation ratio (3m+1)/(m+1), while flipping 0->m changes the deterministic descending score/label estimate by m+1. A difference of approximate minima is not an edit-distance lower bound.
+
+For Hamilton counts the literal arc gradient is C_vu-C_uv, with C_uv=sum over complementary subsets of paths ending u times paths starting v. One subset pass computes the entire gradient; the marked contraction has two separate ports, not an arbitrary merged tournament. [Proof and 15,525 checks](https://github.com/eliottcassidy2000/each-problem/commit/e7082300c083732f42b01e1fe7db17325ece70f6). The score-only [Catalan predictor](https://github.com/eliottcassidy2000/each-problem/commit/8b1d555d9897f1326e439bf250e411ff4ba3adba) does not recover this gradient.
