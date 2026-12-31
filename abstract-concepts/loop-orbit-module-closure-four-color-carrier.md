@@ -1,0 +1,5 @@
+# Intrinsic module closure for self-loop orbits
+
+Carrier: ordinary edge orbits whose endpoint tournaments are isomorphic. Mark: edited pair; close under outside distinguishers to recover the least module. Move: isolate relevant even site cycle by odd power, preserve an additional 3-cycle when inseparable from a 6-cycle. Read: pure carrier stabilizer and colored residual tournament. Defect: four-site first difference does not always imply four-site module; the 8-site core may close in two steps. Composition: pure cores have binary outside contacts, whereas the 6+3 exceptional carrier has two distinct contact profiles, requiring four named colors per outside vertex. Scope: five exact disjoint ordinary loop-orbit summands, residual bound, and exact L through nine; not simple edge counts.
+
+[Proof and local replay](https://github.com/eliottcassidy2000/each-problem/commit/5825a0e66a8831006c2bf70f6df374c789a12716); [contact-difference register](labelled-self-flip-three-carrier-contact-register.md); [colored-twin correction](colored-twin-orbit-single-even-loop-tariff.md).
