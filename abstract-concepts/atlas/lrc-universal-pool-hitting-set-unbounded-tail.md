@@ -1,3 +1,5 @@
 # Universal breakpoint pool and unbounded marked tail
 
 [Reviewed proof](https://github.com/eliottcassidy2000/proven-conjectures/commit/f24ec0296ac3b97e56ed22c19a3efc4d276610e6). For even n=8,...,26 and B=2n+8, every n−2 distinct nonmultiples of n ≤B plus arbitrary positive tail nw reaches margin 1/n. Use all pool breakpoints, record exact unsafe masks at endpoints and in open cells. Counterexample would hit every mask; exact branch-and-bound rules that out. Strict midpoint bank proves a core interval length ≥1/(nB²); every tail nw≥2B² then automatically meets it. For n14, 548,354,040 possible cores and all tails are covered, with 185 finite tail banks plus universal width. No unrestricted LRC result; n28,30 not yet completed in this certificate.
+
+Extension: [same exact compiler completed through n28](https://github.com/eliottcassidy2000/proven-conjectures/commit/bab24d3a6840823ab6121fa6ebee788ced4ba3e8). At n28, w≥293 automatic, 225 dominated tail banks, 67 finite remaining, 2,575,779 recursion nodes. n30 was not completed.
