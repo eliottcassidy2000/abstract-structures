@@ -1,0 +1,3 @@
+# Vieta branch capacity over modular rings
+
+Exact quadratic root counts via prime-power valuations and CRT give maximum trace/norm fiber p^(k/2) or 2p^floor(k/2) at odd prime powers (k even/odd), 2^ceil(k/2) at dyadic powers. Product gives exact global branch capacity. 80 has maximum8, 2000 maximum40, and 27 versus125 maxima6 versus10. [Reviewed proof and 1,378,159 checks](https://github.com/eliottcassidy2000/each-problem/commit/dd68ff932b84c27c485bb91bf5eec66f3ae43dc5). This is an exact finite arithmetic read, not real transcendence or a geometric theorem.
