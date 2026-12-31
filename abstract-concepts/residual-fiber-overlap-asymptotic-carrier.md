@@ -1,0 +1,5 @@
+# Raw checkerboard carrier to class overlap asymptotic
+
+Carrier: simple tournament metagraph edge and its residual deletion-card types. Mark: pair of alternative flips. Move: double transposition on four sites with checkerboard cross-bit pattern. Read: F=Σ(h−1) residual-fiber excess; B counts edges with h≥2. Both are asymptotic to 3 binom(n,4) 2^(−2n+4)·2^binom(n,2)/n!. Almost every overlap has exactly two deletion types. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/773d295e8d6063893fc9028f1120ac104b4ba484).
+
+The raw named carrier mass alone does not prove this: exclude larger-support near-permutations and multiple local marks with rank estimates, control residual twin uniqueness and outside asymmetry, then count the exceptional class set by Burnside rather than dividing by n! blindly. Related [four-site overlap carrier](fixed-apex-overlap-checkerboard-carrier.md), [signed marked conservation](marked-toggle-sign-defect-conservation.md), [rare sign-odd twin boundary](rare-sign-odd-twin-boundary.md). Scope: residual-card overlap, not full parallel/loop excess or unrestricted Hamilton question.
