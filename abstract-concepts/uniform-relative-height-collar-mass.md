@@ -11,4 +11,4 @@ Typed connections:
 - named variable-budget ancestor forest → conditional lower mass after restricting to a branch; normalized correction must not be mistaken for total landing cost;
 - [first-crossing order](https://github.com/eliottcassidy2000/math/commit/22f96ed9468f62d23a6b63cb086a7891836ea55d) → exact distinction between multiplicative and physical coordinates.
 
-Open: arithmetic global connectivity and unrestricted Collatz convergence. No cross-component global probability or physical endpoint count from variable-depth address count.
+Strengthening: [56-debt cycle exclusion](https://github.com/eliottcassidy2000/each-problem/commit/963c37e260cc82f2a36befc4543472c411af54a8) proves no duplicate endpoint even at different raw depths from every such high root. The local 3/4 cylinder count is now a literal distinct integer first-arrival shell count. Open: arithmetic global connectivity, cross-component probability and unrestricted Collatz convergence.
