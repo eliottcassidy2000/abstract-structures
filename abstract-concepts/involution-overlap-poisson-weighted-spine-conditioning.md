@@ -1,0 +1,5 @@
+# Weighted involution overlaps under a named spine
+
+**Carrier:** random matching involutions on a labeled path, with one marked fixed site at odd order. **Mark:** a pair of distinct consecutive path arcs exchanged by the involution, with parallel or reverse orientation. **Read:** parallel overlap is incompatible with a forward spine; reversed overlap releases exactly one formerly forced orbit sign. **Composition:** selected overlap events decompose into pairs of contiguous tracks (and at most one mirror component at the fixed site). Mixed factorial moments converge to two independent Poisson(1/2) counts; a component count gives uniform larger exponential moments. The physical compatibility weight has limiting expectation E[1_{parallel=0}2^reverse]=1. **Defect:** conditional near-isomorphisms lose at most four orbit variables per moved site to the named spine; uniqueness of the anti-map survives. **Scope:** uniform physical staircase-word flips at a fixed free cell, not arbitrary edge-deduplication weights.
+
+[Exact rare-black asymptotic and proof](https://github.com/eliottcassidy2000/each-problem/commit/4e034731f79199982dd1a8e9f26173ba970bfed4).
