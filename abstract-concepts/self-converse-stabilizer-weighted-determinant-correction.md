@@ -1,0 +1,7 @@
+# A stabilizer changes both sampling mass and the conditional determinant
+
+Carrier: fixed reversing involution on 2m tournament vertices. Mark: the paired sites and their commuting automorphism group C. Move: forget labels/reversal. Read: class-uniform second Pfaffian moment equals E_marked[C X]/E_marked[C], not the uncorrected marked mean. Defect: the first nontrivial commuting carrier is a three-cycle, with probability 2^(-4m+6) per lift. Composition: its zero-sum eigenspace has determinant 3 or 7, correlated with the collapsed diagonal; the exact conditional second moment is 261 mu_(m-2)-196 mu_(m-3), not a product of separate average factors. This yields a negative leading unmarking correction, with an independently bounded remainder.
+
+[Source proof and replay](https://github.com/eliottcassidy2000/each-problem/commit/fa1db4c675bfee4657ea915da9ad029b6cb021cd); [marked moment](https://github.com/eliottcassidy2000/proven-conjectures/commit/773c0271e5fff93e8c40c6df149ac4eeb75ee753); [centralizer transfer](https://github.com/eliottcassidy2000/each-problem/commit/1d509420d742a0467500c34d7ed2200fcbc9bd92); [orbit-gap audit](https://github.com/eliottcassidy2000/math/commit/0c3f64a209a1cd40f45155afd3176d3395c55b65).
+
+Scope: exact fixed-reversal model and ordinary self-converse classes at even order; no assertion of the same correction for Hamilton counts, arbitrary determinant ensembles, or singular cubic descent.
