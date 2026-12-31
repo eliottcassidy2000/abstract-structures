@@ -1,0 +1,5 @@
+# Recursive height ladder and exception-cardinality charge
+
+Carrier: full physical interval [1,2^m] under m Collatz shortcuts, with exactly one start per parity word. Mark: odd-step count and actual output cap. Move: next common clock descends the bounded low-height branch to the next dyadic interval. The high-height exceptions are not presumed to descend; each image is charged once and its count can never grow under a function. Composition: A_m<=A_(m−1)+E_m, where E_m is a binomial upper tail. This yields an all-image exponent H_2(log_3 2)=.949955527... at quadratic log clock. Geometric cap moves give any slightly weaker exponent at linear log clock. The exact entropy threshold b_k=log_k2>1/2 separates the odd multipliers 3 and 5 for this method. Defect: cardinality neither controls maximal output height nor ensures 1 is reached.
+
+Proof https://github.com/eliottcassidy2000/each-problem/commit/d3a01358576cea88c16cd5fe72ba63945375fde7. Compare stopped prefix antichains and the sharp coalescence clock, which price different surviving marks.
