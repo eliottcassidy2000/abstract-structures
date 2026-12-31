@@ -1,0 +1,8 @@
+# Two exact marked information budgets
+
+Source [S586](https://github.com/eliottcassidy2000/math/commit/7e7fb287b5c67b3726d8445819b7f56e543982dd), [Wang small-cap decoupling](https://arxiv.org/html/2611.41762v2), Long *Geometric Origin of Tensor Factors*, Hexagon 2612.12768v1. [Reviewed scoped theorems](https://github.com/eliottcassidy2000/proven-conjectures/commit/78c4db4026fb289ba67152b42085282ff33b7ce3).
+
+- The jet box's weighted volume exponent is triangular T_d. Third-jet integral shear bounds collisions locally by M+J², across zeros of f^(d). On arbitrary sparse marked starts in J²-scale cells, near-pair locality and saturation yield B≲Σ min(L_i²,J²), rather than ambient-diameter or total-pairs energy. Direct bilinear estimate only for scattered marks.
+- For a dense lift of a fixed adjoint representation, a named bank of irreducible central characters has every nonempty lift fiber of size |Hom(Gamma,K)|, K their common kernel. This is |K|^r times the torsion-factor annihilator product. For D4 and nontrivial single mark, 2^r nonconjugate lifts share the read. Sharp number of independent marks is the generator rank of the character group. The conditional Long application still needs the proposed horizontal comparison.
+
+Prior source links: [triangular Markoff named diagonal](https://github.com/eliottcassidy2000/math/commit/4e2ebb78972994d848ce4649a7e4b36115a789f9), [Golay named winding sectors](https://github.com/eliottcassidy2000/math/commit/c9647b290e026bd03afc2dfeffc7337276f3d98b), [third-jet sharp example](https://github.com/eliottcassidy2000/each-problem/commit/4f21e3b9b402a82155d016b18842fa2baa208467), [mixed-word factor test](https://github.com/eliottcassidy2000/each-problem/commit/5ae7c966c67b0db062f06c54a3a748953ead8e13).
