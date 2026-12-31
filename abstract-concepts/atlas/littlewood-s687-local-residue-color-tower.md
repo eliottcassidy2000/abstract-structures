@@ -1,0 +1,3 @@
+# Complex conjugation stable local prime as a color ceiling
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/7a4a98642cdc9ebf53cce4d30e7a2574e967259f). Unit norm z c(z)=1 at a conjugation-stable prime forces valuation zero. Additive valuation-ring cosets then reduce to finite residue colors. All imaginary quadratics with d≡3 mod8 share the local unramified quadratic at2, even arbitrarily many independent radicands; adjoining i retains F4. The Moser spindle gives exact four-color lower bound when 3 and11 included. Non-root-of-unity rotations can still belong to cyclotomic fields; 6m unit-circle roots form m C6s, not the plane Bessel operator. Prior art: Fischer 1994 and MildlyMeticulous 2-adic obstruction.
