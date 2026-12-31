@@ -1,0 +1,7 @@
+# Common partition blocks and valuation-mode reconstruction
+
+**Carrier:** finite indexed query rows; each prime induces its partition by equal residues. CRT makes chosen partitions realizable as shifts. **Read:** each row returns a product of prime-specific rational factors; valuations turn it into linear data. **Hidden mark:** occurrence masks, including the empty mask for an absent label. A one-dimensional signed valuation kernel allows ambiguity exactly when two distinct masks are common to all participating partitions. **Move:** exchange those two marks on the positive and negative shores of the kernel. **Obstruction:** coverage of p-1 residue classes is not sufficient when the common singleton count is forced by the occupancy tariff. **Construction:** distribute a disjoint matching across prime columns and leave the other rows single. If matching budgets tile the entire row bank, the only common mask is empty. **Scope:** exact fixed query optimization in a one-relation wheel, not arbitrary multiple-relation synthesis or actual prime representations.
+
+[Proof with exact 1592 and 8720 four-prime optima and full-wheel lower bounds](https://github.com/eliottcassidy2000/each-problem/commit/bcdd820fb1b578b26985d92487b3400078ebe1a4).
+
+Compare [marked integral lattice](../concepts/marked-integral-lattice/README.md) (valuation relations vs actual marks) and [local updates/global reads](../concepts/local-update-global-read/README.md). Unlike a rank-only test, exact partition data remembers whether both signs of a relation can be realized simultaneously.
