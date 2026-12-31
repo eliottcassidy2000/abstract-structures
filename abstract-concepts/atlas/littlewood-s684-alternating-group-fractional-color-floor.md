@@ -1,0 +1,3 @@
+# Generator triangle constraints and integer/fractional color gap
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/6b65ef5b6c5fae11b20f25297f4cb23440d45f5c). AG_n's star-3-cycle triangle partitions give exact min eigenvalue −(n−2) and α≤|A_n|/3. A6 PSL2(5) coset quotient K6−matching gives 3 colors; A7 GL3(2) quotient KG(6,2) gives 4 colors and α=840. Exact-one triangle recursion normalized at identity enumerates 60 max independent sets, every complement nonbipartite; χ7=4 vs fractional 3. First-two-value-only color clocks fail at n5, yet full permutations admit three colors through6. No claim of unbounded chromatic growth.
