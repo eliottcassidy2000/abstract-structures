@@ -1,0 +1,7 @@
+# Structural support and information capacity
+
+- [ASTRA forced off-resonance](https://github.com/eliottcassidy2000/each-problem/commit/2d5298514a0a3cc72866fdf7224763dfaab2479a): the sixth-factor resonance condition supplies a unique extra full-support point; the actual exactly-nine-node branch excludes it and every auxiliary representative inherits the same determinant nonzero. Matching/cross generic strata have literal split transverse rank-six equations. This is not descent of all charts or a global PR witness bound.
+- [S105 Walsh support defect](https://github.com/eliottcassidy2000/each-problem/commit/2528906a8cf03193e94b280edb148ddd3ce0800c): normalized squared-energy within degree 2j sees a noncentral hypergeometric law on the missing support dimension; critical sqrt(n) Poisson regime. Energy is not a deterministic H estimator.
+- [GLN UniversalNet advice](https://github.com/eliottcassidy2000/each-problem/commit/d8fe730d7191c7243718920e6cbd690443afdafa): drop identity flags and keep only actual zero/negative factors; raw independent ternary-output table has exact 13-bit minimum, different from global network cost. This is a semantic source deduction, not a Lean build.
+
+Typed transfers: exact support condition rules out a case; deterministic elimination of redundant coordinates; probability on surviving supports rather than on a fictitious full bank. No numerical coincidence proves one of these by another.
