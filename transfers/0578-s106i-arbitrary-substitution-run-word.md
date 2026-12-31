@@ -1,0 +1,3 @@
+# Transfer 578: Modular substitution as directed-word algebra
+Source https://github.com/eliottcassidy2000/math/commit/107b4da447b1ed4c7694c767e5770968d5fe71a0; proof https://github.com/eliottcassidy2000/each-problem/commit/96041b2b713db9d9859383ff0bde828db4ab6322.
+The formal walk series L_B=1+1^t D(I−A_B D)^−1 1 counts every labeled run word. Take L_B^q and pair the coefficient at r with product of the ordered path-cover registers R_i(r_i). This reconstructs P(q) at a parent from all child P_i, because R_i=Delta^r P_i(0). For H the naive product is exact iff every cyclic base vertex has singleton fiber. A Hamilton cycle of any nontrivial SCC forces an additional repeated-run witness if that fiber is nonsingleton.
