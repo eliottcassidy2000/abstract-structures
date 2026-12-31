@@ -1,0 +1,5 @@
+# Signed return and one-discrepancy cycle types
+
+Carrier: signed arc cube under relabeling and global converse. Mark: unordered-pair orbit length and orientation return sign. Move: multiply return sign by (-1)^L under converse. Read: fixed vertices, fixed darts, reversal-fixed darts, and physical self-flips. Defect: unsigned conjugator has a unique even-cycle carrier; signed version permits two singleton sites, one odd 3-cycle, or one cycle of length divisible by four. Composition: replacing a marked 2-cycle by two singleton sites preserves pair-orbit count while changing the centralizer denominator by its multiplicity. Therefore the two signed Burnside corrections agree at even n, and the reversed-dart correction vanishes at odd n. Scope: exact partition counts for edge orbits and physical loops, simple graph requires parallel and loop subtraction.
+
+[Proof and direct signed permutation audit](https://github.com/eliottcassidy2000/each-problem/commit/a9eb50e5ff717663c3304c4e999094dd599bc00c); [ordinary twin collapse](colored-twin-orbit-single-even-loop-tariff.md). Read with [marked binary matrix halves](../concepts/marked-binary-matrix-halves/README.md).
