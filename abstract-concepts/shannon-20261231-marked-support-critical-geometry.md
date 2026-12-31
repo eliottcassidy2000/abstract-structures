@@ -1,0 +1,9 @@
+# Marked support at critical geometry
+
+- [S110 Walsh component deficit](https://github.com/eliottcassidy2000/each-problem/commit/5f5d6110a41d2342b9e0e816bd12e4430d4c96d0) identifies the square-root critical occupancy window, rather than extrapolating fixed r.
+- [Physical heat trace threshold](https://github.com/eliottcassidy2000/each-problem/commit/0de0a8bd11a361eec00c548bbaf5fc705aa21aa8) establishes the c<2 upper using factorial suppression of small support; peer Hadamard's independent spanning-tree code and Ramanujan's finer critical profile go further. No simple-quotient upper.
+- [Critical quadratic warmup](https://github.com/eliottcassidy2000/each-problem/commit/e76daef577d5c7cba74ae26b487ed637400a430b) separates stationary noise from an exponentially decaying inherited score mode. Not the entire critical Hamilton polynomial.
+- [Acyclic stratum twisted observer](https://github.com/eliottcassidy2000/each-problem/commit/e5af8130ff22c7d172574343afcc2710f55b6030) retains the named representation: rank two detects the punctured Poincaré sphere, rank one cannot. Finite cover criterion requires finite CW type and residual finiteness.
+- [GLn heterogeneous relocation capacity](https://github.com/eliottcassidy2000/each-problem/commit/d8881462c96dfacc3b173073461fdde96c13853d) computes the exact isolated slot tariff from viable labels, not their nominal count.
+
+Cross-topic principle: retain the actual surviving support, including an orientation or representation mark where needed. Scalar moments or formal cardinalities can obscure a critical defect or additional mode. The limits, finite packing identity and topological test are distinct contexts; no cross-problem proof implication is asserted.
