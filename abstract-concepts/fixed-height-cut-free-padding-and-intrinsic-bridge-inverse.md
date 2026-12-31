@@ -1,0 +1,7 @@
+# Fixed-height cut: free padding and intrinsic bridge inverse
+
+**Carrier:** an ordered sequence of bounded strongly connected tournament cores, separated by singleton gaps. A fixed Hamilton count upper threshold bounds the number and size of those cores. **Mark:** the physical singleton pair whose flip merges the containing interval. **Read:** the target has exactly one new SCC above the old size bound. In it the sole arc from the bottom-score pair to the top-score pair recovers the flip. **Composition:** count the independent singleton padding variables by weak composition, then count clean marked pairs. Converse acts on the full gap word, so generic non-self-converse sources retain each distinct clean neighbor in the merged quotient. **Defect:** arcs meeting a bounded core, adjacent site or short interval are only O(n) per source; exceptional self-converse sources are lower dimensional. **Scope:** sharp fixed-height cut asymptotic, not unrestricted Hamilton spectrum or extremality.
+
+[All-order fixed-height cut formula and sharp blue/black H=7 growth](https://github.com/eliottcassidy2000/each-problem/commit/768ca01bc3026164ba5ae00111a300dd54b63032).
+
+Compare the [local-edit/global-read concept](../concepts/local-update-global-read/README.md) and [change of size](../concepts/rooted-size-change/README.md). The key is a recoverable local witness after adding arbitrarily many spectators, not just the count of good local moves.
