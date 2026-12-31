@@ -7,3 +7,9 @@ Complementary [integer jet geometry and two-B-transform window optimization](htt
 ## Binary and bounded-arity bank optimization
 
 [Exact coloring and bounded support theorem](https://github.com/eliottcassidy2000/each-problem/commit/026278fb0cdc52c781055b9353000399a5c61bd2). When each prime of the cyclic central register touches at most two named components, binary-word recovery is exactly proper coloring of the common-prime graph by nonzero bit strings. The number of rows is ceil(log2(χ+1)), while unrestricted integer rows need only the maximum primary rank. For a complete graph and row support cap s, the criterion is m≤2^k−1 and sum of the m lightest word weights ≤ks; balanced uniform layers attain it. The ternary-at-most budget is ceil(m/2) for m≥5. This is a resource lower bound for supplied geometric words, not a construction that establishes their geometric origin. Three-site primary supports replace coloring by a marked hypergraph independence constraint.
+
+## Complete ternary primary support
+
+[Exact partition-free capacity](https://github.com/eliottcassidy2000/each-problem/commit/6e15fcadee1de5a39cef2bd251959da9f5dfaa2d). With one distinct odd prime per triple, three binary columns must avoid disjoint-union relations. The Frankl–Kupavskii extremal middle layers give the exact capacity and, at saturation, the sharp maximum row load in their stated theorem ranges. A single binary-primary support can be added if and only if its marked size is at most the row count. This uses actual simultaneous primary constraints, not just the dimension of the abstract kernel.
+
+A related [three-cover matching width](https://github.com/eliottcassidy2000/each-problem/commit/36dbe1366ffafde16fe450de71b0755fbbca414b) has an exact interval of hidden triple intersections and stride-two cubic widths at equal degrees; arity-three overlap is a distinct register from the total pair read.
