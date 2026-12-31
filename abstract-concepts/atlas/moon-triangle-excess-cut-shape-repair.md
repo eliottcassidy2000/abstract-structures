@@ -1,0 +1,3 @@
+# Triangle-excess cut-shape repair
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/f2435161cd162288c2dab949b0685ad30b3fd2c2). Sort strong tournament scores; each prefix surplus a is the literal upward cut count. Excess b=a−1 charges interior mass ≤2Δ and total B≤3Δ for triangle excess Δ above n−2. Greedy interval-cover truncation repairs to a strong minimum chart in at most 2B≤6Δ edits. At Δ1 any edge within named equal-score triple repairs in one flip. Finite run shapes of b give eventual polynomial score count of degree Δ with leading 1/Δ!; leading separated (1,1) blocks physically realized. Exact score menu, not isomorphism count or H-spectrum. Links named boundary tariff and upset reset compiler.
