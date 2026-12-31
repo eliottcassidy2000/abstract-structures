@@ -1,0 +1,5 @@
+# Every defect distance from signed cycle returns
+
+Carrier: arc cube and ordinary tournament class; mark: actual physical flip subset, signed pair-orbit length and return. Move: select an even/odd subset on each orbit. Read: product of corresponding binomial factors, then Burnside sum; coefficients count physical return sites summed over representative classes. Defect: the same numerical distance may count many independent labelled subsets or hide different transporting site cycles. Composition: complement the physical set to interchange ordinary and converse profiles. At fixed signed distance on odd-order tournaments the third defect unlocks the three-fixed-site carrier while the first defect remains exponentially suppressed. Scope: exact all distances, asymptotics for fixed distance only; not simple graph edge counts or independent planted tournament distances.
+
+[Proof and exact tables](https://github.com/eliottcassidy2000/each-problem/commit/1bc0d05b8dd1b10f1fde92211a9fac289ce39121); [two-defect price](two-defect-signed-orbit-return-price.md); [S243b source](https://github.com/eliottcassidy2000/math/commit/c0d053e29c8a41500ea78b871ff6015055d89f33).
