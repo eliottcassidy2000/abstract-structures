@@ -1,0 +1,3 @@
+# Signed clocks as exact Farey-cell addresses
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/0bed85553f4a5e5ffd45f06b2ba7ee204ed179d5). For AP and alternating signed AP, parity of named clock floors recovers the entire open-cell address. AP13 and its alternating variant have 92 and 308 strict charts, 108 and 567 including exact tie resolutions; a sampled grid omits charts. Mixed-sign frequencies detect a wall that no strict chart can represent. Undirected short/unit/long impurity has minimum p(unit graph)−1; fixed tournament orientation is a different question.
