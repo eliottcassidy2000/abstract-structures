@@ -1,0 +1,3 @@
+# Reversal eigenspaces and signed tournament determinant
+
+S690 [reviewed result](https://github.com/eliottcassidy2000/proven-conjectures/commit/773c0271e5fff93e8c40c6df149ac4eeb75ee753). Fixed-point-free anti-involution splits skew adjacency into pair-sum and pair-difference sectors. Cross block is an actual signed tournament matrix, preserving determinant/Pfaffian magnitude and mod8/mod16 information. The marked ensemble E Pf² has EGF exp(−z−2z²)/(1−2z), differs from iid generic Pf² by √(πm)/e asymptotically. A separate population weighting is needed for unmarked classes. Related archive notions: reversal eigensplit, paired incidence, exponential cycle species.
