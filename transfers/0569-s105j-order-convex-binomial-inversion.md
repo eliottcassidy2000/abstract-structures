@@ -1,0 +1,3 @@
+# Order-convex marked binomial inversion
+
+[Source](https://github.com/eliottcassidy2000/math/commit/9169dd44d11a36b3f855f13d0488cd2a28d1f0e0); [proof](https://github.com/eliottcassidy2000/each-problem/commit/d63bdbbd0ff8431511c0e263c347c8ff00ed6ea3). Partition-profile deletion counts form a unit triangular product-binomial matrix on an order-convex sum band. The interval inverse is integral, rank-optimal and valid over any coefficient ring. Same occupied vertex sets remain indistinguishable until an edge-pair conditional observer is added.
