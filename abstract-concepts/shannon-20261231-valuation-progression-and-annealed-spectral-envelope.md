@@ -1,0 +1,7 @@
+# Signed progression forcing and normalized context laws
+
+- [Goldbach wheel exact first breakpoint](https://github.com/eliottcassidy2000/each-problem/commit/bf5d81572b52ff98fe034980995f544fd8297b9d): restrict a valuation relation to one sign's literal arithmetic progression; opposing signs have conditional residue-rate ceilings. Finite exact row reduction gives 85 consecutive probes at 83 after an actual 84-read collision.
+- [Annealed odd-cycle lengths](https://github.com/eliottcassidy2000/each-problem/commit/4a94aa06fbdcdf9080cd3421e5db9009144a5c52): integrate independent orientations only after fixing named directed vertex-disjoint cycles; the weighting becomes an exact weighted odd-permutation model with uniform size-biased stick breaks. Not an unconditioned tournament law.
+- [Source spectral asymptotic rank envelope](https://github.com/eliottcassidy2000/each-problem/commit/eb257b2201e793abd780c05e3f6e25a7e3de7a04): normalize a finite sum of rank translates, preserve every named context through the telescoping error, and use the source compact cone selection to obtain the maximizing multiplicative read.
+
+Common operation: condition or normalize after recording the actual support, then compare a finite product/count to its exact limiting or reconstruction statement. These are proved at their stated scopes; they do not yield unrestricted Goldbach, Hamilton realization, or the source's global arithmetic claims.
