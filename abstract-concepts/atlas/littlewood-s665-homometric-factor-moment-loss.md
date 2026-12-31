@@ -1,0 +1,3 @@
+# Homometric factors defeat finite moment repairs
+
+An odd-length Prouhet digit-parity factor and its reflection have equal moments through any prescribed finite degree, same adjacent-gap multiset and identical autocorrelation. Independent separated-scale choices and asymmetric top anchor produce 2^t pairwise noncongruent sets with identical distance, gap and moment registers. [Reviewed proof](https://github.com/eliottcassidy2000/each-problem/commit/4385bdd3062975b213aac87e46467d44674714eb). Named endpoint/pair assignments are essential; unordered gaps alone do not reconstruct.
