@@ -1,0 +1,9 @@
+# Two-sided incidence: killing times and hiding symmetry
+
+A test exposes an array except where its fibers identify marked labels. Two questions differ: how many labels kill every test, and how few tests force the label budget to overflow?
+
+* On the [strict runner-mask side](https://github.com/eliottcassidy2000/each-problem/commit/d167eb78859a2f23c6ae24b65f4fa98439f98416) a single speed blocks a set of times. The first question is a transversal number. The second needs the reverse incidence rows: store, for each competing speed bank, the tests it cannot block. A small subfamily can certify an exclusion. Passing that subsystem does not suffice: check the full transversal number.
+* On the [multiset side](https://github.com/eliottcassidy2000/each-problem/commit/6a80d1f8160971796c5992df528dd53782f39fcf) a prime axis can be erased by many power tests. All marginals on fewer than τ axes vanish for a signed alias, where τ is the prime-support transversal number. At the least dimension 2^τ the obstruction has to be a parity cube: a spare coordinate cannot depend on two bits because its level indicators have zero mixed differences.
+* [Exact dictionary](https://github.com/eliottcassidy2000/translations/blob/fb90159c0817a34facee974db1615666c2a1535b/lonely-runner/bad-speed-masks-to-powered-symmetry.md): preserve incidence by using a squarefree product indexed by the bad speeds. The rank cost is exponential, not linear. Repeating a prime power does not purchase an independent direction. Two erasures on the same axis do not play the role of two distinct primes.
+
+Hostile case: 6,10,15 are pairwise noncoprime, yet no one prime hits them all. Their first alias costs four roots, not two or eight. For rational times equality with the clearance threshold is safe: closing the bad arcs changes the hypergraph. This is finite observer design, not global automorphic existence.
