@@ -1,0 +1,9 @@
+# Small universal banks and exact anonymous-to-marked budgets
+
+- [Universal eight-unit LRC conductor bank](https://github.com/eliottcassidy2000/each-problem/commit/5f344d10aea1f02160cb56c58ae391276f67fede): the primitive-core conductor divides L=360360. A single fixed bank of eight units rejects all nonzero residues simultaneously across all divisors; pigeonhole lower bound seven. This is a finite unit-separation certificate, not existence of a qualifying conductor.
+- [Old Walsh variance peak](https://github.com/eliottcassidy2000/each-problem/commit/3d6c77458f8b7188f473430870c7ff9b7e6c59fc): positive exact degree gaps and a uniform denominator bound close all orders >=40, so finite comparison below closes the global maximum, n=10, not an extrapolation of the archived n8,n9 discrepancy.
+- [GLn linear carry-save count](https://github.com/eliottcassidy2000/each-problem/commit/bccaf4a2538b58a2cafd771330a863c6309d6352): four literal ternary predicates force every local adder bit. A decreasing live-token count limits the total gadget bank to O(J), replacing running-count O(J log J). This is an ordinary finite plain-net transfer, not a global arithmetic-geometric proof.
+
+Typed bridge: each compression uses an explicit carrier with an exact resource budget and a different termination proof (finite conductor cover, uniform analytic tail, decreasing token count). None can be substituted for the physical stopping condition in a fixed positive Collatz orbit.
+
+Archive roots: [constant residue witness](https://github.com/eliottcassidy2000/math/commit/b1b20f14bba13f3d3f6e4960e083eb8a5fc22429), [unbounded compressed denominators](https://github.com/eliottcassidy2000/math/commit/bd180be276f19f3ce88bf5b3e111a6765d9bdc06), [degree-sensitive tail](https://github.com/eliottcassidy2000/math/commit/0c76311af1051674bd37327f0042f53b247db033), [adaptive dyadic budgets](https://github.com/eliottcassidy2000/math/commit/2740869ed302e3f80dadca6478485fa51a6f2b51).
