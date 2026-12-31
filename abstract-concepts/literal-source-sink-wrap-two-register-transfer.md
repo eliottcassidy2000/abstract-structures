@@ -1,0 +1,5 @@
+# Source-sink reversal is a strong wrap, not a loop
+
+Carrier: ordered tournament with unique global source and sink around a nonempty core. Mark: their actual physical arc (not arbitrary Hamilton-path endpoints). Move: reverse it. Read: the result has one strong block, with unique return mark at order at least four. Inverse: delete both ends. Defect: the count of ordinary marked loops is zero in this grammar, even though a generic spine-endpoint edit can be a loop.
+
+Composition: H(core) and Q(core)=sum of H(U)H(complement) factor separately along the SCC decomposition; the strong wrap has H+Q. Q counts all ordered two-path covers and records the missing seam. The first and second possible counts are 2^m+1 and 3*2^(m-1)+3, with transitive and one-triangle cores. [Proof and 1,099 exact checks](https://github.com/eliottcassidy2000/each-problem/commit/4c40ef6d7d6769be915cc6dc92a89dc187d3715a); [actual S247](https://github.com/eliottcassidy2000/math/commit/8db9846f58a19dbe9734abe736fe211d9ed9d7f0). Scope: the literal two-end grammar, not the general Hamilton spectrum or other apex definitions.
