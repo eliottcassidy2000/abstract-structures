@@ -1,0 +1,5 @@
+# Upset tournament Tribonacci reset and renewal
+
+[Reviewed transfer S650](https://github.com/eliottcassidy2000/each-problem/commit/d02e667e999ce9622c356057f588687b36995c2e).
+
+Moon-minimal strong tournament word w, three-state packing compiler M0,M1 at fugacity2. M0 M1 M0=v r, so H(u010w)=H(u)H(w), saving one vertex while preserving strong minimum-triangle class. A length-j one-run between zeros has determinant −2T(−j−3); known bilateral Tribonacci zeros imply exactly j=1,14 give rank1. Both reset words force composite H, so possible prime-height chart density decays O(0.877361^N). Uniform binary charts have greedy 010 renewal lengths mean10 and log-height reward log H(prefix); obtain almost-sure exponential rate α and nondegenerate normal logarithmic fluctuation, with certified 0.55<α<0.60. Any fixed realized height factor appears with probability→1 exponentially; valuation grows linearly a.s. on random charts. Exact structure of upset family only, no universal prime-height or Chan–Pak conclusion.
