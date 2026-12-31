@@ -1,0 +1,5 @@
+# Forced runs make one unweighted path count read a low coefficient
+
+[Proof and quantitative decoder](https://github.com/eliottcassidy2000/each-problem/commit/fdc7b6183f152fb1458a86f24f30e28065e4bdbc). In a three-block cyclic sum, an ordered cover with r paths in the input block can have at most r+1 runs of the long transitive block. Its surjection counts separate successive ranks. Padding by O(n log n) sites thus reads the number of cyclic triples, and hence the score norm, from one ordinary Hamilton count. The factorial unit of the recovered digit matters. The two universal terms subtracted are not enough by themselves on the bare board.
+
+[Application domain](https://github.com/eliottcassidy2000/each-problem/commit/25c77e072f09a6915afec7912dbe56d9b5d719c5): test a specified residual board for regularity. This detects ideal membership when surviving score defects cannot cancel. The added sites preserve induced arcs but need not preserve legal-pair tests. No implication that all odd counts occur.
