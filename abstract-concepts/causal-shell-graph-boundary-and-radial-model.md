@@ -1,0 +1,5 @@
+# Causal graph shells and boundary charge
+
+Carrier: rooted finite graph, distance layers, actual binary site labels. Predict each site from the earlier shell neighbors (ties fixed); this is a bijection, because every layer uses only previously reconstructed sites. The marked boundary charge counts cross-layer edges with unequal labels: every residual error charges a distinct edge to its later endpoint, so total errors <= boundary size+1. Shellwise enumerative rank cost is bounded by the global sparse array count, and the shell-size register costs sum log2(l_k+1). Euclidean linear shell growth gives Theta(R log R) model overhead, exponential shell growth gives O(R²) with exponentially many sites. Radial shell-constant signals have exactly R+1 information bits regardless of geometry.
+
+[Proof and exact straight-edge residual law](https://github.com/eliottcassidy2000/each-problem/commit/72d4fedcc72663645bb0df4a4ddc608979aee4ca). This is a genuine graph filtration/causality principle, not a physical Collatz-tree isomorphism or automatic compression of arbitrary heptagonal or Euclidean data.
