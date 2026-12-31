@@ -1,0 +1,3 @@
+# Embedded maximum of the square-root rational cut
+
+At denominator budget Q, best lower sqrt2 record alternates two Pell families of norm −1 and −2. The next record denominator is exactly the persistence horizon of the finite optimum. Q² error has a full interval of limits [1/(2√2),2+3/√2], with explicit log-weighted mixture of two 1/z densities. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/2d7605c5beeb4dd993421e53416324e51aa46048). Local optimum is relative to its actual extension budget.
