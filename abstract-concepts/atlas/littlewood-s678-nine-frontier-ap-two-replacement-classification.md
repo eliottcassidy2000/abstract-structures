@@ -1,0 +1,3 @@
+# Prime versus composite frontier carrier: actual interval-rigidity predicate
+
+S678 [reviewed result](https://github.com/eliottcassidy2000/proven-conjectures/commit/6d9609199e5cf74f8587a0466dd2b7233a592997). Nine n values, 15/16/18/19/22/24/25/28/31, give exact arbitrary-height two-coordinate AP replacement rigidity. General bad fraction p=2/n and primitive discrepancy p(1−p)/u lead to bounded smallest outsider then literal maximum-tooth clip. 2,010 cores, 74,646 first and 440,636 second tests, each AP only. Prime modulus 2n−1 is not required; local computational burden is not monotone in primality. This is an actual predicate comparison, not numerical route scores, and not full LRC.
