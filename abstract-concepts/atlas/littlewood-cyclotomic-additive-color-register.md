@@ -1,0 +1,3 @@
+# Additive color register versus multiplicative rotation rank
+
+The Cayley graph of a cyclotomic integer ring with root-of-unity moves has χ=2 for 2-power order, χ=3 otherwise via tensor product of additive mod3 functionals. Actual rotation rank can grow unbounded at χ=3. The actual Parts denominator-twelve module has exactly 30 possible unit moves ζ6^jη^k, −2≤k≤2; an F4 ring quotient proves its chromatic number exactly four with a spindle. This is the base, not the final 5-chromatic graph. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/80fa01263e21d7d582fbd2faad728d04fed7176b).
