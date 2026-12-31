@@ -1,0 +1,3 @@
+# Exact all-order AP single-replacement wall inventory
+
+Explorer S701 [reviewed theorem](https://github.com/eliottcassidy2000/proven-conjectures/commit/88263b6500c2cac98d559a8906db4b8c2a326d80). Delete j from AP and insert v; if high 2j>n−1, tight iff v=k j with k(n−j)≤b_j (least coprime in [n−j,n−1]). Low j n≥7 tight only restoration, forced by common bad tooth at two separated inner endpoints; three small-n exceptions. Every other replacement yields positive strict mass. Choose j=n−2 divisible lcm(2..2K−1), v=Kj to construct arbitrarily high primitive tight lifts; n32 replace30→90. n8 Vstar counterexample to self-conjugate being maximal guard. Full sparse one-coordinate theorem, not general LRC.
