@@ -1,0 +1,3 @@
+# Involutive cube three-color shells
+
+[Exact simple-edge color polynomials and square motifs](https://github.com/eliottcassidy2000/each-problem/commit/78407483fc54d33660fc089883289ebc82b64532). A single coordinate involution on a cube yields three edge colors according to endpoint invariance. Fixed upward edges are the both-invariant ones; edges crossing the invariant boundary break or complete a pair. Burnside counts actual simple edges here because repeated endpoints force the same involution orbit. Two independent broken pairs retain a relative binary phase: there are two squares per pair of pairs at an invariant root, not one. This applies inside the proved generic linear-radius self-converse tournament chart, not to all finite classes.
