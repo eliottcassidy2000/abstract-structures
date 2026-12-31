@@ -1,0 +1,3 @@
+# Lattice norm versus equality-forcing radius
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/8e3e5b6c80d1dcac6474629ace58ab49180b1ae2). Rotation field for a radius-N unit chord is squarefree(4N−1), but a genuine Eisenstein equality-forcing patch requires 3|N. Only d11 among the seven odd Heegner parameters is compatible, and Pell transfers generate infinitely many radius witnesses in that same four-color field. No escape d3 corresponds exactly to the even-distance-power coloring indices 3r²+3r+1. Even norms remove the stable dyadic certificate, not necessarily increase chromatic number. This separates field membership, norm realization, and actual color forcing.
