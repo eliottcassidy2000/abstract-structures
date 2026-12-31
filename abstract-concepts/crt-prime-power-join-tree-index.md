@@ -1,0 +1,26 @@
+# When a tree really carries all CRT constraints
+
+For positive periods (p_i), put (L=\operatorname{lcm}_i p_i). On any tree (T) on the indexed periods, keep the congruence (z_i=z_j\pmod{\gcd(p_i,p_j)}) on each edge, with (z_i\in\mathbb Z/p_i). Let (J_T) be the group of these locally compatible tuples. There is a natural injection $\mathbb Z/L\hookrightarrow J_T$ given by reduction.
+
+For a prime power $\ell^a$ occurring in at least one period, let (c_{\ell,a}) count the components of the tree **induced** on the periods divisible by $\ell^a$. The exact failure index is
+```
+[J_T : Z/L] = (product_i p_i)/(L product_{ij in T} gcd(p_i,p_j))
+            = product_{ell,a} ell^(c_{ell,a}-1).
+```
+To count (J_T), choose any root residue, then extend independently along edges: a child of period (p_i) has exactly (p_i/\gcd(p_i,p_j)) lifts of the parent residue. For the prime-power identity, each level contributes one copy of the prime to the numerator for every vertex carrying that level, and one to the edge product for every induced edge. The induced graph is a forest, whose vertices minus edges equal its components. The global clock contributes once per nonempty level. This also proves that edgewise checking works for **all** local residue filters iff every nonempty prime-power support induces a connected subtree. If the index exceeds one, singleton filters on any non-global member of (J_T) disprove the universal claim.
+
+## Find the tree, or price the cheapest failure
+
+A maximum-weight spanning tree on the complete period graph with weight $\log\gcd(p_i,p_j)$ minimizes the index. Kruskal only needs the ordering of the integer gcds. The minimum is one iff this optimizer reaches gcd-product $(\prod p_i)/L$. This does not require factoring periods. When the index is one, the usual recurrence over separators counts physical shifts with arbitrary allowed subsets: for parent separator (g), sum over allowed local residues with the given residue mod (g) the product of the children's messages at their own separators. This follows by independent choices in the tree of local tuples followed by the bijection with actual shifts. The recurrence takes one residue scan per period, apart from child lookups. It can work even if the gcd-intersection graph has many cycles, e.g. when some center period contains the shared factors of every other period. For periods that are all powers of one prime, the star at a largest period works, since every nonempty threshold support contains its center.
+
+## First obstruction and checks
+
+Three periods (ab,bc,ca) with pairwise coprime (a,b,c>1) require three different edges, one for each shared factor. An optimal tree misses the least factor; two periods never have this obstruction. For ((6,10,15)) on the path in that order, (J_T) has 90 tuples but only 30 physical shifts. With zero phases and allowed residues satisfying $\|z_i/p_i\|\ge 2/25$, the same two edge tests count 56 tuples while the exact physical count is 18. Adding the single omitted mod-3 check recovers 18. A separate literal enumeration of 120 four-period banks (periods 1 through 18) on all 16 labeled trees checked 1,920 indices, with 676 exact joins.
+
+## Inputs and limits
+
+- Extends the [CRT tree message](https://github.com/eliottcassidy2000/each-problem/commit/14878b45b15a86eb8d4b7ec827fb62c4f09a57d5) from a tree of pairwise dependencies to a tree of connected prime-power supports. The [mixed residue-tree determinant card](../concepts/gauss-mixed-residue-tree-determinant-budget.md) is another level-by-level count, but prices minors rather than redundant clocks. The [acyclic fold-chamber card](acyclic-fold-chambers-triangle-and-long-cycle-gluing.md) has a missing-corner obstruction, not the present disconnected-support obstruction.
+- [Baer factors](https://github.com/eliottcassidy2000/math/commit/30df586b1bb75216a2d2f6136524faba4b356c16): the two factors of $\Phi_3(q^2)$ are coprime, since both are odd and their difference is (2q), and both are coprime to (q). The corresponding *abstract cyclic phase clock* is a product without any gluing deficit. That does not identify geometric incidences or Hamilton counts.
+- [Pell-coupled solid Ferrers edits](https://github.com/eliottcassidy2000/math/commit/0119cde603ec76580d1de3ffb7afa162e6963df9): sharing one row between successive diagrams doesn't bound total transported cells. Likewise one shared congruence is not a certificate for every other prime layer.
+- [Circulant Hamilton transfer](https://github.com/eliottcassidy2000/math/commit/10f6b680a0096408274519c504a689d047642fd0): its source correctly separates circulant symmetry from the unproved scalar assertion. Here one likewise cannot drop character modes on the quotient (J_T/(\mathbb Z/L)): Fourier orthogonality on that quotient exactly projects onto physical shifts.
+- Comparing a split-prime support cycle with the two-site Petersen boundary transport is a comparison of seam mechanisms, not a graph isomorphism. For Collatz, a bank of congruence conditions arising from actual history cylinders has a tree test as above. This does not guarantee that the filtered bank is nonempty, that the histories have positive representatives at a prescribed height, or that all orbits descend. None of these results proves a new Fermat primality assertion, the Chan–Pak conjecture, or Lonely Runner.
