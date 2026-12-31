@@ -28,3 +28,8 @@ The [exact multiplier reserve](https://github.com/eliottcassidy2000/each-problem
 ## Joint tile/debt clock and physical height cut
 
 [Marked heptagrid reserve](https://github.com/eliottcassidy2000/each-problem/commit/bb30bc4cb43dc5edf166a32c202aaf712ed89c69): a completed binary tile address of physical length L has geometric shell mass (rho/2)^L; retain every interior prefix debt and the residual horizon. Conditional continuation uses the same Banach tail, not a fresh physical integer. A separate geometric height cap gives an exact mean coverage O(1/M) for the fixed six-rail minimum witness bank with M classes. This is the distinction between named residue availability and affordability, and does not establish all-time descent.
+
+
+## Synchronized uniform ternary inverse clock
+
+[Sharp six/seven/eight-step clocks](https://github.com/eliottcassidy2000/each-problem/commit/3d4a61cce150b66a80eb23b98128e7e11fa9cd2b) give three marked fertile predecessors at every positive 3-unit, not only in the known rooted basin. The 7/4 prefix debt has cap 3 in both directions at length six, zero forward at seven, zero in both directions at eight. Their exact relative prefix mass is (rho/2)^L, independent of the root. A multiple of three has only the even inverse chain. Normalizing inside the selected ternary tree gives a consistent address measure, but absolute ambient selected mass vanishes exponentially and neither global Collatz descent nor an absolute physical height cutoff follows.
