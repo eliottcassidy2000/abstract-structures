@@ -1,0 +1,3 @@
+# Rooted triangle sunflower in a regular tournament
+
+A fan through v is a matching between its outgoing and incoming shores. At order 2m+1, sharp maximum Hall deficit is max(0,floor((m−2)/3)), attained by an explicit four-block construction. At m=3d+2 equality forces the four-block pattern; every doubly regular tournament instead has perfect fans by uniform bipartite codegrees. [Reviewed sharp bound](https://github.com/eliottcassidy2000/proven-conjectures/commit/c13ecb92668b0467364d48fe61a3d518f774cf81). The rooted support is preserved, unlike scalar cycle counts.
