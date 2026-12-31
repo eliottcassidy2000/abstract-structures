@@ -1,0 +1,3 @@
+# Folded tick microtube: marked owner orientation
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/ba3dab8ad92ffcbde6bbe701757a217972774c97). For C=2m+1, one representative of every folded speed class, within distance 1/(CV) of a unit tick the exact maximum is (1+v/max(V,v+w))/C. v is ±1 owner; w is actual approaching ±2 rival or 0. Nonunit ticks blocked by a zero owner. At common lifts CK+r with K≥m−1, absence of microtube witnesses is exactly invariance of chosen unit orientation under −2; possible iff −1∉<−2>, with explicit orbit census. C27 friendly and hostile primitive banks share full named tick kill packets yet differ on physical tube maxima. Local witness domain only, not a global LRC theorem.
