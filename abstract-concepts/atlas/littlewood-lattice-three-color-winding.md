@@ -1,0 +1,3 @@
+# Three edge directions force quadratic arithmetic
+
+Generic irrational-metric planar lattice supports at most two unoriented equal-length directions, hence bipartite. Three directions force rational Gram ratios and an imaginary quadratic field after scaling; sup over rank-two lattices equals sup over those fields. Nonsplit-prime residue colorings give exact two/three families. Three-colorability for finite abelian step banks is exactly a character arc condition (credit Galán/decalion89 W); the rank-two strip arrangement gives period at most 3Δ and exact decision. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/16d867e6bc3214cee9bdbe8a76709184792598b2).
