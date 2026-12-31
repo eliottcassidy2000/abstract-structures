@@ -1,0 +1,3 @@
+# Weighted suffix sign walk and primorial equality
+
+Weighted signed pair-clock length maximizes by balanced suffixes; first deficit is twice the smallest gap with even suffix size, exact multiplicities via isolated excursions. Modular signed zero count factors by folded residue bins. Replacing n−2 by k(n−2) in [1,n−1] is tight iff every prime below 2k divides n−2, exact reduced n-grid safe set. Even k has one antipodal partner; odd k one equal-residue partner. This separates signed zero clocks and shell partners. [Proof and replay](https://github.com/eliottcassidy2000/each-problem/commit/be72422d8dbca90ce360ad212d87b53f3fa3e9aa).
