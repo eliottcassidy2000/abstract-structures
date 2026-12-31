@@ -1,0 +1,3 @@
+# Score-marked deleted-card extension
+
+Aggregate card-score histogram recovers parent scores at n≥5. For a card and prescribed parent histogram, x_j=prefix(card−parent)+1[d≤j] forces exactly the number of score-j vertices gaining an outgoing edge to the deleted site. Feasible deleted scores form an integer interval; binomial products count labeled extensions, cycle-polynomial Burnside counts rooted types. Regular parent recovered from any card. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/12834beb41acbb5141d094c66e017ade2f896c78).
