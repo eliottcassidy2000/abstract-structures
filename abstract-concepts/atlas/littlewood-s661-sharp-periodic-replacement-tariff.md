@@ -1,0 +1,3 @@
+# Sharp periodic mass tariff for all-height replacements
+
+For bad duty fraction p, the finite interval discrepancy is at most p(1−p)/u, sharper than paying an entire tooth. This gives a finite smallest-speed cutoff for j<1/p future replacements, followed by exact rational jumps to intersecting teeth. At h=1/14 this closes all 13-speed banks retaining eight members of AP or V*, with only the two floor exceptions. [Reviewed proof and exact 2,079-core replay](https://github.com/eliottcassidy2000/each-problem/commit/ffb5096379812d73bed7a88604b8658fd90cc9f2).
