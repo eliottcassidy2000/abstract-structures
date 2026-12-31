@@ -1,0 +1,5 @@
+# Smooth divisor-defect rays and marked exponent compiler
+
+[Reviewed transfer S645](https://github.com/eliottcassidy2000/each-problem/commit/9315bc0c80785729dabaf2f9a3683be3cbd7e5ce).
+
+For fixed input/output prime sets S,T, σ_k(n)−c n^k nonzero signed T-unit on S-smooth n has finitely many exceptions and finitely many exact rays n=M p^a. Ray iff c=(σ_k(M)/M^k)p^k/(p^k−1), gcd(M,p)=1, and −σ_k(M)/(p^k−1) T-unit. Expand the multiplicative divisor sum as subset monomials, partition minimal zero sums, invoke Evertse–Schlickewei–Schmidt finite ratio data, mark exponents via valuations. Unmarked exponent can increase once and forces a literal constant-defect ray. Uniform exception-count bound, not an effective height bound. Ray cofactors effectively enumerable. For c=1 no rays; c=2 only powers of two (k=1); integer c and k≥2 no ray. For c=4,k=1 an infinite fixed-support smooth nonzero defect family exists iff an odd perfect number exists. This is a proof equivalence, not odd-perfect existence.
