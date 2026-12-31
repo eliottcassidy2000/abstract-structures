@@ -1,0 +1,9 @@
+# Full cyclotomic seam versus geometric power clock
+
+[Reviewed result](https://github.com/eliottcassidy2000/proven-conjectures/commit/7c425a3e3c26112f21753ae8f1715abab3aea567), [S588 archive](https://github.com/eliottcassidy2000/math/commit/a0be48ceb6e986e0a61ce9a1a1d124bb544908d6).
+
+In the actual lonely-runner power clock, containing 1,q for even q gives exact pair maximum q/(2(q+1)); all added speeds preserve it iff w≡±1 mod(q+1). Odd q requires all odd speeds and gives 1/2.
+
+For p prime, fixed tame m coprime p, the full complex cyclotomic evaluation in all levels 0..a is integrally equivalent to the cyclic p-power evaluation over O=Z[ζ_m]. Newest coefficient differences eliminate old contributions, giving E_a ≅ I_φ(p^a) ⊕ pE_{a−1}. Smith heights e have multiplicity φ(m)φ(p^{a−e}), and modulo p^r the exact lift count is p^{φ(m)Σ_{i=1}^{min(a,r)} p^{a−i}}. The supported-chart conductor is p^a at j=0 and p^{a−j}(ζ_p−1) at j≥1. Its colength in the product is twice the additive index. At 7/14 the fields coincide, 2 is unramified, but the jointly labeled integral polynomial image has index 2^6. Distinguish tame Frobenius, wild multiplicity, and integral chart gluing; none proves general LRC.
+
+Relates to [real chartwise conductor](https://github.com/eliottcassidy2000/math/commit/0e99c96f1d863779447871738de17b20ee3c2394), [return Smith factors](https://github.com/eliottcassidy2000/math/commit/c4afb09a854158e735e068b8e1df6abc0c555ad0), [minimal integral Frobenius marks](https://github.com/eliottcassidy2000/math/commit/7c7a6df6b04f6f74b2b6397bcfe93b4d90eeba65), and [central primary lift index](https://github.com/eliottcassidy2000/each-problem/commit/f00dddc2b2eff4e4a1a3ea5af0e92dfb058f79a1).
