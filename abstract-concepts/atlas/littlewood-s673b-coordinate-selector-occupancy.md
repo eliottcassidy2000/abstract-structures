@@ -1,0 +1,3 @@
+# Coordinate versus value symmetry in finite lists
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/a302dc147354598e4e2d6c6c729a2831192d5c55). Position permutations alone do not obstruct selecting a missing symbol. Combined value relabeling does; its universal alphabet-anchor tax is min(m+1,q−1), not the full group base size, since word support≤m. Blocked words force uniform randomized choice over missing values, and joint named/unnamed coupon-collector counts yield an exact limiting blocked fraction. Distinguish output action, occupancy, and worst-case mark cost.
