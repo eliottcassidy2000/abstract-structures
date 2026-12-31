@@ -1,0 +1,3 @@
+# Bounded-discrepancy race carriers
+
+Dynamic majority of cumulative-count rankings can represent every tournament while final counts equal and all prefix differences are bounded by n. Use paired ballots, strict rank setup, full rounds of dwell, and complementary reset. The endpoint observer and the time-majority observer are fundamentally different; the latter is not constrained by synthetic equidistribution. At spread one the full reversal is obstructed by a sharp aggregate margin. [Proof and replay](https://github.com/eliottcassidy2000/each-problem/commit/a2db159636e0424f456b74425d51c44b30000b51). Actual prime-race restrictions still require arithmetic inputs.
