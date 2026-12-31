@@ -1,0 +1,7 @@
+# Named overlaps, parity loss and forced prefix transport
+
+- [Eventual higher Kneser seam](https://github.com/eliottcassidy2000/each-problem/commit/948494f72f5370ec9c58a463a5faa5e1008417ce): row intersections and the odd edge-use graph on star centres quantify a ternary seam. [Actual Euler-word counterexamples](https://github.com/eliottcassidy2000/each-problem/commit/17b90075e4148e8ad2922874f86a6ad616840380) show parity can entirely erase the obstruction at growing cycle length; the full induced-run cover cost is needed. Independently Hardy obtained the guarded formula.
+- [S109b Hamilton EGF](https://github.com/eliottcassidy2000/each-problem/commit/0c3a18e3745fa148de3626af640ecd4d79675d6c): two moments cannot identify the distribution; a vanished coefficient does not imply the higher derivative residual vanishes. Actual corrected variance leaves a second-derivative log singularity.
+- [GLn shared prefix scan](https://github.com/eliottcassidy2000/each-problem/commit/31039544d7db9e2b7d7b0a6424d48a1deea1b7ec): literal nonnegative fibre increments share their running totals, giving one auxiliary word rather than independent repeated adder trees.
+
+Transfer: local marked incidence can carry exact information which parity and marginal summaries lose; where the state update is functional a running register compresses without losing multiplicity. The Kneser run graph, Hamilton generating function and GLn integer compiler are different settings; no asserted arithmetic equivalence or unrestricted open-problem resolution. Source pins are in the individual notes.
