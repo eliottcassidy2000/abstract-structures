@@ -1,0 +1,7 @@
+# Fast-gate histogram and reflection parity
+
+[Reviewed proof](https://github.com/eliottcassidy2000/proven-conjectures/commit/d42e3d3797dd907683efde3e164eb57bebaea0d9) | [S587 archive](https://github.com/eliottcassidy2000/math/commit/5bfd341176e3429a06def0e8a1ec632b5ac880f6).
+
+A rational closed safe component [a,b] meets exactly floor(vb−δ)−ceil(va−1+δ)+1 windows of a new speed v. If Q clears endpoints, C(v+Q)=C(v)+Qμ for all v. Once endpoint cuts separate, the entire v-normalized length histogram gains Qμ atoms of length 1−2δ. All residue-class moments and the period mean follow, with denominator-specific terms. Gcd-normalized reflection pairs components except the interior containing 1/2 iff every normalized speed is odd; isolated points are always paired, even after accounting for gcd sheets. The parity of reflection-orbit counts varies even at fixed parity signature. A nonempty threshold-1/n safe set has an endpoint denominator at most n max(V); a positive interval has an interior mediant denominator at most 2n max(V).
+
+Connects the archived antipodal finite quotient to continuous intervals, and generalizes [S388 divisible gate](https://github.com/eliottcassidy2000/each-problem/commit/4fb4384a6f144b7f49a196c254e4d695afa57023) to all residues. No unrestricted LRC proof.
