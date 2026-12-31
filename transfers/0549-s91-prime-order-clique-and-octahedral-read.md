@@ -1,0 +1,3 @@
+# Prime order complexity ladder and octahedral repeat constraint
+
+[S91](https://github.com/eliottcassidy2000/math/commit/a3edd35acafad541fe5e3bfab1f8e82563e03080) → [proof](https://github.com/eliottcassidy2000/each-problem/commit/696c13fd652eda25d330ca973c30442f74bcb68b). Bounded odd-cycle conflict clique bounds every SCC size; multiplicative Hamilton counts then force finite prime support. Primitive divisor orders make clique complexity unbounded along realized Mersenne/Fermat indices. Separately a K_{2,2,2} cyclic flow changes 8 signed triangle curls and no scores, giving a matching-index obstruction to repeating/puncturing the 26-coordinate n=6 bank. Parity of edge slack plus matching sums rules out 24 and 25.
