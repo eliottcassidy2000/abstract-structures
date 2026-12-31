@@ -1,0 +1,3 @@
+# Positive odd-cycle exponential and cubic onset
+
+[Source](https://github.com/eliottcassidy2000/math/commit/026c10776a8933c697a89f291057df8ed3c04463); [proof](https://github.com/eliottcassidy2000/each-problem/commit/688cf48f2e225b32a3e30b9a367741c863b8cea6). Cayley power counts weighted all-odd permutations; normalize by identity weight. Nonconstant terms first at length 3, so the correction switches on at k~N^(2/3), with Poisson three-cycle limit. This is an exact generating-function dictionary rather than the physical tournament-cycle ensemble.
