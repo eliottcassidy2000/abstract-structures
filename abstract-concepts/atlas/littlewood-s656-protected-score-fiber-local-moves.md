@@ -1,0 +1,3 @@
+# Protected score fiber: exact local invariance
+
+In a tournament with fixed protected arcs and named scores, the free-edge graph is F. Every completion connects to every other by directed chordless cycle reversals in F. The longest induced cycle is exactly the sharp universal local move size; forests have singleton fibers. Local invariance on these moves is equivalent to full fiber invariance. [Reviewed proof](https://github.com/eliottcassidy2000/proven-conjectures/commit/dc97464f6305621315ccb14b43515001550c0b39). This is a finite completion-space theorem, not actual set-theoretic forcing.
