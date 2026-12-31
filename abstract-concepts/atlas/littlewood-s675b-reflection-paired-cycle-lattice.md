@@ -1,0 +1,3 @@
+# Edge-pair involution with fixed vertices
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/17d4ecd5f784084f1211a75ebf1c89f79b2c22c7). If each quotient edge has two freely reflected copies, H1 splits integrally into quotient cycles and pair differences. Eigensplitting has quotient (Z/2)^β, char2 fixed/norm defect v−c. A reflected-palindromic circuit is a quotient trail followed by its reflected reverse, so optimal decomposition counts odd vertices of quotient components; order seven black physical graph needs 112 rather than one. Distinct from simple graph homology.
