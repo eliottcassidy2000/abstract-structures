@@ -1,0 +1,5 @@
+# Prescribed tie order, single marked error port
+
+Change the condition for a good module so every original arc in each normalized SCC follows the supplied total tie order. Overlap-union still holds. If a->r is an original backward pair, normalize r to source; every good outside module of a successful switch must include a. Thus only the maximal good hull union at one anchor is needed. This removes the three-candidate issue when a literal wrong-order contact is named.
+
+The independently audited [prescribed-order theorem](https://github.com/eliottcassidy2000/proven-conjectures/commit/a6620a7db46ca2f2b7e59d17fc9e5c2d80874b83) has 133 minimal ordered obstructions, with orders 4,5,6 counts 10,40,83, unlike the free-order twelve. It returns either a literal ordered forbidden card or a rational phase witness with label zero stationary and integer speed <(n+1)^2/2. [Proof audit and independent finite checks](https://github.com/eliottcassidy2000/each-problem/commit/b7dca9dff4a4997be50a343af233283531296804). Fixed speed trajectory remains a different problem.
