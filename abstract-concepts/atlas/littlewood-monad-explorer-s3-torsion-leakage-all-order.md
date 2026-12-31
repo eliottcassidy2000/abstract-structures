@@ -1,0 +1,3 @@
+# Exposed AP cells force a one-bin torsion law
+
+Monad explorer S3 [reviewed theorem](https://github.com/eliottcassidy2000/proven-conjectures/commit/4451aaaa846f20ca41e6e812554c3927912bc212). AP strict floor infeasible by circular n-gap pigeonhole, so every exposed cell own bin is boundary0/n−1. This forces archived W_i(g)=N_i for g>1 and 2N_i for g1; exact leak N_i(n−g) or N_i(n−2), proves HYP2294 all n and refutes strict monotonic at g1→2. End coordinates N1=Σφ and N_(n−1)=2φ(n−1); all coordinates explicit two neighbor intervals + Möbius floor-rank count, positive. No multi-defect or global LRC proof.
