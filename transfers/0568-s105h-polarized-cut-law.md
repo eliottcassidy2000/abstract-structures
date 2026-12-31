@@ -1,0 +1,3 @@
+# Ordered even-path cut stability
+
+[Source](https://github.com/eliottcassidy2000/math/commit/4539b91afceeb510ec5cbebbabf28f27f8cf8332); [proof](https://github.com/eliottcassidy2000/each-problem/commit/e60d69038474a414abc9a56390d7db84fd7b92b6). Order the components then mark cumulative half-length cuts. The symmetric multiaffine weight is a polarization of a real-rooted Jacobi polynomial, hence conditionally negatively associated even after coordinate external fields. Specified present cuts shift Jacobi alpha by their count. Arbitrary multiplicative intrinsic gap weights can fail this (explicit two-cut counterexample).
