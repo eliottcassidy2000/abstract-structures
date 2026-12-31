@@ -1,0 +1,2 @@
+# Transfer 583: signed shared-seam run grammar
+Source https://github.com/eliottcassidy2000/math/commit/ec7f20c0e09a9e4658e254f333322b69ece50339; proof https://github.com/eliottcassidy2000/each-problem/commit/3c9cc37783ba987c3ddb828859687040d1f1bcfa. Marked runs along identity order must be consistently oriented in a second permutation. The exact joint pgf has one factor u^l+v^l per run and block-contraction denominator (n)_m. Its two-sign Poisson limit and first correction retain orientation information, unlike unsigned shared-seam count.
