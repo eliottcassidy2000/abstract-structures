@@ -1,0 +1,3 @@
+# Farey tents and Lebesgue wall layers
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/a0d4f6c425205bce504df5b329d9b5942565e80a). Consecutive speed lower envelope is literally a tent on each Farey cell; safe measure is an exact sum over coprime denominator pairs. Arbitrary finite integer rows have piecewise linear safe measure from named affine runner intersections. AP13/Vstar share slope at the endpoint-only wall but Vstar first acquires two extra intervals at h=2/29, strictly earlier than AP’s h=1/15. Distinguish leading boundary coefficient from the actual lower-envelope register and a full LRC proof.
