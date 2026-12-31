@@ -1,0 +1,3 @@
+# Optimal lattice colorings: cyclic versus two-clock quotients
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/3f155ec733e06cbdada8665c53a9cfb8dcaf421c). Triangular nearest-neighbor distance powers have known optimum ceil(3(k+1)^2/4), realized by Eisenstein ideals. For odd k=2t−1 every optimal sublattice must tile continuous hexagons at density one, hence unique lattice Smith(t,3t); no optimal single finite-image character for t≥2. Even powers attain optimum with cyclic quotients. k2 gives 7 and k5 gives 27=Z/3×Z/9, whereas 125 cannot be an Eisenstein norm. Distinguish distance powers, whole-plane Euclidean unit coloring and finite cyclic LRC quotients.
