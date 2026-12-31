@@ -1,0 +1,5 @@
+# Signed bridge forest and bulk formal-root cancellation
+
+**Carrier:** a fixed forward path with one named nonspine edge and random other arc signs. **Mark:** the two signed extensions of the special forest component through the named edge, leaving three literal segment lengths. **Read:** its normalized Hamilton jump mean is the coefficient sum of the product of the three even-block segment polynomials, divided by falling factorials. **Move:** reverse the extension of odd length; its sign flips. **Cancellation:** a dominant formal root gives F_L=K lambda^L modulo z^(L+1), so when all three residual segments are long enough the product depends only on total length and opposite attachments cancel to that degree. **Defect:** boundaries and the literal gap prevent cancellation; degree two reads the end mark and degree four reads the first interior layer. **Scope:** conditional signed mean in physical spine words, not deterministic actual flip magnitudes or unmarked metagraph edge distribution.
+
+[Exact polynomial and all-orders bulk cancellation theorem](https://github.com/eliottcassidy2000/each-problem/commit/2ec88e1222893fe32b2375c1419a31a479b9176c).
