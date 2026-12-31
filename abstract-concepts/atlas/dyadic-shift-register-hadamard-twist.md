@@ -1,0 +1,3 @@
+# Dyadic shift-register Hadamard twist
+
+[Proof and replay](https://github.com/eliottcassidy2000/each-problem/commit/cfdc7236bf450030468cd41860f2ff5d8eef5013). A weighted inversion signature mod 2^h has h+1 bits of memory; the oldest bit has coefficient 2^(h−1). Under the primitive-character twist, each literal two-choice transition is a phase-diagonal Hadamard divided by 2. The full transition is exactly 1/sqrt(2) times unitary, so N free bits mix e≤N/2−ω(1) binary digits even with fixed outer words. Pointwise Fourier inversion supplies full mod 2^e coverage by N≥3e+1. This is a word-weighted law, not distinct-height density. Compare arbitrary broad Fourier blocks of ternary renewal and finite omega support.
