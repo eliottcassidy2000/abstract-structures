@@ -1,0 +1,8 @@
+# Local arithmetic closure and interleaved transport
+
+- [Single extra prime exclusion](https://github.com/eliottcassidy2000/each-problem/commit/ff144ec6572af7a7e5730facf5f87f38b3a8ca8f) excludes all relaxed bad row171 words at one named support by enlarging the wheel. [Endpoint-free upgrade](https://github.com/eliottcassidy2000/each-problem/commit/7e7d6eb0f3b88b37e21c7e272dbaff0a624abff5) shows even no collar is needed there. Other prime windows remain open.
+- [S110b mesoscopic signed pair ratio](https://github.com/eliottcassidy2000/each-problem/commit/afd56add7c7851a5bca09d9488d747d0208ee2cd) shows an exact cancellation in total energy ratios although the two occupancy laws differ.
+- [Repeated-site GLn transfer](https://github.com/eliottcassidy2000/each-problem/commit/23766a8e2a7f17ddbbcf97766a410ac9764ca804) factors repeated updates into local ordered kernels. Disjoint coordinates can commute; same-coordinate order is preserved.
+- [Even-carousel genus](https://github.com/eliottcassidy2000/each-problem/commit/2b340b1c8a08787e30a92280507e223b3e5abef4) attains the exact girth bound by alternating cyclic order across parity, turning a signed relabeling into an actual orientable cellular embedding.
+
+Common lens: extra local arithmetic can replace a previously necessary boundary mark only when the complete relevant language is checked; exact cancellation of an aggregate does not authorize forgetting the underlying structure. The reported local result does not prove Gilbreath, the GLn identity does not supply global arithmetic descent, and the sign-dependent map is a distinct topological construction.
