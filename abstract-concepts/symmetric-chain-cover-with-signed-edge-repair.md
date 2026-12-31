@@ -1,0 +1,7 @@
+# Symmetric chain cover with a marked bad-edge repair tariff
+
+**Carrier:** a Boolean k-cube of independently chosen signs. **Mark:** a fixed orientation of each coordinate induced by an affine observer; keep the literal edges where the actual observer disagrees. **Move:** randomize coordinates of a symmetric chain decomposition, then cut each selected bad edge. **Read:** each remaining chain is a genuine monotone path under the actual observer, so an antichain meets it at most once. **Defect:** at rank j, a named edge enters the randomized chain cover with probability at most 1/max(k-j,j+1) <= 2/(k+1). Hence any bad-edge fraction beta costs at most beta times the vertex count in expected extra chains, without requiring independence among bad edges. **Composition:** a disjoint physical matching of tournament arcs makes the quadratic score observer genuinely affine; Walsh tail energy and score anti-concentration price the actual disagreement. **Scope:** upper bound on true reachability-poset width, not a maximum constant observer level or unrestricted monotone path to a global maximum.
+
+[Proof, exact Dilworth widths through order eight, and width fraction O(n^(-1/3))](https://github.com/eliottcassidy2000/each-problem/commit/26ac90d23b37604c0f96a76f3cd1cf524135a5bb).
+
+The construction is reusable wherever a large sign fiber has an approximately correct affine gradient and actual permitted edges. It is a repair of a chain cover, not a conversion of local equality of types into transitive adjacency.
