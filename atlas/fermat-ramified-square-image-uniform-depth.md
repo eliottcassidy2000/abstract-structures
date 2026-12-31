@@ -1,0 +1,5 @@
+# Quotient precision and compact square-image uniformization
+
+Retain h+v_p(bits) before division. In Q₂(√2), β-square-mod-4 is a four-class test while the unit-square sign has exact π⁵ depth. If Δ=μ²−4c and divide by π^{2r}, these require 2r+4 and 2r+5 ideal bits, respectively; actual collision witnesses for square unit c and r≥5 prove sharpness. The compact-group squaring homomorphism pushes Haar uniformly onto the image, so r≥3 reduces every local sum to the same 32-cell residue decoder. Diagonal cancellation is exact for all units, although the high-depth off-diagonal survives only for the square class.
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/08392e32132430e1f91534107e3768952649a3d9) · [Replay](https://github.com/eliottcassidy2000/each-problem/commit/02148b00e1f4dabf1f1cc73b01d85d6837745343) · [Proven](https://github.com/eliottcassidy2000/proven-conjectures/commit/8dafaa4a56ccaf3ece854d0078562ad10d4f9a66)
