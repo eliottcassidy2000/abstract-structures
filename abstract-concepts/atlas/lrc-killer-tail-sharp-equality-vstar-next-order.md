@@ -1,0 +1,3 @@
+# Sharp primitive killer-tail family and next-order V* equality
+
+[Reviewed proof](https://github.com/eliottcassidy2000/proven-conjectures/commit/eaf86f0019366a2b73cfb66ec330f4b4b3e57cc0). For all n12..30, primitive core n−2 nonmultiples of n in [1,n+11] plus tail nw has exact minimum radius n/[n(n−1)+1]. AP core [1,n−2], tail n(n−1) attains by Farey two-binder inequality. Open-cell gcd-aware hitting and complement exclusion enumerate every equality: unique AP in every n except 15, where V*=(1..11,13,24) plus210 is a second equality of radius15/211. Its previous-order tight peaks at 1,3,5/14 (half-circle) all vanish under killer tail210. All other local peaks below the new threshold. Width proof covers unbounded w; no global C' theorem.
