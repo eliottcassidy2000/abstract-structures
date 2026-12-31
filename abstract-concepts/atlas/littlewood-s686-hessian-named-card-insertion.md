@@ -1,0 +1,3 @@
+# Hessian noncancellation from two alternating insertion registers
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/368d6f223d6d2011eee36009a4b6f528141dc137). Mixed flips of adjacent arcs cancel paths missing either; both surviving chain orientations enter with the same sign. Every exterior Hamilton path admits at least two total insertion slots by telescoping two alternating binary endpoint words, giving |M|≥2H(exterior), sign chain versus fork. Global Walsh supports are even-edge linear forests, not directed odd-cycle packs; disjoint interactions can cancel. Distinguish literal supporting path from its realized signed sum.
