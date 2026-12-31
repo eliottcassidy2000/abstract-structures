@@ -1,0 +1,3 @@
+# Arithmetic rank of lattice norms, not the kissing cap
+
+Explorer S702 [reviewed theorem](https://github.com/eliottcassidy2000/proven-conjectures/commit/40116c64fabe7c7c4be7ebd4f053ac81d1e1bdd2). Rank_Q Gram coeff 3/2/1 gives shell sizes ≤2/≤4/unbounded by rank-one determinant cone intersection and elementary quadratic-field norm products. Thus generic irrational lattices cannot cross 3N at any radius, whereas rational Gram can. Exact 33-site triangular norm7 patch has100 edges, six directional counts; centered hex shell count E=18r(r−1) for r≥2, first crossing N61. Not global minimality; contrast symmetric patch versus arbitrary subset.
