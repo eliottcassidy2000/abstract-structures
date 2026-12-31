@@ -1,0 +1,3 @@
+# Extension witnesses versus automorphism groups
+
+Uniform tournaments: nontrivial symmetry probability asymptotic binom(n,3)4^{−(n−2)}, typical exceptional group C3; fixed extension properties simultaneously hold with high probability. Countable random tournament: countable group embeds iff no involution, free action construction; no finite-support nonidentity automorphism. Marked speed {0,1,3} witnesses distinct clearances despite same unmarked clock, PGF discriminant fails both directions. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/06c7d7be19c7c8002d8173fa62bd0500c7c51277).
