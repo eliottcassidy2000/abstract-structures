@@ -1,0 +1,3 @@
+# Signed cross-writhe: degenerate sawtooth to Gaussian spectral chaos
+
+[S86](https://github.com/eliottcassidy2000/math/commit/3612d9a5f86e055287509f89760611480fceb34e) → [proof](https://github.com/eliottcassidy2000/each-problem/commit/803feec02842015a188462a575ec935e3f0b7bde). Regularity kills the exact linear ordering projection. The degenerate pair kernel has Fourier coefficients 1/j; finite-mode CLT plus uniform L² tail gives product λt/sinh(λt), one independent logistic variable per positive skew eigenvalue. Named cross-fiber observer recovers skew spectrum but not higher Hamilton motifs.
