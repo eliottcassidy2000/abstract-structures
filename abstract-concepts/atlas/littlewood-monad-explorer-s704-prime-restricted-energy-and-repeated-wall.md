@@ -1,0 +1,3 @@
+# Restricted energy: prime distinct maximum and labelled repeated failure
+
+Explorer S704 [reviewed theorem](https://github.com/eliottcassidy2000/proven-conjectures/commit/9cd0cd73c5616f2352d3e9b505d652bf27e689b7). Restricted Pollard partial saturation plus Károlyi inverse theorem give AP exact max restricted E in prime C=2m+1; tight nonzero distinct residues force shell-free, so equality m≥5 exactly unit dilation AP. Actual tight n=30t+2 replace n−2 by3(n−2) duplicates a residue and raises E by3n−20; unrestricted raw-tight maximality false. General zero-clock GF factors by labelled antipodal shell sizes with quadratic binomial occupancy, and triple distinct sum capacity Θ(m²) vs matching cap. Composite distinct still open despite complete small census.
