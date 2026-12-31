@@ -1,0 +1,3 @@
+# Small Hamilton-count fibers as ordered factorization polynomials
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/783aded208af500a4bc11f25b9631e92b486b679). Busch’s exact strong minimum cuts H≤71 to strong order≤8; ordinary total order remains arbitrary. A complete canonical strong polynomial bank plus ordered strong-component products and singleton gap generating factors computes all ordinary isomorphism counts exactly. Minimal-order witnesses in every attainable height through71 are strong; 7,21 absent; unrestricted Chan–Pak remains open.
