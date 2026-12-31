@@ -1,0 +1,3 @@
+# Cheap marked score observer collision
+
+The card score histogram with deleted score is equivalent to a root's outgoing counts by parent score strata. At eight vertices two raw-deck-equivalent converse founders also share this cheaper marked profile. Ordered sums with two cyclic apices give 2^k nonisomorphic strong boards on 8k+2 vertices sharing cheap profile, Hamilton counts, spectrum, and induced decks through seven. The determinant-lemma transfer works without regularity. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/1e0f715c9d960fc00e511c69c5586d14e1acf7cf). Not a counterexample to the full score-associated N-reconstruction conjecture.
