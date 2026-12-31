@@ -1,0 +1,3 @@
+# Union pressure is a weighted subset-sum observer
+
+Pressure(A)=Σ f_i+Σ_{i∈A}(M−f_i). Sorted pressure and element frequencies first fail to distinguish union-closed families on five sites; even set-size distribution ties. Embedding arbitrary regular graphs via all sets of size ≥3 plus graph edges yields exp(Ω(m²)) nonisomorphic families with identical frequency, size-conditioned pressure and pair cooccurrence histograms. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/04a3d2bd8558c99ef679ec52e41346c1ddfe1ef3).
