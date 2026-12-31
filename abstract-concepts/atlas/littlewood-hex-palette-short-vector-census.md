@@ -1,0 +1,3 @@
+# Forbidden vectors and exact palette counts
+
+Regular hex Voronoi coset palettes admit a valid scale precisely when their subgroup has minimum Eisenstein norm seven or higher. For index n≥5 the admissible count is σ(n)−3σ(gcd(n,2))−3; all n≥7 occur. Six direction events are exactly disjoint via determinant index divisibility. The Loeschian index restriction applies to ideals, not arbitrary subgroups. Seven local tile interiors form a conflict clique over a larger scale range, independent of periodicity. [Proof and replay](https://github.com/eliottcassidy2000/each-problem/commit/da3eb18d4de6c0cec230572f8e76d7d68d0b9816).
