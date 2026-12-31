@@ -1,0 +1,3 @@
+# Pair-orientation gauge in anti-involution centralizer
+
+[Proof and replay](https://github.com/eliottcassidy2000/each-problem/commit/d0cda8298387d8d0a87858a5f24f3db78d1a35b1). Swap each paired vertex to normalize its internal edge: unique gauge for the C2^m subgroup of C2≀S_m. Residual S_m acts by actual pair permutation. X/C orbit bijects to normalized slice/S_m, lowering free bits by m; at n10 from25 to20. Independent full/normalized orbits give 8784 SC classes, 3114 heights; 74 ordinary high gaps unlock exactly order10. Strong cutoff and SCC recurrence classify all SC h≤223 incl parity, 29 gaps. This is genuine symmetry reduction, not generic division or ordinary full census.
