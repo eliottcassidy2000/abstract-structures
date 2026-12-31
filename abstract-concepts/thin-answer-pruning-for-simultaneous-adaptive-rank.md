@@ -1,0 +1,9 @@
+# Delete thin answer classes until all adaptive rank tests work on one bank
+
+Let F be a subset of {1,…,U}^m of density δ. Suppose we have a finite family of J linear read sets A. Each has rank a(A) over the rationals and makes at most C U^a(A) different reports on F.
+
+Remove any current nonempty answer class for A of size less than δ U^(m−a(A))/(2CJ). Iterate to stability. Each pair (read set, answer) gets charged at most once: a deleted answer cannot return. So the total loss is at most half of F. In the surviving set every transcript has a large fiber, even if the exact linear reads were chosen adaptively from previous answers and we include all possible transcript sets in the family.
+
+Conditionally uniform on any surviving fiber, a particular answer to further linear reads whose rational rank gain is d has probability ≤2CJ/(δ U^d). Indeed fixing all readings leaves at most U^(m−a(A)−d) possibilities by pivoting. Thus b more yes/no answers, even nonlinear ones, can raise exact guessing success only to at most 2^b times that bound by counting leaves. The same holds with independent coins conditioned upon before the transcript. This measures **exact** prediction, not whether a Boolean property of the answer is balanced.
+
+The [Gilbreath window application](https://github.com/eliottcassidy2000/each-problem/commit/ce06259977ab3f9e5c4077249054365dee00c469) obtains a large physical bank from a prime sieve before pruning. It gives uniformity over selected vectors, not over all prime indices. Contrast the [stopped-suffix method](https://github.com/eliottcassidy2000/abstract-structures/commit/eb2629b0caf32f0874b2351de1cf03ebac6d9002), which starts from a prescribed distribution and must not simply replace it by a convenient subfamily. Next test: transfer the pruning argument under a multiplicity cap on physical occurrences.
