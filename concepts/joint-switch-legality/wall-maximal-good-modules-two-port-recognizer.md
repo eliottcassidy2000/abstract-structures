@@ -1,0 +1,7 @@
+# Maximal good modules and two-port recognition
+
+Given an ambient tournament T and its root-source switch U, a module is good when each SCC of its induced U restriction is transitive in the original T. Overlapping good modules have good union, because the overlap and the two differences form an ordered quotient; consequently maximal good modules partition the root complement. The maximal block containing a is the union of the good pair hulls cl(a,b), plus a. Each hull is closed by queued outside distinguishers in the fixed anchor coordinate. This is a concrete all-order compression of the exponential switch bank.
+
+A directed triangle r,a,b in T forces the outside module (with root r) to contain a or b. Test only the two maximal good modules at those anchors, asking whether the original complement is transitive. For a marked source r, all original in-neighbors must be outside, so only one anchored block is needed if any in-neighbor exists. Dense recognition O(n^3), exact finite replay through n=7. The twelve-obstruction bound is not proved: module closure can depend on distant physical sites.
+
+[Proof and replay](https://github.com/eliottcassidy2000/each-problem/commit/0c0325b583b6f827feb5ffaa5ba753075af66256). Related [joint switch legality](README.md), [marked root perspective](../rooted-cycle-observations/README.md).
