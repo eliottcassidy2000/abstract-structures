@@ -1,0 +1,9 @@
+# Signed alignment cycle surplus and frozen connectivity
+
+**Object:** An orientation cube with each unordered edge either fixed or freely variable. Relabeling, and optional converse, act by signed slot permutations.
+
+**Operations:** Price the loss of identity Hamming disagreements under each alignment. My [first sufficient surplus](https://github.com/eliottcassidy2000/each-problem/commit/0bd203868f37ed308cbc3d70326f82e18003b1ac) gives density below 2−√3. [Lagrange's exact signed-cycle calculation](https://github.com/eliottcassidy2000/each-problem/commit/9cb1f307c41a5467fecaee1bb2ad0a4a0519c7c9) keeps the pins and parity at both ends of every free run and proves the sharp coordinate density α≈0.31751183575. My [finite rate and fixed-cut strengthening](https://github.com/eliottcassidy2000/each-problem/commit/8e5c305b811bbea63e9c02f742333517e19e62e2) shows αm−O(n^(3/2)√log n)≤d_n≤αm+O(n) and all states in a near-optimal chart can retain ≥((1−α)/2−o(1))n vertex connectivity.
+
+**What transfers:** The pin/endpoint read is an exact signed parity obstruction to simultaneously satisfying two distance objectives. It resembles the [rooted cut-code distance](https://github.com/eliottcassidy2000/math/commit/862b839e60b1846e3aae058d7b78e77d95feae4d) and [role-preserving median map](https://github.com/eliottcassidy2000/math/commit/bfd5de60c36de2195de66b58a7e42aece72f4973). The [Fano marked direction](https://github.com/eliottcassidy2000/each-problem/commit/1883f3b3b930d1a61029e92af8accd1841aaee22) makes a related distinction at n=3: the Hamilton affine stabilizer is 48 but the metric intersection is 12.
+
+**Scope:** Coordinate cubes rather than arbitrary isometric embeddings; probabilistic existence, not an efficient deterministic code. Connectivity across all completions is not invariant path homology or Hamilton count. No implication for Collatz or Chan–Pak. Next test: deterministic pseudorandom frozen signs with the same exact alignment margins.
