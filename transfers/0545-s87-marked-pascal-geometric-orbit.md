@@ -1,0 +1,5 @@
+# Marked Pascal recursion and geometric orbit doubling
+
+Source: [S87](https://github.com/eliottcassidy2000/math/commit/9d6fb3ba03d8db2581d8e8befdeeb510f9f5949c); [proof and exact replay](https://github.com/eliottcassidy2000/each-problem/commit/1e8c5593bb511479c526f7188b1899301415fc7d).
+
+The three-strand positive-composition counts have ratio C/A=2, reciprocal-slope-weighted ratio 3, and uniform marked residue average ratio 1. The actual congruence dynamic programming count c(q,E,r)=c(q,E-1,2r)+gate(2r)c(q-1,E-1,(2r-1)/3) retains the missing physical modulus. Positive geometric sums double their block size by one orbit transport and one scaling; this gives a residue bank without expanding all words. Distinguish count, weighted mass, residue average and minimum. Lower natural receiver .003624911; lower logarithmic .010565926 for multiples 2000. No actual Collatz miss-rate bound.
