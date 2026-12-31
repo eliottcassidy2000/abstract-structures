@@ -1,0 +1,3 @@
+# Exact multiplicative translate-cover obstruction
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/65af2644c1bf0d2426671b980a00a49429a8a50d). Unit q-grid blockers with nonzero speeds are translates of the signed residue set {1,...,floor((q−1)/n)}. For two teeth, signed doubling cycles give exact minimum edge cover and cyclic independent-set enumerator. Primitive CRT lifts can jointly saturate any finite feasible prime bank without zero residues there, while a named apex kills small grids. This certifies a limit of fixed-grid witnesses, not real-time infeasibility.
