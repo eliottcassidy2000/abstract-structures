@@ -1,0 +1,3 @@
+# Anti-involution even-path forest mean
+
+[Exact positive forest bank and signed rib asymmetry](https://github.com/eliottcassidy2000/each-problem/commit/4ebea5d1c7add5d824d14a5668318ffea8936d11). Restricting an even-path Walsh expansion to a self-converse orientation chart leaves paired mirrored paths and a single possible centered symmetric path. Its signed expectation is nonnegative term by term; every exterior-coordinate reversal attenuates it by a literal degree factor. The centered path exists only at odd order. Uniform path-orbit reuse moments, rather than a crude maximum, transfer these means to true quotient classes. This reads a signed average jump, not the majority of edge signs.
