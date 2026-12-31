@@ -1,0 +1,7 @@
+# Heptagrid Fibonacci Collatz parity-sector pressure
+
+The actual {7,3} sector Fibonacci tree B→BW, W→BWW is a contracted binary parity trie under edge codes B→B=1, B→W=0, W→B=11, W→W=0,10. W-return 110 is exactly the previous 9/8 rising block, B self-loop after W→B marks 111. Inverse parity cylinders contract in 2-adic metric; the positive integer parent tree only contracts on the known basin unless its exhaustion is proved. Every positive integer eventually taking the W→W 10 edge forever is equivalent to Collatz.
+
+For length L and imbalance I=2o−L, matrix [[qy,q/y],[q²y²,q/y+q²]] has determinant q² and trace q²+q(y+y⁻¹). It yields exact uniform shell pressure and 3→5 drift transition. Perron shell measure and dyadic Haar have different typical physical lengths per level (1+1/√5 versus 4/3), hence are mutually singular. For D=7o−4L, literal D≤0 at a finite level certifies strict descent through multiplicative carry control. A positive-tilt shell bound (87/50)(1279/1309)^k(15/16)^h is exact for D≥h under uniform shell counting, not a uniform individual integer bound. [Proof and 114,624 checks](https://github.com/eliottcassidy2000/each-problem/commit/f681d960b20a3412a02e29e2654ddb8129eda810).
+
+Connections: [curvature and duality](../concepts/curvature-and-duality/README.md), [same-address descent](../concepts/same-address-descent/README.md), [zero-width seam contraction](zero-width-common-seam-tree-completion.md).
