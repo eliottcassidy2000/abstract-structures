@@ -1,0 +1,3 @@
+# Two-backward-arc odd-cycle parity pairing
+
+Monad S1 [reviewed scoped proof](https://github.com/eliottcassidy2000/proven-conjectures/commit/55bcd9e39c6c1a0d842e823e75da4e2511fcd819). Feedback arc number≤2 implies HYP1732 (pair-partner bound). Disjoint arc intervals give complete bipartite odd-cycle disjointness graph equality; overlap gives at least twice as many odd cycles using both return arcs as disjoint odd-cycle pairs, by a three-symbol shared-site parity character. Thus e<p(m−p)/2, sharp asymptotically on crossing intervals with no exclusive interior sites. Actual support zeta transform replaces redundant pair-partner sampling. Does not close unrestricted α=2 theorem.
