@@ -1,0 +1,3 @@
+# Orthogonal score polynomial prediction
+
+[Source](https://github.com/eliottcassidy2000/math/commit/66df849d3b95ef5a2374d06224950b43f4ca8bbb); [proof](https://github.com/eliottcassidy2000/each-problem/commit/ec87411eab432bda1e60506730485186cf50ed65). Exact Walsh support counting identifies the leaked degree-two direction in a centered quadratic score statistic, then the independent four-star and four-cycle directions. Projection onto the successive orthogonal complements gives exact optimal R² for the fourth-shell read. This distinguishes an optimal linear observer from arbitrary score-vector sufficiency.
