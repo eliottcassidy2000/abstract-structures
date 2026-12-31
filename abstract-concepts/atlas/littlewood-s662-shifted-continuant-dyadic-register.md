@@ -1,0 +1,3 @@
+# Shifted continued-fraction register
+
+The generalized Brouncker reciprocal convergent truncation is identically the finite shifted alternating integral sum, not independent numerical evidence. Finite geometric remainder gives convergence domain and error. When m odd and y a 2-adic unit ≡1 mod4, the N-term sum has exact v2(N), independent of m,y; unique maximal odd-prime denominator valuation cannot cancel. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/be8e6377d28ed8d8cdb19655a729c562c9c0621e).
