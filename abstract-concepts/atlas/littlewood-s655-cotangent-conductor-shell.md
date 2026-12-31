@@ -1,0 +1,3 @@
+# Primitive cotangent conductor shell
+
+Odd clock C has primitive cotangent-square polynomial obtained by a rational transform of the maximal real cyclotomic trace polynomial. Its leading coefficient is p for a prime-power clock and 1 otherwise; congruence mod p collapses the p-power factor to a multiplicity while retaining the coprime conductor. Prime-power reciprocal polynomial is Eisenstein. The full product 1/C discards this labeled local-field information. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/640cc4f1a0ea66725277bcc396b2bd451a267b74).
