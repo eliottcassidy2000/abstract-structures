@@ -1,0 +1,3 @@
+# LRC14 named carry uniform height gap
+
+[Reviewed proof](https://github.com/eliottcassidy2000/proven-conjectures/commit/b694a84854baf2184fd3b0e1a9f59edfd85e7f29). AP 1..13 and V*=(1..11,13,24), any 1..5 coordinates lifted by arbitrary positive multiples of27: M>27/364, a uniform 1/364 improvement over 1/14. Exact open interval compiler with r remaining named congruence classes has finite first cutoff 1+floor(2θr/((1−2θr)ℓ)) by bad-arc measure. Enumerate only smallest tail below this cutoff; all larger tails together leave positive safe measure. Independent replay reproduces all ten banks, maximum cutoff347. The sixth changed coordinate remains a separate computation and general carry conservativity is open.
