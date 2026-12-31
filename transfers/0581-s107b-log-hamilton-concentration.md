@@ -1,0 +1,3 @@
+# Transfer 581: Logarithmic bulk fluctuations and rare-event certificate
+Source https://github.com/eliottcassidy2000/math/commit/c85035fd0bf149aa719f29738871494d7ba2d302; proof https://github.com/eliottcassidy2000/each-problem/commit/bf60adb9cadf390901fbf21e04f2d3bf27f58e76.
+Corrected even-path forest energies imply a fixed-order spectral tail O(n^-K) for every K. Truncate to fixed Walsh degree and use Bonami hypercontractivity to bound fixed-deviation probability by O_M(n^-M) for every M. This makes the log transformation legitimate despite the tiny lower support of H/EH. Uniform log-H variance is 2/n+O(n^-3/2), and the bulk Gaussian limit transfers. No deterministic high-degree estimate or extreme-level claim follows.
