@@ -1,0 +1,2 @@
+# Transfer 585: named Walsh support Rényi diagram
+Source https://github.com/eliottcassidy2000/math/commit/ef3d2e70e9949420aa79d510efbc1edaa712a1c5; proof https://github.com/eliottcassidy2000/each-problem/commit/41c75fb43167036c2909f8dabfe54fe58f388c4f. The corrected even-path forest formula yields a marked support probability distribution with distinct entropy thresholds 3/4 and 1/2. Degree purification does not imply named-support entropy collapse. At 1/2 the exact power sum is (F_n−1)/sqrt(Var Y), because weighted forest placements reduce to monomer/dimer Fibonacci counts.
