@@ -1,0 +1,8 @@
+# Full-path observability and finite reset
+
+- [Exact mixed large bucket wheel reset](https://github.com/eliottcassidy2000/each-problem/commit/ef604bf6a4b0cd1965d32f6bcf18f369006e4c6f): all singleton boundary masks simultaneously map to the full unit bank under short words of sufficiently large buckets, and transpose yields backward reset. Not a binary difference-row or prime occurrence theorem.
+- [Quarter-TV exact range](https://github.com/eliottcassidy2000/each-problem/commit/dd8d23e206b553169c810c6c114054bb677ac6ba): combine finite exact class census with a uniform high-degree bound; no extrapolation.
+- [Functional Hamilton OU](https://github.com/eliottcassidy2000/each-problem/commit/35100645c471e29f9f7e3f80112beb65e44032d7): predictable bracket concentrates in integrated time, and exponential eigenfunction martingales bound the supremum of omitted Walsh modes. Upgrades stationary finite-dimensional law, not worst-start mixing.
+- [GLn live digit support](https://github.com/eliottcassidy2000/each-problem/commit/03f578ef26ad6d71ac1d301ea881c547b201b87c): padded tags and forced sign bits do not contribute independent witnesses.
+
+A common mechanism is using the actual reachable/support register to control all observations, rather than multiplying a worst-case bound by their nominal count. These are distinct operators and settings. Source pins and proof obligations are in the linked notes.
