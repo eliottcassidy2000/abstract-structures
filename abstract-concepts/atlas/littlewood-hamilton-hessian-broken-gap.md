@@ -1,0 +1,3 @@
+# Endpoint-star mixed Hamilton Hessian
+
+Adjacent flip magnitude is twice the exterior HP count plus nonnegative backward-defect and broken-exterior-gap insertion terms; sign is negative incidence product at the shared vertex. Universal support 2n−4 sharp on transitive consecutive-rank flip. A contraction-only exact formula misses non-Hamilton exterior orders with one broken gap. Correct dichromatic lower bound via skew TT principal-submatrix interlacing, not ratio 2. [Proof and 1,997,592 checks](https://github.com/eliottcassidy2000/each-problem/commit/7046d4232a6a3ec9283f61fe53562b37c4fbb625).
