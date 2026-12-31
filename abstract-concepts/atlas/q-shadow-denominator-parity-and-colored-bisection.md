@@ -1,0 +1,3 @@
+# Exact denominator boundary of an odd-cycle Burnside shadow
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/16737f6505e8e05773b4dce83ce9054d7a62f5f9). F_n(q,x) weights odd permutation types by q per unordered pair orbit, x per vertex orbit. Even q is a directed palette with q/2 arc colors. Odd-prime integrality persists by congruence to even q. Odd q,x force exact denominator 2^v2(n!) via the uniquely deepest singleton partition; even x restores integrality by the binary multiplicity cost. For x=2 mod4 a unique uniform odd-cycle type gives valuation 1. Colored self-converse bisection retains the internal pair color plus optional root contact as an x-register. No actual odd-q palette interpretation asserted.
