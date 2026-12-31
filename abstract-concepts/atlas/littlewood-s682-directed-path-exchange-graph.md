@@ -1,0 +1,3 @@
+# Directed path contraction versus matroid exchange
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/77830636ff29689246b552aea1ce6642ecffade1). Mixed arc derivatives force disjoint directed chains and contract each into distinct entry/exit ports; infeasible forced banks vanish. The one-edge exchange graph of Hamilton arc sets is disjoint K_n cliques from directed Hamilton cycles, plus unclosable singleton paths. Matroid basis support is possible only for one such component, hence in tournaments only the transitive board or C3. This distinguishes local deletion-contraction from ordinary Tutte basis exchange.
