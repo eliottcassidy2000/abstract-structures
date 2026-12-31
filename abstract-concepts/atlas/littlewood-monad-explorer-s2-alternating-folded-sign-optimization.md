@@ -1,0 +1,3 @@
+# Signed cut optimizer collapses to sorted folded phases
+
+Monad explorer S2 [reviewed result](https://github.com/eliottcassidy2000/proven-conjectures/commit/a77f085a90d4438b0d3f889d1467101c82df52ce). At each time sorted r_i=norm(v_i t), signs alternating in folded order attain exact min(r1+r2,1−rprev−rmax,min_i(r_(i+2)−r_i)). Triple pigeonhole creates upper span and endpoint pair bounds. Eliminates exponential cut search: optimize finite piecewise affine expression on fold and pair-order cells. Through B12 m=2..6 exact minima 1/2,2/7,1/5,3/20,5/42. Original 3/19 example confirmed. Signed pair gap not observer LRC; no global lower claim.
