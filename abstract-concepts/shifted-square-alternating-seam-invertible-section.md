@@ -1,0 +1,5 @@
+# Shifted coherent square: alternating seam and diagonal lifts
+
+Carrier: a lower triangular tiling paired with its previous endpoint-restricted tiling; the upper map requires a one-index shift. Actual prefix coherence gives M_(r,c)=M_(c,r+1) for c<=r<s-1. Its alternating differences (M_(r,c)-M_(c,r), r>c) are consecutive differences of each lower column; together with the diagonal they form independent coordinates.
+
+For fixed seam the diagonal lift changes M by L diag(eta)L^T where L is the cumulative-sum unit lower triangle and eta is the consecutive diagonal difference. Hence over F2 each seam has an odd number of nonsingular completions and exactly one with every leading minor nonsingular, giving a compatible canonical section. At zero seam rank is the number of nonzero eta, Bin(s,1/2) for fair binary bits. [Proof and exact side-six census](https://github.com/eliottcassidy2000/each-problem/commit/8277e58aeea74f7865e08a8c699c18e6adc716a9). This is finite gluing across actual named shifts, not a global shtuka.
