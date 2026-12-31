@@ -1,0 +1,5 @@
+# Toral orientation = named hyperplane hitting
+
+Given finite abelian Γ and reciprocal pairs χ_i, the determinant-odd orientation of an orthogonal intertwiner is invisible on named S exactly when S sits in at least one proper subgroup ker(χ_i²). For the least prime p dividing |Γ|, greedily choose a group element hitting almost all remaining constraints: u decreases to ≤floor((u−1)/p), yielding sharp maximum floor(log_p((p−1)n+1)). Sharp projective marks use (p^r−1)/(p−1) planes; p=2 lifts to mod4. In the 32×32 binary board, five columns are necessary and sufficient for all 31 nonzero rows, but a zero spectator plane would defeat the orientation obstruction. All-level G2 toral coherence replaces the parity sign obstruction by a triple product identity.
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/ef9955e7d542699b86be656035391bb92ad2e461) · [Replay](https://github.com/eliottcassidy2000/each-problem/commit/c40d90f92f25184f64acbb70bc94c06936fa5886) · [Proven](https://github.com/eliottcassidy2000/proven-conjectures/commit/694c33e550d677d489ed0793d0bc69cb0f4cc53c)
