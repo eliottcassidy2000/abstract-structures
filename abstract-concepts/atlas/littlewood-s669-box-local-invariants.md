@@ -1,0 +1,3 @@
+# Cartesian box local reconstructive observer
+
+For box product of paths P_n with n≥2, degree enumerator ∏(2z+(n−2)z²) uniquely recovers all factor lengths; least degree is dimension. The corner distance polynomial ∏(1+…+z^(n−1)) also reconstructs via exact factor removal. Prime-power cardinal p^a boxes correspond to partitions of a, so 27/125 have exactly three box types, and 81/625 exactly five. [Reviewed theorem](https://github.com/eliottcassidy2000/each-problem/commit/cef5a350abfbc289f3d5b0c00dff930d119e282c). Scoped Cartesian product result, not continuum topology or Moore equivalence.
