@@ -1,0 +1,3 @@
+# Colored matching boundary under a quotient involution
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/605ebeaba95dac4fc07c33ca11bd79acc8ae6ed1). The SC-type labelled cube has every merged physical one-flip weight even by full complement. In the fixed-spine explorer chart, reflection commutes with free-bit complement and pairs black lines freely (a fixed tile prevents exchange of endpoints); every black multiplicity is even even in mixed edges. The blue matching boundary equals every SC class exactly mod2 via odd Hamilton chart-fiber size and reflection. Thus retain physical line weight, not just color of simple projected edge.
