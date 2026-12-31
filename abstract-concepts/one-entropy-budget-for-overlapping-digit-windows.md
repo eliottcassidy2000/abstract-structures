@@ -1,0 +1,9 @@
+# Forgetting a source window by spending one entropy budget
+
+**Input.** A vector of nonnegative measures on a finite digit tree, with total density bounded above by 2 relative to uniform digits. At depth j write h_j for their vector of cylinder densities. A transfer calculation uses h_{s+r} after s fresh letters; by dropping to h_{s−d} the result would depend only on letters after the first d.
+
+**Operation.** Halve the vector, append its missing mass as a dummy coordinate, and telescope the mean entropy loss. Each single digit appears at most d+r times across the intervals (s−d,s+r] with N≤s≤2N. Pinsker gives a choice of s with Haar mean squared ℓ¹ displacement at most 8(d+r)log(K+1)/N for K original marks. If endpoint densities g_s have common low-digit approximants g_b of sup norm A_b and L¹ error ε_b, the corresponding displacement in endpoint law costs at most 4ε_b+√(8A_b(d+r)log(K+1)/N). The discarded prefix cannot be declared independent until that replacement has been justified.
+
+**Working transfer.** [Syracuse growing source congruences](https://github.com/eliottcassidy2000/each-problem/commit/11fcabf7130f6d807361e154869a72afc3e33204) uses Tao's oscillation estimate and an actual truncated harmonic reindexing. This handles an entire test bank in total variation, not just one named cylinder. For a binary invariant mark the source register can have o(log X) digits. Extending to a positive fraction of log X fails even for unmarked logarithmic sampling: short integers overload their own small residue subset.
+
+**Contrast.** In [prime difference panels](https://github.com/eliottcassidy2000/each-problem/commit/d41bb4bbf270ec9166de5c235160860c2d5968e2), forgetting a starting wheel mask does not cool the integer boundary values. A chosen low-cost scale need not be the final scale or one fixed in advance. Neither argument justifies dropping a physically marked exceptional source.
