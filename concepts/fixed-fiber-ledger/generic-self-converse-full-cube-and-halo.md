@@ -1,0 +1,5 @@
+# Near-symmetry exclusion and generically full self-converse halos
+
+An anti-involution chart has m independent internal signs and d exterior orbit signs. Exterior rank constraints exclude every nonidentity permutation that could be within two errors of an automorphism, and any relabeling identifying two internal words. Thus all good charts are genuine Q_m components, ordinary degree binom(n,2), merged halo d. The signed rank estimate also bounds the expected stabilizer excess. Weighting the exceptional bank by stabilizer gives the exponential rarity under UNIFORM SC isomorphism classes, not only under a labelled distribution. All but 2^(-Omega(n)) of SC classes enjoy the exact full-degree and cube laws.
+
+[Proof and corrected exact S222 spine data through order nine](https://github.com/eliottcassidy2000/each-problem/commit/acb0dadf31a47307db7111cda9d09a1692f6b6bd).
