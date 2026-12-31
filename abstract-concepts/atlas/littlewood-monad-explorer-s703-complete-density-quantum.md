@@ -1,0 +1,3 @@
+# Quantum completeness via ideal-class seed and principal split prime
+
+Explorer S703 [reviewed result](https://github.com/eliottcassidy2000/proven-conjectures/commit/16dd89d56d5819c34ffea3a2edbaa713f71c96c5). Every primitive fundamental-discriminant form realizes every w/2 density quantum: choose one ideal in target class at seed norm (split prime for nonambiguous, ramified product for ambiguous by Hilbert90), then distinct split principal p^k gives exactly k+1 target ideals; inert squares repeat. Density5 requires exact shell10 and earliest primitive R16 at both −7 and −15, checked over all reduced forms with c≤R/3. Other exact layer minima verified through R128. Distinguish limiting edge-density from finite boundary loss; no unrestricted maximum-edge result.
