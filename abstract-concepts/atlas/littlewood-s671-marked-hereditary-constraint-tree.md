@@ -1,0 +1,3 @@
+# Marked hereditary constraint tree
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/c2fdc9b0fdae4187cad7459f2aba9ba494bccead). Paris–Harrington pair colorings: the literal minimal support hypergraph fixes each active threshold mark individually, with symmetric initial/terminal blocks. Appending a vertex gives signed extension clauses from monochromatic critical subsets. Exact k=3 two-color thresholds N=6,7,11 on intervals starting 1,2,3. Unmarked graph isomorphism loses the threshold mark; literal hypergraph symmetries need not exhaust Boolean predicate symmetries.
