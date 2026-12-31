@@ -1,0 +1,7 @@
+# Exact symmetry realization versus containment
+
+[Source theorem](https://github.com/eliottcassidy2000/math/blob/6f45613c38976837b0177edb457e7579e2e0d583/01-canon/theorems/THM-416-cm-density-quantum-totient-ladder.md) and [reviewed extension](https://github.com/eliottcassidy2000/proven-conjectures/commit/c5adaf5c0956381915082b5a972cbe7199cb61e8).
+
+A symmetry divisibility constraint is not an exact construction; a symmetry of a field need not preserve its order. In CM canonical embeddings the shortest shell gives exactly the roots in the actual order, hence the exact gcd of all shell counts. For any even m with φ(m)|N, construct a CM extension of Q(ζ_m) (or Q(√−2) for m=2) of degree N using a totally real polynomial Eisenstein at an auxiliary prime ℓ>N+1. The new local degree is full and totally ramified, whereas every possible new root of unity has order coprime to ℓ and is locally unramified. Thus extra symmetry is excluded. The proof move is a deliberately incompatible local ramification signature, with a full-degree witness to carry it globally.
+
+Transfer test: when lifting a finite group or tournament, containment of a marked rotation is weaker than its exact full symmetry group. A local obstruction must be paired with a global transport/degree condition. No automatic group-theoretic transfer or LRC bound is claimed. In degree 2p^k the exact maximal shell quantum is a sparse prime test or a ternary power, not monotone in dimension.
