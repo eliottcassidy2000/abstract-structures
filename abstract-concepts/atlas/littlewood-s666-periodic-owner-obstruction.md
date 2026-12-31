@@ -1,0 +1,3 @@
+# Periodic owner observer cannot certify all-height no-leak
+
+All 24,573 nonzero Boolean +27 carries over AP/V*/2AP are strict, and paired cover/private flags separate their base keys. But 10→64 preserves these flags in all three bases, yet is strict. The stronger 6→114 replacement preserves the entire labeled modular D/U/N incidence matrix, also strict. Every finite periodic observer has a common period and hence admits a strict invisible lift. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/104e8ced8271aaef5b99f0ee902876be69b1e9f2). A floor proof needs actual phase/height information.
