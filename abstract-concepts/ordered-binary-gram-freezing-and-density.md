@@ -1,0 +1,10 @@
+# Freezing coordinates without losing their order
+
+A useful finite transfer between ordered tournaments, binary matrices and local forbidden patterns. Give a binary word space lex order, and reverse each forward pair x<y precisely when xᵀGy=1 for a symmetric binary G. The [skew-Sylvester sheet realization](https://github.com/eliottcassidy2000/each-problem/commit/40ece15ed67f93beb965cf2c4c70b2340a653f90) takes running parities of the physical bits, then row-reduces in that chart, but takes the Gram matrix in the **original** bits. Keeping the basis makes this reversible. Bare rank or an abstract isometry class loses the ordering.
+
+Freezing coordinates adds a linear term f·(x+y) and a constant. The latter only reverses the tournament. If the retained directions span modulo the radical then f lies in the image of their restricted Gram matrix: subtract a retained representative of the frozen vector. This matters for upper bounds, because a single bad face does not control average density over all faces.
+
+* [Full transitivity](https://github.com/eliottcassidy2000/each-problem/commit/20bc49b76e4f39e484d3d5524947ae6a2f42c9f7): a live third or later coordinate has an eight-vertex witness of failure. Freeze to zero. The first two positions still matter: reversing just the last half of 00,01,10,11 preserves transitivity; reversing the two labels with last bit 1 makes a triangle. Both forms have rank one.
+* [Three-quarter equality](https://github.com/eliottcassidy2000/each-problem/commit/15c743c82ce03c47c695d9b1976b21eb9b5ff0ae): in the oversized sheet problem the rank is between two and four at equality. Retaining a fourth active direction and spanning the quotient forces ≤10/16 even after **all** allowed frozen translations. This gives a uniform strict loss, not merely one bad assignment.
+
+Neither assertion licenses replacing an arbitrary selected subset by its linear span in a transitivity test. Without an oversized density or full-space hypothesis the missing points may include the entire forbidden pattern.
