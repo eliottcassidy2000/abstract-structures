@@ -1,0 +1,3 @@
+# Asynchronous Cantor gates
+
+[S88](https://github.com/eliottcassidy2000/math/commit/5b67c2f11b9502a362d560e2b1b6edbc6fbe4052) → [proof](https://github.com/eliottcassidy2000/each-problem/commit/aafa16ea936851f58342b6bd18dcefd71b8b35c8). The Pascal 3-strand support is not periodic modulo 2 or 3. Its two unit strands encode powers of two in a ternary Cantor gate and powers ending in one ternary 2. For h-digit suffixes the two phase marginals are each 2^(h−1), yet even-to-odd adjacent joint support is 1, and odd-to-even is h. Literal carry through a terminal repunit explains the asymmetry. Equal marginals do not imply equal intersections.
