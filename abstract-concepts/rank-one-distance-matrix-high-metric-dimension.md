@@ -1,0 +1,3 @@
+# Rank-one distance matrix can conceal high metric dimension
+
+Carrier: ordinary/merged full tournament orbit metric. Mark: unweighted classes and actual distance coordinates. Move: count landmark tuples, greedily pack points by deleting Hamming balls, center the distance matrix at half the cube dimension. Read: resolving sets need Ω(n²/log n) landmarks, doubling dimension and bounded-distortion Euclidean dimension Ω(n²), while relative Frobenius error from rank one tends to zero. Defect: dominant constant distance mode measures concentration, not low geometric dimension. Scope: actual graph metric, not a class histogram injectivity claim. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/21a5871882b2359d884233a534d2269c2c8c4280).
