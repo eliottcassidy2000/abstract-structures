@@ -1,0 +1,3 @@
+# Antipodal run-lift
+
+[S89](https://github.com/eliottcassidy2000/math/commit/2a5fa818bbf58c5a596ab6a2ccfcd1f09f341d0e) → [proof](https://github.com/eliottcassidy2000/each-problem/commit/e81ad254de1e8bf5d3efd3442738f030908947c6). An involutory anti-automorphism gives pairs with each 2x2 arc matrix fixing either source or target sign. Odd column sum defines intrinsic quotient tournament. A pair-order with r bad runs has either zero sign lifts (contradictory doubled constraint) or 2^r. Thus an entire named run, no matter its length, prices one free sign. Existing Anti-Rédei parity follows; modulo 2^h only the first h−1 run classes contribute. Paley quotient is converse of induced squares.
