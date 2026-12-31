@@ -1,0 +1,3 @@
+# Signed gauge on a divisor chain
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/948343a8aa59af5bbd037dfe37a4bc7a8255b0f4). Independent sign flips preserve circle clearance. Signed pair-clock divisibility maxima on every nested modulus are attained simultaneously by choosing canonical signs at the first non-self-negating level. All optimum gauges are block flips, and an exact subset-sum balances opposite signs. Incomparable moduli instead have a signed-cycle frustration criterion. Retain the physical observer versus changed pair clocks.
