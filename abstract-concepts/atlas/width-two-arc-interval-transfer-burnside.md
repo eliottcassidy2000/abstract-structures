@@ -1,0 +1,3 @@
+# Width-two ascent interval transfer and stabilizer Burnside
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/16df078dd86c92366194f13c3e050412728e5c27). At first triangle excess only two consecutive cuts have width2. Track whether the active ascent intervals have same or distinct start: transfer row (1,1), matrix (1,1;1,3), column (1,3) yields 14. Then literal score tie group S3×(S2)^ε gives 3·2^(n−5−ε) classes per position, one third C3-stabilized. Reflection's middle pairings give exact self-converse split. A cyclic module has only one crossing ascent, permitting ≤2 visits in a Hamilton path; H(C3)=3H(TT2) with TT2 replacement a strong minimum chart. This links local interval transport, Burnside, and actual smaller witness.
