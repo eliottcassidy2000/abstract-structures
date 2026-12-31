@@ -1,0 +1,3 @@
+# Equivariant choice and permutation-group base size
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/a07ebbad5f7a7e6e11a4d5f1732608099e59f92b). A marked outside selector exists orbitwise iff its complement has a stabilizer-fixed point. The universal fixed-anchor cost equals base size. Cyclic and dihedral blocked subsets have exact period/reflection Möbius counts; true fixed sites must be retained through residue reduction. Typical selectability tends to one for both actions, despite nonzero worst-case base tax. Distinguish global equivariance from choosing the least admissible label, and finite group witnesses from Borel selectors.
