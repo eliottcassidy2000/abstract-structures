@@ -1,0 +1,5 @@
+# Recover named contacts by filtering a cycle polynomial in characteristic two
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/27520e3085667d072bf538af7a73c756938bd13b). A fixed single-copy extension maps all labeled n-site tournaments into raw Hamilton counts of strong tournaments on O(n⁶ log n) names. Run counts give ordered path covers. Power coefficients of the cover polynomial mod 4 give odd-cycle parities. Dyadic gaps in a transitive order isolate cycles with three special sites, and a change of variable over the binary field reveals interval coefficients of a matrix square. An identity block in the backward matrix returns the unknown matrix in the mixed block of its square.
+
+The fixed layout is essential: this is neither a decoder from the original count nor a decoder from total triangles. Ordinary sites must be assigned to at most one passage of a cycle; independently summing overlapping passages need not preserve the required length parity.
