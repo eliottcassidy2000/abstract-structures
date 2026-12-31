@@ -1,0 +1,3 @@
+# Stabilizer-resolved Burnside inversion
+
+[Proof and full census](https://github.com/eliottcassidy2000/each-problem/commit/d204731085038f368253c8ccc29f0bd13789e81d). For invariant height h and automorphism order a, nonidentity fixed pairs B count each class n!(a−1)/a times; anti fixed pairs C count each self-converse class n! times. Recover U(h,a>1) and S(h,a) without canonical labeling; identity histogram recovers rigid classes. Distinguish the two actions before weighting. Order eight: 6880 ordinary classes,176 self-converse,3528 merged; 132448 fixed boards plus archived labelled histogram. Compare marked cube transport and OCR weighting.
