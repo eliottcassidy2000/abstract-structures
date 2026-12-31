@@ -1,0 +1,3 @@
+# Equal-size module recovery
+
+For b-site equal modules, floor(outdegree/b) gives the coarse score. Equal coarse scores and fewer than b disagreements between outgoing neighborhoods characterize the same fiber; distinct fibers of equal coarse score must disagree toward a third entire fiber. The unique partition survives isomorphism and reversal, so decorated Burnside counts count unmarked products exactly. The signature is a literal quotient read rather than an arbitrary module chart. [Proof and exact cycle-type ordinary/converse counts](https://github.com/eliottcassidy2000/each-problem/commit/6c95dad85114d822bdf4c79eb616109a4339f29b).
