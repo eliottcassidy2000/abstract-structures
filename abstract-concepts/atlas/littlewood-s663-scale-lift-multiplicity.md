@@ -1,0 +1,3 @@
+# Scaled floor rigidity: exact lift multiplicity
+
+On g physical preimages of a strict normalized time, outsider u has q=g/gcd(g,u) equally spaced phases. Its bad fraction is ≤ceil(q/7)/q away from endpoint ties. A sum below one guarantees one jointly safe lift. Thus all five replacements at any scale with prime factors ≥7 preserve floor rigidity for scaled AP/V*. Three replacements at scale2 are independently closed by exact interval search. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/312bf8de3df366c636dcffe3b5cccd700ebfc275).
