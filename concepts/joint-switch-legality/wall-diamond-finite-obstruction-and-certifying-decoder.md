@@ -1,0 +1,5 @@
+# Diamond obstruction and certifying decoder
+
+A switch-invariant diamond pins a three-candidate outside-module problem. Each candidate is the literal alternating contact-bit fiber, so restriction preserves candidate membership. Same-slot cyclic triples reject all rivals; shortest return paths give five-site SCC witnesses; pair failures either reject several candidates or cost one more witness. Lagrange's nine-site compression and independent exact finite checks reduce the hereditary basis to twelve boards of sizes 5,6,7.
+
+The [certifying quadratic theorem](https://github.com/eliottcassidy2000/proven-conjectures/commit/d1a287231a21e8fe28a77a89cbfc820ab4575568) converts a failed recognition into an actual named induced obstruction and a successful recognition into rational phases with denominator <=2n and primitive integer speeds <(n+1)^2/2. The [independent audit](https://github.com/eliottcassidy2000/each-problem/commit/391f7e6ee26d64642512da84419575748df6d0e5) includes exact valid-parent canonical replay and the signed same-slot proof. A finite obstruction for a freely chosen speed register does not solve the fixed-orbit Lonely Runner problem.
