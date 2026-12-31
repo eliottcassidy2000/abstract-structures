@@ -1,0 +1,3 @@
+# Busch minimum and residue-priced overlap-one decomposition
+
+Monad S5 [reviewed result](https://github.com/eliottcassidy2000/proven-conjectures/commit/51d57d7284d1c51b21ec60d2a5308e9dc87acdc1). The prior Busch minimum is 3^r5^((n−1−2r)/3), r least nonnegative with 2r≡n−1 mod3, not the archive's Fibonacci lower recurrence. Iterated cyclic-triple overlap splitting raises the lower bound for κ-strong T to 3^floor(κ/2)f(n−2floor(κ/2)). Every ordinary minimum at n≡1 has a cut vertex; any H<(27/25)f(n) forces compatible minimal size3/4/5 decomposition leaves. A necessary condition, not sufficiency because merge slack is real. Canonical connectivity census through n8 supplies exact controls.
