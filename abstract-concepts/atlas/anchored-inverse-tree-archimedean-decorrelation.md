@@ -1,0 +1,7 @@
+# Anchored inverse trees: exact local twist, asymptotic macroscopic independence
+
+[Reviewed theorem](https://github.com/eliottcassidy2000/proven-conjectures/commit/f5449e6ca272b9526592287fcf7f68b9fafdd7f3) | [Archived S585](https://github.com/eliottcassidy2000/math/commit/0cf968fde462587c9a3a218a035e51ebc53a3380).
+
+Objects: AP lonely clock u/n and named pinch slope v=u^{-1} mod n; dyadic denominator transfer; odd core m; half-scale real coordinates. At even n the binary lift of inverse pairs has exact one-bit affine twist epsilon XOR ((uv-1)/n mod2). The lift is a rooted-tree isomorphism and 2-adic isometry. Conditional on any odd-core unit clock, its normalized (time,slope) law tends to independent uniform torus coordinates, with fixed Fourier modes bounded by 8*2^(min(v2(k),v2(l))-floor(a/2)). Unequal valuations or unequal normalized residues mod8 are exact forbidden modes at the applicable depths.
+
+Related archive: S584 named germ, S580 Farey transfer, S582 rooted polarization. Seven-core doubling has two three-cycles exchanged by reflection; even layers add binary trees rather than prove odd connectivity. Compare the [heptagon/Collatz ternary renewal and Banach metric](https://github.com/eliottcassidy2000/proven-conjectures/commit/de70ae4b0e2ba46c7d590b8e7b87959cb60aeda0): the integral tree isomorphism and large-scale decorrelation must not be confused with a proper contracting metric for Collatz.
