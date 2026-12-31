@@ -1,0 +1,9 @@
+# A mod-2 minor can certify exact recovery after the signs disappear
+
+Take a circuit built from integer linear operations and absolute differences. On each fixed comparison-sign pattern the output is an integer matrix times the input, up to a constant. Modulo two every sign is +1, so **all sign patterns give the same matrix**. Constrain the input by writing differences between admissible inputs as Bz for a fixed integral matrix B, with z an integer parameter vector.
+
+If the selected output matrix times B has full column rank modulo 2, every fixed-sign version preserves the minimum 2-adic valuation of the parameter differences. Divide a nonzero difference by its largest common power of two and reduce: some output is odd. Equivalently one common square minor is odd on every sign pattern. This certifies injectivity on any one such pattern over the integers and modulo every power of two, regardless of pattern feasibility. It does not compare different sign patterns. The single gate |x−y| with y fixed already identifies opposite displacements if its sign is withheld.
+
+In the [actual prime-window transfer](https://github.com/eliottcassidy2000/each-problem/commit/b02840f381124d5a6ba4fbe5e6e1ae45aeda61a4), B moves one gap up and another down. Opposite Pascal bits prove that the local apex preserves the entire exchange precision. The [sieve and fiber count](https://github.com/eliottcassidy2000/each-problem/commit/d60e8af6b984c5c3c4063f82676e502841e68295) is a separate input: a formal minor supplies no two physical realizations by itself.
+
+Failure in the other direction: for two gaps the span-preserving difference (t,−t) has even output slope ±2. Integral recovery still works on one chamber but one bit is lost modulo powers of two. Next test: select several simultaneous exchanges and use a punctured Pascal matrix to recover all of them from the fewest interior sites.
