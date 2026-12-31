@@ -1,0 +1,5 @@
+# Ferrers margin fibers versus guarded tree rotations
+
+Carrier: the staircase cross-table indexed by starting vertex and arc range. Read: all row/range margins and optionally range-two atoms. The supported bipartite incidence is saturated, rank 2s-1. Fixing the atom column reduces the kernel to dimension (s-2)(s-3)/2. Any binary fibers with these reads are connected by physical alternating rectangle switches: split alternating cycles along supported Ferrers chords in the bit-compatible order.
+
+At order six, reversals (0,4),(1,4) versus (0,3),(1,5) share all three named reads but H=11,23. Ordered block replication gives exponential ambiguity (23/11)^k, despite switch-connected fibers. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/de7de5d0c957b544d52fb3c123de26609b7b8c34). Contrast the [disconnected physical root rotations](https://github.com/eliottcassidy2000/each-problem/commit/ad6c394e037adc85dd298cca20e6ed388d868360); connectivity of legal moves is not the same as preservation of a numerical observable.
