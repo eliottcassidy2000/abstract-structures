@@ -1,0 +1,3 @@
+# Generative outer-tree extension register
+
+For each pattern subtree and target node, immediate branch masks determine Hall-slack counters for matching occurrence-labelled children. One leaf changes only ancestor path; a deficient subset gains slack exactly if the changed branch gains its first hit. Deficiency at least two cannot be repaired by one branch. The same old tree, identical global profile and identical parent color-path may yield opposite branching outcomes; marked sibling masks resolve this. [Reviewed proof](https://github.com/eliottcassidy2000/each-problem/commit/ca2865de69e635d9df2d4f0e0f242cc6fe05564e). For a chain pattern the minimal subsequence automaton suffices instead.
