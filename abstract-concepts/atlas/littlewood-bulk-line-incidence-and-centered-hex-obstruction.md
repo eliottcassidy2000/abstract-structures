@@ -1,0 +1,7 @@
+# Bulk line incidence versus centered-hex cardinality
+
+[Transfer S630](https://github.com/eliottcassidy2000/each-problem/commit/79a1c82fd5d7b386fd32784053bfae0afe180975) chooses an explicit contact register for geometric bulk edges after a Hamilton spine is removed: their line graph. Its contacts are disjoint star cliques; every clique of size at least four is a star. Hence exact minimum deletions to become K4-free are Σ[binom(d,2)−floor(d²/3)], achieved by independent Turán partitions in each star. A necessary stronger loss for any unit-distance embedding is Σ[binom(d,2)−u(d)].
+
+For all five classified 21-point,57-edge optima and every Hamilton spine (all named endpoint pairs attainable), the bulk cardinality is 37 but its 101–111 incidence contacts cannot map faithfully to a radius-3 hex shell (90 contacts). At least 16 old contacts and 20 total edits are required. This is a lower bound on physical edit distance, not a claimed geometric construction.
+
+The S628 slabs hit centered-hex cardinalities infinitely often: plus k≡0,18 mod19; minus k≡3,15 mod19. Exact layer degrees yield line contact counts72m−33 and72m−41, physical loss20m−19 and20m−22. At every coincidence both contact deletions and additions are necessary by strictly positive quadratics. Thus scalar equality is genuinely weaker than retained incidence; later THM432's source realization correction is expressly respected. Independent audit passed.
