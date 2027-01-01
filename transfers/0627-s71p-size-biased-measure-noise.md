@@ -1,0 +1,3 @@
+# Planted path measure and visible matching
+
+Historical source https://github.com/eliottcassidy2000/math/commit/7e36b87805d272539295ced1b968394616f41eac. Choosing a random path then forcing its arcs gives the size-biased uniform tournament measure, not an independent edge bias. An observed edge bank has exactly uniform marginal iff it is a matching; a named adjacent wedge has TV 1/[n(n-1)]. Independent edge-refresh noise multiplies the leading degree-two deviation by r^2, and the uniform tail supplies TV and KL asymptotics. Proof https://github.com/eliottcassidy2000/each-problem/commit/98ac938415f4ba5a41247f35b9eb76149dece260.
