@@ -1,0 +1,3 @@
+# Transfer 616: exact three-odd-cycle classification
+Every strong order t>=3 has at least t-2 triangles by strong induced deletion; strong order 5 has also a Hamilton cycle. Exactly three odd cycles therefore means SCCs C3+C3+C3 or strong4+C3 and arbitrary singletons. Packing polynomials (1+x)^3 or (1+2x)(1+x), Hamilton counts 27 or 15. H=7 impossible, not an unrestricted Chan–Pak theorem.
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/ca6d1b10895e1f24595e5376d83c66429cf8a593) · [Archive S71e](https://github.com/eliottcassidy2000/math/commit/2c4fe37bc03c442d18b06bb3e3f8b5b0ad2dcd2c)
