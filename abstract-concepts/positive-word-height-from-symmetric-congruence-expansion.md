@@ -1,0 +1,7 @@
+# From symmetric expansion to positive construction height
+
+[Three physical joins, every modulus, logarithmic length](https://github.com/eliottcassidy2000/each-problem/blob/30fd576fd4107876a794a914df70fd0eaacb6183/chan-pak/lagrange-three-fixed-tails-polynomial-height-all-moduli.md). In a finite permutation action the number leaving any subset under one generator is exactly the number leaving it under its inverse. Symmetric edge expansion therefore gives directed vertex growth on both sides. Forward balls from a source meet backward balls from a target after logarithmically many letters. The path uses only positive letters, even when individually simulating an inverse by powers would be expensive.
+
+For the three integral first-port tournament joins, the commutators prove density in SL₃ and explicit unipotents certify the target orbit. Bourgain–Varjú on reductions of the generated subgroup then gives logarithmic positive length. The bounded norm of each generator turns this into polynomial height. An exponentially growing height lower bound per letter can still make the integer set sparse.
+
+Contrast [the variable-depth primitive cube](https://github.com/eliottcassidy2000/abstract-structures/commit/93d7e11a4dcb737c156b36b6729d2cfc8a6a48e7). Filling residues and filling them cheaply are different questions. Neither is exact integer coverage. A further test is exact order, where positive words must meet a prescribed sum of letter costs.
