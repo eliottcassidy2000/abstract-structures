@@ -1,0 +1,5 @@
+# Compare a matrix to its diagonal after matching the variance
+
+[Planted tournament observer and joint edge budget](https://github.com/eliottcassidy2000/each-problem/blob/db8d96d7faf6e1ffa05141c1b2436dc0ed1df616/tournaments/lagrange-observer-degree-surrogate-joint-vertex-edge-frontier.md). Replacing the Laplacian by its degree diagonal can lose second moment at leading order. Instead remove the known quadratic term in the log characteristic function, compare the remaining traces via squared eigenvector overlaps, then restore the variance on the diagonal by replacing d with √(d(d−1)). The linear Taylor cost at each diagonal entry vanishes by the spectral theorem. The entire second-order remainder is controlled by twice the sum of degree squares minus the closed three-walk count.
+
+This gives a degree-only approximation to a first absolute moment. It does **not** recover the signed finite chaos law exactly. The construction in the proof uses shared neighbors for the hubs and both a clique and a circulant for the diffuse part: two different wiring scales can carry the same variance at different edge prices.
