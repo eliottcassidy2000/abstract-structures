@@ -1,0 +1,3 @@
+# Hamilton position-chart nerve
+
+Source https://github.com/eliottcassidy2000/math/commit/483a25d3d5d27a0c1bf7a8f12e4d5f59f3f15ff5. Vertex-deletion restrictions of a Hamilton path need not be paths. Instead local charts of ambient ordered positions carry injective assignments and checks of ambient consecutive arcs. Exact gluing iff every adjacent pair and every pair of distance at least three is co-covered; distance-two collisions are forbidden by antisymmetry. Individual missing pairs have explicit realizable obstructions. Proof https://github.com/eliottcassidy2000/each-problem/commit/dd1ef639f1a9dc08d5db719c1a228f187266eaca.
