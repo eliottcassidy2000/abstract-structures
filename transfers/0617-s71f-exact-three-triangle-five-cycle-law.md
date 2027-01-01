@@ -1,0 +1,3 @@
+# Transfer 617: three triangles and unique 5-cycle
+Exactly three triangles gives nontrivial SCCs (3,3,3),(4,3), or a single strong5. In strong5, choose Hamilton cycle and encode remaining chords in pentagram order: t3=3 means two runs, so two adjacent ones in ordinary cycle or complement. Forced low/high-degree edges imply unique Hamilton cycle. Thus d5=1 exactly for strong5, d5=0 otherwise; 240 labeled strong5 boards by incidence.
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/2a45f4697233ec57b172a879c2bd7f09b2d46289) · [Archive S71f](https://github.com/eliottcassidy2000/math/commit/628942df53e72d7ae15e5c37d1f383cb83555a6f)
