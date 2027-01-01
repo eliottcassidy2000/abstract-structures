@@ -1,0 +1,7 @@
+# A coherent local comparison need not give a stable identity
+
+[Twelve classes with a marked root and fixed scores](https://github.com/eliottcassidy2000/each-problem/blob/fb89a8fad49eb7f392854c36f89a20c90046af38/hadwiger-nelson/lagrange-all-twelve-types-on-physical-links-with-fixed-scores.md) locates six compatible comparisons and four private binary choices on each of sixty actual five-neighbor sets. Switching a triangle, not one arc, makes each choice invisible to all the named global scores.
+
+[A common fixed rim](https://github.com/eliottcassidy2000/each-problem/blob/82ef63cf1f2c99c03778f17fd1fbc681fb305c8c/hadwiger-nelson/lagrange-fixed-rim-ten-transversals-but-eleven-stable-center-types.md) gives a converse failure. Every one of ten surgeries can see the same complete inventory of twelve types, even from one common underlying tournament, while the type assigned to each of the twelve centers cannot be held fixed. The distinction is between one table of comparisons, one inventory per chart, and one output per persistent object. An edge coloring of the graph of charts is enough for the first two. The third is a constraint on the original vertices, not on charts.
+
+In the [three-pair probe](https://github.com/eliottcassidy2000/each-problem/blob/f4cca9e3c5c64738b6126c1d9b2e506b9b52ff84/hadwiger-nelson/lagrange-five-six-seven-pair-slot-reconstruction.md) the obstruction arose from forgetting which sites overlapped. Here even preserving all shared comparisons is weaker than preserving the output at a named center.
