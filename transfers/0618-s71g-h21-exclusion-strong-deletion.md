@@ -1,0 +1,3 @@
+# Transfer 618: complete H=21 exclusion via strong deletions and path insertion
+Every strong order >=7 has a strong induced seven-board, and Hamilton count cannot decrease under vertex insertion. Exact orbit census n<=7 gives strong minima 3,5,9,15,25; none has H21. SCC multiplication then excludes 21 at all orders (and 7). Independent proof of known exception, not unrestricted Chan–Pak.
+[Proof and exact code](https://github.com/eliottcassidy2000/each-problem/commit/0c410d86d9c9c9cbf9c62b461c2e4b1c64558a35) · [Archive S71g](https://github.com/eliottcassidy2000/math/commit/ce33a9651cd1d7386fd8bd9b0984bed65a32da54)
