@@ -1,0 +1,15 @@
+# Same-count switches as fixed-geometry digit writers
+
+The [Moore carrier computation and proof](https://github.com/eliottcassidy2000/each-problem/commit/6962d5ae348006ec3182c59840ce2625c53eb299) produce a useful transfer criterion independently of the two particular graphs. Compare the [older variable-length blocks](https://github.com/eliottcassidy2000/math/commit/1d07d72d75faae92e4554a45e2d6c891d198baa8).
+
+Let H be Hamilton paths and Q ordered two-path covers with empties allowed. Both multiply under ordered join, and wrapping a nonempty T with j transitive spectators before it, then x→interior→y→x, gives H'=H+2^j Q. Thus the read we need is a variation of Q *along a level set of H*. By the [odd-cycle expansion](https://arxiv.org/abs/2307.05569) the two counts weight the same disjoint packs but Q assigns a free binary color to every unused site and every component.
+
+**Transport rule.** Suppose A,B have the same site set, same named scores and same H=h. Write q₀=Q(A), q₁=Q(B). Suppose
+- v₂(q₀)=v₂(q₁)=u≥1 and v₂(q₁−q₀)=u+a for finite a≥2,
+- m is odd, m|q₁ and gcd(h,m)=1.
+
+Then for each d≥a+2u, using only switches of A to B, one can vary a multiplier through *all lifts modulo 2^(d+b) of one fixed odd residue mod 2^d*, while keeping it fixed and invertible mod m, where b=floor(log₂((d−a)/u)). Put r=2^b and j=d−a−ur. Take i copies of B, r−i copies of A in ordered join, 1≤i≤r, and apply the j-wrap. The difference between any two outputs has exact valuation d+v₂(i−l) for indices i,l, by factoring the odd ratio q₁/q₀ (lifting by squaring). All outputs are h^r modulo m. In particular, one wrap of O(d) sites writes b bits without changing any named score.
+
+**Composition.** If a fixed-score seed menu covers all odd classes mod m·2^D for some D≥a+2u, multiply in these writers from d=D upwards by ordered joins, advancing d by b, and include one bare B. Wrap the result once with ≥t spectators. The bare B makes the final wrap invisible mod m, the spectators make it invisible mod 2^t. Start all writers at i=1, divide their and B's units out before the seed lookup, then set each writer once from low bits to high. This gives all odd classes mod m·2^t at one named score vector on strong hosts of order O(t²/log(t+2)). Constants may depend on the fixed input menu. For m=1 the modular shield is vacuous. Multiples of 3 need a different shield when 3∤h: Q ≡ (−1)^n H mod 3 rules out 3|q₁. The linked Petersen proof uses block parity instead to handle 3 jointly with m=49.
+
+**Diagnostic.** On the 8-site minimum-triangle C5 carriers the only collisions with different Q have unequal valuations u and fail this test. On the 15-site minimum-triangle Petersen carrier the equal-H pair at 1749563 has u=a=2. Selection is not the same as completion: the two diagrams alone evaluate to just 31 and 461. Writing modular digits by this transfer does not bound the excess over a requested integer.
