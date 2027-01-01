@@ -1,0 +1,9 @@
+# A rare event and a mean can have different extremizers
+
+[Endpoint versus parity windows](https://github.com/eliottcassidy2000/each-problem/blob/ae3c798e3da7a245bbc9b38db7d044bffe8d989e/lonely-runner/lagrange-sturmian-maximal-band-measure-endpoints-versus-parity.md) and [the exact seven-band moment switch](https://github.com/eliottcassidy2000/each-problem/blob/336d13284deb6e28ee740227faf4030536922259/lonely-runner/lagrange-infinite-moment-winners-seven-band-slope-test.md).
+
+For prime p≥7, anchored p+r labels in 0 through 2p−1, r between 1 and (p−1)/2, attaining p−1 successful slope bands at a phase is the presence of a full affine line. To detect it one adds missing directions at infinity and uses the prime-plane blocking theorem. The floor restriction leaves only 0, 1 and the inverse of 2 as line slopes. The half-slope supplies a window near 1/2 from a complete parity bank. This is distinct from covering most phases on average.
+
+A practical transfer to other finite histograms: weight by j^t at the candidate winning power t. If all upper tails of that weighted histogram dominate the competitor's and the total comparison is strict, then summation by parts proves strict victory for every higher real power too. At seven bands, ten labels, the consecutive set wins powers 1,2,3 but loses every power ≥4. Tails on the stated finite universe do not prove the unrestricted runner conjecture.
+
+A related change of observer in [staggered patches](https://github.com/eliottcassidy2000/each-problem/blob/27352818e0775a91cf176a5f8f5ecb79a2ae2e25/hadwiger-nelson/lagrange-staggered-shells-and-simultaneous-support-charges.md): total center intensity can increase even when each named center has inclusion probability at most one half. Compare the actual weight assignments before transferring any extremal claim.
