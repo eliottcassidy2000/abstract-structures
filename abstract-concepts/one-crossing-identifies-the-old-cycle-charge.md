@@ -1,0 +1,7 @@
+# One crossing identifies the entire old-cycle charge
+
+[Every positive induced extension costs twice the number of old triangles](https://github.com/eliottcassidy2000/each-problem/blob/fac51beea23dee07a582a61bc6d1ae8d2291ba77/tournaments/lagrange-all-induced-increments-pay-for-old-triangles.md) • [Moving a preexisting fan instead gives gaps of two](https://github.com/eliottcassidy2000/each-problem/blob/2b23fb2c798b28b77ef5ce0535d05140c7ee023d/tournaments/lagrange-one-fan-two-thirds-rate-and-adjacent-counts.md)
+
+When a new point partitions a tournament into two shores, a directed triangle crossing the partition has exactly one arc from the out-shore to the in-shore. For that arc, each even subset of third vertices lifts to a new odd cycle with exactly one forward crossing. Thus the arc can be recovered. A same-shore triangle instead either survives in the complement or makes a separate five-cycle. Keeping this partition prevents double counting.
+
+A fixed positive jump therefore bounds the old cyclic support and the order of the new strong component. For equality with the triangle bound, each forward crossing has at most two partners, since three would already give a strict surplus. Only new triangles and five-cycles can then contribute without surplus. Vertex pancyclicity forces the active component to have at most six sites. The conclusion is about induced extension, not scalar proximity of unrelated counts.
