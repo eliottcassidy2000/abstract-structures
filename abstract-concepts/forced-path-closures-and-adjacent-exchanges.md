@@ -1,0 +1,8 @@
+# Forced path closures and adjacent exchanges
+
+**Question.** What survives when the background of a mixed Hamilton difference becomes a variable?
+
+* [Sign at every background](https://github.com/eliottcassidy2000/each-problem/blob/fed8f3d41cff712fed22647b03ad8aee47ba8f04/tournaments/lagrange-background-sign-trichotomy-and-top-contact-floor.md). If each marked path has an even number of edges, closing its ends uses an unmarked edge and makes an odd cycle. The pack of these cycles gives a term of fixed sign, even before summing other completions. With c nontrivial paths and untouched tournament U this gives the sharp lower bound 2^c H(U) for the magnitude. The full trichotomy explains why odd path lengths do not give such a rule.
+* [Sharp finite optimization](https://github.com/eliottcassidy2000/each-problem/blob/37bf587d5784cf3c7fbbac8017d8c7e02afeaa5b/tournaments/lagrange-two-spare-sites-sharp-apex-maximum.md). For all 2k top contacts of k apices against a transitive m-site core, compress each forced component to a reversible pair. Every remaining compatibility test is “exit < next entry”. Adjacent exchanges admitting an injection in one direction can become strict because of a third token. Two spare core sites suffice and are necessary for the eventual Fibonacci equality class; one spare admits exactly 2F_k extra ties.
+
+The first proof needs no ordering of untouched arcs; the second needs comparisons to be monotone in both endpoints. Thus one should not transfer the maximum to arbitrary backgrounds. A discriminating test is to keep the core order but reverse one long arc and identify which witness segments cease to extend.
