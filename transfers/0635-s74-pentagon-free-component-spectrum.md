@@ -1,0 +1,3 @@
+# Pentagonal exclusion via strong-component chain
+Source https://github.com/eliottcassidy2000/math/commit/5cecfeb2611de6737f07636692c499d8d4dc7602. Proof https://github.com/eliottcassidy2000/each-problem/commit/46903d942ae894192d3a067c6f058c2b53778588.
+A tournament excludes directed pentagons iff SCC sizes are 1,3,4. The marked quotient chain retains ordered component multiplicities A,B,s, yielding I(z)=(1+z)^A(1+2z)^B. Boundary: coincident polynomial for a general tournament does not imply pentagon exclusion. Mechanism: mixed outside vertex extends a cycle; otherwise a cross-pair from outside shores supplies an extension replacing one cycle site. Labelled count, exact threshold and source corrections in proof.
