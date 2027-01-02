@@ -1,0 +1,7 @@
+# A repeated physical edge and an atypical mean
+
+A run word repeats a letter at the two ends of aba. This has a testable consequence in a directed path: the intervening gap forces one particular distance-two arc. It is not enough to know the run sizes.
+
+In the [joint descent calculation](https://github.com/eliottcassidy2000/each-problem/blob/8d355ec11093cc1726abdf872bf10f360567d82f/tournaments/lagrange-shared-last-occurrence-moment-transfer.md), the most recent sites of the two run alphabets form a partial matching. A matched request costs one fair bit instead of two. A count of the older matches is sufficient for the two-copy exponential rate, whereas literal seam conflicts still need the first occurrences. In the [typical-board calculation](https://github.com/eliottcassidy2000/each-problem/blob/07db0243a95ea21e5746d5c524dda5c6badafdf7/tournaments/lagrange-spine-aba-typical-gap.md), even the much coarser disjoint-triple read separates a path-weighted board exponentially well from an ordinary one.
+
+Compare the [noncrossing insertion code](https://github.com/eliottcassidy2000/each-problem/commit/6b8b17fbbdc10ab7d137818835630b03163c9f60): there, a later block may split an earlier one, so the latest run alone is not a lossless decoder either. The matching determines a rate, the three-site statistic detects a change of measure, and neither claims to recover the original path.
