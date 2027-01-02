@@ -1,0 +1,3 @@
+# S82 — literal registers versus cardinality coincidences
+
+Canonical [source disposition and proof](https://github.com/eliottcassidy2000/each-problem/commit/3dc6760d0051439c3a836724ae51abece4b7a2e1). Mechanisms: marked cycle lemma (one ternary node); reflected grid spectral selection by a+b even; rooted cubic line graph via five-bit even code; boundary-sensitive conic zeta; Catalan faces typed by arity. The ten Virasoro labels and ten cubic lines admit two-subset charts, but fusion adjacency is not Petersen; the actual Petersen layer is the ten two-element subsets in the Clebsch complement. See [line chart](https://github.com/eliottcassidy2000/each-problem/commit/3754d632c1437bf11e231b6164da6264e7e4fb45).
